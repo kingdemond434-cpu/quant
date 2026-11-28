@@ -1,56 +1,56 @@
 {
- "at": "2026-11-28T16:39:22+00:00",
+ "at": "2026-11-28T17:42:43+00:00",
  "status": "MEASURED",
  "verdicts": {
   "status": "MEASURED",
-  "rows_total": 1887039,
+  "rows_total": 1890474,
   "rows_unstamped": 0,
-  "last_verdict_at": "2026-11-24T10:14:12+00:00",
+  "last_verdict_at": "2026-11-28T16:45:55+00:00",
   "counts": {
-   "1h": 0,
-   "24h": 0,
-   "7d": 119281,
-   "build_step_lo": 0,
+   "1h": 3435,
+   "24h": 3435,
+   "7d": 122716,
+   "build_step_lo": 3435,
    "build_step_hi": 0
   },
   "count_basis": "changed verdict events; unchanged retests do not append",
   "first_terminal_counts": {
-   "1h": 0,
-   "24h": 0,
-   "7d": 70220,
-   "build_step_lo": 0,
+   "1h": 158,
+   "24h": 158,
+   "7d": 70378,
+   "build_step_lo": 158,
    "build_step_hi": 0
   },
-  "first_terminal_cells": 869551,
+  "first_terminal_cells": 869709,
   "first_terminal_per_hour": {
-   "1h": 0.0,
-   "24h": 0.0,
-   "7d": 417.976
+   "1h": 158.0,
+   "24h": 6.583,
+   "7d": 418.917
   },
   "per_hour": {
-   "1h": 0.0,
-   "24h": 0.0,
-   "7d": 710.006
+   "1h": 3435.0,
+   "24h": 143.125,
+   "7d": 730.452
   }
  },
  "created": {
   "status": "MEASURED",
   "counts": {
-   "24h": 868,
-   "7d": 96467
+   "24h": 2817,
+   "7d": 86413
   },
   "per_hour": {
-   "24h": 36.167,
-   "7d": 574.208
+   "24h": 117.375,
+   "7d": 514.363
   }
  },
- "verdicts_per_hour": 0.0,
- "verdicts_per_day": 0.0,
+ "verdicts_per_hour": 143.125,
+ "verdicts_per_day": 3435.0,
  "verdict_rate_basis": "changed verdict events, not total completed tests",
- "first_judged_per_day": 0.0,
+ "first_judged_per_day": 158.0,
  "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
  "coverage_backlog_fresh": false,
- "created_per_day": 868.0,
+ "created_per_day": 2817.0,
  "backlog": "UNMEASURED",
  "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
  "eta_to_drain": {
@@ -62,7 +62,7 @@
  "cores_basis": "fixed_reservation",
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-11-28T16:39:04+00:00",
-  "pid": 19784
+  "started_at": "2026-11-28T17:42:25+00:00",
+  "pid": 9520
  }
 }

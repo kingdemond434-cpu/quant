@@ -1,11 +1,11 @@
 {
- "at": "2026-11-28T16:37:28+00:00",
+ "at": "2026-11-28T17:39:17+00:00",
  "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
  "dry_run": false,
  "sharpe_metric_version": "daily-r-per-period-v2",
  "population": {
-  "certificates": 13452,
-  "forward_rows": 1884,
+  "certificates": 13458,
+  "forward_rows": 1886,
   "spec_book": [
    "carry",
    "dav_range_filter_adx",
@@ -21,127 +21,26 @@
  "n": 16,
  "counts": {
   "REPLICATED": 2,
-  "MISMATCH": 1,
-  "UNMEASURED": 13
+  "MISMATCH": 6,
+  "UNMEASURED": 8
  },
  "verdicts": [
   {
    "lane": "certificate",
-   "key": "SGDJPY@M30.formula.p=01de8cebdb9de504",
-   "certificate": "external.SGDJPY@M30.formula.p=01de8cebdb9de504",
-   "fp": "5a94ec25e8c11ed7",
-   "symbol": "SGDJPY",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "AUDSGD@M30.formula.p=6764ef8782fcfd6f",
-   "certificate": "external.AUDSGD@M30.formula.p=6764ef8782fcfd6f",
-   "fp": "b05836a90698894c",
-   "symbol": "AUDSGD",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "AUDSGD@M30.formula.p=b46d08bb8f0cc54b",
-   "certificate": "external.AUDSGD@M30.formula.p=b46d08bb8f0cc54b",
-   "fp": "62dd9b5f54b72179",
-   "symbol": "AUDSGD",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "AUDCAD@M15.clock_transition.p=c3f9722b441ed329",
-   "certificate": "external.AUDCAD@M15.clock_transition.p=c3f9722b441ed329",
-   "fp": "515a2643cad59294",
+   "key": "AUDCAD.overnight_gap_decay.p=f7a60fcae2cb97a4",
+   "certificate": "external.AUDCAD.overnight_gap_decay.p=f7a60fcae2cb97a4",
+   "fp": "a68a97dcd907c721",
    "symbol": "AUDCAD",
-   "family": "clock_transition",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'clock_transition'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "EURHKD@M30.clock_transition.p=cc6cd8fc44e01fe0",
-   "certificate": "external.EURHKD@M30.clock_transition.p=cc6cd8fc44e01fe0",
-   "fp": "3bc30ba6c3d62aba",
-   "symbol": "EURHKD",
-   "family": "clock_transition",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'clock_transition'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "CADJPY@M30.overnight_gap_decay.p=e15216860f665dd7",
-   "certificate": "external.CADJPY@M30.overnight_gap_decay.p=e15216860f665dd7",
-   "fp": "7829bad1eee0dcca",
-   "symbol": "CADJPY",
-   "family": "overnight_gap_decay",
-   "verdict": "REPLICATED",
-   "why": [
-    "in-sample Sharpe comes back: rebuilt +0.088 vs recorded +0.132 on 395 fill(s)"
-   ],
-   "ours": {
-    "sharpe": 0.0879,
-    "n_fills": 395,
-    "n_days": 395,
-    "cost_price_units": 0.036383,
-    "cost_basis": "universe_registry",
-    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars.",
-    "params": {
-     "gap_atr": 0.75,
-     "atr_n": 20,
-     "stop_atr": 1.5,
-     "rr": 1.0,
-     "ttl_bars": 8
-    }
-   },
-   "theirs": {
-    "sharpe": 0.1318,
-    "days": 285
-   }
-  },
-  {
-   "lane": "certificate",
-   "key": "GBPCAD@M30.overnight_gap_decay.p=e15216860f665dd7",
-   "certificate": "external.GBPCAD@M30.overnight_gap_decay.p=e15216860f665dd7",
-   "fp": "f3803824a3083aa9",
-   "symbol": "GBPCAD",
    "family": "overnight_gap_decay",
    "verdict": "MISMATCH",
    "why": [
-    "Sharpe SIGN disagrees: recorded +0.199, rebuilt -0.484"
+    "Sharpe SIGN disagrees: recorded +0.346, rebuilt -0.502"
    ],
    "ours": {
-    "sharpe": -0.4845,
-    "n_fills": 377,
-    "n_days": 377,
-    "cost_price_units": 0.0012829288000000003,
+    "sharpe": -0.5017,
+    "n_fills": 500,
+    "n_days": 500,
+    "cost_price_units": 0.0011629288,
     "cost_basis": "universe_registry",
     "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars.",
     "params": {
@@ -153,26 +52,181 @@
     }
    },
    "theirs": {
-    "sharpe": 0.199,
-    "days": 268
+    "sharpe": 0.3459,
+    "days": 160
    }
   },
   {
    "lane": "certificate",
-   "key": "USDMXN@M30.overnight_gap_decay.p=e15216860f665dd7",
-   "certificate": "external.USDMXN@M30.overnight_gap_decay.p=e15216860f665dd7",
-   "fp": "f0624235ca5f0dda",
+   "key": "AUDCAD.overnight_gap_decay.p=f5fa6bd9a24ceaf6",
+   "certificate": "external.AUDCAD.overnight_gap_decay.p=f5fa6bd9a24ceaf6",
+   "fp": "bd77199a6b2b1f12",
+   "symbol": "AUDCAD",
+   "family": "overnight_gap_decay",
+   "verdict": "MISMATCH",
+   "why": [
+    "Sharpe SIGN disagrees: recorded +0.448, rebuilt -0.502"
+   ],
+   "ours": {
+    "sharpe": -0.5017,
+    "n_fills": 500,
+    "n_days": 500,
+    "cost_price_units": 0.0011629288,
+    "cost_basis": "universe_registry",
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars.",
+    "params": {
+     "gap_atr": 0.75,
+     "atr_n": 20,
+     "stop_atr": 1.5,
+     "rr": 1.0,
+     "ttl_bars": 8
+    }
+   },
+   "theirs": {
+    "sharpe": 0.4481,
+    "days": 187
+   }
+  },
+  {
+   "lane": "certificate",
+   "key": "AUDCAD.overnight_gap_decay.p=7cc1602fa87fea60",
+   "certificate": "external.AUDCAD.overnight_gap_decay.p=7cc1602fa87fea60",
+   "fp": "92285ec2938638da",
+   "symbol": "AUDCAD",
+   "family": "overnight_gap_decay",
+   "verdict": "MISMATCH",
+   "why": [
+    "Sharpe SIGN disagrees: recorded +0.386, rebuilt -0.383"
+   ],
+   "ours": {
+    "sharpe": -0.3829,
+    "n_fills": 267,
+    "n_days": 267,
+    "cost_price_units": 0.0011629288,
+    "cost_basis": "universe_registry",
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars.",
+    "params": {
+     "gap_atr": 1.0,
+     "atr_n": 20,
+     "stop_atr": 1.5,
+     "rr": 1.0,
+     "ttl_bars": 4
+    }
+   },
+   "theirs": {
+    "sharpe": 0.3857,
+    "days": 196
+   }
+  },
+  {
+   "lane": "certificate",
+   "key": "AUDNZD.overnight_gap_decay.p=7cc1602fa87fea60",
+   "certificate": "external.AUDNZD.overnight_gap_decay.p=7cc1602fa87fea60",
+   "fp": "40edcdfef8ef07a6",
+   "symbol": "AUDNZD",
+   "family": "overnight_gap_decay",
+   "verdict": "MISMATCH",
+   "why": [
+    "Sharpe MAGNITUDE disagrees: rebuilt/recorded = 0.35 outside [0.5, 2]"
+   ],
+   "ours": {
+    "sharpe": 0.1032,
+    "n_fills": 571,
+    "n_days": 571,
+    "cost_price_units": 0.0004484664000000001,
+    "cost_basis": "universe_registry",
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars.",
+    "params": {
+     "gap_atr": 1.0,
+     "atr_n": 20,
+     "stop_atr": 1.5,
+     "rr": 1.0,
+     "ttl_bars": 4
+    }
+   },
+   "theirs": {
+    "sharpe": 0.2978,
+    "days": 150
+   }
+  },
+  {
+   "lane": "certificate",
+   "key": "USDMXN.overnight_gap_decay.p=7cc1602fa87fea60",
+   "certificate": "external.USDMXN.overnight_gap_decay.p=7cc1602fa87fea60",
+   "fp": "48b0f739a4d873ab",
    "symbol": "USDMXN",
    "family": "overnight_gap_decay",
    "verdict": "REPLICATED",
    "why": [
-    "in-sample Sharpe comes back: rebuilt +0.260 vs recorded +0.465 on 600 fill(s)"
+    "in-sample Sharpe comes back: rebuilt +0.487 vs recorded +0.449 on 321 fill(s)"
    ],
    "ours": {
-    "sharpe": 0.2605,
-    "n_fills": 600,
-    "n_days": 600,
+    "sharpe": 0.4874,
+    "n_fills": 321,
+    "n_days": 321,
     "cost_price_units": 0.006380582400000001,
+    "cost_basis": "universe_registry",
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars.",
+    "params": {
+     "gap_atr": 1.0,
+     "atr_n": 20,
+     "stop_atr": 1.5,
+     "rr": 1.0,
+     "ttl_bars": 4
+    }
+   },
+   "theirs": {
+    "sharpe": 0.4494,
+    "days": 242
+   }
+  },
+  {
+   "lane": "certificate",
+   "key": "USDZAR.overnight_gap_decay.p=7cc1602fa87fea60",
+   "certificate": "external.USDZAR.overnight_gap_decay.p=7cc1602fa87fea60",
+   "fp": "50647939380e2ca9",
+   "symbol": "USDZAR",
+   "family": "overnight_gap_decay",
+   "verdict": "REPLICATED",
+   "why": [
+    "in-sample Sharpe comes back: rebuilt +0.600 vs recorded +0.452 on 415 fill(s)"
+   ],
+   "ours": {
+    "sharpe": 0.6003,
+    "n_fills": 415,
+    "n_days": 415,
+    "cost_price_units": 0.008771288,
+    "cost_basis": "universe_registry",
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars.",
+    "params": {
+     "gap_atr": 1.0,
+     "atr_n": 20,
+     "stop_atr": 1.5,
+     "rr": 1.0,
+     "ttl_bars": 4
+    }
+   },
+   "theirs": {
+    "sharpe": 0.4523,
+    "days": 311
+   }
+  },
+  {
+   "lane": "certificate",
+   "key": "AUDCAD.overnight_gap_decay.p=056133e952ff00f6",
+   "certificate": "external.AUDCAD.overnight_gap_decay.p=056133e952ff00f6",
+   "fp": "46c1c761a6ac7b03",
+   "symbol": "AUDCAD",
+   "family": "overnight_gap_decay",
+   "verdict": "MISMATCH",
+   "why": [
+    "Sharpe SIGN disagrees: recorded +0.346, rebuilt -0.502"
+   ],
+   "ours": {
+    "sharpe": -0.5017,
+    "n_fills": 500,
+    "n_days": 500,
+    "cost_price_units": 0.0011629288,
     "cost_basis": "universe_registry",
     "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars.",
     "params": {
@@ -184,18 +238,49 @@
     }
    },
    "theirs": {
-    "sharpe": 0.465,
-    "days": 430
+    "sharpe": 0.3459,
+    "days": 160
+   }
+  },
+  {
+   "lane": "certificate",
+   "key": "AUDCAD.overnight_gap_decay.p=195b12e2d1374f5c",
+   "certificate": "external.AUDCAD.overnight_gap_decay.p=195b12e2d1374f5c",
+   "fp": "564ccfff2e826286",
+   "symbol": "AUDCAD",
+   "family": "overnight_gap_decay",
+   "verdict": "MISMATCH",
+   "why": [
+    "Sharpe SIGN disagrees: recorded +0.448, rebuilt -0.502"
+   ],
+   "ours": {
+    "sharpe": -0.5017,
+    "n_fills": 500,
+    "n_days": 500,
+    "cost_price_units": 0.0011629288,
+    "cost_basis": "universe_registry",
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars.",
+    "params": {
+     "gap_atr": 0.75,
+     "atr_n": 20,
+     "stop_atr": 1.5,
+     "rr": 1.0,
+     "ttl_bars": 8
+    }
+   },
+   "theirs": {
+    "sharpe": 0.4481,
+    "days": 187
    }
   },
   {
    "lane": "forward",
-   "key": "XZNUSD.cross_asset_residual.continuous#factor_symbols=['ETHUSD', 'BTCUSD', 'EURCHF', 'EURJPY', 'GBPUSD', 'USDCAD', 'EURUSD', 'GBPAUD']",
-   "symbol": "XZNUSD",
-   "family": "cross_asset_residual",
+   "key": "XAUAUD.turn_of_month.continuous@M15#ttl_bars=192",
+   "symbol": "XAUAUD",
+   "family": "turn_of_month",
    "verdict": "UNMEASURED",
    "why": [
-    "no written specification in the spec book for family 'cross_asset_residual'"
+    "no written specification in the spec book for family 'turn_of_month'"
    ],
    "ours": {},
    "theirs": {},
@@ -203,12 +288,12 @@
   },
   {
    "lane": "forward",
-   "key": "BTCUSD.cross_asset_residual.continuous#factor_symbols=['EURUSD', 'AUDSGD', 'XAGEUR', 'NAS100', 'XNGUSD', 'WHEAT', 'ExxonMobil']",
-   "symbol": "BTCUSD",
-   "family": "cross_asset_residual",
+   "key": "XAUAUD.vol_mean_reversion.continuous@M30",
+   "symbol": "XAUAUD",
+   "family": "vol_mean_reversion",
    "verdict": "UNMEASURED",
    "why": [
-    "no written specification in the spec book for family 'cross_asset_residual'"
+    "no written specification in the spec book for family 'vol_mean_reversion'"
    ],
    "ours": {},
    "theirs": {},
@@ -216,12 +301,12 @@
   },
   {
    "lane": "forward",
-   "key": "BTCUSD.discovered.continuous#band=[0.9, 1.0]_feature=ext_resid_AUDUSD_horizon=48_side=1",
-   "symbol": "BTCUSD",
-   "family": "discovered",
+   "key": "XAUAUD.fx_fixing_reversal.continuous@M5#hold_bars=36_pre_window_bars=24",
+   "symbol": "XAUAUD",
+   "family": "fx_fixing_reversal",
    "verdict": "UNMEASURED",
    "why": [
-    "no written specification in the spec book for family 'discovered'"
+    "no written specification in the spec book for family 'fx_fixing_reversal'"
    ],
    "ours": {},
    "theirs": {},
@@ -229,12 +314,12 @@
   },
   {
    "lane": "forward",
-   "key": "BTCUSD.pca_residual.continuous#factor_symbols=['EURUSD', 'AUDSGD', 'XAGEUR', 'NAS100', 'XNGUSD', 'WHEAT', 'ExxonMobil']",
-   "symbol": "BTCUSD",
-   "family": "pca_residual",
+   "key": "US30.correlation_regime.continuous#peer_symbol=AUS200",
+   "symbol": "US30",
+   "family": "correlation_regime",
    "verdict": "UNMEASURED",
    "why": [
-    "no written specification in the spec book for family 'pca_residual'"
+    "no written specification in the spec book for family 'correlation_regime'"
    ],
    "ours": {},
    "theirs": {},
@@ -242,12 +327,12 @@
   },
   {
    "lane": "forward",
-   "key": "BTCUSD.vol_transition.continuous@H4",
-   "symbol": "BTCUSD",
-   "family": "vol_transition",
+   "key": "US500.macro_conditional.continuous#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=-1_ttl_bars=96",
+   "symbol": "US500",
+   "family": "macro_conditional",
    "verdict": "UNMEASURED",
    "why": [
-    "no written specification in the spec book for family 'vol_transition'"
+    "no written specification in the spec book for family 'macro_conditional'"
    ],
    "ours": {},
    "theirs": {},
@@ -255,20 +340,7 @@
   },
   {
    "lane": "forward",
-   "key": "NAS100.discovered.continuous#band=[0.0, 0.1]_feature=ext_resid_Dow_z_horizon=6_side=1",
-   "symbol": "NAS100",
-   "family": "discovered",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'discovered'"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XAGEUR.turn_of_month.continuous@M15#ttl_bars=192",
+   "key": "XAGEUR.turn_of_month.continuous@M30#ttl_bars=96",
    "symbol": "XAGEUR",
    "family": "turn_of_month",
    "verdict": "UNMEASURED",
@@ -281,12 +353,25 @@
   },
   {
    "lane": "forward",
-   "key": "XAUAUD.pca_residual.continuous#factor_symbols=['BTCUSD', 'EURUSD', 'AUDSGD', 'XAGEUR', 'NAS100', 'XNGUSD', 'WHEAT', 'ExxonMobil']",
-   "symbol": "XAUAUD",
-   "family": "pca_residual",
+   "key": "E35.correlation_regime.continuous#peer_symbol=NAS100",
+   "symbol": "E35",
+   "family": "correlation_regime",
    "verdict": "UNMEASURED",
    "why": [
-    "no written specification in the spec book for family 'pca_residual'"
+    "no written specification in the spec book for family 'correlation_regime'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "E35.cross_asset_residual.continuous#factor_symbols=['EURSEK']_ttl_bars=6",
+   "symbol": "E35",
+   "family": "cross_asset_residual",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'cross_asset_residual'"
    ],
    "ours": {},
    "theirs": {},
@@ -294,70 +379,55 @@
   }
  ],
  "quarantined": [
-  "GBPCAD@M30.overnight_gap_decay.p=e15216860f665dd7"
+  "AUDCAD.overnight_gap_decay.p=f7a60fcae2cb97a4",
+  "AUDCAD.overnight_gap_decay.p=f5fa6bd9a24ceaf6",
+  "AUDCAD.overnight_gap_decay.p=7cc1602fa87fea60",
+  "AUDNZD.overnight_gap_decay.p=7cc1602fa87fea60",
+  "AUDCAD.overnight_gap_decay.p=056133e952ff00f6",
+  "AUDCAD.overnight_gap_decay.p=195b12e2d1374f5c"
  ],
  "unmeasured": [
   {
-   "what": "SGDJPY@M30.formula.p=01de8cebdb9de504",
-   "why": "no written specification in the spec book for family 'formula'"
-  },
-  {
-   "what": "AUDSGD@M30.formula.p=6764ef8782fcfd6f",
-   "why": "no written specification in the spec book for family 'formula'"
-  },
-  {
-   "what": "AUDSGD@M30.formula.p=b46d08bb8f0cc54b",
-   "why": "no written specification in the spec book for family 'formula'"
-  },
-  {
-   "what": "AUDCAD@M15.clock_transition.p=c3f9722b441ed329",
-   "why": "no written specification in the spec book for family 'clock_transition'"
-  },
-  {
-   "what": "EURHKD@M30.clock_transition.p=cc6cd8fc44e01fe0",
-   "why": "no written specification in the spec book for family 'clock_transition'"
-  },
-  {
-   "what": "XZNUSD.cross_asset_residual.continuous#factor_symbols=['ETHUSD', 'BTCUSD', 'EURCHF', 'EURJPY', 'GBPUSD', 'USDCAD', 'EURUSD', 'GBPAUD']",
-   "why": "no written specification in the spec book for family 'cross_asset_residual'"
-  },
-  {
-   "what": "BTCUSD.cross_asset_residual.continuous#factor_symbols=['EURUSD', 'AUDSGD', 'XAGEUR', 'NAS100', 'XNGUSD', 'WHEAT', 'ExxonMobil']",
-   "why": "no written specification in the spec book for family 'cross_asset_residual'"
-  },
-  {
-   "what": "BTCUSD.discovered.continuous#band=[0.9, 1.0]_feature=ext_resid_AUDUSD_horizon=48_side=1",
-   "why": "no written specification in the spec book for family 'discovered'"
-  },
-  {
-   "what": "BTCUSD.pca_residual.continuous#factor_symbols=['EURUSD', 'AUDSGD', 'XAGEUR', 'NAS100', 'XNGUSD', 'WHEAT', 'ExxonMobil']",
-   "why": "no written specification in the spec book for family 'pca_residual'"
-  },
-  {
-   "what": "BTCUSD.vol_transition.continuous@H4",
-   "why": "no written specification in the spec book for family 'vol_transition'"
-  },
-  {
-   "what": "NAS100.discovered.continuous#band=[0.0, 0.1]_feature=ext_resid_Dow_z_horizon=6_side=1",
-   "why": "no written specification in the spec book for family 'discovered'"
-  },
-  {
-   "what": "XAGEUR.turn_of_month.continuous@M15#ttl_bars=192",
+   "what": "XAUAUD.turn_of_month.continuous@M15#ttl_bars=192",
    "why": "no written specification in the spec book for family 'turn_of_month'"
   },
   {
-   "what": "XAUAUD.pca_residual.continuous#factor_symbols=['BTCUSD', 'EURUSD', 'AUDSGD', 'XAGEUR', 'NAS100', 'XNGUSD', 'WHEAT', 'ExxonMobil']",
-   "why": "no written specification in the spec book for family 'pca_residual'"
+   "what": "XAUAUD.vol_mean_reversion.continuous@M30",
+   "why": "no written specification in the spec book for family 'vol_mean_reversion'"
+  },
+  {
+   "what": "XAUAUD.fx_fixing_reversal.continuous@M5#hold_bars=36_pre_window_bars=24",
+   "why": "no written specification in the spec book for family 'fx_fixing_reversal'"
+  },
+  {
+   "what": "US30.correlation_regime.continuous#peer_symbol=AUS200",
+   "why": "no written specification in the spec book for family 'correlation_regime'"
+  },
+  {
+   "what": "US500.macro_conditional.continuous#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=-1_ttl_bars=96",
+   "why": "no written specification in the spec book for family 'macro_conditional'"
+  },
+  {
+   "what": "XAGEUR.turn_of_month.continuous@M30#ttl_bars=96",
+   "why": "no written specification in the spec book for family 'turn_of_month'"
+  },
+  {
+   "what": "E35.correlation_regime.continuous#peer_symbol=NAS100",
+   "why": "no written specification in the spec book for family 'correlation_regime'"
+  },
+  {
+   "what": "E35.cross_asset_residual.continuous#factor_symbols=['EURSEK']_ttl_bars=6",
+   "why": "no written specification in the spec book for family 'cross_asset_residual'"
   }
  ],
  "recorded": {
-  "quarantined": 1,
-  "memory": 3,
-  "candidates": 120
+  "quarantined": 6,
+  "memory": 8,
+  "candidates": 3180
  },
  "cursor": {
-  "forward": 453,
-  "at": "2026-11-28T14:37:30+00:00",
+  "forward": 461,
+  "at": "2026-11-28T16:37:28+00:00",
   "certificates": 1411
  },
  "notes": [],
@@ -375,24 +445,24 @@
    "external_shadow"
   ],
   "bars_read_by_this_module": [
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\SGDJPY_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDSGD_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDSGD_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURHKD_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADJPY_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPCAD_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDMXN_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XZNUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\BTCUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\BTCUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\BTCUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\BTCUSD_H4.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NAS100_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAGEUR_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUAUD_H1.parquet"
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDNZD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDMXN_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDZAR_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUAUD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUAUD_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUAUD_M5.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\US30_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\US500_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAGEUR_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\E35_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\E35_H1.parquet"
   ],
   "why": "the lane is handed the written rule, the parameters, the data name and the cost terms; signal, fills, exits and costs are rebuilt here and never imported"
  },
- "seconds": 15.16
+ "seconds": 134.91
 }
