@@ -1,5 +1,4 @@
 {
- "status": "STALLED",
  "reason": "resident_kill",
  "detail": "sweep pid 18464: its whole tree burned < 0.02 core for 2406s (> 2400s), measured by the resident",
  "stalled_utc": "2026-11-25T04:18:46+00:00",
@@ -17,7 +16,7 @@
  "restored_from_merge_snapshot": [],
  "lock": "LOCKED",
  "unlocked_writes": 0,
- "consecutive": 2,
+ "consecutive": 0,
  "history": [
   {
    "kind": "SLOW",
@@ -542,25 +541,7 @@
    "why": "sweep pid 18464 resident_kill: sweep pid 18464: its whole tree burned < 0.02 core for 2406s (> 2400s), measured by the resident. Every unfinished shard is re-planned by the next sweep, so this wall bought no verdict; its E[log W] price is not measured"
   }
  ],
- "last_clear_utc": "2026-11-24T10:34:44+00:00",
+ "last_clear_utc": "2026-11-28T17:10:16+00:00",
  "next_run": "starts fresh: the sealed protocol re-plans every unfinished shard's cells; nothing from the stalled run was marked judged",
- "slow": {
-  "kind": "SLOW",
-  "reason": "phase_deadline:merge_and_publish",
-  "detail": "phase merge_and_publish ran 191343s, past its 172800s SLOW threshold (3x the longest measured wall); the tree is progressing (last 0s ago): left running",
-  "slow_utc": "2026-11-28T02:53:30+00:00",
-  "pid": 18528,
-  "phase": "merge_and_publish",
-  "shard": null,
-  "progress": {
-   "beat_utc": "2026-11-28T02:53:17+00:00",
-   "tree": {
-    "procs": 1,
-    "rss_mb": 1228.1,
-    "cpu_s": 10241.7
-   },
-   "last_progress_utc": "2026-11-28T02:53:17+00:00",
-   "idle_s": 0.0
-  }
- }
+ "status": "CLEAR"
 }
