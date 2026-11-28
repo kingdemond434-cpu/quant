@@ -1,7 +1,7 @@
 {
- "at": "2026-11-25T07:27:12+00:00",
+ "at": "2026-11-28T18:30:17+00:00",
  "screened": 1500,
- "set_aside": 961,
+ "set_aside": 1012,
  "rows": [
   {
    "sym": "AUDCAD",
@@ -1006,6 +1006,24 @@
    "why": "exact cell identity: this IS ZARJPY.vol_transition.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
   },
   {
+   "sym": "Nike",
+   "family": "jump",
+   "twin": "Nike.jump.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS Nike.jump.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "Nike",
+   "family": "overnight_gap_decay",
+   "twin": "Nike.overnight_gap_decay.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS Nike.overnight_gap_decay.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "Nike",
+   "family": "vol_mean_reversion",
+   "twin": "Nike.vol_mean_reversion.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS Nike.vol_mean_reversion.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
    "sym": "ADAUSD",
    "family": "adx_channel_hybrid",
    "twin": "ADAUSD.adx_channel_hybrid.p=44136fa355b3678a",
@@ -1784,24 +1802,6 @@
    "family": "level_breakout",
    "twin": "AUDHUF.level_breakout.p=44136fa355b3678a",
    "why": "exact cell identity: this IS AUDHUF.level_breakout.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
-  },
-  {
-   "sym": "AUDHUF",
-   "family": "london_close_momentum",
-   "twin": "AUDHUF.london_close_momentum.p=44136fa355b3678a",
-   "why": "exact cell identity: this IS AUDHUF.london_close_momentum.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered quest"
-  },
-  {
-   "sym": "AUDHUF",
-   "family": "mean_reversion_bollinger",
-   "twin": "AUDHUF.mean_reversion_bollinger.p=44136fa355b3678a",
-   "why": "exact cell identity: this IS AUDHUF.mean_reversion_bollinger.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered qu"
-  },
-  {
-   "sym": "AUDHUF",
-   "family": "mean_reversion_rsi",
-   "twin": "AUDHUF.mean_reversion_rsi.p=44136fa355b3678a",
-   "why": "exact cell identity: this IS AUDHUF.mean_reversion_rsi.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
   }
  ],
  "rule": "REDUNDANT on every measurable economic dimension, twin named"
