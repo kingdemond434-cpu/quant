@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-11-28T15:39:11+00:00",
+ "generated_utc": "2026-11-28T16:11:18+00:00",
  "summary": {
   "platforms": 14,
   "platforms_yielding": 9,
   "vectors_named": 6580,
-  "vectors_attempted_this_week": 2327,
-  "vectors_never_attempted": 4070,
+  "vectors_attempted_this_week": 2335,
+  "vectors_never_attempted": 4062,
   "vectors_by_outcome": {
    "EMPTY": 1122,
    "YIELDED": 18,
-   "BLOCKED": 1370,
-   "NAMED_ONLY": 4070
+   "BLOCKED": 1378,
+   "NAMED_ONLY": 4062
   }
  },
  "platforms": {
@@ -241,12 +241,12 @@
   "by_outcome": {
    "EMPTY": 1122,
    "YIELDED": 18,
-   "BLOCKED": 1370,
-   "NAMED_ONLY": 4070
+   "BLOCKED": 1378,
+   "NAMED_ONLY": 4062
   },
-  "never_attempted": 4070,
-  "attempted_this_week": 2327,
-  "attempted_this_week_share": 0.3536,
+  "never_attempted": 4062,
+  "attempted_this_week": 2335,
+  "attempted_this_week_share": 0.3549,
   "rows_by_vector": {
    "5ch 株板 / 先物板": {
     "outcome": "EMPTY",
@@ -42933,38 +42933,38 @@
     "region": "global"
    },
    "paidsub|fx_order_flow|global|pt|academic_replication|dataverse.fgv.br": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
-    "last_error": "bing: bing returned no parseable results (96806 bytes -- an anti-bot shell or a layout change, not an empty forest); duckduckgo: OSError: URLError:TimeoutError: <urlopen error timed out>",
-    "last_attempt": "",
+    "last_error": "bing: bing returned no parseable results (96680 bytes -- an anti-bot shell or a layout change, not an empty forest); duckduckgo: duckduckgo returned no parseable results (15247 bytes)",
+    "last_attempt": "2026-11-28T16:11:09.149113+00:00",
     "language": "pt",
     "region": "global"
    },
    "paidsub|fx_order_flow|global|pt|central_bank|bcb.gov.br": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
-    "last_error": "bing: bing returned no parseable results (95503 bytes -- an anti-bot shell or a layout change, not an empty forest); duckduckgo: OSError: URLError:TimeoutError: <urlopen error timed out>",
-    "last_attempt": "",
+    "last_error": "bing: bing returned no parseable results (95586 bytes -- an anti-bot shell or a layout change, not an empty forest); duckduckgo: duckduckgo returned no parseable results (15235 bytes)",
+    "last_attempt": "2026-11-28T16:11:01.636342+00:00",
     "language": "pt",
     "region": "global"
    },
    "paidsub|fx_order_flow|global|pt|exchange|b3.com.br": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
-    "last_error": "bing: bing returned no parseable results (97503 bytes -- an anti-bot shell or a layout change, not an empty forest); duckduckgo: OSError: URLError:TimeoutError: <urlopen error timed out>",
-    "last_attempt": "",
+    "last_error": "bing: bing returned no parseable results (95852 bytes -- an anti-bot shell or a layout change, not an empty forest); duckduckgo: duckduckgo returned no parseable results (15239 bytes)",
+    "last_attempt": "2026-11-28T16:11:04.144444+00:00",
     "language": "pt",
     "region": "global"
    },
@@ -42981,14 +42981,14 @@
     "region": "global"
    },
    "paidsub|fx_order_flow|global|pt|gov_open_data|dados.gov.br": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
-    "last_error": "bing: bing returned no parseable results (97934 bytes -- an anti-bot shell or a layout change, not an empty forest); duckduckgo: OSError: URLError:TimeoutError: <urlopen error timed out>",
-    "last_attempt": "",
+    "last_error": "bing: bing returned no parseable results (96354 bytes -- an anti-bot shell or a layout change, not an empty forest); duckduckgo: duckduckgo returned no parseable results (15244 bytes)",
+    "last_attempt": "2026-11-28T16:10:56.638943+00:00",
     "language": "pt",
     "region": "global"
    },
@@ -43005,26 +43005,26 @@
     "region": "global"
    },
    "paidsub|fx_order_flow|global|pt|regulator|cvm.gov.br": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
-    "last_error": "bing: bing returned no parseable results (123739 bytes -- an anti-bot shell or a layout change, not an empty forest); duckduckgo: OSError: URLError:TimeoutError: <urlopen error timed out>",
-    "last_attempt": "",
+    "last_error": "bing: bing returned no parseable results (101988 bytes -- an anti-bot shell or a layout change, not an empty forest); duckduckgo: duckduckgo returned no parseable results (15247 bytes)",
+    "last_attempt": "2026-11-28T16:11:06.645977+00:00",
     "language": "pt",
     "region": "global"
    },
    "paidsub|fx_order_flow|global|pt|statistics_office|ibge.gov.br": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
-    "last_error": "bing: bing returned no parseable results (96034 bytes -- an anti-bot shell or a layout change, not an empty forest); duckduckgo: OSError: URLError:TimeoutError: <urlopen error timed out>",
-    "last_attempt": "",
+    "last_error": "bing: bing returned no parseable results (96165 bytes -- an anti-bot shell or a layout change, not an empty forest); duckduckgo: duckduckgo returned no parseable results (15255 bytes)",
+    "last_attempt": "2026-11-28T16:10:59.127713+00:00",
     "language": "pt",
     "region": "global"
    },
@@ -43065,14 +43065,14 @@
     "region": "global"
    },
    "paidsub|fx_order_flow|global|ru|github|github.com": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
-    "last_error": "bing: bing returned no parseable results (90963 bytes -- an anti-bot shell or a layout change, not an empty forest); duckduckgo: OSError: URLError:TimeoutError: <urlopen error timed out>",
-    "last_attempt": "",
+    "last_error": "bing: bing returned no parseable results (90737 bytes -- an anti-bot shell or a layout change, not an empty forest); duckduckgo: duckduckgo returned no parseable results (15251 bytes)",
+    "last_attempt": "2026-11-28T16:11:11.669615+00:00",
     "language": "ru",
     "region": "global"
    },
@@ -43089,14 +43089,14 @@
     "region": "global"
    },
    "paidsub|fx_order_flow|global|ru|public_web|web": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
-    "last_error": "bing: bing returned no parseable results (89905 bytes -- an anti-bot shell or a layout change, not an empty forest); duckduckgo: OSError: URLError:TimeoutError: <urlopen error timed out>",
-    "last_attempt": "",
+    "last_error": "bing: bing returned no parseable results (90222 bytes -- an anti-bot shell or a layout change, not an empty forest); duckduckgo: duckduckgo returned no parseable results (15286 bytes)",
+    "last_attempt": "2026-11-28T16:11:14.142182+00:00",
     "language": "ru",
     "region": "global"
    },
@@ -79225,16 +79225,16 @@
    "wall_s_24h": "UNMEASURED"
   },
   "deep_forest_miner": {
-   "runs": 144,
-   "fetches": 5428,
-   "ok": 3561,
+   "runs": 145,
+   "fetches": 5448,
+   "ok": 3581,
    "http_errors": 154,
    "transport_errors": 1713,
-   "seconds": 10587.8,
+   "seconds": 10631.6,
    "rows": 135,
-   "last_run": "2026-11-28T08:26:28+00:00",
-   "fetches_per_s": 0.5127,
-   "success_rate": 0.656,
+   "last_run": "2026-11-28T16:11:18+00:00",
+   "fetches_per_s": 0.5124,
+   "success_rate": 0.6573,
    "wall_s_24h": 117.2,
    "cpu_s_24h": 24.4
   },
@@ -79249,8 +79249,8 @@
    "last_run": "2026-11-28T15:39:11+00:00",
    "fetches_per_s": 0.4544,
    "success_rate": 0.653,
-   "wall_s_24h": 7236.7,
-   "cpu_s_24h": 276.6
+   "wall_s_24h": 7427.5,
+   "cpu_s_24h": 380.9
   },
   "forest_asean": {
    "runs": 19,
@@ -79267,16 +79267,16 @@
    "cpu_s_24h": 300.5
   },
   "forest_china": {
-   "runs": 22,
-   "fetches": 7573,
-   "ok": 5223,
-   "http_errors": 839,
-   "transport_errors": 1511,
-   "seconds": 11270.9,
-   "rows": 1716,
+   "runs": 21,
+   "fetches": 7254,
+   "ok": 4948,
+   "http_errors": 801,
+   "transport_errors": 1505,
+   "seconds": 10964.3,
+   "rows": 1650,
    "last_run": "2026-11-28T13:35:00+00:00",
-   "fetches_per_s": 0.6719,
-   "success_rate": 0.6897,
+   "fetches_per_s": 0.6616,
+   "success_rate": 0.6821,
    "wall_s_24h": 6939.6,
    "cpu_s_24h": 390.8
   },
