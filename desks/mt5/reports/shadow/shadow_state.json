@@ -633,8 +633,8 @@
     "certificate_at_revival": null
   },
   "last_run": "2026-11-28",
-  "updated_at": "2026-11-28T20:30:02+00:00",
-  "configured_sleeves": 1025,
+  "updated_at": "2026-11-28T20:49:19+00:00",
+  "configured_sleeves": 1026,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
     "AUDCAD.discovered.asia#band=[0.75, 0.9]_feature=dd_24_horizon=3_side=-1": {
@@ -70385,5 +70385,17 @@
       "status": "MEASURED",
       "at": "2026-11-28T20:02:34+00:00"
     }
+  },
+  "GBPNOK.overnight_gap_decay.asia#regime=low_vol_representation=macro": {
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "ACTIVE",
+    "enrolled_at": "2026-11-28T20:49:19+00:00",
+    "promotion_authority": false,
+    "order_authority": false,
+    "evidence_note": "clock enrolled; forward replay pending"
   }
 }
