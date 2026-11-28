@@ -403,7 +403,7 @@
   }
  },
  "backoff_s": 15,
- "heartbeat_utc": "2026-11-28T22:05:08+00:00",
+ "heartbeat_utc": "2026-11-28T22:20:11+00:00",
  "sweep_phase": {
   "pid": 23164,
   "sweep_started_utc": "2026-11-28T17:10:54+00:00",
@@ -474,42 +474,42 @@
      }
     },
     "prewarm": {
-     "samples": 1050,
+     "samples": 1137,
      "top": [
       {
        "stack": "threading.py:wait:373 < threading.py:wait:669 < _base.py:wait:299 < external_gauntlet.py:_prewarm_cache:2093 < external_gauntlet.py:main:3837 < external_gauntlet.py:run_sharded:4844",
-       "n": 1007,
-       "share": 0.959
+       "n": 1092,
+       "share": 0.96
       },
       {
        "stack": "connection.py:_send_bytes:295 < connection.py:send_bytes:206 < process.py:wakeup:89 < process.py:submit:813 < external_gauntlet.py:_submit_next:2075 < external_gauntlet.py:_prewarm_cache:2119",
        "n": 16,
-       "share": 0.015
+       "share": 0.014
       },
       {
        "stack": "external_gauntlet.py:_submit_next:2072 < external_gauntlet.py:_prewarm_cache:2119 < external_gauntlet.py:main:3837 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731 < run_sharded_gauntlet.py:_sweep_once:3622",
        "n": 15,
-       "share": 0.014
+       "share": 0.013
       },
       {
        "stack": "connection.py:_send_bytes:307 < connection.py:send_bytes:206 < process.py:wakeup:89 < process.py:submit:813 < external_gauntlet.py:_submit_next:2075 < external_gauntlet.py:_prewarm_cache:2119",
        "n": 8,
-       "share": 0.008
+       "share": 0.007
       },
       {
-       "stack": "_base.py:_create_and_install_waiters:166 < _base.py:wait:299 < external_gauntlet.py:_prewarm_cache:2093 < external_gauntlet.py:main:3837 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731",
-       "n": 1,
-       "share": 0.001
+       "stack": "threading.py:__init__:303 < threading.py:__init__:603 < _base.py:__init__:56 < _base.py:_create_and_install_waiters:153 < _base.py:wait:297 < external_gauntlet.py:_prewarm_cache:2093",
+       "n": 2,
+       "share": 0.002
       }
      ],
      "process": {
-      "cpu_s": 1313.1,
-      "page_faults": 67251658.0,
-      "read_bytes": 29666131.0,
-      "write_bytes": 73576814601.0,
-      "sampled_s": 10490.0,
+      "cpu_s": 1473.2,
+      "page_faults": 74361920.0,
+      "read_bytes": 32513620.0,
+      "write_bytes": 80664963207.0,
+      "sampled_s": 11360.0,
       "rss_mb_max": 3747.8,
-      "cpu_share_of_wall": 0.125
+      "cpu_share_of_wall": 0.13
      }
     }
    }
