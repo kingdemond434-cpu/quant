@@ -633,7 +633,7 @@
     "certificate_at_revival": null
   },
   "last_run": "2026-11-28",
-  "updated_at": "2026-11-28T17:20:03+00:00",
+  "updated_at": "2026-11-28T17:20:17+00:00",
   "configured_sleeves": 1023,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -23164,7 +23164,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-26T22:51:27.198726+00:00",
     "sleeve_id": "1ee96747625f38eb4d20",
-    "last_attempt_at": "2026-11-28T16:27:06+00:00",
+    "last_attempt_at": "2026-11-28T17:20:06+00:00",
     "bar_source": "CACHE:GBPDKK_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -23187,7 +23187,7 @@
     "last_error_cleared": "no M5 bars from any source for GBPDKK covering SHADOW_START 2026-08-16",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-11-28T16:27:06+00:00"
+      "at": "2026-11-28T17:20:06+00:00"
     },
     "last_error": "no M5 bars from any source for GBPDKK covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -23209,7 +23209,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-26T22:51:34.890737+00:00",
     "sleeve_id": "c0d3717cd76bacd59f65",
-    "last_attempt_at": "2026-11-28T16:27:09+00:00",
+    "last_attempt_at": "2026-11-28T17:20:11+00:00",
     "bar_source": "CACHE:GBPDKK_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -23232,7 +23232,7 @@
     "last_error_cleared": "no M5 bars from any source for GBPDKK covering SHADOW_START 2026-08-16",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-11-28T16:27:09+00:00"
+      "at": "2026-11-28T17:20:11+00:00"
     },
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 58.0->97.0 spread per lot; round-trip charge 8.2932->13.5108 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "last_error": "no M5 bars from any source for GBPDKK covering SHADOW_START 2026-08-16",
@@ -23255,7 +23255,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-26T22:51:54.085186+00:00",
     "sleeve_id": "dd42f1abf094e098627c",
-    "last_attempt_at": "2026-11-28T16:27:12+00:00",
+    "last_attempt_at": "2026-11-28T17:20:17+00:00",
     "bar_source": "CACHE:GBPDKK_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -23278,7 +23278,7 @@
     "last_error_cleared": "no M5 bars from any source for GBPDKK covering SHADOW_START 2026-08-16",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-11-28T16:27:12+00:00"
+      "at": "2026-11-28T17:20:17+00:00"
     },
     "last_error": "no M5 bars from any source for GBPDKK covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -56893,7 +56893,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-27T12:06:39.790770+00:00",
     "sleeve_id": "dbe9a45b95d36b784623",
-    "last_attempt_at": "2026-11-28T16:27:07+00:00",
+    "last_attempt_at": "2026-11-28T17:20:09+00:00",
     "bar_source": "CACHE:GBPDKK_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -56916,7 +56916,7 @@
     "last_error_cleared": "no M5 bars from any source for GBPDKK covering SHADOW_START 2026-08-16",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-11-28T16:27:07+00:00"
+      "at": "2026-11-28T17:20:09+00:00"
     },
     "last_error": "no M5 bars from any source for GBPDKK covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -60601,31 +60601,32 @@
   },
   "engine_pass": {
     "started_at": "2026-11-28T16:55:28+00:00",
-    "rows_reached": 1019,
+    "rows_reached": 1023,
     "rows": 1023,
-    "complete": false,
+    "complete": true,
+    "finished_at": "2026-11-28T17:20:17+00:00",
     "profile": {
-      "seconds": 1494.7,
-      "rows_timed": 1019,
+      "seconds": 1508.3,
+      "rows_timed": 1023,
       "phase_seconds": {
-        "backtest": 184.3,
+        "backtest": 186.2,
         "fetch": 109.6,
-        "resolve": 17.7,
-        "signals": 624.6
+        "resolve": 17.8,
+        "signals": 630.6
       },
       "phase_calls": {
-        "backtest": 947,
+        "backtest": 951,
         "fetch": 162,
-        "resolve": 1019,
-        "signals": 941
+        "resolve": 1023,
+        "signals": 945
       },
       "reused": {
         "backtest": 72,
         "signals": 78
       },
       "family_seconds": {
-        "macro_conditional": 516.6,
-        "cross_asset_residual": 405.0,
+        "macro_conditional": 521.8,
+        "cross_asset_residual": 413.4,
         "carry": 224.0,
         "overnight_gap_decay": 145.7,
         "formula": 65.3,
@@ -60637,7 +60638,7 @@
         "overnight_drift": 0.5
       },
       "chart_seconds": {
-        "M5": 832.2,
+        "M5": 845.9,
         "M15": 261.2,
         "H1": 236.7,
         "M30": 144.5
