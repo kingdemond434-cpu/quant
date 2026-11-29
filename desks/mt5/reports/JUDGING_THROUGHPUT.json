@@ -1,21 +1,21 @@
 {
- "at": "2026-11-29T12:45:45+00:00",
+ "at": "2026-11-29T13:48:18+00:00",
  "status": "MEASURED",
  "box": {
   "cores": 18,
   "market_closed": true,
   "source": "GlobalMemoryStatusEx",
   "total_phys_mb": 98297,
-  "free_phys_mb": 43217,
+  "free_phys_mb": 63331,
   "commit_limit_mb": 262137,
-  "commit_free_mb": 112327,
+  "commit_free_mb": 133434,
   "cpu_source": "psutil",
-  "busy_other_cores": 14.61,
-  "busy_judge_cores": 0.99,
+  "busy_other_cores": 11.45,
+  "busy_judge_cores": 3.7,
   "cpu_sample_s": 1.0,
   "terminal_running": true,
   "gateway_running": true,
-  "n_python": 103,
+  "n_python": 118,
   "terminal_source": "psutil",
   "is_judging_box": true
  },
@@ -29,8 +29,9 @@
   "gates_per_hour": 214.292,
   "workers_last_sweep": 18,
   "source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
-  "clock_breach_cells": "UNMEASURED",
-  "clock_breach_why": "CLOCK_CERTIFICATE_BREACH.json absent: the breach backlog is UNMEASURED, which is never zero",
+  "clock_breach_cells": 0,
+  "clock_breach_overdue": 0,
+  "clock_breach_source": "CLOCK_CERTIFICATE_BREACH.json",
   "burndown_status": "GROWING",
   "burndown_net_per_day": -26012.3,
   "burndown_needed_per_hour": 2474.4,
@@ -44,9 +45,9 @@
   "judge_env_torn_frames": 0,
   "judge_env_source": "GAUNTLET_PASSES.json",
   "source_at": "2026-11-29T11:00:14.501933+00:00",
-  "source_age_seconds": 6174.396352,
+  "source_age_seconds": 10054.967907,
   "file_at": "2026-11-29T12:37:58+00:00",
-  "file_age_seconds": 310.898308,
+  "file_age_seconds": 4191.46989,
   "discovered": 1748767,
   "depth_scope": "sweep",
   "judged_last_sweep": 169392,
@@ -73,7 +74,7 @@
   "shards_why": "the judge's fail-closed SHARD_PROTOCOL=2 partitions cell-local work across the measured worker allocation and computes program-level gates once on the union",
   "limiting_resource": "judge_value_at_risk",
   "stood_down": false,
-  "why": "cores 18 (reserved 0), memory 28, commit 73 at 768MB a worker; the binding one is judge_value_at_risk",
+  "why": "cores 18 (reserved 0), memory 41, commit 86 at 768MB a worker; the binding one is judge_value_at_risk",
   "baseline": {
    "workers": 10,
    "memory_budget_mb": 8192.0,
@@ -85,8 +86,8 @@
   "reserved_cores": 0,
   "raised_by": 8,
   "queue_deep": true,
-  "clock_breach_cells": "UNMEASURED",
-  "clock_breach_overdue": "UNMEASURED",
+  "clock_breach_cells": 0,
+  "clock_breach_overdue": 0,
   "gates_per_hour_before": 214.292,
   "gates_per_hour_projected": 214.292,
   "days_to_drain_queue": 307.092,
@@ -128,12 +129,12 @@
    "status": "FAILED",
    "minutes": 1,
    "task": "MT5-Gauntlet",
-   "next_run_before": "11/29/2026 1:46:00 PM",
+   "next_run_before": "11/29/2026 2:51:00 PM",
    "attempts": [
     "attempt 1: TimeoutExpired: Command '['schtasks', '/Change', '/TN', 'MT5-Gauntlet', '/RI', '1', '/DU', '9999:59']' timed out after 30.0 seconds",
-    "attempt 2: TimeoutExpired: Command '['schtasks', '/Change', '/TN', 'MT5-Gauntlet', '/RI', '1', '/DU', '9999:59']' timed out after 58.71868540003197 seconds"
+    "attempt 2: TimeoutExpired: Command '['schtasks', '/Change', '/TN', 'MT5-Gauntlet', '/RI', '1', '/DU', '9999:59']' timed out after 58.71002199995564 seconds"
    ],
-   "why": "attempt 2: TimeoutExpired: Command '['schtasks', '/Change', '/TN', 'MT5-Gauntlet', '/RI', '1', '/DU', '9999:59']' timed out after 58.71868540003197 seconds",
+   "why": "attempt 2: TimeoutExpired: Command '['schtasks', '/Change', '/TN', 'MT5-Gauntlet', '/RI', '1', '/DU', '9999:59']' timed out after 58.71002199995564 seconds",
    "state_file": "C:\\opt\\quant\\desks\\mt5\\data\\gauntlet_cadence_state.json"
   },
   "process_env": {
@@ -144,13 +145,35 @@
  "alarms": [],
  "rule": "throughput is raised from OUTSIDE the sealed gauntlet, never by editing it; the plan is floored at the sealed baseline so this organ can never throttle the judge; the live terminal always wins and standing down means returning to that baseline, not below it",
  "rate": {
-  "at": "2026-11-29T12:43:08+00:00",
-  "status": "UNMEASURED",
-  "why": "verdicts: gate_verdict_ledger.jsonl stream overran its 150 s deadline after 1,167,360 rows (151 s): verdicts/hour is UNMEASURED this pass, never a partial count",
+  "at": "2026-11-29T13:47:49+00:00",
+  "status": "MEASURED",
   "verdicts": {
-   "status": "UNMEASURED",
-   "rows_read": 1167360,
-   "why": "gate_verdict_ledger.jsonl stream overran its 150 s deadline after 1,167,360 rows (151 s): verdicts/hour is UNMEASURED this pass, never a partial count"
+   "status": "MEASURED",
+   "rows_total": 1892298,
+   "rows_unstamped": 0,
+   "last_verdict_at": "2026-11-29T12:27:36+00:00",
+   "counts": {
+    "1h": 0,
+    "24h": 5259,
+    "7d": 26689
+   },
+   "count_basis": "changed verdict events; unchanged retests do not append",
+   "first_terminal_counts": {
+    "1h": 0,
+    "24h": 242,
+    "7d": 9332
+   },
+   "first_terminal_cells": 869793,
+   "first_terminal_per_hour": {
+    "1h": 0.0,
+    "24h": 10.083,
+    "7d": 55.548
+   },
+   "per_hour": {
+    "1h": 0.0,
+    "24h": 219.125,
+    "7d": 158.863
+   }
   },
   "created": {
    "status": "MEASURED",
@@ -163,10 +186,10 @@
     "7d": 324.637
    }
   },
-  "verdicts_per_hour": "UNMEASURED",
-  "verdicts_per_day": "UNMEASURED",
+  "verdicts_per_hour": 219.125,
+  "verdicts_per_day": 5259.0,
   "verdict_rate_basis": "changed verdict events, not total completed tests",
-  "first_judged_per_day": "UNMEASURED",
+  "first_judged_per_day": 242.0,
   "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
   "coverage_backlog_fresh": false,
   "created_per_day": 11238.0,
@@ -181,8 +204,8 @@
   "cores_basis": "fixed_reservation",
   "attempt": {
    "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-   "started_at": "2026-11-29T12:42:54+00:00",
-   "pid": 11252
+   "started_at": "2026-11-29T13:46:28+00:00",
+   "pid": 14760
   }
  },
  "blas_single_thread": {
@@ -221,11 +244,11 @@
    "cpu": "AMD64 AMD64 Family 23 Model 1 Stepping 2, AuthenticAMD"
   }
  },
- "measure_seconds": 171.7,
+ "measure_seconds": 111.4,
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-11-29T12:42:54+00:00",
-  "pid": 11252
+  "started_at": "2026-11-29T13:46:28+00:00",
+  "pid": 14760
  },
- "seconds": 261.9
+ "seconds": 201.8
 }
