@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T21:37:03+00:00",
+ "at": "2026-11-29T22:37:12+00:00",
  "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
  "dry_run": false,
  "sharpe_metric_version": "daily-r-per-period-v2",
@@ -27,10 +27,10 @@
  "verdicts": [
   {
    "lane": "certificate",
-   "key": "USDTHB@M30.formula.p=b6d7195e06ed784c",
-   "certificate": "external.USDTHB@M30.formula.p=b6d7195e06ed784c",
-   "fp": "c1fad06fe9c28ea7",
-   "symbol": "USDTHB",
+   "key": "GBPJPY@M5.formula.p=ba013eb7096b4f76",
+   "certificate": "external.GBPJPY@M5.formula.p=ba013eb7096b4f76",
+   "fp": "0161ba5fd9b6841c",
+   "symbol": "GBPJPY",
    "family": "formula",
    "verdict": "UNMEASURED",
    "why": [
@@ -41,10 +41,10 @@
   },
   {
    "lane": "certificate",
-   "key": "USDTHB@M30.formula.p=4b6d749d3b41eaf8",
-   "certificate": "external.USDTHB@M30.formula.p=4b6d749d3b41eaf8",
-   "fp": "629ad86452c7de49",
-   "symbol": "USDTHB",
+   "key": "CHFDKK@M30.formula.p=45374fe7d9adbeee",
+   "certificate": "external.CHFDKK@M30.formula.p=45374fe7d9adbeee",
+   "fp": "c9176c4e57ba76aa",
+   "symbol": "CHFDKK",
    "family": "formula",
    "verdict": "UNMEASURED",
    "why": [
@@ -55,37 +55,9 @@
   },
   {
    "lane": "certificate",
-   "key": "USDTHB@M30.formula.p=5e95526444cf716d",
-   "certificate": "external.USDTHB@M30.formula.p=5e95526444cf716d",
-   "fp": "b62b773c91fb6b38",
-   "symbol": "USDTHB",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "USDZAR@M30.formula.p=d31ebd5ff29c9807",
-   "certificate": "external.USDZAR@M30.formula.p=d31ebd5ff29c9807",
-   "fp": "9d76329340bfb86d",
-   "symbol": "USDZAR",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "AUDCAD@M5.formula.p=9ba867cc8cda4dbc",
-   "certificate": "external.AUDCAD@M5.formula.p=9ba867cc8cda4dbc",
-   "fp": "b9f2d993f4288617",
+   "key": "AUDCAD@M15.formula.p=92c7559f449d3641",
+   "certificate": "external.AUDCAD@M15.formula.p=92c7559f449d3641",
+   "fp": "9617d64c89ffd245",
    "symbol": "AUDCAD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -97,10 +69,10 @@
   },
   {
    "lane": "certificate",
-   "key": "GBPJPY@M5.formula.p=0b21bea2201c390d",
-   "certificate": "external.GBPJPY@M5.formula.p=0b21bea2201c390d",
-   "fp": "6a75aca5f47fc2e9",
-   "symbol": "GBPJPY",
+   "key": "AUDCAD@M15.formula.p=24671911a8520596",
+   "certificate": "external.AUDCAD@M15.formula.p=24671911a8520596",
+   "fp": "24435d3dc379cae7",
+   "symbol": "AUDCAD",
    "family": "formula",
    "verdict": "UNMEASURED",
    "why": [
@@ -111,10 +83,10 @@
   },
   {
    "lane": "certificate",
-   "key": "GBPJPY@M5.formula.p=4f8841504607c179",
-   "certificate": "external.GBPJPY@M5.formula.p=4f8841504607c179",
-   "fp": "7d2c12c8c657720e",
-   "symbol": "GBPJPY",
+   "key": "AUDCHF@M15.formula.p=eb5b5a6d057c4422",
+   "certificate": "external.AUDCHF@M15.formula.p=eb5b5a6d057c4422",
+   "fp": "af8105d1b7ebc1b1",
+   "symbol": "AUDCHF",
    "family": "formula",
    "verdict": "UNMEASURED",
    "why": [
@@ -125,10 +97,38 @@
   },
   {
    "lane": "certificate",
-   "key": "GBPJPY@M5.formula.p=c334918292c1df8b",
-   "certificate": "external.GBPJPY@M5.formula.p=c334918292c1df8b",
-   "fp": "174e9c7020ed85a2",
-   "symbol": "GBPJPY",
+   "key": "AUDCHF@M15.formula.p=c7719ebdc6886222",
+   "certificate": "external.AUDCHF@M15.formula.p=c7719ebdc6886222",
+   "fp": "fe8380cef1a5fe57",
+   "symbol": "AUDCHF",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "AUDCHF@M15.formula.p=8ba9d1b73f1f89dc",
+   "certificate": "external.AUDCHF@M15.formula.p=8ba9d1b73f1f89dc",
+   "fp": "b5707230a8da8742",
+   "symbol": "AUDCHF",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "AUDNZD@M15.formula.p=ad8491ce6a605ec6",
+   "certificate": "external.AUDNZD@M15.formula.p=ad8491ce6a605ec6",
+   "fp": "c84ee9df66812ef5",
+   "symbol": "AUDNZD",
    "family": "formula",
    "verdict": "UNMEASURED",
    "why": [
@@ -139,8 +139,47 @@
   },
   {
    "lane": "forward",
-   "key": "XAGUSD.range_reversion.continuous",
-   "symbol": "XAGUSD",
+   "key": "XAGEUR.mean_reversion_bollinger.continuous",
+   "symbol": "XAGEUR",
+   "family": "mean_reversion_bollinger",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'mean_reversion_bollinger'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "XAGEUR.momentum_volgate.continuous",
+   "symbol": "XAGEUR",
+   "family": "momentum_volgate",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'momentum_volgate'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "XAGEUR.multi_speed_trend.continuous",
+   "symbol": "XAGEUR",
+   "family": "multi_speed_trend",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'multi_speed_trend'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "XAGEUR.range_reversion.continuous",
+   "symbol": "XAGEUR",
    "family": "range_reversion",
    "verdict": "UNMEASURED",
    "why": [
@@ -152,8 +191,8 @@
   },
   {
    "lane": "forward",
-   "key": "XAGUSD.trend_ma_cross.continuous",
-   "symbol": "XAGUSD",
+   "key": "XAGEUR.trend_ma_cross.continuous",
+   "symbol": "XAGEUR",
    "family": "trend_ma_cross",
    "verdict": "UNMEASURED",
    "why": [
@@ -165,8 +204,8 @@
   },
   {
    "lane": "forward",
-   "key": "XAGUSD.turn_of_month.continuous",
-   "symbol": "XAGUSD",
+   "key": "XAGEUR.turn_of_month.continuous",
+   "symbol": "XAGEUR",
    "family": "turn_of_month",
    "verdict": "UNMEASURED",
    "why": [
@@ -178,8 +217,8 @@
   },
   {
    "lane": "forward",
-   "key": "XAGUSD.vol_mean_reversion.continuous",
-   "symbol": "XAGUSD",
+   "key": "XAGEUR.vol_mean_reversion.continuous",
+   "symbol": "XAGEUR",
    "family": "vol_mean_reversion",
    "verdict": "UNMEASURED",
    "why": [
@@ -191,51 +230,12 @@
   },
   {
    "lane": "forward",
-   "key": "XAGEUR.carry.continuous",
+   "key": "XAGEUR.volume_spike.continuous",
    "symbol": "XAGEUR",
-   "family": "carry",
+   "family": "volume_spike",
    "verdict": "UNMEASURED",
    "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XAGEUR.fx_fixing_reversal.continuous",
-   "symbol": "XAGEUR",
-   "family": "fx_fixing_reversal",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'fx_fixing_reversal'"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XAGEUR.joint_genome.continuous",
-   "symbol": "XAGEUR",
-   "family": "joint_genome",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'joint_genome'"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XAGEUR.level_breakout.continuous",
-   "symbol": "XAGEUR",
-   "family": "level_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'level_breakout'"
+    "no written specification in the spec book for family 'volume_spike'"
    ],
    "ours": {},
    "theirs": {},
@@ -245,68 +245,68 @@
  "quarantined": [],
  "unmeasured": [
   {
-   "what": "USDTHB@M30.formula.p=b6d7195e06ed784c",
+   "what": "GBPJPY@M5.formula.p=ba013eb7096b4f76",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "USDTHB@M30.formula.p=4b6d749d3b41eaf8",
+   "what": "CHFDKK@M30.formula.p=45374fe7d9adbeee",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "USDTHB@M30.formula.p=5e95526444cf716d",
+   "what": "AUDCAD@M15.formula.p=92c7559f449d3641",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "USDZAR@M30.formula.p=d31ebd5ff29c9807",
+   "what": "AUDCAD@M15.formula.p=24671911a8520596",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDCAD@M5.formula.p=9ba867cc8cda4dbc",
+   "what": "AUDCHF@M15.formula.p=eb5b5a6d057c4422",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "GBPJPY@M5.formula.p=0b21bea2201c390d",
+   "what": "AUDCHF@M15.formula.p=c7719ebdc6886222",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "GBPJPY@M5.formula.p=4f8841504607c179",
+   "what": "AUDCHF@M15.formula.p=8ba9d1b73f1f89dc",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "GBPJPY@M5.formula.p=c334918292c1df8b",
+   "what": "AUDNZD@M15.formula.p=ad8491ce6a605ec6",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "XAGUSD.range_reversion.continuous",
+   "what": "XAGEUR.mean_reversion_bollinger.continuous",
+   "why": "no written specification in the spec book for family 'mean_reversion_bollinger'"
+  },
+  {
+   "what": "XAGEUR.momentum_volgate.continuous",
+   "why": "no written specification in the spec book for family 'momentum_volgate'"
+  },
+  {
+   "what": "XAGEUR.multi_speed_trend.continuous",
+   "why": "no written specification in the spec book for family 'multi_speed_trend'"
+  },
+  {
+   "what": "XAGEUR.range_reversion.continuous",
    "why": "no written specification in the spec book for family 'range_reversion'"
   },
   {
-   "what": "XAGUSD.trend_ma_cross.continuous",
+   "what": "XAGEUR.trend_ma_cross.continuous",
    "why": "no written specification in the spec book for family 'trend_ma_cross'"
   },
   {
-   "what": "XAGUSD.turn_of_month.continuous",
+   "what": "XAGEUR.turn_of_month.continuous",
    "why": "no written specification in the spec book for family 'turn_of_month'"
   },
   {
-   "what": "XAGUSD.vol_mean_reversion.continuous",
+   "what": "XAGEUR.vol_mean_reversion.continuous",
    "why": "no written specification in the spec book for family 'vol_mean_reversion'"
   },
   {
-   "what": "XAGEUR.carry.continuous",
-   "why": "no forward ledger on this box for this row"
-  },
-  {
-   "what": "XAGEUR.fx_fixing_reversal.continuous",
-   "why": "no written specification in the spec book for family 'fx_fixing_reversal'"
-  },
-  {
-   "what": "XAGEUR.joint_genome.continuous",
-   "why": "no written specification in the spec book for family 'joint_genome'"
-  },
-  {
-   "what": "XAGEUR.level_breakout.continuous",
-   "why": "no written specification in the spec book for family 'level_breakout'"
+   "what": "XAGEUR.volume_spike.continuous",
+   "why": "no written specification in the spec book for family 'volume_spike'"
   }
  ],
  "recorded": {
@@ -315,8 +315,8 @@
   "candidates": 0
  },
  "cursor": {
-  "forward": 669,
-  "at": "2026-11-29T20:37:04+00:00",
+  "forward": 677,
+  "at": "2026-11-29T21:37:03+00:00",
   "certificates": 1411
  },
  "notes": [],
@@ -334,18 +334,18 @@
    "external_shadow"
   ],
   "bars_read_by_this_module": [
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDTHB_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDTHB_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDTHB_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDZAR_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_M5.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_M5.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_M5.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_M5.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAGUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAGUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAGUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAGUSD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFDKK_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCHF_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCHF_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCHF_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDNZD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAGEUR_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAGEUR_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAGEUR_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAGEUR_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAGEUR_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAGEUR_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAGEUR_H1.parquet",
@@ -353,5 +353,5 @@
   ],
   "why": "the lane is handed the written rule, the parameters, the data name and the cost terms; signal, fills, exits and costs are rebuilt here and never imported"
  },
- "seconds": 6.03
+ "seconds": 5.99
 }
