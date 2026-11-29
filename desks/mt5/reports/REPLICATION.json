@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T18:37:02+00:00",
+ "at": "2026-11-29T19:37:00+00:00",
  "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
  "dry_run": false,
  "sharpe_metric_version": "daily-r-per-period-v2",
@@ -27,51 +27,9 @@
  "verdicts": [
   {
    "lane": "certificate",
-   "key": "NZDCHF@M30.formula.p=f884ebc8d8f96fe0",
-   "certificate": "external.NZDCHF@M30.formula.p=f884ebc8d8f96fe0",
-   "fp": "065294a85f9232c3",
-   "symbol": "NZDCHF",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "NZDCHF@M30.formula.p=ec89a85a8a03e0ed",
-   "certificate": "external.NZDCHF@M30.formula.p=ec89a85a8a03e0ed",
-   "fp": "af420d8aeeb49406",
-   "symbol": "NZDCHF",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "NZDCHF@M30.formula.p=9d49cc22c527fa40",
-   "certificate": "external.NZDCHF@M30.formula.p=9d49cc22c527fa40",
-   "fp": "4e69eb069da93aeb",
-   "symbol": "NZDCHF",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "NZDJPY@M30.formula.p=1e8797de0b8a0da5",
-   "certificate": "external.NZDJPY@M30.formula.p=1e8797de0b8a0da5",
-   "fp": "b79bbc9fae7ac83e",
+   "key": "NZDJPY@M30.formula.p=8b993904ed8166d1",
+   "certificate": "external.NZDJPY@M30.formula.p=8b993904ed8166d1",
+   "fp": "4b891ada26159ab6",
    "symbol": "NZDJPY",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -83,9 +41,9 @@
   },
   {
    "lane": "certificate",
-   "key": "NZDJPY@M30.formula.p=26ef8b987aff18d2",
-   "certificate": "external.NZDJPY@M30.formula.p=26ef8b987aff18d2",
-   "fp": "3470dc44ff6dc31b",
+   "key": "NZDJPY@M30.formula.p=a2e43a68eeae93c2",
+   "certificate": "external.NZDJPY@M30.formula.p=a2e43a68eeae93c2",
+   "fp": "47564cc7bc3b4ffb",
    "symbol": "NZDJPY",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -97,9 +55,9 @@
   },
   {
    "lane": "certificate",
-   "key": "NZDJPY@M30.formula.p=57d64550a8638e16",
-   "certificate": "external.NZDJPY@M30.formula.p=57d64550a8638e16",
-   "fp": "898575f0f96f579a",
+   "key": "NZDJPY@M30.formula.p=f35cc294358bfd45",
+   "certificate": "external.NZDJPY@M30.formula.p=f35cc294358bfd45",
+   "fp": "848eaf67e591d247",
    "symbol": "NZDJPY",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -111,9 +69,9 @@
   },
   {
    "lane": "certificate",
-   "key": "NZDJPY@M30.formula.p=9d49cc22c527fa40",
-   "certificate": "external.NZDJPY@M30.formula.p=9d49cc22c527fa40",
-   "fp": "155a179bfe89cf0e",
+   "key": "NZDJPY@M30.formula.p=85ac9ec579136085",
+   "certificate": "external.NZDJPY@M30.formula.p=85ac9ec579136085",
+   "fp": "530482bdcf2d64fa",
    "symbol": "NZDJPY",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -125,10 +83,52 @@
   },
   {
    "lane": "certificate",
-   "key": "NZDJPY@M30.formula.p=53fbb43da9894731",
-   "certificate": "external.NZDJPY@M30.formula.p=53fbb43da9894731",
-   "fp": "e9235df1eefc6e2a",
-   "symbol": "NZDJPY",
+   "key": "NZDSGD@M30.formula.p=a2e43a68eeae93c2",
+   "certificate": "external.NZDSGD@M30.formula.p=a2e43a68eeae93c2",
+   "fp": "e27ca6660c820a65",
+   "symbol": "NZDSGD",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "NZDSGD@M30.formula.p=2149cf77837cbf41",
+   "certificate": "external.NZDSGD@M30.formula.p=2149cf77837cbf41",
+   "fp": "20e013f92fb07850",
+   "symbol": "NZDSGD",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "SGDJPY@M30.formula.p=8d13ed8cd772686f",
+   "certificate": "external.SGDJPY@M30.formula.p=8d13ed8cd772686f",
+   "fp": "e1b39cb551179c44",
+   "symbol": "SGDJPY",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "SGDJPY@M30.formula.p=d1d9f7b335614153",
+   "certificate": "external.SGDJPY@M30.formula.p=d1d9f7b335614153",
+   "fp": "36e41deebcab653e",
+   "symbol": "SGDJPY",
    "family": "formula",
    "verdict": "UNMEASURED",
    "why": [
@@ -139,34 +139,8 @@
   },
   {
    "lane": "forward",
-   "key": "BTCUSD.trend_ma_cross.continuous",
-   "symbol": "BTCUSD",
-   "family": "trend_ma_cross",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'trend_ma_cross'"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "BTCUSD.turn_of_month.continuous",
-   "symbol": "BTCUSD",
-   "family": "turn_of_month",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'turn_of_month'"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "BTCUSD.vol_mean_reversion.continuous",
-   "symbol": "BTCUSD",
+   "key": "XAUUSD.vol_mean_reversion.continuous",
+   "symbol": "XAUUSD",
    "family": "vol_mean_reversion",
    "verdict": "UNMEASURED",
    "why": [
@@ -178,12 +152,12 @@
   },
   {
    "lane": "forward",
-   "key": "COFROB.style_premia.continuous",
-   "symbol": "COFROB",
-   "family": "style_premia",
+   "key": "GER40.trend_ma_cross.continuous",
+   "symbol": "GER40",
+   "family": "trend_ma_cross",
    "verdict": "UNMEASURED",
    "why": [
-    "no written specification in the spec book for family 'style_premia'"
+    "no written specification in the spec book for family 'trend_ma_cross'"
    ],
    "ours": {},
    "theirs": {},
@@ -191,8 +165,8 @@
   },
   {
    "lane": "forward",
-   "key": "FRA40.momentum_volgate.continuous",
-   "symbol": "FRA40",
+   "key": "NAS100.momentum_volgate.continuous",
+   "symbol": "NAS100",
    "family": "momentum_volgate",
    "verdict": "UNMEASURED",
    "why": [
@@ -204,12 +178,12 @@
   },
   {
    "lane": "forward",
-   "key": "XAUUSD.engulfing_reversal.continuous",
-   "symbol": "XAUUSD",
-   "family": "engulfing_reversal",
+   "key": "NAS100.pin_bar_reversal.continuous",
+   "symbol": "NAS100",
+   "family": "pin_bar_reversal",
    "verdict": "UNMEASURED",
    "why": [
-    "no written specification in the spec book for family 'engulfing_reversal'"
+    "no written specification in the spec book for family 'pin_bar_reversal'"
    ],
    "ours": {},
    "theirs": {},
@@ -217,25 +191,51 @@
   },
   {
    "lane": "forward",
-   "key": "XAUUSD.level_breakout.continuous",
-   "symbol": "XAUUSD",
-   "family": "level_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'level_breakout'"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XAUUSD.range_reversion.continuous",
-   "symbol": "XAUUSD",
+   "key": "NAS100.range_reversion.continuous",
+   "symbol": "NAS100",
    "family": "range_reversion",
    "verdict": "UNMEASURED",
    "why": [
     "no written specification in the spec book for family 'range_reversion'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "NAS100.trend_ma_cross.continuous",
+   "symbol": "NAS100",
+   "family": "trend_ma_cross",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'trend_ma_cross'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "US30.momentum_volgate.continuous",
+   "symbol": "US30",
+   "family": "momentum_volgate",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'momentum_volgate'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "US30.spread_state.continuous",
+   "symbol": "US30",
+   "family": "spread_state",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'spread_state'"
    ],
    "ours": {},
    "theirs": {},
@@ -245,68 +245,68 @@
  "quarantined": [],
  "unmeasured": [
   {
-   "what": "NZDCHF@M30.formula.p=f884ebc8d8f96fe0",
+   "what": "NZDJPY@M30.formula.p=8b993904ed8166d1",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "NZDCHF@M30.formula.p=ec89a85a8a03e0ed",
+   "what": "NZDJPY@M30.formula.p=a2e43a68eeae93c2",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "NZDCHF@M30.formula.p=9d49cc22c527fa40",
+   "what": "NZDJPY@M30.formula.p=f35cc294358bfd45",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "NZDJPY@M30.formula.p=1e8797de0b8a0da5",
+   "what": "NZDJPY@M30.formula.p=85ac9ec579136085",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "NZDJPY@M30.formula.p=26ef8b987aff18d2",
+   "what": "NZDSGD@M30.formula.p=a2e43a68eeae93c2",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "NZDJPY@M30.formula.p=57d64550a8638e16",
+   "what": "NZDSGD@M30.formula.p=2149cf77837cbf41",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "NZDJPY@M30.formula.p=9d49cc22c527fa40",
+   "what": "SGDJPY@M30.formula.p=8d13ed8cd772686f",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "NZDJPY@M30.formula.p=53fbb43da9894731",
+   "what": "SGDJPY@M30.formula.p=d1d9f7b335614153",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "BTCUSD.trend_ma_cross.continuous",
-   "why": "no written specification in the spec book for family 'trend_ma_cross'"
-  },
-  {
-   "what": "BTCUSD.turn_of_month.continuous",
-   "why": "no written specification in the spec book for family 'turn_of_month'"
-  },
-  {
-   "what": "BTCUSD.vol_mean_reversion.continuous",
+   "what": "XAUUSD.vol_mean_reversion.continuous",
    "why": "no written specification in the spec book for family 'vol_mean_reversion'"
   },
   {
-   "what": "COFROB.style_premia.continuous",
-   "why": "no written specification in the spec book for family 'style_premia'"
+   "what": "GER40.trend_ma_cross.continuous",
+   "why": "no written specification in the spec book for family 'trend_ma_cross'"
   },
   {
-   "what": "FRA40.momentum_volgate.continuous",
+   "what": "NAS100.momentum_volgate.continuous",
    "why": "no written specification in the spec book for family 'momentum_volgate'"
   },
   {
-   "what": "XAUUSD.engulfing_reversal.continuous",
-   "why": "no written specification in the spec book for family 'engulfing_reversal'"
+   "what": "NAS100.pin_bar_reversal.continuous",
+   "why": "no written specification in the spec book for family 'pin_bar_reversal'"
   },
   {
-   "what": "XAUUSD.level_breakout.continuous",
-   "why": "no written specification in the spec book for family 'level_breakout'"
-  },
-  {
-   "what": "XAUUSD.range_reversion.continuous",
+   "what": "NAS100.range_reversion.continuous",
    "why": "no written specification in the spec book for family 'range_reversion'"
+  },
+  {
+   "what": "NAS100.trend_ma_cross.continuous",
+   "why": "no written specification in the spec book for family 'trend_ma_cross'"
+  },
+  {
+   "what": "US30.momentum_volgate.continuous",
+   "why": "no written specification in the spec book for family 'momentum_volgate'"
+  },
+  {
+   "what": "US30.spread_state.continuous",
+   "why": "no written specification in the spec book for family 'spread_state'"
   }
  ],
  "recorded": {
@@ -315,8 +315,8 @@
   "candidates": 0
  },
  "cursor": {
-  "forward": 645,
-  "at": "2026-11-29T17:37:06+00:00",
+  "forward": 653,
+  "at": "2026-11-29T18:37:02+00:00",
   "certificates": 1411
  },
  "notes": [],
@@ -334,24 +334,24 @@
    "external_shadow"
   ],
   "bars_read_by_this_module": [
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCHF_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCHF_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCHF_M30.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDJPY_M30.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDJPY_M30.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDJPY_M30.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDJPY_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDJPY_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\BTCUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\BTCUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\BTCUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\COFROB_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\FRA40_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDSGD_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDSGD_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\SGDJPY_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\SGDJPY_M30.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_H1.parquet"
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GER40_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NAS100_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NAS100_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NAS100_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NAS100_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\US30_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\US30_H1.parquet"
   ],
   "why": "the lane is handed the written rule, the parameters, the data name and the cost terms; signal, fills, exits and costs are rebuilt here and never imported"
  },
- "seconds": 5.87
+ "seconds": 4.86
 }
