@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T00:42:16+00:00",
+ "at": "2026-11-29T01:40:20+00:00",
  "status": "MEASURED",
  "verdicts": {
   "status": "MEASURED",
@@ -30,15 +30,8 @@
   }
  },
  "created": {
-  "status": "MEASURED",
-  "counts": {
-   "24h": 6509,
-   "7d": 70679
-  },
-  "per_hour": {
-   "24h": 271.208,
-   "7d": 420.708
-  }
+  "status": "UNMEASURED",
+  "why": "OperationalError: database is locked"
  },
  "verdicts_per_hour": 143.125,
  "verdicts_per_day": 3435.0,
@@ -46,7 +39,7 @@
  "first_judged_per_day": 158.0,
  "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
  "coverage_backlog_fresh": false,
- "created_per_day": 6509.0,
+ "created_per_day": "UNMEASURED",
  "backlog": "UNMEASURED",
  "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
  "eta_to_drain": {
@@ -58,7 +51,7 @@
  "cores_basis": "fixed_reservation",
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-11-29T00:39:27+00:00",
-  "pid": 28664
+  "started_at": "2026-11-29T01:38:36+00:00",
+  "pid": 7588
  }
 }
