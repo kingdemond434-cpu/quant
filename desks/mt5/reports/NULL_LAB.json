@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-11-28T17:45:29+00:00",
+ "generated_utc": "2026-11-29T00:50:40+00:00",
  "status": "MEASURED",
  "budget_s": 600.0,
- "elapsed_s": 570.28,
- "draws_this_pass": 320,
- "run_this_pass": 240,
- "ledger_draws": 18613,
+ "elapsed_s": 657.16,
+ "draws_this_pass": 50,
+ "run_this_pass": 1,
+ "ledger_draws": 18663,
  "families_hunted": 93,
  "families_measured": 72,
  "unmeasured_families": [
@@ -520,9 +520,9 @@
    "fpr_charge": null
   },
   "anti_donchian_breakout": {
-   "draws": 156,
+   "draws": 159,
    "run": 0,
-   "not_run": 156,
+   "not_run": 159,
    "not_run_why": [
     "build_cell: no implementation of family 'anti_donchian_breakout' in families or families_orthogonal"
    ],
@@ -938,9 +938,9 @@
    "fpr_charge": null
   },
   "calendar_month": {
-   "draws": 183,
+   "draws": 186,
    "run": 70,
-   "not_run": 113,
+   "not_run": 116,
    "not_run_why": [
     "build_cell: BLOCKED_RULES: calendar_month requires a source-specified active_month and side_bias on the candidate",
     "build_cell: calendar_month raised TypeError: family_calendar_month() got an unexpected keyword argument 'chart'",
@@ -1636,9 +1636,9 @@
    "fpr_charge": 1.0
   },
   "conditioning_model": {
-   "draws": 183,
+   "draws": 186,
    "run": 0,
-   "not_run": 183,
+   "not_run": 186,
    "not_run_why": [
     "build_cell: no implementation of family 'conditioning_model' in families or families_orthogonal"
    ],
@@ -1859,9 +1859,9 @@
    "fpr_charge": 1.0
   },
   "cot_change_fade": {
-   "draws": 186,
+   "draws": 187,
    "run": 12,
-   "not_run": 174,
+   "not_run": 175,
    "not_run_why": [
     "build_cell: BLOCKED_DATA: raw COT for ADAUSD: KeyError: 'no COT mapping for ADAUSD'",
     "build_cell: BLOCKED_DATA: raw COT for AUDCHF: KeyError: 'no COT mapping for AUDCHF'",
@@ -1989,9 +1989,9 @@
    "fpr_charge": 1.290323
   },
   "cot_change_momentum": {
-   "draws": 186,
+   "draws": 187,
    "run": 12,
-   "not_run": 174,
+   "not_run": 175,
    "not_run_why": [
     "build_cell: BLOCKED_DATA: raw COT for ADAUSD: KeyError: 'no COT mapping for ADAUSD'",
     "build_cell: BLOCKED_DATA: raw COT for AUDHUF: KeyError: 'no COT mapping for AUDHUF'",
@@ -2249,9 +2249,9 @@
    "fpr_charge": 1.0
   },
   "cot_net_fade": {
-   "draws": 183,
+   "draws": 186,
    "run": 1,
-   "not_run": 182,
+   "not_run": 185,
    "not_run_why": [
     "build_cell: BLOCKED_DATA: raw COT for ADAUSD: KeyError: 'no COT mapping for ADAUSD'",
     "build_cell: BLOCKED_DATA: raw COT for AUDCAD: KeyError: 'no COT mapping for AUDCAD'",
@@ -2506,9 +2506,9 @@
    "fpr_charge": 1.0
   },
   "crisis_only_class_defensive": {
-   "draws": 183,
+   "draws": 186,
    "run": 48,
-   "not_run": 135,
+   "not_run": 138,
    "not_run_why": [
     "build_cell: crisis_only_class_defensive raised TypeError: family_crisis_only_class_defensive() got an unexpected keyword"
    ],
@@ -2826,9 +2826,9 @@
    "fpr_charge": null
   },
   "cross_sectional_class_low_vol": {
-   "draws": 184,
+   "draws": 186,
    "run": 82,
-   "not_run": 102,
+   "not_run": 104,
    "not_run_why": [
     "build_cell: NOT_RUN_MODIFIER: conditioner='carry': no conditioning series is wired for a second information axis, so the",
     "build_cell: NOT_RUN_MODIFIER: conditioner='event': no conditioning series is wired for a second information axis, so the",
@@ -2926,9 +2926,9 @@
    "fpr_charge": null
   },
   "cross_sectional_class_momentum": {
-   "draws": 183,
+   "draws": 186,
    "run": 41,
-   "not_run": 142,
+   "not_run": 145,
    "not_run_why": [
     "build_cell: NOT_RUN_MODIFIER: conditioner='cross_asset': no conditioning series is wired for a second information axis, ",
     "build_cell: NOT_RUN_MODIFIER: conditioner='event': no conditioning series is wired for a second information axis, so the",
@@ -3026,9 +3026,9 @@
    "fpr_charge": null
   },
   "cross_sectional_class_reversal": {
-   "draws": 183,
+   "draws": 186,
    "run": 76,
-   "not_run": 107,
+   "not_run": 110,
    "not_run_why": [
     "build_cell: NOT_RUN_MODIFIER: conditioner='carry': no conditioning series is wired for a second information axis, so the",
     "build_cell: NOT_RUN_MODIFIER: conditioner='cross_asset': no conditioning series is wired for a second information axis, ",
@@ -3126,9 +3126,9 @@
    "fpr_charge": null
   },
   "cross_sectional_class_value": {
-   "draws": 183,
+   "draws": 186,
    "run": 58,
-   "not_run": 125,
+   "not_run": 128,
    "not_run_why": [
     "build_cell: NOT_RUN_MODIFIER: conditioner='carry': no conditioning series is wired for a second information axis, so the",
     "build_cell: NOT_RUN_MODIFIER: conditioner='cross_asset': no conditioning series is wired for a second information axis, ",
@@ -5611,9 +5611,9 @@
    "fpr_charge": 1.0
   },
   "fair_value_gap": {
-   "draws": 141,
+   "draws": 144,
    "run": 0,
-   "not_run": 141,
+   "not_run": 144,
    "not_run_why": [
     "build_cell: no implementation of family 'fair_value_gap' in families or families_orthogonal"
    ],
@@ -7068,9 +7068,9 @@
    "fpr_charge": 1.0
   },
   "lead_lag_class_catchup": {
-   "draws": 183,
+   "draws": 186,
    "run": 86,
-   "not_run": 97,
+   "not_run": 100,
    "not_run_why": [
     "build_cell: NOT_RUN_MODIFIER: conditioner='carry': no conditioning series is wired for a second information axis, so the",
     "build_cell: NOT_RUN_MODIFIER: conditioner='seasonality': no conditioning series is wired for a second information axis, ",
@@ -7981,9 +7981,9 @@
    "fpr_charge": null
   },
   "mass_screen_carry": {
-   "draws": 183,
+   "draws": 186,
    "run": 0,
-   "not_run": 183,
+   "not_run": 186,
    "not_run_why": [
     "build_cell: mass_screen_carry raised TypeError: family_mass_screen_rule() got an unexpected keyword argument 'interactio",
     "build_cell: mass_screen_carry raised TypeError: family_mass_screen_rule() got an unexpected keyword argument 'sensor'",
@@ -10396,8 +10396,8 @@
    "fpr_charge": null
   },
   "regime_transition": {
-   "draws": 186,
-   "run": 114,
+   "draws": 187,
+   "run": 115,
    "not_run": 72,
    "not_run_why": [
     "build_cell: NOT_RUN_MODIFIER: conditioner='carry': no conditioning series is wired for a second information axis, so the",
@@ -10409,14 +10409,14 @@
    "gates": {
     "deflated_sharpe_1trial": {
      "nominal": 0.050000000000000044,
-     "n": 14,
+     "n": 15,
      "passed": 0,
      "rate": 0.0,
      "wilson": [
       0.0,
-      0.215317
+      0.203889
      ],
-     "posterior_rate": 0.029412,
+     "posterior_rate": 0.028571,
      "exceeds_nominal": false,
      "unmeasured_draws": 100,
      "per_arm": {
@@ -10426,7 +10426,7 @@
        "rate": 0.0
       },
       "random_walk": {
-       "n": 7,
+       "n": 8,
        "passed": 0,
        "rate": 0.0
       },
@@ -10437,24 +10437,24 @@
       }
      },
      "null_distribution": {
-      "q05": 0.009492,
-      "q25": 0.041229,
-      "q50": 0.128144,
-      "q75": 0.293922,
-      "q95": 0.416946,
-      "q99": 0.44071
+      "q05": 0.009891,
+      "q25": 0.042414,
+      "q50": 0.141832,
+      "q75": 0.290361,
+      "q95": 0.414661,
+      "q99": 0.440253
      }
     },
     "screen_t": {
      "nominal": 0.025,
-     "n": 33,
+     "n": 34,
      "passed": 0,
      "rate": 0.0,
      "wilson": [
       0.0,
-      0.104273
+      0.101518
      ],
-     "posterior_rate": 0.009434,
+     "posterior_rate": 0.009259,
      "exceeds_nominal": false,
      "unmeasured_draws": 81,
      "per_arm": {
@@ -10464,7 +10464,7 @@
        "rate": 0.0
       },
       "random_walk": {
-       "n": 13,
+       "n": 14,
        "passed": 0,
        "rate": 0.0
       },
@@ -10475,24 +10475,24 @@
       }
      },
      "null_distribution": {
-      "q05": -6.0805,
-      "q25": -2.809736,
-      "q50": -1.701486,
-      "q75": -0.639247,
-      "q95": -0.14185,
-      "q99": 0.527995
+      "q05": -6.053812,
+      "q25": -2.799177,
+      "q50": -1.676774,
+      "q75": -0.641003,
+      "q95": -0.142473,
+      "q99": 0.518255
      }
     },
     "in_sample_screen": {
      "nominal": 0.5,
-     "n": 14,
+     "n": 15,
      "passed": 0,
      "rate": 0.0,
      "wilson": [
       0.0,
-      0.215317
+      0.203889
      ],
-     "posterior_rate": 0.294118,
+     "posterior_rate": 0.285714,
      "exceeds_nominal": false,
      "unmeasured_draws": 100,
      "per_arm": {
@@ -10502,7 +10502,7 @@
        "rate": 0.0
       },
       "random_walk": {
-       "n": 7,
+       "n": 8,
        "passed": 0,
        "rate": 0.0
       },
@@ -10513,12 +10513,12 @@
       }
      },
      "null_distribution": {
-      "q05": -0.256457,
-      "q25": -0.195336,
-      "q50": -0.107354,
-      "q75": -0.041665,
-      "q95": -0.014849,
-      "q99": -0.008783
+      "q05": -0.255798,
+      "q25": -0.191037,
+      "q50": -0.100547,
+      "q75": -0.042918,
+      "q95": -0.015433,
+      "q99": -0.008899
      }
     }
    },
@@ -10526,9 +10526,9 @@
    "fpr_charge": 1.0
   },
   "regional_information": {
-   "draws": 150,
+   "draws": 153,
    "run": 0,
-   "not_run": 150,
+   "not_run": 153,
    "not_run_why": [
     "build_cell: no implementation of family 'regional_information' in families or families_orthogonal"
    ],
@@ -10749,9 +10749,9 @@
    "fpr_charge": 1.0
   },
   "relative_value_dislocation": {
-   "draws": 159,
+   "draws": 162,
    "run": 0,
-   "not_run": 159,
+   "not_run": 162,
    "not_run_why": [
     "build_cell: no implementation of family 'relative_value_dislocation' in families or families_orthogonal"
    ],
@@ -11735,9 +11735,9 @@
    "fpr_charge": 1.0
   },
   "triangle": {
-   "draws": 180,
+   "draws": 183,
    "run": 0,
-   "not_run": 180,
+   "not_run": 183,
    "not_run_why": [
     "build_cell: BLOCKED_RULES: triangle: no leg_b_symbol on the candidate",
     "build_cell: triangle: no leg_b_symbol on the candidate"
@@ -12052,9 +12052,9 @@
    "fpr_charge": null
   },
   "usd_session_shock": {
-   "draws": 180,
+   "draws": 183,
    "run": 0,
-   "not_run": 180,
+   "not_run": 183,
    "not_run_why": [
     "build_cell: BLOCKED_RULES: usd_session_shock requires a named FX driver",
     "build_cell: NOT_RUN_MODIFIER: conditioner='cross_asset': no conditioning series is wired for a second information axis, ",
