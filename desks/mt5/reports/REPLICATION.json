@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T10:37:06+00:00",
+ "at": "2026-11-29T11:36:58+00:00",
  "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
  "dry_run": false,
  "sharpe_metric_version": "daily-r-per-period-v2",
@@ -27,107 +27,9 @@
  "verdicts": [
   {
    "lane": "certificate",
-   "key": "GBPSGD@M15.formula.p=2a291421244aeb5a",
-   "certificate": "external.GBPSGD@M15.formula.p=2a291421244aeb5a",
-   "fp": "0fb3928ec036d5de",
-   "symbol": "GBPSGD",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "GBPSGD@M15.formula.p=7ae2e0476b5e75ce",
-   "certificate": "external.GBPSGD@M15.formula.p=7ae2e0476b5e75ce",
-   "fp": "0d02af4c20670171",
-   "symbol": "GBPSGD",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "GBPSGD@M15.formula.p=fcc37222278b9a0c",
-   "certificate": "external.GBPSGD@M15.formula.p=fcc37222278b9a0c",
-   "fp": "cff3adafa3a66689",
-   "symbol": "GBPSGD",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "GBPSGD@M15.formula.p=34e2ba68a32aefd1",
-   "certificate": "external.GBPSGD@M15.formula.p=34e2ba68a32aefd1",
-   "fp": "1b67443c4c101065",
-   "symbol": "GBPSGD",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "GBPSGD@M15.formula.p=3d603b123ea7e250",
-   "certificate": "external.GBPSGD@M15.formula.p=3d603b123ea7e250",
-   "fp": "ed6fe4f3fa57b0c5",
-   "symbol": "GBPSGD",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "GBPSGD@M15.formula.p=eb2ba633689b29ff",
-   "certificate": "external.GBPSGD@M15.formula.p=eb2ba633689b29ff",
-   "fp": "00d156ca1f07ba9b",
-   "symbol": "GBPSGD",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "GBPSGD@M15.formula.p=1716c0e2e465afb0",
-   "certificate": "external.GBPSGD@M15.formula.p=1716c0e2e465afb0",
-   "fp": "fa1ffa35f393ca4e",
-   "symbol": "GBPSGD",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "NZDCAD@M15.formula.p=e62e3ba4eeaceb28",
-   "certificate": "external.NZDCAD@M15.formula.p=e62e3ba4eeaceb28",
-   "fp": "ef21b764bc08829b",
+   "key": "NZDCAD@M15.formula.p=41508d76291cb577",
+   "certificate": "external.NZDCAD@M15.formula.p=41508d76291cb577",
+   "fp": "a5f4c38fcd17d6aa",
    "symbol": "NZDCAD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -138,86 +40,106 @@
    "theirs": {}
   },
   {
-   "lane": "forward",
-   "key": "BTCUSD.monday_gap",
-   "symbol": "BTCUSD",
-   "family": "session_range_breakout",
+   "lane": "certificate",
+   "key": "NZDCHF@M15.formula.p=1ce5cba9c785fe26",
+   "certificate": "external.NZDCHF@M15.formula.p=1ce5cba9c785fe26",
+   "fp": "863f738b7d1285d2",
+   "symbol": "NZDCHF",
+   "family": "formula",
    "verdict": "UNMEASURED",
    "why": [
-    "no forward ledger on this box for this row"
+    "no written specification in the spec book for family 'formula'"
    ],
    "ours": {},
-   "theirs": {},
-   "divergence": {}
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "NZDCHF@M15.formula.p=b8fe67ed0f602d74",
+   "certificate": "external.NZDCHF@M15.formula.p=b8fe67ed0f602d74",
+   "fp": "79e56532c6b6c13f",
+   "symbol": "NZDCHF",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "NZDCHF@M15.formula.p=6955f4ea7026b9e8",
+   "certificate": "external.NZDCHF@M15.formula.p=6955f4ea7026b9e8",
+   "fp": "a9d5749f5db089a5",
+   "symbol": "NZDCHF",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "NZDCHF@M15.formula.p=9b3e6cba7b9cd572",
+   "certificate": "external.NZDCHF@M15.formula.p=9b3e6cba7b9cd572",
+   "fp": "4aafd9d70ac71172",
+   "symbol": "NZDCHF",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "NZDJPY@M15.formula.p=829cc3ec1363ca5e",
+   "certificate": "external.NZDJPY@M15.formula.p=829cc3ec1363ca5e",
+   "fp": "aef453fc445fdd8a",
+   "symbol": "NZDJPY",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "NZDJPY@M15.formula.p=5f740f19830630c4",
+   "certificate": "external.NZDJPY@M15.formula.p=5f740f19830630c4",
+   "fp": "83aa99bf3033a491",
+   "symbol": "NZDJPY",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "NZDJPY@M15.formula.p=986e9a0b0b3dfd7e",
+   "certificate": "external.NZDJPY@M15.formula.p=986e9a0b0b3dfd7e",
+   "fp": "079bca0be4d81685",
+   "symbol": "NZDJPY",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
   },
   {
    "lane": "forward",
-   "key": "BTCUSD.session_range_breakout",
-   "symbol": "BTCUSD",
-   "family": "session_range_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "CADJPY.asia.FAILED_BREAK",
-   "symbol": "CADJPY",
-   "family": "session_range_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "CADJPY.fair_value_gap",
-   "symbol": "CADJPY",
-   "family": "session_range_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "CADJPY.level_breakout",
-   "symbol": "CADJPY",
-   "family": "session_range_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "CADJPY.london_am.NORMAL_DAY",
-   "symbol": "CADJPY",
-   "family": "session_range_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "EURJPY.asia.FAILED_BREAK",
+   "key": "EURJPY.london_am",
    "symbol": "EURJPY",
    "family": "session_range_breakout",
    "verdict": "UNMEASURED",
@@ -230,8 +152,86 @@
   },
   {
    "lane": "forward",
-   "key": "EURJPY.asia.NORMAL_DAY",
-   "symbol": "EURJPY",
+   "key": "GBPAUD.session_range_breakout",
+   "symbol": "GBPAUD",
+   "family": "session_range_breakout",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no forward ledger on this box for this row"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "GBPJPY.asia",
+   "symbol": "GBPJPY",
+   "family": "session_range_breakout",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no forward ledger on this box for this row"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "GBPJPY.fair_value_gap",
+   "symbol": "GBPJPY",
+   "family": "session_range_breakout",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no forward ledger on this box for this row"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "GBPJPY.level_breakout",
+   "symbol": "GBPJPY",
+   "family": "session_range_breakout",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no forward ledger on this box for this row"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "GBPJPY.london_am",
+   "symbol": "GBPJPY",
+   "family": "session_range_breakout",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no forward ledger on this box for this row"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "GBPUSD.session_range_breakout",
+   "symbol": "GBPUSD",
+   "family": "session_range_breakout",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no forward ledger on this box for this row"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "NZDJPY.dow_effect",
+   "symbol": "NZDJPY",
    "family": "session_range_breakout",
    "verdict": "UNMEASURED",
    "why": [
@@ -245,67 +245,67 @@
  "quarantined": [],
  "unmeasured": [
   {
-   "what": "GBPSGD@M15.formula.p=2a291421244aeb5a",
+   "what": "NZDCAD@M15.formula.p=41508d76291cb577",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "GBPSGD@M15.formula.p=7ae2e0476b5e75ce",
+   "what": "NZDCHF@M15.formula.p=1ce5cba9c785fe26",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "GBPSGD@M15.formula.p=fcc37222278b9a0c",
+   "what": "NZDCHF@M15.formula.p=b8fe67ed0f602d74",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "GBPSGD@M15.formula.p=34e2ba68a32aefd1",
+   "what": "NZDCHF@M15.formula.p=6955f4ea7026b9e8",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "GBPSGD@M15.formula.p=3d603b123ea7e250",
+   "what": "NZDCHF@M15.formula.p=9b3e6cba7b9cd572",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "GBPSGD@M15.formula.p=eb2ba633689b29ff",
+   "what": "NZDJPY@M15.formula.p=829cc3ec1363ca5e",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "GBPSGD@M15.formula.p=1716c0e2e465afb0",
+   "what": "NZDJPY@M15.formula.p=5f740f19830630c4",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "NZDCAD@M15.formula.p=e62e3ba4eeaceb28",
+   "what": "NZDJPY@M15.formula.p=986e9a0b0b3dfd7e",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "BTCUSD.monday_gap",
+   "what": "EURJPY.london_am",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "BTCUSD.session_range_breakout",
+   "what": "GBPAUD.session_range_breakout",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "CADJPY.asia.FAILED_BREAK",
+   "what": "GBPJPY.asia",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "CADJPY.fair_value_gap",
+   "what": "GBPJPY.fair_value_gap",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "CADJPY.level_breakout",
+   "what": "GBPJPY.level_breakout",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "CADJPY.london_am.NORMAL_DAY",
+   "what": "GBPJPY.london_am",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "EURJPY.asia.FAILED_BREAK",
+   "what": "GBPUSD.session_range_breakout",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "EURJPY.asia.NORMAL_DAY",
+   "what": "NZDJPY.dow_effect",
    "why": "no forward ledger on this box for this row"
   }
  ],
@@ -315,8 +315,8 @@
   "candidates": 0
  },
  "cursor": {
-  "forward": 581,
-  "at": "2026-11-29T09:38:04+00:00",
+  "forward": 589,
+  "at": "2026-11-29T10:37:06+00:00",
   "certificates": 1411
  },
  "notes": [],
@@ -334,24 +334,24 @@
    "external_shadow"
   ],
   "bars_read_by_this_module": [
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPSGD_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPSGD_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPSGD_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPSGD_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPSGD_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPSGD_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPSGD_M15.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCAD_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\BTCUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\BTCUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADJPY_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCHF_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCHF_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCHF_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCHF_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDJPY_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDJPY_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDJPY_M15.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURJPY_H1.parquet"
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPAUD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPUSD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDJPY_H1.parquet"
   ],
   "why": "the lane is handed the written rule, the parameters, the data name and the cost terms; signal, fills, exits and costs are rebuilt here and never imported"
  },
- "seconds": 6.34
+ "seconds": 5.4
 }
