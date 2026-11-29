@@ -1,33 +1,33 @@
 {
- "at": "2026-11-29T06:16:02+00:00",
+ "at": "2026-11-29T06:31:02+00:00",
  "incidents": {
   "no_verdict": {
    "open": false,
-   "hours": 13.5,
-   "why": "no new verdict for 13.5h (last 2026-11-28T16:45:55+00:00, gate_verdict_ledger.jsonl); limit 36h"
+   "hours": 13.75,
+   "why": "no new verdict for 13.8h (last 2026-11-28T16:45:55+00:00, gate_verdict_ledger.jsonl); limit 36h"
   },
   "cores_idle": {
    "open": false,
    "low": true,
    "floor": 4.0,
    "docket_depth": null,
-   "busy_judge_cores": 3.71,
-   "busy_other_cores": 12.91,
-   "why": "judge tree at 3.71 cores (others 12.91) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 0.3h (limit 1h)",
-   "low_since": "2026-11-29T05:56:13+00:00",
-   "hours": 0.33
+   "busy_judge_cores": 0.02,
+   "busy_other_cores": 14.31,
+   "why": "judge tree at 0.02 cores (others 14.31) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 0.0h (limit 1h)",
+   "low_since": "2026-11-29T06:31:10+00:00",
+   "hours": 0.0
   },
   "resident_dead": {
    "open": false,
-   "heartbeat_age_min": 0.0,
+   "heartbeat_age_min": 0.5,
    "pid_alive": true,
-   "why": "resident SWEEPING pid 11904: heartbeat 0.0 min old (limit 10), pid alive"
+   "why": "resident SWEEPING pid 11904: heartbeat 0.5 min old (limit 10), pid alive"
   },
   "sweep_overdue": {
    "open": false,
-   "hours": 13.09,
+   "hours": 13.34,
    "limit_h": 25.59,
-   "why": "13.1h since the last sweep ended (2026-11-28T17:10:44+00:00), status SWEEPING; limit 25.59h"
+   "why": "13.3h since the last sweep ended (2026-11-28T17:10:44+00:00), status SWEEPING; limit 25.59h"
   },
   "zero_judged_sweep": {
    "open": false,
@@ -43,10 +43,10 @@
   },
   "phase_overrun": {
    "open": false,
-   "phase": "build_shards",
-   "hours": 0.88,
+   "phase": "collect_and_cut",
+   "hours": 0.04,
    "known_phase": true,
-   "why": "sweep phase build_shards has run 0.9h since 2026-11-29T05:23:02+00:00 (limit 18h)"
+   "why": "sweep phase collect_and_cut has run 0.0h since 2026-11-29T06:28:44+00:00 (limit 1h)"
   },
   "host_unreadable": {
    "open": false,
@@ -91,7 +91,7 @@
  "resident": {
   "status": "SWEEPING",
   "pid": 11904,
-  "heartbeat_utc": "2026-11-29T06:16:01+00:00",
+  "heartbeat_utc": "2026-11-29T06:30:32+00:00",
   "last_sweep_ended_utc": "2026-11-28T17:10:44+00:00",
   "last_rc": 0
  },
