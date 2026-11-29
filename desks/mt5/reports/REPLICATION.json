@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T13:38:54+00:00",
+ "at": "2026-11-29T14:37:01+00:00",
  "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
  "dry_run": false,
  "sharpe_metric_version": "daily-r-per-period-v2",
@@ -21,113 +21,15 @@
  "n": 16,
  "counts": {
   "REPLICATED": 0,
-  "MISMATCH": 3,
-  "UNMEASURED": 13
+  "MISMATCH": 0,
+  "UNMEASURED": 16
  },
  "verdicts": [
   {
    "lane": "certificate",
-   "key": "SGDJPY@M15.formula.p=e0ae69af95465f5f",
-   "certificate": "external.SGDJPY@M15.formula.p=e0ae69af95465f5f",
-   "fp": "6a408d96263c7a18",
-   "symbol": "SGDJPY",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "USDSGD@M15.formula.p=dec24347127416fc",
-   "certificate": "external.USDSGD@M15.formula.p=dec24347127416fc",
-   "fp": "c152dcb636e9d5c0",
-   "symbol": "USDSGD",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "USDSGD@M15.formula.p=c5acaf4930b1d402",
-   "certificate": "external.USDSGD@M15.formula.p=c5acaf4930b1d402",
-   "fp": "2017460e0156b8e6",
-   "symbol": "USDSGD",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "AUDCAD@M30.formula.p=cd72ec449ab5c489",
-   "certificate": "external.AUDCAD@M30.formula.p=cd72ec449ab5c489",
-   "fp": "22d5e4fd38ce4f73",
-   "symbol": "AUDCAD",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "AUDCHF@M30.formula.p=6f462d54381c2cb7",
-   "certificate": "external.AUDCHF@M30.formula.p=6f462d54381c2cb7",
-   "fp": "deeb89c8da3534f4",
-   "symbol": "AUDCHF",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "AUDCHF@M30.formula.p=e219df23fbcd093f",
-   "certificate": "external.AUDCHF@M30.formula.p=e219df23fbcd093f",
-   "fp": "8102d1a182042282",
-   "symbol": "AUDCHF",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "AUDCHF@M30.formula.p=0dafe4e6d8765ad5",
-   "certificate": "external.AUDCHF@M30.formula.p=0dafe4e6d8765ad5",
-   "fp": "0580dcb256eb9393",
-   "symbol": "AUDCHF",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "AUDNZD@M30.formula.p=68f8c704abd256cc",
-   "certificate": "external.AUDNZD@M30.formula.p=68f8c704abd256cc",
-   "fp": "503dd5482ac2f160",
+   "key": "AUDNZD@M30.formula.p=85d244b49eaad1ff",
+   "certificate": "external.AUDNZD@M30.formula.p=85d244b49eaad1ff",
+   "fp": "d210cb17282152a6",
    "symbol": "AUDNZD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -138,162 +40,107 @@
    "theirs": {}
   },
   {
-   "lane": "forward",
-   "key": "XAUUSD.afternoon.MACRO_FAV",
-   "symbol": "XAUUSD",
-   "family": "session_range_breakout",
+   "lane": "certificate",
+   "key": "AUDNZD@M30.formula.p=8f204bed80eb8d56",
+   "certificate": "external.AUDNZD@M30.formula.p=8f204bed80eb8d56",
+   "fp": "ed07784782f28421",
+   "symbol": "AUDNZD",
+   "family": "formula",
    "verdict": "UNMEASURED",
    "why": [
-    "no forward ledger on this box for this row"
+    "no written specification in the spec book for family 'formula'"
    ],
    "ours": {},
-   "theirs": {},
-   "divergence": {}
+   "theirs": {}
   },
   {
-   "lane": "forward",
-   "key": "XAUUSD.asia.FAILED_BREAK",
-   "symbol": "XAUUSD",
-   "family": "session_range_breakout",
-   "verdict": "MISMATCH",
-   "why": [
-    "POSITION STATE disagrees: ledger open=False, rebuilt open=True"
-   ],
-   "ours": {
-    "n_fills": 61,
-    "pnl_R": 13.551,
-    "cost": {
-     "spread_per_lot": 24.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 1.15844,
-     "basis": "universe_registry"
-    },
-    "spec": "At the signal hour, take the day's range over the session window (hours before range_start, or [range_start, range_end)); dist = max(1.2 x ATR(atr_n), range span). A resting buy stop at the range high (stop high - dist, target high + dist x rr) and a resting sell stop at the range low (stop low + dist, target low - dist x rr), each alive wait_bars bars from the next bar; time exit after ttl_bars. The selector names the window: asia = hours before 7; london_am = [10,13) signalled at 13; ny_open = [13,14) at 14; afternoon = [14,17) at 17."
-   },
-   "theirs": {
-    "n_trades": 68,
-    "cost_fields": null,
-    "forward_start": "2026-08-25T23:26:08.836928+00:00"
-   },
-   "divergence": {
-    "n_ledger": 68,
-    "n_rebuilt": 61,
-    "matched": 61,
-    "match_share": 0.897,
-    "fill_ratio": 0.897,
-    "median_abs_dR": 0.0098,
-    "pnl_ledger_R": 18.127,
-    "pnl_rebuilt_R": 13.551,
-    "open_ledger": false,
-    "open_rebuilt": true
-   }
-  },
-  {
-   "lane": "forward",
-   "key": "XAUUSD.asia.MACRO_FAV",
-   "symbol": "XAUUSD",
-   "family": "session_range_breakout",
-   "verdict": "MISMATCH",
-   "why": [
-    "POSITION STATE disagrees: ledger open=False, rebuilt open=True"
-   ],
-   "ours": {
-    "n_fills": 61,
-    "pnl_R": 13.551,
-    "cost": {
-     "spread_per_lot": 24.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 1.15844,
-     "basis": "universe_registry"
-    },
-    "spec": "At the signal hour, take the day's range over the session window (hours before range_start, or [range_start, range_end)); dist = max(1.2 x ATR(atr_n), range span). A resting buy stop at the range high (stop high - dist, target high + dist x rr) and a resting sell stop at the range low (stop low + dist, target low - dist x rr), each alive wait_bars bars from the next bar; time exit after ttl_bars. The selector names the window: asia = hours before 7; london_am = [10,13) signalled at 13; ny_open = [13,14) at 14; afternoon = [14,17) at 17."
-   },
-   "theirs": {
-    "n_trades": 68,
-    "cost_fields": null,
-    "forward_start": "2026-08-25T23:26:08.836933+00:00"
-   },
-   "divergence": {
-    "n_ledger": 68,
-    "n_rebuilt": 61,
-    "matched": 61,
-    "match_share": 0.897,
-    "fill_ratio": 0.897,
-    "median_abs_dR": 0.0098,
-    "pnl_ledger_R": 18.127,
-    "pnl_rebuilt_R": 13.551,
-    "open_ledger": false,
-    "open_rebuilt": true
-   }
-  },
-  {
-   "lane": "forward",
-   "key": "XAUUSD.asia.NORMAL_DAY",
-   "symbol": "XAUUSD",
-   "family": "session_range_breakout",
-   "verdict": "MISMATCH",
-   "why": [
-    "POSITION STATE disagrees: ledger open=False, rebuilt open=True"
-   ],
-   "ours": {
-    "n_fills": 61,
-    "pnl_R": 13.551,
-    "cost": {
-     "spread_per_lot": 24.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 1.15844,
-     "basis": "universe_registry"
-    },
-    "spec": "At the signal hour, take the day's range over the session window (hours before range_start, or [range_start, range_end)); dist = max(1.2 x ATR(atr_n), range span). A resting buy stop at the range high (stop high - dist, target high + dist x rr) and a resting sell stop at the range low (stop low + dist, target low - dist x rr), each alive wait_bars bars from the next bar; time exit after ttl_bars. The selector names the window: asia = hours before 7; london_am = [10,13) signalled at 13; ny_open = [13,14) at 14; afternoon = [14,17) at 17."
-   },
-   "theirs": {
-    "n_trades": 68,
-    "cost_fields": null,
-    "forward_start": "2026-08-25T23:26:08.836924+00:00"
-   },
-   "divergence": {
-    "n_ledger": 68,
-    "n_rebuilt": 61,
-    "matched": 61,
-    "match_share": 0.897,
-    "fill_ratio": 0.897,
-    "median_abs_dR": 0.0098,
-    "pnl_ledger_R": 18.127,
-    "pnl_rebuilt_R": 13.551,
-    "open_ledger": false,
-    "open_rebuilt": true
-   }
-  },
-  {
-   "lane": "forward",
-   "key": "XAUUSD.london_am.MACRO_FAV",
-   "symbol": "XAUUSD",
-   "family": "session_range_breakout",
+   "lane": "certificate",
+   "key": "AUDSGD@M30.formula.p=036f2e2ebf112200",
+   "certificate": "external.AUDSGD@M30.formula.p=036f2e2ebf112200",
+   "fp": "010660a76cf6474d",
+   "symbol": "AUDSGD",
+   "family": "formula",
    "verdict": "UNMEASURED",
    "why": [
-    "no forward ledger on this box for this row"
+    "no written specification in the spec book for family 'formula'"
    ],
    "ours": {},
-   "theirs": {},
-   "divergence": {}
+   "theirs": {}
   },
   {
-   "lane": "forward",
-   "key": "XAUUSD.london_am.NORMAL_DAY",
-   "symbol": "XAUUSD",
-   "family": "session_range_breakout",
+   "lane": "certificate",
+   "key": "AUDSGD@M30.formula.p=85ac9ec579136085",
+   "certificate": "external.AUDSGD@M30.formula.p=85ac9ec579136085",
+   "fp": "9484321e6dc3ed5a",
+   "symbol": "AUDSGD",
+   "family": "formula",
    "verdict": "UNMEASURED",
    "why": [
-    "no forward ledger on this box for this row"
+    "no written specification in the spec book for family 'formula'"
    ],
    "ours": {},
-   "theirs": {},
-   "divergence": {}
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "AUDSGD@M30.formula.p=c0f8b9d824066a6b",
+   "certificate": "external.AUDSGD@M30.formula.p=c0f8b9d824066a6b",
+   "fp": "fe05fd67b169a746",
+   "symbol": "AUDSGD",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "AUDSGD@M30.formula.p=3d6e58cf0fe40889",
+   "certificate": "external.AUDSGD@M30.formula.p=3d6e58cf0fe40889",
+   "fp": "01c4a112f442eb0f",
+   "symbol": "AUDSGD",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "CHFSGD@M30.formula.p=ad3f42c206eeb548",
+   "certificate": "external.CHFSGD@M30.formula.p=ad3f42c206eeb548",
+   "fp": "158f8515073118f6",
+   "symbol": "CHFSGD",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "EURCHF@M30.formula.p=5d1016626266c069",
+   "certificate": "external.EURCHF@M30.formula.p=5d1016626266c069",
+   "fp": "f1f28cbfdb239e70",
+   "symbol": "EURCHF",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
   },
   {
    "lane": "forward",
-   "key": "BTCUSD.macro_conditional.continuous@M5#atr_n=20_regime_high=0.5_rr=2.0_side_in_high=1_ttl_bars=96",
-   "symbol": "BTCUSD",
+   "key": "EURCZK.macro_conditional.continuous@M5#atr_n=20_regime_high=0.5_rr=2.0_side_in_high=1_ttl_bars=96",
+   "symbol": "EURCZK",
    "family": "macro_conditional",
    "verdict": "UNMEASURED",
    "why": [
@@ -305,8 +152,86 @@
   },
   {
    "lane": "forward",
-   "key": "BTCUSD.macro_conditional.continuous@M5#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=1_ttl_bars=96",
-   "symbol": "BTCUSD",
+   "key": "EURCZK.macro_conditional.continuous@M5#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=1_ttl_bars=96",
+   "symbol": "EURCZK",
+   "family": "macro_conditional",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'macro_conditional'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "EURHKD.macro_conditional.continuous@M5#atr_n=20_regime_high=0.5_rr=2.0_side_in_high=1_ttl_bars=96",
+   "symbol": "EURHKD",
+   "family": "macro_conditional",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'macro_conditional'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "EURHKD.macro_conditional.continuous@M5#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=1_ttl_bars=96",
+   "symbol": "EURHKD",
+   "family": "macro_conditional",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'macro_conditional'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "EURHUF.macro_conditional.continuous@M5#atr_n=20_regime_high=0.5_rr=2.0_side_in_high=1_ttl_bars=96",
+   "symbol": "EURHUF",
+   "family": "macro_conditional",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'macro_conditional'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "EURHUF.macro_conditional.continuous@M5#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=1_ttl_bars=96",
+   "symbol": "EURHUF",
+   "family": "macro_conditional",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'macro_conditional'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "EURPLN.macro_conditional.continuous@M5#atr_n=20_regime_high=0.5_rr=2.0_side_in_high=1_ttl_bars=96",
+   "symbol": "EURPLN",
+   "family": "macro_conditional",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'macro_conditional'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "EURPLN.macro_conditional.continuous@M5#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=1_ttl_bars=96",
+   "symbol": "EURPLN",
    "family": "macro_conditional",
    "verdict": "UNMEASURED",
    "why": [
@@ -317,73 +242,81 @@
    "divergence": {}
   }
  ],
- "quarantined": [
-  "XAUUSD.asia.FAILED_BREAK",
-  "XAUUSD.asia.MACRO_FAV",
-  "XAUUSD.asia.NORMAL_DAY"
- ],
+ "quarantined": [],
  "unmeasured": [
   {
-   "what": "SGDJPY@M15.formula.p=e0ae69af95465f5f",
+   "what": "AUDNZD@M30.formula.p=85d244b49eaad1ff",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "USDSGD@M15.formula.p=dec24347127416fc",
+   "what": "AUDNZD@M30.formula.p=8f204bed80eb8d56",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "USDSGD@M15.formula.p=c5acaf4930b1d402",
+   "what": "AUDSGD@M30.formula.p=036f2e2ebf112200",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDCAD@M30.formula.p=cd72ec449ab5c489",
+   "what": "AUDSGD@M30.formula.p=85ac9ec579136085",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDCHF@M30.formula.p=6f462d54381c2cb7",
+   "what": "AUDSGD@M30.formula.p=c0f8b9d824066a6b",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDCHF@M30.formula.p=e219df23fbcd093f",
+   "what": "AUDSGD@M30.formula.p=3d6e58cf0fe40889",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDCHF@M30.formula.p=0dafe4e6d8765ad5",
+   "what": "CHFSGD@M30.formula.p=ad3f42c206eeb548",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDNZD@M30.formula.p=68f8c704abd256cc",
+   "what": "EURCHF@M30.formula.p=5d1016626266c069",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "XAUUSD.afternoon.MACRO_FAV",
-   "why": "no forward ledger on this box for this row"
-  },
-  {
-   "what": "XAUUSD.london_am.MACRO_FAV",
-   "why": "no forward ledger on this box for this row"
-  },
-  {
-   "what": "XAUUSD.london_am.NORMAL_DAY",
-   "why": "no forward ledger on this box for this row"
-  },
-  {
-   "what": "BTCUSD.macro_conditional.continuous@M5#atr_n=20_regime_high=0.5_rr=2.0_side_in_high=1_ttl_bars=96",
+   "what": "EURCZK.macro_conditional.continuous@M5#atr_n=20_regime_high=0.5_rr=2.0_side_in_high=1_ttl_bars=96",
    "why": "no written specification in the spec book for family 'macro_conditional'"
   },
   {
-   "what": "BTCUSD.macro_conditional.continuous@M5#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=1_ttl_bars=96",
+   "what": "EURCZK.macro_conditional.continuous@M5#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=1_ttl_bars=96",
+   "why": "no written specification in the spec book for family 'macro_conditional'"
+  },
+  {
+   "what": "EURHKD.macro_conditional.continuous@M5#atr_n=20_regime_high=0.5_rr=2.0_side_in_high=1_ttl_bars=96",
+   "why": "no written specification in the spec book for family 'macro_conditional'"
+  },
+  {
+   "what": "EURHKD.macro_conditional.continuous@M5#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=1_ttl_bars=96",
+   "why": "no written specification in the spec book for family 'macro_conditional'"
+  },
+  {
+   "what": "EURHUF.macro_conditional.continuous@M5#atr_n=20_regime_high=0.5_rr=2.0_side_in_high=1_ttl_bars=96",
+   "why": "no written specification in the spec book for family 'macro_conditional'"
+  },
+  {
+   "what": "EURHUF.macro_conditional.continuous@M5#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=1_ttl_bars=96",
+   "why": "no written specification in the spec book for family 'macro_conditional'"
+  },
+  {
+   "what": "EURPLN.macro_conditional.continuous@M5#atr_n=20_regime_high=0.5_rr=2.0_side_in_high=1_ttl_bars=96",
+   "why": "no written specification in the spec book for family 'macro_conditional'"
+  },
+  {
+   "what": "EURPLN.macro_conditional.continuous@M5#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=1_ttl_bars=96",
    "why": "no written specification in the spec book for family 'macro_conditional'"
   }
  ],
  "recorded": {
-  "quarantined": 3,
-  "memory": 3,
-  "candidates": 3486
+  "quarantined": 0,
+  "memory": 0,
+  "candidates": 0
  },
  "cursor": {
-  "forward": 605,
-  "at": "2026-11-29T12:38:10+00:00",
+  "forward": 613,
+  "at": "2026-11-29T13:38:54+00:00",
   "certificates": 1411
  },
  "notes": [],
@@ -401,24 +334,24 @@
    "external_shadow"
   ],
   "bars_read_by_this_module": [
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\SGDJPY_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDSGD_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDSGD_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCHF_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCHF_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCHF_M30.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDNZD_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\BTCUSD_M5.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\BTCUSD_M5.parquet"
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDNZD_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDSGD_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDSGD_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDSGD_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDSGD_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFSGD_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCHF_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCZK_M5.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCZK_M5.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURHKD_M5.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURHKD_M5.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURHUF_M5.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURHUF_M5.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURPLN_M5.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURPLN_M5.parquet"
   ],
   "why": "the lane is handed the written rule, the parameters, the data name and the cost terms; signal, fills, exits and costs are rebuilt here and never imported"
  },
- "seconds": 116.57
+ "seconds": 5.43
 }
