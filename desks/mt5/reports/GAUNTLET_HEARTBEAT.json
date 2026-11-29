@@ -3,63 +3,65 @@
  "create_time": 1795885847.2853348,
  "status": "RUNNING",
  "started_utc": "2026-11-28T17:10:47+00:00",
- "beat_utc": "2026-11-29T07:05:12+00:00",
- "beats": 1364,
+ "beat_utc": "2026-11-29T07:19:39+00:00",
+ "beats": 1391,
  "beat_every_s": 30.0,
- "phase": "collect_and_cut",
- "phase_started_utc": "2026-11-29T06:28:44+00:00",
- "phase_elapsed_s": 2187.8,
+ "phase": "merge_and_publish",
+ "phase_started_utc": "2026-11-29T07:13:51+00:00",
+ "phase_elapsed_s": 348.4,
  "phases_done": {
   "plan": 4821.3,
   "prewarm": 38868.9,
   "plan_handoff": 237.8,
-  "build_shards": 3942.0
+  "build_shards": 3942.0,
+  "collect_and_cut": 2374.8,
+  "rule_shards": 331.5
  },
  "deadlines": {
   "kind": "SLOW thresholds (amber, never a kill); only no_progress_s kills",
   "run_s": 172800.0,
   "run_deadline_utc": "2026-11-30T17:10:47+00:00",
-  "phase_s": 10436.1,
-  "phase_deadline_utc": "2026-11-29T09:22:40+00:00",
+  "phase_s": 172800.0,
+  "phase_deadline_utc": "2026-12-01T07:13:51+00:00",
   "no_progress_s": 1800.0,
   "consecutive_stalls": 0
  },
  "run_deadline_utc": "2026-11-30T17:10:47+00:00",
  "slow": [],
  "shards": {
-  "phase": "build",
+  "phase": "rule",
   "total": 18,
   "done": 18,
-  "failed": 4,
+  "failed": 0,
   "running": 0,
   "stalled": 0,
   "slow": 0,
-  "retrying": 4,
-  "shard_slow_s": 42781.5,
+  "retrying": 0,
+  "shard_slow_s": 1800.0,
   "shard_idle_kill_s": 1800.0,
-  "wave_started_utc": "2026-11-29T05:23:02+00:00",
+  "wave_started_utc": "2026-11-29T07:08:19+00:00",
   "admission": {
-   "floor": 17,
+   "floor": 16,
    "widest": 17,
    "last": {
-    "running": 17,
-    "available_mb": 49585.1,
-    "wave_rss_mb": 21919.3,
-    "estimate_mb": 1696.1,
+    "running": 16,
+    "available_mb": 43148.2,
+    "wave_rss_mb": 19869.8,
+    "estimate_mb": 1272.7,
     "estimate_basis": "historic_peak",
-    "room_mb": 15533.1,
-    "reserve_mb": 30177.3,
-    "admitted": false
+    "room_mb": 20997.8,
+    "reserve_mb": 20473.2,
+    "admitted": true
    }
   }
  },
  "tree": {
   "procs": 1,
-  "rss_mb": 6315.1,
-  "cpu_s": 4143.5
+  "rss_mb": 8596.1,
+  "cpu_s": 4652.4
  },
  "progress": "MEASURED",
- "last_progress_utc": "2026-11-29T07:05:12+00:00",
+ "last_progress_utc": "2026-11-29T07:19:39+00:00",
  "idle_s": 0.0,
  "progress_gaps": 8
 }
