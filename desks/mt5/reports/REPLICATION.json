@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T02:39:45+00:00",
+ "at": "2026-11-29T03:37:00+00:00",
  "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
  "dry_run": false,
  "sharpe_metric_version": "daily-r-per-period-v2",
@@ -21,16 +21,16 @@
  "n": 16,
  "counts": {
   "REPLICATED": 0,
-  "MISMATCH": 4,
-  "UNMEASURED": 12
+  "MISMATCH": 0,
+  "UNMEASURED": 16
  },
  "verdicts": [
   {
    "lane": "certificate",
-   "key": "NZDCHF@M15.clock_transition.p=394e4dea6d7ab1be",
-   "certificate": "external.NZDCHF@M15.clock_transition.p=394e4dea6d7ab1be",
-   "fp": "cf40f9d3313dc1d3",
-   "symbol": "NZDCHF",
+   "key": "GBPJPY@M30.clock_transition.p=4adaf5ad8c6cd883",
+   "certificate": "external.GBPJPY@M30.clock_transition.p=4adaf5ad8c6cd883",
+   "fp": "0db6d867091a793c",
+   "symbol": "GBPJPY",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
    "why": [
@@ -41,10 +41,10 @@
   },
   {
    "lane": "certificate",
-   "key": "NZDJPY@M15.clock_transition.p=caeb270d47a4c42f",
-   "certificate": "external.NZDJPY@M15.clock_transition.p=caeb270d47a4c42f",
-   "fp": "3f0d808bdcc574aa",
-   "symbol": "NZDJPY",
+   "key": "GBPMXN@M30.clock_transition.p=37ac1fb1df103a3f",
+   "certificate": "external.GBPMXN@M30.clock_transition.p=37ac1fb1df103a3f",
+   "fp": "784b88ed9d373db2",
+   "symbol": "GBPMXN",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
    "why": [
@@ -55,9 +55,23 @@
   },
   {
    "lane": "certificate",
-   "key": "USDSGD@M15.clock_transition.p=f8ba88a02f89665b",
-   "certificate": "external.USDSGD@M15.clock_transition.p=f8ba88a02f89665b",
-   "fp": "694136f8b166e464",
+   "key": "SGDJPY@M30.clock_transition.p=37ac1fb1df103a3f",
+   "certificate": "external.SGDJPY@M30.clock_transition.p=37ac1fb1df103a3f",
+   "fp": "53fd77e3dafb6ba6",
+   "symbol": "SGDJPY",
+   "family": "clock_transition",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'clock_transition'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "USDSGD@M30.clock_transition.p=37ac1fb1df103a3f",
+   "certificate": "external.USDSGD@M30.clock_transition.p=37ac1fb1df103a3f",
+   "fp": "4645a4927804222f",
    "symbol": "USDSGD",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -69,9 +83,37 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDCHF@M30.clock_transition.p=a5af4ebc3447cf2a",
-   "certificate": "external.AUDCHF@M30.clock_transition.p=a5af4ebc3447cf2a",
-   "fp": "3210d80da2cb62fe",
+   "key": "AUDCAD.clock_transition.p=9574775287408681",
+   "certificate": "external.AUDCAD.clock_transition.p=9574775287408681",
+   "fp": "660b6ee5328b65aa",
+   "symbol": "AUDCAD",
+   "family": "clock_transition",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'clock_transition'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "AUDCAD.clock_transition.p=700d648f0ab81b8d",
+   "certificate": "external.AUDCAD.clock_transition.p=700d648f0ab81b8d",
+   "fp": "489601eefb958554",
+   "symbol": "AUDCAD",
+   "family": "clock_transition",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'clock_transition'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "AUDCHF.clock_transition.p=9574775287408681",
+   "certificate": "external.AUDCHF.clock_transition.p=9574775287408681",
+   "fp": "3bb9557bff380704",
    "symbol": "AUDCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -83,9 +125,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDCHF@M30.clock_transition.p=4adaf5ad8c6cd883",
-   "certificate": "external.AUDCHF@M30.clock_transition.p=4adaf5ad8c6cd883",
-   "fp": "983bc0855518d436",
+   "key": "AUDCHF.clock_transition.p=700d648f0ab81b8d",
+   "certificate": "external.AUDCHF.clock_transition.p=700d648f0ab81b8d",
+   "fp": "b29f0a1a249312f6",
    "symbol": "AUDCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -96,50 +138,8 @@
    "theirs": {}
   },
   {
-   "lane": "certificate",
-   "key": "AUDJPY@M30.clock_transition.p=4adaf5ad8c6cd883",
-   "certificate": "external.AUDJPY@M30.clock_transition.p=4adaf5ad8c6cd883",
-   "fp": "6a7a9169b7b668b4",
-   "symbol": "AUDJPY",
-   "family": "clock_transition",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'clock_transition'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "EURCHF@M30.clock_transition.p=37ac1fb1df103a3f",
-   "certificate": "external.EURCHF@M30.clock_transition.p=37ac1fb1df103a3f",
-   "fp": "471f338b6e990360",
-   "symbol": "EURCHF",
-   "family": "clock_transition",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'clock_transition'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "GBPCAD@M30.clock_transition.p=37ac1fb1df103a3f",
-   "certificate": "external.GBPCAD@M30.clock_transition.p=37ac1fb1df103a3f",
-   "fp": "c0b25e8c51ca4289",
-   "symbol": "GBPCAD",
-   "family": "clock_transition",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'clock_transition'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
    "lane": "forward",
-   "key": "XAUUSD.london_am",
+   "key": "XAUUSD.ny_open@M30#rr=1.5",
    "symbol": "XAUUSD",
    "family": "session_range_breakout",
    "verdict": "UNMEASURED",
@@ -152,7 +152,7 @@
   },
   {
    "lane": "forward",
-   "key": "XAUUSD.ny_open#rr=1.5",
+   "key": "XAUUSD.ny_open@M30#rr=1.5_wait_bars=8",
    "symbol": "XAUUSD",
    "family": "session_range_breakout",
    "verdict": "UNMEASURED",
@@ -165,7 +165,7 @@
   },
   {
    "lane": "forward",
-   "key": "XAUUSD.ny_open",
+   "key": "XAUUSD.ny_open@M30",
    "symbol": "XAUUSD",
    "family": "session_range_breakout",
    "verdict": "UNMEASURED",
@@ -178,7 +178,7 @@
   },
   {
    "lane": "forward",
-   "key": "XAUUSD.ny_open#rr=2.5",
+   "key": "XAUUSD.ny_open@M30#rr=2.5",
    "symbol": "XAUUSD",
    "family": "session_range_breakout",
    "verdict": "UNMEASURED",
@@ -191,273 +191,132 @@
   },
   {
    "lane": "forward",
-   "key": "XAUUSD.asia@M30#rr=1.5",
-   "symbol": "XAUUSD",
-   "family": "session_range_breakout",
-   "verdict": "MISMATCH",
+   "key": "XNIUSD.relative_value.continuous#peer_symbol=BCHUSD",
+   "symbol": "XNIUSD",
+   "family": "relative_value",
+   "verdict": "UNMEASURED",
    "why": [
-    "FILLS disagree: 19 rebuilt vs 68 in the ledger",
-    "only 16/68 ledger trades have a rebuilt fill on the same bar and side",
-    "per-trade R disagrees: median |dR| = 0.427 > 0.25",
-    "summed P&L disagrees in SIGN: ledger +18.13R, rebuilt -1.88R",
-    "COST term spread_per_lot disagrees: rebuilt 24 vs frozen 7"
+    "no written specification in the spec book for family 'relative_value'"
    ],
-   "ours": {
-    "n_fills": 19,
-    "pnl_R": -1.878,
-    "cost": {
-     "spread_per_lot": 24.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 1.15844,
-     "basis": "universe_registry"
-    },
-    "spec": "At the signal hour, take the day's range over the session window (hours before range_start, or [range_start, range_end)); dist = max(1.2 x ATR(atr_n), range span). A resting buy stop at the range high (stop high - dist, target high + dist x rr) and a resting sell stop at the range low (stop low + dist, target low - dist x rr), each alive wait_bars bars from the next bar; time exit after ttl_bars. The selector names the window: asia = hours before 7; london_am = [10,13) signalled at 13; ny_open = [13,14) at 14; afternoon = [14,17) at 17."
-   },
-   "theirs": {
-    "n_trades": 68,
-    "cost_fields": {
-     "spread_per_lot": 7.0,
-     "commission_per_lot": 3.5,
-     "contract_oz": 100.0,
-     "quote_per_account": 1.15844,
-     "swap_per_lot_per_night": 63.28
-    },
-    "forward_start": "2026-09-16T18:06:28.873147+00:00"
-   },
-   "divergence": {
-    "n_ledger": 68,
-    "n_rebuilt": 19,
-    "matched": 16,
-    "match_share": 0.235,
-    "fill_ratio": 0.279,
-    "median_abs_dR": 0.4273,
-    "pnl_ledger_R": 18.127,
-    "pnl_rebuilt_R": -1.878,
-    "open_ledger": false,
-    "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 3.429,
-    "cost_ratio_commission_per_lot": 0.571,
-    "cost_ratio_quote_per_account": 1.0
-   }
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
   },
   {
    "lane": "forward",
-   "key": "XAUUSD.asia@M30#rr=1.5_wait_bars=8",
-   "symbol": "XAUUSD",
-   "family": "session_range_breakout",
-   "verdict": "MISMATCH",
+   "key": "XNIUSD.relative_value.continuous#peer_symbol=ETHUSD",
+   "symbol": "XNIUSD",
+   "family": "relative_value",
+   "verdict": "UNMEASURED",
    "why": [
-    "FILLS disagree: 19 rebuilt vs 68 in the ledger",
-    "only 16/68 ledger trades have a rebuilt fill on the same bar and side",
-    "per-trade R disagrees: median |dR| = 0.427 > 0.25",
-    "summed P&L disagrees in SIGN: ledger +18.13R, rebuilt -1.88R",
-    "COST term spread_per_lot disagrees: rebuilt 24 vs frozen 7"
+    "no written specification in the spec book for family 'relative_value'"
    ],
-   "ours": {
-    "n_fills": 19,
-    "pnl_R": -1.878,
-    "cost": {
-     "spread_per_lot": 24.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 1.15844,
-     "basis": "universe_registry"
-    },
-    "spec": "At the signal hour, take the day's range over the session window (hours before range_start, or [range_start, range_end)); dist = max(1.2 x ATR(atr_n), range span). A resting buy stop at the range high (stop high - dist, target high + dist x rr) and a resting sell stop at the range low (stop low + dist, target low - dist x rr), each alive wait_bars bars from the next bar; time exit after ttl_bars. The selector names the window: asia = hours before 7; london_am = [10,13) signalled at 13; ny_open = [13,14) at 14; afternoon = [14,17) at 17."
-   },
-   "theirs": {
-    "n_trades": 68,
-    "cost_fields": {
-     "spread_per_lot": 7.0,
-     "commission_per_lot": 3.5,
-     "contract_oz": 100.0,
-     "quote_per_account": 1.15844,
-     "swap_per_lot_per_night": 63.28
-    },
-    "forward_start": "2026-09-16T18:06:28.968919+00:00"
-   },
-   "divergence": {
-    "n_ledger": 68,
-    "n_rebuilt": 19,
-    "matched": 16,
-    "match_share": 0.235,
-    "fill_ratio": 0.279,
-    "median_abs_dR": 0.4273,
-    "pnl_ledger_R": 18.127,
-    "pnl_rebuilt_R": -1.878,
-    "open_ledger": false,
-    "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 3.429,
-    "cost_ratio_commission_per_lot": 0.571,
-    "cost_ratio_quote_per_account": 1.0
-   }
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
   },
   {
    "lane": "forward",
-   "key": "XAUUSD.asia@M30",
-   "symbol": "XAUUSD",
-   "family": "session_range_breakout",
-   "verdict": "MISMATCH",
+   "key": "XPBUSD.relative_value.continuous#peer_symbol=ETHUSD",
+   "symbol": "XPBUSD",
+   "family": "relative_value",
+   "verdict": "UNMEASURED",
    "why": [
-    "FILLS disagree: 19 rebuilt vs 68 in the ledger",
-    "only 16/68 ledger trades have a rebuilt fill on the same bar and side",
-    "per-trade R disagrees: median |dR| = 0.427 > 0.25",
-    "summed P&L disagrees in SIGN: ledger +18.13R, rebuilt -1.66R",
-    "COST term spread_per_lot disagrees: rebuilt 24 vs frozen 7"
+    "no written specification in the spec book for family 'relative_value'"
    ],
-   "ours": {
-    "n_fills": 19,
-    "pnl_R": -1.665,
-    "cost": {
-     "spread_per_lot": 24.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 1.15844,
-     "basis": "universe_registry"
-    },
-    "spec": "At the signal hour, take the day's range over the session window (hours before range_start, or [range_start, range_end)); dist = max(1.2 x ATR(atr_n), range span). A resting buy stop at the range high (stop high - dist, target high + dist x rr) and a resting sell stop at the range low (stop low + dist, target low - dist x rr), each alive wait_bars bars from the next bar; time exit after ttl_bars. The selector names the window: asia = hours before 7; london_am = [10,13) signalled at 13; ny_open = [13,14) at 14; afternoon = [14,17) at 17."
-   },
-   "theirs": {
-    "n_trades": 68,
-    "cost_fields": {
-     "spread_per_lot": 7.0,
-     "commission_per_lot": 3.5,
-     "contract_oz": 100.0,
-     "quote_per_account": 1.15844,
-     "swap_per_lot_per_night": 63.28
-    },
-    "forward_start": "2026-09-16T18:06:29.065288+00:00"
-   },
-   "divergence": {
-    "n_ledger": 68,
-    "n_rebuilt": 19,
-    "matched": 16,
-    "match_share": 0.235,
-    "fill_ratio": 0.279,
-    "median_abs_dR": 0.4273,
-    "pnl_ledger_R": 18.127,
-    "pnl_rebuilt_R": -1.665,
-    "open_ledger": false,
-    "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 3.429,
-    "cost_ratio_commission_per_lot": 0.571,
-    "cost_ratio_quote_per_account": 1.0
-   }
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
   },
   {
    "lane": "forward",
-   "key": "XAUUSD.asia@M30#rr=2.5",
-   "symbol": "XAUUSD",
-   "family": "session_range_breakout",
-   "verdict": "MISMATCH",
+   "key": "AUDHUF.macro_conditional.continuous@M15#atr_n=20_regime_high=0.5_rr=2.0_side_in_high=1_ttl_bars=96",
+   "symbol": "AUDHUF",
+   "family": "macro_conditional",
+   "verdict": "UNMEASURED",
    "why": [
-    "FILLS disagree: 19 rebuilt vs 68 in the ledger",
-    "only 16/68 ledger trades have a rebuilt fill on the same bar and side",
-    "per-trade R disagrees: median |dR| = 0.427 > 0.25",
-    "summed P&L disagrees in SIGN: ledger +18.13R, rebuilt -1.66R",
-    "COST term spread_per_lot disagrees: rebuilt 24 vs frozen 7"
+    "no written specification in the spec book for family 'macro_conditional'"
    ],
-   "ours": {
-    "n_fills": 19,
-    "pnl_R": -1.665,
-    "cost": {
-     "spread_per_lot": 24.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 1.15844,
-     "basis": "universe_registry"
-    },
-    "spec": "At the signal hour, take the day's range over the session window (hours before range_start, or [range_start, range_end)); dist = max(1.2 x ATR(atr_n), range span). A resting buy stop at the range high (stop high - dist, target high + dist x rr) and a resting sell stop at the range low (stop low + dist, target low - dist x rr), each alive wait_bars bars from the next bar; time exit after ttl_bars. The selector names the window: asia = hours before 7; london_am = [10,13) signalled at 13; ny_open = [13,14) at 14; afternoon = [14,17) at 17."
-   },
-   "theirs": {
-    "n_trades": 68,
-    "cost_fields": {
-     "spread_per_lot": 7.0,
-     "commission_per_lot": 3.5,
-     "contract_oz": 100.0,
-     "quote_per_account": 1.15844,
-     "swap_per_lot_per_night": 63.28
-    },
-    "forward_start": "2026-09-16T18:06:29.180697+00:00"
-   },
-   "divergence": {
-    "n_ledger": 68,
-    "n_rebuilt": 19,
-    "matched": 16,
-    "match_share": 0.235,
-    "fill_ratio": 0.279,
-    "median_abs_dR": 0.4273,
-    "pnl_ledger_R": 18.127,
-    "pnl_rebuilt_R": -1.665,
-    "open_ledger": false,
-    "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 3.429,
-    "cost_ratio_commission_per_lot": 0.571,
-    "cost_ratio_quote_per_account": 1.0
-   }
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
   }
  ],
- "quarantined": [
-  "XAUUSD.asia@M30#rr=1.5",
-  "XAUUSD.asia@M30#rr=1.5_wait_bars=8",
-  "XAUUSD.asia@M30",
-  "XAUUSD.asia@M30#rr=2.5"
- ],
+ "quarantined": [],
  "unmeasured": [
   {
-   "what": "NZDCHF@M15.clock_transition.p=394e4dea6d7ab1be",
+   "what": "GBPJPY@M30.clock_transition.p=4adaf5ad8c6cd883",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "NZDJPY@M15.clock_transition.p=caeb270d47a4c42f",
+   "what": "GBPMXN@M30.clock_transition.p=37ac1fb1df103a3f",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "USDSGD@M15.clock_transition.p=f8ba88a02f89665b",
+   "what": "SGDJPY@M30.clock_transition.p=37ac1fb1df103a3f",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "AUDCHF@M30.clock_transition.p=a5af4ebc3447cf2a",
+   "what": "USDSGD@M30.clock_transition.p=37ac1fb1df103a3f",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "AUDCHF@M30.clock_transition.p=4adaf5ad8c6cd883",
+   "what": "AUDCAD.clock_transition.p=9574775287408681",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "AUDJPY@M30.clock_transition.p=4adaf5ad8c6cd883",
+   "what": "AUDCAD.clock_transition.p=700d648f0ab81b8d",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "EURCHF@M30.clock_transition.p=37ac1fb1df103a3f",
+   "what": "AUDCHF.clock_transition.p=9574775287408681",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "GBPCAD@M30.clock_transition.p=37ac1fb1df103a3f",
+   "what": "AUDCHF.clock_transition.p=700d648f0ab81b8d",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "XAUUSD.london_am",
+   "what": "XAUUSD.ny_open@M30#rr=1.5",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "XAUUSD.ny_open#rr=1.5",
+   "what": "XAUUSD.ny_open@M30#rr=1.5_wait_bars=8",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "XAUUSD.ny_open",
+   "what": "XAUUSD.ny_open@M30",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "XAUUSD.ny_open#rr=2.5",
+   "what": "XAUUSD.ny_open@M30#rr=2.5",
    "why": "no forward ledger on this box for this row"
+  },
+  {
+   "what": "XNIUSD.relative_value.continuous#peer_symbol=BCHUSD",
+   "why": "no written specification in the spec book for family 'relative_value'"
+  },
+  {
+   "what": "XNIUSD.relative_value.continuous#peer_symbol=ETHUSD",
+   "why": "no written specification in the spec book for family 'relative_value'"
+  },
+  {
+   "what": "XPBUSD.relative_value.continuous#peer_symbol=ETHUSD",
+   "why": "no written specification in the spec book for family 'relative_value'"
+  },
+  {
+   "what": "AUDHUF.macro_conditional.continuous@M15#atr_n=20_regime_high=0.5_rr=2.0_side_in_high=1_ttl_bars=96",
+   "why": "no written specification in the spec book for family 'macro_conditional'"
   }
  ],
  "recorded": {
-  "quarantined": 4,
-  "memory": 4,
-  "candidates": 4648
+  "quarantined": 0,
+  "memory": 0,
+  "candidates": 0
  },
  "cursor": {
-  "forward": 517,
-  "at": "2026-11-29T01:36:48+00:00",
+  "forward": 525,
+  "at": "2026-11-29T02:39:45+00:00",
   "certificates": 1411
  },
  "notes": [],
@@ -475,24 +334,24 @@
    "external_shadow"
   ],
   "bars_read_by_this_module": [
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCHF_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDJPY_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDSGD_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCHF_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCHF_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDJPY_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCHF_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPCAD_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPMXN_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\SGDJPY_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDSGD_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCHF_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCHF_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_M30.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_M30.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_M30.parquet"
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XNIUSD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XNIUSD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XPBUSD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDHUF_M15.parquet"
   ],
   "why": "the lane is handed the written rule, the parameters, the data name and the cost terms; signal, fills, exits and costs are rebuilt here and never imported"
  },
- "seconds": 166.79
+ "seconds": 5.78
 }
