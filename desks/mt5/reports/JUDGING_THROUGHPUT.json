@@ -1,21 +1,21 @@
 {
- "at": "2026-11-29T06:40:02+00:00",
+ "at": "2026-11-29T07:42:59+00:00",
  "status": "MEASURED",
  "box": {
   "cores": 18,
   "market_closed": true,
   "source": "GlobalMemoryStatusEx",
   "total_phys_mb": 98297,
-  "free_phys_mb": 47815,
+  "free_phys_mb": 48033,
   "commit_limit_mb": 262137,
-  "commit_free_mb": 99124,
+  "commit_free_mb": 57159,
   "cpu_source": "psutil",
-  "busy_other_cores": 13.64,
-  "busy_judge_cores": 0.07,
+  "busy_other_cores": 14.3,
+  "busy_judge_cores": 0.03,
   "cpu_sample_s": 1.0,
   "terminal_running": true,
   "gateway_running": true,
-  "n_python": 84,
+  "n_python": 105,
   "terminal_source": "psutil",
   "is_judging_box": true
  },
@@ -39,21 +39,21 @@
   "judge_env_status": "MEASURED",
   "judge_env_reach_rate": 0.45,
   "judge_env_passes_closed": 60,
-  "judge_env_commit_headroom_gb": 84.27,
+  "judge_env_commit_headroom_gb": 67.5,
   "judge_env_commit_ceiling_touched": false,
   "judge_env_torn_frames": 0,
   "judge_env_source": "GAUNTLET_PASSES.json",
   "source_at": "2026-11-27T05:45:14.666680+00:00",
-  "source_age_seconds": 176028.975067,
+  "source_age_seconds": 179830.234411,
   "file_at": "2026-11-29T02:14:17+00:00",
-  "file_age_seconds": 15886.64177,
+  "file_age_seconds": 19687.901123,
   "why": "backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
   "alarm": {
    "code": "JUDGE_SWEEP_STALE",
    "severity": "ALARM",
    "owner": "desks/mt5/scripts/run_sharded_gauntlet.py",
-   "file_age_seconds": 15886.64177,
-   "sweep_age_seconds": 176028.975067,
+   "file_age_seconds": 19687.901123,
+   "sweep_age_seconds": 179830.234411,
    "max_age_seconds": 21600,
    "queue_reads": "UNMEASURED",
    "why": "the file is fresh but the last sweep it reports is older than 6h: the judge has not finished a sweep"
@@ -70,7 +70,7 @@
   "shards_why": "the judge's fail-closed SHARD_PROTOCOL=2 partitions cell-local work across the measured worker allocation and computes program-level gates once on the union",
   "limiting_resource": "backlog_growing",
   "stood_down": false,
-  "why": "cores 18 (reserved 0), memory 31, commit 64 at 768MB a worker; the binding one is backlog_growing",
+  "why": "cores 18 (reserved 0), memory 31, commit 37 at 768MB a worker; the binding one is backlog_growing",
   "baseline": {
    "workers": 10,
    "memory_budget_mb": 8192.0,
@@ -125,12 +125,12 @@
    "status": "FAILED",
    "minutes": 1,
    "task": "MT5-Gauntlet",
-   "next_run_before": "11/29/2026 7:41:00 AM",
+   "next_run_before": "11/29/2026 8:46:00 AM",
    "attempts": [
     "attempt 1: TimeoutExpired: Command '['schtasks', '/Change', '/TN', 'MT5-Gauntlet', '/RI', '1', '/DU', '9999:59']' timed out after 30.0 seconds",
-    "attempt 2: TimeoutExpired: Command '['schtasks', '/Change', '/TN', 'MT5-Gauntlet', '/RI', '1', '/DU', '9999:59']' timed out after 58.7293023999664 seconds"
+    "attempt 2: TimeoutExpired: Command '['schtasks', '/Change', '/TN', 'MT5-Gauntlet', '/RI', '1', '/DU', '9999:59']' timed out after 58.72296850004932 seconds"
    ],
-   "why": "attempt 2: TimeoutExpired: Command '['schtasks', '/Change', '/TN', 'MT5-Gauntlet', '/RI', '1', '/DU', '9999:59']' timed out after 58.7293023999664 seconds",
+   "why": "attempt 2: TimeoutExpired: Command '['schtasks', '/Change', '/TN', 'MT5-Gauntlet', '/RI', '1', '/DU', '9999:59']' timed out after 58.72296850004932 seconds",
    "state_file": "C:\\opt\\quant\\desks\\mt5\\data\\gauntlet_cadence_state.json"
   },
   "process_env": {
@@ -143,8 +143,8 @@
    "code": "JUDGE_SWEEP_STALE",
    "severity": "ALARM",
    "owner": "desks/mt5/scripts/run_sharded_gauntlet.py",
-   "file_age_seconds": 15886.64177,
-   "sweep_age_seconds": 176028.975067,
+   "file_age_seconds": 19687.901123,
+   "sweep_age_seconds": 179830.234411,
    "max_age_seconds": 21600,
    "queue_reads": "UNMEASURED",
    "why": "the file is fresh but the last sweep it reports is older than 6h: the judge has not finished a sweep"
@@ -152,7 +152,7 @@
  ],
  "rule": "throughput is raised from OUTSIDE the sealed gauntlet, never by editing it; the plan is floored at the sealed baseline so this organ can never throttle the judge; the live terminal always wins and standing down means returning to that baseline, not below it",
  "rate": {
-  "at": "2026-11-29T06:39:03+00:00",
+  "at": "2026-11-29T07:42:24+00:00",
   "status": "MEASURED",
   "verdicts": {
    "status": "MEASURED",
@@ -185,12 +185,12 @@
   "created": {
    "status": "MEASURED",
    "counts": {
-    "24h": 10481,
-    "7d": 63960
+    "24h": 10767,
+    "7d": 64239
    },
    "per_hour": {
-    "24h": 436.708,
-    "7d": 380.714
+    "24h": 448.625,
+    "7d": 382.375
    }
   },
   "verdicts_per_hour": 143.125,
@@ -199,7 +199,7 @@
   "first_judged_per_day": 158.0,
   "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
   "coverage_backlog_fresh": false,
-  "created_per_day": 10481.0,
+  "created_per_day": 10767.0,
   "backlog": "UNMEASURED",
   "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
   "eta_to_drain": {
@@ -211,8 +211,8 @@
   "cores_basis": "fixed_reservation",
   "attempt": {
    "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-   "started_at": "2026-11-29T06:38:42+00:00",
-   "pid": 15220
+   "started_at": "2026-11-29T07:41:29+00:00",
+   "pid": 25692
   }
  },
  "blas_single_thread": {
@@ -228,12 +228,12 @@
   "probe_raw_diff": {
    "state": "MEASURED",
    "verdict": "IDENTICAL",
-   "run_id": "c6ca7d076e984a22853685563ad58d1d",
+   "run_id": "6c91a0d0e423467fb5efdb5b6a69728c",
    "binding": false,
-   "n_paths": 1,
+   "n_paths": 3,
    "eigvalsh_moved": true,
-   "max_ulp": 8710747804987403890,
-   "max_abs": 4.759216026863241e+76,
+   "max_ulp": 8703795305117591169,
+   "max_abs": 4.015711973972041e+76,
    "also_in_control": []
   },
   "legacy_switch": {
@@ -251,11 +251,11 @@
    "cpu": "AMD64 AMD64 Family 23 Model 1 Stepping 2, AuthenticAMD"
   }
  },
- "measure_seconds": 82.8,
+ "measure_seconds": 91.3,
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-11-29T06:38:42+00:00",
-  "pid": 15220
+  "started_at": "2026-11-29T07:41:29+00:00",
+  "pid": 25692
  },
- "seconds": 173.0
+ "seconds": 181.4
 }
