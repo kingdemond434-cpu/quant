@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T03:37:00+00:00",
+ "at": "2026-11-29T04:36:59+00:00",
  "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
  "dry_run": false,
  "sharpe_metric_version": "daily-r-per-period-v2",
@@ -27,51 +27,9 @@
  "verdicts": [
   {
    "lane": "certificate",
-   "key": "GBPJPY@M30.clock_transition.p=4adaf5ad8c6cd883",
-   "certificate": "external.GBPJPY@M30.clock_transition.p=4adaf5ad8c6cd883",
-   "fp": "0db6d867091a793c",
-   "symbol": "GBPJPY",
-   "family": "clock_transition",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'clock_transition'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "GBPMXN@M30.clock_transition.p=37ac1fb1df103a3f",
-   "certificate": "external.GBPMXN@M30.clock_transition.p=37ac1fb1df103a3f",
-   "fp": "784b88ed9d373db2",
-   "symbol": "GBPMXN",
-   "family": "clock_transition",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'clock_transition'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "SGDJPY@M30.clock_transition.p=37ac1fb1df103a3f",
-   "certificate": "external.SGDJPY@M30.clock_transition.p=37ac1fb1df103a3f",
-   "fp": "53fd77e3dafb6ba6",
-   "symbol": "SGDJPY",
-   "family": "clock_transition",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'clock_transition'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "USDSGD@M30.clock_transition.p=37ac1fb1df103a3f",
-   "certificate": "external.USDSGD@M30.clock_transition.p=37ac1fb1df103a3f",
-   "fp": "4645a4927804222f",
+   "key": "USDSGD.clock_transition.p=ad090257654a79e1",
+   "certificate": "external.USDSGD.clock_transition.p=ad090257654a79e1",
+   "fp": "8043c3673e75abeb",
    "symbol": "USDSGD",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -83,9 +41,23 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDCAD.clock_transition.p=9574775287408681",
-   "certificate": "external.AUDCAD.clock_transition.p=9574775287408681",
-   "fp": "660b6ee5328b65aa",
+   "key": "USDSGD.clock_transition.p=be9d183e037b3637",
+   "certificate": "external.USDSGD.clock_transition.p=be9d183e037b3637",
+   "fp": "2f2369e2c9b3bf43",
+   "symbol": "USDSGD",
+   "family": "clock_transition",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'clock_transition'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "AUDCAD.clock_transition.p=2defe48a0461e548",
+   "certificate": "external.AUDCAD.clock_transition.p=2defe48a0461e548",
+   "fp": "19056ce3c0364212",
    "symbol": "AUDCAD",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -97,9 +69,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDCAD.clock_transition.p=700d648f0ab81b8d",
-   "certificate": "external.AUDCAD.clock_transition.p=700d648f0ab81b8d",
-   "fp": "489601eefb958554",
+   "key": "AUDCAD.clock_transition.p=cc7629f4faa911ea",
+   "certificate": "external.AUDCAD.clock_transition.p=cc7629f4faa911ea",
+   "fp": "557874a9e7287aa4",
    "symbol": "AUDCAD",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -111,9 +83,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDCHF.clock_transition.p=9574775287408681",
-   "certificate": "external.AUDCHF.clock_transition.p=9574775287408681",
-   "fp": "3bb9557bff380704",
+   "key": "AUDCHF.clock_transition.p=bd9b09a5b8ef5c68",
+   "certificate": "external.AUDCHF.clock_transition.p=bd9b09a5b8ef5c68",
+   "fp": "ea72ef20b17947ce",
    "symbol": "AUDCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -125,10 +97,38 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDCHF.clock_transition.p=700d648f0ab81b8d",
-   "certificate": "external.AUDCHF.clock_transition.p=700d648f0ab81b8d",
-   "fp": "b29f0a1a249312f6",
-   "symbol": "AUDCHF",
+   "key": "EURSGD.clock_transition.p=b3cec3886e68d6ce",
+   "certificate": "external.EURSGD.clock_transition.p=b3cec3886e68d6ce",
+   "fp": "603c66d10b022ae1",
+   "symbol": "EURSGD",
+   "family": "clock_transition",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'clock_transition'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "GBPJPY.clock_transition.p=b95e974aac459e97",
+   "certificate": "external.GBPJPY.clock_transition.p=b95e974aac459e97",
+   "fp": "5aadb62f56d81eb8",
+   "symbol": "GBPJPY",
+   "family": "clock_transition",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'clock_transition'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "NZDCHF.clock_transition.p=b3cec3886e68d6ce",
+   "certificate": "external.NZDCHF.clock_transition.p=b3cec3886e68d6ce",
+   "fp": "72b328fd94e960b0",
+   "symbol": "NZDCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
    "why": [
@@ -139,99 +139,99 @@
   },
   {
    "lane": "forward",
-   "key": "XAUUSD.ny_open@M30#rr=1.5",
-   "symbol": "XAUUSD",
-   "family": "session_range_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XAUUSD.ny_open@M30#rr=1.5_wait_bars=8",
-   "symbol": "XAUUSD",
-   "family": "session_range_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XAUUSD.ny_open@M30",
-   "symbol": "XAUUSD",
-   "family": "session_range_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XAUUSD.ny_open@M30#rr=2.5",
-   "symbol": "XAUUSD",
-   "family": "session_range_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XNIUSD.relative_value.continuous#peer_symbol=BCHUSD",
-   "symbol": "XNIUSD",
-   "family": "relative_value",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'relative_value'"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XNIUSD.relative_value.continuous#peer_symbol=ETHUSD",
-   "symbol": "XNIUSD",
-   "family": "relative_value",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'relative_value'"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XPBUSD.relative_value.continuous#peer_symbol=ETHUSD",
-   "symbol": "XPBUSD",
-   "family": "relative_value",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'relative_value'"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "AUDHUF.macro_conditional.continuous@M15#atr_n=20_regime_high=0.5_rr=2.0_side_in_high=1_ttl_bars=96",
+   "key": "AUDHUF.macro_conditional.continuous@M15#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=1_ttl_bars=96",
    "symbol": "AUDHUF",
+   "family": "macro_conditional",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'macro_conditional'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "CHFDKK.macro_conditional.continuous@M15#atr_n=20_regime_high=0.5_rr=2.0_side_in_high=1_ttl_bars=96",
+   "symbol": "CHFDKK",
+   "family": "macro_conditional",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'macro_conditional'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "CHFDKK.macro_conditional.continuous@M15#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=1_ttl_bars=96",
+   "symbol": "CHFDKK",
+   "family": "macro_conditional",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'macro_conditional'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "CHFHUF.macro_conditional.continuous@M15#atr_n=20_regime_high=0.5_rr=2.0_side_in_high=1_ttl_bars=96",
+   "symbol": "CHFHUF",
+   "family": "macro_conditional",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'macro_conditional'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "CHFHUF.macro_conditional.continuous@M15#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=1_ttl_bars=96",
+   "symbol": "CHFHUF",
+   "family": "macro_conditional",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'macro_conditional'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "CHFNOK.macro_conditional.continuous@M15#atr_n=20_regime_high=0.5_rr=2.0_side_in_high=1_ttl_bars=96",
+   "symbol": "CHFNOK",
+   "family": "macro_conditional",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'macro_conditional'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "CHFNOK.macro_conditional.continuous@M15#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=1_ttl_bars=96",
+   "symbol": "CHFNOK",
+   "family": "macro_conditional",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'macro_conditional'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "CHFPLN.macro_conditional.continuous@M15#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=1_ttl_bars=96",
+   "symbol": "CHFPLN",
    "family": "macro_conditional",
    "verdict": "UNMEASURED",
    "why": [
@@ -245,67 +245,67 @@
  "quarantined": [],
  "unmeasured": [
   {
-   "what": "GBPJPY@M30.clock_transition.p=4adaf5ad8c6cd883",
+   "what": "USDSGD.clock_transition.p=ad090257654a79e1",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "GBPMXN@M30.clock_transition.p=37ac1fb1df103a3f",
+   "what": "USDSGD.clock_transition.p=be9d183e037b3637",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "SGDJPY@M30.clock_transition.p=37ac1fb1df103a3f",
+   "what": "AUDCAD.clock_transition.p=2defe48a0461e548",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "USDSGD@M30.clock_transition.p=37ac1fb1df103a3f",
+   "what": "AUDCAD.clock_transition.p=cc7629f4faa911ea",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "AUDCAD.clock_transition.p=9574775287408681",
+   "what": "AUDCHF.clock_transition.p=bd9b09a5b8ef5c68",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "AUDCAD.clock_transition.p=700d648f0ab81b8d",
+   "what": "EURSGD.clock_transition.p=b3cec3886e68d6ce",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "AUDCHF.clock_transition.p=9574775287408681",
+   "what": "GBPJPY.clock_transition.p=b95e974aac459e97",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "AUDCHF.clock_transition.p=700d648f0ab81b8d",
+   "what": "NZDCHF.clock_transition.p=b3cec3886e68d6ce",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "XAUUSD.ny_open@M30#rr=1.5",
-   "why": "no forward ledger on this box for this row"
+   "what": "AUDHUF.macro_conditional.continuous@M15#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=1_ttl_bars=96",
+   "why": "no written specification in the spec book for family 'macro_conditional'"
   },
   {
-   "what": "XAUUSD.ny_open@M30#rr=1.5_wait_bars=8",
-   "why": "no forward ledger on this box for this row"
+   "what": "CHFDKK.macro_conditional.continuous@M15#atr_n=20_regime_high=0.5_rr=2.0_side_in_high=1_ttl_bars=96",
+   "why": "no written specification in the spec book for family 'macro_conditional'"
   },
   {
-   "what": "XAUUSD.ny_open@M30",
-   "why": "no forward ledger on this box for this row"
+   "what": "CHFDKK.macro_conditional.continuous@M15#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=1_ttl_bars=96",
+   "why": "no written specification in the spec book for family 'macro_conditional'"
   },
   {
-   "what": "XAUUSD.ny_open@M30#rr=2.5",
-   "why": "no forward ledger on this box for this row"
+   "what": "CHFHUF.macro_conditional.continuous@M15#atr_n=20_regime_high=0.5_rr=2.0_side_in_high=1_ttl_bars=96",
+   "why": "no written specification in the spec book for family 'macro_conditional'"
   },
   {
-   "what": "XNIUSD.relative_value.continuous#peer_symbol=BCHUSD",
-   "why": "no written specification in the spec book for family 'relative_value'"
+   "what": "CHFHUF.macro_conditional.continuous@M15#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=1_ttl_bars=96",
+   "why": "no written specification in the spec book for family 'macro_conditional'"
   },
   {
-   "what": "XNIUSD.relative_value.continuous#peer_symbol=ETHUSD",
-   "why": "no written specification in the spec book for family 'relative_value'"
+   "what": "CHFNOK.macro_conditional.continuous@M15#atr_n=20_regime_high=0.5_rr=2.0_side_in_high=1_ttl_bars=96",
+   "why": "no written specification in the spec book for family 'macro_conditional'"
   },
   {
-   "what": "XPBUSD.relative_value.continuous#peer_symbol=ETHUSD",
-   "why": "no written specification in the spec book for family 'relative_value'"
+   "what": "CHFNOK.macro_conditional.continuous@M15#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=1_ttl_bars=96",
+   "why": "no written specification in the spec book for family 'macro_conditional'"
   },
   {
-   "what": "AUDHUF.macro_conditional.continuous@M15#atr_n=20_regime_high=0.5_rr=2.0_side_in_high=1_ttl_bars=96",
+   "what": "CHFPLN.macro_conditional.continuous@M15#atr_n=20_regime_high=0.7_rr=2.0_side_in_high=1_ttl_bars=96",
    "why": "no written specification in the spec book for family 'macro_conditional'"
   }
  ],
@@ -315,8 +315,8 @@
   "candidates": 0
  },
  "cursor": {
-  "forward": 525,
-  "at": "2026-11-29T02:39:45+00:00",
+  "forward": 533,
+  "at": "2026-11-29T03:37:00+00:00",
   "certificates": 1411
  },
  "notes": [],
@@ -334,24 +334,24 @@
    "external_shadow"
   ],
   "bars_read_by_this_module": [
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPMXN_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\SGDJPY_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDSGD_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDSGD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDSGD_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCHF_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCHF_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XNIUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XNIUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XPBUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDHUF_M15.parquet"
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURSGD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCHF_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDHUF_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFDKK_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFDKK_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFHUF_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFHUF_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFPLN_M15.parquet"
   ],
   "why": "the lane is handed the written rule, the parameters, the data name and the cost terms; signal, fills, exits and costs are rebuilt here and never imported"
  },
- "seconds": 5.78
+ "seconds": 7.0
 }
