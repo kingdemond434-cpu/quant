@@ -1,21 +1,21 @@
 {
- "at": "2026-11-29T10:56:02+00:00",
+ "at": "2026-11-29T11:01:04+00:00",
  "incidents": {
   "no_verdict": {
    "open": false,
-   "hours": 18.17,
-   "why": "no new verdict for 18.2h (last 2026-11-28T16:45:55+00:00, gate_verdict_ledger.jsonl); limit 36h"
+   "hours": 18.25,
+   "why": "no new verdict for 18.3h (last 2026-11-28T16:45:55+00:00, gate_verdict_ledger.jsonl); limit 36h"
   },
   "cores_idle": {
    "open": true,
    "low": true,
    "floor": 4.0,
    "docket_depth": null,
-   "busy_judge_cores": 0.02,
-   "busy_other_cores": 14.06,
-   "why": "judge tree at 0.02 cores (others 14.06) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 4.4h (limit 1h)",
+   "busy_judge_cores": 0.08,
+   "busy_other_cores": 15.19,
+   "why": "judge tree at 0.08 cores (others 15.19) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 4.5h (limit 1h)",
    "low_since": "2026-11-29T06:31:10+00:00",
-   "hours": 4.42
+   "hours": 4.5
   },
   "resident_dead": {
    "open": false,
@@ -25,7 +25,7 @@
   },
   "sweep_overdue": {
    "open": false,
-   "hours": 17.76,
+   "hours": 17.84,
    "limit_h": 25.59,
    "why": "17.8h since the last sweep ended (2026-11-28T17:10:44+00:00), status SWEEPING; limit 25.59h"
   },
@@ -44,9 +44,9 @@
   "phase_overrun": {
    "open": true,
    "phase": "merge_and_publish",
-   "hours": 3.7,
+   "hours": 3.79,
    "known_phase": true,
-   "why": "sweep phase merge_and_publish has run 3.7h since 2026-11-29T07:13:51+00:00 (limit 3h)"
+   "why": "sweep phase merge_and_publish has run 3.8h since 2026-11-29T07:13:51+00:00 (limit 3h)"
   },
   "host_unreadable": {
    "open": false,
@@ -91,7 +91,7 @@
  "resident": {
   "status": "SWEEPING",
   "pid": 11904,
-  "heartbeat_utc": "2026-11-29T10:56:02+00:00",
+  "heartbeat_utc": "2026-11-29T11:01:03+00:00",
   "last_sweep_ended_utc": "2026-11-28T17:10:44+00:00",
   "last_rc": 0
  },
