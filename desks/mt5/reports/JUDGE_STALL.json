@@ -1,31 +1,31 @@
 {
- "at": "2026-11-29T19:01:02+00:00",
+ "at": "2026-11-29T19:16:02+00:00",
  "incidents": {
   "no_verdict": {
    "open": false,
-   "hours": 6.56,
-   "why": "no new verdict for 6.6h (last 2026-11-29T12:27:36+00:00, gate_verdict_ledger.jsonl); limit 36h"
+   "hours": 6.81,
+   "why": "no new verdict for 6.8h (last 2026-11-29T12:27:36+00:00, gate_verdict_ledger.jsonl); limit 36h"
   },
   "cores_idle": {
    "open": false,
    "low": false,
    "floor": 4.0,
    "docket_depth": null,
-   "busy_judge_cores": 4.91,
-   "busy_other_cores": 7.47,
-   "why": "judge tree at 4.91 cores (others 7.47) with a docket pending (resident SWEEPING, queue depth None); floor 4"
+   "busy_judge_cores": 4.21,
+   "busy_other_cores": 10.38,
+   "why": "judge tree at 4.21 cores (others 10.38) with a docket pending (resident SWEEPING, queue depth None); floor 4"
   },
   "resident_dead": {
    "open": false,
-   "heartbeat_age_min": 0.5,
+   "heartbeat_age_min": 0.4,
    "pid_alive": true,
-   "why": "resident SWEEPING pid 11904: heartbeat 0.5 min old (limit 10), pid alive"
+   "why": "resident SWEEPING pid 11904: heartbeat 0.4 min old (limit 10), pid alive"
   },
   "sweep_overdue": {
    "open": false,
-   "hours": 6.38,
+   "hours": 6.63,
    "limit_h": 25.59,
-   "why": "6.4h since the last sweep ended (2026-11-29T12:38:02+00:00), status SWEEPING; limit 25.59h"
+   "why": "6.6h since the last sweep ended (2026-11-29T12:38:02+00:00), status SWEEPING; limit 25.59h"
   },
   "zero_judged_sweep": {
    "open": false,
@@ -42,9 +42,9 @@
   "phase_overrun": {
    "open": false,
    "phase": "prewarm",
-   "hours": 6.1,
+   "hours": 6.35,
    "known_phase": true,
-   "why": "sweep phase prewarm has run 6.1h since 2026-11-29T12:55:02+00:00 (limit 18.46h)"
+   "why": "sweep phase prewarm has run 6.4h since 2026-11-29T12:55:02+00:00 (limit 18.46h)"
   },
   "host_unreadable": {
    "open": false,
@@ -89,7 +89,7 @@
  "resident": {
   "status": "SWEEPING",
   "pid": 11904,
-  "heartbeat_utc": "2026-11-29T19:00:32+00:00",
+  "heartbeat_utc": "2026-11-29T19:15:37+00:00",
   "last_sweep_ended_utc": "2026-11-29T12:38:02+00:00",
   "last_rc": 0
  },
