@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-11-28T22:21:57.762595+00:00",
+ "generated_utc": "2026-11-29T05:25:55.133799+00:00",
  "stages": {
   "intake": {
-   "files": 64438,
-   "files_7d": 2507,
+   "files": 64544,
+   "files_7d": 2473,
    "rows_recent_files": 3016
   },
   "proposers": {
@@ -32,8 +32,8 @@
    "candidates": 30560
   },
   "deepening": {
-   "queued": 710,
-   "decided_total": 71442,
+   "queued": 720,
+   "decided_total": 71489,
    "backlog": 0
   },
   "judged": {
@@ -41,25 +41,25 @@
    "unmeasured": 1959
   },
   "certified": {
-   "cells": 13452,
-   "last_certified": "2026-11-24",
-   "certified_last_30d": 12509
+   "cells": 13458,
+   "last_certified": "2026-11-28",
+   "certified_last_30d": 12485
   },
   "forward": {
    "source": "reports/shadow/*_state.json + reports/FORWARD_ENROLMENT.json",
-   "certificates": 13452,
+   "certificates": 13458,
    "banned_family_certificates": 0,
-   "forward_eligible_certificates": 13452,
+   "forward_eligible_certificates": 13458,
    "moat_backup_ledgers": 76,
    "moat_backup_ledgers_updated_7d": 0,
    "clock_rows": 1034,
    "clocks_ticked_24h": 1016,
    "clocks_ticked_7d": 1018,
-   "last_tick": "2026-11-28T22:21:23+00:00",
+   "last_tick": "2026-11-29T05:25:06+00:00",
    "engine_silent_hours": 0.0,
    "n_certificates": 13458,
-   "n_enrolled": 1033,
-   "n_accruing": 450,
+   "n_enrolled": 1039,
+   "n_accruing": 456,
    "n_blocked": 13,
    "n_missing": 0,
    "n_overdue": 0,
@@ -67,7 +67,7 @@
    "blocked_by_status": {
     "IDENTITY_BROKEN": 13
    },
-   "census_at": "2026-11-28T17:18:23+00:00"
+   "census_at": "2026-11-29T00:21:45+00:00"
   },
   "recommendations": {
    "total": 784,
@@ -77,9 +77,9 @@
  },
  "conversion": {
   "intake_to_compiled": 10.1326,
-  "judged_to_certified": 0.0113,
-  "certified_to_forward": 0.0335,
-  "certified_to_clock": 0.0768
+  "judged_to_certified": 0.0114,
+  "certified_to_forward": 0.0339,
+  "certified_to_clock": 0.0772
  },
  "bottleneck": "none obvious"
 }
