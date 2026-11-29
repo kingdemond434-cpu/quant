@@ -1679,7 +1679,11 @@ def main(argv: list[str] | None = None) -> int:
     from prop.tradelocker_venue import TradeLockerVenue
 
     armed = bool(args.armed or ARMED_MARKER.exists())
-    venue = TradeLockerVenue().connect()
+    try:
+        venue = TradeLockerVenue().connect()
+    except Exception as exc:  # the reason is recorded BEFORE the early exit (root: silent 1s)
+        _venue_down(exc, armed=armed)
+        return 1
     doc = run(venue, armed=armed, entry_enabled=args.enable_certified_entries)
     doc["armed_by"] = ("--armed" if args.armed else
                        f"{ARMED_MARKER.name} present" if ARMED_MARKER.exists() else "not armed")
@@ -1698,6 +1702,37 @@ def main(argv: list[str] | None = None) -> int:
     else:
         print(f"  {doc.get('why', g.get('why'))}")
     return 0
+
+
+def fx_week_closed(now: datetime) -> bool:
+    """FX and gold are shut from Friday 21:00 UTC to Sunday 22:00 UTC (approximate, UTC). Used
+    only to LABEL a failure, never to excuse one: the exit code stays 1 either way."""
+    wd, h = now.weekday(), now.hour
+    return wd == 5 or (wd == 4 and h >= 21) or (wd == 6 and h < 22)
+
+
+def venue_reason(exc: BaseException) -> str:
+    """The venue's own refusal text (VenueError messages are written never to carry a value);
+    any other exception is named by type only, since its text could hold anything."""
+    from prop.tradelocker_venue import VenueError
+
+    return str(exc)[:300] if isinstance(exc, VenueError) else type(exc).__name__
+
+
+def _venue_down(exc: BaseException, *, armed: bool) -> None:
+    """E8-Executor exited 1 with no artifact (2026-11-29 09:45 box time): process_health could
+    only say "the script returned 1". Write why, and whether the market was shut anyway."""
+    at = datetime.now(UTC)
+    closed = fx_week_closed(at)
+    doc = {"at": at.isoformat(), "status": "VENUE_UNAVAILABLE", "armed": armed,
+           "why": venue_reason(exc), "market_closed": closed,
+           "class": "VENUE_DOWN_MARKET_CLOSED" if closed else "VENUE_DOWN_MARKET_OPEN",
+           "guard": None, "sleeves": []}
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    tmp = OUT.with_suffix(".tmp")
+    tmp.write_text(json.dumps(doc, indent=1), encoding="utf-8")
+    tmp.replace(OUT)
+    print(f"E8 {'ARMED' if armed else 'SHADOW'}: VENUE_UNAVAILABLE ({doc['class']}): {doc['why']}")
 
 
 if __name__ == "__main__":

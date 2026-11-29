@@ -3758,7 +3758,8 @@ def main(argv: list[str] | None = None) -> int:
         venue = TradeLockerVenue(creds=load_credentials()).connect()
     except Exception as exc:
         log(f"venue unavailable ({type(exc).__name__}: {exc})")
-        _failed_pass("VENUE_UNAVAILABLE", armed=armed)
+        from prop.e8_executor import venue_reason
+        _failed_pass("VENUE_UNAVAILABLE", armed=armed, why=venue_reason(exc))
         mt5.shutdown()
         return 1
     try:
@@ -3787,7 +3788,13 @@ def main(argv: list[str] | None = None) -> int:
     return 0
 
 
-def _failed_pass(status: str, *, armed: bool) -> None:
+def _week_closed(at: datetime) -> bool:
+    from prop.e8_executor import fx_week_closed
+
+    return fx_week_closed(at)
+
+
+def _failed_pass(status: str, *, armed: bool, why: str | None = None) -> None:
     """Publish connection failure without altering durable window/order state."""
     at = datetime.now(UTC)
     e8_evidence.bind_account(e8_evidence.UNMEASURED)
@@ -3798,7 +3805,9 @@ def _failed_pass(status: str, *, armed: bool) -> None:
                                      "status": status, "armed": armed,
                                      "placed": [], "actions": [], "skipped": [],
                                      "host": (beat or {}).get("host"),
-                                     "why": "connection failed; no placement evaluated"}), "utf-8")
+                                     "why": "connection failed; no placement evaluated",
+                                     "detail": why,
+                                     "market_closed": _week_closed(at)}), "utf-8")
     temporary.replace(OUT)
 
 
