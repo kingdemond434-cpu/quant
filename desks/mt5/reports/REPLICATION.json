@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T13:37:14+00:00",
+ "at": "2026-11-30T14:39:11+00:00",
  "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
  "dry_run": false,
  "sharpe_metric_version": "daily-r-per-period-v2",
@@ -27,9 +27,9 @@
  "verdicts": [
   {
    "lane": "certificate",
-   "key": "AUDSGD.formula.p=220b785f4344fb92",
-   "certificate": "external.AUDSGD.formula.p=220b785f4344fb92",
-   "fp": "485d3b079aa118cc",
+   "key": "AUDSGD.formula.p=580591779af10834",
+   "certificate": "external.AUDSGD.formula.p=580591779af10834",
+   "fp": "87e49e8ae3e99dd7",
    "symbol": "AUDSGD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -41,9 +41,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDSGD.formula.p=cdf19c4539c7f466",
-   "certificate": "external.AUDSGD.formula.p=cdf19c4539c7f466",
-   "fp": "de8cd9a2eb88ce13",
+   "key": "AUDSGD.formula.p=b52253cb9e2f4606",
+   "certificate": "external.AUDSGD.formula.p=b52253cb9e2f4606",
+   "fp": "30ffcc6b31c65949",
    "symbol": "AUDSGD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -55,9 +55,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDSGD.formula.p=3673b2e539f6a5f7",
-   "certificate": "external.AUDSGD.formula.p=3673b2e539f6a5f7",
-   "fp": "5a911e1402442353",
+   "key": "AUDSGD.formula.p=76c922bb503aa08f",
+   "certificate": "external.AUDSGD.formula.p=76c922bb503aa08f",
+   "fp": "a31cbdf6432f7aeb",
    "symbol": "AUDSGD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -69,9 +69,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDSGD.formula.p=a79b2e933a41e04d",
-   "certificate": "external.AUDSGD.formula.p=a79b2e933a41e04d",
-   "fp": "9b57934c59a1cdce",
+   "key": "AUDSGD.formula.p=78bbdf66914101f7",
+   "certificate": "external.AUDSGD.formula.p=78bbdf66914101f7",
+   "fp": "c480433037b82c28",
    "symbol": "AUDSGD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -83,9 +83,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDSGD.formula.p=ca4de3d016961068",
-   "certificate": "external.AUDSGD.formula.p=ca4de3d016961068",
-   "fp": "cde6f9c6f5dc2442",
+   "key": "AUDSGD.formula.p=8906661d37fec5be",
+   "certificate": "external.AUDSGD.formula.p=8906661d37fec5be",
+   "fp": "e2ef434e368f3a72",
    "symbol": "AUDSGD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -97,9 +97,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDSGD.formula.p=3776f1212d435f77",
-   "certificate": "external.AUDSGD.formula.p=3776f1212d435f77",
-   "fp": "beceb8cae9d68ca7",
+   "key": "AUDSGD.formula.p=a9ef82a4f6efe498",
+   "certificate": "external.AUDSGD.formula.p=a9ef82a4f6efe498",
+   "fp": "f429edf30773643f",
    "symbol": "AUDSGD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -111,9 +111,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDSGD.formula.p=deeee9063eaa5015",
-   "certificate": "external.AUDSGD.formula.p=deeee9063eaa5015",
-   "fp": "be2a9564a9b819bd",
+   "key": "AUDSGD.formula.p=a871e4548fc2a4d0",
+   "certificate": "external.AUDSGD.formula.p=a871e4548fc2a4d0",
+   "fp": "7f666d279322c2a2",
    "symbol": "AUDSGD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -125,9 +125,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDSGD.formula.p=b63fba1cb92a7d93",
-   "certificate": "external.AUDSGD.formula.p=b63fba1cb92a7d93",
-   "fp": "9a10fa7976777dcb",
+   "key": "AUDSGD.formula.p=096ecb90934af2d0",
+   "certificate": "external.AUDSGD.formula.p=096ecb90934af2d0",
+   "fp": "70bfc397e930a25b",
    "symbol": "AUDSGD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -139,99 +139,99 @@
   },
   {
    "lane": "forward",
-   "key": "GBPUSD.range_reversion.continuous",
-   "symbol": "GBPUSD",
-   "family": "session_range_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "NZDHUF.carry.continuous",
-   "symbol": "NZDHUF",
-   "family": "session_range_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "NZDJPY.joint_genome.continuous",
-   "symbol": "NZDJPY",
-   "family": "session_range_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "NZDJPY.turn_of_month.continuous",
-   "symbol": "NZDJPY",
-   "family": "session_range_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "NZDSGD.vol_transition.continuous",
-   "symbol": "NZDSGD",
-   "family": "session_range_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "SGDJPY.vol_transition.continuous",
-   "symbol": "SGDJPY",
-   "family": "session_range_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "USDCHF.range_reversion.continuous",
-   "symbol": "USDCHF",
-   "family": "session_range_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "USDMXN.carry.continuous",
+   "key": "USDMXN.range_reversion.continuous",
    "symbol": "USDMXN",
+   "family": "session_range_breakout",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no forward ledger on this box for this row"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "USDNOK.carry.continuous",
+   "symbol": "USDNOK",
+   "family": "session_range_breakout",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no forward ledger on this box for this row"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "USDNOK.range_reversion.continuous",
+   "symbol": "USDNOK",
+   "family": "session_range_breakout",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no forward ledger on this box for this row"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "USDTHB.multi_speed_trend.continuous",
+   "symbol": "USDTHB",
+   "family": "session_range_breakout",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no forward ledger on this box for this row"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "USDZAR.carry.continuous",
+   "symbol": "USDZAR",
+   "family": "session_range_breakout",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no forward ledger on this box for this row"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "USDZAR.range_reversion.continuous",
+   "symbol": "USDZAR",
+   "family": "session_range_breakout",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no forward ledger on this box for this row"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "XBRUSD.carry.continuous",
+   "symbol": "XBRUSD",
+   "family": "session_range_breakout",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no forward ledger on this box for this row"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "XBRUSD.level_breakout.continuous",
+   "symbol": "XBRUSD",
    "family": "session_range_breakout",
    "verdict": "UNMEASURED",
    "why": [
@@ -245,67 +245,67 @@
  "quarantined": [],
  "unmeasured": [
   {
-   "what": "AUDSGD.formula.p=220b785f4344fb92",
+   "what": "AUDSGD.formula.p=580591779af10834",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDSGD.formula.p=cdf19c4539c7f466",
+   "what": "AUDSGD.formula.p=b52253cb9e2f4606",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDSGD.formula.p=3673b2e539f6a5f7",
+   "what": "AUDSGD.formula.p=76c922bb503aa08f",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDSGD.formula.p=a79b2e933a41e04d",
+   "what": "AUDSGD.formula.p=78bbdf66914101f7",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDSGD.formula.p=ca4de3d016961068",
+   "what": "AUDSGD.formula.p=8906661d37fec5be",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDSGD.formula.p=3776f1212d435f77",
+   "what": "AUDSGD.formula.p=a9ef82a4f6efe498",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDSGD.formula.p=deeee9063eaa5015",
+   "what": "AUDSGD.formula.p=a871e4548fc2a4d0",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDSGD.formula.p=b63fba1cb92a7d93",
+   "what": "AUDSGD.formula.p=096ecb90934af2d0",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "GBPUSD.range_reversion.continuous",
+   "what": "USDMXN.range_reversion.continuous",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "NZDHUF.carry.continuous",
+   "what": "USDNOK.carry.continuous",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "NZDJPY.joint_genome.continuous",
+   "what": "USDNOK.range_reversion.continuous",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "NZDJPY.turn_of_month.continuous",
+   "what": "USDTHB.multi_speed_trend.continuous",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "NZDSGD.vol_transition.continuous",
+   "what": "USDZAR.carry.continuous",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "SGDJPY.vol_transition.continuous",
+   "what": "USDZAR.range_reversion.continuous",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "USDCHF.range_reversion.continuous",
+   "what": "XBRUSD.carry.continuous",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "USDMXN.carry.continuous",
+   "what": "XBRUSD.level_breakout.continuous",
    "why": "no forward ledger on this box for this row"
   }
  ],
@@ -315,8 +315,8 @@
   "candidates": 0
  },
  "cursor": {
-  "forward": 797,
-  "at": "2026-11-30T12:39:23+00:00",
+  "forward": 805,
+  "at": "2026-11-30T13:37:14+00:00",
   "certificates": 1411
  },
  "notes": [],
@@ -342,16 +342,16 @@
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDSGD_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDSGD_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDSGD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDHUF_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDSGD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\SGDJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDCHF_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDMXN_H1.parquet"
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDMXN_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDNOK_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDNOK_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDTHB_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDZAR_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDZAR_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XBRUSD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XBRUSD_H1.parquet"
   ],
   "why": "the lane is handed the written rule, the parameters, the data name and the cost terms; signal, fills, exits and costs are rebuilt here and never imported"
  },
- "seconds": 6.13
+ "seconds": 22.61
 }
