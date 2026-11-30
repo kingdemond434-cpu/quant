@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-11-30T16:47:59+00:00",
- "at": "2026-11-30T16:47:59+00:00",
+ "generated_utc": "2026-11-30T17:54:02+00:00",
+ "at": "2026-11-30T17:54:02+00:00",
  "host": "vmi3571445",
  "trading_host": "vmi3571445",
  "machine_id": "bd8613f9-2e5f-4bfa-863a-de86dba8e6a8",
@@ -17,12 +17,12 @@
  },
  "counts_toward_done": false,
  "counts_toward_done_why": "no trading-box id is recorded in config/trading_host.json -- hostname fallback: vmi3571445 matches vmi3571445, reported, never taken as the identity",
- "n_ok": 22,
+ "n_ok": 16,
  "layers": {
   "S01": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/TRUTH_KERNEL.json",
-   "age_h": 1.54,
+   "age_h": 1.1,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
@@ -41,84 +41,84 @@
   "S04": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/MARKET.json",
-   "age_h": 238.07,
+   "age_h": 239.17,
    "verdict": "UNMEASURED",
-   "why": "artifact 238.07h old (limit 6.0h)"
+   "why": "artifact 239.17h old (limit 6.0h)"
   },
   "S05": {
-   "ok": true,
+   "ok": false,
    "artifact": "desks/mt5/reports/tier_s/GENOMES.json",
-   "age_h": 5.04,
+   "age_h": 6.14,
    "verdict": "UNMEASURED",
-   "why": "fresh artifact, contract not rejected"
+   "why": "artifact 6.14h old (limit 6.0h)"
   },
   "S06": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/QD.json",
-   "age_h": 3.1,
+   "age_h": 4.2,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S07": {
-   "ok": true,
+   "ok": false,
    "artifact": "desks/mt5/reports/tier_s/GENOMES.json",
-   "age_h": 5.04,
+   "age_h": 6.14,
    "verdict": "UNMEASURED",
-   "why": "fresh artifact, contract not rejected"
+   "why": "artifact 6.14h old (limit 6.0h)"
   },
   "S08": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/MARKET.json",
-   "age_h": 238.07,
+   "age_h": 239.17,
    "verdict": "UNMEASURED",
-   "why": "artifact 238.07h old (limit 6.0h)"
+   "why": "artifact 239.17h old (limit 6.0h)"
   },
   "S09": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/RED_QUEEN.json",
-   "age_h": 1.54,
+   "age_h": 1.1,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S10": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/IMMUNE.json",
-   "age_h": 1.54,
+   "age_h": 1.1,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S11": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/ONLINE_FDR.json",
-   "age_h": 1.54,
+   "age_h": 1.1,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S12": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/FIREWALL.json",
-   "age_h": 1.54,
+   "age_h": 1.1,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S13": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/FAILURE_MEMORY.json",
-   "age_h": 238.07,
+   "age_h": 239.17,
    "verdict": "UNMEASURED",
-   "why": "artifact 238.07h old (limit 6.0h)"
+   "why": "artifact 239.17h old (limit 6.0h)"
   },
   "S14": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/TOPOLOGY.json",
-   "age_h": 3.1,
+   "age_h": 4.2,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S15": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/TOPOLOGY.json",
-   "age_h": 3.1,
+   "age_h": 4.2,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
@@ -129,18 +129,18 @@
    "why": "artifact absent on this host"
   },
   "S17": {
-   "ok": true,
+   "ok": false,
    "artifact": "desks/mt5/reports/tier_s/THEORY.json",
-   "age_h": 5.04,
+   "age_h": 6.14,
    "verdict": "UNMEASURED",
-   "why": "fresh artifact, contract not rejected"
+   "why": "artifact 6.14h old (limit 6.0h)"
   },
   "S18": {
-   "ok": true,
+   "ok": false,
    "artifact": "desks/mt5/reports/tier_s/THEORY.json",
-   "age_h": 5.04,
+   "age_h": 6.14,
    "verdict": "UNMEASURED",
-   "why": "fresh artifact, contract not rejected"
+   "why": "artifact 6.14h old (limit 6.0h)"
   },
   "S19": {
    "ok": false,
@@ -151,28 +151,28 @@
   "S20": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/REVIEW.json",
-   "age_h": 0.18,
+   "age_h": 0.24,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S21": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/TEST_INVENTION.json",
-   "age_h": 1.54,
+   "age_h": 1.1,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S22": {
-   "ok": true,
+   "ok": false,
    "artifact": "desks/mt5/reports/tier_s/GRAMMAR.json",
-   "age_h": 5.04,
+   "age_h": 6.14,
    "verdict": "UNMEASURED",
-   "why": "fresh artifact, contract not rejected"
+   "why": "artifact 6.14h old (limit 6.0h)"
   },
   "S23": {
    "ok": true,
    "artifact": "desks/mt5/reports/EXECUTION_SCIENCE.json",
-   "age_h": 1.73,
+   "age_h": 2.83,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
@@ -191,14 +191,14 @@
   "S26": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/PREDICTIONS.json",
-   "age_h": 238.07,
+   "age_h": 239.17,
    "verdict": "UNMEASURED",
    "why": "the organ raised: its artifact is an ERROR record"
   },
   "S27": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/PREDICTIONS.json",
-   "age_h": 238.07,
+   "age_h": 239.17,
    "verdict": "UNMEASURED",
    "why": "the organ raised: its artifact is an ERROR record"
   },
@@ -229,21 +229,21 @@
   "S32": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/REVIEW.json",
-   "age_h": 0.18,
+   "age_h": 0.24,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S33": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/RED_QUEEN.json",
-   "age_h": 1.54,
+   "age_h": 1.1,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S34": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/IMMUNE.json",
-   "age_h": 1.54,
+   "age_h": 1.1,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
@@ -268,7 +268,7 @@
   "S38": {
    "ok": true,
    "artifact": "desks/mt5/reports/REPLICATION.json",
-   "age_h": 0.18,
+   "age_h": 0.24,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
@@ -281,9 +281,9 @@
   "S40": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/MARKET.json",
-   "age_h": 238.07,
+   "age_h": 239.17,
    "verdict": "UNMEASURED",
-   "why": "artifact 238.07h old (limit 6.0h)"
+   "why": "artifact 239.17h old (limit 6.0h)"
   },
   "S41": {
    "ok": false,
@@ -304,23 +304,23 @@
    "why": "artifact absent on this host"
   },
   "S44": {
-   "ok": true,
+   "ok": false,
    "artifact": "desks/mt5/reports/tier_s/GRAMMAR.json",
-   "age_h": 5.04,
+   "age_h": 6.14,
    "verdict": "UNMEASURED",
-   "why": "fresh artifact, contract not rejected"
+   "why": "artifact 6.14h old (limit 6.0h)"
   },
   "S45": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/FAILURE_MEMORY.json",
-   "age_h": 238.07,
+   "age_h": 239.17,
    "verdict": "UNMEASURED",
-   "why": "artifact 238.07h old (limit 6.0h)"
+   "why": "artifact 239.17h old (limit 6.0h)"
   },
   "S46": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/TRUTH_KERNEL.json",
-   "age_h": 1.54,
+   "age_h": 1.1,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   }
@@ -335,19 +335,19 @@
   "ONLINE_FDR_ROWS": {
    "exists": true,
    "bytes": 5292234,
-   "sha256": "983b1e58c58c62041ec67159880793e449eee415b3a777e1522f76ad997181a3",
-   "stamp": "2026-11-30T15:15:53+00:00",
+   "sha256": "3db668b6267329b6db42239667d888169e9aafe22ca856fd155a9a7ec9f37b26",
+   "stamp": "2026-11-30T16:47:59+00:00",
    "head": {
-    "generated_utc": "2026-11-30T15:15:53.305368+00:00",
+    "generated_utc": "2026-11-30T16:47:59.730089+00:00",
     "n_over_budget": 500,
     "n_certified": 13458
    }
   },
   "IMMUNE": {
    "exists": true,
-   "bytes": 8248,
-   "sha256": "b83545e9cdb819456cbdb8dba245ff8d6d6b18c073e7c8c551406b3379036aa2",
-   "stamp": "2026-11-30T15:15:53+00:00",
+   "bytes": 8237,
+   "sha256": "dd0daff66e8a872b78b972e24d1f5a351dc98f824c0259cbb550c4c52ea5f2e7",
+   "stamp": "2026-11-30T16:47:59+00:00",
    "head": {
     "n_score": 6,
     "n_production": 11,
@@ -359,8 +359,8 @@
     "floor": 0.9,
     "n_validator": 20,
     "n_metric": 9,
-    "generated_utc": "2026-11-30T15:15:53.305368+00:00",
-    "seconds": 67.866
+    "generated_utc": "2026-11-30T16:47:59.730089+00:00",
+    "seconds": 113.622
    }
   },
   "allocator_tilts": {
@@ -384,11 +384,11 @@
   },
   "door_verdicts": {
    "exists": true,
-   "bytes": 3357111,
-   "sha256": "059a3338508ef5931253505e8017d87135daadb04749f7d66c1a16cdff8496da",
-   "stamp": "2026-11-30T16:37:18+00:00",
+   "bytes": 3357140,
+   "sha256": "d98bf7766ac6e8cec5bc98ceb7fd2512940dac001f95c603eb42fc4db1e39e19",
+   "stamp": "2026-11-30T17:39:54+00:00",
    "head": {
-    "generated_utc": "2026-11-30T16:37:18.816649+00:00",
+    "generated_utc": "2026-11-30T17:39:54.752807+00:00",
     "n_rows": 13458,
     "consumer": "libs/tiers/promotion_authority.py block()"
    }
@@ -399,10 +399,10 @@
   "live_door": {
    "exists": true,
    "bytes": 185,
-   "sha256": "13d2360c6905162b81bf2f0752eb7d81e987305f5bf458e9b3d6b3107caafe74",
-   "stamp": "2026-11-30T16:37:18+00:00",
+   "sha256": "6c9e730bf0b71854b84775e7aa36829b9308d98a27e95ae8888574571c9bb44c",
+   "stamp": "2026-11-30T17:39:54+00:00",
    "head": {
-    "generated_utc": "2026-11-30T16:37:18.816649+00:00",
+    "generated_utc": "2026-11-30T17:39:54.752807+00:00",
     "n_live": 0,
     "n_rows": 0,
     "consumer": "research/promoter.py automatic retirement (desktop batch: promoter.py is sealed)"
@@ -411,12 +411,12 @@
   "PROMOTION_FREEZE": {
    "exists": true,
    "bytes": 389,
-   "sha256": "01b4e96a33af16c5a5605924e71daf7069b57502e0388799948b41db77aefa56",
-   "stamp": "2026-11-30T15:33:07+00:00",
+   "sha256": "89b1beac98fdd25391661d28d013e6a525d7e39e1a2db2dc58271c322e2cc584",
+   "stamp": "2026-11-30T17:06:24+00:00",
    "head": {
     "verdict": "OK",
     "why": null,
-    "at": "2026-11-30T15:15:53.305368+00:00",
+    "at": "2026-11-30T16:47:59.730089+00:00",
     "judge": "production:f56bc72fc5532a67",
     "consumer": "research/promoter.py tier_s_block (libs/tiers/promotion_authority.py): a production-judged DROP withholds new live rows",
     "immune_score": 1.0,
@@ -428,11 +428,11 @@
   },
   "REPLICATION": {
    "exists": true,
-   "bytes": 9994,
-   "sha256": "0e92d329ed9ae9e9930d88e8256156765a6edb725a4e58cd3d47558ad2eeb2d8",
-   "stamp": "2026-11-30T16:37:14+00:00",
+   "bytes": 10427,
+   "sha256": "4aca742c6e8a1e7b8cb47eb54c07a4c575168a5906ebc5c8aa142840a2202e4e",
+   "stamp": "2026-11-30T17:39:34+00:00",
    "head": {
-    "at": "2026-11-30T16:37:14+00:00",
+    "at": "2026-11-30T17:39:33+00:00",
     "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
     "dry_run": false,
     "sharpe_metric_version": "daily-r-per-period-v2",
@@ -446,7 +446,7 @@
     "n_cursor": 3,
     "n_notes": 0,
     "n_independence": 3,
-    "seconds": 6.8
+    "seconds": 12.39
    }
   }
  }
