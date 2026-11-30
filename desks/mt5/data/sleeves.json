@@ -59314,7 +59314,207 @@
       "retired_by": "live_policy",
       "canonical_identity": "btcusd|cross_asset_residual|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+    },
+    {
+      "name": "GBPNOK.overnight_gap_decay.asia#session=overlap",
+      "symbol": "GBPNOK",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 205.8h old and its admission scan 208.7h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "RETIRED",
+      "promoted_at": "2026-11-30T02:43:52+00:00",
+      "shadow_exp": 0.5684748086974962,
+      "family": "overnight_gap_decay",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPNOK.overnight_gap_decay.asia#session=overlap",
+      "sleeve_id": "2292ec1ca7c68798f4c8",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "session": "overlap"
+      },
+      "exec": "family_market",
+      "retired_at": "2026-11-30T02:43:58+00:00",
+      "retire_reason": "GBPNOK is outside the live sleeve universe ['EURILS', 'EURZAR', 'USDJPY', 'USDNOK', 'XAUUSD'] -- principal 2026-09-24: the gold-only restriction on the live account is LIFTED (it existed because gold was the profitable book, not because gold was the only permitted instrument); the 'discovered' family ban STANDS permanently; add ONE yen cross -- the best of the four on maximum growth -- rather than all four, because EURJPY/GBPJPY correlate +0.891 and four yen crosses are barely two independent bets, while gold against that block is -0.117",
+      "retired_by": "live_policy"
+    },
+    {
+      "name": "GBPNOK.overnight_gap_decay.asia#representation=price_only_session=overlap",
+      "symbol": "GBPNOK",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 205.8h old and its admission scan 208.7h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "RETIRED",
+      "promoted_at": "2026-11-30T02:43:53+00:00",
+      "shadow_exp": 0.5684748086974962,
+      "family": "overnight_gap_decay",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPNOK.overnight_gap_decay.asia#representation=price_only_session=overlap",
+      "sleeve_id": "c775df71a5c5cac010be",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "representation": "price_only",
+        "session": "overlap"
+      },
+      "exec": "family_market",
+      "retired_at": "2026-11-30T02:43:58+00:00",
+      "retire_reason": "GBPNOK is outside the live sleeve universe ['EURILS', 'EURZAR', 'USDJPY', 'USDNOK', 'XAUUSD'] -- principal 2026-09-24: the gold-only restriction on the live account is LIFTED (it existed because gold was the profitable book, not because gold was the only permitted instrument); the 'discovered' family ban STANDS permanently; add ONE yen cross -- the best of the four on maximum growth -- rather than all four, because EURJPY/GBPJPY correlate +0.891 and four yen crosses are barely two independent bets, while gold against that block is -0.117",
+      "retired_by": "live_policy"
+    },
+    {
+      "name": "GBPNOK.overnight_gap_decay.asia#session=asia",
+      "symbol": "GBPNOK",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 205.8h old and its admission scan 208.7h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "RETIRED",
+      "promoted_at": "2026-11-30T02:43:54+00:00",
+      "shadow_exp": 0.5684748086974962,
+      "family": "overnight_gap_decay",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPNOK.overnight_gap_decay.asia#session=asia",
+      "sleeve_id": "827041fadbc1548baf9d",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "session": "asia"
+      },
+      "exec": "family_market",
+      "retired_at": "2026-11-30T02:43:58+00:00",
+      "retire_reason": "GBPNOK is outside the live sleeve universe ['EURILS', 'EURZAR', 'USDJPY', 'USDNOK', 'XAUUSD'] -- principal 2026-09-24: the gold-only restriction on the live account is LIFTED (it existed because gold was the profitable book, not because gold was the only permitted instrument); the 'discovered' family ban STANDS permanently; add ONE yen cross -- the best of the four on maximum growth -- rather than all four, because EURJPY/GBPJPY correlate +0.891 and four yen crosses are barely two independent bets, while gold against that block is -0.117",
+      "retired_by": "live_policy"
+    },
+    {
+      "name": "GBPNOK.overnight_gap_decay.asia#selector=asia",
+      "symbol": "GBPNOK",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 205.8h old and its admission scan 208.7h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "RETIRED",
+      "promoted_at": "2026-11-30T02:43:55+00:00",
+      "shadow_exp": 0.5684748086974962,
+      "family": "overnight_gap_decay",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPNOK.overnight_gap_decay.asia#selector=asia",
+      "sleeve_id": "145aea2825b186e288ee",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "selector": "asia"
+      },
+      "exec": "family_market",
+      "retired_at": "2026-11-30T02:43:58+00:00",
+      "retire_reason": "GBPNOK is outside the live sleeve universe ['EURILS', 'EURZAR', 'USDJPY', 'USDNOK', 'XAUUSD'] -- principal 2026-09-24: the gold-only restriction on the live account is LIFTED (it existed because gold was the profitable book, not because gold was the only permitted instrument); the 'discovered' family ban STANDS permanently; add ONE yen cross -- the best of the four on maximum growth -- rather than all four, because EURJPY/GBPJPY correlate +0.891 and four yen crosses are barely two independent bets, while gold against that block is -0.117",
+      "retired_by": "live_policy"
+    },
+    {
+      "name": "GBPNOK.overnight_gap_decay.asia#selector=asia_session=asia",
+      "symbol": "GBPNOK",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 205.8h old and its admission scan 208.7h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "RETIRED",
+      "promoted_at": "2026-11-30T02:43:56+00:00",
+      "shadow_exp": 0.5684748086974962,
+      "family": "overnight_gap_decay",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPNOK.overnight_gap_decay.asia#selector=asia_session=asia",
+      "sleeve_id": "fe5bb00d747de5bad053",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "selector": "asia",
+        "session": "asia"
+      },
+      "exec": "family_market",
+      "retired_at": "2026-11-30T02:43:58+00:00",
+      "retire_reason": "GBPNOK is outside the live sleeve universe ['EURILS', 'EURZAR', 'USDJPY', 'USDNOK', 'XAUUSD'] -- principal 2026-09-24: the gold-only restriction on the live account is LIFTED (it existed because gold was the profitable book, not because gold was the only permitted instrument); the 'discovered' family ban STANDS permanently; add ONE yen cross -- the best of the four on maximum growth -- rather than all four, because EURJPY/GBPJPY correlate +0.891 and four yen crosses are barely two independent bets, while gold against that block is -0.117",
+      "retired_by": "live_policy"
+    },
+    {
+      "name": "GBPNOK.overnight_gap_decay.asia#representation=price_only_session=asia",
+      "symbol": "GBPNOK",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 205.8h old and its admission scan 208.7h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "RETIRED",
+      "promoted_at": "2026-11-30T02:43:57+00:00",
+      "shadow_exp": 0.5684748086974962,
+      "family": "overnight_gap_decay",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPNOK.overnight_gap_decay.asia#representation=price_only_session=asia",
+      "sleeve_id": "8dc0b8dd55c7078dc1e0",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "representation": "price_only",
+        "session": "asia"
+      },
+      "exec": "family_market",
+      "retired_at": "2026-11-30T02:43:58+00:00",
+      "retire_reason": "GBPNOK is outside the live sleeve universe ['EURILS', 'EURZAR', 'USDJPY', 'USDNOK', 'XAUUSD'] -- principal 2026-09-24: the gold-only restriction on the live account is LIFTED (it existed because gold was the profitable book, not because gold was the only permitted instrument); the 'discovered' family ban STANDS permanently; add ONE yen cross -- the best of the four on maximum growth -- rather than all four, because EURJPY/GBPJPY correlate +0.891 and four yen crosses are barely two independent bets, while gold against that block is -0.117",
+      "retired_by": "live_policy"
     }
-  ],
-  "identity_stamped_at": "2026-11-27T13:04:52+00:00"
+  ]
 }
