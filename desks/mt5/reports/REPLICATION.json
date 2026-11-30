@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T06:37:25+00:00",
+ "at": "2026-11-30T07:37:19+00:00",
  "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
  "dry_run": false,
  "sharpe_metric_version": "daily-r-per-period-v2",
@@ -27,9 +27,9 @@
  "verdicts": [
   {
    "lane": "certificate",
-   "key": "AUDCAD.formula.p=4827a08cb1fc2ef9",
-   "certificate": "external.AUDCAD.formula.p=4827a08cb1fc2ef9",
-   "fp": "05d23883ea0b8231",
+   "key": "AUDCAD.formula.p=11c434f085c55700",
+   "certificate": "external.AUDCAD.formula.p=11c434f085c55700",
+   "fp": "d0d60a86133bbae8",
    "symbol": "AUDCAD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -41,9 +41,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDCAD.formula.p=51c25f621c24d896",
-   "certificate": "external.AUDCAD.formula.p=51c25f621c24d896",
-   "fp": "dad4de61bd3350d8",
+   "key": "AUDCAD.formula.p=8cbacdeb1d06c531",
+   "certificate": "external.AUDCAD.formula.p=8cbacdeb1d06c531",
+   "fp": "8f2cb5cb2b774ebe",
    "symbol": "AUDCAD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -55,9 +55,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDCAD.formula.p=67ba98e864d5643b",
-   "certificate": "external.AUDCAD.formula.p=67ba98e864d5643b",
-   "fp": "73d2bf0a3f2599f2",
+   "key": "AUDCAD.formula.p=2a06e629b5e3d744",
+   "certificate": "external.AUDCAD.formula.p=2a06e629b5e3d744",
+   "fp": "588cbbece5e98e4b",
    "symbol": "AUDCAD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -69,9 +69,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDCAD.formula.p=6afaba78c622d202",
-   "certificate": "external.AUDCAD.formula.p=6afaba78c622d202",
-   "fp": "0eb21068e3d64679",
+   "key": "AUDCAD.formula.p=6e0a12c8f512bd64",
+   "certificate": "external.AUDCAD.formula.p=6e0a12c8f512bd64",
+   "fp": "e91c8e35eb1251cc",
    "symbol": "AUDCAD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -83,9 +83,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDCAD.formula.p=7005f32e9022add9",
-   "certificate": "external.AUDCAD.formula.p=7005f32e9022add9",
-   "fp": "d76bd0ac22b230d1",
+   "key": "AUDCAD.formula.p=8661daa1533f3902",
+   "certificate": "external.AUDCAD.formula.p=8661daa1533f3902",
+   "fp": "f399dada36eb79a8",
    "symbol": "AUDCAD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -97,9 +97,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDCAD.formula.p=4b2109595f41771e",
-   "certificate": "external.AUDCAD.formula.p=4b2109595f41771e",
-   "fp": "41832817db6d7c48",
+   "key": "AUDCAD.formula.p=a58971300953257d",
+   "certificate": "external.AUDCAD.formula.p=a58971300953257d",
+   "fp": "8db3ae8b7c599bcf",
    "symbol": "AUDCAD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -111,9 +111,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDCAD.formula.p=a099fbcc524f7138",
-   "certificate": "external.AUDCAD.formula.p=a099fbcc524f7138",
-   "fp": "3b6bce405be6bb91",
+   "key": "AUDCAD.formula.p=64e135c2f9cc04b9",
+   "certificate": "external.AUDCAD.formula.p=64e135c2f9cc04b9",
+   "fp": "246d26b53836a51d",
    "symbol": "AUDCAD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -125,9 +125,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDCAD.formula.p=8575083a5ea35f65",
-   "certificate": "external.AUDCAD.formula.p=8575083a5ea35f65",
-   "fp": "00334113825a515d",
+   "key": "AUDCAD.formula.p=8b1c75c9cc8e69f6",
+   "certificate": "external.AUDCAD.formula.p=8b1c75c9cc8e69f6",
+   "fp": "538045c360c7e14c",
    "symbol": "AUDCAD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -139,59 +139,7 @@
   },
   {
    "lane": "forward",
-   "key": "XAUAUD.trend_ma_cross.continuous@M5#session=ny",
-   "symbol": "XAUAUD",
-   "family": "trend_ma_cross",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'trend_ma_cross'"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XAUAUD.trend_ma_cross.continuous@M5",
-   "symbol": "XAUAUD",
-   "family": "trend_ma_cross",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'trend_ma_cross'"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XAUAUD.vol_mean_reversion.continuous@M5#session=asia",
-   "symbol": "XAUAUD",
-   "family": "vol_mean_reversion",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'vol_mean_reversion'"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XAUEUR.range_reversion.continuous#session=london",
-   "symbol": "XAUEUR",
-   "family": "range_reversion",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'range_reversion'"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XAUEUR.turn_of_month.continuous#session=london",
+   "key": "XAUEUR.turn_of_month.continuous@H4",
    "symbol": "XAUEUR",
    "family": "turn_of_month",
    "verdict": "UNMEASURED",
@@ -204,12 +152,12 @@
   },
   {
    "lane": "forward",
-   "key": "XAUEUR.turn_of_month.continuous#session=ny",
+   "key": "XAUEUR.multi_speed_trend.continuous@M30#session=asia",
    "symbol": "XAUEUR",
-   "family": "turn_of_month",
+   "family": "multi_speed_trend",
    "verdict": "UNMEASURED",
    "why": [
-    "no written specification in the spec book for family 'turn_of_month'"
+    "no written specification in the spec book for family 'multi_speed_trend'"
    ],
    "ours": {},
    "theirs": {},
@@ -217,12 +165,12 @@
   },
   {
    "lane": "forward",
-   "key": "XAUEUR.adx_channel_hybrid.continuous@H4#session=asia",
+   "key": "XAUEUR.multi_speed_trend.continuous@M30",
    "symbol": "XAUEUR",
-   "family": "adx_channel_hybrid",
+   "family": "multi_speed_trend",
    "verdict": "UNMEASURED",
    "why": [
-    "no written specification in the spec book for family 'adx_channel_hybrid'"
+    "no written specification in the spec book for family 'multi_speed_trend'"
    ],
    "ours": {},
    "theirs": {},
@@ -230,12 +178,64 @@
   },
   {
    "lane": "forward",
-   "key": "XAUEUR.engulfing_reversal.continuous@H4#session=london",
+   "key": "XAUEUR.carry.continuous@M5#session=london",
    "symbol": "XAUEUR",
-   "family": "engulfing_reversal",
+   "family": "carry",
    "verdict": "UNMEASURED",
    "why": [
-    "no written specification in the spec book for family 'engulfing_reversal'"
+    "no forward ledger on this box for this row"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "XAUEUR.failed_breakout.continuous@M5#session=ny",
+   "symbol": "XAUEUR",
+   "family": "failed_breakout",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'failed_breakout'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "XAUUSD.cross_asset_residual.continuous#entry_z=2.0_factor_symbols=['EURUSD', 'US500', 'UST10Y']_lookback=120_rr=1.5_session=ny_ttl_bars=48",
+   "symbol": "XAUUSD",
+   "family": "cross_asset_residual",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'cross_asset_residual'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "XAUUSD.cross_asset_residual.continuous#entry_z=2.0_factor_symbols=['EURUSD', 'US500', 'UST10Y']_lookback=120_rr=1.5_ttl_bars=48",
+   "symbol": "XAUUSD",
+   "family": "cross_asset_residual",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'cross_asset_residual'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "XAUUSD.cross_asset_residual.continuous#entry_z=2.0_factor_symbols=['EURUSD', 'US500', 'UST10Y']_lookback=240_rr=1.5_ttl_bars=48",
+   "symbol": "XAUUSD",
+   "family": "cross_asset_residual",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'cross_asset_residual'"
    ],
    "ours": {},
    "theirs": {},
@@ -245,68 +245,68 @@
  "quarantined": [],
  "unmeasured": [
   {
-   "what": "AUDCAD.formula.p=4827a08cb1fc2ef9",
+   "what": "AUDCAD.formula.p=11c434f085c55700",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDCAD.formula.p=51c25f621c24d896",
+   "what": "AUDCAD.formula.p=8cbacdeb1d06c531",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDCAD.formula.p=67ba98e864d5643b",
+   "what": "AUDCAD.formula.p=2a06e629b5e3d744",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDCAD.formula.p=6afaba78c622d202",
+   "what": "AUDCAD.formula.p=6e0a12c8f512bd64",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDCAD.formula.p=7005f32e9022add9",
+   "what": "AUDCAD.formula.p=8661daa1533f3902",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDCAD.formula.p=4b2109595f41771e",
+   "what": "AUDCAD.formula.p=a58971300953257d",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDCAD.formula.p=a099fbcc524f7138",
+   "what": "AUDCAD.formula.p=64e135c2f9cc04b9",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDCAD.formula.p=8575083a5ea35f65",
+   "what": "AUDCAD.formula.p=8b1c75c9cc8e69f6",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "XAUAUD.trend_ma_cross.continuous@M5#session=ny",
-   "why": "no written specification in the spec book for family 'trend_ma_cross'"
-  },
-  {
-   "what": "XAUAUD.trend_ma_cross.continuous@M5",
-   "why": "no written specification in the spec book for family 'trend_ma_cross'"
-  },
-  {
-   "what": "XAUAUD.vol_mean_reversion.continuous@M5#session=asia",
-   "why": "no written specification in the spec book for family 'vol_mean_reversion'"
-  },
-  {
-   "what": "XAUEUR.range_reversion.continuous#session=london",
-   "why": "no written specification in the spec book for family 'range_reversion'"
-  },
-  {
-   "what": "XAUEUR.turn_of_month.continuous#session=london",
+   "what": "XAUEUR.turn_of_month.continuous@H4",
    "why": "no written specification in the spec book for family 'turn_of_month'"
   },
   {
-   "what": "XAUEUR.turn_of_month.continuous#session=ny",
-   "why": "no written specification in the spec book for family 'turn_of_month'"
+   "what": "XAUEUR.multi_speed_trend.continuous@M30#session=asia",
+   "why": "no written specification in the spec book for family 'multi_speed_trend'"
   },
   {
-   "what": "XAUEUR.adx_channel_hybrid.continuous@H4#session=asia",
-   "why": "no written specification in the spec book for family 'adx_channel_hybrid'"
+   "what": "XAUEUR.multi_speed_trend.continuous@M30",
+   "why": "no written specification in the spec book for family 'multi_speed_trend'"
   },
   {
-   "what": "XAUEUR.engulfing_reversal.continuous@H4#session=london",
-   "why": "no written specification in the spec book for family 'engulfing_reversal'"
+   "what": "XAUEUR.carry.continuous@M5#session=london",
+   "why": "no forward ledger on this box for this row"
+  },
+  {
+   "what": "XAUEUR.failed_breakout.continuous@M5#session=ny",
+   "why": "no written specification in the spec book for family 'failed_breakout'"
+  },
+  {
+   "what": "XAUUSD.cross_asset_residual.continuous#entry_z=2.0_factor_symbols=['EURUSD', 'US500', 'UST10Y']_lookback=120_rr=1.5_session=ny_ttl_bars=48",
+   "why": "no written specification in the spec book for family 'cross_asset_residual'"
+  },
+  {
+   "what": "XAUUSD.cross_asset_residual.continuous#entry_z=2.0_factor_symbols=['EURUSD', 'US500', 'UST10Y']_lookback=120_rr=1.5_ttl_bars=48",
+   "why": "no written specification in the spec book for family 'cross_asset_residual'"
+  },
+  {
+   "what": "XAUUSD.cross_asset_residual.continuous#entry_z=2.0_factor_symbols=['EURUSD', 'US500', 'UST10Y']_lookback=240_rr=1.5_ttl_bars=48",
+   "why": "no written specification in the spec book for family 'cross_asset_residual'"
   }
  ],
  "recorded": {
@@ -315,8 +315,8 @@
   "candidates": 0
  },
  "cursor": {
-  "forward": 741,
-  "at": "2026-11-30T05:37:14+00:00",
+  "forward": 749,
+  "at": "2026-11-30T06:37:25+00:00",
   "certificates": 1411
  },
  "notes": [],
@@ -342,16 +342,16 @@
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUAUD_M5.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUAUD_M5.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUAUD_M5.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_H4.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_H4.parquet"
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_M5.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_M5.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_H1.parquet"
   ],
   "why": "the lane is handed the written rule, the parameters, the data name and the cost terms; signal, fills, exits and costs are rebuilt here and never imported"
  },
- "seconds": 6.71
+ "seconds": 7.22
 }
