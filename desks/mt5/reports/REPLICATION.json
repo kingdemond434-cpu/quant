@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T10:37:17+00:00",
+ "at": "2026-11-30T11:37:21+00:00",
  "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
  "dry_run": false,
  "sharpe_metric_version": "daily-r-per-period-v2",
@@ -27,23 +27,9 @@
  "verdicts": [
   {
    "lane": "certificate",
-   "key": "AUDCHF.formula.p=90a13460e8a6efa6",
-   "certificate": "external.AUDCHF.formula.p=90a13460e8a6efa6",
-   "fp": "9ff34a353e8d4996",
-   "symbol": "AUDCHF",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "AUDJPY.formula.p=cb067e28c1e95fba",
-   "certificate": "external.AUDJPY.formula.p=cb067e28c1e95fba",
-   "fp": "7f32a199eed07356",
+   "key": "AUDJPY.formula.p=298c0656a899c045",
+   "certificate": "external.AUDJPY.formula.p=298c0656a899c045",
+   "fp": "370d66cc72be9c2d",
    "symbol": "AUDJPY",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -55,9 +41,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDJPY.formula.p=8b75e5bcf3313df3",
-   "certificate": "external.AUDJPY.formula.p=8b75e5bcf3313df3",
-   "fp": "bf9bd818a63c1673",
+   "key": "AUDJPY.formula.p=d3f322c33a9d1b55",
+   "certificate": "external.AUDJPY.formula.p=d3f322c33a9d1b55",
+   "fp": "4bed10b3fb9b1660",
    "symbol": "AUDJPY",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -69,9 +55,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDJPY.formula.p=a099fbcc524f7138",
-   "certificate": "external.AUDJPY.formula.p=a099fbcc524f7138",
-   "fp": "eb505378b49c8c82",
+   "key": "AUDJPY.formula.p=f3eefb4e869b9dca",
+   "certificate": "external.AUDJPY.formula.p=f3eefb4e869b9dca",
+   "fp": "7f7eddcf069a0f37",
    "symbol": "AUDJPY",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -83,10 +69,10 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDJPY.formula.p=e64ddeed5e0fbb30",
-   "certificate": "external.AUDJPY.formula.p=e64ddeed5e0fbb30",
-   "fp": "c7e6a029191fa36c",
-   "symbol": "AUDJPY",
+   "key": "AUDNZD.formula.p=cb067e28c1e95fba",
+   "certificate": "external.AUDNZD.formula.p=cb067e28c1e95fba",
+   "fp": "6f05a076a7fc69dc",
+   "symbol": "AUDNZD",
    "family": "formula",
    "verdict": "UNMEASURED",
    "why": [
@@ -97,10 +83,10 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDJPY.formula.p=8cbacdeb1d06c531",
-   "certificate": "external.AUDJPY.formula.p=8cbacdeb1d06c531",
-   "fp": "f9db03e29b9441e1",
-   "symbol": "AUDJPY",
+   "key": "AUDNZD.formula.p=4028e108a7828820",
+   "certificate": "external.AUDNZD.formula.p=4028e108a7828820",
+   "fp": "a2978c8d27d0eb8b",
+   "symbol": "AUDNZD",
    "family": "formula",
    "verdict": "UNMEASURED",
    "why": [
@@ -111,10 +97,10 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDJPY.formula.p=4b2109595f41771e",
-   "certificate": "external.AUDJPY.formula.p=4b2109595f41771e",
-   "fp": "daedaec83b73b6c7",
-   "symbol": "AUDJPY",
+   "key": "AUDNZD.formula.p=486bb8d37c100d95",
+   "certificate": "external.AUDNZD.formula.p=486bb8d37c100d95",
+   "fp": "8bdef387be68a42f",
+   "symbol": "AUDNZD",
    "family": "formula",
    "verdict": "UNMEASURED",
    "why": [
@@ -125,10 +111,10 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDJPY.formula.p=a9ef82a4f6efe498",
-   "certificate": "external.AUDJPY.formula.p=a9ef82a4f6efe498",
-   "fp": "d5a51984365871b5",
-   "symbol": "AUDJPY",
+   "key": "AUDNZD.formula.p=46b1516e266ef50c",
+   "certificate": "external.AUDNZD.formula.p=46b1516e266ef50c",
+   "fp": "930ca9249076b2c7",
+   "symbol": "AUDNZD",
    "family": "formula",
    "verdict": "UNMEASURED",
    "why": [
@@ -138,9 +124,23 @@
    "theirs": {}
   },
   {
-   "lane": "forward",
-   "key": "AUDSGD.vol_transition.continuous",
+   "lane": "certificate",
+   "key": "AUDSGD.formula.p=a08922802540d87b",
+   "certificate": "external.AUDSGD.formula.p=a08922802540d87b",
+   "fp": "faf99a64b79d7dfc",
    "symbol": "AUDSGD",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "forward",
+   "key": "EURMXN.carry.continuous",
+   "symbol": "EURMXN",
    "family": "session_range_breakout",
    "verdict": "UNMEASURED",
    "why": [
@@ -152,8 +152,8 @@
   },
   {
    "lane": "forward",
-   "key": "AUDUSD.range_reversion.continuous",
-   "symbol": "AUDUSD",
+   "key": "EURNOK.carry.continuous",
+   "symbol": "EURNOK",
    "family": "session_range_breakout",
    "verdict": "UNMEASURED",
    "why": [
@@ -165,8 +165,8 @@
   },
   {
    "lane": "forward",
-   "key": "CHFNOK.carry.continuous",
-   "symbol": "CHFNOK",
+   "key": "EURPLN.carry.continuous",
+   "symbol": "EURPLN",
    "family": "session_range_breakout",
    "verdict": "UNMEASURED",
    "why": [
@@ -178,8 +178,8 @@
   },
   {
    "lane": "forward",
-   "key": "CHFNOK.range_reversion.continuous",
-   "symbol": "CHFNOK",
+   "key": "EURUSD.range_reversion.continuous",
+   "symbol": "EURUSD",
    "family": "session_range_breakout",
    "verdict": "UNMEASURED",
    "why": [
@@ -191,8 +191,8 @@
   },
   {
    "lane": "forward",
-   "key": "CHFPLN.carry.continuous",
-   "symbol": "CHFPLN",
+   "key": "GBPCAD.turn_of_month.continuous",
+   "symbol": "GBPCAD",
    "family": "session_range_breakout",
    "verdict": "UNMEASURED",
    "why": [
@@ -204,8 +204,8 @@
   },
   {
    "lane": "forward",
-   "key": "CHFSEK.carry.continuous",
-   "symbol": "CHFSEK",
+   "key": "GBPCHF.turn_of_month.continuous",
+   "symbol": "GBPCHF",
    "family": "session_range_breakout",
    "verdict": "UNMEASURED",
    "why": [
@@ -217,8 +217,8 @@
   },
   {
    "lane": "forward",
-   "key": "EURCHF.range_reversion.continuous",
-   "symbol": "EURCHF",
+   "key": "GBPCHF.vol_mean_reversion.continuous",
+   "symbol": "GBPCHF",
    "family": "session_range_breakout",
    "verdict": "UNMEASURED",
    "why": [
@@ -230,8 +230,8 @@
   },
   {
    "lane": "forward",
-   "key": "EURGBP.range_reversion.continuous",
-   "symbol": "EURGBP",
+   "key": "GBPHUF.carry.continuous",
+   "symbol": "GBPHUF",
    "family": "session_range_breakout",
    "verdict": "UNMEASURED",
    "why": [
@@ -245,67 +245,67 @@
  "quarantined": [],
  "unmeasured": [
   {
-   "what": "AUDCHF.formula.p=90a13460e8a6efa6",
+   "what": "AUDJPY.formula.p=298c0656a899c045",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDJPY.formula.p=cb067e28c1e95fba",
+   "what": "AUDJPY.formula.p=d3f322c33a9d1b55",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDJPY.formula.p=8b75e5bcf3313df3",
+   "what": "AUDJPY.formula.p=f3eefb4e869b9dca",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDJPY.formula.p=a099fbcc524f7138",
+   "what": "AUDNZD.formula.p=cb067e28c1e95fba",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDJPY.formula.p=e64ddeed5e0fbb30",
+   "what": "AUDNZD.formula.p=4028e108a7828820",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDJPY.formula.p=8cbacdeb1d06c531",
+   "what": "AUDNZD.formula.p=486bb8d37c100d95",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDJPY.formula.p=4b2109595f41771e",
+   "what": "AUDNZD.formula.p=46b1516e266ef50c",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDJPY.formula.p=a9ef82a4f6efe498",
+   "what": "AUDSGD.formula.p=a08922802540d87b",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDSGD.vol_transition.continuous",
+   "what": "EURMXN.carry.continuous",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "AUDUSD.range_reversion.continuous",
+   "what": "EURNOK.carry.continuous",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "CHFNOK.carry.continuous",
+   "what": "EURPLN.carry.continuous",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "CHFNOK.range_reversion.continuous",
+   "what": "EURUSD.range_reversion.continuous",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "CHFPLN.carry.continuous",
+   "what": "GBPCAD.turn_of_month.continuous",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "CHFSEK.carry.continuous",
+   "what": "GBPCHF.turn_of_month.continuous",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "EURCHF.range_reversion.continuous",
+   "what": "GBPCHF.vol_mean_reversion.continuous",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "EURGBP.range_reversion.continuous",
+   "what": "GBPHUF.carry.continuous",
    "why": "no forward ledger on this box for this row"
   }
  ],
@@ -315,8 +315,8 @@
   "candidates": 0
  },
  "cursor": {
-  "forward": 773,
-  "at": "2026-11-30T09:37:12+00:00",
+  "forward": 781,
+  "at": "2026-11-30T10:37:17+00:00",
   "certificates": 1411
  },
  "notes": [],
@@ -334,24 +334,24 @@
    "external_shadow"
   ],
   "bars_read_by_this_module": [
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCHF_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDJPY_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDJPY_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDJPY_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDNZD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDNZD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDNZD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDNZD_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDSGD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFPLN_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFSEK_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCHF_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURGBP_H1.parquet"
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURMXN_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURNOK_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURPLN_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURUSD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPCHF_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPCHF_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPHUF_H1.parquet"
   ],
   "why": "the lane is handed the written rule, the parameters, the data name and the cost terms; signal, fills, exits and costs are rebuilt here and never imported"
  },
- "seconds": 7.23
+ "seconds": 5.38
 }
