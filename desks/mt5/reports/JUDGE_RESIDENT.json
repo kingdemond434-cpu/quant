@@ -403,69 +403,74 @@
   }
  },
  "backoff_s": 15,
- "heartbeat_utc": "2026-11-30T05:05:16+00:00",
+ "heartbeat_utc": "2026-11-30T05:19:47+00:00",
  "sweep_phase": {
   "pid": 19852,
   "sweep_started_utc": "2026-11-30T04:46:42+00:00",
-  "phases": {},
-  "phase": "plan",
-  "phase_started_utc": "2026-11-30T04:46:42+00:00",
+  "phases": {
+   "plan": 1978.0
+  },
+  "phase": "prewarm",
+  "phase_started_utc": "2026-11-30T05:19:40+00:00",
   "plan_steps": {
    "lane_and_docket": 53.7,
    "docket_grouping": 90.0,
    "gate0": 101.0,
-   "preflight": 177.4
+   "preflight": 177.4,
+   "cache_prune": 1374.7,
+   "order": 136.8,
+   "yield_allocation": 44.3
   },
-  "plan_step": "cache_prune",
-  "plan_step_started_utc": "2026-11-30T04:53:45+00:00",
+  "plan_step": "prewarm",
+  "plan_step_started_utc": "2026-11-30T05:19:40+00:00",
   "plan_counts": {
    "docket_rows": 1829187,
    "unique_cells": 1828767,
    "gate0_advance": 1813235
   },
-  "plan_last_marker": "Build preflight: 790670 incomplete input/variant(s) conserved without spending build/gate compute; 1022565 executable cell(s) remain",
+  "plan_last_marker": "  docket order: 4786 never-judged cell(s) first, then 440985 in symbol-rotation order",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 108,
+     "samples": 165,
      "top": [
       {
        "stack": "__init__.py:stat:659 < external_gauntlet.py:main:3613 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731 < run_sharded_gauntlet.py:_sweep_once:3622 < run_sharded_gauntlet.py:main:3601",
-       "n": 63,
-       "share": 0.583
+       "n": 74,
+       "share": 0.448
+      },
+      {
+       "stack": "__init__.py:open:776 < __init__.py:read_text:792 < family_policy.py:banned_families:86 < family_policy.py:family_banned:102 < external_gauntlet.py:main:3685 < external_gauntlet.py:run_sharded:4844",
+       "n": 9,
+       "share": 0.055
       },
       {
        "stack": "__init__.py:exists:676 < external_gauntlet.py:symbol_is_tradeable:933 < external_gauntlet.py:partition_at_economic_prior:979 < external_gauntlet.py:main:3569 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731",
        "n": 6,
-       "share": 0.056
+       "share": 0.036
+      },
+      {
+       "stack": "__init__.py:unlink:1047 < external_gauntlet.py:main:3614 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731 < run_sharded_gauntlet.py:_sweep_once:3622 < run_sharded_gauntlet.py:main:3601",
+       "n": 6,
+       "share": 0.036
       },
       {
        "stack": "decoder.py:raw_decode:361 < external_gauntlet.py:iter_json_array:3417 < external_gauntlet.py:main:3516 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731 < run_sharded_gauntlet.py:_sweep_once:3622",
        "n": 4,
-       "share": 0.037
-      },
-      {
-       "stack": "__init__.py:unlink:1047 < external_gauntlet.py:main:3614 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731 < run_sharded_gauntlet.py:_sweep_once:3622 < run_sharded_gauntlet.py:main:3601",
-       "n": 3,
-       "share": 0.028
-      },
-      {
-       "stack": "enum.py:__new__:1145 < enum.py:__call__:707 < inspect.py:__init__:2672 < inspect.py:_signature_from_function:2344 < inspect.py:_signature_from_callable:2502 < inspect.py:from_callable:3027",
-       "n": 2,
-       "share": 0.019
+       "share": 0.024
       }
      ],
      "process": {
-      "cpu_s": 407.5,
-      "page_faults": 9425137.0,
-      "read_bytes": 6527239944.0,
-      "write_bytes": 121825.0,
-      "sampled_s": 1070.0,
-      "rss_mb_max": 3749.1,
-      "cpu_share_of_wall": 0.381
+      "cpu_s": 748.9,
+      "page_faults": 12807576.0,
+      "read_bytes": 8803359517.0,
+      "write_bytes": 154490.0,
+      "sampled_s": 1640.0,
+      "rss_mb_max": 6362.5,
+      "cpu_share_of_wall": 0.457
      }
     }
    }

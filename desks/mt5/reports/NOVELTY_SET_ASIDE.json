@@ -1,7 +1,7 @@
 {
- "at": "2026-11-29T12:54:17+00:00",
+ "at": "2026-11-30T05:18:56+00:00",
  "screened": 1500,
- "set_aside": 845,
+ "set_aside": 1012,
  "rows": [
   {
    "sym": "AUDCAD",
@@ -1301,6 +1301,12 @@
   },
   {
    "sym": "AUDCAD",
+   "family": "joint_genome",
+   "twin": "AUDCAD.joint_genome.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS AUDCAD.joint_genome.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "AUDCAD",
    "family": "jump",
    "twin": "AUDCAD.jump.p=44136fa355b3678a",
    "why": "exact cell identity: this IS AUDCAD.jump.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
@@ -1526,6 +1532,12 @@
    "family": "ict_fvg",
    "twin": "AUDCHF.ict_fvg.p=44136fa355b3678a",
    "why": "exact cell identity: this IS AUDCHF.ict_fvg.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "AUDCHF",
+   "family": "joint_genome",
+   "twin": "AUDCHF.joint_genome.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS AUDCHF.joint_genome.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
   },
   {
    "sym": "AUDCHF",
@@ -1757,6 +1769,12 @@
   },
   {
    "sym": "AUDHUF",
+   "family": "joint_genome",
+   "twin": "AUDHUF.joint_genome.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS AUDHUF.joint_genome.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "AUDHUF",
    "family": "jump",
    "twin": "AUDHUF.jump.p=44136fa355b3678a",
    "why": "exact cell identity: this IS AUDHUF.jump.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
@@ -1784,24 +1802,6 @@
    "family": "mean_reversion_rsi",
    "twin": "AUDHUF.mean_reversion_rsi.p=44136fa355b3678a",
    "why": "exact cell identity: this IS AUDHUF.mean_reversion_rsi.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
-  },
-  {
-   "sym": "AUDHUF",
-   "family": "momentum_volgate",
-   "twin": "AUDHUF.momentum_volgate.p=44136fa355b3678a",
-   "why": "exact cell identity: this IS AUDHUF.momentum_volgate.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
-  },
-  {
-   "sym": "AUDHUF",
-   "family": "monday_gap",
-   "twin": "AUDHUF.monday_gap.p=44136fa355b3678a",
-   "why": "exact cell identity: this IS AUDHUF.monday_gap.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
-  },
-  {
-   "sym": "AUDHUF",
-   "family": "multi_speed_trend",
-   "twin": "AUDHUF.multi_speed_trend.p=44136fa355b3678a",
-   "why": "exact cell identity: this IS AUDHUF.multi_speed_trend.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
   }
  ],
  "rule": "REDUNDANT on every measurable economic dimension, twin named"
