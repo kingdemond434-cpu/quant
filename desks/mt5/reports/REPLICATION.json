@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T16:37:14+00:00",
+ "at": "2026-11-30T17:39:33+00:00",
  "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
  "dry_run": false,
  "sharpe_metric_version": "daily-r-per-period-v2",
@@ -27,9 +27,9 @@
  "verdicts": [
   {
    "lane": "certificate",
-   "key": "AUDSGD.formula.p=cbbaaaf6dda25940",
-   "certificate": "external.AUDSGD.formula.p=cbbaaaf6dda25940",
-   "fp": "429bc92ed7606023",
+   "key": "AUDSGD.formula.p=6ebb48552cf7ee75",
+   "certificate": "external.AUDSGD.formula.p=6ebb48552cf7ee75",
+   "fp": "1c748256e57aa803",
    "symbol": "AUDSGD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -41,9 +41,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDSGD.formula.p=e1e206e18edc6f82",
-   "certificate": "external.AUDSGD.formula.p=e1e206e18edc6f82",
-   "fp": "e25989dcabb688ef",
+   "key": "AUDSGD.formula.p=ac5babda58f59234",
+   "certificate": "external.AUDSGD.formula.p=ac5babda58f59234",
+   "fp": "d539ad3b5ca39a10",
    "symbol": "AUDSGD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -55,9 +55,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDSGD.formula.p=cdc64c0041f2f2f8",
-   "certificate": "external.AUDSGD.formula.p=cdc64c0041f2f2f8",
-   "fp": "0f76d814c39262aa",
+   "key": "AUDSGD.formula.p=fde1ddb08286eb07",
+   "certificate": "external.AUDSGD.formula.p=fde1ddb08286eb07",
+   "fp": "12ae6df6d999e015",
    "symbol": "AUDSGD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -69,9 +69,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDSGD.formula.p=acf0d9e91e2e06c4",
-   "certificate": "external.AUDSGD.formula.p=acf0d9e91e2e06c4",
-   "fp": "e78adf2ad71f48b9",
+   "key": "AUDSGD.formula.p=2461881cdce428cf",
+   "certificate": "external.AUDSGD.formula.p=2461881cdce428cf",
+   "fp": "5571d9b921097c06",
    "symbol": "AUDSGD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -83,9 +83,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDSGD.formula.p=298c0656a899c045",
-   "certificate": "external.AUDSGD.formula.p=298c0656a899c045",
-   "fp": "c9da73f6cb91a7f2",
+   "key": "AUDSGD.formula.p=f7906636885d5fc0",
+   "certificate": "external.AUDSGD.formula.p=f7906636885d5fc0",
+   "fp": "62306f72614dcbde",
    "symbol": "AUDSGD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -97,9 +97,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDSGD.formula.p=cb7de80f3dbaefc5",
-   "certificate": "external.AUDSGD.formula.p=cb7de80f3dbaefc5",
-   "fp": "2f9cb3595a659db9",
+   "key": "AUDSGD.formula.p=6cb0355860efb90f",
+   "certificate": "external.AUDSGD.formula.p=6cb0355860efb90f",
+   "fp": "d86dbba8a9a5a6c9",
    "symbol": "AUDSGD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -111,9 +111,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDSGD.formula.p=2b33c46b7bdd2148",
-   "certificate": "external.AUDSGD.formula.p=2b33c46b7bdd2148",
-   "fp": "4f2a81b6334e17d3",
+   "key": "AUDSGD.formula.p=dd57fc33acd404d2",
+   "certificate": "external.AUDSGD.formula.p=dd57fc33acd404d2",
+   "fp": "6f982e057c437e1a",
    "symbol": "AUDSGD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -125,9 +125,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDSGD.formula.p=dde2817437da8d99",
-   "certificate": "external.AUDSGD.formula.p=dde2817437da8d99",
-   "fp": "f4f3b02e3eb711c8",
+   "key": "AUDSGD.formula.p=57fec035750a6293",
+   "certificate": "external.AUDSGD.formula.p=57fec035750a6293",
+   "fp": "f13d0c57cf7513d5",
    "symbol": "AUDSGD",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -139,72 +139,7 @@
   },
   {
    "lane": "forward",
-   "key": "XBRUSD.trend_ma_cross.continuous",
-   "symbol": "XBRUSD",
-   "family": "session_range_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XBRUSD.turn_of_month.continuous",
-   "symbol": "XBRUSD",
-   "family": "session_range_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XBRUSD.vol_transition.continuous",
-   "symbol": "XBRUSD",
-   "family": "session_range_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XCUUSD.carry.continuous",
-   "symbol": "XCUUSD",
-   "family": "session_range_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XCUUSD.range_reversion.continuous",
-   "symbol": "XCUUSD",
-   "family": "session_range_breakout",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no forward ledger on this box for this row"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XTIUSD.carry.continuous",
+   "key": "XTIUSD.trend_ma_cross.continuous",
    "symbol": "XTIUSD",
    "family": "session_range_breakout",
    "verdict": "UNMEASURED",
@@ -217,7 +152,7 @@
   },
   {
    "lane": "forward",
-   "key": "XTIUSD.pullback_entry.continuous",
+   "key": "XTIUSD.turn_of_month.continuous",
    "symbol": "XTIUSD",
    "family": "session_range_breakout",
    "verdict": "UNMEASURED",
@@ -230,12 +165,77 @@
   },
   {
    "lane": "forward",
-   "key": "XTIUSD.range_reversion.continuous",
+   "key": "XTIUSD.vol_mean_reversion.continuous",
    "symbol": "XTIUSD",
    "family": "session_range_breakout",
    "verdict": "UNMEASURED",
    "why": [
     "no forward ledger on this box for this row"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "BTCUSD.trend_ma_cross.continuous@M15#session=london",
+   "symbol": "BTCUSD",
+   "family": "trend_ma_cross",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'trend_ma_cross'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "BTCUSD.range_reversion.continuous@M5#session=asia",
+   "symbol": "BTCUSD",
+   "family": "range_reversion",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'range_reversion'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "BTCUSD.range_reversion.continuous@M5#session=london",
+   "symbol": "BTCUSD",
+   "family": "range_reversion",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'range_reversion'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "BTCUSD.range_reversion.continuous@M5#session=ny",
+   "symbol": "BTCUSD",
+   "family": "range_reversion",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'range_reversion'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "BTCUSD.range_reversion.continuous@M5",
+   "symbol": "BTCUSD",
+   "family": "range_reversion",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'range_reversion'"
    ],
    "ours": {},
    "theirs": {},
@@ -245,68 +245,68 @@
  "quarantined": [],
  "unmeasured": [
   {
-   "what": "AUDSGD.formula.p=cbbaaaf6dda25940",
+   "what": "AUDSGD.formula.p=6ebb48552cf7ee75",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDSGD.formula.p=e1e206e18edc6f82",
+   "what": "AUDSGD.formula.p=ac5babda58f59234",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDSGD.formula.p=cdc64c0041f2f2f8",
+   "what": "AUDSGD.formula.p=fde1ddb08286eb07",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDSGD.formula.p=acf0d9e91e2e06c4",
+   "what": "AUDSGD.formula.p=2461881cdce428cf",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDSGD.formula.p=298c0656a899c045",
+   "what": "AUDSGD.formula.p=f7906636885d5fc0",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDSGD.formula.p=cb7de80f3dbaefc5",
+   "what": "AUDSGD.formula.p=6cb0355860efb90f",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDSGD.formula.p=2b33c46b7bdd2148",
+   "what": "AUDSGD.formula.p=dd57fc33acd404d2",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "AUDSGD.formula.p=dde2817437da8d99",
+   "what": "AUDSGD.formula.p=57fec035750a6293",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "XBRUSD.trend_ma_cross.continuous",
+   "what": "XTIUSD.trend_ma_cross.continuous",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "XBRUSD.turn_of_month.continuous",
+   "what": "XTIUSD.turn_of_month.continuous",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "XBRUSD.vol_transition.continuous",
+   "what": "XTIUSD.vol_mean_reversion.continuous",
    "why": "no forward ledger on this box for this row"
   },
   {
-   "what": "XCUUSD.carry.continuous",
-   "why": "no forward ledger on this box for this row"
+   "what": "BTCUSD.trend_ma_cross.continuous@M15#session=london",
+   "why": "no written specification in the spec book for family 'trend_ma_cross'"
   },
   {
-   "what": "XCUUSD.range_reversion.continuous",
-   "why": "no forward ledger on this box for this row"
+   "what": "BTCUSD.range_reversion.continuous@M5#session=asia",
+   "why": "no written specification in the spec book for family 'range_reversion'"
   },
   {
-   "what": "XTIUSD.carry.continuous",
-   "why": "no forward ledger on this box for this row"
+   "what": "BTCUSD.range_reversion.continuous@M5#session=london",
+   "why": "no written specification in the spec book for family 'range_reversion'"
   },
   {
-   "what": "XTIUSD.pullback_entry.continuous",
-   "why": "no forward ledger on this box for this row"
+   "what": "BTCUSD.range_reversion.continuous@M5#session=ny",
+   "why": "no written specification in the spec book for family 'range_reversion'"
   },
   {
-   "what": "XTIUSD.range_reversion.continuous",
-   "why": "no forward ledger on this box for this row"
+   "what": "BTCUSD.range_reversion.continuous@M5",
+   "why": "no written specification in the spec book for family 'range_reversion'"
   }
  ],
  "recorded": {
@@ -315,8 +315,8 @@
   "candidates": 0
  },
  "cursor": {
-  "forward": 813,
-  "at": "2026-11-30T14:39:11+00:00",
+  "forward": 821,
+  "at": "2026-11-30T16:37:14+00:00",
   "certificates": 1411
  },
  "notes": [],
@@ -342,16 +342,16 @@
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDSGD_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDSGD_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDSGD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XBRUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XBRUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XBRUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XCUUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XCUUSD_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XTIUSD_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XTIUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XTIUSD_H1.parquet"
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XTIUSD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\BTCUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\BTCUSD_M5.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\BTCUSD_M5.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\BTCUSD_M5.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\BTCUSD_M5.parquet"
   ],
   "why": "the lane is handed the written rule, the parameters, the data name and the cost terms; signal, fills, exits and costs are rebuilt here and never imported"
  },
- "seconds": 6.8
+ "seconds": 12.39
 }

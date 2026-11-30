@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T16:31:16+00:00",
+  "updated_at": "2026-11-30T17:39:19+00:00",
   "certificate_lookup_error": null,
   "shadow_start": "2026-08-22T18:00:00+00:00",
   "source": {
@@ -54,13 +54,14 @@
       },
       "forward_t": 2.096862561118235,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-11-30T17:40:00+00:00",
+      "last_source_bar": "2026-11-30T18:45:00+00:00",
       "matured": true,
       "source_trading_lag_hours": 0.0,
       "source_stale": false,
-      "promotion_authority": false,
+      "promotion_authority": true,
       "note": "Fusion-native forward shadow.",
-      "gate_reason": "no canonical ten-gate certificate; promotion authority REVOKED until certified. The sleeve keeps accruing forward evidence -- that costs nothing and is never wasted -- but it cannot promote. Certifying it needs a gauntlet on its own timeframe (register #134)."
+      "canonical_identity": "xauusd|anti_donchian_breakout|overlap",
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
     },
     "xau_m5_anti_momentum_ny": {
       "forward_start": "2026-08-22T18:00:00+00:00",
@@ -80,29 +81,31 @@
       "days": 100,
       "days_active": 100,
       "forward_empty_reason": "",
-      "expectancy_r": 0.015077358676596216,
+      "expectancy_r": 0.015334613057717928,
       "max_drawdown_r": -7.286598307161707,
       "forward_verdict": {
         "n_eff": 584.0,
         "n_eff_basis": "acf_adjusted(rho_sum=0.000)",
-        "seq_lower_bound": -0.129737,
+        "seq_lower_bound": -0.12948,
         "significant": false,
         "independent": true,
-        "reason": "584 trades (n_eff 584.0), 100d, always-valid lower bound -0.1297R > 0",
-        "e_value": 0.0622,
+        "reason": "584 trades (n_eff 584.0), 100d, always-valid lower bound -0.1295R > 0",
+        "e_value": 0.0615,
         "e_crossed_at": null,
         "e_n": 584,
         "e_kill_supported": false,
         "e_status": "MEASURED"
       },
-      "forward_t": 0.8697227192145718,
+      "forward_t": 0.8845668593182238,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-11-30T17:40:00+00:00",
+      "last_source_bar": "2026-11-30T18:45:00+00:00",
       "matured": true,
       "source_trading_lag_hours": 0.0,
       "source_stale": false,
       "promotion_authority": true,
-      "note": "Fusion-native forward shadow."
+      "note": "Fusion-native forward shadow.",
+      "canonical_identity": "xauusd|anti_three_bar_momentum|new_york",
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
     },
     "xau_m15_anti_breakout": {
       "forward_start": "2026-08-22T18:00:00+00:00",
@@ -139,12 +142,14 @@
       },
       "forward_t": 1.6853267999331156,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-11-30T17:30:00+00:00",
+      "last_source_bar": "2026-11-30T18:30:00+00:00",
       "matured": true,
       "source_trading_lag_hours": 0.0,
       "source_stale": false,
       "promotion_authority": true,
-      "note": "Fusion-native forward shadow."
+      "note": "Fusion-native forward shadow.",
+      "canonical_identity": "xauusd|anti_donchian_breakout|all",
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
     },
     "xau_m15_anti_momentum": {
       "forward_start": "2026-08-22T18:00:00+00:00",
@@ -159,36 +164,40 @@
         "target_atr": 1.5,
         "max_hold": 6
       },
-      "n": 926,
+      "n": 927,
       "n_historical": 0,
       "days": 100,
       "days_active": 100,
       "forward_empty_reason": "",
-      "expectancy_r": 3.012883424089826e-05,
+      "expectancy_r": 0.0003349962942838076,
       "max_drawdown_r": -10.937754665907137,
       "forward_verdict": {
-        "n_eff": 926.0,
+        "n_eff": 927.0,
         "n_eff_basis": "acf_adjusted(rho_sum=0.000)",
-        "seq_lower_bound": -0.147725,
+        "seq_lower_bound": -0.147347,
         "significant": false,
         "independent": true,
-        "reason": "926 trades (n_eff 926.0), 100d, always-valid lower bound -0.1477R > 0",
-        "e_value": 0.1483,
+        "reason": "927 trades (n_eff 927.0), 100d, always-valid lower bound -0.1473R > 0",
+        "e_value": 0.1445,
         "e_crossed_at": null,
-        "e_n": 926,
+        "e_n": 927,
         "e_kill_supported": false,
         "e_status": "MEASURED"
       },
-      "forward_t": 0.0023266370126838534,
+      "forward_t": 0.025890159448128086,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-11-30T17:30:00+00:00",
+      "last_source_bar": "2026-11-30T18:30:00+00:00",
       "matured": true,
       "source_trading_lag_hours": 0.0,
       "source_stale": false,
       "promotion_authority": true,
-      "note": "Fusion-native forward shadow."
+      "note": "Fusion-native forward shadow.",
+      "canonical_identity": "UNIDENTIFIABLE",
+      "canonical_identity_why": "row declares no symbol or family, its key has no shape this desk writes, and no other store declares one for its name; recorded so it is auditable later and excluded from the join denominator by declaration rather than by silence",
+      "canonical_identity_declared_at": "2026-11-30T17:43:21+00:00"
     }
   },
   "quarantined_candidates": {},
-  "represented_sleeves": 4
+  "represented_sleeves": 4,
+  "identity_stamped_at": "2026-11-30T17:43:21+00:00"
 }
