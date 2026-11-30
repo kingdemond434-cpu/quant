@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T08:30:04+00:00",
+  "updated_at": "2026-11-30T09:31:18+00:00",
   "configured_sleeves": 634,
   "represented_sleeves": 634,
   "certified_sleeves_total": 13458,
@@ -17,7 +17,7 @@
       "IDENTITY_BROKEN": 7
     },
     "age_measured": 49,
-    "median_age_days": 53.852,
+    "median_age_days": 53.895,
     "mature_14d_without_trade": 43,
     "fresh_attempts": 42,
     "naturally_inactive": 41,
@@ -39,23 +39,23 @@
     "12427 certified sleeve(s)"
   ],
   "errors": {},
-  "seconds": 2097.911,
+  "seconds": 2168.981,
   "stage_seconds": {
     "scalp_bar_refresh": 0.0,
-    "external_state_reconcile": 1.1,
-    "legacy_shadow": 2036.3,
-    "scalp_shadow": 11.2,
-    "qquant_shadow": 4.2,
-    "promoter": 42.9
+    "external_state_reconcile": 1.6,
+    "legacy_shadow": 2133.8,
+    "scalp_shadow": 5.8,
+    "qquant_shadow": 1.1,
+    "promoter": 24.7
   },
   "engine_profile": {
-    "seconds": 2035.4,
+    "seconds": 2133.3,
     "rows_timed": 1029,
     "phase_seconds": {
-      "backtest": 210.2,
-      "fetch": 473.1,
-      "resolve": 19.2,
-      "signals": 719.1
+      "backtest": 185.5,
+      "fetch": 531.0,
+      "resolve": 33.4,
+      "signals": 705.7
     },
     "phase_calls": {
       "backtest": 951,
@@ -68,84 +68,84 @@
       "signals": 78
     },
     "family_seconds": {
-      "cross_asset_residual": 635.2,
-      "macro_conditional": 590.8,
-      "carry": 391.5,
-      "overnight_gap_decay": 177.9,
-      "pca_residual": 83.8,
-      "formula": 65.3,
-      "clock_transition": 43.9,
-      "session_range_breakout": 17.4,
-      "spread_state": 14.0,
-      "range_reversion": 3.5,
+      "cross_asset_residual": 731.7,
+      "macro_conditional": 522.7,
+      "carry": 393.1,
+      "overnight_gap_decay": 135.0,
+      "formula": 90.7,
+      "range_reversion": 81.1,
+      "pca_residual": 73.2,
+      "clock_transition": 60.9,
+      "session_range_breakout": 17.8,
+      "spread_state": 9.9,
       "overnight_drift": 0.3
     },
     "chart_seconds": {
-      "M5": 975.6,
-      "M15": 583.0,
-      "H1": 243.6,
-      "M30": 221.3
+      "M5": 934.0,
+      "M15": 663.9,
+      "H1": 297.9,
+      "M30": 220.7
     },
     "slowest_rows": [
       {
         "key": "CHFNOK.carry.asia@M15#input_symbol=CHFNOK_session=ny",
-        "seconds": 103.46
+        "seconds": 93.46
       },
       {
-        "key": "EURNZD.overnight_gap_decay.asia@M30#entry_timing=delayed_execution_style=market_session=asia",
-        "seconds": 35.69
+        "key": "GBPMXN.range_reversion.asia@M15",
+        "seconds": 78.05
       },
       {
-        "key": "BTCUSD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=asia_side_mode=revert_ttl_bars=16",
-        "seconds": 31.94
+        "key": "XTIUSD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
+        "seconds": 39.06
       },
       {
-        "key": "USDZAR.cross_asset_residual.asia@M15#beta_win=240_entry_z=3.0_factor_symbols=['USDCHF', 'USDNOK']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
-        "seconds": 27.18
+        "key": "XAUAUD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=asia_side_mode=revert_ttl_bars=8",
+        "seconds": 35.77
       },
       {
-        "key": "USDMXN.overnight_gap_decay.asia@M30#entry_timing=delayed_execution_style=market",
-        "seconds": 24.84
+        "key": "GBPMXN.carry.asia@M5#input_symbol=GBPMXN",
+        "seconds": 32.95
       },
       {
-        "key": "XCUUSD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
-        "seconds": 24.01
+        "key": "AUDSGD.carry.asia@M15#input_symbol=AUDSGD_session=asia",
+        "seconds": 27.25
       },
       {
-        "key": "GBPNOK.carry.asia@M15#input_symbol=GBPNOK_session=ny",
-        "seconds": 20.51
-      },
-      {
-        "key": "XAGUSD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=asia_side_mode=revert_ttl_bars=8",
-        "seconds": 19.65
-      },
-      {
-        "key": "CHFJPY.clock_transition.asia@M30#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_side=1_stamp_hour=0",
-        "seconds": 19.1
-      },
-      {
-        "key": "XAUEUR.cross_asset_residual.asia@M30#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
-        "seconds": 18.74
-      },
-      {
-        "key": "GBPSEK.cross_asset_residual.asia@M15#factor_symbols=['GER40']_session=ny_ttl_bars=6",
-        "seconds": 14.59
-      },
-      {
-        "key": "EURNOK.carry.asia@M15#input_symbol=EURNOK_require_quiet=False_session=ny",
-        "seconds": 14.1
+        "key": "XBRUSD.cross_asset_residual.asia@M30#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
+        "seconds": 18.47
       },
       {
         "key": "CHFNOK.carry.asia#input_symbol=CHFNOK_require_quiet=True",
-        "seconds": 13.79
+        "seconds": 17.53
       },
       {
-        "key": "AUDCHF.carry.asia@M15#input_symbol=AUDCHF_session=asia",
-        "seconds": 13.74
+        "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 15.16
       },
       {
-        "key": "AUDNZD.macro_conditional.asia@M5#atr_n=20_regime_high=0.7_side_in_high=1_ttl_bars=96",
-        "seconds": 12.97
+        "key": "US30.cross_asset_residual.asia@M30#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_side_mode=revert_ttl_bars=8",
+        "seconds": 12.9
+      },
+      {
+        "key": "NZDCAD.macro_conditional.asia@M5",
+        "seconds": 11.36
+      },
+      {
+        "key": "XAGEUR.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_side_mode=revert_ttl_bars=8",
+        "seconds": 10.61
+      },
+      {
+        "key": "USDTHB.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=asia_side_mode=revert_ttl_bars=8",
+        "seconds": 9.88
+      },
+      {
+        "key": "XAUUSD.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
+        "seconds": 9.2
+      },
+      {
+        "key": "EURILS.macro_conditional.asia@M5#atr_n=20_regime_high=0.5_session=ny_side_in_high=1_ttl_bars=192",
+        "seconds": 9.15
       }
     ]
   },
