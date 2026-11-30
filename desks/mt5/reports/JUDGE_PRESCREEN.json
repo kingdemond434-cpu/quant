@@ -1,6 +1,6 @@
 {
  "schema": "judge_prescreen/1.3",
- "generated_at": "2026-11-29T19:42:02+00:00",
+ "generated_at": "2026-11-30T03:26:08+00:00",
  "producer": "desks/mt5/research/judge_prescreen.py (hourly leg judge_prescreen)",
  "mode": "SHADOW",
  "canon_switch": "the code constant judge_prescreen.CANON (a reviewed commit flips it)",
@@ -473,9 +473,9 @@
   "bytes": 589307073
  },
  "timing_s": {
-  "charts": 85.234,
-  "replay": 42.155,
-  "total": 157.668
+  "charts": 33.267,
+  "replay": 47.224,
+  "total": 109.704
  },
  "priority": {
   "applied": true,
@@ -490,8 +490,8 @@
    "status": "MEASURED",
    "provisional": false,
    "cells": 1727340,
-   "both": 1621333,
-   "gate_ruled_not_graph_counted": 103646,
+   "both": 1621326,
+   "gate_ruled_not_graph_counted": 103653,
    "graph_counted_not_gate_ruled": 0,
    "neither": 2361,
    "pending_graph_read": 0,
@@ -501,8 +501,8 @@
    "coverage": {
     "gate_bytes_read": 589307073,
     "gate_bytes": 589307073,
-    "graph_bytes_read": 4813115255,
-    "graph_bytes": 4813115255,
+    "graph_bytes_read": 4813187165,
+    "graph_bytes": 4813187165,
     "backfill_ids_waiting": 0,
     "backfill_cursor": null,
     "backfill_end": null,
@@ -524,13 +524,13 @@
    ],
    "sample_graph_only": [],
    "charge_joins_on": "the hypothesis graph (the source experiment_ledger counts)",
-   "seconds": 24.055
+   "seconds": 25.527
   }
  },
  "missed_growth": [
   {
-   "day": "2026-11-29",
-   "at": "2026-11-29T19:42:02+00:00",
+   "day": "2026-11-30",
+   "at": "2026-11-30T03:26:08+00:00",
    "rail": "judge_prescreen",
    "side": "cost",
    "kind": "opportunity_cost",
@@ -550,8 +550,8 @@
    }
   },
   {
-   "day": "2026-11-29",
-   "at": "2026-11-29T19:42:02+00:00",
+   "day": "2026-11-30",
+   "at": "2026-11-30T03:26:08+00:00",
    "rail": "judge_prescreen",
    "side": "gain",
    "kind": "compute_freed",
