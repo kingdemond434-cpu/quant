@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T20:37:19+00:00",
+ "at": "2026-11-30T21:37:08+00:00",
  "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
  "dry_run": false,
  "sharpe_metric_version": "daily-r-per-period-v2",
@@ -27,107 +27,9 @@
  "verdicts": [
   {
    "lane": "certificate",
-   "key": "CADJPY.formula.p=5b681864f2d0b258",
-   "certificate": "external.CADJPY.formula.p=5b681864f2d0b258",
-   "fp": "2251559a9eacb8ab",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "CADJPY.formula.p=585e8c6cf6b4f007",
-   "certificate": "external.CADJPY.formula.p=585e8c6cf6b4f007",
-   "fp": "2b2c03f0c867511a",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "CADJPY.formula.p=f135bf254b072a6e",
-   "certificate": "external.CADJPY.formula.p=f135bf254b072a6e",
-   "fp": "d8213243c6ddcb5a",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "CADJPY.formula.p=a871e4548fc2a4d0",
-   "certificate": "external.CADJPY.formula.p=a871e4548fc2a4d0",
-   "fp": "a55495b192ac8e5c",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "CADJPY.formula.p=042665ea37e6b084",
-   "certificate": "external.CADJPY.formula.p=042665ea37e6b084",
-   "fp": "5424285e4a0a5eb8",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "CADJPY.formula.p=b4e411676393de1f",
-   "certificate": "external.CADJPY.formula.p=b4e411676393de1f",
-   "fp": "3cacfbe37aa5334d",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "CADJPY.formula.p=fd82acbbbee85f26",
-   "certificate": "external.CADJPY.formula.p=fd82acbbbee85f26",
-   "fp": "1a20284b092d9b6e",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'formula'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "CHFJPY.formula.p=cb067e28c1e95fba",
-   "certificate": "external.CHFJPY.formula.p=cb067e28c1e95fba",
-   "fp": "94a04c8c6bd1ec47",
+   "key": "CHFJPY.formula.p=05ac201a926fcd3e",
+   "certificate": "external.CHFJPY.formula.p=05ac201a926fcd3e",
+   "fp": "b8bd7ab308c28a0a",
    "symbol": "CHFJPY",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -138,13 +40,111 @@
    "theirs": {}
   },
   {
-   "lane": "forward",
-   "key": "XAUEUR.range_reversion.continuous@M15#session=asia",
-   "symbol": "XAUEUR",
-   "family": "range_reversion",
+   "lane": "certificate",
+   "key": "CHFJPY.formula.p=a456098070b2b5df",
+   "certificate": "external.CHFJPY.formula.p=a456098070b2b5df",
+   "fp": "547758f24e2fad1c",
+   "symbol": "CHFJPY",
+   "family": "formula",
    "verdict": "UNMEASURED",
    "why": [
-    "no written specification in the spec book for family 'range_reversion'"
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "CHFJPY.formula.p=0972c3633ccd668f",
+   "certificate": "external.CHFJPY.formula.p=0972c3633ccd668f",
+   "fp": "b3cce29af8195ff7",
+   "symbol": "CHFJPY",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "CHFNOK.formula.p=cb067e28c1e95fba",
+   "certificate": "external.CHFNOK.formula.p=cb067e28c1e95fba",
+   "fp": "a56dffbc9e6fa7e4",
+   "symbol": "CHFNOK",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "CHFNOK.formula.p=00ea57e2de4e9336",
+   "certificate": "external.CHFNOK.formula.p=00ea57e2de4e9336",
+   "fp": "4eeb82105bb57ba8",
+   "symbol": "CHFNOK",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "CHFNOK.formula.p=1c4c96ae845515bc",
+   "certificate": "external.CHFNOK.formula.p=1c4c96ae845515bc",
+   "fp": "63eedf986e573d77",
+   "symbol": "CHFNOK",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "CHFNOK.formula.p=3dde7a8d54d0e642",
+   "certificate": "external.CHFNOK.formula.p=3dde7a8d54d0e642",
+   "fp": "ff209310ccc75914",
+   "symbol": "CHFNOK",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "EURCHF.formula.p=0972c3633ccd668f",
+   "certificate": "external.EURCHF.formula.p=0972c3633ccd668f",
+   "fp": "625e07e9185eff5d",
+   "symbol": "EURCHF",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'formula'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "forward",
+   "key": "XAUEUR.turn_of_month.continuous@M30#session=ny",
+   "symbol": "XAUEUR",
+   "family": "turn_of_month",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'turn_of_month'"
    ],
    "ours": {},
    "theirs": {},
@@ -152,12 +152,12 @@
   },
   {
    "lane": "forward",
-   "key": "XAUEUR.range_reversion.continuous@M15",
+   "key": "XAUEUR.turn_of_month.continuous@M30",
    "symbol": "XAUEUR",
-   "family": "range_reversion",
+   "family": "turn_of_month",
    "verdict": "UNMEASURED",
    "why": [
-    "no written specification in the spec book for family 'range_reversion'"
+    "no written specification in the spec book for family 'turn_of_month'"
    ],
    "ours": {},
    "theirs": {},
@@ -165,20 +165,7 @@
   },
   {
    "lane": "forward",
-   "key": "XAUEUR.style_premia.continuous@M15",
-   "symbol": "XAUEUR",
-   "family": "style_premia",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'style_premia'"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XAUEUR.trend_ma_cross.continuous@M15#session=asia",
+   "key": "XAUEUR.trend_ma_cross.continuous@M5#session=asia",
    "symbol": "XAUEUR",
    "family": "trend_ma_cross",
    "verdict": "UNMEASURED",
@@ -191,33 +178,7 @@
   },
   {
    "lane": "forward",
-   "key": "XAUEUR.turn_of_month.continuous@M15#session=ny",
-   "symbol": "XAUEUR",
-   "family": "turn_of_month",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'turn_of_month'"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XAUEUR.turn_of_month.continuous@M15",
-   "symbol": "XAUEUR",
-   "family": "turn_of_month",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'turn_of_month'"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XAUEUR.vol_mean_reversion.continuous@M15#session=asia",
+   "key": "XAUEUR.vol_mean_reversion.continuous@M5#session=asia",
    "symbol": "XAUEUR",
    "family": "vol_mean_reversion",
    "verdict": "UNMEASURED",
@@ -230,12 +191,51 @@
   },
   {
    "lane": "forward",
-   "key": "XAUEUR.range_reversion.continuous@M30#session=asia",
-   "symbol": "XAUEUR",
+   "key": "XAUUSD.range_reversion.continuous@M15#session=asia",
+   "symbol": "XAUUSD",
    "family": "range_reversion",
    "verdict": "UNMEASURED",
    "why": [
     "no written specification in the spec book for family 'range_reversion'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "XAUUSD.trend_ma_cross.continuous@M15#session=london",
+   "symbol": "XAUUSD",
+   "family": "trend_ma_cross",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'trend_ma_cross'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "XAUUSD.trend_ma_cross.continuous@M15#session=ny",
+   "symbol": "XAUUSD",
+   "family": "trend_ma_cross",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'trend_ma_cross'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "XAUUSD.trend_ma_cross.continuous@M15",
+   "symbol": "XAUUSD",
+   "family": "trend_ma_cross",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'trend_ma_cross'"
    ],
    "ours": {},
    "theirs": {},
@@ -245,68 +245,68 @@
  "quarantined": [],
  "unmeasured": [
   {
-   "what": "CADJPY.formula.p=5b681864f2d0b258",
+   "what": "CHFJPY.formula.p=05ac201a926fcd3e",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "CADJPY.formula.p=585e8c6cf6b4f007",
+   "what": "CHFJPY.formula.p=a456098070b2b5df",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "CADJPY.formula.p=f135bf254b072a6e",
+   "what": "CHFJPY.formula.p=0972c3633ccd668f",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "CADJPY.formula.p=a871e4548fc2a4d0",
+   "what": "CHFNOK.formula.p=cb067e28c1e95fba",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "CADJPY.formula.p=042665ea37e6b084",
+   "what": "CHFNOK.formula.p=00ea57e2de4e9336",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "CADJPY.formula.p=b4e411676393de1f",
+   "what": "CHFNOK.formula.p=1c4c96ae845515bc",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "CADJPY.formula.p=fd82acbbbee85f26",
+   "what": "CHFNOK.formula.p=3dde7a8d54d0e642",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "CHFJPY.formula.p=cb067e28c1e95fba",
+   "what": "EURCHF.formula.p=0972c3633ccd668f",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "XAUEUR.range_reversion.continuous@M15#session=asia",
-   "why": "no written specification in the spec book for family 'range_reversion'"
+   "what": "XAUEUR.turn_of_month.continuous@M30#session=ny",
+   "why": "no written specification in the spec book for family 'turn_of_month'"
   },
   {
-   "what": "XAUEUR.range_reversion.continuous@M15",
-   "why": "no written specification in the spec book for family 'range_reversion'"
+   "what": "XAUEUR.turn_of_month.continuous@M30",
+   "why": "no written specification in the spec book for family 'turn_of_month'"
   },
   {
-   "what": "XAUEUR.style_premia.continuous@M15",
-   "why": "no written specification in the spec book for family 'style_premia'"
-  },
-  {
-   "what": "XAUEUR.trend_ma_cross.continuous@M15#session=asia",
+   "what": "XAUEUR.trend_ma_cross.continuous@M5#session=asia",
    "why": "no written specification in the spec book for family 'trend_ma_cross'"
   },
   {
-   "what": "XAUEUR.turn_of_month.continuous@M15#session=ny",
-   "why": "no written specification in the spec book for family 'turn_of_month'"
-  },
-  {
-   "what": "XAUEUR.turn_of_month.continuous@M15",
-   "why": "no written specification in the spec book for family 'turn_of_month'"
-  },
-  {
-   "what": "XAUEUR.vol_mean_reversion.continuous@M15#session=asia",
+   "what": "XAUEUR.vol_mean_reversion.continuous@M5#session=asia",
    "why": "no written specification in the spec book for family 'vol_mean_reversion'"
   },
   {
-   "what": "XAUEUR.range_reversion.continuous@M30#session=asia",
+   "what": "XAUUSD.range_reversion.continuous@M15#session=asia",
    "why": "no written specification in the spec book for family 'range_reversion'"
+  },
+  {
+   "what": "XAUUSD.trend_ma_cross.continuous@M15#session=london",
+   "why": "no written specification in the spec book for family 'trend_ma_cross'"
+  },
+  {
+   "what": "XAUUSD.trend_ma_cross.continuous@M15#session=ny",
+   "why": "no written specification in the spec book for family 'trend_ma_cross'"
+  },
+  {
+   "what": "XAUUSD.trend_ma_cross.continuous@M15",
+   "why": "no written specification in the spec book for family 'trend_ma_cross'"
   }
  ],
  "recorded": {
@@ -315,8 +315,8 @@
   "candidates": 0
  },
  "cursor": {
-  "forward": 837,
-  "at": "2026-11-30T19:38:35+00:00",
+  "forward": 845,
+  "at": "2026-11-30T20:37:19+00:00",
   "certificates": 1411
  },
  "notes": [],
@@ -334,24 +334,24 @@
    "external_shadow"
   ],
   "bars_read_by_this_module": [
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADJPY_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_M30.parquet"
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFJPY_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFJPY_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCHF_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_M5.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_M5.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_M15.parquet"
   ],
   "why": "the lane is handed the written rule, the parameters, the data name and the cost terms; signal, fills, exits and costs are rebuilt here and never imported"
  },
- "seconds": 6.41
+ "seconds": 6.33
 }
