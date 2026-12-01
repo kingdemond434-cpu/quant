@@ -83,7 +83,7 @@ $Verdicts = @('trust-bootstrap-8e551ed3b0', 'pkt-one-door-slim-ceb0852b30', 'pkt
               'e8-venue-reason-4cd8833bdc')
 $Pins = [ordered]@{
     'probe_switch_check.ps1' = 'd184c5d147c4883840319767d12a14032f2fd368c0907183eb217fddef72bd14'
-    'guard_refresh_34d.ps1' = '78ff5908c98f12ecb34caf2725c93d2cc7cdf8d60e65a3fda815f635acf05e8e'
+    'guard_refresh_34d.ps1' = 'd131cd3360dcc99ad6edf0733bab00aeffe5a1594d30846f63884a5785a7f786'
     'verdicts\account-trades-7638daa650.json' = '7fb246ae6a08b0b214e168198b0c04a33ad9d15f87fa9727e018952db615aabb'
     'verdicts\e8-venue-reason-4cd8833bdc.json' = 'ef9d3f22cd4979d8a562533f3ccf3b1a88dfe0425379c35e16782992945b1779'
     'verdicts\pkt-gdd-source-discovery-a1a1a76c34.json' = '0da3573ce96b325190689d399f746840ca15d75dd69e590d5e922bef8e7d514e'
