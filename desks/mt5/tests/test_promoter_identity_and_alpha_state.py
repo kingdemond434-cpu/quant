@@ -44,7 +44,7 @@ from libs.research.alpha_state import AlphaStateLedger  # noqa: E402
 
 _ACC = {"login": 5551234, "server": "FusionMarkets-Live", "kind": provenance.LIVE}
 _GOOD = {"status": "PROMOTION CANDIDATE", "exp_r": 0.276, "n": 40, "max_dd_r": -8.0, "days": 21,
-         "spread_basis": "fill_hour"}
+         "spread_basis": "fill_hour", "fill_hours": [3]}
 
 
 def _open_live_policy(tmp_path: Path, monkeypatch, *symbols: str, unban_m15: bool = False
@@ -213,7 +213,8 @@ def test_the_generic_and_scalp_lanes_carry_identity_too(desk, monkeypatch) -> No
     sleeves: list[dict] = []
     assert promoter.promote_generic(sleeves, {key: {"status": "PROMOTION_CANDIDATE",
                                                     "exp_r": 0.2, "n": 55,
-                                                    "spread_basis": "fill_hour"}},
+                                                    "spread_basis": "fill_hour",
+                                                    "fill_hours": [3]}},
                                     set(), set(), regrade={}, view=view)
     (g,) = sleeves
     assert g["certificate"] == key and g["sleeve_id"] == "1903a4cc90212b4c29d5"

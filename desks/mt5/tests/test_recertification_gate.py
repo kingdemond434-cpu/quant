@@ -62,7 +62,7 @@ def _audit(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, status: str,
 
 def _candidate() -> dict:
     return {_KEY: {"status": "PROMOTION_CANDIDATE", "n": 60, "exp_r": 0.12,
-                   "spread_basis": "fill_hour"}}
+                   "spread_basis": "fill_hour", "fill_hours": [3]}}
 
 
 def _authority() -> set:

@@ -61,8 +61,15 @@ def test_a_rollover_fill_hour_is_held_until_tick_repriced(basis: str) -> None:
 
 @pytest.mark.parametrize("basis", ["fill_hour_02", "fill_hour_23", "fill_hour"])
 def test_other_hours_are_untouched(basis: str) -> None:
-    assert promoter.promotion_hold(_row(basis), spec={"x": 1}, drift=False,
+    kw = {"fill_hours": [2, 23]} if basis == "fill_hour" else {}
+    assert promoter.promotion_hold(_row(basis, **kw), spec={"x": 1}, drift=False,
                                    symbol="EURUSD") is None
+
+
+def test_a_bare_fill_hour_basis_without_hours_is_held() -> None:
+    held = promoter.promotion_hold(_row("fill_hour"), spec={"x": 1}, drift=False,
+                                   symbol="EURUSD")
+    assert held and held[0] == promoter.HELD_ROLLOVER and "names no fill hour" in held[1]
 
 
 def test_a_revived_null_certificate_join_cannot_skip_it() -> None:
