@@ -3,19 +3,21 @@
  "create_time": 1796133014.128487,
  "status": "RUNNING",
  "started_utc": "2026-12-01T13:50:14+00:00",
- "beat_utc": "2026-12-01T14:35:00+00:00",
- "beats": 89,
+ "beat_utc": "2026-12-01T14:50:10+00:00",
+ "beats": 117,
  "beat_every_s": 30.0,
- "phase": "plan",
- "phase_started_utc": "2026-12-01T13:50:26+00:00",
- "phase_elapsed_s": 2673.5,
- "phases_done": {},
+ "phase": "prewarm",
+ "phase_started_utc": "2026-12-01T14:42:22+00:00",
+ "phase_elapsed_s": 467.9,
+ "phases_done": {
+  "plan": 3115.8
+ },
  "deadlines": {
   "kind": "SLOW thresholds (amber, never a kill); only no_progress_s kills",
   "run_s": 172800.0,
   "run_deadline_utc": "2026-12-03T13:50:14+00:00",
-  "phase_s": 32513.1,
-  "phase_deadline_utc": "2026-12-01T22:52:19+00:00",
+  "phase_s": 153594.0,
+  "phase_deadline_utc": "2026-12-03T09:22:16+00:00",
   "no_progress_s": 1800.0,
   "consecutive_stalls": 0
  },
@@ -23,12 +25,12 @@
  "slow": [],
  "shards": {},
  "tree": {
-  "procs": 1,
-  "rss_mb": 1805.6,
-  "cpu_s": 775.2
+  "procs": 16,
+  "rss_mb": 9565.0,
+  "cpu_s": 2928.9
  },
  "progress": "MEASURED",
- "last_progress_utc": "2026-12-01T14:35:00+00:00",
+ "last_progress_utc": "2026-12-01T14:50:10+00:00",
  "idle_s": 0.0,
  "progress_gaps": 0
 }
