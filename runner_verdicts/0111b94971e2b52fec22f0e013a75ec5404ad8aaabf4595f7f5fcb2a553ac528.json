@@ -1,0 +1,11 @@
+{
+ "file": "r29_gated.ps1",
+ "sha256": "0111b94971e2b52fec22f0e013a75ec5404ad8aaabf4595f7f5fcb2a553ac528",
+ "line": "AUDIT CLEAR 0111b94971e2b52fec22f0e013a75ec5404ad8aaabf4595f7f5fcb2a553ac528 runner-job",
+ "conditions": [
+  "elevated session verified High Mandatory Level before launch; under the 19:47Z delegation",
+  "read final_r29.log first: if R29 ran after 19:09:02Z, do not launch; report",
+  "FAIL stops; send console + trace; never retry with changes; output token-masked",
+  "supersedes 8b5dae87 for R29 (the 8b5dae87 non-elevated dry run cannot read admin-only inputs, per 19:43Z)"
+ ]
+}
