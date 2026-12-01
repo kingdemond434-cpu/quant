@@ -762,15 +762,70 @@ def _family_of(col: str) -> str:
     return "_".join(parts[1:-1]) if len(parts) >= 3 else ""
 
 
+#: THE PROP BOOK NEVER WAITS ON THE FUSION SOLVE (FTMO outage 2026-11-21 -> 12-01). The world
+#: population is the Fusion allocator's cache, written only when that solve reaches its world
+#: draw; a crash before it (one bare-string certificate row, 92b8edbbce) left the file absent and
+#: FTMO published NO_BOOK on every pass for ten days while its executor sat armed. The worlds are
+#: now used while fresh; absent, unreadable or older than WORLDS_MAX_AGE_S, the prop allocator
+#: prices on the EMPIRICAL world -- the same per-sleeve daily R the Fusion solve draws from
+#: (`pf_allocator_cache/daily_r.parquet`, its last EMPIRICAL_DAYS rows, a day a sleeve did not
+#: trade read as 0R exactly as the daily matrix records it) -- while that file is younger than
+#: DAILY_MAX_AGE_S. Survival is not loosened: the solve's two worlds (as estimated, edges
+#: halved), BOOK_MARGIN and the independent re-measurement all run unchanged on it, and the
+#: report names which population it sized on (`universe.worlds_source`). Both stale: UNMEASURED.
+WORLDS_MAX_AGE_S = 24 * 3600
+DAILY_MAX_AGE_S = 48 * 3600
+EMPIRICAL_DAYS = 504
+
+
+def load_worlds(*, now: float | None = None, worlds: Path | None = None,
+                daily: Path | None = None) -> tuple[list[str], np.ndarray, dict[str, Any]] | str:
+    """(names, r[world, day, sleeve], source) from the fresh world cache, else from the
+    empirical daily matrix; a status string when neither is usable."""
+    import time
+
+    import kelly_survival as ks
+    now = time.time() if now is None else now
+    wpath = worlds or ks.WORLDS
+    dpath = daily or ks.WORLDS.parent / "daily_r.parquet"
+    why = ""
+    try:
+        age = now - wpath.stat().st_mtime
+        if age > WORLDS_MAX_AGE_S:
+            why = f"world cache is {age / 3600:.1f}h old (> {WORLDS_MAX_AGE_S / 3600:.0f}h)"
+        else:
+            # no pickle: the writer stores plain arrays, and a corrupt or foreign file must read
+            # as unusable, never execute or take the pass down
+            with np.load(wpath, allow_pickle=False) as z:
+                return ([str(x) for x in z["names"]], np.asarray(z["r"], dtype=float),
+                        {"source": "pf_allocator worlds", "age_h": round(age / 3600, 2)})
+    except Exception as exc:                               # any unreadable cache -> fallback
+        why = f"world cache unreadable ({type(exc).__name__})"
+    try:
+        dage = now - dpath.stat().st_mtime
+        if dage > DAILY_MAX_AGE_S:
+            return (f"UNMEASURED: {why}; daily_r.parquet is {dage / 3600:.1f}h old "
+                    f"(> {DAILY_MAX_AGE_S / 3600:.0f}h)")
+        import pandas as pd
+        df = pd.read_parquet(dpath)
+    except (OSError, ValueError, ImportError) as exc:
+        return f"UNMEASURED: {why}; daily_r.parquet unreadable ({type(exc).__name__})"
+    df = df.tail(EMPIRICAL_DAYS)
+    if df.shape[0] < 2 or df.shape[1] < 1:
+        return f"UNMEASURED: {why}; daily_r.parquet holds {df.shape[0]} day(s)"
+    r = np.nan_to_num(df.to_numpy(dtype=float), nan=0.0, posinf=0.0, neginf=0.0)
+    return ([str(c) for c in df.columns], r[None, :, :],
+            {"source": "EMPIRICAL_FALLBACK daily_r.parquet", "why": why,
+             "days": int(df.shape[0]), "age_h": round(dage / 3600, 2)})
+
+
 def build_universe(seed: int = 0) -> dict[str, Any]:
     """Columns, world tensor and the screen, every gate fail-closed and named."""
     import kelly_survival as ks
-    try:
-        z = np.load(ks.WORLDS, allow_pickle=True)
-    except (OSError, ValueError) as exc:
-        return {"status": f"UNMEASURED: worlds unreadable ({type(exc).__name__})"}
-    names = [str(x) for x in z["names"]]
-    r_all = np.asarray(z["r"], dtype=float)
+    got = load_worlds()
+    if isinstance(got, str):
+        return {"status": got}
+    names, r_all, worlds_source = got
     cert_cols, screen = ks.certified_roster(names)
     r_c = r_all[:, :, [names.index(c) for c in cert_cols]] if cert_cols else r_all[:, :, :0]
     r_c, cert_cols, unpriced = ks._extend_worlds(r_c, cert_cols, screen, seed)
@@ -911,7 +966,8 @@ def build_universe(seed: int = 0) -> dict[str, Any]:
     return {"status": "OK", "cols": cols, "r": r, "columns": columns, "screen": screen,
             "caps": caps, "specs": specs, "door_blocked": door_blocked,
             "costs": costs, "posterior": post, "listing_source": listing_src,
-            "unpriced": unpriced, "listing": listing, "tier_s": tier_s, "real_edge": edges_status}
+            "unpriced": unpriced, "listing": listing, "tier_s": tier_s, "real_edge": edges_status,
+            "worlds_source": worlds_source}
 
 
 # ===================================================================== the solve
@@ -1104,7 +1160,7 @@ def solve(venue: str = "ftmo", *, n_paths: int = N_PATHS, seed: int = 0,
                     "to_max_loss": round(st.equity - (1 - rules.max_loss), 5)}}
     uni = build_universe(seed)
     doc["universe"] = {k: uni.get(k) for k in ("status", "columns", "costs", "posterior",
-                                               "listing_source", "unpriced")}
+                                               "listing_source", "unpriced", "worlds_source")}
     doc["gap_requests"] = write_gap_requests(uni, now)
     if uni["status"] != "OK":
         doc["status"] = uni["status"]
