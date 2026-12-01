@@ -418,7 +418,7 @@
   }
  },
  "backoff_s": 15,
- "heartbeat_utc": "2026-12-01T10:20:13+00:00",
+ "heartbeat_utc": "2026-12-01T10:35:16+00:00",
  "sweep_phase": {
   "pid": 30292,
   "sweep_started_utc": "2026-11-30T22:29:04+00:00",
@@ -489,26 +489,26 @@
      }
     },
     "prewarm": {
-     "samples": 1972,
+     "samples": 2056,
      "top": [
       {
        "stack": "threading.py:wait:373 < threading.py:wait:669 < _base.py:wait:299 < external_gauntlet.py:_prewarm_cache:2093 < external_gauntlet.py:main:3837 < external_gauntlet.py:run_sharded:4844",
-       "n": 1811,
-       "share": 0.918
+       "n": 1886,
+       "share": 0.917
       },
       {
        "stack": "external_gauntlet.py:_submit_next:2072 < external_gauntlet.py:_prewarm_cache:2119 < external_gauntlet.py:main:3837 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731 < run_sharded_gauntlet.py:_sweep_once:3622",
-       "n": 75,
-       "share": 0.038
+       "n": 82,
+       "share": 0.04
       },
       {
        "stack": "connection.py:_send_bytes:295 < connection.py:send_bytes:206 < process.py:wakeup:89 < process.py:submit:813 < external_gauntlet.py:_submit_next:2075 < external_gauntlet.py:_prewarm_cache:2119",
-       "n": 43,
-       "share": 0.022
+       "n": 44,
+       "share": 0.021
       },
       {
        "stack": "connection.py:_send_bytes:307 < connection.py:send_bytes:206 < process.py:wakeup:89 < process.py:submit:813 < external_gauntlet.py:_submit_next:2075 < external_gauntlet.py:_prewarm_cache:2119",
-       "n": 15,
+       "n": 16,
        "share": 0.008
       },
       {
@@ -518,13 +518,13 @@
       }
      ],
      "process": {
-      "cpu_s": 2430.9,
-      "page_faults": 98296508.0,
-      "read_bytes": 41064934.0,
-      "write_bytes": 102068955346.0,
-      "sampled_s": 19710.0,
+      "cpu_s": 2508.6,
+      "page_faults": 101534754.0,
+      "read_bytes": 42585951.0,
+      "write_bytes": 105891637854.0,
+      "sampled_s": 20550.0,
       "rss_mb_max": 3775.5,
-      "cpu_share_of_wall": 0.123
+      "cpu_share_of_wall": 0.122
      }
     }
    }
