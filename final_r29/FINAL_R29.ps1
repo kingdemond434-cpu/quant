@@ -48,6 +48,10 @@
 #      QuantBox\inbox\verdicts are removed, after an icacls /save backup into QuantBox\acl_backup
 #      (Admins/SYSTEM only). Post-check: nobody outside Administrators, SYSTEM and Administrator can
 #      read a token or write the verdict inbox. Logged here and in the rules-change log.
+#   7. THE GUARD REFRESH, armed now, acting later. guard_refresh_34d.ps1 goes into an Admins/SYSTEM-only
+#      folder and runs as QuantGuard-GuardRefresh (SYSTEM, every 5 minutes). It waits until the forge's
+#      LIVE contains 34d751ad43, then checks the pinned adopt guard tree out at 34d (One pipe's C4 step),
+#      post-checks it, rolls back to 4d61929c7 on any failure, and goes quiet after DONE or FAILED.
 #
 # It touches no live position. It deletes nothing except its own temporary files, and changes no
 # money-path task. Log: C:\ProgramData\QuantBox\final_r29.log
@@ -79,6 +83,7 @@ $Verdicts = @('trust-bootstrap-8e551ed3b0', 'pkt-one-door-slim-ceb0852b30', 'pkt
               'e8-venue-reason-4cd8833bdc')
 $Pins = [ordered]@{
     'probe_switch_check.ps1' = 'd184c5d147c4883840319767d12a14032f2fd368c0907183eb217fddef72bd14'
+    'guard_refresh_34d.ps1' = '78ff5908c98f12ecb34caf2725c93d2cc7cdf8d60e65a3fda815f635acf05e8e'
     'verdicts\account-trades-7638daa650.json' = '7fb246ae6a08b0b214e168198b0c04a33ad9d15f87fa9727e018952db615aabb'
     'verdicts\e8-venue-reason-4cd8833bdc.json' = 'ef9d3f22cd4979d8a562533f3ccf3b1a88dfe0425379c35e16782992945b1779'
     'verdicts\pkt-gdd-source-discovery-a1a1a76c34.json' = '0da3573ce96b325190689d399f746840ca15d75dd69e590d5e922bef8e7d514e'
@@ -320,5 +325,30 @@ if ($rulesLog) {
 }
 Say "6 done: no identity outside Administrators, SYSTEM and Administrator can read the forge tokens or write inbox\verdicts (post-checked); rules-change row written"
 
-Say 'DONE: switch in place, the owner trust line is on #158, R28 done, verdicts staged, switch check and pin writer armed, token and verdict-inbox grants closed. The box takes it from here: bootstrap merges, then #158, then slim.'
+# ---- 7. the guard refresh, armed now (acts only once forge LIVE contains 34d751ad43) ----
+$GRDir = Join-Path $Root 'guard_refresh'
+$null = New-Item -ItemType Directory -Force -Path $GRDir
+& icacls $GRDir /inheritance:r /grant:r '*S-1-5-32-544:(OI)(CI)(F)' '*S-1-5-18:(OI)(CI)(F)' | Out-Null
+if ($LASTEXITCODE) { Stop-Here "icacls on $GRDir failed ($LASTEXITCODE)" }
+$grd = Join-Path $Root 'guard_refresh_data'
+$null = New-Item -ItemType Directory -Force -Path $grd
+& icacls $grd /inheritance:r /grant:r '*S-1-5-32-544:(OI)(CI)(F)' '*S-1-5-18:(OI)(CI)(F)' | Out-Null
+if ($LASTEXITCODE) { Stop-Here "icacls on $grd failed ($LASTEXITCODE)" }
+$grs = Join-Path $GRDir 'guard_refresh_34d.ps1'
+[IO.File]::WriteAllBytes($grs, [IO.File]::ReadAllBytes((Join-Path $Here 'guard_refresh_34d.ps1')))
+if ((Get-Sha $grs) -ne $Pins['guard_refresh_34d.ps1']) { Stop-Here "post-check: $grs is not the cleared bytes" }
+foreach ($t in @($GRDir, $grs)) {
+    foreach ($r in (Get-Acl -LiteralPath $t).Access) {
+        if ("$($r.AccessControlType)" -ne 'Allow') { continue }
+        $sid = $r.IdentityReference.Translate([Security.Principal.SecurityIdentifier]).Value
+        if ((([int]$r.FileSystemRights) -band $wr) -and (@('S-1-5-32-544', 'S-1-5-18') -notcontains $sid)) { Stop-Here "post-check: $sid can write $t" }
+    }
+}
+$gAct = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument "-NoProfile -ExecutionPolicy Bypass -File `"$grs`""
+$gTrg = New-ScheduledTaskTrigger -Once -At (Get-Date).AddMinutes(2) -RepetitionInterval (New-TimeSpan -Minutes 5)
+$gSet = New-ScheduledTaskSettingsSet -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Minutes 15) -StartWhenAvailable
+Register-ScheduledTask -TaskName 'QuantGuard-GuardRefresh' -Action $gAct -Trigger $gTrg -Settings $gSet -User 'SYSTEM' -RunLevel Highest -Force | Out-Null
+Say "7 done: QuantGuard-GuardRefresh every 5 minutes as SYSTEM (script sha256 $(Get-Sha $grs)); it waits for forge LIVE to contain 34d751ad43, then refreshes the guard tree; log $grd\guard_refresh.jsonl"
+
+Say 'DONE: switch in place, the owner trust line is on #158, R28 done, verdicts staged, switch check and pin writer armed, token and verdict-inbox grants closed, guard refresh armed. The box takes it from here: bootstrap merges, then #158, then slim.'
 'ALL DONE - nothing more is needed from you'
