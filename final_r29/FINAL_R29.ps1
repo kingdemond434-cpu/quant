@@ -355,27 +355,52 @@ Register-ScheduledTask -TaskName 'QuantGuard-GuardRefresh' -Action $gAct -Trigge
 Say "7 done: QuantGuard-GuardRefresh every 5 minutes as SYSTEM (script sha256 $(Get-Sha $grs)); it waits for forge LIVE to contain 34d751ad43, then refreshes the guard tree; log $grd\guard_refresh.jsonl"
 
 # ---- 8. read-only diagnosis of the adopter's exit 2 (changes nothing; never stops) ----
+# Mirrors 4d61929c7 Adopt-And-Seal.ps1 -Pinned lines 97-117 (Audit 12-01 18:56Z MF1-MF3, S1).
 try {
     $gA = Join-Path $Root 'guard\adopt'
+    $gT = Join-Path $gA 'tree'
     $pt = Join-Path $gA 'python.txt'
-    $aas = Join-Path $gA 'tree\desks\mt5\scripts\Adopt-And-Seal.ps1'
+    $aas = Join-Path $gT 'desks\mt5\scripts\Adopt-And-Seal.ps1'
+    try {
+        $art = Get-ScheduledTask -TaskName 'MT5-AdoptRelease' -ErrorAction Stop
+        foreach ($a in @($art.Actions)) { Say "8: MT5-AdoptRelease action Execute=[$($a.Execute)] Arguments=[$($a.Arguments)] WorkingDirectory=[$($a.WorkingDirectory)]" }
+        Say "8: MT5-AdoptRelease principal $($art.Principal.UserId) runlevel $($art.Principal.RunLevel); last result $((Get-ScheduledTaskInfo -TaskName 'MT5-AdoptRelease').LastTaskResult)"
+    } catch { Say "8: MT5-AdoptRelease could not be read: $($_.Exception.Message)" }
     Say "8: Adopt-And-Seal.ps1 in the guard tree exists: $(Test-Path -LiteralPath $aas); python.txt exists: $(Test-Path -LiteralPath $pt)"
     if (Test-Path -LiteralPath $pt) {
         $ppy = (Get-Content -LiteralPath $pt -TotalCount 1).Trim()
-        Say "8: python.txt names '$ppy'; exists: $(Test-Path -LiteralPath $ppy)"
+        $full = ''; try { $full = [IO.Path]::GetFullPath($ppy) } catch { }
+        $guardPrefix = (Join-Path $Root 'guard').TrimEnd('\').ToLowerInvariant() + '\'
+        Say "8: python.txt names '$ppy' (full '$full'); exists: $(Test-Path -LiteralPath $ppy)"
         $cfgv = Join-Path (Split-Path -Parent (Split-Path -Parent $ppy)) 'pyvenv.cfg'
         if (Test-Path -LiteralPath $cfgv) { Say ("8: pyvenv.cfg: " + ((Get-Content -LiteralPath $cfgv) -join ' | ')) }
-        if (Test-Path -LiteralPath $ppy) {
-            $saved = @{}; foreach ($k in 'QUANT_ADOPT_PINNED','PYTHONPATH','PYTHONSAFEPATH','PYTHONNOUSERSITE','QUANT_LEDGER_ROOT') { $saved[$k] = [Environment]::GetEnvironmentVariable($k) }
-            $env:QUANT_ADOPT_PINNED = '1'; $env:PYTHONPATH = (Join-Path $gA 'tree'); $env:PYTHONSAFEPATH = '1'; $env:PYTHONNOUSERSITE = '1'; $env:QUANT_LEDGER_ROOT = 'C:\opt\quant'
-            Push-Location 'C:\opt\quant'
-            $ErrorActionPreference = 'Continue'
-            $probe = (@(& $ppy -c "import sys, json; print(json.dumps([bool(getattr(sys.flags, 'safe_path', False)) and bool(getattr(sys, '_quant_pinned_fence', False))] + sys.path))" 2>&1) | ForEach-Object { "$_" }) -join ' '
-            $prc = $LASTEXITCODE
-            $ErrorActionPreference = 'Stop'
-            Pop-Location
-            foreach ($k in $saved.Keys) { [Environment]::SetEnvironmentVariable($k, $saved[$k]) }
-            Say "8: pinned probe rc $prc output: $probe"
+        if (-not $full.ToLowerInvariant().StartsWith($guardPrefix)) {
+            Say "8: NOT RUN: the pinned interpreter is outside $guardPrefix"
+        } elseif (Test-Path -LiteralPath $full) {
+            $keys = @('QUANT_ADOPT_PINNED', 'PYTHONPATH', 'PYTHONSAFEPATH', 'PYTHONNOUSERSITE', 'PYTHONHOME', 'PYTHONSTARTUP', 'QUANT_LEDGER_ROOT', 'QUANT_PINNED_PYTHON', 'QUANT_GUARD_ROOT', 'GIT_CONFIG_PARAMETERS')
+            $saved = @{}; foreach ($k in $keys) { $saved[$k] = [Environment]::GetEnvironmentVariable($k) }
+            $pushed = $false
+            try {
+                $env:QUANT_ADOPT_PINNED = '1'; $env:PYTHONPATH = $gT; $env:PYTHONSAFEPATH = '1'; $env:PYTHONNOUSERSITE = '1'
+                Remove-Item Env:PYTHONHOME, Env:PYTHONSTARTUP -ErrorAction SilentlyContinue
+                $env:QUANT_LEDGER_ROOT = 'C:\opt\quant'; $env:QUANT_PINNED_PYTHON = $full; $env:QUANT_GUARD_ROOT = $gT
+                $env:GIT_CONFIG_PARAMETERS = "'core.hooksPath=NUL' 'core.fsmonitor=false' 'core.pager=' 'diff.external='"
+                Push-Location 'C:\opt\quant'; $pushed = $true
+                $ErrorActionPreference = 'Continue'
+                $out = @(& $full -c "import sys, json; print(json.dumps([bool(getattr(sys.flags, 'safe_path', False)) and bool(getattr(sys, '_quant_pinned_fence', False))] + sys.path))" 2>$null)
+                $prc = $LASTEXITCODE
+                $ErrorActionPreference = 'Stop'
+                $probe = ($out -join '')
+                $sp = @(); try { $sp = @(ConvertFrom-Json -InputObject $probe) } catch { $sp = @() }
+                $rootLow = 'c:\opt\quant\'
+                $leak = @($sp | Select-Object -Skip 1 | Where-Object { "$_" -eq '' -or ("$_".TrimEnd('\') + '\').ToLowerInvariant().StartsWith($rootLow) })
+                $verdict = $(if ($sp.Count -lt 1 -or $sp[0] -ne $true -or $leak.Count -gt 0) { 'WOULD EXIT 2' } else { 'PASSES' })
+                Say "8: pinned probe $verdict (rc $prc; fence+safe_path $(if ($sp.Count) { $sp[0] } else { 'none' }); leaks $($leak.Count)): $probe"
+            } finally {
+                $ErrorActionPreference = 'Stop'
+                if ($pushed) { Pop-Location }
+                foreach ($k in $keys) { [Environment]::SetEnvironmentVariable($k, $saved[$k]) }
+            }
         }
     }
 } catch { try { Say "8: diagnosis could not finish: $($_.Exception.Message)" } catch { } }
