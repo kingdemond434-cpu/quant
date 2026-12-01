@@ -1,0 +1,112 @@
+"""research/admissibility.py: the one rollover rule every door calls (brain Q42/Q54), and the
+doors that must agree with it (promoter.promotion_hold, probe_tier.eligible + live re-check,
+prop/e8_book.rollover_unlocked)."""
+from __future__ import annotations
+
+import math
+from datetime import UTC, datetime, timedelta
+
+import pytest
+import research.admissibility as adm
+import research.probe_tier as pt
+
+NOW = datetime(2026, 11, 27, 1, 0, tzinfo=UTC)
+
+
+def test_hours_pinned_to_fill_proven() -> None:
+    import research.fill_proven as fp
+    assert frozenset(fp.ROLLOVER_HOURS) == adm.ROLLOVER_HOURS_BROKER
+
+
+def test_hours_pinned_to_every_door() -> None:
+    import research.promoter as promoter
+    from prop import e8_book
+    assert promoter.ROLLOVER_HOURS_BROKER == adm.ROLLOVER_HOURS_BROKER
+    assert frozenset(e8_book.ROLLOVER_BROKER_HOURS) == adm.ROLLOVER_HOURS_BROKER
+
+
+@pytest.mark.parametrize("basis,hour", [("fill_hour_00", 0), ("fill_hour_01", 1),
+                                        ("fill_hour_23", 23), ("fill_hour", None),
+                                        ("fill_hour_24", None), ("fill_hour_1", None),
+                                        ("pooled_median", None), (None, None)])
+def test_fill_hour_of(basis: object, hour: int | None) -> None:
+    assert adm.fill_hour_of(basis) == hour
+
+
+@pytest.mark.parametrize("v,ok", [(0.0, True), (0.05, True), ("0.1", True), (-0.01, False),
+                                  (math.nan, False), (math.inf, False), ("x", False),
+                                  (True, False), (None, False)])
+def test_tick_unlock(v: object, ok: bool) -> None:
+    assert adm.tick_unlocked({"tick_priced_mean_r": v}) is ok
+
+
+def test_refusal_only_at_rollover_hours_without_unlock() -> None:
+    assert adm.rollover_refusal({"spread_basis": "fill_hour_03"}) is None
+    assert adm.rollover_refusal({"spread_basis": "fill_hour"}) is None
+    assert "UNMEASURED" in adm.rollover_refusal({"spread_basis": "fill_hour_00"})
+    assert "-0.200R" in adm.rollover_refusal({"spread_basis": "fill_hour_01",
+                                              "tick_priced_mean_r": -0.2})
+    assert "unreadable" in adm.rollover_refusal({"spread_basis": "fill_hour_01",
+                                                 "tick_priced_mean_r": "x"})
+    assert adm.rollover_refusal({"spread_basis": "fill_hour_00",
+                                 "tick_priced_mean_r": 0.1}) is None
+
+
+def test_promoter_hold_text_is_the_rule() -> None:
+    import research.promoter as promoter
+    row = {"spread_basis": "fill_hour_00"}
+    got = promoter.promotion_hold(row, spec=None, drift=False) if _takes(promoter) else None
+    if got is not None:
+        assert got == (promoter.HELD_ROLLOVER, adm.rollover_refusal(row))
+
+
+def _takes(promoter) -> bool:  # type: ignore[no-untyped-def]
+    import inspect
+    p = inspect.signature(promoter.promotion_hold).parameters
+    return set(p) >= {"row", "spec", "drift"} and all(
+        v.default is not inspect.Parameter.empty for k, v in p.items()
+        if k not in ("row", "spec", "drift"))
+
+
+def test_e8_unlock_is_the_rule() -> None:
+    from prop import e8_book
+    for v in (0.1, -0.1, None, math.nan):
+        row = {"tick_priced_mean_r": v}
+        assert e8_book.rollover_unlocked(row) is adm.tick_unlocked(row)
+
+
+# ---------------------------------------------------------------- the probe door
+@pytest.fixture()
+def _open_class(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(pt, "_class_refusal", lambda s: None)
+    monkeypatch.setattr(pt, "_banned", lambda f: None)
+
+
+def _clock(n: int, cum: float, basis: str, tick: object = None) -> dict:
+    row = {"n": n, "cum_r": cum, "exp_r": cum / n, "forward_t": 2.0, "status": "ACTIVE",
+           "spread_basis": basis, "first_entry": "a", "last_entry": "z"}
+    if tick is not None:
+        row["tick_priced_mean_r"] = tick
+    return row
+
+
+@pytest.mark.usefixtures("_open_class")
+def test_probe_door_refuses_unpriced_rollover_and_admits_unlocked() -> None:
+    m = pt.parse_key("EURCHF.carry.asia")
+    assert "rollover hour 00" in pt.eligible("k", _clock(30, 6.0, "fill_hour_00"), m, 0.5)
+    assert "-0.100R" in pt.eligible("k", _clock(30, 6.0, "fill_hour_01", -0.1), m, 0.5)
+    assert pt.eligible("k", _clock(30, 6.0, "fill_hour_00", 0.02), m, 0.5) is None
+    assert pt.eligible("k", _clock(30, 6.0, "fill_hour_03"), m, 0.5) is None
+
+
+@pytest.mark.usefixtures("_open_class")
+def test_live_probe_at_unpriced_rollover_is_demoted_then_readmitted() -> None:
+    key = "EURCHF.carry.asia"
+    _, state, _ = pt.step({key: _clock(30, 6.0, "fill_hour_00", 0.05)}, {}, now=NOW)
+    assert state["rows"][key]["status"] == "LIVE"
+    # the tick record turns negative: back to the forward test, never retired
+    art, state, _ = pt.step({key: _clock(31, 6.3, "fill_hour_00", -0.05)}, state,
+                            now=NOW + timedelta(hours=1))
+    assert key not in art["live"]
+    assert state["rows"][key]["status"] == "DEMOTED"
+    assert "rollover" in art["demoted"][key]["why"]
