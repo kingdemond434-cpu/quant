@@ -3,31 +3,33 @@
  "create_time": 1796077734.1866333,
  "status": "RUNNING",
  "started_utc": "2026-11-30T22:28:54+00:00",
- "beat_utc": "2026-12-01T12:34:56+00:00",
- "beats": 871,
+ "beat_utc": "2026-12-01T12:49:58+00:00",
+ "beats": 900,
  "beat_every_s": 30.0,
- "phase": "collect_and_cut",
- "phase_started_utc": "2026-12-01T11:28:54+00:00",
- "phase_elapsed_s": 3962.2,
+ "phase": "merge_and_publish",
+ "phase_started_utc": "2026-12-01T12:47:28+00:00",
+ "phase_elapsed_s": 149.8,
  "phases_done": {
   "plan": 2915.0,
   "prewarm": 40898.6,
   "plan_handoff": 785.4,
-  "build_shards": 2190.9
+  "build_shards": 2190.9,
+  "collect_and_cut": 4564.9,
+  "rule_shards": 149.5
  },
  "deadlines": {
   "kind": "SLOW thresholds (amber, never a kill); only no_progress_s kills",
   "run_s": 172800.0,
   "run_deadline_utc": "2026-12-02T22:28:54+00:00",
-  "phase_s": 20872.2,
-  "phase_deadline_utc": "2026-12-01T17:16:46+00:00",
+  "phase_s": 172800.0,
+  "phase_deadline_utc": "2026-12-03T12:47:28+00:00",
   "no_progress_s": 3600.0,
   "consecutive_stalls": 1
  },
  "run_deadline_utc": "2026-12-02T22:28:54+00:00",
  "slow": [],
  "shards": {
-  "phase": "build",
+  "phase": "rule",
   "total": 15,
   "done": 15,
   "failed": 0,
@@ -35,17 +37,17 @@
   "stalled": 0,
   "slow": 0,
   "retrying": 0,
-  "shard_slow_s": 85563.0,
+  "shard_slow_s": 3600.0,
   "shard_idle_kill_s": 3600.0,
-  "wave_started_utc": "2026-12-01T10:52:23+00:00"
+  "wave_started_utc": "2026-12-01T12:44:59+00:00"
  },
  "tree": {
   "procs": 1,
-  "rss_mb": 3735.4,
-  "cpu_s": 3747.4
+  "rss_mb": 6820.1,
+  "cpu_s": 4250.1
  },
  "progress": "MEASURED",
- "last_progress_utc": "2026-12-01T12:34:56+00:00",
+ "last_progress_utc": "2026-12-01T12:49:58+00:00",
  "idle_s": 0.0,
  "progress_gaps": 9
 }
