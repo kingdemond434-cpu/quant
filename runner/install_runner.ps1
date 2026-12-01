@@ -7,7 +7,7 @@
 #  4. Task QuantGuard-Runner: SYSTEM, highest, every 5 min, IgnoreNew, 70-min limit; read back.
 # Writes a RUNNER_INSTALL row to the forge rules-change log. Touches nothing else.
 $ErrorActionPreference = 'Stop'
-$PinRunner = 'a4ab5589be709f043de832081d575e5878bab34c5bc21d6e306b14f361d39a2a'
+$PinRunner = 'af54f457356f94a222aad14930e9bbb4ac83ccc1b5fc09e0e5e8b6ff5169af12'
 $Here = Split-Path -Parent $MyInvocation.MyCommand.Path
 $Me   = 'C:\ProgramData\QuantBox\runner'
 $Ch   = 'C:\Users\Administrator\claude_jobs'
