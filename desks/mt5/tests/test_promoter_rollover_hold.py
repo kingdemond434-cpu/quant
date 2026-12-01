@@ -49,7 +49,7 @@ def test_a_rollover_fill_hour_is_held_until_tick_repriced(basis: str) -> None:
         bad = promoter.promotion_hold(_row(basis, tick_priced_mean_r=odd), spec={"x": 1},
                                       drift=False, symbol="EURCHF")
         assert bad and bad[0] == promoter.HELD_ROLLOVER, odd
-    nan_json = json.loads('{"spread_basis": "%s", "tick_priced_mean_r": NaN}' % basis)
+    nan_json = json.loads(f'{{"spread_basis": "{basis}", "tick_priced_mean_r": NaN}}')
     assert promoter.promotion_hold(nan_json, spec={"x": 1}, drift=False, symbol="EURCHF")
 
 
