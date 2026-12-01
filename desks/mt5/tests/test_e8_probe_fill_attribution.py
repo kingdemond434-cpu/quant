@@ -64,6 +64,7 @@ def test_a_sleeve_close_carries_its_key_and_r(tmp_path: Path) -> None:
     assert row["key"] == KEY and row["lane"] == "e8_sleeve"
     assert row["risk_quote"] == 200.0 and row["r_multiple"] == 0.5
     assert row["risk_status"].startswith("MEASURED: matched SENT sleeve intent")
+    assert "risk_usd at send" in row["r_basis"]
 
 
 def test_no_match_stays_unmeasured(tmp_path: Path) -> None:
