@@ -117,6 +117,22 @@ def _tail_lines(p: Path, max_bytes: int = 8_000_000) -> list[str]:
     return lines[1:] if size > max_bytes else lines
 
 
+def _has_file_newer(d: Path, cutoff: float, budget: int = 200_000) -> bool:
+    """True as soon as one file under `d` is newer than `cutoff` (early exit, bounded walk)."""
+    seen = 0
+    for root_, _dirs, files in os.walk(d):
+        for f in files:
+            seen += 1
+            if seen > budget:
+                return False
+            try:
+                if os.stat(os.path.join(root_, f)).st_mtime > cutoff:
+                    return True
+            except OSError:
+                continue
+    return False
+
+
 def check(line: dict[str, Any], root: Path, now: dt.datetime) -> dict[str, Any]:
     c = line.get("check") or {}
     kind = c.get("kind")
@@ -195,7 +211,7 @@ def check(line: dict[str, Any], root: Path, now: dt.datetime) -> dict[str, Any]:
         return res
     if kind == "jsonl_count":
         if c.get("trading_days_only") and not _trading_day(now):
-            res.update(status="MET", why="market_closed")
+            res.update(status="NOT_DUE", why="market_closed")
             return res
         p = root / c["file"]
         if not p.exists():
@@ -238,15 +254,9 @@ def check(line: dict[str, Any], root: Path, now: dt.datetime) -> dict[str, Any]:
         mx = float(c["max_age_h"]) * 3600.0
         targets = [x for x in d.iterdir() if x.is_dir()] if c.get("each_subdir") else [d]
         stale_ones = []
+        cutoff = now.timestamp() - mx
         for t in targets:
-            newest = 0.0
-            for root_, _dirs, files in os.walk(t):
-                for f in files:
-                    try:
-                        newest = max(newest, os.stat(os.path.join(root_, f)).st_mtime)
-                    except OSError:
-                        pass
-            if now.timestamp() - newest > mx:
+            if not _has_file_newer(t, cutoff):
                 stale_ones.append(t.name)
         res["value"] = {"checked": len(targets), "stale": [safe(s) for s in sorted(stale_ones)]}
         res["status"] = "MET" if targets and not stale_ones else "BELOW"
@@ -264,9 +274,11 @@ def build(root: Path, spec: dict[str, Any], now: dt.datetime) -> dict[str, Any]:
             r = {"status": "UNMEASURED", "value": None, "why": f"check_error:{type(exc).__name__}"}
         out_lines.append({"id": line["id"], "owner": line.get("owner"), "floor": line.get("floor"),
                           "promise": line.get("promise"), "repair": line.get("repair"), **r})
-    tally = {k: sum(1 for x in out_lines if x["status"] == k) for k in ("MET", "BELOW", "UNMEASURED")}
+    tally = {k: sum(1 for x in out_lines if x["status"] == k)
+             for k in ("MET", "BELOW", "UNMEASURED", "NOT_DUE")}
+    due = len(out_lines) - tally["NOT_DUE"]
     return {"schema": "scoreboard/1", "at": _iso(now), "n_lines": len(out_lines), "tally": tally,
-            "met_share": round(tally["MET"] / len(out_lines), 3) if out_lines else None,
+            "met_share": round(tally["MET"] / due, 3) if due else None,
             "rule": "UNMEASURED is never MET; a BELOW line is reported every hour until it is MET",
             "lines": out_lines}
 
@@ -301,7 +313,8 @@ def main(argv: list[str] | None = None) -> int:
         print(f"scoreboard: could not write: {exc}", file=sys.stderr)
         return 1
     t = doc["tally"]
-    print(f"scoreboard: {t['MET']} met, {t['BELOW']} below, {t['UNMEASURED']} unmeasured of {doc['n_lines']}")
+    print(f"scoreboard: {t['MET']} met, {t['BELOW']} below, {t['UNMEASURED']} unmeasured, "
+          f"{t['NOT_DUE']} not due, of {doc['n_lines']}")
     return 0
 
 
