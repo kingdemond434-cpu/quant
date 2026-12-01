@@ -5,11 +5,11 @@
   "docket_unique_cells": 1883318,
   "sample": 6000,
   "overlay": [],
-  "complete": false,
-  "stage": "carving",
+  "complete": true,
+  "stage": "complete",
   "utc_day": "2026-12-01",
   "started_at": "2026-12-01T13:45:47+00:00",
-  "written_at": "2026-12-01T14:19:58+00:00",
+  "written_at": "2026-12-01T14:21:01+00:00",
   "cells_planned": 6004,
   "cells_visited": 6004,
   "judge": {
@@ -22,12 +22,12 @@
   "memory": {
     "available_mb": 67068,
     "rss_cap_mb": 16767,
-    "peak_rss_mb": 1025
+    "peak_rss_mb": 1020
   },
   "lockbox_cut": "2022-05-29",
   "lockbox_frac": 0.2,
   "cells_carved_at_own_tail": 579,
-  "elapsed_s": 2046.7,
+  "elapsed_s": 2109.8,
   "siblings": {
     "status": "MEASURED",
     "peerless_rows": 35,
@@ -65,7 +65,16 @@
       "short_history_after_cut": 43,
       "lockbox_consumed_history": 26
     },
-    "unknown_by_cause": {},
+    "unknown_by_cause": {
+      "never_fires": 109,
+      "session_excludes_fire_hour": 78,
+      "input_absent:orderflow_imbalance": 51,
+      "input_absent:liquidity_regime": 47,
+      "too_rare": 44,
+      "short_history_after_cut": 43,
+      "lockbox_consumed_history": 26,
+      "session_thins_below_60": 10
+    },
     "unknown_by_family": {
       "formula": 60,
       "orderflow_imbalance": 51,
@@ -126,7 +135,16 @@
       "short_history_after_cut": 43,
       "lockbox_consumed_history": 26
     },
-    "unknown_by_cause": {},
+    "unknown_by_cause": {
+      "never_fires": 109,
+      "session_excludes_fire_hour": 78,
+      "input_absent:orderflow_imbalance": 51,
+      "input_absent:liquidity_regime": 47,
+      "too_rare": 44,
+      "short_history_after_cut": 43,
+      "lockbox_consumed_history": 26,
+      "session_thins_below_60": 10
+    },
     "unknown_by_family": {
       "formula": 60,
       "orderflow_imbalance": 51,
