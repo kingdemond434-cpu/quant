@@ -550,6 +550,10 @@ INTERNAL_STAMPS: dict[str, str] = {
     "desks/mt5/reports/TAPE_RECORDER.json": "last_tick_utc",
     "desks/mt5/reports/CONVERT_SWARM.json": "last_decided_utc",
     "desks/mt5/reports/EFFECTIVE_BREADTH.json": "generated_utc",
+    # a venue that will not connect still writes its reason every run; only a pass that reached
+    # the venue stamps `venue_ok_at` (Audit MF1 on 40d104dd60), so an outage reads STALE
+    "desks/mt5/reports/E8_EXEC.json": "venue_ok_at",
+    "desks/mt5/reports/E8_GOLD.json": "venue_ok_at",
     # a lab's partial checkpoint moves the file; only a FINISHED pass stamps `completed_at`
     "desks/mt5/reports/MATH_LAB.json": "completed_at",
     "desks/mt5/reports/PHYSICS_LAB.json": "completed_at",
@@ -606,7 +610,10 @@ def check() -> dict:
     rows = []
     for organ, (rel, max_age, what) in sorted(CONTRACTS.items()):
         age = artifact_age_min(rel, now)
-        if age is None:
+        if age is None and rel in INTERNAL_STAMPS and (ROOT / rel).exists():
+            verdict, why = "STALE", (f"{rel} carries no readable {INTERNAL_STAMPS[rel]} stamp -- "
+                                     "no pass has finished the work the stamp vouches for")
+        elif age is None:
             verdict, why = "ABSENT", f"{rel} does not exist -- the organ has never produced it"
         elif age > max_age:
             verdict, why = "STALE", f"{age:.0f} min old against a {max_age} min contract"

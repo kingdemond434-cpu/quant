@@ -1685,6 +1685,8 @@ def main(argv: list[str] | None = None) -> int:
         _venue_down(exc, armed=armed)
         return 1
     doc = run(venue, armed=armed, entry_enabled=args.enable_certified_entries)
+    # the contract stamp: only a pass that reached the venue writes it (Audit MF1 on 40d104dd60)
+    doc["venue_ok_at"] = datetime.now(UTC).isoformat()
     doc["armed_by"] = ("--armed" if args.armed else
                        f"{ARMED_MARKER.name} present" if ARMED_MARKER.exists() else "not armed")
     OUT.parent.mkdir(parents=True, exist_ok=True)

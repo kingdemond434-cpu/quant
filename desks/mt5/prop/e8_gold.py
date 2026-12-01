@@ -3357,6 +3357,10 @@ def run(venue: Any, mt5: Any, *, armed: bool = False) -> dict[str, Any]:
         STATE.write_text(json.dumps(state, indent=1, default=str), encoding="utf-8")
         OUT.parent.mkdir(parents=True, exist_ok=True)
         doc["state"] = state
+        # THE CONTRACT STAMP (Audit MF1 on 40d104dd60): only a pass that reached the venue and
+        # finished writes it; organ_contract judges E8_GOLD.json on this key, never on mtime, so a
+        # fresh VENUE_UNAVAILABLE doc cannot read healthy.
+        doc["venue_ok_at"] = now.isoformat()
         OUT.write_text(json.dumps(doc, indent=1, default=str), encoding="utf-8")
     except OSError as exc:
         log(f"state/report write failed: {exc}")
