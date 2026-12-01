@@ -540,15 +540,36 @@ def sleeve_risk(row: Mapping[str, Any]) -> float:
 ROLLOVER_BROKER_HOURS = frozenset({0, 1})
 
 
+def rollover_unlocked(row: Mapping[str, Any]) -> bool:
+    """A sleeve's OWN tick-priced record unlocks the rollover hours: `tick_priced_mean_r`
+    finite and >= 0 (the field promoter.promotion_hold reads). Anything else stays locked."""
+    v = row.get("tick_priced_mean_r")
+    if v is None or isinstance(v, bool):
+        return False
+    try:
+        r = float(v)
+    except (TypeError, ValueError):
+        return False
+    return math.isfinite(r) and r >= 0.0
+
+
 def rollover_block(row: Mapping[str, Any], now_utc: datetime) -> str | None:
-    """The reason this sleeve may not enter now, or None. Broker hour = UTC + E8 server offset."""
-    if not row.get("fill_proven"):
+    """The reason this sleeve may not enter now, or None. Broker hour = UTC + E8 server offset.
+
+    EVERY ROW, NOT ONLY THE FILL-PROVEN ONES (brain Q54, 2026-12-01). The gate used to return None
+    for any row with no fill_proven record, so a probe row -- the least proven -- was the only
+    kind free to enter at rollover width. Exempt now: principal-funded rows (the principal's own
+    call) and a row whose own tick-priced record unlocks it (`rollover_unlocked`). The executor
+    bills every block as missed growth (rail rollover_entry_gate)."""
+    if row.get("principal_funded") or rollover_unlocked(row):
         return None
     from prop.e8_guard import server_offset_hours
     hour = (now_utc.astimezone(UTC).hour + server_offset_hours(now_utc)) % 24
     if hour in ROLLOVER_BROKER_HOURS:
-        return (f"broker hour {hour:02d} is in the rollover slice its fill evidence excludes "
-                "(reports/FILL_PROVEN.json, outside 00:00-01:59 only)")
+        why = ("its fill evidence excludes" if row.get("fill_proven")
+               else "it has no tick-priced record for")
+        return (f"broker hour {hour:02d} is in the rollover slice {why} "
+                "(00:00-01:59; unlocked only by the sleeve's own tick-priced mean R >= 0)")
     return None
 
 
