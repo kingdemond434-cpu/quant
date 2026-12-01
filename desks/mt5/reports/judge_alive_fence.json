@@ -1,14 +1,24 @@
 {
- "generated_utc": "2026-12-01T18:23:30+00:00",
+ "generated_utc": "2026-12-01T19:38:12+00:00",
  "fence": "judge_alive",
  "verdict": "FAIL",
  "state": "FAIL",
- "why": "sweep pid 31780 reads RUNNING but its heartbeat is 77 min old (> 10 min): the sweep's watchdog is wedged or the process was frozen",
+ "why": "the judge STALLED (died_unrecorded) at 2026-12-01T19:31:25+00:00 in phase prewarm, 0 consecutive; no sweep has finished since: sweep pid 31780 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 8695s old in phase prewarm: it was killed from outside (OOM, reboot, hand kill) before",
  "checks": [
   {
    "metric": "judge_alive",
    "state": "FAIL",
-   "why": "sweep pid 31780 reads RUNNING but its heartbeat is 77 min old (> 10 min): the sweep's watchdog is wedged or the process was frozen"
+   "stall": {
+    "reason": "died_unrecorded",
+    "detail": "sweep pid 31780 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 8695s old in phase prewarm: it was killed from outside (OOM, reboot, hand kill) before it could record why",
+    "stalled_utc": "2026-12-01T19:31:25+00:00",
+    "phase": "prewarm",
+    "shard": null,
+    "consecutive": 0,
+    "pid": 31780,
+    "lost_s": 11776.0
+   },
+   "why": "the judge STALLED (died_unrecorded) at 2026-12-01T19:31:25+00:00 in phase prewarm, 0 consecutive; no sweep has finished since: sweep pid 31780 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 8695s old in phase prewarm: it was killed from outside (OOM, reboot, hand kill) before"
   },
   {
    "metric": "judge_stop",
