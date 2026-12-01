@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T00:53:43+00:00",
+ "at": "2026-12-01T01:34:54+00:00",
  "legs": {
   "alpha_evolution": {
    "leg": "alpha_evolution",
@@ -9,26 +9,26 @@
     "combine_survivors",
     "new_mechanism"
    ],
-   "at": "2026-12-01T00:53:38+00:00",
+   "at": "2026-12-01T01:34:43+00:00",
    "bandit_at": "2026-11-27T01:43:54.260116+00:00",
-   "hour": "2026-12-01T00",
+   "hour": "2026-12-01T01",
    "arm": "control",
    "wanted_s": 480,
    "floor_s": 240,
    "extra_wanted_s": 240,
    "extra_due_s": 240,
    "extra_s": 0,
-   "surplus_s": 1629.9,
-   "surplus_why": "department 'discovery' measured spare 1630s/hour",
+   "surplus_s": 1548.8,
+   "surplus_why": "department 'discovery' measured spare 1549s/hour",
    "contract": {
     "n_treated": 32,
-    "n_control": 11,
+    "n_control": 12,
     "mean_treated": 0.21875,
-    "mean_control": 0.090909,
-    "delta": 0.127841,
-    "t": 1.089,
+    "mean_control": 0.083333,
+    "delta": 0.135417,
+    "t": 1.213,
     "verdict": "UNDECIDED",
-    "why": "Welch t=1.089 over 32 treated vs 11 held-out leg-runs in the last 14 days",
+    "why": "Welch t=1.213 over 32 treated vs 12 held-out leg-runs in the last 14 days",
     "window_d": 14.0
    },
    "trial": true,
@@ -125,13 +125,13 @@
   "legs": {
    "alpha_evolution": {
     "n_treated": 32,
-    "n_control": 11,
+    "n_control": 12,
     "mean_treated": 0.21875,
-    "mean_control": 0.090909,
-    "delta": 0.127841,
-    "t": 1.089,
+    "mean_control": 0.083333,
+    "delta": 0.135417,
+    "t": 1.213,
     "verdict": "UNDECIDED",
-    "why": "Welch t=1.089 over 32 treated vs 11 held-out leg-runs in the last 14 days",
+    "why": "Welch t=1.213 over 32 treated vs 12 held-out leg-runs in the last 14 days",
     "window_d": 14.0
    },
    "deepen": {
