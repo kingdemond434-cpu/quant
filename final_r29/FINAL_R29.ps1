@@ -18,6 +18,12 @@
 #   1. THE SWITCH. desks\mt5\data\PROBE_TIER_OFF is created with its marker line. A switch that is
 #      already there is left as it is. The probe tier in 34d751ad43 must not trade before its
 #      gates (one-door slim) are live.
+#   1b. THE PIN WRITER TASK, before the owner line. QuantForge-Pin is registered exactly as the
+#      installer does it (SYSTEM, every 5 minutes, trust-folder code, the fixed Python314
+#      python.exe), and only if it is absent. It is missing on this box, so no owner
+#      authorization would ever be recorded and the pin would never follow LIVE. Step 0 stops
+#      unless trust\pin_writer.py is byte-identical to the 8e551ed3 blob the pin was measured
+#      with.
 #   2. THE TRUST ACT. quant-admin posts on #158 exactly:
 #        AUTHORIZE TRUST 34d751ad438ae5659ee8a5cad57e04faf98e595d
 #      It authenticates with a temporary password held in memory only, the installer's own
@@ -30,12 +36,13 @@
 #      already says DONE.
 #   4. AUDIT'S VERDICTS, byte for byte, into drop_local\verdicts. Each names its packet's branch,
 #      and the bootstrap verdict is first. A verdict whose PR does not exist yet waits there.
-#   6. THE PIN WRITER TASK. QuantForge-Pin (SYSTEM, every 5 minutes, trust folder code), exactly
-#      as the installer registers it, only if absent. It is missing on this box, so no owner
-#      authorization would ever be recorded and the pin would never follow LIVE.
 #   5. THE SWITCH CHECK. probe_switch_check.ps1 is installed in a folder only Administrators and
-#      SYSTEM can write, as task QuantGuard-ProbeSwitch (SYSTEM, every 5 minutes), and run once
-#      now.
+#      SYSTEM can write (post-checked). It runs as task QuantGuard-ProbeSwitch (SYSTEM, every 5
+#      minutes, python -I, a 10-minute evaluator limit; Audit MF2 ruling (a)) and is started once
+#      now. Its state and log go to probe_switch_data. A scrubbed PROBE_SWITCH.json goes to
+#      C:\ProgramData\QuantBox\state-outbox\probe_switch. NOTE: nothing ships state-outbox off
+#      the box yet (the box status push is a separate item), so until it does the coordinator
+#      cannot see the switch state from the cloud.
 #
 # It touches no live position. It deletes nothing except its own temporary files, and changes no
 # money-path task. Log: C:\ProgramData\QuantBox\final_r29.log
@@ -57,13 +64,16 @@ $Line   = "AUTHORIZE TRUST $Head"
 $Quote  = 'zuck 2026-11-27 23:25:45Z: "Yes, land One pipe''s LIVE merge 34d751ad43 with the gate, manifest and trust-set changes."'
 $PinT   = 'eee923e26757b0602c550fed7928d4c041318d83b28991598956de74d3994065'
 $PinB   = '8e551ed3b049f6a3e9fca01640de05134daf75bd'
+$PwSha  = '9ab6dbdb8b481cd9bf669551f002c36fe8c177b3461babc8cb667a76bff46778'
+$PyExe  = 'C:\Program Files\Python314\python.exe'
+$Outbox = 'C:\ProgramData\QuantBox\state-outbox'
 $R28Log = Join-Path $Root 'final_r28.log'
 $Verdicts = @('trust-bootstrap-8e551ed3b0', 'pkt-one-door-slim-ceb0852b30', 'pkt-gdd-source-discovery-a1a1a76c34',
               'pkt-gdd-swarm-producer-29db7fd0e7', 'pkt-gdd-zero-spread-quality-5ca308dbde', 'pkt-gdd-tick-spread-39d66b242c',
               'pkt-gdd-tick-spread-r2-2b66e23fd1', 'pkt-relay-terms-rulings-bc24ec1e43', 'account-trades-7638daa650',
               'e8-venue-reason-4cd8833bdc')
 $Pins = [ordered]@{
-    'probe_switch_check.ps1' = 'bf46920654b7a89e7f8ae5843232f3e83bf25ea62c351ddf5a96a9d063197c16'
+    'probe_switch_check.ps1' = 'd184c5d147c4883840319767d12a14032f2fd368c0907183eb217fddef72bd14'
     'verdicts\account-trades-7638daa650.json' = '7fb246ae6a08b0b214e168198b0c04a33ad9d15f87fa9727e018952db615aabb'
     'verdicts\e8-venue-reason-4cd8833bdc.json' = 'ef9d3f22cd4979d8a562533f3ccf3b1a88dfe0425379c35e16782992945b1779'
     'verdicts\pkt-gdd-source-discovery-a1a1a76c34.json' = '0da3573ce96b325190689d399f746840ca15d75dd69e590d5e922bef8e7d514e'
@@ -109,6 +119,10 @@ foreach ($k in $Pins.Keys) {
     $x = Get-Sha $p
     if ($x -ne $Pins[$k]) { Stop-Here "$k is sha256 $x, not $($Pins[$k])" }
 }
+$PwF = Join-Path $Root 'trust\pin_writer.py'
+if (-not (Test-Path -LiteralPath $PwF)) { Stop-Here "missing $PwF" }
+if ((Get-Sha $PwF) -ne $PwSha) { Stop-Here "$PwF is not the pinned pin writer ($PwSha)" }
+if (-not (Test-Path -LiteralPath $PyExe)) { Stop-Here "missing $PyExe" }
 foreach ($f in @($Bin, $Ini, $PinF)) { if (-not (Test-Path -LiteralPath $f)) { Stop-Here "missing $f" } }
 $pin = Get-Content -Raw -LiteralPath $PinF | ConvertFrom-Json
 if ("$($pin.t_hash)" -ne $PinT) { Stop-Here "the pin's t_hash is $($pin.t_hash), not $PinT" }
@@ -138,6 +152,25 @@ if (Test-Path -LiteralPath $Switch) {
     [IO.File]::WriteAllText($Switch, "$Marker`n", $U8)
     if (([IO.File]::ReadAllText($Switch)).Trim() -ne $Marker) { Stop-Here "post-check: $Switch does not carry the marker" }
     Say "1 done: created $Switch with its marker line"
+}
+
+# ---- 1b. the pin writer's own task, BEFORE the owner line (the installer's step, missing here) ----
+# Without QuantForge-Pin nothing ever records an owner authorization or moves the pin when LIVE
+# moves, so the forge would wedge again on the first merge after #158. Registered exactly as
+# install_box_forge.ps1 does: SYSTEM, every 5 minutes, code from the trust folder only.
+$trustDir = Join-Path $Root 'trust'
+$pw = Join-Path $trustDir 'pin_writer.py'
+$py = $PyExe
+$cfgPath = Join-Path $Forge 'loop.json'
+if (-not (Test-Path -LiteralPath $pw)) { Stop-Here "no pin writer at $pw" }
+if (Get-ScheduledTask -TaskName 'QuantForge-Pin' -ErrorAction SilentlyContinue) {
+    Say '1b done: QuantForge-Pin already exists (left as it is)'
+} else {
+    $pAct = New-ScheduledTaskAction -Execute $py -Argument "-I `"$pw`" --config `"$cfgPath`""
+    $pTrg = New-ScheduledTaskTrigger -Once -At (Get-Date).AddMinutes(2) -RepetitionInterval (New-TimeSpan -Minutes 5)
+    $pSet = New-ScheduledTaskSettingsSet -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Hours 3) -StartWhenAvailable
+    Register-ScheduledTask -TaskName 'QuantForge-Pin' -Action $pAct -Trigger $pTrg -Settings $pSet -User 'SYSTEM' -RunLevel Highest -Force | Out-Null
+    Say "1b done: QuantForge-Pin every 5 minutes as SYSTEM (pin_writer.py sha256 $(Get-Sha $pw))"
 }
 
 # ---- 2. the trust act (zuck's own, single use) ----
@@ -200,39 +233,32 @@ foreach ($v in $Verdicts) {
 }
 Say "4 done: $($Verdicts.Count) Audit verdict(s) staged in $DLV (post-checked); the bootstrap verdict is among them"
 
-# ---- 5. the standing switch check ----
+# ---- 5. the standing switch check (SYSTEM; script in an Admins/SYSTEM-only folder) ----
 $null = New-Item -ItemType Directory -Force -Path $PSDir
 & icacls $PSDir /inheritance:r /grant:r '*S-1-5-32-544:(OI)(CI)(F)' '*S-1-5-18:(OI)(CI)(F)' | Out-Null
 if ($LASTEXITCODE) { Stop-Here "icacls on $PSDir failed ($LASTEXITCODE)" }
+$data = Join-Path $Root 'probe_switch_data'
+$null = New-Item -ItemType Directory -Force -Path $data
+& icacls $data /inheritance:r /grant:r '*S-1-5-32-544:(OI)(CI)(F)' '*S-1-5-18:(OI)(CI)(F)' | Out-Null
+if ($LASTEXITCODE) { Stop-Here "icacls on $data failed ($LASTEXITCODE)" }
+$null = New-Item -ItemType Directory -Force -Path (Join-Path $Outbox 'probe_switch')
 $chk = Join-Path $PSDir 'probe_switch_check.ps1'
 [IO.File]::WriteAllBytes($chk, [IO.File]::ReadAllBytes((Join-Path $Here 'probe_switch_check.ps1')))
 if ((Get-Sha $chk) -ne $Pins['probe_switch_check.ps1']) { Stop-Here "post-check: $chk is not the cleared bytes" }
+$wr = [int]([Security.AccessControl.FileSystemRights]::WriteData -bor [Security.AccessControl.FileSystemRights]::AppendData -bor [Security.AccessControl.FileSystemRights]::Delete -bor [Security.AccessControl.FileSystemRights]::ChangePermissions -bor [Security.AccessControl.FileSystemRights]::TakeOwnership)
+foreach ($t in @($PSDir, $chk)) {
+    foreach ($r in (Get-Acl -LiteralPath $t).Access) {
+        if ("$($r.AccessControlType)" -ne 'Allow') { continue }
+        $sid = $r.IdentityReference.Translate([Security.Principal.SecurityIdentifier]).Value
+        if ((([int]$r.FileSystemRights) -band $wr) -and (@('S-1-5-32-544', 'S-1-5-18') -notcontains $sid)) { Stop-Here "post-check: $sid can write $t" }
+    }
+}
 $act = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument "-NoProfile -ExecutionPolicy Bypass -File `"$chk`""
 $trg = New-ScheduledTaskTrigger -Once -At (Get-Date).AddMinutes(1) -RepetitionInterval (New-TimeSpan -Minutes 5)
 $set = New-ScheduledTaskSettingsSet -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Minutes 20) -StartWhenAvailable
 Register-ScheduledTask -TaskName 'QuantGuard-ProbeSwitch' -Action $act -Trigger $trg -Settings $set -User 'SYSTEM' -RunLevel Highest -Force | Out-Null
-$once = & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $chk
-Say "5 done: QuantGuard-ProbeSwitch every 5 minutes as SYSTEM; first run: $once"
-
-# ---- 6. the pin writer's own task (the installer's step, missing on this box) ----
-# Without QuantForge-Pin nothing ever records an owner authorization or moves the pin when LIVE
-# moves, so the forge would wedge again on the first merge after #158. Registered exactly as
-# install_box_forge.ps1 does: SYSTEM, every 5 minutes, code from the trust folder only.
-$trustDir = Join-Path $Root 'trust'
-$pw = Join-Path $trustDir 'pin_writer.py'
-$py = "$($cfg.python)".Trim()
-$cfgPath = Join-Path $Forge 'loop.json'
-if (-not (Test-Path -LiteralPath $pw)) { Stop-Here "no pin writer at $pw" }
-if (-not (Test-Path -LiteralPath $py)) { Stop-Here "loop.json python '$py' does not exist" }
-if (Get-ScheduledTask -TaskName 'QuantForge-Pin' -ErrorAction SilentlyContinue) {
-    Say '6 done: QuantForge-Pin already exists (left as it is)'
-} else {
-    $pAct = New-ScheduledTaskAction -Execute $py -Argument "-I `"$pw`" --config `"$cfgPath`""
-    $pTrg = New-ScheduledTaskTrigger -Once -At (Get-Date).AddMinutes(2) -RepetitionInterval (New-TimeSpan -Minutes 5)
-    $pSet = New-ScheduledTaskSettingsSet -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Hours 3) -StartWhenAvailable
-    Register-ScheduledTask -TaskName 'QuantForge-Pin' -Action $pAct -Trigger $pTrg -Settings $pSet -User 'SYSTEM' -RunLevel Highest -Force | Out-Null
-    Say "6 done: QuantForge-Pin every 5 minutes as SYSTEM (pin_writer.py sha256 $(Get-Sha $pw))"
-}
+Start-ScheduledTask -TaskName 'QuantGuard-ProbeSwitch'
+Say "5 done: QuantGuard-ProbeSwitch every 5 minutes as SYSTEM; script folder Admins/SYSTEM-only (post-checked); first run started, its result goes to $data\probe_switch.jsonl"
 
 Say 'DONE: switch in place, the owner trust line is on #158, R28 done, verdicts staged, switch check and pin writer armed. The box takes it from here: bootstrap merges, then #158, then slim.'
 'ALL DONE - nothing more is needed from you'
