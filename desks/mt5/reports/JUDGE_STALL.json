@@ -1,21 +1,19 @@
 {
- "at": "2026-12-01T10:46:03+00:00",
+ "at": "2026-12-01T10:56:06+00:00",
  "incidents": {
   "no_verdict": {
    "open": false,
-   "hours": 30.21,
-   "why": "no new verdict for 30.2h (last 2026-11-30T04:33:24+00:00, gate_verdict_ledger.jsonl); limit 36h"
+   "hours": 30.38,
+   "why": "no new verdict for 30.4h (last 2026-11-30T04:33:24+00:00, gate_verdict_ledger.jsonl); limit 36h"
   },
   "cores_idle": {
    "open": false,
-   "low": true,
+   "low": false,
    "floor": 4.0,
    "docket_depth": null,
-   "busy_judge_cores": 0.03,
-   "busy_other_cores": 14.42,
-   "why": "judge tree at 0.03 cores (others 14.42) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 0.2h (limit 1h)",
-   "low_since": "2026-12-01T10:36:13+00:00",
-   "hours": 0.17
+   "busy_judge_cores": 9.22,
+   "busy_other_cores": 6.66,
+   "why": "judge tree at 9.22 cores (others 6.66) with a docket pending (resident SWEEPING, queue depth None); floor 4"
   },
   "resident_dead": {
    "open": false,
@@ -25,9 +23,9 @@
   },
   "sweep_overdue": {
    "open": false,
-   "hours": 12.29,
+   "hours": 12.46,
    "limit_h": 25.59,
-   "why": "12.3h since the last sweep ended (2026-11-30T22:28:33+00:00), status SWEEPING; limit 25.59h"
+   "why": "12.5h since the last sweep ended (2026-11-30T22:28:33+00:00), status SWEEPING; limit 25.59h"
   },
   "zero_judged_sweep": {
    "open": false,
@@ -40,10 +38,10 @@
   },
   "phase_overrun": {
    "open": false,
-   "phase": "plan_handoff",
-   "hours": 0.11,
+   "phase": "build_shards",
+   "hours": 0.06,
    "known_phase": true,
-   "why": "sweep phase plan_handoff has run 0.1h since 2026-12-01T10:39:17+00:00 (limit 1h)"
+   "why": "sweep phase build_shards has run 0.1h since 2026-12-01T10:52:23+00:00 (limit 18h)"
   },
   "host_unreadable": {
    "open": false,
@@ -88,7 +86,7 @@
  "resident": {
   "status": "SWEEPING",
   "pid": 11904,
-  "heartbeat_utc": "2026-12-01T10:45:49+00:00",
+  "heartbeat_utc": "2026-12-01T10:55:52+00:00",
   "last_sweep_ended_utc": "2026-11-30T22:28:33+00:00",
   "last_rc": 124
  },
