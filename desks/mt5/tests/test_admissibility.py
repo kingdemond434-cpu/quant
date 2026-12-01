@@ -150,3 +150,18 @@ def test_live_probe_at_unpriced_rollover_is_demoted_then_readmitted() -> None:
     assert key not in art["live"]
     assert state["rows"][key]["status"] == "DEMOTED"
     assert "rollover" in art["demoted"][key]["why"]
+
+
+def test_bare_fill_hour_basis_reads_its_hours_or_is_unmeasured() -> None:
+    """Audit 2a: a qquant "fill_hour" basis with no hour is never read as "not rollover"."""
+    assert "names no fill hour" in adm.rollover_refusal({"spread_basis": "fill_hour"})
+    for bad in ([], ["3"], [24], [True], "03"):
+        assert "names no fill hour" in adm.rollover_refusal(
+            {"spread_basis": "fill_hour", "fill_hours": bad}), bad
+    assert adm.rollover_refusal({"spread_basis": "fill_hour", "fill_hours": [3, 14]}) is None
+    assert "hour 01" in adm.rollover_refusal({"spread_basis": "fill_hour",
+                                              "fill_hours": [1, 14]})
+    assert adm.rollover_refusal({"spread_basis": "fill_hour", "fill_hours": [1],
+                                 **UNLOCK}) is None
+    assert adm.rollover_refusal({"spread_basis": "fill_hour", **UNLOCK}) is None
+    assert adm.rollover_refusal({"spread_basis": "pooled_median"}) is None

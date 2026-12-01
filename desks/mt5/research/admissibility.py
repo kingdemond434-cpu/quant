@@ -87,11 +87,40 @@ def tick_unlocked(row: Mapping[str, Any]) -> bool:
             and t is not None and t >= TICK_MIN_T)
 
 
+def fill_hours_of(row: Mapping[str, Any]) -> list[int] | None:
+    """The broker hours a clock fills in: [HH] for a "fill_hour_HH" basis; the row's own
+    `fill_hours` list for a bare "fill_hour" basis (qquant, priced at the worst of its signal
+    hours); None when a fill-hour basis names no readable hour (Audit 2a: UNMEASURED, never
+    "not rollover"). [] for any other basis (not a fill-hour record; other gates judge it)."""
+    basis = str(row.get("spread_basis") or "")
+    hour = fill_hour_of(basis)
+    if hour is not None:
+        return [hour]
+    if basis != "fill_hour":
+        return []
+    raw = row.get("fill_hours")
+    if not isinstance(raw, (list, tuple)) or not raw:
+        return None
+    out: list[int] = []
+    for h in raw:
+        if isinstance(h, bool) or not isinstance(h, int) or not 0 <= h <= 23:
+            return None
+        out.append(h)
+    return sorted(set(out))
+
+
 def rollover_refusal(row: Mapping[str, Any]) -> str | None:
     """Why this clock may not be admitted for its rollover fill hour, or None."""
-    hour = fill_hour_of(row.get("spread_basis"))
-    if hour is None or hour not in ROLLOVER_HOURS_BROKER or tick_unlocked(row):
+    hours = fill_hours_of(row)
+    if hours is None:
+        if tick_unlocked(row):
+            return None
+        return ("spread_basis 'fill_hour' names no fill hour (no `fill_hours` on the row): "
+                "UNMEASURED -- it may fill at rollover (never KILL)")
+    roll = [h for h in hours if h in ROLLOVER_HOURS_BROKER]
+    if not roll or tick_unlocked(row):
         return None
+    hour = roll[0]
     raw = row.get("tick_priced_mean_r")
     if raw is None:
         return (f"fills at broker rollover hour {hour:02d}, priced at the hour's median spread; "
