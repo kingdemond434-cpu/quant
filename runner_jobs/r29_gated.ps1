@@ -3,8 +3,8 @@
 # (a) checks the pinned sha256 of FINAL_R29.ps1 and dryrun_r29.ps1 and every SHA256SUMS line in
 #     C:\Users\Administrator\final_r29_dry (SHA256SUMS itself pinned, every line strict), then copies
 #     that pinned set into the Admins/SYSTEM-only C:\ProgramData\QuantBox\r29_run, post-checks its ACL
-#     and re-verifies every sha there (R29 runs only from that copy); (b) runs the dry run NON-elevated (runas /trustlevel:0x20000)
-#     and waits for its trace; (c) runs FINAL_R29.ps1 elevated ONLY if the trace's last line is exactly
+#     and re-verifies every sha there (R29 runs only from that copy); (b) runs the dry run elevated in a child process (writes sandboxed,
+#     live writers mocked) and waits for its trace; (c) runs FINAL_R29.ps1 elevated ONLY if the trace's last line is exactly
 #     the PASS line, lint shows parse errors 0 and case-colliding variables 0, and no line holds
 #     "unexpected forge call"; (d) on any FAIL it stops and runs nothing; never edits a file.
 $ErrorActionPreference = 'Stop'
@@ -42,6 +42,7 @@ if (Test-Path -LiteralPath $Run) { Remove-Item -LiteralPath $Run -Recurse -Force
 $null = New-Item -ItemType Directory -Force -Path $Run
 & icacls $Run /inheritance:r /grant:r '*S-1-5-32-544:(OI)(CI)(F)' '*S-1-5-18:(OI)(CI)(F)' | Out-Null
 if ($LASTEXITCODE) { Out "FAIL: icacls on $Run ($LASTEXITCODE)"; exit 3 }
+if (@(Get-ChildItem -LiteralPath $Run -Force).Count -ne 0) { Out "FAIL: $Run not empty after creation"; exit 3 }
 $okSid = @('S-1-5-32-544', 'S-1-5-18')
 foreach ($ace in (Get-Acl -LiteralPath $Run).Access) {
     if ($ace.AccessControlType -ne 'Allow') { continue }
@@ -67,9 +68,12 @@ if (Test-Path -LiteralPath $trace) { Remove-Item -LiteralPath $trace -Force }
 $t0 = Get-Date
 $con = Join-Path $D 'dryrun_console.txt'
 if (Test-Path -LiteralPath $con) { Remove-Item -LiteralPath $con -Force }
+# The dry run runs ELEVATED (Audit re-ruling 12-01): non-elevated it cannot read the admin-only inputs R29
+# reads (S4U task list, token and trust folders), which is what failed at 19:43Z. Every write it makes is
+# redirected into .\dryrun\sandbox by an exact-once substitution, and every live-writing command is mocked.
 $inner = "Set-Location -LiteralPath '$D'; & { (whoami /groups | Select-String 'Mandatory Label') ; & '$(Join-Path $D 'dryrun_r29.ps1')' } *> '$con'"
 $enc = [Convert]::ToBase64String([Text.Encoding]::Unicode.GetBytes($inner))
-& runas.exe /trustlevel:0x20000 "powershell.exe -NoProfile -ExecutionPolicy Bypass -EncodedCommand $enc" | Out-Null
+& powershell.exe -NoProfile -ExecutionPolicy Bypass -EncodedCommand $enc | Out-Null
 $deadline = $t0.AddMinutes(15)
 while (-not (Test-Path -LiteralPath $trace) -and (Get-Date) -lt $deadline) { Start-Sleep -Seconds 5 }
 function Show-Console { if (Test-Path -LiteralPath $con) { [IO.File]::ReadAllLines($con) | ForEach-Object { Write-Output "CON: $_" } } }
