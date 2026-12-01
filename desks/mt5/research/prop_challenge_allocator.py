@@ -768,14 +768,22 @@ def _family_of(col: str) -> str:
 #: FTMO published NO_BOOK on every pass for ten days while its executor sat armed. The worlds are
 #: now used while fresh; absent, unreadable or older than WORLDS_MAX_AGE_S, the prop allocator
 #: prices on the EMPIRICAL world -- the same per-sleeve daily R the Fusion solve draws from
-#: (`pf_allocator_cache/daily_r.parquet`, its last EMPIRICAL_DAYS rows, a day a sleeve did not
-#: trade read as 0R exactly as the daily matrix records it) -- while that file is younger than
-#: DAILY_MAX_AGE_S. Survival is not loosened: the solve's two worlds (as estimated, edges
-#: halved), BOOK_MARGIN and the independent re-measurement all run unchanged on it, and the
-#: report names which population it sized on (`universe.worlds_source`). Both stale: UNMEASURED.
+#: (`pf_allocator_cache/daily_r.parquet`, its last EMPIRICAL_DAYS rows) -- while that file is
+#: younger than DAILY_MAX_AGE_S. A NaN there is NOT a no-trade day: `align` reindexes every
+#: sleeve onto the union of days, so NaN marks days before the sleeve existed (pf_allocator's
+#: shipped defect #4 was filling them with 0, which dilutes dispersion and overstates n). Each
+#: sleeve's NaN days are therefore filled by resampling its OWN observed days in the window
+#: (fixed seed), and a sleeve with fewer than EMPIRICAL_MIN_OBS observed days is left out,
+#: UNMEASURED, never priced as flat. Survival is not loosened: the solve's worlds (as estimated,
+#: edges halved) run unchanged, and the fallback adds a THIRD, tail-stressed world (negative
+#: days x EMPIRICAL_TAIL_MULT, positive days unchanged; Audit 2026-12-01) standing in for the
+#: crisis draws an empirical history lacks -- BOOK_MARGIN binds on all three. The report names
+#: which population it sized on (`universe.worlds_source`). Both stale: UNMEASURED.
 WORLDS_MAX_AGE_S = 24 * 3600
 DAILY_MAX_AGE_S = 48 * 3600
 EMPIRICAL_DAYS = 504
+EMPIRICAL_MIN_OBS = 60
+EMPIRICAL_TAIL_MULT = 1.5
 
 
 def load_worlds(*, now: float | None = None, worlds: Path | None = None,
@@ -811,12 +819,32 @@ def load_worlds(*, now: float | None = None, worlds: Path | None = None,
     except (OSError, ValueError, ImportError) as exc:
         return f"UNMEASURED: {why}; daily_r.parquet unreadable ({type(exc).__name__})"
     df = df.tail(EMPIRICAL_DAYS)
-    if df.shape[0] < 2 or df.shape[1] < 1:
+    if df.shape[0] < EMPIRICAL_MIN_OBS or df.shape[1] < 1:
         return f"UNMEASURED: {why}; daily_r.parquet holds {df.shape[0]} day(s)"
-    r = np.nan_to_num(df.to_numpy(dtype=float), nan=0.0, posinf=0.0, neginf=0.0)
-    return ([str(c) for c in df.columns], r[None, :, :],
+    raw = np.array(df.to_numpy(dtype=float), dtype=float, copy=True)
+    raw[~np.isfinite(raw)] = np.nan
+    rng = np.random.default_rng(20261201)
+    names: list[str] = []
+    cols: list[np.ndarray] = []
+    dropped: dict[str, str] = {}
+    for k, c in enumerate(df.columns):
+        x = raw[:, k].copy()
+        obs = x[~np.isnan(x)]
+        if obs.size < EMPIRICAL_MIN_OBS:
+            dropped[str(c)] = (f"UNMEASURED: {obs.size} observed day(s) in the window "
+                               f"(< {EMPIRICAL_MIN_OBS}); not priced as flat")
+            continue
+        gaps = np.isnan(x)
+        x[gaps] = rng.choice(obs, size=int(gaps.sum()), replace=True)
+        names.append(str(c))
+        cols.append(x)
+    if not cols:
+        return f"UNMEASURED: {why}; no sleeve has {EMPIRICAL_MIN_OBS} observed days"
+    r = np.stack(cols, axis=1)
+    return (names, r[None, :, :],
             {"source": "EMPIRICAL_FALLBACK daily_r.parquet", "why": why,
-             "days": int(df.shape[0]), "age_h": round(dage / 3600, 2)})
+             "days": int(df.shape[0]), "age_h": round(dage / 3600, 2), "dropped": dropped,
+             "tail_mult": EMPIRICAL_TAIL_MULT})
 
 
 def build_universe(seed: int = 0) -> dict[str, Any]:
@@ -997,30 +1025,54 @@ def regime_block(unpriced: Any = None, path: Path | None = None) -> dict[str, An
 class World:
     est: np.ndarray
     halved: np.ndarray
+    #: the empirical fallback's tail world (negative days x EMPIRICAL_TAIL_MULT): it binds the
+    #: survival margin with the other two and never enters the score; None on the worlds cache
+    stressed: np.ndarray | None = None
+
+    def cols(self, idx: list[int]) -> World:
+        return World(self.est[:, :, idx], self.halved[:, :, idx],
+                     None if self.stressed is None else self.stressed[:, :, idx])
 
 
-def make_worlds(r: np.ndarray, n: int, days: int, seed: int) -> tuple[World, World]:
-    """(solve sample, independent validation sample), each as-estimated and edges-halved."""
+def make_worlds(r: np.ndarray, n: int, days: int, seed: int, *, stress: bool = False
+                ) -> tuple[World, World]:
+    """(solve sample, independent validation sample), each as-estimated and edges-halved, plus
+    the tail-stressed world when `stress` (the empirical fallback)."""
     import kelly_survival as ks
     mu = r.mean(axis=(0, 1))
     r_h = r - ks.BOOK_HAIRCUT * np.maximum(mu, 0.0)
-    return (World(draw_paths(r, n, days, seed + 1), draw_paths(r_h, n, days, seed + 1)),
-            World(draw_paths(r, 2 * n, days, seed + 2), draw_paths(r_h, 2 * n, days, seed + 2)))
+    r_s = np.where(r < 0, r * EMPIRICAL_TAIL_MULT, r) if stress else None
+    return (World(draw_paths(r, n, days, seed + 1), draw_paths(r_h, n, days, seed + 1),
+                  None if r_s is None else draw_paths(r_s, n, days, seed + 1)),
+            World(draw_paths(r, 2 * n, days, seed + 2), draw_paths(r_h, 2 * n, days, seed + 2),
+                  None if r_s is None else draw_paths(r_s, 2 * n, days, seed + 2)))
 
 
 def evaluate(world: World, h: np.ndarray, rules: VenueRules, phase: str, st: AccountState,
              cont: dict[str, np.ndarray] | None) -> dict[str, Any]:
     if phase == "funded":
         e, hv = funded_outcome(world.est, h, rules, st), funded_outcome(world.halved, h, rules, st)
-        return {"score": 0.5 * (e["elog_per_day"] + hv["elog_per_day"]),
-                "risk": max(e["p_breach"], hv["p_breach"]), "as_estimated": e, "edges_halved": hv}
+        out = {"score": 0.5 * (e["elog_per_day"] + hv["elog_per_day"]),
+               "risk": max(e["p_breach"], hv["p_breach"]), "as_estimated": e, "edges_halved": hv}
+        if world.stressed is not None:
+            ts = funded_outcome(world.stressed, h, rules, st)
+            out["risk"] = max(out["risk"], ts["p_breach"])
+            out["tail_stressed"] = ts
+        return out
     c_e = cont["est"] if cont else None
     c_h = cont["halved"] if cont else None
     e = phase_outcome(simulate_phase(world.est, h, rules, phase, st), c_e)
     hv = phase_outcome(simulate_phase(world.halved, h, rules, phase, st), c_h)
-    return {"score": 0.5 * (e["J"] + hv["J"]), "risk": max(e["p_fail"], hv["p_fail"]),
-            "tie": 0.5 * (e["progress"] + hv["progress"]),
-            "as_estimated": e, "edges_halved": hv}
+    out = {"score": 0.5 * (e["J"] + hv["J"]), "risk": max(e["p_fail"], hv["p_fail"]),
+           "tie": 0.5 * (e["progress"] + hv["progress"]),
+           "as_estimated": e, "edges_halved": hv}
+    if world.stressed is not None:
+        # this phase's failure on the tail world binds the margin; the later phases are valued
+        # on the halved continuation (the conservative of the two), and the score is untouched
+        ts = phase_outcome(simulate_phase(world.stressed, h, rules, phase, st), c_h)
+        out["risk"] = max(out["risk"], ts["p_fail"])
+        out["tail_stressed"] = ts
+    return out
 
 
 def search(world: World, rules: VenueRules, phase: str, st: AccountState,
@@ -1199,7 +1251,9 @@ def solve(venue: str = "ftmo", *, n_paths: int = N_PATHS, seed: int = 0,
                              f"{len(cost_source)} priced on E8's own measured spread, the rest on "
                              "the universe's FTMO-measured hour costs (cost_source says why)")
     # The worlds are drawn AFTER E8's own-cost move, so the solve and its validation both see it.
-    full_w, full_valid = make_worlds(r, n_paths, SIM_DAYS, seed)
+    _src = str((uni.get("worlds_source") or {}).get("source") or "")
+    full_w, full_valid = make_worlds(r, n_paths, SIM_DAYS, seed,
+                                     stress=_src.startswith("EMPIRICAL_FALLBACK"))
     exec_idx = [k for k, c in enumerate(all_cols) if c in runnable]
     if not exec_idx:
         doc["status"] = "NO_EXECUTABLE_SLEEVE"
@@ -1210,8 +1264,8 @@ def solve(venue: str = "ftmo", *, n_paths: int = N_PATHS, seed: int = 0,
         return doc
     cols = [all_cols[k] for k in exec_idx]
     doc["solved_columns"] = list(cols)
-    solve_w = World(full_w.est[:, :, exec_idx], full_w.halved[:, :, exec_idx])
-    valid_w = World(full_valid.est[:, :, exec_idx], full_valid.halved[:, :, exec_idx])
+    solve_w = full_w.cols(exec_idx)
+    valid_w = full_valid.cols(exec_idx)
     rng = np.random.default_rng(seed)
     # Per-column ceiling: the venue's per-trade cap, and for the principal's copy the value the
     # principal set (an equity fraction, so in initial-balance units at today's equity).

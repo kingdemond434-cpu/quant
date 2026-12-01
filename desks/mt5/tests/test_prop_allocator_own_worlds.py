@@ -33,9 +33,11 @@ def _worlds(tmp: Path, hours: float) -> Path:
     return p
 
 
-def _daily(tmp: Path, hours: float, days: int = 10) -> Path:
+def _daily(tmp: Path, hours: float, days: int = 100) -> Path:
     p = tmp / "daily_r.parquet"
-    df = pd.DataFrame({"gold_asia": [0.5] * days, "x": [np.nan] + [-0.2] * (days - 1)})
+    rng = np.random.default_rng(1)
+    df = pd.DataFrame({"gold_asia": rng.normal(0.1, 1.0, days),
+                       "x": [np.nan, *rng.normal(-0.1, 0.5, days - 1)]})
     df.to_parquet(p)
     _age(p, hours)
     return p
@@ -56,9 +58,37 @@ def test_no_usable_cache_prices_on_the_empirical_world(tmp_path: Path, cache: st
         w.write_bytes(b"not an npz")
         _age(w, 1)
     names, r, src = pca.load_worlds(now=NOW, worlds=w, daily=_daily(tmp_path, 3))
-    assert names == ["gold_asia", "x"] and r.shape == (1, 10, 2)
+    assert names == ["gold_asia", "x"] and r.shape == (1, 100, 2)
     assert src["source"].startswith("EMPIRICAL_FALLBACK") and src["why"]
-    assert r[0, 0, 1] == 0.0 and np.isfinite(r).all()          # a no-trade day reads 0R
+    assert np.isfinite(r).all() and r[0, 0, 1] != 0.0         # pre-existence is never 0R
+
+
+def test_a_young_sleeve_keeps_its_own_dispersion_and_a_short_one_is_dropped(
+        tmp_path: Path) -> None:
+    """Audit MF1: NaN marks days before a sleeve existed, never a flat day."""
+    rng = np.random.default_rng(7)
+    young = [np.nan] * 400 + list(rng.normal(0.05, 0.8, 104))
+    short = [np.nan] * 450 + list(rng.normal(0.5, 0.1, 54))
+    p = tmp_path / "daily_r.parquet"
+    pd.DataFrame({"old": rng.normal(0, 1, 504), "young": young, "short": short}).to_parquet(p)
+    _age(p, 1)
+    names, r, src = pca.load_worlds(now=NOW, worlds=tmp_path / "absent.npz", daily=p)
+    assert names == ["old", "young"] and "short" in src["dropped"]
+    obs = np.array(young[400:])
+    got = r[0, :, 1]
+    assert abs(got.std() - obs.std()) / obs.std() < 0.15        # 0-fill would read ~0.36x
+    assert set(np.round(got, 12)) <= set(np.round(obs, 12))      # only its own days
+
+
+def test_the_fallback_adds_a_tail_world_that_binds_the_margin() -> None:
+    r = np.array([[[0.5], [-1.0], [0.3], [-0.4]]])
+    w, v = pca.make_worlds(r, 50, 20, 0, stress=True)
+    assert w.stressed is not None and v.stressed is not None
+    assert w.stressed.min() == pytest.approx(-1.5) and w.stressed.max() == pytest.approx(0.5)
+    plain, _ = pca.make_worlds(r, 50, 20, 0)
+    assert plain.stressed is None
+    sub = w.cols([0])
+    assert sub.stressed is not None and sub.stressed.shape == w.stressed.shape
 
 
 def test_only_the_last_empirical_days_are_kept(tmp_path: Path) -> None:
@@ -76,10 +106,10 @@ def test_both_stale_or_absent_is_unmeasured(tmp_path: Path) -> None:
     assert isinstance(got, str) and got.startswith("UNMEASURED")
 
 
-def test_a_one_day_matrix_is_unmeasured(tmp_path: Path) -> None:
+def test_a_short_matrix_is_unmeasured(tmp_path: Path) -> None:
     got = pca.load_worlds(now=NOW, worlds=tmp_path / "absent.npz",
-                          daily=_daily(tmp_path, 1, days=1))
-    assert isinstance(got, str) and "1 day" in got
+                          daily=_daily(tmp_path, 1, days=30))
+    assert isinstance(got, str) and "30 day" in got
 
 
 def test_build_universe_reports_the_status_when_nothing_is_usable(
@@ -92,7 +122,7 @@ def test_the_real_clock_default_runs(tmp_path: Path, monkeypatch: pytest.MonkeyP
     import kelly_survival as ks
     monkeypatch.setattr(ks, "WORLDS", tmp_path / "worlds.npz")
     d = tmp_path / "daily_r.parquet"
-    pd.DataFrame({"a": [0.1, 0.2]}).to_parquet(d)
+    pd.DataFrame({"a": [0.1, 0.2] * 40}).to_parquet(d)
     assert time.time() - d.stat().st_mtime < 60
     names, _, src = pca.load_worlds()
     assert names == ["a"] and src["source"].startswith("EMPIRICAL_FALLBACK")
