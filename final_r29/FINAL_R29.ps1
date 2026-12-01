@@ -44,6 +44,10 @@
 #      C:\ProgramData\QuantBox\state-outbox\probe_switch. NOTE: nothing ships state-outbox off
 #      the box yet (the box status push is a separate item), so until it does the coordinator
 #      cannot see the switch state from the cloud.
+#   6. THE GRANTS (Audit 12-01 18:37Z). quantgate's grants on the forge tokens and on
+#      QuantBox\inbox\verdicts are removed, after an icacls /save backup into QuantBox\acl_backup
+#      (Admins/SYSTEM only). Post-check: nobody outside Administrators, SYSTEM and Administrator can
+#      read a token or write the verdict inbox. Logged here and in the rules-change log.
 #
 # It touches no live position. It deletes nothing except its own temporary files, and changes no
 # money-path task. Log: C:\ProgramData\QuantBox\final_r29.log
@@ -273,5 +277,48 @@ Register-ScheduledTask -TaskName 'QuantGuard-ProbeSwitch' -Action $act -Trigger 
 Start-ScheduledTask -TaskName 'QuantGuard-ProbeSwitch'
 Say "5 done: QuantGuard-ProbeSwitch every 5 minutes as SYSTEM; script folder Admins/SYSTEM-only (post-checked); first run started, its result goes to $data\probe_switch.jsonl"
 
-Say 'DONE: switch in place, the owner trust line is on #158, R28 done, verdicts staged, switch check and pin writer armed. The box takes it from here: bootstrap merges, then #158, then slim.'
+# ---- 6. close the non-admin token and verdict-inbox grants (Audit 12-01 18:37Z: remove grants only, reversible) ----
+# quantgate (not an administrator, and no task or service runs as it) can read every forge token,
+# auditor.token included, and write QuantBox\inbox\verdicts, whose drain re-posts any verdict file
+# as the auditor. Both are standing grants with no consumer. Only quantgate's grants are removed.
+$Tok = "$($cfg.tokens)".Trim()
+$Inb = Join-Path $Root 'inbox\verdicts'
+$Bak = Join-Path $Root 'acl_backup'
+$null = New-Item -ItemType Directory -Force -Path $Bak
+& icacls $Bak /inheritance:r /grant:r '*S-1-5-32-544:(OI)(CI)(F)' '*S-1-5-18:(OI)(CI)(F)' | Out-Null
+if ($LASTEXITCODE) { Stop-Here "icacls on $Bak failed ($LASTEXITCODE)" }
+$stamp = (Get-Date).ToUniversalTime().ToString('yyyyMMddTHHmmssZ')
+$acl6 = @()
+foreach ($t in @(@{ name = 'box-tokens'; path = $Tok }, @{ name = 'inbox-verdicts'; path = $Inb })) {
+    if (-not (Test-Path -LiteralPath $t.path)) { Say "6: $($t.path) absent, nothing to change"; continue }
+    $bf = Join-Path $Bak "$($t.name)-$stamp.acl"
+    & icacls $t.path /save $bf /T /C | Out-Null
+    if ($LASTEXITCODE -or -not (Test-Path -LiteralPath $bf) -or (Get-Item -LiteralPath $bf).Length -eq 0) { Stop-Here "6: ACL backup of $($t.path) failed" }
+    & icacls $t.path /remove:g quantgate /T /C | Out-Null
+    if ($LASTEXITCODE) { Stop-Here "6: icacls /remove:g quantgate on $($t.path) failed ($LASTEXITCODE); backup $bf" }
+    $acl6 += @{ path = $t.path; backup = $bf }
+    Say "6: removed quantgate's grants on $($t.path) (recursive); backup $bf"
+}
+$adminSid = (New-Object Security.Principal.NTAccount('Administrator')).Translate([Security.Principal.SecurityIdentifier]).Value
+$okSids = @('S-1-5-32-544', 'S-1-5-18', $adminSid)
+$rd = [int]([Security.AccessControl.FileSystemRights]::ReadData)
+foreach ($t in @(@{ path = $Tok; mask = $rd; what = 'read' }, @{ path = $Inb; mask = $wr; what = 'write' })) {
+    if (-not (Test-Path -LiteralPath $t.path)) { continue }
+    foreach ($it in @((Get-Item -LiteralPath $t.path)) + @(Get-ChildItem -LiteralPath $t.path -Recurse -Force)) {
+        foreach ($r in (Get-Acl -LiteralPath $it.FullName).Access) {
+            if ("$($r.AccessControlType)" -ne 'Allow') { continue }
+            if ([int]$r.PropagationFlags -band [int][Security.AccessControl.PropagationFlags]::InheritOnly) { continue }
+            $sid = $r.IdentityReference.Translate([Security.Principal.SecurityIdentifier]).Value
+            if ((([int]$r.FileSystemRights) -band $t.mask) -and ($okSids -notcontains $sid)) { Stop-Here "6 post-check: $sid can $($t.what) $($it.FullName)" }
+        }
+    }
+}
+if ($rulesLog) {
+    $row6 = @{ at = (Get-Date).ToUniversalTime().ToString('s') + 'Z'; class = 'ACL_TIGHTEN'; change = 'remove quantgate grants'
+               targets = $acl6; by = 'FINAL_R29 step 6'; audit = 'Audit CLEAR 12-01 18:37Z (remove grants only, reversible)' } | ConvertTo-Json -Compress -Depth 4
+    Add-Content -LiteralPath $rulesLog -Value $row6 -Encoding UTF8
+}
+Say "6 done: no identity outside Administrators, SYSTEM and Administrator can read the forge tokens or write inbox\verdicts (post-checked); rules-change row written"
+
+Say 'DONE: switch in place, the owner trust line is on #158, R28 done, verdicts staged, switch check and pin writer armed, token and verdict-inbox grants closed. The box takes it from here: bootstrap merges, then #158, then slim.'
 'ALL DONE - nothing more is needed from you'
