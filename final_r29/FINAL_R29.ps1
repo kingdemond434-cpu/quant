@@ -20,7 +20,8 @@
 #      gates (one-door slim) are live.
 #   1b. THE PIN WRITER TASK, before the owner line. QuantForge-Pin is registered exactly as the
 #      installer does it (SYSTEM, every 5 minutes, trust-folder code, the fixed Python314
-#      python.exe), and only if it is absent. It is missing on this box, so no owner
+#      python.exe), and only if it is absent. (The cloud read could not see it; zuck's box run found it
+#      present, in which case this step leaves it as it is.) Without it no owner
 #      authorization would ever be recorded and the pin would never follow LIVE. Step 0 stops
 #      unless trust\pin_writer.py is byte-identical to the 8e551ed3 blob the pin was measured
 #      with.
@@ -133,7 +134,20 @@ $rulesLog = "$($cfg.rules_log)".Trim()
 $cert = "$($cfg.ca)".Trim()
 if (-not (Test-Path -LiteralPath $cert)) { Stop-Here "no forge certificate $cert" }
 $thumb = (New-Object Security.Cryptography.X509Certificates.X509Certificate2 $cert).Thumbprint
-[Net.ServicePointManager]::ServerCertificateValidationCallback = { param($s, $c, $ch, $e) return ($c.GetCertHashString() -eq $thumb) }
+# A compiled callback: in Windows PowerShell 5.1 a scriptblock callback runs on a thread with no
+# runspace and every forge request fails ("There is no Runspace available"; box run 12-01 17:4xZ).
+# Same pin: the forge's own certificate thumbprint, nothing else.
+if (-not ('R29PinCb' -as [type])) {
+    Add-Type -TypeDefinition @"
+using System.Net.Security; using System.Security.Cryptography.X509Certificates;
+public static class R29PinCb {
+    public static string T;
+    public static bool Ok(object s, X509Certificate c, X509Chain ch, SslPolicyErrors e) { return c != null && T != null && c.GetCertHashString() == T; }
+}
+"@
+}
+[R29PinCb]::T = $thumb
+[Net.ServicePointManager]::ServerCertificateValidationCallback = [Net.Security.RemoteCertificateValidationCallback] [R29PinCb]::Ok
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 # a read-only look at #158 with the box's read-only adopt account (the token is never printed)
 $ro = @{ Authorization = 'token ' + (Get-Content -Raw -LiteralPath (Join-Path "$($cfg.tokens)" 'adopt.token')).Trim() }
