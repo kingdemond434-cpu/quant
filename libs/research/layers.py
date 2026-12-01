@@ -757,6 +757,7 @@ LEG_LAYER: dict[str, str] = {
     "clock_accrual": "meta",
     "tier5_acceptance": "meta",
     "cro_noon_freshness": "meta",
+    "scoreboard": "meta",
     "six_event_trace": "meta",
     # THE IN-PROCESS REPORT STEPS (2026-11-14, hourly_cycle.REPORT_STEPS), each placed by what it
     # produces. The prop book's worst case against its own floors -- E8 all-fire headroom, the
