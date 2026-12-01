@@ -1,7 +1,7 @@
 {
- "at": "2026-12-01T14:41:20+00:00",
+ "at": "2026-12-01T23:34:45+00:00",
  "screened": 1500,
- "set_aside": 766,
+ "set_aside": 765,
  "rows": [
   {
    "sym": "AUDCAD",
@@ -935,6 +935,12 @@
   },
   {
    "sym": "USDIDR",
+   "family": "liquidity_regime",
+   "twin": "USDIDR.liquidity_regime.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS USDIDR.liquidity_regime.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "USDIDR",
    "family": "vol_transition",
    "twin": "USDIDR.vol_transition.p=44136fa355b3678a",
    "why": "exact cell identity: this IS USDIDR.vol_transition.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
@@ -950,6 +956,12 @@
    "family": "event_reaction",
    "twin": "USDINR.event_reaction.p=44136fa355b3678a",
    "why": "exact cell identity: this IS USDINR.event_reaction.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "USDINR",
+   "family": "liquidity_regime",
+   "twin": "USDINR.liquidity_regime.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS USDINR.liquidity_regime.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
   },
   {
    "sym": "USDINR",
@@ -1262,6 +1274,12 @@
    "family": "liquidity_regime",
    "twin": "XTIUSD.liquidity_regime.p=44136fa355b3678a",
    "why": "exact cell identity: this IS XTIUSD.liquidity_regime.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "XTIUSD",
+   "family": "vol_transition",
+   "twin": "XTIUSD.vol_transition.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS XTIUSD.vol_transition.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
   },
   {
    "sym": "XZNUSD",
@@ -1784,24 +1802,6 @@
    "family": "ict_fvg",
    "twin": "AUDCAD.ict_fvg.p=44136fa355b3678a",
    "why": "exact cell identity: this IS AUDCAD.ict_fvg.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
-  },
-  {
-   "sym": "AUDCAD",
-   "family": "joint_genome",
-   "twin": "AUDCAD.joint_genome.p=44136fa355b3678a",
-   "why": "exact cell identity: this IS AUDCAD.joint_genome.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
-  },
-  {
-   "sym": "AUDCAD",
-   "family": "jump",
-   "twin": "AUDCAD.jump.p=44136fa355b3678a",
-   "why": "exact cell identity: this IS AUDCAD.jump.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
-  },
-  {
-   "sym": "AUDCAD",
-   "family": "lead_lag_class_catchup",
-   "twin": "AUDCAD.lead_lag_class_catchup.p=44136fa355b3678a",
-   "why": "exact cell identity: this IS AUDCAD.lead_lag_class_catchup.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered ques"
   }
  ],
  "rule": "REDUNDANT on every measurable economic dimension, twin named"
