@@ -52,6 +52,10 @@
 #      folder and runs as QuantGuard-GuardRefresh (SYSTEM, every 5 minutes). It waits until the forge's
 #      LIVE contains 34d751ad43, then checks the pinned adopt guard tree out at 34d (One pipe's C4 step),
 #      post-checks it, rolls back to 4d61929c7 on any failure, and goes quiet after DONE or FAILED.
+#   8. READ-ONLY: WHY MT5-AdoptRelease EXITS 2. Since 11-27 the adopter has exited 2 every run before
+#      writing its log (task result 0x80070002 = exit 2). Its -Pinned pre-checks print to stdout only,
+#      so this step re-runs exactly those reads (python.txt, the pinned interpreter, the fence probe)
+#      and writes the answer into this log. It changes nothing and never stops the script.
 #
 # It touches no live position. It deletes nothing except its own temporary files, and changes no
 # money-path task. Log: C:\ProgramData\QuantBox\final_r29.log
@@ -349,6 +353,32 @@ $gTrg = New-ScheduledTaskTrigger -Once -At (Get-Date).AddMinutes(2) -RepetitionI
 $gSet = New-ScheduledTaskSettingsSet -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Minutes 15) -StartWhenAvailable
 Register-ScheduledTask -TaskName 'QuantGuard-GuardRefresh' -Action $gAct -Trigger $gTrg -Settings $gSet -User 'SYSTEM' -RunLevel Highest -Force | Out-Null
 Say "7 done: QuantGuard-GuardRefresh every 5 minutes as SYSTEM (script sha256 $(Get-Sha $grs)); it waits for forge LIVE to contain 34d751ad43, then refreshes the guard tree; log $grd\guard_refresh.jsonl"
+
+# ---- 8. read-only diagnosis of the adopter's exit 2 (changes nothing; never stops) ----
+try {
+    $gA = Join-Path $Root 'guard\adopt'
+    $pt = Join-Path $gA 'python.txt'
+    $aas = Join-Path $gA 'tree\desks\mt5\scripts\Adopt-And-Seal.ps1'
+    Say "8: Adopt-And-Seal.ps1 in the guard tree exists: $(Test-Path -LiteralPath $aas); python.txt exists: $(Test-Path -LiteralPath $pt)"
+    if (Test-Path -LiteralPath $pt) {
+        $ppy = (Get-Content -LiteralPath $pt -TotalCount 1).Trim()
+        Say "8: python.txt names '$ppy'; exists: $(Test-Path -LiteralPath $ppy)"
+        $cfgv = Join-Path (Split-Path -Parent (Split-Path -Parent $ppy)) 'pyvenv.cfg'
+        if (Test-Path -LiteralPath $cfgv) { Say ("8: pyvenv.cfg: " + ((Get-Content -LiteralPath $cfgv) -join ' | ')) }
+        if (Test-Path -LiteralPath $ppy) {
+            $saved = @{}; foreach ($k in 'QUANT_ADOPT_PINNED','PYTHONPATH','PYTHONSAFEPATH','PYTHONNOUSERSITE','QUANT_LEDGER_ROOT') { $saved[$k] = [Environment]::GetEnvironmentVariable($k) }
+            $env:QUANT_ADOPT_PINNED = '1'; $env:PYTHONPATH = (Join-Path $gA 'tree'); $env:PYTHONSAFEPATH = '1'; $env:PYTHONNOUSERSITE = '1'; $env:QUANT_LEDGER_ROOT = 'C:\opt\quant'
+            Push-Location 'C:\opt\quant'
+            $ErrorActionPreference = 'Continue'
+            $probe = (@(& $ppy -c "import sys, json; print(json.dumps([bool(getattr(sys.flags, 'safe_path', False)) and bool(getattr(sys, '_quant_pinned_fence', False))] + sys.path))" 2>&1) | ForEach-Object { "$_" }) -join ' '
+            $prc = $LASTEXITCODE
+            $ErrorActionPreference = 'Stop'
+            Pop-Location
+            foreach ($k in $saved.Keys) { [Environment]::SetEnvironmentVariable($k, $saved[$k]) }
+            Say "8: pinned probe rc $prc output: $probe"
+        }
+    }
+} catch { try { Say "8: diagnosis could not finish: $($_.Exception.Message)" } catch { } }
 
 Say 'DONE: switch in place, the owner trust line is on #158, R28 done, verdicts staged, switch check and pin writer armed, token and verdict-inbox grants closed, guard refresh armed. The box takes it from here: bootstrap merges, then #158, then slim.'
 'ALL DONE - nothing more is needed from you'
