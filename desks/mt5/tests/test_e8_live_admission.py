@@ -263,8 +263,20 @@ def test_rollover_gate_refuses_fill_proven_entries_in_broker_00_to_01() -> None:
     assert at_0159 is not None and "broker hour 01" in at_0159
     assert e8_book.rollover_block(proven, datetime(2026, 11, 20, 0, 0, tzinfo=UTC)) is None
     assert e8_book.rollover_block(proven, datetime(2026, 11, 19, 21, 59, tzinfo=UTC)) is None
-    # A principal-funded key with no fill record is the principal's, not gated here.
-    assert e8_book.rollover_block({}, datetime(2026, 11, 19, 22, 30, tzinfo=UTC)) is None
+    # A principal-funded key is the principal's, not gated here.
+    assert e8_book.rollover_block({"principal_funded": True},
+                                  datetime(2026, 11, 19, 22, 30, tzinfo=UTC)) is None
+    # brain Q54: a row with NO fill record (a probe row, the least proven) is gated too ...
+    probe = {"probe": {"n": 3}}
+    assert "no tick-priced record" in str(
+        e8_book.rollover_block(probe, datetime(2026, 11, 19, 22, 30, tzinfo=UTC)))
+    assert e8_book.rollover_block({}, datetime(2026, 11, 19, 22, 30, tzinfo=UTC)) is not None
+    # ... until its OWN tick-priced record says >= 0R; NaN, inf, negative or junk never unlock
+    assert e8_book.rollover_block({**probe, "tick_priced_mean_r": 0.05},
+                                  datetime(2026, 11, 19, 22, 30, tzinfo=UTC)) is None
+    for bad in (-0.01, float("nan"), float("inf"), "x", True):
+        assert e8_book.rollover_block({**proven, "tick_priced_mean_r": bad},
+                                      datetime(2026, 11, 19, 22, 30, tzinfo=UTC)) is not None
     # July: server = UTC+3, so 21:15 UTC is 00:15 broker.
     assert e8_book.rollover_block(proven, datetime(2026, 7, 1, 21, 15, tzinfo=UTC)) is not None
 
