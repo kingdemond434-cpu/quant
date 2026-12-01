@@ -1,0 +1,13 @@
+{
+ "file": "r29_gated.ps1",
+ "sha256": "8b5dae87d837d1f31fbf5430875b5e7030bced355b25de81dc135b7ba1bd1d9d",
+ "line": "AUDIT CLEAR 8b5dae87d837d1f31fbf5430875b5e7030bced355b25de81dc135b7ba1bd1d9d runner-job",
+ "conditions": [
+  "before launching: read C:\\ProgramData\\QuantBox\\final_r29.log; if zuck's own box session already ran R29 (a DONE line or any run after 19:46Z), do NOT launch this job for R29: report and stop (no second sitting without Audit reading the first)",
+  "run only in Autonomy's verified-elevated RC session under the 19:47Z delegation, or via a CLEARed gate; no edits; output relayed scrubbed (token-masked)",
+  "if any step FAILs: stop, send the console/trace, never retry with changes"
+ ],
+ "nits": [
+  "N1 the run copy is created under C:\\ProgramData\\QuantBox and re-ACL'd after New-Item; a pre-planted child would keep its own ACE. Low risk (R29 re-checks its input pins and its own sha is re-checked before use); for the runner template, create the folder with the restricted ACL atomically (New-Item then icacls on an empty, freshly-created dir, verifying it has no children) "
+ ]
+}
