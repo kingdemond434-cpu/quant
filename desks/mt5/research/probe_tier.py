@@ -48,7 +48,7 @@ import json
 import math
 import os
 import sys
-from collections.abc import Iterable, Mapping
+from collections.abc import Iterable, Mapping, Sequence
 from datetime import UTC, datetime
 from pathlib import Path
 from statistics import NormalDist
@@ -86,6 +86,19 @@ TUNE_HISTORY = 60
 MAX_AGE_S = 3 * 3600
 #: A forward record older than this admits nothing (the shadow engine runs every 15 minutes).
 SHADOW_MAX_AGE_S = 6 * 3600
+#: THE FILL LEG (brain Q53, Audit ruling 2026-12-01 item 3). A probe that trades is judged on its
+#: OWN fills since admission once it has FILL_MIN_N of them: demoted when their mean R < 0, or when
+#: it sits more than FILL_DIVERGE_SE standard errors BELOW the shadow clock's per-trade mean (the
+#: rollover artefact: paper says +R, the fills say otherwise). Only the downside demotes: a fill
+#: record above paper is no reason to take risk away (Rule 1). A row with no attributed fills
+#: keeps the shadow SPRT and says so (`fill_status` UNMEASURED). Two-sided like every demote: the
+#: row returns through eligible() + its own shadow evidence since demotion, and a re-admitted row
+#: is judged only on fills after its new admission.
+FILL_MIN_N = 5
+FILL_DIVERGE_SE = 2.0
+#: Where attributed live fills are read: the Fusion gateway's ledger (sleeve = probe key) and the
+#: prop fills ledger (a row whose `key` or `sleeve` names the probe).
+FILL_LEDGERS = (DESK / "data" / "live_ledger.jsonl", DESK / "data" / "live_ledger_prop.jsonl")
 
 LIVE_CLOCK_STATUSES = ("ACTIVE", "PROMOTION CANDIDATE", "PROMOTION_CANDIDATE")
 
@@ -312,6 +325,88 @@ def _rollover_refusal(row: Mapping[str, Any]) -> str | None:
     return rollover_refusal(row)
 
 
+# ----------------------------------------------------------------------------- the fill leg
+def fills_since(rows: Iterable[Mapping[str, Any]], admitted_at: Any) -> list[float]:
+    """Finite fill R of the rows stamped at/after `admitted_at` (all rows when it is unset)."""
+    since = _ts(admitted_at)
+    out: list[float] = []
+    for r in rows:
+        v = r.get("r")
+        if v is None or isinstance(v, bool):
+            continue
+        try:
+            x = float(v)
+        except (TypeError, ValueError):
+            continue
+        if not math.isfinite(x):
+            continue
+        t = _ts(r.get("time"))
+        if since is not None and (t is None or t < since):
+            continue
+        out.append(x)
+    return out
+
+
+def fill_demote(rs: Sequence[float], paper_exp_r: float, sigma: float) -> str | None:
+    """Why the fills demote the probe, or None. Pure. Audit ruling 2026-12-01 item 3."""
+    n = len(rs)
+    if n < FILL_MIN_N:
+        return None
+    mean = sum(rs) / n
+    if mean < 0.0:
+        return f"live fills: mean {mean:+.3f}R < 0 on {n} fills since admission"
+    sd = math.sqrt(sum((x - mean) ** 2 for x in rs) / (n - 1)) if n > 1 else 0.0
+    se = max(sd, sigma if math.isfinite(sigma) and sigma > 0 else 0.0, SIGMA_FLOOR) / math.sqrt(n)
+    if mean < paper_exp_r - FILL_DIVERGE_SE * se:
+        return (f"live fills diverge from paper: mean {mean:+.3f}R vs shadow {paper_exp_r:+.3f}R "
+                f"on {n} fills, {(paper_exp_r - mean) / se:.1f} SE below")
+    return None
+
+
+def _ts(v: Any) -> datetime | None:
+    if not v:
+        return None
+    try:
+        t = datetime.fromisoformat(str(v).replace("Z", "+00:00").replace(" ", "T", 1))
+    except ValueError:
+        return None
+    return t if t.tzinfo else t.replace(tzinfo=UTC)
+
+
+def load_fills(keys: Iterable[str], paths: Iterable[Path] = FILL_LEDGERS
+               ) -> dict[str, list[dict[str, Any]]]:
+    """{probe key: [{time, r}]} from the live ledgers. A row counts only when it names the key
+    (`sleeve` or `key`) and carries a reconstructible r_multiple; nothing is defaulted. Never
+    raises: an unreadable ledger contributes nothing (the row keeps the shadow SPRT)."""
+    want = {str(k) for k in keys}
+    out: dict[str, list[dict[str, Any]]] = {}
+    if not want:
+        return out
+    for path in paths:
+        try:
+            from libs.ops.live_ledger_view import ledger_path
+            path = ledger_path(path)
+        except ImportError:                                    # pragma: no cover - path
+            pass
+        try:
+            lines = Path(path).read_text(encoding="utf-8", errors="replace").splitlines()
+        except OSError:
+            continue
+        for ln in lines:
+            try:
+                r = json.loads(ln)
+            except ValueError:
+                continue
+            if not isinstance(r, Mapping) or r.get("r_unreconstructible") is True:
+                continue
+            k = str(r.get("key") or r.get("sleeve") or "")
+            if k not in want or r.get("r_multiple") is None:
+                continue
+            out.setdefault(k, []).append({"time": r.get("time") or r.get("exit_time_bound")
+                                          or r.get("recorded_at"), "r": r.get("r_multiple")})
+    return out
+
+
 # ----------------------------------------------------------------------------- tuning
 def tune(tuning: Mapping[str, Any], history: Iterable[Mapping[str, Any]]) -> dict[str, Any]:
     """New {t_in, alpha, why} from the scored outcomes. Pure. Each knob moves one step at a time
@@ -352,7 +447,8 @@ def tune(tuning: Mapping[str, Any], history: Iterable[Mapping[str, Any]]) -> dic
 # ----------------------------------------------------------------------------- the pass
 def step(shadow: Mapping[str, Any], state: Mapping[str, Any], *, now: datetime,
          identities: Mapping[str, Mapping[str, Any]] | None = None,
-         off: bool = False, freeze_admits: str | None = None
+         off: bool = False, freeze_admits: str | None = None,
+         fills: Mapping[str, Sequence[Mapping[str, Any]]] | None = None
          ) -> tuple[dict[str, Any], dict[str, Any], list[dict[str, Any]]]:
     """(artifact, new state, ledger events) for one pass. Pure. `freeze_admits` (a reason) stops
     every admission and re-admission while demotions still run: a stale forward record may take
@@ -401,13 +497,18 @@ def step(shadow: Mapping[str, Any], state: Mapping[str, Any], *, now: datetime,
             elif st not in LIVE_CLOCK_STATUSES:
                 hard = f"clock status {row.get('status')!r}"
             else:
-                cls = _class_refusal(metas[key]["symbol"])
-                if cls:
-                    hard = cls
-                else:
-                    # a LIVE probe at an unpriced rollover hour goes back to the forward test
-                    # (two-sided: eligible() re-admits it once its tick record unlocks it)
-                    hard = _rollover_refusal(row)
+                # a LIVE probe at an unpriced rollover hour goes back to the forward test
+                # (two-sided: eligible() re-admits it once its tick record unlocks it)
+                hard = _class_refusal(metas[key]["symbol"]) or _rollover_refusal(row)
+            frs = fills_since((fills or {}).get(key) or (), rec.get("admitted_at"))
+            rec.update(fill_n=len(frs),
+                       fill_mean_r=round(sum(frs) / len(frs), 4) if frs else None,
+                       fill_status=("MEASURED" if len(frs) >= FILL_MIN_N else
+                                    f"UNMEASURED: {len(frs)} attributed fill(s) since admission "
+                                    f"(< {FILL_MIN_N}); shadow SPRT only"))
+            if not hard:
+                hard = fill_demote(frs, _num(row.get("exp_r"), s / n if n else 0.0),
+                                   _num(rec.get("sigma"), 1.0))
             z = losing_z(post_n, post_s, _num(rec.get("sigma"), 1.0))
             z_bar = -NormalDist().inv_cdf(1.0 - tuning["alpha"])
             rec["z_live"] = None if z is None else round(z, 4)
@@ -603,9 +704,12 @@ def run(shadow: Mapping[str, Any] | None = None, *, now: datetime | None = None,
                       f"demotions still run")
     except OSError:
         freeze = f"{SHADOW.name} unreadable on disk: no admissions; demotions still run"
-    artifact, new_state, events = step(shadow, state if isinstance(state, Mapping) else {},
-                                       now=now, identities=identities, off=OFF.exists(),
-                                       freeze_admits=freeze)
+    st = state if isinstance(state, Mapping) else {}
+    live_keys = [k for k, v in (st.get("rows") or {}).items()
+                 if isinstance(v, Mapping) and v.get("status") == "LIVE"]
+    artifact, new_state, events = step(shadow, st, now=now, identities=identities,
+                                       off=OFF.exists(), freeze_admits=freeze,
+                                       fills=load_fills(live_keys))
     _atomic(STATE, new_state)
     _atomic(OUT, artifact)
     if events:
