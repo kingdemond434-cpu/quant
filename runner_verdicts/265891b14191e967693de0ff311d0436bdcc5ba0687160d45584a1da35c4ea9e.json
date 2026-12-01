@@ -1,0 +1,15 @@
+{
+ "file": "admin_batch1.ps1",
+ "sha256": "265891b14191e967693de0ff311d0436bdcc5ba0687160d45584a1da35c4ea9e",
+ "line": "AUDIT CLEAR 265891b14191e967693de0ff311d0436bdcc5ba0687160d45584a1da35c4ea9e runner-job",
+ "conditions": [
+  "elevated session verified High; under the 19:47Z delegation; sha check first; no edits",
+  "order as written (disable read back Disabled BEFORE the token restore)",
+  "no dry run required: its writes are one Disable-ScheduledTask, one icacls /restore from the admin-only 19:59:54Z backup (exact prior state) and one log row, each read back",
+  "on STOP: report, no improvised fix; output token-free"
+ ],
+ "nits": [
+  "N1 log the backup file's sha256 in the RESTORE row (evidence of exactly which state was restored)",
+  "N2 icacls /C continues past per-file errors; the quantgate-RX read-back is the real gate, which is correct"
+ ]
+}
