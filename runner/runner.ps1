@@ -82,7 +82,7 @@ try {
     [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
     $H = @{ 'User-Agent' = 'quantguard-runner'; Accept = 'application/vnd.github+json' }
     $commit = $null
-    try { $c = (Invoke-WebRequest -UseBasicParsing -Uri "$Api/commits/$Branch" -Headers $H).Content | ConvertFrom-Json; if ("$($c.sha)" -cmatch '\A[0-9a-f]{40}\z') { $commit = "$($c.sha)" } } catch { }
+    try { $cc = (Invoke-WebRequest -UseBasicParsing -Uri "$Api/commits/$Branch" -Headers $H).Content; if ($cc -is [byte[]]) { $cc = [Text.Encoding]::UTF8.GetString($cc) }; $c = "$cc" | ConvertFrom-Json; if ("$($c.sha)" -cmatch '\A[0-9a-f]{40}\z') { $commit = "$($c.sha)" } } catch { }
     if (-not $commit) { Row @{ ev = 'WAIT'; why = 'GitHub unreachable: no verdict source; nothing runs' }; exit 0 }
     # one job per pass, rotated by pass so a job waiting for its verdict cannot block the others
     $job = $jobs[[int]((Get-Date).ToUniversalTime().Ticks / 3000000000) % $jobs.Count]
@@ -101,8 +101,11 @@ try {
     $vline = $null
     if (-not $why) {
         try {
-            $R = @{ 'User-Agent' = 'quantguard-runner'; Accept = 'application/vnd.github.raw' }
-            $v = (Invoke-WebRequest -UseBasicParsing -Uri "$Api/contents/runner_verdicts/$sha.json?ref=$commit" -Headers $R).Content | ConvertFrom-Json
+            $RawHdr = @{ 'User-Agent' = 'quantguard-runner'; Accept = 'application/vnd.github.raw' }
+            $vc = (Invoke-WebRequest -UseBasicParsing -Uri "$Api/contents/runner_verdicts/$sha.json?ref=$commit" -Headers $RawHdr).Content
+            # PS 5.1 returns byte[] for a vendor content type it does not know as text; decode explicitly
+            if ($vc -is [byte[]]) { $vc = [Text.Encoding]::UTF8.GetString($vc) }
+            $v = "$vc" | ConvertFrom-Json
             if ("$($v.sha256)" -cne $sha -or "$($v.line)" -cne "AUDIT CLEAR $sha runner-job") { $why = 'verdict is not an exact runner-job CLEAR for this sha' } else { $vline = "$($v.line)" }
         } catch { $why = "no verdict at $commit for this sha"; $transient = $true }
     }
@@ -123,7 +126,7 @@ try {
     $o = Join-Path $Work "$id.$stamp.out.txt"
     $p = Start-Process -FilePath $PS -ArgumentList @('-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', "`"$w`"") -RedirectStandardOutput $o -RedirectStandardError "$o.err" -PassThru
     $null = $p.Handle
-    if (-not $p.WaitForExit(3600000)) { & taskkill.exe /T /F /PID $p.Id 2>&1 | Out-Null; Start-Sleep -Seconds 5; $rc = 'TIMEOUT' } else { $p.WaitForExit(); $rc = $p.ExitCode }
+    if (-not $p.WaitForExit(3600000)) { try { $null = & "$env:WINDIR\System32\cmd.exe" /c "$env:WINDIR\System32\taskkill.exe /T /F /PID $($p.Id) >nul 2>&1" } catch { }; Start-Sleep -Seconds 5; $rc = 'TIMEOUT' } else { $p.WaitForExit(); $rc = $p.ExitCode }
     $txt = ''
     foreach ($f in @($o, "$o.err")) { try { if (Test-Path -LiteralPath $f) { $txt += [IO.File]::ReadAllText($f) } } catch { $txt += "`r`n[could not read $f]" } }
     [IO.File]::WriteAllText($report, "RAN $stamp`r`njob $id sha256 $sha`r`nverdict commit $commit`r`nexit $rc`r`n----`r`n" + (Mask $txt))

@@ -12,7 +12,7 @@
 #  4. Task QuantGuard-Runner: SYSTEM, Highest, full-path powershell.exe, every 5 min, IgnoreNew, 70 min; read back
 #     (principal, run level, execute, arguments, repetition, enabled). Then a RUNNER_INSTALL rules-change row.
 $ErrorActionPreference = 'Stop'
-$PinRunner = '0dff01b3cb821f5f7b1f8b2b728854afc457498090aae0833cf86d95febbd8cc'
+$PinRunner = '8d411fe994a61173200cb1f1b681880ea38db5f84427adfe71632fc18b9cee9b'
 $Here = Split-Path -Parent $MyInvocation.MyCommand.Path
 $Root = 'C:\ProgramData\QuantBox'
 $Me   = Join-Path $Root 'runner'
