@@ -4,11 +4,19 @@ prop/e8_book.rollover_unlocked)."""
 from __future__ import annotations
 
 import math
+import sys
 from datetime import UTC, datetime, timedelta
+from pathlib import Path
 
 import pytest
-import research.admissibility as adm
-import research.probe_tier as pt
+
+DESK = Path(__file__).resolve().parents[1]
+for _p in (str(DESK), str(DESK / "research"), str(DESK.parent.parent)):
+    if _p not in sys.path:
+        sys.path.insert(0, _p)
+
+import research.admissibility as adm  # noqa: E402
+import research.probe_tier as pt  # noqa: E402
 
 NOW = datetime(2026, 11, 27, 1, 0, tzinfo=UTC)
 
