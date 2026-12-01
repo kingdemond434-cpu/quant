@@ -4,7 +4,8 @@
 #     C:\ProgramData\QuantBox\forge\; owner and write ACEs of C:\ProgramData\QuantBox and C:\Users\Administrator
 #     allow no rename/re-ACL by anyone but Administrators/SYSTEM(/Administrator, TrustedInstaller).
 #  1. C:\ProgramData\QuantBox\runner created with inheritance off, only Administrators + SYSTEM, empty after the ACL.
-#     If it exists while the task does not (a failed earlier attempt), it is removed and recreated; if the task exists,
+#     If it exists while the task does not (a failed earlier attempt), it is removed and recreated, but only if it is a
+#     real directory tree with no reparse point anywhere and owned by Administrators/SYSTEM; if the task exists,
 #     the installer stops (never overwrites a live runner).
 #  2. runner.ps1 + runner.sha256 copied in, re-hashed.
 #  3. C:\Users\Administrator\claude_jobs (inbox/outbox/done): owner and write only Administrator/Administrators/SYSTEM.
@@ -57,7 +58,19 @@ Say '0 done: pins, loop.json, rules_log path and parent folders checked'
 # 1
 Import-Module ScheduledTasks
 if (Get-ScheduledTask -TaskName $Task -ErrorAction SilentlyContinue) { Stop-Here "$Task already registered: not overwriting a live runner" }
-if (Test-Path -LiteralPath $Me) { Remove-Item -LiteralPath $Me -Recurse -Force; Say "1: removed $Me left by an earlier failed install (no task was registered)" }
+if (Test-Path -LiteralPath $Me) {
+    # a leftover is removed only if it is a real directory tree: no reparse point on it or any descendant
+    # (a planted junction would make a recursive delete follow it), owned by Administrators or SYSTEM
+    $top = Get-Item -LiteralPath $Me -Force
+    if (-not $top.PSIsContainer) { Stop-Here "1: $Me exists and is not a directory; nothing removed" }
+    $rp = [IO.FileAttributes]::ReparsePoint
+    $all = @($top) + @(Get-ChildItem -LiteralPath $Me -Recurse -Force)
+    foreach ($it in $all) { if ($it.Attributes -band $rp) { Stop-Here "1: $($it.FullName) is a reparse point; nothing removed" } }
+    $ow = Sid ((Get-Acl -LiteralPath $Me).GetOwner([Security.Principal.SecurityIdentifier]))
+    if (@('S-1-5-32-544', 'S-1-5-18') -notcontains $ow) { Stop-Here "1: $Me is owned by $ow; nothing removed" }
+    Remove-Item -LiteralPath $Me -Recurse -Force
+    Say "1: removed $Me left by an earlier failed install (no task was registered; no reparse points; owner $ow)"
+}
 $null = New-Item -ItemType Directory -Path $Me
 & icacls $Me /inheritance:r /grant:r '*S-1-5-32-544:(OI)(CI)(F)' '*S-1-5-18:(OI)(CI)(F)' | Out-Null
 if ($LASTEXITCODE) { Stop-Here "icacls on $Me failed ($LASTEXITCODE)" }
