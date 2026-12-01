@@ -297,7 +297,19 @@ def eligible(key: str, row: Mapping[str, Any], meta: Mapping[str, str], t_in: fl
     ban = _banned(meta["family"])
     if ban:
         return f"banned family: {ban}"
+    roll = _rollover_refusal(row)
+    if roll:
+        return roll
     return None
+
+
+def _rollover_refusal(row: Mapping[str, Any]) -> str | None:
+    """research/admissibility.py's rollover rule (brain Q42): the probe door used to skip it."""
+    try:
+        from admissibility import rollover_refusal
+    except ImportError:
+        from research.admissibility import rollover_refusal
+    return rollover_refusal(row)
 
 
 # ----------------------------------------------------------------------------- tuning
@@ -392,6 +404,10 @@ def step(shadow: Mapping[str, Any], state: Mapping[str, Any], *, now: datetime,
                 cls = _class_refusal(metas[key]["symbol"])
                 if cls:
                     hard = cls
+                else:
+                    # a LIVE probe at an unpriced rollover hour goes back to the forward test
+                    # (two-sided: eligible() re-admits it once its tick record unlocks it)
+                    hard = _rollover_refusal(row)
             z = losing_z(post_n, post_s, _num(rec.get("sigma"), 1.0))
             z_bar = -NormalDist().inv_cdf(1.0 - tuning["alpha"])
             rec["z_live"] = None if z is None else round(z, 4)
