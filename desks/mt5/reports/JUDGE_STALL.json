@@ -1,33 +1,33 @@
 {
- "at": "2026-12-01T09:46:02+00:00",
+ "at": "2026-12-01T10:01:03+00:00",
  "incidents": {
   "no_verdict": {
    "open": false,
-   "hours": 29.21,
-   "why": "no new verdict for 29.2h (last 2026-11-30T04:33:24+00:00, gate_verdict_ledger.jsonl); limit 36h"
+   "hours": 29.46,
+   "why": "no new verdict for 29.5h (last 2026-11-30T04:33:24+00:00, gate_verdict_ledger.jsonl); limit 36h"
   },
   "cores_idle": {
    "open": true,
    "low": true,
    "floor": 4.0,
    "docket_depth": null,
-   "busy_judge_cores": 0.01,
-   "busy_other_cores": 13.55,
-   "why": "judge tree at 0.01 cores (others 13.55) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 1.3h (limit 1h)",
+   "busy_judge_cores": 2.23,
+   "busy_other_cores": 13.04,
+   "why": "judge tree at 2.23 cores (others 13.04) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 1.6h (limit 1h)",
    "low_since": "2026-12-01T08:26:13+00:00",
-   "hours": 1.33
+   "hours": 1.59
   },
   "resident_dead": {
    "open": false,
-   "heartbeat_age_min": 0.0,
+   "heartbeat_age_min": 0.5,
    "pid_alive": true,
-   "why": "resident SWEEPING pid 11904: heartbeat 0.0 min old (limit 10), pid alive"
+   "why": "resident SWEEPING pid 11904: heartbeat 0.5 min old (limit 10), pid alive"
   },
   "sweep_overdue": {
    "open": false,
-   "hours": 11.29,
+   "hours": 11.54,
    "limit_h": 25.59,
-   "why": "11.3h since the last sweep ended (2026-11-30T22:28:33+00:00), status SWEEPING; limit 25.59h"
+   "why": "11.5h since the last sweep ended (2026-11-30T22:28:33+00:00), status SWEEPING; limit 25.59h"
   },
   "zero_judged_sweep": {
    "open": false,
@@ -41,9 +41,9 @@
   "phase_overrun": {
    "open": false,
    "phase": "prewarm",
-   "hours": 10.47,
+   "hours": 10.72,
    "known_phase": true,
-   "why": "sweep phase prewarm has run 10.5h since 2026-11-30T23:17:39+00:00 (limit 18.46h)"
+   "why": "sweep phase prewarm has run 10.7h since 2026-11-30T23:17:39+00:00 (limit 18.46h)"
   },
   "host_unreadable": {
    "open": false,
@@ -88,7 +88,7 @@
  "resident": {
   "status": "SWEEPING",
   "pid": 11904,
-  "heartbeat_utc": "2026-12-01T09:46:00+00:00",
+  "heartbeat_utc": "2026-12-01T10:00:34+00:00",
   "last_sweep_ended_utc": "2026-11-30T22:28:33+00:00",
   "last_rc": 124
  },
