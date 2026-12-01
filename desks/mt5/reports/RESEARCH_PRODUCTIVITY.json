@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-01T06:27:12.348545+00:00",
+ "generated_utc": "2026-12-01T14:51:37.493426+00:00",
  "stages": {
   "intake": {
-   "files": 65248,
-   "files_7d": 2269,
+   "files": 65347,
+   "files_7d": 2224,
    "rows_recent_files": 3016
   },
   "proposers": {
@@ -32,13 +32,13 @@
    "candidates": 30560
   },
   "deepening": {
-   "queued": 722,
-   "decided_total": 71909,
+   "queued": 750,
+   "decided_total": 72089,
    "backlog": 0
   },
   "judged": {
-   "cells": 1248185,
-   "unmeasured": 21751
+   "cells": 1275872,
+   "unmeasured": 61091
   },
   "certified": {
    "cells": 13458,
@@ -55,19 +55,20 @@
    "clock_rows": 1034,
    "clocks_ticked_24h": 1016,
    "clocks_ticked_7d": 1018,
-   "last_tick": "2026-12-01T06:26:40+00:00",
-   "engine_silent_hours": 0.0,
+   "last_tick": "2026-12-01T14:40:07+00:00",
+   "engine_silent_hours": 0.2,
    "n_certificates": 13458,
    "n_enrolled": 1039,
-   "n_accruing": 441,
-   "n_blocked": 13,
+   "n_accruing": 433,
+   "n_blocked": 18,
    "n_missing": 0,
    "n_overdue": 0,
    "n_dropped_at_admission": 0,
    "blocked_by_status": {
+    "BLOCKED_NO_BARS": 5,
     "IDENTITY_BROKEN": 13
    },
-   "census_at": "2026-12-01T02:36:51+00:00"
+   "census_at": "2026-12-01T11:08:26+00:00"
   },
   "recommendations": {
    "total": 784,
@@ -77,8 +78,8 @@
  },
  "conversion": {
   "intake_to_compiled": 10.1326,
-  "judged_to_certified": 0.0108,
-  "certified_to_forward": 0.0328,
+  "judged_to_certified": 0.0105,
+  "certified_to_forward": 0.0322,
   "certified_to_clock": 0.0772
  },
  "bottleneck": "none obvious"
