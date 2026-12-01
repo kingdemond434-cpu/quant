@@ -418,7 +418,7 @@
   }
  },
  "backoff_s": 15,
- "heartbeat_utc": "2026-12-01T14:04:54+00:00",
+ "heartbeat_utc": "2026-12-01T14:19:58+00:00",
  "sweep_phase": {
   "pid": 31780,
   "sweep_started_utc": "2026-12-01T13:50:26+00:00",
@@ -445,42 +445,42 @@
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 83,
+     "samples": 167,
      "top": [
       {
        "stack": "__init__.py:stat:659 < external_gauntlet.py:main:3613 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731 < run_sharded_gauntlet.py:_sweep_once:3622 < run_sharded_gauntlet.py:main:3601",
-       "n": 35,
-       "share": 0.422
+       "n": 116,
+       "share": 0.695
       },
       {
        "stack": "__init__.py:exists:676 < external_gauntlet.py:symbol_is_tradeable:933 < external_gauntlet.py:partition_at_economic_prior:979 < external_gauntlet.py:main:3569 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731",
        "n": 8,
-       "share": 0.096
+       "share": 0.048
+      },
+      {
+       "stack": "__init__.py:unlink:1047 < external_gauntlet.py:main:3614 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731 < run_sharded_gauntlet.py:_sweep_once:3622 < run_sharded_gauntlet.py:main:3601",
+       "n": 4,
+       "share": 0.024
       },
       {
        "stack": "external_gauntlet.py:refill:3387 < external_gauntlet.py:iter_json_array:3421 < external_gauntlet.py:main:3464 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731 < run_sharded_gauntlet.py:_sweep_once:3622",
        "n": 4,
-       "share": 0.048
+       "share": 0.024
       },
       {
        "stack": "decoder.py:__init__:32 < decoder.py:raw_decode:361 < external_gauntlet.py:iter_json_array:3417 < external_gauntlet.py:main:3516 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731",
        "n": 2,
-       "share": 0.024
-      },
-      {
-       "stack": "decoder.py:raw_decode:361 < external_gauntlet.py:iter_json_array:3417 < external_gauntlet.py:main:3516 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731 < run_sharded_gauntlet.py:_sweep_once:3622",
-       "n": 2,
-       "share": 0.024
+       "share": 0.012
       }
      ],
      "process": {
-      "cpu_s": 439.8,
-      "page_faults": 9543748.0,
+      "cpu_s": 488.9,
+      "page_faults": 9586932.0,
       "read_bytes": 6619781386.0,
-      "write_bytes": 112736.0,
-      "sampled_s": 820.0,
+      "write_bytes": 154802.0,
+      "sampled_s": 1660.0,
       "rss_mb_max": 3787.2,
-      "cpu_share_of_wall": 0.536
+      "cpu_share_of_wall": 0.295
      }
     }
    }
