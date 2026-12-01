@@ -446,6 +446,16 @@ def _registry_readable() -> bool:
 HELD_REVIVED = "HELD_REVIVED_UNCERTIFIED"
 HELD_SPREAD = "HELD_SPREAD_UNMEASURED"
 HELD_CLASS = "HELD_LIVE_CLASS"
+#: THE ROLLOVER-HOUR GATE (6h pass R11, 2026-12-01). A clock whose modal fill hour is a broker
+#: rollover hour (fill_proven.ROLLOVER_HOURS, 00 and 01) is priced at that hour's MEDIAN spread,
+#: but its orders land on the hour's first seconds, while the spread is still at rollover width
+#: (EURCHF.spread_state.asia: t 3.15 on the hourly surface, -0.01R at its entries' own spread).
+#: Such a row counts only once a tick-tape re-price of ITS OWN forward entries says so
+#: (`tick_priced_mean_r` on the row, written by that organ): >= 0 promotes as usual, < 0 holds.
+#: Until the re-price exists the row is UNMEASURED -- held, never KILL -- and the held risk is
+#: billed as its missed-growth line like every other hold.
+HELD_ROLLOVER = "HELD_ROLLOVER_UNPRICED"
+ROLLOVER_HOURS_BROKER: frozenset[int] = frozenset({0, 1})
 
 
 def is_fill_hour_basis(basis: object) -> bool:
@@ -473,7 +483,35 @@ def promotion_hold(row: dict, *, spec: dict | None, drift: bool,
         return HELD_SPREAD, (f"forward record priced at spread_basis "
                              f"{row.get('spread_basis')!r}, not the fill-hour spread: "
                              f"UNMEASURED until replayed at the fill hour (never KILL)")
+    hour = fill_hour_of(row.get("spread_basis"))
+    if hour is not None and hour in _rollover_hours():
+        tick_r = row.get("tick_priced_mean_r")
+        if tick_r is None:
+            return HELD_ROLLOVER, (f"fills at broker rollover hour {hour:02d}, priced at the "
+                                   "hour's median spread; UNMEASURED until a tick-tape re-price "
+                                   "of its own forward entries (never KILL)")
+        try:
+            if float(tick_r) < 0.0:
+                return HELD_ROLLOVER, (f"fills at broker rollover hour {hour:02d}; tick-tape "
+                                       f"re-price of its own entries is {float(tick_r):+.3f}R")
+        except (TypeError, ValueError):
+            return HELD_ROLLOVER, f"tick_priced_mean_r {tick_r!r} is unreadable: UNMEASURED"
     return None
+
+
+def fill_hour_of(basis: object) -> int | None:
+    """The broker hour in a "fill_hour_HH" basis; None for "fill_hour" (qquant) or anything
+    else."""
+    b = str(basis or "")
+    if b.startswith("fill_hour_") and b[len("fill_hour_"):].isdigit():
+        return int(b[len("fill_hour_"):])
+    return None
+
+
+def _rollover_hours() -> frozenset[int]:
+    """fill_proven.ROLLOVER_HOURS, mirrored (not imported, so the money path gains no import;
+    tests/test_promoter_rollover_hold.py pins the parity)."""
+    return ROLLOVER_HOURS_BROKER
 
 
 def save_sleeves(sleeves: list[dict]) -> None:
