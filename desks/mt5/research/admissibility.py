@@ -8,9 +8,11 @@ This module is the single copy; promoter, probe_tier and e8_book call it.
 
 The rule. A clock filling at a broker rollover hour (00, 01; fill_proven.ROLLOVER_HOURS) is
 priced at the hour's MEDIAN spread but its orders land in the hour's first seconds, at rollover
-width. It is admissible only once a tick-tape re-price of its OWN entries reads finite and
->= 0R (`tick_priced_mean_r` on the row). Until then it is UNMEASURED: held or demoted to the
-forward test, never KILLED, and every door bills the risk it withheld as missed growth.
+width. It is admissible only once a tick-tape re-price of its OWN entries passes the standing
+candidate rule on that series: n >= 20 and t >= 2.5 (`tick_priced_n`, `tick_priced_mean_r`,
+`tick_priced_t` or `tick_priced_sd` on the row; Audit ruling 4 as amended 2026-12-01).
+Until then it is UNMEASURED: held or demoted to the forward test, never KILLED, and every
+door bills the risk it withheld as missed growth.
 
 Pure: no I/O, no imports beyond the standard library, so every door can call it.
 """
@@ -35,22 +37,47 @@ def fill_hour_of(basis: object) -> int | None:
     return None
 
 
-def tick_priced_r(row: Mapping[str, Any]) -> float | None:
-    """The row's own tick-priced mean R when it is a finite number, else None."""
-    v = row.get("tick_priced_mean_r")
+#: THE UNLOCK (Audit ruling 4 as amended 2026-12-01 16:03Z; brain Q55): the desk's standing
+#: candidate rule on the row's own TICK-PRICED series: n >= TICK_MIN_N and t >= TICK_MIN_T.
+#: A sign test (mean >= 0) passed ~50% of zero-edge clocks and mean - 1 SE ~16%; this is < 1%.
+TICK_MIN_N = 20
+TICK_MIN_T = 2.5
+
+
+def _finite(v: Any) -> float | None:
     if v is None or isinstance(v, bool):
         return None
     try:
-        r = float(v)
+        x = float(v)
     except (TypeError, ValueError):
         return None
-    return r if math.isfinite(r) else None
+    return x if math.isfinite(x) else None
+
+
+def tick_priced_r(row: Mapping[str, Any]) -> float | None:
+    """The row's own tick-priced mean R when it is a finite number, else None."""
+    return _finite(row.get("tick_priced_mean_r"))
+
+
+def tick_priced_t(row: Mapping[str, Any]) -> float | None:
+    """The t of the tick-priced series: `tick_priced_t` when written, else mean / (sd / sqrt n)
+    from `tick_priced_sd` and `tick_priced_n`; None when unreadable (never a default)."""
+    t = _finite(row.get("tick_priced_t"))
+    if t is not None:
+        return t
+    m, sd = tick_priced_r(row), _finite(row.get("tick_priced_sd"))
+    n = _finite(row.get("tick_priced_n"))
+    if m is None or sd is None or n is None or n < 2 or sd <= 0:
+        return None
+    return m / (sd / math.sqrt(n))
 
 
 def tick_unlocked(row: Mapping[str, Any]) -> bool:
-    """True only when the row's own tick-priced mean R is finite and >= 0."""
-    r = tick_priced_r(row)
-    return r is not None and r >= 0.0
+    """True only when the row's own tick-priced series has n >= TICK_MIN_N and t >= TICK_MIN_T
+    (and a finite mean)."""
+    n, t = _finite(row.get("tick_priced_n")), tick_priced_t(row)
+    return (tick_priced_r(row) is not None and n is not None and n >= TICK_MIN_N
+            and t is not None and t >= TICK_MIN_T)
 
 
 def rollover_refusal(row: Mapping[str, Any]) -> str | None:
@@ -65,5 +92,8 @@ def rollover_refusal(row: Mapping[str, Any]) -> str | None:
     r = tick_priced_r(row)
     if r is None:
         return f"tick_priced_mean_r {raw!r} is unreadable: UNMEASURED"
+    n, t = _finite(row.get("tick_priced_n")), tick_priced_t(row)
     return (f"fills at broker rollover hour {hour:02d}; tick-tape re-price of its own entries "
-            f"is {r:+.3f}R")
+            f"is {r:+.3f}R on n={'?' if n is None else int(n)}, "
+            f"t={'?' if t is None else f'{t:.2f}'} (unlock needs n >= {TICK_MIN_N} and "
+            f"t >= {TICK_MIN_T})")

@@ -43,7 +43,13 @@ def test_a_rollover_fill_hour_is_held_until_tick_repriced(basis: str) -> None:
     neg = promoter.promotion_hold(_row(basis, tick_priced_mean_r=-0.01), spec={"x": 1},
                                   drift=False, symbol="EURCHF")
     assert neg and neg[0] == promoter.HELD_ROLLOVER and "-0.010R" in neg[1]
-    assert promoter.promotion_hold(_row(basis, tick_priced_mean_r=0.12), spec={"x": 1},
+    # Audit ruling 4 (amended): a positive mean alone no longer unlocks; n >= 20 and t >= 2.5
+    weak = promoter.promotion_hold(_row(basis, tick_priced_mean_r=0.12, tick_priced_n=40,
+                                        tick_priced_t=1.9), spec={"x": 1}, drift=False,
+                                   symbol="EURCHF")
+    assert weak and weak[0] == promoter.HELD_ROLLOVER and "t=1.90" in weak[1]
+    assert promoter.promotion_hold(_row(basis, tick_priced_mean_r=0.12, tick_priced_n=40,
+                                        tick_priced_t=2.6), spec={"x": 1},
                                    drift=False, symbol="EURCHF") is None
     for odd in ("x", float("nan"), float("inf"), float("-inf"), None):
         bad = promoter.promotion_hold(_row(basis, tick_priced_mean_r=odd), spec={"x": 1},
