@@ -147,7 +147,7 @@ public static class R29PinCb {
 "@
 }
 [R29PinCb]::T = $thumb
-[Net.ServicePointManager]::ServerCertificateValidationCallback = [Net.Security.RemoteCertificateValidationCallback] [R29PinCb]::Ok
+$cb = [Delegate]::CreateDelegate([Net.Security.RemoteCertificateValidationCallback], [R29PinCb], 'Ok'); [Net.ServicePointManager]::ServerCertificateValidationCallback = $cb
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 # a read-only look at #158 with the box's read-only adopt account (the token is never printed)
 $ro = @{ Authorization = 'token ' + (Get-Content -Raw -LiteralPath (Join-Path "$($cfg.tokens)" 'adopt.token')).Trim() }
