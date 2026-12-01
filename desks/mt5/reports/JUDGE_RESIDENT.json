@@ -418,15 +418,16 @@
   }
  },
  "backoff_s": 15,
- "heartbeat_utc": "2026-12-01T10:35:16+00:00",
+ "heartbeat_utc": "2026-12-01T10:49:50+00:00",
  "sweep_phase": {
   "pid": 30292,
   "sweep_started_utc": "2026-11-30T22:29:04+00:00",
   "phases": {
-   "plan": 2915.0
+   "plan": 2915.0,
+   "prewarm": 40898.6
   },
-  "phase": "prewarm",
-  "phase_started_utc": "2026-11-30T23:17:39+00:00",
+  "phase": "plan_handoff",
+  "phase_started_utc": "2026-12-01T10:39:17+00:00",
   "plan_steps": {
    "lane_and_docket": 58.6,
    "docket_grouping": 94.0,
@@ -434,16 +435,17 @@
    "preflight": 165.4,
    "cache_prune": 2257.3,
    "order": 144.3,
-   "yield_allocation": 46.2
+   "yield_allocation": 46.2,
+   "prewarm": 40898.6
   },
-  "plan_step": "prewarm",
-  "plan_step_started_utc": "2026-11-30T23:17:39+00:00",
+  "plan_step": "plan_handoff",
+  "plan_step_started_utc": "2026-12-01T10:39:17+00:00",
   "plan_counts": {
    "docket_rows": 1882380,
    "unique_cells": 1881960,
    "gate0_advance": 1860840
   },
-  "plan_last_marker": "  docket order: 11902 never-judged cell(s) first, then 448929 in symbol-rotation order",
+  "plan_last_marker": "PRE-WARM: 15 worker(s) warmed 155067 cell(s) in 40898s (17733 already cached, 685 failed, 287346 not reached before the build budget); failures by kind {'NOT_RUN_BUILD_FAILED': 685}",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
@@ -489,16 +491,16 @@
      }
     },
     "prewarm": {
-     "samples": 2056,
+     "samples": 2090,
      "top": [
       {
        "stack": "threading.py:wait:373 < threading.py:wait:669 < _base.py:wait:299 < external_gauntlet.py:_prewarm_cache:2093 < external_gauntlet.py:main:3837 < external_gauntlet.py:run_sharded:4844",
-       "n": 1886,
-       "share": 0.917
+       "n": 1905,
+       "share": 0.911
       },
       {
        "stack": "external_gauntlet.py:_submit_next:2072 < external_gauntlet.py:_prewarm_cache:2119 < external_gauntlet.py:main:3837 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731 < run_sharded_gauntlet.py:_sweep_once:3622",
-       "n": 82,
+       "n": 83,
        "share": 0.04
       },
       {
@@ -512,19 +514,43 @@
        "share": 0.008
       },
       {
-       "stack": "external_gauntlet.py:_prewarm_cache:2119 < external_gauntlet.py:main:3837 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731 < run_sharded_gauntlet.py:_sweep_once:3622 < run_sharded_gauntlet.py:main:3601",
-       "n": 4,
-       "share": 0.002
+       "stack": "external_gauntlet.py:<genexpr>:2120 < external_gauntlet.py:_prewarm_cache:2120 < external_gauntlet.py:main:3837 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731 < run_sharded_gauntlet.py:_sweep_once:3622",
+       "n": 11,
+       "share": 0.005
       }
      ],
      "process": {
-      "cpu_s": 2508.6,
-      "page_faults": 101534754.0,
-      "read_bytes": 42585951.0,
-      "write_bytes": 105891637854.0,
-      "sampled_s": 20550.0,
+      "cpu_s": 2528.5,
+      "page_faults": 102254301.0,
+      "read_bytes": 42886548.0,
+      "write_bytes": 106655883117.0,
+      "sampled_s": 20890.0,
       "rss_mb_max": 3775.5,
-      "cpu_share_of_wall": 0.122
+      "cpu_share_of_wall": 0.121
+     }
+    },
+    "plan_handoff": {
+     "samples": 42,
+     "top": [
+      {
+       "stack": "external_gauntlet.py:_pickle_atomic:4565 < external_gauntlet.py:_run_shards:4790 < external_gauntlet.py:main:3857 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731 < run_sharded_gauntlet.py:_sweep_once:3622",
+       "n": 41,
+       "share": 0.976
+      },
+      {
+       "stack": "external_gauntlet.py:_run_shards:4771 < external_gauntlet.py:main:3857 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731 < run_sharded_gauntlet.py:_sweep_once:3622 < run_sharded_gauntlet.py:main:3601",
+       "n": 1,
+       "share": 0.024
+      }
+     ],
+     "process": {
+      "cpu_s": 20.0,
+      "page_faults": 257681.0,
+      "read_bytes": 32798.0,
+      "write_bytes": 35108872.0,
+      "sampled_s": 410.0,
+      "rss_mb_max": 1059.9,
+      "cpu_share_of_wall": 0.049
      }
     }
    }
