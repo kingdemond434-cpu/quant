@@ -562,7 +562,12 @@ def attribution_health(path: Path = FILL_LEDGERS[1], *, now: datetime,
     cut = now - timedelta(hours=window_h)
     total = missing = 0
     try:
-        lines = path.read_text(encoding="utf-8", errors="replace").splitlines()
+        from libs.ops.live_ledger_view import ledger_path  # the audited view load_fills reads
+        path = ledger_path(path)
+    except ImportError:                                        # pragma: no cover - path
+        pass
+    try:
+        lines = Path(path).read_text(encoding="utf-8", errors="replace").splitlines()
     except OSError:
         return {"status": "UNMEASURED", "why": f"{path.name} unreadable"}
     for ln in lines:
