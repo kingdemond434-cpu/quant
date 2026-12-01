@@ -81,7 +81,7 @@ def test_a_positive_mean_alone_no_longer_unlocks() -> None:
 
 def test_refusal_only_at_rollover_hours_without_unlock() -> None:
     assert adm.rollover_refusal({"spread_basis": "fill_hour_03"}) is None
-    assert adm.rollover_refusal({"spread_basis": "fill_hour"}) is None
+    assert adm.rollover_refusal({"spread_basis": "fill_hour", "fill_hours": [3]}) is None
     assert "UNMEASURED" in adm.rollover_refusal({"spread_basis": "fill_hour_00"})
     assert "-0.200R" in adm.rollover_refusal({"spread_basis": "fill_hour_01",
                                               "tick_priced_mean_r": -0.2})

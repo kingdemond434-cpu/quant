@@ -110,7 +110,7 @@ SPEC = {"symbol": "EURUSD", "selector": "asia", "family": "carry"}
 
 def test_a_revived_clock_without_a_current_certificate_is_held_never_killed(registry) -> None:
     row = {"status": "PROMOTION_CANDIDATE", "certificate_at_revival": None,
-           "spread_basis": "fill_hour"}
+           "spread_basis": "fill_hour", "fill_hours": [3]}
     st, why = promoter.promotion_hold(row, spec=SPEC, drift=True, symbol="EURUSD")
     assert st == promoter.HELD_REVIVED and "KILL" in why
     # joined to a certificate that exists now, with no drift: admissible
@@ -121,13 +121,13 @@ def test_a_forward_row_not_priced_at_the_fill_hour_is_unmeasured(registry) -> No
     row = {"status": "PROMOTION_CANDIDATE", "spread_basis": "pooled_median"}
     st, _ = promoter.promotion_hold(row, spec=SPEC, drift=False, symbol="EURUSD")
     assert st == promoter.HELD_SPREAD
-    assert promoter.promotion_hold({**row, "spread_basis": "fill_hour"}, spec=SPEC,
-                                   drift=False, symbol="EURUSD") is None
+    assert promoter.promotion_hold({**row, "spread_basis": "fill_hour", "fill_hours": [3]},
+                                   spec=SPEC, drift=False, symbol="EURUSD") is None
 
 
 def test_gold_is_gated_like_every_symbol(registry) -> None:
     row = {"status": "PROMOTION CANDIDATE", "certificate_at_revival": None,
-           "spread_basis": "fill_hour"}
+           "spread_basis": "fill_hour", "fill_hours": [3]}
     st, _ = promoter.promotion_hold(row, spec=None, drift=True, symbol="XAUUSD")
     assert st == promoter.HELD_REVIVED
     assert promoter.promotion_hold(row, spec={"gate_spec": 1}, drift=False,
@@ -139,5 +139,7 @@ def test_gold_is_gated_like_every_symbol(registry) -> None:
     ("pooled_median", False), (None, False), ("fill_hour_", False), ("fill_hour_xx", False)])
 def test_both_lanes_fill_hour_bases_count_and_nothing_else(registry, basis, ok) -> None:
     row = {"status": "PROMOTION CANDIDATE", "spread_basis": basis}
+    if basis == "fill_hour":
+        row["fill_hours"] = [3]       # Audit 2a: a bare fill_hour basis names its hours
     held = promoter.promotion_hold(row, spec=SPEC, drift=False, symbol="EURUSD")
     assert (held is None) is ok

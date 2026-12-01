@@ -163,7 +163,7 @@ def desk(tmp_path, monkeypatch):
 
 
 _GOOD = {"status": "PROMOTION CANDIDATE", "exp_r": 0.276, "n": 40, "max_dd_r": -8.0,
-         "spread_basis": "fill_hour"}
+         "spread_basis": "fill_hour", "fill_hours": [3]}
 
 
 def test_the_authority_set_is_recorded_as_drift_never_a_block(desk, monkeypatch):
