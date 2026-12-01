@@ -165,3 +165,19 @@ def test_bare_fill_hour_basis_reads_its_hours_or_is_unmeasured() -> None:
                                  **UNLOCK}) is None
     assert adm.rollover_refusal({"spread_basis": "fill_hour", **UNLOCK}) is None
     assert adm.rollover_refusal({"spread_basis": "pooled_median"}) is None
+
+
+def test_qquant_fill_hours_are_the_fill_bars_not_the_signal_hour() -> None:
+    """Audit MF1 on 941f3e1e74: a 23:00 H1 signal with wait_bars=1 fills at 00:00."""
+    import pandas as pd
+    from research.qquant_shadow import signal_fill_hours
+
+    class _S:
+        def __init__(self, t: str, wait: int = 1) -> None:
+            self.time, self.wait_bars = pd.Timestamp(t), wait
+
+    assert signal_fill_hours([_S("2026-11-30 23:00")]) == [0]
+    assert signal_fill_hours([_S("2026-11-30 22:00", wait=3)]) == [0, 1, 23]
+    assert signal_fill_hours([_S("2026-11-30 14:00", wait=0)]) == [15]
+    row = {"spread_basis": "fill_hour", "fill_hours": signal_fill_hours([_S("2026-11-30 23:00")])}
+    assert "hour 00" in adm.rollover_refusal(row)

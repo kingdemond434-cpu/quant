@@ -40,6 +40,21 @@ FULL_TRADES = 50
 MIN_DAYS = 14
 
 
+
+def signal_fill_hours(signals, minutes: int = 60) -> list[int]:  # type: ignore[no-untyped-def]
+    """Every broker hour these signals can FILL in (Audit MF1 on 941f3e1e74): a resting trigger
+    fills in the bars AFTER its signal (engine wait_bars), so for each signal the hours
+    (hour + (minute + k * minutes) // 60) % 24 for k = 1..max(wait_bars, 1), unioned. The same
+    rule as shadow_forward.modal_fill_hour, kept as the whole set rather than the mode, so a
+    clock that can fill at rollover is never labelled by its signal hour."""
+    hours: set[int] = set()
+    for sig in signals or ():
+        ts = pd.Timestamp(sig.time)
+        wait = max(int(getattr(sig, "wait_bars", 1) or 1), 1)
+        for k in range(1, wait + 1):
+            hours.add(int((ts.hour + (ts.minute + k * minutes) // 60) % 24))
+    return sorted(hours)
+
 def _read(path: Path) -> dict:
     try:
         value = json.loads(path.read_text(encoding="utf-8"))
@@ -173,7 +188,7 @@ def main() -> int:
         try:
             from research.cost_surface import spread_pts as _spread_pts
             _surf = _read(BASE / "data" / "cost_surface.json")
-            _hours = sorted({pd.Timestamp(s.time).hour for s in signals})
+            _hours = signal_fill_hours(signals)
             _vals = [_spread_pts(_surf, str(spec["symbol"]), h) for h in _hours]
             if _vals and None not in _vals:
                 _pts = max(float(v) for v in _vals if v is not None)
@@ -184,7 +199,7 @@ def main() -> int:
         # THE HOURS IT FILLS IN (Audit 2a, 2026-12-01): a bare "fill_hour" basis named none, so
         # every door read the clock as "not rollover"; admissibility.rollover_refusal reads this.
         try:
-            row["fill_hours"] = sorted({int(pd.Timestamp(s.time).hour) for s in signals})
+            row["fill_hours"] = signal_fill_hours(signals)
         except Exception:
             row.pop("fill_hours", None)
         result = run_backtest(h1, signals, costs)
