@@ -75,6 +75,11 @@ $CopyPath = Join-Path $DR 'FINAL_R29.dryrun.ps1'
 T "copy: $($subs.Count) substitutions applied once each"
 
 # ---- 3. mocks ----
+# Register-/Start-ScheduledTask are CDXML module functions: an auto-import of ScheduledTasks during the run
+# (e.g. on New-ScheduledTaskAction) would overwrite same-named global mocks, and on 12-01 19:59Z an elevated
+# dry run registered real SYSTEM tasks that way. So the module is imported FIRST, and every mocked name is
+# asserted to resolve to its mock (a global function from no module) before anything runs, and again after.
+Import-Module ScheduledTasks -ErrorAction Stop
 $global:DrySB = $SB
 $global:DryHead = '34d751ad438ae5659ee8a5cad57e04faf98e595d'
 $global:DryLine = "AUTHORIZE TRUST $global:DryHead"
@@ -123,11 +128,24 @@ function global:Get-Acl {
     return $real
 }
 
+$global:DryMocked = @('Invoke-RestMethod', 'Mock-Gitea', 'icacls', 'Register-ScheduledTask', 'Start-ScheduledTask', 'Get-Content', 'Get-Acl')
+function global:Assert-Mocks([string] $when) {
+    foreach ($n in $global:DryMocked) {
+        $c = Get-Command -Name $n -ErrorAction SilentlyContinue | Select-Object -First 1
+        if (-not $c -or "$($c.CommandType)" -ne 'Function' -or "$($c.ModuleName)" -ne '') {
+            T "DRYRUN RESULT: FAIL (harness: $n resolves to $($c.CommandType) from module '$($c.ModuleName)' $when, not the mock)"; exit 1
+        }
+    }
+    T "mocks: all $($global:DryMocked.Count) mocked names resolve to their mocks ($when)"
+}
+Assert-Mocks 'before the run'
+
 # ---- 4. run ----
 T 'run: start'
 $rc = 0
 try { & $CopyPath; $rc = $LASTEXITCODE } catch { T "run: THREW $($_.Exception.Message)"; $rc = 99 }
 T "run: exit $rc"
+Assert-Mocks 'after the run'
 $logf = Join-Path $SB 'final_r29.log'
 if (Test-Path -LiteralPath $logf) { foreach ($l in [IO.File]::ReadAllLines($logf)) { T "log: $l" } }
 $ok = ($rc -eq 0) -and (Test-Path -LiteralPath $logf) -and ([IO.File]::ReadAllText($logf) -match 'DONE: switch in place')
