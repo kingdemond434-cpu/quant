@@ -49,7 +49,7 @@ import math
 import os
 import sys
 from collections.abc import Iterable, Mapping, Sequence
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from statistics import NormalDist
 from typing import Any
@@ -86,16 +86,34 @@ TUNE_HISTORY = 60
 MAX_AGE_S = 3 * 3600
 #: A forward record older than this admits nothing (the shadow engine runs every 15 minutes).
 SHADOW_MAX_AGE_S = 6 * 3600
-#: THE FILL LEG (brain Q53, Audit ruling 2026-12-01 item 3). A probe that trades is judged on its
-#: OWN fills since admission once it has FILL_MIN_N of them: demoted when their mean R < 0, or when
-#: it sits more than FILL_DIVERGE_SE standard errors BELOW the shadow clock's per-trade mean (the
-#: rollover artefact: paper says +R, the fills say otherwise). Only the downside demotes: a fill
-#: record above paper is no reason to take risk away (Rule 1). A row with no attributed fills
-#: keeps the shadow SPRT and says so (`fill_status` UNMEASURED). Two-sided like every demote: the
-#: row returns through eligible() + its own shadow evidence since demotion, and a re-admitted row
-#: is judged only on fills after its new admission.
+#: THE FILL LEG (brain Q53; Audit ruling 2026-12-01 item 3 as amended 16:03Z/16:04Z). A probe
+#: that trades is judged on its OWN attributed fills since admission, on two legs:
+#:  (a) PAIRED SHORTFALL. Each fill is joined to the same trade on the shadow clock (its r_tail
+#:      entry nearest the fill's entry, within FILL_MATCH_TOL_MIN, the broker stamp converted with
+#:      the row's broker_offset_h; one paper trade per fill). d = fill R - paper R. Demoted when
+#:      >= FILL_MIN_N pairs and mean(d) < FILL_D_MARGIN by more than FILL_DIVERGE_SE standard
+#:      errors (one-sided). The SD of d is ASSUMED (floor FILL_D_SD_FLOOR) until Q56 measures it;
+#:      the assumed SD and every observed d are logged on the row so the rule can be re-tuned.
+#:  (b) THE TIER'S OWN LOSING LEG ON FILL R: n >= LOSING_MIN_N, z at the tuned alpha.
+#: UNMATCHED FILLS FAIL CLOSED, BY MATCHER HEALTH. Healthy = the desk-wide match rate over the
+#: last FILL_MATCH_WINDOW_H, LEAVE-ONE-OUT (without the row judged), over >= FILL_MATCH_MIN_DESK
+#: fills, is >= FILL_MATCH_HEALTHY: then a row with > FILL_UNMATCHED_MAX of its fills unmatched
+#: is demoted as UNMEASURED. Unhealthy: the paired leg reads UNMEASURED for every row, the losing
+#: leg still runs, and the artifact names the fault for the fill tape's owner. Fill evidence
+#: never admits or sizes a row up. A row with no attributed fills keeps the shadow SPRT
+#: (`fill_status` UNMEASURED). Two-sided like every demote: the row returns through eligible()
+#: and its own shadow evidence since demotion, and is then judged only on fills after its new
+#: admission.
 FILL_MIN_N = 5
 FILL_DIVERGE_SE = 2.0
+FILL_D_MARGIN = -0.10
+FILL_D_SD_FLOOR = 0.25
+FILL_MATCH_TOL_MIN = 90
+FILL_MATCH_WINDOW_H = 24
+FILL_MATCH_MIN_DESK = 20
+FILL_MATCH_HEALTHY = 0.80
+FILL_UNMATCHED_MAX = 0.20
+FILL_D_LOG_MAX = 60
 #: Where attributed live fills are read: the Fusion gateway's ledger (sleeve = probe key) and the
 #: prop fills ledger (a row whose `key` or `sleeve` names the probe).
 FILL_LEDGERS = (DESK / "data" / "live_ledger.jsonl", DESK / "data" / "live_ledger_prop.jsonl")
@@ -326,46 +344,172 @@ def _rollover_refusal(row: Mapping[str, Any]) -> str | None:
 
 
 # ----------------------------------------------------------------------------- the fill leg
-def fills_since(rows: Iterable[Mapping[str, Any]], admitted_at: Any) -> list[float]:
-    """Finite fill R of the rows stamped at/after `admitted_at` (all rows when it is unset)."""
+def _fill_r(v: Any) -> float | None:
+    if v is None or isinstance(v, bool):
+        return None
+    try:
+        x = float(v)
+    except (TypeError, ValueError):
+        return None
+    return x if math.isfinite(x) else None
+
+
+def fills_since(rows: Iterable[Mapping[str, Any]], admitted_at: Any) -> list[dict[str, Any]]:
+    """The rows with a finite R whose entry (else exit) is at/after `admitted_at` (all rows when
+    it is unset), as {entry, exit, r}; a row with no readable time is dropped once a cut is set."""
     since = _ts(admitted_at)
-    out: list[float] = []
+    out: list[dict[str, Any]] = []
     for r in rows:
-        v = r.get("r")
-        if v is None or isinstance(v, bool):
+        x = _fill_r(r.get("r"))
+        if x is None:
             continue
-        try:
-            x = float(v)
-        except (TypeError, ValueError):
-            continue
-        if not math.isfinite(x):
-            continue
-        t = _ts(r.get("time"))
+        entry, exit_ = _ts(r.get("entry_time")), _ts(r.get("time"))
+        t = entry or exit_
         if since is not None and (t is None or t < since):
             continue
-        out.append(x)
+        out.append({"entry": entry, "exit": exit_, "r": x})
     return out
 
 
-def fill_demote(rs: Sequence[float], paper_exp_r: float, sigma: float) -> str | None:
-    """Why the fills demote the probe, or None. Pure. Audit ruling 2026-12-01 item 3."""
-    n = len(rs)
+def paper_trades(row: Mapping[str, Any]) -> list[tuple[datetime, float]]:
+    """The shadow clock's recent trades as (entry UTC, R): r_tail's broker stamps minus the row's
+    broker_offset_h."""
+    off = timedelta(hours=_num(row.get("broker_offset_h"), 0.0))
+    out: list[tuple[datetime, float]] = []
+    for it in row.get("r_tail") or ():
+        if not (isinstance(it, (list, tuple)) and len(it) == 2):
+            continue
+        t, r = _ts(it[0]), _fill_r(it[1])
+        if t is not None and r is not None:
+            out.append((t - off, r))
+    return out
+
+
+def pair_fills(fills: Sequence[Mapping[str, Any]], paper: Sequence[tuple[datetime, float]]
+               ) -> list[float | None]:
+    """d = fill R - paper R per fill, None when unmatched. Each fill takes the nearest unused
+    paper trade within FILL_MATCH_TOL_MIN of its entry; a fill with no entry time is unmatched."""
+    tol = FILL_MATCH_TOL_MIN * 60.0
+    used: set[int] = set()
+    out: list[float | None] = []
+    for f in fills:
+        e = f.get("entry")
+        best: tuple[float, int] | None = None
+        if isinstance(e, datetime):
+            for i, (t, _) in enumerate(paper):
+                gap = abs((t - e).total_seconds())
+                if i not in used and gap <= tol and (best is None or gap < best[0]):
+                    best = (gap, i)
+        if best is None:
+            out.append(None)
+        else:
+            used.add(best[1])
+            out.append(float(f["r"]) - paper[best[1]][1])
+    return out
+
+
+def paired_demote(ds: Sequence[float]) -> tuple[str | None, dict[str, Any]]:
+    """(why the paired shortfall demotes, its measurement). Pure. One-sided: only fills worse
+    than paper by more than the margin take risk away (Rule 1)."""
+    n = len(ds)
     if n < FILL_MIN_N:
-        return None
-    mean = sum(rs) / n
-    if mean < 0.0:
-        return f"live fills: mean {mean:+.3f}R < 0 on {n} fills since admission"
-    sd = math.sqrt(sum((x - mean) ** 2 for x in rs) / (n - 1)) if n > 1 else 0.0
-    se = max(sd, sigma if math.isfinite(sigma) and sigma > 0 else 0.0, SIGMA_FLOOR) / math.sqrt(n)
-    if mean < paper_exp_r - FILL_DIVERGE_SE * se:
-        return (f"live fills diverge from paper: mean {mean:+.3f}R vs shadow {paper_exp_r:+.3f}R "
-                f"on {n} fills, {(paper_exp_r - mean) / se:.1f} SE below")
-    return None
+        return None, {"paired_n": n, "paired": f"UNMEASURED: {n} pair(s) < {FILL_MIN_N}"}
+    mean = sum(ds) / n
+    sd_obs = math.sqrt(sum((x - mean) ** 2 for x in ds) / (n - 1)) if n > 1 else 0.0
+    sd = max(sd_obs, FILL_D_SD_FLOOR)
+    se = sd / math.sqrt(n)
+    z = (mean - FILL_D_MARGIN) / se
+    m = {"paired_n": n, "d_mean": round(mean, 4), "d_sd_observed": round(sd_obs, 4),
+         "d_sd_assumed": round(sd, 4), "d_z": round(z, 4), "paired": "MEASURED"}
+    if z < -FILL_DIVERGE_SE:
+        return (f"paired shortfall: fills trail paper by {mean:+.3f}R on {n} matched trades, "
+                f"{-z:.1f} SE below the {FILL_D_MARGIN:+.2f}R margin (SD {sd:.3f}, assumed "
+                f"floor {FILL_D_SD_FLOOR})"), m
+    return None, m
+
+
+def judge_fills(prev_rows: Mapping[str, Mapping[str, Any]], clocks: Mapping[str, Mapping[str, Any]],
+                fills: Mapping[str, Sequence[Mapping[str, Any]]], *, now: datetime, alpha: float
+                ) -> tuple[dict[str, dict[str, Any]], dict[str, Any]]:
+    """({live key: {"rec": fields for the row, "hard": demote reason or None}}, the matcher's
+    desk-wide health). Pure. The fill leg of the module docstring's FILL_* block."""
+    cut = now - timedelta(hours=FILL_MATCH_WINDOW_H)
+    per: dict[str, tuple[list[dict[str, Any]], list[float | None]]] = {}
+    recent: dict[str, tuple[int, int]] = {}
+    for key, prev in prev_rows.items():
+        row = clocks.get(key)
+        if prev.get("status") != "LIVE" or row is None:
+            continue
+        frs = fills_since(fills.get(key) or (), prev.get("admitted_at"))
+        ds = pair_fills(frs, paper_trades(row))
+        per[key] = (frs, ds)
+        win = [d for f, d in zip(frs, ds, strict=True)
+               if (f["entry"] or f["exit"] or now) >= cut]
+        recent[key] = (len(win), sum(1 for d in win if d is not None))
+    desk_n = sum(n for n, _ in recent.values())
+    desk_m = sum(m for _, m in recent.values())
+    z_bar = -NormalDist().inv_cdf(1.0 - alpha)
+    out: dict[str, dict[str, Any]] = {}
+    for key, (frs, ds) in per.items():
+        own_n, own_m = recent[key]
+        o_n, o_m = desk_n - own_n, desk_m - own_m
+        rate = o_m / o_n if o_n else None
+        healthy = o_n >= FILL_MATCH_MIN_DESK and rate is not None and rate >= FILL_MATCH_HEALTHY
+        rs = [f["r"] for f in frs]
+        n = len(rs)
+        sigma = _num(prev_rows[key].get("sigma"), 1.0)
+        matched = [d for d in ds if d is not None]
+        rec: dict[str, Any] = {
+            "fill_n": n, "fill_matched": len(matched),
+            "fill_mean_r": round(sum(rs) / n, 4) if n else None,
+            "fill_d": [round(d, 4) for d in matched][-FILL_D_LOG_MAX:],
+            "fill_sigma_assumed": round(sigma, 4),
+            "matcher_rate_loo": None if rate is None else round(rate, 4),
+            "matcher_desk_n_loo": o_n, "matcher_healthy": healthy}
+        hard: str | None = None
+        z = losing_z(n, sum(rs), sigma)
+        rec["fill_z"] = None if z is None else round(z, 4)
+        if z is not None and z <= z_bar:
+            hard = (f"losing leg on fill R: z {z:.2f} <= {z_bar:.2f} on {n} fills summing "
+                    f"{sum(rs):+.2f}R (assumed SD {sigma:.3f})")
+        if not healthy:
+            rec["paired"] = (f"UNMEASURED: matcher unhealthy (leave-one-out rate "
+                             f"{'n/a' if rate is None else f'{rate:.0%}'} over {o_n} desk fills "
+                             f"in {FILL_MATCH_WINDOW_H}h; needs >= {FILL_MATCH_HEALTHY:.0%} over "
+                             f">= {FILL_MATCH_MIN_DESK}); losing leg only")
+        else:
+            unmatched = n - len(matched)
+            if not hard and n >= FILL_MIN_N and unmatched / n > FILL_UNMATCHED_MAX:
+                hard = (f"UNMEASURED: {unmatched} of {n} fills match no paper trade "
+                        f"(> {FILL_UNMATCHED_MAX:.0%}) while the desk matcher is healthy "
+                        f"({rate:.0%}); the live trades are not the paper bet")
+            why, m = paired_demote(matched)
+            rec.update(m)
+            hard = hard or why
+        rec["fill_status"] = ("MEASURED" if n >= FILL_MIN_N else
+                              f"UNMEASURED: {n} attributed fill(s) since admission "
+                              f"(< {FILL_MIN_N}); shadow SPRT only")
+        out[key] = {"rec": rec, "hard": hard}
+    matcher: dict[str, Any] = {
+        "window_h": FILL_MATCH_WINDOW_H, "desk_fills": desk_n, "desk_matched": desk_m,
+        "rate": round(desk_m / desk_n, 4) if desk_n else None,
+        "healthy": desk_n >= FILL_MATCH_MIN_DESK
+        and desk_m / max(desk_n, 1) >= FILL_MATCH_HEALTHY}
+    if desk_n and not matcher["healthy"]:
+        matcher["fault"] = ("fill-to-paper matcher below health: the paired leg is UNMEASURED "
+                            "desk-wide; owner = fill tape (auto-repair)")
+    return out, matcher
 
 
 def _ts(v: Any) -> datetime | None:
-    if not v:
+    if not v or isinstance(v, bool):
         return None
+    if isinstance(v, (int, float)) or (isinstance(v, str) and v.isdigit()):
+        x = float(v)                                   # epoch seconds, or ms (TradeLocker)
+        try:
+            return datetime.fromtimestamp(x / 1000.0 if x > 1e11 else x, tz=UTC)
+        except (OverflowError, OSError, ValueError):
+            return None
     try:
         t = datetime.fromisoformat(str(v).replace("Z", "+00:00").replace(" ", "T", 1))
     except ValueError:
@@ -402,8 +546,10 @@ def load_fills(keys: Iterable[str], paths: Iterable[Path] = FILL_LEDGERS
             k = str(r.get("key") or r.get("sleeve") or "")
             if k not in want or r.get("r_multiple") is None:
                 continue
-            out.setdefault(k, []).append({"time": r.get("time") or r.get("exit_time_bound")
-                                          or r.get("recorded_at"), "r": r.get("r_multiple")})
+            out.setdefault(k, []).append({
+                "time": r.get("exit_time") or r.get("time") or r.get("exit_time_bound")
+                or r.get("recorded_at"),
+                "entry_time": r.get("entry_time"), "r": r.get("r_multiple")})
     return out
 
 
@@ -469,6 +615,8 @@ def step(shadow: Mapping[str, Any], state: Mapping[str, Any], *, now: datetime,
     if off:
         verdict = dict.fromkeys(clocks, "PROBE_TIER_OFF present")
 
+    judged, matcher = judge_fills(prev_rows, clocks, fills or {}, now=now, alpha=tuning["alpha"])
+
     # 1. HELD ROWS FIRST: a live row is judged by its own test; a demoted row by its re-admit test.
     for key, prev in prev_rows.items():
         row = clocks.get(key)
@@ -500,15 +648,14 @@ def step(shadow: Mapping[str, Any], state: Mapping[str, Any], *, now: datetime,
                 # a LIVE probe at an unpriced rollover hour goes back to the forward test
                 # (two-sided: eligible() re-admits it once its tick record unlocks it)
                 hard = _class_refusal(metas[key]["symbol"]) or _rollover_refusal(row)
-            frs = fills_since((fills or {}).get(key) or (), rec.get("admitted_at"))
-            rec.update(fill_n=len(frs),
-                       fill_mean_r=round(sum(frs) / len(frs), 4) if frs else None,
-                       fill_status=("MEASURED" if len(frs) >= FILL_MIN_N else
-                                    f"UNMEASURED: {len(frs)} attributed fill(s) since admission "
-                                    f"(< {FILL_MIN_N}); shadow SPRT only"))
-            if not hard:
-                hard = fill_demote(frs, _num(row.get("exp_r"), s / n if n else 0.0),
-                                   _num(rec.get("sigma"), 1.0))
+            fj = judged.get(key)
+            if fj is not None:
+                rec.update(fj["rec"])
+                if not hard:
+                    hard = fj["hard"]
+            else:
+                rec.update(fill_n=0, fill_status="UNMEASURED: 0 attributed fill(s) since "
+                           "admission; shadow SPRT only")
             z = losing_z(post_n, post_s, _num(rec.get("sigma"), 1.0))
             z_bar = -NormalDist().inv_cdf(1.0 - tuning["alpha"])
             rec["z_live"] = None if z is None else round(z, 4)
@@ -524,7 +671,10 @@ def step(shadow: Mapping[str, Any], state: Mapping[str, Any], *, now: datetime,
                            demotes=int(_num(rec.get("demotes"))) + 1, outcome_open=True)
                 events.append({"at": stamp, "event": "demote", "key": key, "why": why,
                                "post_n": int(post_n), "post_r": round(post_s, 4),
-                               "statistical": hard is None})
+                               "statistical": hard is None, "fill_n": rec.get("fill_n"),
+                               "fill_d": rec.get("fill_d"),
+                               "d_sd_assumed": rec.get("d_sd_assumed"),
+                               "fill_sigma_assumed": rec.get("fill_sigma_assumed")})
         elif rec.get("status") == "DEMOTED":
             dn, ds = n - _num(rec.get("nd")), s - _num(rec.get("cumd"))
             if dn < 0:
@@ -654,6 +804,7 @@ def step(shadow: Mapping[str, Any], state: Mapping[str, Any], *, now: datetime,
                    "readmit_llr": round(b_bound, 4)},
         "n_live": len(live), "n_demoted": len(demoted), "n_aliases": len(aliases),
         "live": live, "demoted": demoted, "aliases": aliases, "refused": refused,
+        "fill_matcher": matcher,
         "missed_growth": {k: {"rail": "probe_shrink", "shrink": v["shrink"],
                               "forgone_share_of_ceiling": round(1.0 - v["shrink"], 6)}
                           for k, v in live.items()},
