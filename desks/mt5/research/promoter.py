@@ -491,11 +491,12 @@ def promotion_hold(row: dict, *, spec: dict | None, drift: bool,
                                    "hour's median spread; UNMEASURED until a tick-tape re-price "
                                    "of its own forward entries (never KILL)")
         try:
-            if float(tick_r) < 0.0:
-                return HELD_ROLLOVER, (f"fills at broker rollover hour {hour:02d}; tick-tape "
-                                       f"re-price of its own entries is {float(tick_r):+.3f}R")
+            r = float(tick_r)
         except (TypeError, ValueError):
             return HELD_ROLLOVER, f"tick_priced_mean_r {tick_r!r} is unreadable: UNMEASURED"
+        if not (math.isfinite(r) and r >= 0.0):    # NaN compares False: hold unless proven
+            return HELD_ROLLOVER, (f"fills at broker rollover hour {hour:02d}; tick-tape "
+                                   f"re-price of its own entries is {r:+.3f}R")
     return None
 
 

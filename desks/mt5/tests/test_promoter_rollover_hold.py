@@ -45,9 +45,12 @@ def test_a_rollover_fill_hour_is_held_until_tick_repriced(basis: str) -> None:
     assert neg and neg[0] == promoter.HELD_ROLLOVER and "-0.010R" in neg[1]
     assert promoter.promotion_hold(_row(basis, tick_priced_mean_r=0.12), spec={"x": 1},
                                    drift=False, symbol="EURCHF") is None
-    bad = promoter.promotion_hold(_row(basis, tick_priced_mean_r="x"), spec={"x": 1},
-                                  drift=False, symbol="EURCHF")
-    assert bad and bad[0] == promoter.HELD_ROLLOVER
+    for odd in ("x", float("nan"), float("inf"), float("-inf"), None):
+        bad = promoter.promotion_hold(_row(basis, tick_priced_mean_r=odd), spec={"x": 1},
+                                      drift=False, symbol="EURCHF")
+        assert bad and bad[0] == promoter.HELD_ROLLOVER, odd
+    nan_json = json.loads('{"spread_basis": "%s", "tick_priced_mean_r": NaN}' % basis)
+    assert promoter.promotion_hold(nan_json, spec={"x": 1}, drift=False, symbol="EURCHF")
 
 
 @pytest.mark.parametrize("basis", ["fill_hour_02", "fill_hour_23", "fill_hour"])
