@@ -41,11 +41,30 @@ def test_fill_hour_of(basis: object, hour: int | None) -> None:
     assert adm.fill_hour_of(basis) == hour
 
 
-@pytest.mark.parametrize("v,ok", [(0.0, True), (0.05, True), ("0.1", True), (-0.01, False),
-                                  (math.nan, False), (math.inf, False), ("x", False),
-                                  (True, False), (None, False)])
-def test_tick_unlock(v: object, ok: bool) -> None:
-    assert adm.tick_unlocked({"tick_priced_mean_r": v}) is ok
+UNLOCK = {"tick_priced_mean_r": 0.1, "tick_priced_n": 20, "tick_priced_t": 2.5}
+
+
+@pytest.mark.parametrize("over,ok", [
+    ({}, True),
+    ({"tick_priced_n": 19}, False),
+    ({"tick_priced_t": 2.49}, False),
+    ({"tick_priced_mean_r": None}, False),
+    ({"tick_priced_mean_r": math.nan}, False),
+    ({"tick_priced_t": math.inf}, False),
+    ({"tick_priced_t": "x"}, False),
+    ({"tick_priced_n": True}, False),
+    ({"tick_priced_t": None, "tick_priced_sd": 0.2}, True),      # t from sd: 0.1/(0.2/sqrt 20)
+    ({"tick_priced_t": None, "tick_priced_sd": 0.5}, False),     # t = 0.89
+    ({"tick_priced_t": None, "tick_priced_sd": 0.0}, False),
+    ({"tick_priced_t": None}, False),
+])
+def test_tick_unlock_is_the_standing_candidate_rule(over: dict, ok: bool) -> None:
+    assert adm.tick_unlocked({**UNLOCK, **over}) is ok
+
+
+def test_a_positive_mean_alone_no_longer_unlocks() -> None:
+    for v in (0.0, 0.05, "0.1"):
+        assert adm.tick_unlocked({"tick_priced_mean_r": v}) is False
 
 
 def test_refusal_only_at_rollover_hours_without_unlock() -> None:
@@ -56,8 +75,9 @@ def test_refusal_only_at_rollover_hours_without_unlock() -> None:
                                               "tick_priced_mean_r": -0.2})
     assert "unreadable" in adm.rollover_refusal({"spread_basis": "fill_hour_01",
                                                  "tick_priced_mean_r": "x"})
-    assert adm.rollover_refusal({"spread_basis": "fill_hour_00",
-                                 "tick_priced_mean_r": 0.1}) is None
+    assert adm.rollover_refusal({"spread_basis": "fill_hour_00", **UNLOCK}) is None
+    assert "n=3" in adm.rollover_refusal({"spread_basis": "fill_hour_00",
+                                          "tick_priced_mean_r": 0.1, "tick_priced_n": 3})
 
 
 def test_promoter_hold_text_is_the_rule() -> None:
@@ -79,7 +99,7 @@ def _takes(promoter) -> bool:  # type: ignore[no-untyped-def]
 def test_e8_unlock_is_the_rule() -> None:
     from prop import e8_book
     for v in (0.1, -0.1, None, math.nan):
-        row = {"tick_priced_mean_r": v}
+        row = {**UNLOCK, "tick_priced_mean_r": v}
         assert e8_book.rollover_unlocked(row) is adm.tick_unlocked(row)
 
 
@@ -103,14 +123,15 @@ def test_probe_door_refuses_unpriced_rollover_and_admits_unlocked() -> None:
     m = pt.parse_key("EURCHF.carry.asia")
     assert "rollover hour 00" in pt.eligible("k", _clock(30, 6.0, "fill_hour_00"), m, 0.5)
     assert "-0.100R" in pt.eligible("k", _clock(30, 6.0, "fill_hour_01", -0.1), m, 0.5)
-    assert pt.eligible("k", _clock(30, 6.0, "fill_hour_00", 0.02), m, 0.5) is None
+    assert pt.eligible("k", {**_clock(30, 6.0, "fill_hour_00"), **UNLOCK}, m, 0.5) is None
+    assert pt.eligible("k", _clock(30, 6.0, "fill_hour_00", 0.02), m, 0.5) is not None
     assert pt.eligible("k", _clock(30, 6.0, "fill_hour_03"), m, 0.5) is None
 
 
 @pytest.mark.usefixtures("_open_class")
 def test_live_probe_at_unpriced_rollover_is_demoted_then_readmitted() -> None:
     key = "EURCHF.carry.asia"
-    _, state, _ = pt.step({key: _clock(30, 6.0, "fill_hour_00", 0.05)}, {}, now=NOW)
+    _, state, _ = pt.step({key: {**_clock(30, 6.0, "fill_hour_00"), **UNLOCK}}, {}, now=NOW)
     assert state["rows"][key]["status"] == "LIVE"
     # the tick record turns negative: back to the forward test, never retired
     art, state, _ = pt.step({key: _clock(31, 6.3, "fill_hour_00", -0.05)}, state,

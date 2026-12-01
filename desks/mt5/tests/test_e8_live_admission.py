@@ -271,9 +271,13 @@ def test_rollover_gate_refuses_fill_proven_entries_in_broker_00_to_01() -> None:
     assert "no tick-priced record" in str(
         e8_book.rollover_block(probe, datetime(2026, 11, 19, 22, 30, tzinfo=UTC)))
     assert e8_book.rollover_block({}, datetime(2026, 11, 19, 22, 30, tzinfo=UTC)) is not None
-    # ... until its OWN tick-priced record says >= 0R; NaN, inf, negative or junk never unlock
-    assert e8_book.rollover_block({**probe, "tick_priced_mean_r": 0.05},
+    # ... until its OWN tick-priced record passes n >= 20, t >= 2.5 (Audit ruling 4, amended);
+    # NaN, inf, negative or junk never unlock
+    unlock = {"tick_priced_mean_r": 0.05, "tick_priced_n": 25, "tick_priced_t": 2.6}
+    assert e8_book.rollover_block({**probe, **unlock},
                                   datetime(2026, 11, 19, 22, 30, tzinfo=UTC)) is None
+    assert e8_book.rollover_block({**probe, "tick_priced_mean_r": 0.05},
+                                  datetime(2026, 11, 19, 22, 30, tzinfo=UTC)) is not None
     for bad in (-0.01, float("nan"), float("inf"), "x", True):
         assert e8_book.rollover_block({**proven, "tick_priced_mean_r": bad},
                                       datetime(2026, 11, 19, 22, 30, tzinfo=UTC)) is not None
