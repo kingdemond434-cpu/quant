@@ -1,0 +1,15 @@
+RUN_NOTES for C:\Users\Administrator\final_r29_dry  (Audit ruling 2026-12-01 19:39Z, single sitting)
+When zuck types "run final_r29_dry", do exactly this, in order. Edit nothing in this folder.
+(a) Check sha256 before anything runs:
+    FINAL_R29.ps1   = 1f2658f1747741e7abf0e3c0e46046128257d11ee7492acd7496314fadce4ff7
+    dryrun_r29.ps1  = b04a268f807172f0ec0b8d265c03a50eab01cf7274465e47c093b116c4380762
+    and every pinned input against SHA256SUMS in this folder. Any mismatch: stop and report.
+(b) Dry run, NON-elevated:  powershell -NoProfile -ExecutionPolicy Bypass -File dryrun_r29.ps1
+(c) Only if the last line is exactly "DRYRUN RESULT: PASS (every step ran to DONE against mocks)",
+    the lint lines show "parse errors 0" and "case-colliding variables 0", and no line contains
+    "unexpected forge call": run ELEVATED, from this same folder:
+    powershell -NoProfile -ExecutionPolicy Bypass -File C:\Users\Administrator\final_r29_dry\FINAL_R29.ps1
+(d) On any FAIL: stop, send the trace. Never retry with changes.
+(e) Afterwards send dryrun\trace.txt, C:\ProgramData\QuantBox\final_r29.log and the QuantForge-Pin
+    read-back to the Autonomy thread. A step-6 SID stop is reported; nothing is restored automatically.
+The old folder C:\Users\Administrator\final_r29 (2c491282) is SUPERSEDED: do not run it.
