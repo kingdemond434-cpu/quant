@@ -30,6 +30,9 @@
 #      already says DONE.
 #   4. AUDIT'S VERDICTS, byte for byte, into drop_local\verdicts. Each names its packet's branch,
 #      and the bootstrap verdict is first. A verdict whose PR does not exist yet waits there.
+#   6. THE PIN WRITER TASK. QuantForge-Pin (SYSTEM, every 5 minutes, trust folder code), exactly
+#      as the installer registers it, only if absent. It is missing on this box, so no owner
+#      authorization would ever be recorded and the pin would never follow LIVE.
 #   5. THE SWITCH CHECK. probe_switch_check.ps1 is installed in a folder only Administrators and
 #      SYSTEM can write, as task QuantGuard-ProbeSwitch (SYSTEM, every 5 minutes), and run once
 #      now.
@@ -211,5 +214,25 @@ Register-ScheduledTask -TaskName 'QuantGuard-ProbeSwitch' -Action $act -Trigger 
 $once = & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $chk
 Say "5 done: QuantGuard-ProbeSwitch every 5 minutes as SYSTEM; first run: $once"
 
-Say 'DONE: switch in place, the owner trust line is on #158, R28 done, verdicts staged, switch check armed. The box takes it from here: bootstrap merges, then #158, then slim.'
+# ---- 6. the pin writer's own task (the installer's step, missing on this box) ----
+# Without QuantForge-Pin nothing ever records an owner authorization or moves the pin when LIVE
+# moves, so the forge would wedge again on the first merge after #158. Registered exactly as
+# install_box_forge.ps1 does: SYSTEM, every 5 minutes, code from the trust folder only.
+$trustDir = Join-Path $Root 'trust'
+$pw = Join-Path $trustDir 'pin_writer.py'
+$py = "$($cfg.python)".Trim()
+$cfgPath = Join-Path $Forge 'loop.json'
+if (-not (Test-Path -LiteralPath $pw)) { Stop-Here "no pin writer at $pw" }
+if (-not (Test-Path -LiteralPath $py)) { Stop-Here "loop.json python '$py' does not exist" }
+if (Get-ScheduledTask -TaskName 'QuantForge-Pin' -ErrorAction SilentlyContinue) {
+    Say '6 done: QuantForge-Pin already exists (left as it is)'
+} else {
+    $pAct = New-ScheduledTaskAction -Execute $py -Argument "-I `"$pw`" --config `"$cfgPath`""
+    $pTrg = New-ScheduledTaskTrigger -Once -At (Get-Date).AddMinutes(2) -RepetitionInterval (New-TimeSpan -Minutes 5)
+    $pSet = New-ScheduledTaskSettingsSet -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Hours 3) -StartWhenAvailable
+    Register-ScheduledTask -TaskName 'QuantForge-Pin' -Action $pAct -Trigger $pTrg -Settings $pSet -User 'SYSTEM' -RunLevel Highest -Force | Out-Null
+    Say "6 done: QuantForge-Pin every 5 minutes as SYSTEM (pin_writer.py sha256 $(Get-Sha $pw))"
+}
+
+Say 'DONE: switch in place, the owner trust line is on #158, R28 done, verdicts staged, switch check and pin writer armed. The box takes it from here: bootstrap merges, then #158, then slim.'
 'ALL DONE - nothing more is needed from you'
