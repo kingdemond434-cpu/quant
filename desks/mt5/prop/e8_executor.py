@@ -1223,6 +1223,9 @@ def run(venue: Any, *, armed: bool = False, now: datetime | None = None,
             doc["sleeves"].append(row)
             continue
         cert_id = str(s.get("key") or "")
+        # the book row's key on every intent from here on: e8_fills attributes a close to it
+        # (brain Q53: a probe is judged on its own fills)
+        row["key"] = cert_id or None
         book_key = f"{str(sym).upper()}_{fam}_{s.get('selector') or 'asia'}"
         status, why, doubts, doubt_mult = entry_doors(
             sym, book_key, cert, exclusions, integrity, promotion_authority, cert_id,

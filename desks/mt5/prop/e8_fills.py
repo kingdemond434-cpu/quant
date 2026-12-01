@@ -33,6 +33,10 @@ DESK = Path(__file__).resolve().parents[1]
 STATE = DESK / "data" / "e8_fills_state.json"
 LEDGER = DESK / "data" / "live_ledger_prop.jsonl"
 INTENTS = DESK / "data" / "e8_gold_intents.jsonl"
+#: The E8 executor's intents (one row per considered sleeve signal; a SENT row carries the book
+#: row's `key`, its symbol, side, lot, entry_ref and the risk it was sized at). A close that no
+#: gold leg explains is attributed here (brain Q53: a probe's own fills), beside the gold file.
+SLEEVE_INTENTS_NAME = "e8_intents.jsonl"
 SCHEMA = "prop-fills-v1"
 BOOK = "e8"
 CONTRACT = {"XAUUSD": 100.0}
@@ -111,11 +115,53 @@ def sent_leg(intents: Path, side: str, day: str, *, qty: float | None = None,
     return ranked[0]
 
 
+def sleeve_leg(intents: Path, symbol: Any, side: str, day: str, *, qty: float | None = None,
+               entry: float | None = None) -> dict[str, Any] | None:
+    """The executor's SENT row on `symbol`/`side` dated `day` with lot == qty, nearest `entry`
+    (by its entry_ref); None when none matches or two match equally well (never a guess)."""
+    sym = str(symbol or "").upper()
+    if not sym or side not in ("buy", "sell"):
+        return None
+    try:
+        lines = intents.read_text(encoding="utf-8", errors="replace").splitlines()[-4000:]
+    except OSError:
+        return None
+    cands: list[dict[str, Any]] = []
+    for ln in lines:
+        with contextlib.suppress(ValueError):
+            r = json.loads(ln)
+            if not (isinstance(r, dict) and r.get("status") == "SENT"
+                    and str(r.get("symbol") or "").upper() == sym and r.get("side") == side
+                    and str(r.get("sent_at") or r.get("at") or "").startswith(day)):
+                continue
+            lot = _f(r.get("lot"))
+            if qty is not None and (lot is None or abs(lot - qty) > 1e-9):
+                continue
+            if not (_f(r.get("risk_usd")) or 0.0) > 0:
+                continue
+            cands.append(r)
+    if not cands:
+        return None
+    if entry is None:
+        return cands[0] if len(cands) == 1 else None
+
+    def dist(r: dict[str, Any]) -> float:
+        ref = _f(r.get("entry_ref"))
+        return abs(ref - entry) if ref is not None else float("inf")
+    ranked = sorted(cands, key=dist)
+    if len(ranked) > 1 and dist(ranked[0]) == dist(ranked[1]):
+        return None
+    return ranked[0]
+
+
 def compose(closed: list[dict[str, Any]], pl_total: float | None, *, now: datetime,
-            intents: Path = INTENTS, only: bool | None = None) -> list[dict[str, Any]]:
-    """prop-fills-v1 rows for confirmed closes. Pure but for the intents read."""
+            intents: Path = INTENTS, only: bool | None = None,
+            sleeve_intents: Path | None = None) -> list[dict[str, Any]]:
+    """prop-fills-v1 rows for confirmed closes. Pure but for the intents reads."""
     rows = []
     only = (len(closed) == 1 if only is None else only) and pl_total is not None
+    sleeves = sleeve_intents if sleeve_intents is not None else \
+        intents.parent / SLEEVE_INTENTS_NAME
     for c in closed:
         day = (c.get("seen_at") or now.isoformat())[:10]
         entry, qty = c.get("entry"), c.get("qty")
@@ -125,8 +171,17 @@ def compose(closed: list[dict[str, Any]], pl_total: float | None, *, now: dateti
         risk = (round(abs(entry - sl) * qty * contract, 2)
                 if entry and sl and qty and contract else None)
         pl = round(pl_total, 2) if only else None
+        lane, key, risk_status = "e8_gold", None, None
+        if risk is None:
+            leg = sleeve_leg(sleeves, c.get("symbol"), str(c.get("side") or ""), day, qty=qty,
+                             entry=entry)
+            if leg is not None:
+                lane, sl = "e8_sleeve", _f(leg.get("stop"))
+                key = str(leg.get("key") or "") or None
+                risk = round(float(leg["risk_usd"]), 2)
+                risk_status = "MEASURED: matched SENT sleeve intent (risk_usd sized at send)"
         rows.append({
-            "schema": SCHEMA, "book": BOOK, "venue": "tradelocker", "lane": "e8_gold",
+            "schema": SCHEMA, "book": BOOK, "venue": "tradelocker", "lane": lane, "key": key,
             "provenance": "e8_fills:position_disappeared+balance_delta",
             "recorded_at": now.isoformat(timespec="seconds"), "symbol": c.get("symbol"),
             "side": 1 if c.get("side") == "buy" else 0, "volume": qty, "entry_price": entry,
@@ -137,7 +192,7 @@ def compose(closed: list[dict[str, Any]], pl_total: float | None, *, now: dateti
                           f"UNMEASURED: {len(closed)} positions closed in one pass gap"
                           if pl_total is not None else "UNMEASURED: balance unreadable"),
             "r_multiple": round(pl / risk, 4) if pl is not None and risk else None,
-            "risk_status": ("MEASURED: matched SENT intent" if risk else
+            "risk_status": risk_status or ("MEASURED: matched SENT intent" if risk else
                             "UNMEASURED: unknown symbol/contract or no single matching intent"),
             "r_basis": "net P/L (balance delta) / (|entry - sent stop| x qty x contract)",
             "quote_ccy": "USD", "position_id": c.get("id"), "account_kind": "prop"})
