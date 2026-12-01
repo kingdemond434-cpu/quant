@@ -418,7 +418,7 @@
   }
  },
  "backoff_s": 15,
- "heartbeat_utc": "2026-12-01T16:35:04+00:00",
+ "heartbeat_utc": "2026-12-01T16:50:07+00:00",
  "sweep_phase": {
   "pid": 31780,
   "sweep_started_utc": "2026-12-01T13:50:26+00:00",
@@ -489,42 +489,42 @@
      }
     },
     "prewarm": {
-     "samples": 590,
+     "samples": 674,
      "top": [
       {
        "stack": "threading.py:wait:373 < threading.py:wait:669 < _base.py:wait:299 < external_gauntlet.py:_prewarm_cache:2093 < external_gauntlet.py:main:3837 < external_gauntlet.py:run_sharded:4844",
-       "n": 553,
-       "share": 0.937
+       "n": 635,
+       "share": 0.942
       },
       {
        "stack": "external_gauntlet.py:_submit_next:2072 < external_gauntlet.py:_prewarm_cache:2119 < external_gauntlet.py:main:3837 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731 < run_sharded_gauntlet.py:_sweep_once:3622",
-       "n": 16,
-       "share": 0.027
+       "n": 17,
+       "share": 0.025
+      },
+      {
+       "stack": "connection.py:_send_bytes:307 < connection.py:send_bytes:206 < process.py:wakeup:89 < process.py:submit:813 < external_gauntlet.py:_submit_next:2075 < external_gauntlet.py:_prewarm_cache:2119",
+       "n": 8,
+       "share": 0.012
       },
       {
        "stack": "connection.py:_send_bytes:295 < connection.py:send_bytes:206 < process.py:wakeup:89 < process.py:submit:813 < external_gauntlet.py:_submit_next:2075 < external_gauntlet.py:_prewarm_cache:2119",
        "n": 7,
-       "share": 0.012
-      },
-      {
-       "stack": "connection.py:_send_bytes:307 < connection.py:send_bytes:206 < process.py:wakeup:89 < process.py:submit:813 < external_gauntlet.py:_submit_next:2075 < external_gauntlet.py:_prewarm_cache:2119",
-       "n": 7,
-       "share": 0.012
+       "share": 0.01
       },
       {
        "stack": "_base.py:_create_and_install_waiters:166 < _base.py:wait:297 < external_gauntlet.py:_prewarm_cache:2093 < external_gauntlet.py:main:3837 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731",
        "n": 1,
-       "share": 0.002
+       "share": 0.001
       }
      ],
      "process": {
-      "cpu_s": 662.7,
-      "page_faults": 26880543.0,
-      "read_bytes": 11723860.0,
-      "write_bytes": 29448945944.0,
-      "sampled_s": 5890.0,
+      "cpu_s": 756.8,
+      "page_faults": 30389507.0,
+      "read_bytes": 13320682.0,
+      "write_bytes": 33594168542.0,
+      "sampled_s": 6730.0,
       "rss_mb_max": 3610.3,
-      "cpu_share_of_wall": 0.113
+      "cpu_share_of_wall": 0.112
      }
     }
    }
