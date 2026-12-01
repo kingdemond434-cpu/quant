@@ -1,7 +1,9 @@
 # r29_gated.ps1 -- runner job 1: the Audit 19:39Z single sitting, as one pinned script.
 # Run ELEVATED (by the admin box Claude's claude_jobs loop, or the elevated RC session).
 # (a) checks the pinned sha256 of FINAL_R29.ps1 and dryrun_r29.ps1 and every SHA256SUMS line in
-#     C:\Users\Administrator\final_r29_dry; (b) runs the dry run NON-elevated (runas /trustlevel:0x20000)
+#     C:\Users\Administrator\final_r29_dry (SHA256SUMS itself pinned, every line strict), then copies
+#     that pinned set into the Admins/SYSTEM-only C:\ProgramData\QuantBox\r29_run, post-checks its ACL
+#     and re-verifies every sha there (R29 runs only from that copy); (b) runs the dry run NON-elevated (runas /trustlevel:0x20000)
 #     and waits for its trace; (c) runs FINAL_R29.ps1 elevated ONLY if the trace's last line is exactly
 #     the PASS line, lint shows parse errors 0 and case-colliding variables 0, and no line holds
 #     "unexpected forge call"; (d) on any FAIL it stops and runs nothing; never edits a file.
@@ -9,6 +11,8 @@ $ErrorActionPreference = 'Stop'
 $D = 'C:\Users\Administrator\final_r29_dry'
 $PinR29 = '1f2658f1747741e7abf0e3c0e46046128257d11ee7492acd7496314fadce4ff7'
 $PinDry = 'b04a268f807172f0ec0b8d265c03a50eab01cf7274465e47c093b116c4380762'
+$PinSums = '2277bccdef72c8c1b73ba36f12d144d632cb745687f02d03397f03a360ec8bc8'
+$Run = 'C:\ProgramData\QuantBox\r29_run'
 $PassLine = 'DRY: DRYRUN RESULT: PASS (every step ran to DONE against mocks)'
 function Sha([string] $p) { (Get-FileHash -Algorithm SHA256 -LiteralPath $p).Hash.ToLowerInvariant() }
 function Out([string] $m) { Write-Output ("{0}  {1}" -f (Get-Date).ToUniversalTime().ToString('s'), $m) }
@@ -17,22 +21,59 @@ if (-not $id.IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)) {
 # (a)
 if ((Sha (Join-Path $D 'FINAL_R29.ps1')) -ne $PinR29) { Out 'FAIL: FINAL_R29.ps1 sha mismatch'; exit 3 }
 if ((Sha (Join-Path $D 'dryrun_r29.ps1')) -ne $PinDry) { Out 'FAIL: dryrun_r29.ps1 sha mismatch'; exit 3 }
-foreach ($l in [IO.File]::ReadAllLines((Join-Path $D 'SHA256SUMS'))) {
-    if ($l -notmatch '^([0-9a-f]{64})  \./(.+)$') { continue }
-    $f = Join-Path $D ($Matches[2] -replace '/', '\')
-    if (-not (Test-Path -LiteralPath $f)) { Out "FAIL: pinned input missing: $($Matches[2])"; exit 3 }
-    if ((Sha $f) -ne $Matches[1]) { Out "FAIL: pinned input sha mismatch: $($Matches[2])"; exit 3 }
+$sumsPath = Join-Path $D 'SHA256SUMS'
+$sumsBytes = [IO.File]::ReadAllBytes($sumsPath)
+$h = [BitConverter]::ToString([Security.Cryptography.SHA256]::Create().ComputeHash($sumsBytes)).Replace('-', '').ToLowerInvariant()
+if ($h -ne $PinSums) { Out 'FAIL: SHA256SUMS sha mismatch'; exit 3 }
+$set = New-Object Collections.Generic.List[object]
+foreach ($l in ([Text.Encoding]::UTF8.GetString($sumsBytes) -split "`n")) {
+    $l = $l.TrimEnd("`r"); if ($l -eq '') { continue }
+    if ($l -notmatch '^([0-9a-f]{64})  \./([A-Za-z0-9_.\-/]+)$' -or $Matches[2] -match '\.\.') { Out "FAIL: SHA256SUMS line not in the strict form: $l"; exit 3 }
+    $set.Add([pscustomobject]@{ sha = $Matches[1]; rel = ($Matches[2] -replace '/', '\') })
 }
-Out 'a ok: R29, dry run and every pinned input match'
+foreach ($e in $set) {
+    $f = Join-Path $D $e.rel
+    if (-not (Test-Path -LiteralPath $f)) { Out "FAIL: pinned input missing: $($e.rel)"; exit 3 }
+    if ((Sha $f) -ne $e.sha) { Out "FAIL: pinned input sha mismatch: $($e.rel)"; exit 3 }
+}
+if (-not ($set | Where-Object { $_.rel -eq 'FINAL_R29.ps1' -and $_.sha -eq $PinR29 })) { Out 'FAIL: SHA256SUMS does not pin FINAL_R29 1f2658f1'; exit 3 }
+# the run copy: Admins/SYSTEM only, so nothing at medium integrity can change it between check and use
+if (Test-Path -LiteralPath $Run) { Remove-Item -LiteralPath $Run -Recurse -Force }
+$null = New-Item -ItemType Directory -Force -Path $Run
+& icacls $Run /inheritance:r /grant:r '*S-1-5-32-544:(OI)(CI)(F)' '*S-1-5-18:(OI)(CI)(F)' | Out-Null
+if ($LASTEXITCODE) { Out "FAIL: icacls on $Run ($LASTEXITCODE)"; exit 3 }
+$okSid = @('S-1-5-32-544', 'S-1-5-18')
+foreach ($ace in (Get-Acl -LiteralPath $Run).Access) {
+    if ($ace.AccessControlType -ne 'Allow') { continue }
+    $sid = $ace.IdentityReference.Translate([Security.Principal.SecurityIdentifier]).Value
+    if ($okSid -notcontains $sid) { Out "FAIL: $Run grants $sid"; exit 3 }
+}
+foreach ($e in $set) {
+    $dst = Join-Path $Run $e.rel
+    $null = New-Item -ItemType Directory -Force -Path (Split-Path -Parent $dst)
+    [IO.File]::WriteAllBytes($dst, [IO.File]::ReadAllBytes((Join-Path $D $e.rel)))
+}
+foreach ($e in $set) {
+    if ((Sha (Join-Path $Run $e.rel)) -ne $e.sha) { Out "FAIL: run copy sha mismatch: $($e.rel)"; exit 3 }
+}
+foreach ($ace in (Get-Acl -LiteralPath $Run).Access) {
+    if ($ace.AccessControlType -ne 'Allow') { continue }
+    if ($okSid -notcontains $ace.IdentityReference.Translate([Security.Principal.SecurityIdentifier]).Value) { Out "FAIL: $Run ACL changed"; exit 3 }
+}
+Out "a ok: SUMS, R29, dry run and $($set.Count) pinned inputs match; Admins/SYSTEM-only run copy at $Run verified"
 # (b) the dry run, non-elevated
 $trace = Join-Path $D 'dryrun\trace.txt'
 if (Test-Path -LiteralPath $trace) { Remove-Item -LiteralPath $trace -Force }
 $t0 = Get-Date
-$cmd = 'powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "Set-Location -LiteralPath ''' + $D + '''; & ''' + (Join-Path $D 'dryrun_r29.ps1') + '''"'
-& runas.exe /trustlevel:0x20000 $cmd | Out-Null
+$con = Join-Path $D 'dryrun_console.txt'
+if (Test-Path -LiteralPath $con) { Remove-Item -LiteralPath $con -Force }
+$inner = "Set-Location -LiteralPath '$D'; & { (whoami /groups | Select-String 'Mandatory Label') ; & '$(Join-Path $D 'dryrun_r29.ps1')' } *> '$con'"
+$enc = [Convert]::ToBase64String([Text.Encoding]::Unicode.GetBytes($inner))
+& runas.exe /trustlevel:0x20000 "powershell.exe -NoProfile -ExecutionPolicy Bypass -EncodedCommand $enc" | Out-Null
 $deadline = $t0.AddMinutes(15)
 while (-not (Test-Path -LiteralPath $trace) -and (Get-Date) -lt $deadline) { Start-Sleep -Seconds 5 }
-if (-not (Test-Path -LiteralPath $trace)) { Out 'FAIL: dry run wrote no trace within 15 min; R29 not run'; exit 4 }
+function Show-Console { if (Test-Path -LiteralPath $con) { [IO.File]::ReadAllLines($con) | ForEach-Object { Write-Output "CON: $_" } } }
+if (-not (Test-Path -LiteralPath $trace)) { Show-Console; Out 'FAIL: dry run wrote no trace within 15 min; R29 not run'; exit 4 }
 Start-Sleep -Seconds 2
 $lines = @([IO.File]::ReadAllLines($trace) | ForEach-Object { "DRY: $_" })
 $lines | ForEach-Object { Write-Output $_ }
@@ -40,10 +81,12 @@ $okLast  = ($lines.Count -gt 0) -and ($lines[-1] -ceq $PassLine)
 $okParse = [bool]($lines | Where-Object { $_ -ceq 'DRY: lint: parse errors 0' })
 $okColl  = [bool]($lines | Where-Object { $_ -like 'DRY: lint: case-colliding variables 0*' })
 $bad     = [bool]($lines | Where-Object { $_ -like '*unexpected forge call*' })
-if (-not ($okLast -and $okParse -and $okColl -and -not $bad)) { Out "FAIL: dry run gate (pass=$okLast parse0=$okParse coll0=$okColl unexpected=$bad); R29 not run"; exit 5 }
+if (-not ($okLast -and $okParse -and $okColl -and -not $bad)) { Show-Console; Out "FAIL: dry run gate (pass=$okLast parse0=$okParse coll0=$okColl unexpected=$bad); R29 not run"; exit 5 }
+if (Test-Path -LiteralPath $con) { [IO.File]::ReadAllLines($con) | Where-Object { $_ -match 'Mandatory Label' } | ForEach-Object { Write-Output "CON: $_" } }
 Out 'b ok: dry run PASS, lint clean'
-# (c) the real run, elevated, from the same folder
-& powershell.exe -NoProfile -ExecutionPolicy Bypass -File (Join-Path $D 'FINAL_R29.ps1')
+# (c) the real run, elevated, from the verified Admins/SYSTEM-only copy (re-checked right before use)
+if ((Sha (Join-Path $Run 'FINAL_R29.ps1')) -ne $PinR29) { Out 'FAIL: run copy changed before use'; exit 3 }
+& powershell.exe -NoProfile -ExecutionPolicy Bypass -File (Join-Path $Run 'FINAL_R29.ps1')
 $rc = $LASTEXITCODE
 Out "c: FINAL_R29 exit $rc"
 $log = 'C:\ProgramData\QuantBox\final_r29.log'
