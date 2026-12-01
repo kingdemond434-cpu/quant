@@ -10,7 +10,8 @@
 #   3. Runs that copy with mocks: Invoke-RestMethod (validates every URI exactly and returns canned
 #      forge answers), gitea.exe, icacls, Register/Start-ScheduledTask, Get-Content of any token
 #      (never read), Get-Acl (synthetic Admins/SYSTEM ACL for sandbox paths; quantgate ACEs filtered
-#      on the token and inbox folders to stand for step 6's removal). Reads of real inputs are real.
+#      on the token and inbox folders to stand for step 6's removal), and the nested FINAL_R28 run
+#      (never launched). Reads of real inputs are real.
 #   4. Prints the trace: every Say line, every mocked call, and the exit code.
 # It reads no secret, writes only under .\dryrun, and starts, stops or changes nothing.
 $ErrorActionPreference = 'Stop'
@@ -61,6 +62,7 @@ $subs = [ordered]@{
     "`$grd = Join-Path `$Root 'guard_refresh_data'" = "`$grd = Join-Path '$sbq' 'guard_refresh_data'"
     "`$all = @(& `$Bin --config `$Ini --work-path `$Forge @a 2>&1)" = "`$all = @(Mock-Gitea @a)"
     "`$Here   = Split-Path -Parent `$MyInvocation.MyCommand.Path" = "`$Here   = '$($Here.Replace("'", "''"))'"
+    "& powershell.exe -NoProfile -ExecutionPolicy Bypass -File (Join-Path `$Here 'final_r28\FINAL_R28.ps1')" = "T 'mock FINAL_R28 (not run)'; `$global:LASTEXITCODE = 0"
 }
 $copy = $text
 foreach ($k in $subs.Keys) {
