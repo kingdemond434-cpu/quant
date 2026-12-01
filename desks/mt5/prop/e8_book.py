@@ -541,16 +541,12 @@ ROLLOVER_BROKER_HOURS = frozenset({0, 1})
 
 
 def rollover_unlocked(row: Mapping[str, Any]) -> bool:
-    """A sleeve's OWN tick-priced record unlocks the rollover hours: `tick_priced_mean_r`
-    finite and >= 0 (the field promoter.promotion_hold reads). Anything else stays locked."""
-    v = row.get("tick_priced_mean_r")
-    if v is None or isinstance(v, bool):
-        return False
+    """research/admissibility.tick_unlocked: the one unlock rule every door uses (brain Q42)."""
     try:
-        r = float(v)
-    except (TypeError, ValueError):
-        return False
-    return math.isfinite(r) and r >= 0.0
+        from research.admissibility import tick_unlocked
+    except ImportError:
+        from admissibility import tick_unlocked  # type: ignore[no-redef]
+    return tick_unlocked(row)
 
 
 def rollover_block(row: Mapping[str, Any], now_utc: datetime) -> str | None:

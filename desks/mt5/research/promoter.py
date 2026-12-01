@@ -455,7 +455,7 @@ HELD_CLASS = "HELD_LIVE_CLASS"
 #: Until the re-price exists the row is UNMEASURED -- held, never KILL -- and the held risk is
 #: billed as its missed-growth line like every other hold.
 HELD_ROLLOVER = "HELD_ROLLOVER_UNPRICED"
-ROLLOVER_HOURS_BROKER: frozenset[int] = frozenset({0, 1})
+ROLLOVER_HOURS_BROKER: frozenset[int] = frozenset({0, 1})  # == admissibility's (pinned)
 
 
 def is_fill_hour_basis(basis: object) -> bool:
@@ -483,36 +483,23 @@ def promotion_hold(row: dict, *, spec: dict | None, drift: bool,
         return HELD_SPREAD, (f"forward record priced at spread_basis "
                              f"{row.get('spread_basis')!r}, not the fill-hour spread: "
                              f"UNMEASURED until replayed at the fill hour (never KILL)")
-    hour = fill_hour_of(row.get("spread_basis"))
-    if hour is not None and hour in _rollover_hours():
-        tick_r = row.get("tick_priced_mean_r")
-        if tick_r is None:
-            return HELD_ROLLOVER, (f"fills at broker rollover hour {hour:02d}, priced at the "
-                                   "hour's median spread; UNMEASURED until a tick-tape re-price "
-                                   "of its own forward entries (never KILL)")
-        try:
-            r = float(tick_r)
-        except (TypeError, ValueError):
-            return HELD_ROLLOVER, f"tick_priced_mean_r {tick_r!r} is unreadable: UNMEASURED"
-        if not (math.isfinite(r) and r >= 0.0):    # NaN compares False: hold unless proven
-            return HELD_ROLLOVER, (f"fills at broker rollover hour {hour:02d}; tick-tape "
-                                   f"re-price of its own entries is {r:+.3f}R")
+    roll = _admissibility().rollover_refusal(row)
+    if roll:
+        return HELD_ROLLOVER, roll
     return None
+
+
+def _admissibility():  # type: ignore[no-untyped-def]
+    """research/admissibility.py: the one rollover rule every door calls (brain Q42)."""
+    try:
+        import admissibility
+    except ImportError:                                   # pragma: no cover - path
+        from research import admissibility
+    return admissibility
 
 
 def fill_hour_of(basis: object) -> int | None:
-    """The broker hour in a "fill_hour_HH" basis; None for "fill_hour" (qquant) or anything
-    else."""
-    b = str(basis or "")
-    if b.startswith("fill_hour_") and b[len("fill_hour_"):].isdigit():
-        return int(b[len("fill_hour_"):])
-    return None
-
-
-def _rollover_hours() -> frozenset[int]:
-    """fill_proven.ROLLOVER_HOURS, mirrored (not imported, so the money path gains no import;
-    tests/test_promoter_rollover_hold.py pins the parity)."""
-    return ROLLOVER_HOURS_BROKER
+    return _admissibility().fill_hour_of(basis)  # type: ignore[no-any-return]
 
 
 def save_sleeves(sleeves: list[dict]) -> None:
