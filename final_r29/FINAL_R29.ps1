@@ -164,10 +164,12 @@ $cb = [Delegate]::CreateDelegate([Net.Security.RemoteCertificateValidationCallba
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 # a read-only look at #158 with the box's read-only adopt account (the token is never printed)
 $ro = @{ Authorization = 'token ' + (Get-Content -Raw -LiteralPath (Join-Path "$($cfg.tokens)" 'adopt.token')).Trim() }
-$pr = Invoke-RestMethod -UseBasicParsing -Method GET -Uri "$api/repos/quant/quant/pulls/$PR" -Headers $ro
-if ("$($pr.head.sha)" -ne $Head) { Stop-Here "forge PR #$PR head is $($pr.head.sha), not $Head" }
-if ("$($pr.state)" -ne 'open') { Stop-Here "forge PR #$PR is $($pr.state)" }
-$ncom = [int]$pr.comments
+# (PowerShell variable names ignore case: a response named like the PR-number variable overwrote 158 in the 19:09Z run.)
+$prInfo = Invoke-RestMethod -UseBasicParsing -Method GET -Uri "$api/repos/quant/quant/pulls/$PR" -Headers $ro
+if ("$($prInfo.head.sha)" -ne $Head) { Stop-Here "forge PR #$PR head is $($prInfo.head.sha), not $Head" }
+if ("$($prInfo.state)" -ne 'open') { Stop-Here "forge PR #$PR is $($prInfo.state)" }
+if ("$PR" -ne '158') { Stop-Here "internal: `$PR is '$PR', not 158" }
+$ncom = [int]$prInfo.comments
 $ro = $null
 Say "inputs ok: every file matches its pinned sha256; pin t_hash $($PinT.Substring(0,12)) bootstrap $($PinB.Substring(0,12)); #$PR open at $($Head.Substring(0,12)) with $ncom comment(s)"
 
