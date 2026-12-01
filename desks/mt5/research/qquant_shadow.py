@@ -181,6 +181,12 @@ def main() -> int:
             _pts = None
         costs = Costs.from_symbol(meta.get(str(spec["symbol"]), {}), mult=2.0, spread_pts=_pts)
         row["spread_basis"] = "fill_hour" if _pts is not None else "pooled_median"
+        # THE HOURS IT FILLS IN (Audit 2a, 2026-12-01): a bare "fill_hour" basis named none, so
+        # every door read the clock as "not rollover"; admissibility.rollover_refusal reads this.
+        try:
+            row["fill_hours"] = sorted({int(pd.Timestamp(s.time).hour) for s in signals})
+        except Exception:
+            row.pop("fill_hours", None)
         result = run_backtest(h1, signals, costs)
         trades = [trade for trade in result.trades
                   if pd.Timestamp(trade.entry_time).tz_convert("UTC") > frozen_at]
