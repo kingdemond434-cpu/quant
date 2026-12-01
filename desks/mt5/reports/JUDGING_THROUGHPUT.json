@@ -1,21 +1,21 @@
 {
- "at": "2026-12-01T20:56:17+00:00",
+ "at": "2026-12-01T22:13:01+00:00",
  "status": "MEASURED",
  "box": {
   "cores": 18,
   "market_closed": false,
   "source": "GlobalMemoryStatusEx",
   "total_phys_mb": 98297,
-  "free_phys_mb": 63300,
+  "free_phys_mb": 72297,
   "commit_limit_mb": 262137,
-  "commit_free_mb": 138423,
+  "commit_free_mb": 177864,
   "cpu_source": "psutil",
-  "busy_other_cores": 14.12,
-  "busy_judge_cores": 0.04,
+  "busy_other_cores": 15.18,
+  "busy_judge_cores": 0.07,
   "cpu_sample_s": 1.0,
   "terminal_running": true,
   "gateway_running": true,
-  "n_python": 106,
+  "n_python": 86,
   "terminal_source": "psutil",
   "is_judging_box": true
  },
@@ -45,16 +45,16 @@
   "judge_env_torn_frames": 0,
   "judge_env_source": "GAUNTLET_PASSES.json",
   "source_at": "2026-12-01T13:15:44.176361+00:00",
-  "source_age_seconds": 27585.952211,
+  "source_age_seconds": 32203.312825,
   "file_at": "2026-12-01T13:49:59+00:00",
-  "file_age_seconds": 25531.128617,
+  "file_age_seconds": 30148.489215,
   "why": "backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
   "alarm": {
    "code": "BACKPRESSURE_STALE",
    "severity": "ALARM",
    "owner": "desks/mt5/research/gauntlet_backpressure.py",
-   "file_age_seconds": 25531.128617,
-   "sweep_age_seconds": 27585.952211,
+   "file_age_seconds": 30148.489215,
+   "sweep_age_seconds": 32203.312825,
    "max_age_seconds": 21600,
    "queue_reads": "UNMEASURED",
    "why": "the backpressure file itself has not been republished inside 6h: its producer is not running or not finishing"
@@ -71,7 +71,7 @@
   "shards_why": "the judge's fail-closed SHARD_PROTOCOL=2 partitions cell-local work across the measured worker allocation and computes program-level gates once on the union",
   "limiting_resource": "backlog_growing",
   "stood_down": false,
-  "why": "cores 15 (reserved 3), memory 41, commit 90 at 768MB a worker; the binding one is backlog_growing",
+  "why": "cores 15 (reserved 3), memory 47, commit 115 at 768MB a worker; the binding one is backlog_growing",
   "baseline": {
    "workers": 10,
    "memory_budget_mb": 8192.0,
@@ -95,14 +95,15 @@
    "changed_at": "2026-11-30T22:42:12+00:00",
    "regime_start": "2026-12-01T13:50:10+00:00",
    "sweep_ends": [
-    "2026-12-01T19:30:42+00:00"
+    "2026-12-01T19:30:42+00:00",
+    "2026-12-01T21:50:19+00:00"
    ],
    "baseline_vph": 39.95,
    "hold_left": 2,
    "state_written": true
   },
   "fresh_budget_s": 43200.0,
-  "fresh_budget_why": "task execution is unlimited; build step: measuring 43200s, 1 of 2 whole sweeps over 5.7 h",
+  "fresh_budget_why": "task execution is unlimited; build step: measuring 43200s, 2 of 2 whole sweeps over 8.0 h",
   "task_time_limit_s": 0.0,
   "task_time_limit_basis": "schtasks"
  },
@@ -128,12 +129,12 @@
    "status": "FAILED",
    "minutes": 1,
    "task": "MT5-Gauntlet",
-   "next_run_before": "12/1/2026 10:01:00 PM",
+   "next_run_before": "12/1/2026 11:16:00 PM",
    "attempts": [
     "attempt 1: TimeoutExpired: Command '['schtasks', '/Change', '/TN', 'MT5-Gauntlet', '/RI', '1', '/DU', '9999:59']' timed out after 30.0 seconds",
-    "attempt 2: TimeoutExpired: Command '['schtasks', '/Change', '/TN', 'MT5-Gauntlet', '/RI', '1', '/DU', '9999:59']' timed out after 58.68628859997261 seconds"
+    "attempt 2: TimeoutExpired: Command '['schtasks', '/Change', '/TN', 'MT5-Gauntlet', '/RI', '1', '/DU', '9999:59']' timed out after 58.396149300038815 seconds"
    ],
-   "why": "attempt 2: TimeoutExpired: Command '['schtasks', '/Change', '/TN', 'MT5-Gauntlet', '/RI', '1', '/DU', '9999:59']' timed out after 58.68628859997261 seconds",
+   "why": "attempt 2: TimeoutExpired: Command '['schtasks', '/Change', '/TN', 'MT5-Gauntlet', '/RI', '1', '/DU', '9999:59']' timed out after 58.396149300038815 seconds",
    "state_file": "C:\\opt\\quant\\desks\\mt5\\data\\gauntlet_cadence_state.json"
   },
   "process_env": {
@@ -146,8 +147,8 @@
    "code": "BACKPRESSURE_STALE",
    "severity": "ALARM",
    "owner": "desks/mt5/research/gauntlet_backpressure.py",
-   "file_age_seconds": 25531.128617,
-   "sweep_age_seconds": 27585.952211,
+   "file_age_seconds": 30148.489215,
+   "sweep_age_seconds": 32203.312825,
    "max_age_seconds": 21600,
    "queue_reads": "UNMEASURED",
    "why": "the backpressure file itself has not been republished inside 6h: its producer is not running or not finishing"
@@ -155,7 +156,7 @@
  ],
  "rule": "throughput is raised from OUTSIDE the sealed gauntlet, never by editing it; the plan is floored at the sealed baseline so this organ can never throttle the judge; the live terminal always wins and standing down means returning to that baseline, not below it",
  "rate": {
-  "at": "2026-12-01T20:55:30+00:00",
+  "at": "2026-12-01T22:12:27+00:00",
   "status": "MEASURED",
   "verdicts": {
    "status": "MEASURED",
@@ -192,12 +193,12 @@
   "created": {
    "status": "MEASURED",
    "counts": {
-    "24h": 8938,
-    "7d": 55852
+    "24h": 8930,
+    "7d": 51062
    },
    "per_hour": {
-    "24h": 372.417,
-    "7d": 332.452
+    "24h": 372.083,
+    "7d": 303.94
    }
   },
   "verdicts_per_hour": 243.708,
@@ -206,7 +207,7 @@
   "first_judged_per_day": 1724.0,
   "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
   "coverage_backlog_fresh": false,
-  "created_per_day": 8938.0,
+  "created_per_day": 8930.0,
   "backlog": "UNMEASURED",
   "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
   "eta_to_drain": {
@@ -218,8 +219,8 @@
   "cores_basis": "fixed_reservation",
   "attempt": {
    "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-   "started_at": "2026-12-01T20:54:58+00:00",
-   "pid": 15492
+   "started_at": "2026-12-01T22:12:18+00:00",
+   "pid": 17628
   }
  },
  "blas_single_thread": {
@@ -258,11 +259,11 @@
    "cpu": "AMD64 AMD64 Family 23 Model 1 Stepping 2, AuthenticAMD"
   }
  },
- "measure_seconds": 83.4,
+ "measure_seconds": 44.1,
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-01T20:54:58+00:00",
-  "pid": 15492
+  "started_at": "2026-12-01T22:12:18+00:00",
+  "pid": 17628
  },
- "seconds": 173.6
+ "seconds": 134.3
 }

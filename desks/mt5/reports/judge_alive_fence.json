@@ -1,24 +1,24 @@
 {
- "generated_utc": "2026-12-01T20:54:57+00:00",
+ "generated_utc": "2026-12-01T22:12:01+00:00",
  "fence": "judge_alive",
  "verdict": "FAIL",
  "state": "FAIL",
- "why": "the judge STALLED (died_unrecorded) at 2026-12-01T19:31:25+00:00 in phase prewarm, 0 consecutive; no sweep has finished since: sweep pid 31780 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 8695s old in phase prewarm: it was killed from outside (OOM, reboot, hand kill) before",
+ "why": "the judge STALLED (died_unrecorded) at 2026-12-01T21:51:10+00:00 in phase plan, 1 consecutive; no sweep has finished since: sweep pid 25568 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 3570s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it",
  "checks": [
   {
    "metric": "judge_alive",
    "state": "FAIL",
    "stall": {
     "reason": "died_unrecorded",
-    "detail": "sweep pid 31780 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 8695s old in phase prewarm: it was killed from outside (OOM, reboot, hand kill) before it could record why",
-    "stalled_utc": "2026-12-01T19:31:25+00:00",
-    "phase": "prewarm",
+    "detail": "sweep pid 25568 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 3570s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it could record why",
+    "stalled_utc": "2026-12-01T21:51:10+00:00",
+    "phase": "plan",
     "shard": null,
-    "consecutive": 0,
-    "pid": 31780,
-    "lost_s": 11776.0
+    "consecutive": 1,
+    "pid": 25568,
+    "lost_s": 4827.0
    },
-   "why": "the judge STALLED (died_unrecorded) at 2026-12-01T19:31:25+00:00 in phase prewarm, 0 consecutive; no sweep has finished since: sweep pid 31780 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 8695s old in phase prewarm: it was killed from outside (OOM, reboot, hand kill) before"
+   "why": "the judge STALLED (died_unrecorded) at 2026-12-01T21:51:10+00:00 in phase plan, 1 consecutive; no sweep has finished since: sweep pid 25568 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 3570s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it"
   },
   {
    "metric": "judge_stop",
