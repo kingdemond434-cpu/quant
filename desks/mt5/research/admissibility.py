@@ -59,24 +59,31 @@ def tick_priced_r(row: Mapping[str, Any]) -> float | None:
     return _finite(row.get("tick_priced_mean_r"))
 
 
+#: a written t must agree with mean / (sd / sqrt n) within this when n and sd are on the row
+TICK_T_AGREE = 0.1
+
+
 def tick_priced_t(row: Mapping[str, Any]) -> float | None:
-    """The t of the tick-priced series: `tick_priced_t` when written, else mean / (sd / sqrt n)
-    from `tick_priced_sd` and `tick_priced_n`; None when unreadable (never a default)."""
-    t = _finite(row.get("tick_priced_t"))
-    if t is not None:
-        return t
+    """The t of the tick-priced series, or None when unreadable or inconsistent (never a
+    default). Computed as mean / (sd / sqrt n) from `tick_priced_sd` and `tick_priced_n` when
+    they are present, and then a written `tick_priced_t` must agree within TICK_T_AGREE (a stale
+    t beside a refreshed mean never unlocks); else the written `tick_priced_t`."""
+    written = _finite(row.get("tick_priced_t"))
     m, sd = tick_priced_r(row), _finite(row.get("tick_priced_sd"))
     n = _finite(row.get("tick_priced_n"))
-    if m is None or sd is None or n is None or n < 2 or sd <= 0:
-        return None
-    return m / (sd / math.sqrt(n))
+    if m is not None and sd is not None and n is not None and n >= 2 and sd > 0:
+        t = m / (sd / math.sqrt(n))
+        if written is not None and abs(written - t) > TICK_T_AGREE:
+            return None
+        return t
+    return written
 
 
 def tick_unlocked(row: Mapping[str, Any]) -> bool:
-    """True only when the row's own tick-priced series has n >= TICK_MIN_N and t >= TICK_MIN_T
-    (and a finite mean)."""
-    n, t = _finite(row.get("tick_priced_n")), tick_priced_t(row)
-    return (tick_priced_r(row) is not None and n is not None and n >= TICK_MIN_N
+    """True only when the row's own tick-priced series has a mean > 0, n >= TICK_MIN_N and a
+    consistent t >= TICK_MIN_T."""
+    m, n, t = tick_priced_r(row), _finite(row.get("tick_priced_n")), tick_priced_t(row)
+    return (m is not None and m > 0 and n is not None and n >= TICK_MIN_N
             and t is not None and t >= TICK_MIN_T)
 
 

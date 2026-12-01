@@ -553,6 +553,39 @@ def load_fills(keys: Iterable[str], paths: Iterable[Path] = FILL_LEDGERS
     return out
 
 
+def attribution_health(path: Path = FILL_LEDGERS[1], *, now: datetime,
+                       window_h: int = 7 * 24) -> dict[str, Any]:
+    """Auto-detector for E8 fill attribution (Audit note 3 on ce5e15c65a): non-gold E8 closes in
+    the prop ledger over the window that carry no book key. Gold closes are the gold lane's own
+    and are not counted. A count above zero is an ATTRIBUTION FAULT (not a risk event): those
+    fills cannot judge their probe, so its fill leg reads UNMEASURED."""
+    cut = now - timedelta(hours=window_h)
+    total = missing = 0
+    try:
+        lines = path.read_text(encoding="utf-8", errors="replace").splitlines()
+    except OSError:
+        return {"status": "UNMEASURED", "why": f"{path.name} unreadable"}
+    for ln in lines:
+        try:
+            r = json.loads(ln)
+        except ValueError:
+            continue
+        if not isinstance(r, Mapping) or r.get("book") != "e8" \
+                or str(r.get("symbol") or "").upper() == "XAUUSD":
+            continue
+        t = _ts(r.get("exit_time_bound") or r.get("recorded_at"))
+        if t is None or t < cut:
+            continue
+        total += 1
+        missing += not r.get("key")
+    doc: dict[str, Any] = {"status": "MEASURED", "window_h": window_h, "e8_non_gold": total,
+                           "unattributed": missing}
+    if missing:
+        doc["fault"] = (f"{missing} of {total} non-gold E8 closes carry no book key: the fill "
+                        "leg cannot judge their probes (owner: e8_fills attribution)")
+    return doc
+
+
 # ----------------------------------------------------------------------------- tuning
 def tune(tuning: Mapping[str, Any], history: Iterable[Mapping[str, Any]]) -> dict[str, Any]:
     """New {t_in, alpha, why} from the scored outcomes. Pure. Each knob moves one step at a time
@@ -861,6 +894,7 @@ def run(shadow: Mapping[str, Any] | None = None, *, now: datetime | None = None,
     artifact, new_state, events = step(shadow, st, now=now, identities=identities,
                                        off=OFF.exists(), freeze_admits=freeze,
                                        fills=load_fills(live_keys))
+    artifact["fill_attribution"] = attribution_health(now=now)
     _atomic(STATE, new_state)
     _atomic(OUT, artifact)
     if events:

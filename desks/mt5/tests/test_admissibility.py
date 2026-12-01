@@ -62,6 +62,17 @@ def test_tick_unlock_is_the_standing_candidate_rule(over: dict, ok: bool) -> Non
     assert adm.tick_unlocked({**UNLOCK, **over}) is ok
 
 
+def test_a_stale_t_never_unlocks() -> None:
+    # a refreshed negative mean beside an old written t
+    assert not adm.tick_unlocked({**UNLOCK, "tick_priced_mean_r": -0.1})
+    assert not adm.tick_unlocked({**UNLOCK, "tick_priced_mean_r": 0.0})
+    # a written t that disagrees with mean / (sd / sqrt n) is refused
+    row = {"tick_priced_mean_r": 0.1, "tick_priced_n": 20, "tick_priced_sd": 0.15}
+    assert adm.tick_unlocked({**row, "tick_priced_t": 2.98})
+    assert not adm.tick_unlocked({**row, "tick_priced_t": 3.5})
+    assert adm.tick_priced_t({**row, "tick_priced_t": 3.5}) is None
+
+
 def test_a_positive_mean_alone_no_longer_unlocks() -> None:
     for v in (0.0, 0.05, "0.1"):
         assert adm.tick_unlocked({"tick_priced_mean_r": v}) is False

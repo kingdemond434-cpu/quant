@@ -231,3 +231,20 @@ def test_load_fills_reads_keyed_rows_from_both_ledgers(tmp_path: Path) -> None:
     assert got[KEY][0]["entry_time"] == "2026-11-27T22:00:00+00:00"
     assert pt._ts(got[KEY][1]["entry_time"]) == datetime(2025, 11, 27, 22, 0, tzinfo=UTC)
     assert pt.load_fills([], paths=(a,)) == {}
+
+
+def test_attribution_health_flags_unkeyed_non_gold_e8_closes(tmp_path: Path) -> None:
+    p = tmp_path / "live_ledger_prop.jsonl"
+    at = (NOW - timedelta(hours=2)).isoformat()
+    old = (NOW - timedelta(days=30)).isoformat()
+    p.write_text("\n".join(json.dumps(r) for r in [
+        {"book": "e8", "symbol": "EURUSD", "key": KEY, "exit_time_bound": at},
+        {"book": "e8", "symbol": "AUDCAD", "key": None, "exit_time_bound": at},
+        {"book": "e8", "symbol": "XAUUSD", "key": None, "exit_time_bound": at},   # gold lane
+        {"book": "e8", "symbol": "GBPUSD", "key": None, "exit_time_bound": old},  # outside
+        {"book": "ftmo", "symbol": "EURUSD", "key": None, "exit_time_bound": at},
+    ]) + "\n")
+    h = pt.attribution_health(p, now=NOW)
+    assert (h["e8_non_gold"], h["unattributed"]) == (2, 1) and "AUDCAD" not in h["fault"]
+    assert "fault" not in pt.attribution_health(p, now=NOW, window_h=1)
+    assert pt.attribution_health(tmp_path / "absent", now=NOW)["status"] == "UNMEASURED"
