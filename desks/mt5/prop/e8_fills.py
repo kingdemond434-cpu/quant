@@ -194,7 +194,9 @@ def compose(closed: list[dict[str, Any]], pl_total: float | None, *, now: dateti
             "r_multiple": round(pl / risk, 4) if pl is not None and risk else None,
             "risk_status": risk_status or ("MEASURED: matched SENT intent" if risk else
                             "UNMEASURED: unknown symbol/contract or no single matching intent"),
-            "r_basis": "net P/L (balance delta) / (|entry - sent stop| x qty x contract)",
+            "r_basis": ("net P/L (balance delta) / the executor's risk_usd at send"
+                        if lane == "e8_sleeve" else
+                        "net P/L (balance delta) / (|entry - sent stop| x qty x contract)"),
             "quote_ccy": "USD", "position_id": c.get("id"), "account_kind": "prop"})
     return rows
 

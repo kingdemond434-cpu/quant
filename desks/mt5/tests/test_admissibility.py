@@ -53,8 +53,8 @@ UNLOCK = {"tick_priced_mean_r": 0.1, "tick_priced_n": 20, "tick_priced_t": 2.5}
     ({"tick_priced_t": math.inf}, False),
     ({"tick_priced_t": "x"}, False),
     ({"tick_priced_n": True}, False),
-    ({"tick_priced_t": None, "tick_priced_sd": 0.2}, True),      # t from sd: 0.1/(0.2/sqrt 20)
-    ({"tick_priced_t": None, "tick_priced_sd": 0.5}, False),     # t = 0.89
+    ({"tick_priced_t": None, "tick_priced_sd": 0.15}, True),     # t = 0.1/(0.15/sqrt 20) = 2.98
+    ({"tick_priced_t": None, "tick_priced_sd": 0.2}, False),     # t = 2.24
     ({"tick_priced_t": None, "tick_priced_sd": 0.0}, False),
     ({"tick_priced_t": None}, False),
 ])
