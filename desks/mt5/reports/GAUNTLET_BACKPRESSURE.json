@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T05:16:29+00:00",
+ "at": "2026-12-01T13:49:59+00:00",
  "windows": {
   "24h": {
    "hours": 24.0,
@@ -10648,16 +10648,16 @@
    "why": "seconds of FIRST-TIME cell building one sweep may spend; cached cells are free and are always all loaded"
   },
   "measured": {
-   "swept_at": "2026-11-30T03:35:25.925156+00:00",
-   "age_h": 25.68,
-   "n_cells": 87935,
-   "n_judged": 66184,
-   "n_unmeasured": 21751,
-   "n_cells_discovered": 1828767,
-   "n_cells_deferred_build_budget": 354048,
+   "swept_at": "2026-12-01T13:15:44.176361+00:00",
+   "age_h": 0.57,
+   "n_cells": 148239,
+   "n_judged": 87148,
+   "n_unmeasured": 61091,
+   "n_cells_discovered": 1881960,
+   "n_cells_deferred_build_budget": 312592,
    "n_cells_deferred_memory_budget": 0,
-   "memory_budget_mb": 13824.0,
-   "workers": 18,
+   "memory_budget_mb": 11520.0,
+   "workers": 15,
    "why": "cells judged by the LAST sweep: the per-pass capacity the desk actually has"
   }
  },
@@ -10775,16 +10775,16 @@
   "why": "report published before the registry write"
  },
  "core": {
-  "at": "2026-12-01T05:16:29+00:00",
+  "at": "2026-12-01T13:49:59+00:00",
   "inputs": {},
   "testing_24h": {
    "status": "MEASURED",
-   "verdicts": 0,
-   "cells_judged": 0,
-   "per_hour": 0.0,
-   "passed": 0,
+   "verdicts": 5849,
+   "cells_judged": 5849,
+   "per_hour": 243.708,
+   "passed": 4,
    "ledger": "READ",
-   "measured_at": "2026-12-01T05:16:29+00:00",
+   "measured_at": "2026-12-01T13:49:59+00:00",
    "source": "build_core"
   },
   "re_measured": [
