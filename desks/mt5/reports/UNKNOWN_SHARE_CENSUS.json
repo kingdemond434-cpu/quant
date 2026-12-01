@@ -2,16 +2,16 @@
   "label": "daily",
   "seed": 20260930,
   "docket": "C:\\opt\\quant\\desks\\mt5\\data\\hypotheses\\external_survivors.json",
-  "docket_unique_cells": 1828773,
+  "docket_unique_cells": 1883318,
   "sample": 6000,
   "overlay": [],
-  "complete": true,
-  "stage": "complete",
-  "utc_day": "2026-11-30",
-  "started_at": "2026-11-30T02:35:37+00:00",
-  "written_at": "2026-11-30T03:13:48+00:00",
-  "cells_planned": 6002,
-  "cells_visited": 6002,
+  "complete": false,
+  "stage": "siblings_minted",
+  "utc_day": "2026-12-01",
+  "started_at": "2026-12-01T13:45:47+00:00",
+  "written_at": "2026-12-01T13:47:08+00:00",
+  "cells_planned": 6004,
+  "cells_visited": 0,
   "judge": {
     "named_unknowns": true,
     "cell_lockbox_cut": true,
@@ -20,171 +20,68 @@
   },
   "coarse_proxy": false,
   "memory": {
-    "available_mb": 52278,
-    "rss_cap_mb": 13070,
-    "peak_rss_mb": 999
+    "available_mb": 67068,
+    "rss_cap_mb": 16767,
+    "peak_rss_mb": 560
   },
-  "lockbox_cut": "2022-05-25",
-  "lockbox_frac": 0.2,
-  "cells_carved_at_own_tail": 615,
-  "elapsed_s": 2285.2,
+  "lockbox_cut": null,
+  "lockbox_frac": null,
+  "cells_carved_at_own_tail": null,
+  "elapsed_s": 76.6,
   "siblings": {
     "status": "MEASURED",
-    "peerless_rows": 23,
-    "siblings": 2,
+    "peerless_rows": 35,
+    "siblings": 4,
     "unfilled_by_family": {
       "triangle": 16,
-      "correlation_regime": 4,
-      "relative_value": 1
+      "correlation_regime": 6,
+      "lead_lag": 5,
+      "relative_value": 1,
+      "pca_residual": 2,
+      "cross_asset_residual": 1
     }
   },
   "sampled_cells": {
-    "cells": 6000,
-    "gate0_rejected": {
-      "symbol_eligibility": 52
-    },
-    "preflight_refused": 2569,
-    "build_failed": 2,
-    "build_failed_by_reason": {
-      "family_raised:TypeError": 2
-    },
-    "deferred": 1522,
-    "judged_built": 1855,
-    "unknown": 349,
-    "unknown_share_of_judged": 0.1881,
-    "wilson95": [
-      0.171,
-      0.2066
-    ],
-    "unknown_by_reason": {
-      "no_signals": 240,
-      "too_rare": 45,
-      "short_history_after_cut": 38,
-      "lockbox_consumed_history": 26
-    },
-    "unknown_by_cause": {
-      "never_fires": 95,
-      "session_excludes_fire_hour": 68,
-      "input_absent:orderflow_imbalance": 41,
-      "short_history_after_cut": 38,
-      "input_absent:liquidity_regime": 36,
-      "too_rare": 34,
-      "lockbox_consumed_history": 26,
-      "session_thins_below_60": 11
-    },
-    "unknown_by_family": {
-      "formula": 64,
-      "orderflow_imbalance": 41,
-      "liquidity_regime": 36,
-      "session_range_breakout": 31,
-      "vol_transition": 19,
-      "overnight_drift": 16,
-      "event_reaction": 13,
-      "htf_anchor_trend": 13,
-      "regime_transition": 8,
-      "level_breakout": 6,
-      "alt_series_momentum": 6,
-      "joint_genome": 5,
-      "entry_conditioned": 5,
-      "execution_state": 5,
-      "jump": 5
-    },
-    "unknown_by_chart": {
-      "H1": 85,
-      "M30": 61,
-      "H4": 57,
-      "M15": 46,
-      "M5": 46,
-      "M1": 42,
-      "D1": 12
-    },
-    "judged_by_chart": {
-      "H1": 710,
-      "M30": 363,
-      "M15": 315,
-      "M5": 245,
-      "H4": 102,
-      "M1": 98,
-      "D1": 22
-    }
-  },
-  "sampled_plus_siblings": {
-    "cells": 6002,
-    "gate0_rejected": {
-      "symbol_eligibility": 52
-    },
-    "preflight_refused": 2569,
-    "build_failed": 2,
-    "build_failed_by_reason": {
-      "family_raised:TypeError": 2
-    },
-    "deferred": 1524,
-    "judged_built": 1855,
-    "unknown": 349,
-    "unknown_share_of_judged": 0.1881,
-    "wilson95": [
-      0.171,
-      0.2066
-    ],
-    "unknown_by_reason": {
-      "no_signals": 240,
-      "too_rare": 45,
-      "short_history_after_cut": 38,
-      "lockbox_consumed_history": 26
-    },
-    "unknown_by_cause": {
-      "never_fires": 95,
-      "session_excludes_fire_hour": 68,
-      "input_absent:orderflow_imbalance": 41,
-      "short_history_after_cut": 38,
-      "input_absent:liquidity_regime": 36,
-      "too_rare": 34,
-      "lockbox_consumed_history": 26,
-      "session_thins_below_60": 11
-    },
-    "unknown_by_family": {
-      "formula": 64,
-      "orderflow_imbalance": 41,
-      "liquidity_regime": 36,
-      "session_range_breakout": 31,
-      "vol_transition": 19,
-      "overnight_drift": 16,
-      "event_reaction": 13,
-      "htf_anchor_trend": 13,
-      "regime_transition": 8,
-      "level_breakout": 6,
-      "alt_series_momentum": 6,
-      "joint_genome": 5,
-      "entry_conditioned": 5,
-      "execution_state": 5,
-      "jump": 5
-    },
-    "unknown_by_chart": {
-      "H1": 85,
-      "M30": 61,
-      "H4": 57,
-      "M15": 46,
-      "M5": 46,
-      "M1": 42,
-      "D1": 12
-    },
-    "judged_by_chart": {
-      "H1": 710,
-      "M30": 363,
-      "M15": 315,
-      "M5": 245,
-      "H4": 102,
-      "M1": 98,
-      "D1": 22
-    }
-  },
-  "siblings_only": {
-    "cells": 2,
+    "cells": 0,
     "gate0_rejected": {},
     "preflight_refused": 0,
     "build_failed": 0,
     "build_failed_by_reason": {},
-    "deferred": 2,
+    "deferred": 0,
+    "judged_built": 0,
+    "unknown": 0,
+    "unknown_share_of_judged": null,
+    "wilson95": null,
+    "unknown_by_reason": {},
+    "unknown_by_cause": {},
+    "unknown_by_family": {},
+    "unknown_by_chart": {},
+    "judged_by_chart": {}
+  },
+  "sampled_plus_siblings": {
+    "cells": 0,
+    "gate0_rejected": {},
+    "preflight_refused": 0,
+    "build_failed": 0,
+    "build_failed_by_reason": {},
+    "deferred": 0,
+    "judged_built": 0,
+    "unknown": 0,
+    "unknown_share_of_judged": null,
+    "wilson95": null,
+    "unknown_by_reason": {},
+    "unknown_by_cause": {},
+    "unknown_by_family": {},
+    "unknown_by_chart": {},
+    "judged_by_chart": {}
+  },
+  "siblings_only": {
+    "cells": 0,
+    "gate0_rejected": {},
+    "preflight_refused": 0,
+    "build_failed": 0,
+    "build_failed_by_reason": {},
+    "deferred": 0,
     "judged_built": 0,
     "unknown": 0,
     "unknown_share_of_judged": null,
