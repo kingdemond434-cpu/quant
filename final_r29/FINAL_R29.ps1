@@ -154,8 +154,7 @@ $ro = @{ Authorization = 'token ' + (Get-Content -Raw -LiteralPath (Join-Path "$
 $pr = Invoke-RestMethod -UseBasicParsing -Method GET -Uri "$api/repos/quant/quant/pulls/$PR" -Headers $ro
 if ("$($pr.head.sha)" -ne $Head) { Stop-Here "forge PR #$PR head is $($pr.head.sha), not $Head" }
 if ("$($pr.state)" -ne 'open') { Stop-Here "forge PR #$PR is $($pr.state)" }
-$iss = Invoke-RestMethod -UseBasicParsing -Method GET -Uri "$api/repos/quant/quant/issues/$PR" -Headers $ro
-$ncom = [int]$iss.comments
+$ncom = [int]$pr.comments
 $ro = $null
 Say "inputs ok: every file matches its pinned sha256; pin t_hash $($PinT.Substring(0,12)) bootstrap $($PinB.Substring(0,12)); #$PR open at $($Head.Substring(0,12)) with $ncom comment(s)"
 
