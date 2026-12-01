@@ -1,57 +1,51 @@
 {
  "schema": 1,
- "started_at": "2026-11-30T22:41:24+00:00",
- "pid": 11824,
- "phase": "applied",
- "phase_at": "2026-11-30T22:43:43+00:00",
- "done": true,
+ "started_at": "2026-11-30T23:40:07+00:00",
+ "pid": 14452,
+ "phase": "written",
+ "phase_at": "2026-11-30T23:45:40+00:00",
+ "done": false,
  "phases": [
   {
    "phase": "started",
-   "at": "2026-11-30T22:41:24+00:00",
+   "at": "2026-11-30T23:40:07+00:00",
    "elapsed_s": 0.0
   },
   {
    "phase": "measure_box",
-   "at": "2026-11-30T22:41:24+00:00",
+   "at": "2026-11-30T23:40:07+00:00",
    "elapsed_s": 0.0
   },
   {
    "phase": "queue",
-   "at": "2026-11-30T22:41:40+00:00",
-   "elapsed_s": 16.9
+   "at": "2026-11-30T23:41:48+00:00",
+   "elapsed_s": 100.6
   },
   {
    "phase": "plan",
-   "at": "2026-11-30T22:41:41+00:00",
-   "elapsed_s": 17.0
+   "at": "2026-11-30T23:41:48+00:00",
+   "elapsed_s": 100.7
   },
   {
    "phase": "rate",
-   "at": "2026-11-30T22:41:41+00:00",
-   "elapsed_s": 17.0
+   "at": "2026-11-30T23:41:48+00:00",
+   "elapsed_s": 100.7
   },
   {
    "phase": "rate_written",
-   "at": "2026-11-30T22:42:12+00:00",
-   "elapsed_s": 48.6
+   "at": "2026-11-30T23:45:35+00:00",
+   "elapsed_s": 328.2
   },
   {
    "phase": "task_limit",
-   "at": "2026-11-30T22:42:13+00:00",
-   "elapsed_s": 49.1
+   "at": "2026-11-30T23:45:38+00:00",
+   "elapsed_s": 330.6
   },
   {
    "phase": "written",
-   "at": "2026-11-30T22:42:13+00:00",
-   "elapsed_s": 49.3
-  },
-  {
-   "phase": "applied",
-   "at": "2026-11-30T22:43:43+00:00",
-   "elapsed_s": 139.3
+   "at": "2026-11-30T23:45:40+00:00",
+   "elapsed_s": 333.2
   }
  ],
- "rule": "the phase named here is the one this pass ENTERED last; a marker newer than JUDGING_RATE.json's `at` past the leg budget is a pass that died there, and JUDGING_RATE.json reads STALE with that reason",
- "seconds": 139.3
+ "rule": "the phase named here is the one this pass ENTERED last; a marker newer than JUDGING_RATE.json's `at` past the leg budget is a pass that died there, and JUDGING_RATE.json reads STALE with that reason"
 }
