@@ -1,69 +1,64 @@
 {
-    "state_flow":  "FLOWING",
+    "state_flow":  "STALLED",
     "actions":  [
-                    "FAILING MT5-MoatRecorder: last result 1 twice in a row -- re-run",
-                    "STATE FLOW METER SILENT: reports\\BOX_STATE_FLOW.json is 5.1h old -- the publish_state leg is not running",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 5.1h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is 0.0h old but origin\u0027s newest box-published state is 328.7h old -- delivery is broken, the desk is not idle",
+                    "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 134.4h old -- delivery is broken, the desk is not idle | unpushed local commits: 1652 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-11-24T20:30:48.6470691+01:00 ABORT: BLOCKED_AUTH -- box state did not reach origin/claude/llm-auto-upgrade-verify-gcjac3 (no usable git credential)",
+                    "STATE FLOW PAGED: BOX STATE STALLED (verdict changed; delivered 0 of 0 armed)",
                     "ALERTS NOT ARMED: STALLED pages reach no one"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "fail.MT5-MoatRecorder":  {
-                                                "cpu":  1,
-                                                "at":  "2026-12-02T22:50:03.3995620+01:00"
-                                            },
                   "shadow_cycle.tree2.15704":  {
-                                                   "cpu":  1805.234375,
-                                                   "at":  "2026-12-02T22:50:03.3995620+01:00"
+                                                   "cpu":  2793.34375,
+                                                   "at":  "2026-12-02T23:20:04.0537943+01:00"
                                                }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  106.1,
+    "free_gb":  108.9,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  74600,
+                   "free_phys_mb":  67085,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
                                           "pid":  14916,
                                           "name":  "pf_allocator.py",
-                                          "commit_mb":  17888,
-                                          "rss_mb":  291
+                                          "commit_mb":  12617,
+                                          "rss_mb":  98
                                       },
                                       {
                                           "pid":  19656,
                                           "name":  "frontier_map.py",
-                                          "commit_mb":  6608,
-                                          "rss_mb":  224
+                                          "commit_mb":  6615,
+                                          "rss_mb":  272
                                       },
                                       {
                                           "pid":  26252,
                                           "name":  "run_sharded_gauntlet.py",
                                           "commit_mb":  5332,
-                                          "rss_mb":  98
+                                          "rss_mb":  116
                                       },
                                       {
-                                          "pid":  28264,
+                                          "pid":  21672,
                                           "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  4905,
-                                          "rss_mb":  497
+                                          "commit_mb":  4829,
+                                          "rss_mb":  3629
+                                      },
+                                      {
+                                          "pid":  16392,
+                                          "name":  "pf_allocator.py",
+                                          "commit_mb":  4303,
+                                          "rss_mb":  2843
                                       },
                                       {
                                           "pid":  6640,
                                           "name":  "python.exe",
-                                          "commit_mb":  4253,
+                                          "commit_mb":  4273,
                                           "rss_mb":  100
-                                      },
-                                      {
-                                          "pid":  10956,
-                                          "name":  "terminal64.exe",
-                                          "commit_mb":  3409,
-                                          "rss_mb":  319
                                       }
                                   ],
-                   "free_commit_mb":  153865
+                   "free_commit_mb":  150355
                },
-    "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-02T21:50:34.4076485Z"
+    "state_flow_watch":  "STALLED",
+    "checked_at":  "2026-12-02T22:20:46.7843268Z"
 }
