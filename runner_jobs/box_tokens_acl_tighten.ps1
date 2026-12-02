@@ -14,7 +14,10 @@ if (-not (New-Object Security.Principal.WindowsPrincipal($id)).IsInRole([Securit
 if (-not (Test-Path -LiteralPath $Dir -PathType Container)) { Stop-Here "missing: $Dir" }
 $AdminUser = New-Object Security.Principal.NTAccount("$env:COMPUTERNAME", 'Administrator')
 $AdminSid  = $AdminUser.Translate([Security.Principal.SecurityIdentifier]).Value
-if ($AdminSid -notmatch '-500$') { Stop-Here "local Administrator SID unexpected: $AdminSid" }
+# Measured 2026-12-02 (whoami /user): on this Cloudbase-Init image the account NAMED Administrator is an
+# ordinary local user, RID 1001; the built-in RID-500 is renamed cloudbase-admin and disabled. Pin the SID.
+$PinnedSid = 'S-1-5-21-3458943679-340620775-2030397264-1001'
+if ($AdminSid -ne $PinnedSid) { Stop-Here "local Administrator SID is not the pinned RID-1001 account: $AdminSid" }
 
 # ---- 1. pre-check: who reads box-tokens. Every task and service whose action/script mentions it.
 Write-Output '== PRE-CHECK: tasks and services that reference box-tokens or a forge token file =='
