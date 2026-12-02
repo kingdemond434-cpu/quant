@@ -1,0 +1,11 @@
+{
+ "file": "place_verdicts2.ps1",
+ "commit": "b77757d7a (claude/final-r25)",
+ "sha256": "5d101f5640d7cede3ac37556f37f4857ac6cbd751d10595086100b7ea803ec7b",
+ "line": "AUDIT CLEAR 5d101f5640d7cede3ac37556f37f4857ac6cbd751d10595086100b7ea803ec7b runner-job",
+ "conditions": [
+  "runs under QuantGuard-Runner as SYSTEM; no edits",
+  "stage C:\\Users\\Administrator\\verdict_stage2 only from packet_verdicts/ at b77757d7a; both pins verified equal to box_inbox/verdicts originals by Audit",
+  "on any STOP line: report it, do not retry by hand, do not edit a pin"
+ ]
+}
