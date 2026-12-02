@@ -1,12 +1,12 @@
 {
   "schema": "desk_health/1",
-  "checked_at": "2026-12-02T16:59:41+00:00",
+  "checked_at": "2026-12-02T17:18:15+00:00",
   "desk_root": "desks/mt5",
   "verdict": "PROBLEM",
   "counts": {
-    "OK": 12,
-    "PROBLEM": 10,
-    "UNKNOWN": 1
+    "OK": 13,
+    "PROBLEM": 8,
+    "UNKNOWN": 2
   },
   "findings": [
     {
@@ -17,12 +17,12 @@
     {
       "section": "SCHEDULED TASKS  (what drives the desk)",
       "level": "OK",
-      "message": "MT5-GatewayResident: Ready, last run 12/2/2026 5:59:41 PM, result 0 -- places and manages orders -- the money path"
+      "message": "MT5-GatewayResident: Ready, last run 12/2/2026 6:15:33 PM, result 0 -- places and manages orders -- the money path"
     },
     {
       "section": "SCHEDULED TASKS  (what drives the desk)",
       "level": "OK",
-      "message": "MT5-Hourly: Running, last run 12/2/2026 5:47:11 PM, result -2147020576 -- the hourly chain: health, mining, sync"
+      "message": "MT5-Hourly: Running, last run 12/2/2026 6:12:45 PM, result -2147020576 -- the hourly chain: health, mining, sync"
     },
     {
       "section": "SCHEDULED TASKS  (what drives the desk)",
@@ -32,7 +32,7 @@
     {
       "section": "SCHEDULED TASKS  (what drives the desk)",
       "level": "OK",
-      "message": "MT5-Gauntlet: Running, last run 12/2/2026 5:56:01 PM, result -2147020576 -- judges the docket and mints certificates"
+      "message": "MT5-Gauntlet: Running, last run 12/2/2026 6:16:01 PM, result -2147020576 -- judges the docket and mints certificates"
     },
     {
       "section": "RUNNING NOW",
@@ -51,53 +51,53 @@
     },
     {
       "section": "WHAT THE DESK HAS ACTUALLY PRODUCED",
-      "level": "PROBLEM",
-      "message": "data/gateway_state.json is 789.2h old (expected under 1h) -- the gateway, every pass has stopped producing"
+      "level": "OK",
+      "message": "data/gateway_state.json is 0.0h old -- the gateway, every pass"
     },
     {
       "section": "WHAT THE DESK HAS ACTUALLY PRODUCED",
       "level": "PROBLEM",
-      "message": "data/hypotheses/edge_search_results.json is 190.1h old (expected under 3h) -- the SEARCH leg has stopped producing"
+      "message": "data/hypotheses/edge_search_results.json is 190.4h old (expected under 3h) -- the SEARCH leg has stopped producing"
     },
     {
       "section": "WHAT THE DESK HAS ACTUALLY PRODUCED",
       "level": "PROBLEM",
-      "message": "data/hypotheses/orthogonal_candidates.json is 13.6h old (expected under 3h) -- the SWEEP leg has stopped producing"
+      "message": "data/hypotheses/orthogonal_candidates.json is 13.9h old (expected under 3h) -- the SWEEP leg has stopped producing"
     },
     {
       "section": "WHAT THE DESK HAS ACTUALLY PRODUCED",
       "level": "PROBLEM",
-      "message": "reports/UNIVERSAL_SURVIVORS.json is 7.8h old (expected under 6h) -- the gauntlet's canon has stopped producing"
+      "message": "reports/UNIVERSAL_SURVIVORS.json is 8.1h old (expected under 6h) -- the gauntlet's canon has stopped producing"
     },
     {
       "section": "WHAT THE DESK HAS ACTUALLY PRODUCED",
       "level": "PROBLEM",
-      "message": "reports/pf_allocation.json is 268.1h old (expected under 0h) -- the allocator has stopped producing"
+      "message": "reports/pf_allocation.json is 268.4h old (expected under 0h) -- the allocator has stopped producing"
     },
     {
       "section": "WHAT THE DESK HAS ACTUALLY PRODUCED",
       "level": "OK",
-      "message": "reports/BOX_STATE_FLOW.json is 0.3h old -- publish_state's delivery meter"
+      "message": "reports/BOX_STATE_FLOW.json is 0.6h old -- publish_state's delivery meter"
     },
     {
       "section": "WHAT THE DESK HAS ACTUALLY PRODUCED",
       "level": "OK",
-      "message": "reports/GATE_VERDICT_DIGEST.json is 0.3h old -- publish_state's gate verdict digest"
+      "message": "reports/GATE_VERDICT_DIGEST.json is 0.6h old -- publish_state's gate verdict digest"
     },
     {
       "section": "WHAT THE DESK HAS ACTUALLY PRODUCED",
       "level": "PROBLEM",
-      "message": "reports/markout.json is 79.9h old (expected under 26h) -- the fill markout leg (intents joined to deals) has stopped producing"
-    },
-    {
-      "section": "ARE THE BOX'S BARS AND TICKS FRESH  (data/BARS_STATE.json)",
-      "level": "OK",
-      "message": "newest bar 0.0h old (UTC 2026-12-02T16:45:00+00:00; bars_verdict MEASURED; limit 2h)"
+      "message": "reports/markout.json is 80.2h old (expected under 26h) -- the fill markout leg (intents joined to deals) has stopped producing"
     },
     {
       "section": "ARE THE BOX'S BARS AND TICKS FRESH  (data/BARS_STATE.json)",
       "level": "UNKNOWN",
-      "message": "newest tick 0.8h old (UTC 2026-12-02T15:58:14+00:00; tape_verdict PARTIAL; limit 2h), but only part of the tick store measured"
+      "message": "newest bar 0.6h old (UTC 2026-12-02T16:32:00+00:00; bars_verdict PARTIAL; limit 2h), but only part of the bar store measured"
+    },
+    {
+      "section": "ARE THE BOX'S BARS AND TICKS FRESH  (data/BARS_STATE.json)",
+      "level": "UNKNOWN",
+      "message": "newest tick age is UNMEASURED (tape_verdict UNMEASURED)"
     },
     {
       "section": "IS THE BOX'S STATE REACHING ORIGIN",
@@ -116,8 +116,8 @@
     },
     {
       "section": "CAN THE DESK TRADE  (data/GATEWAY_PAUSED, data/sleeves.json)",
-      "level": "PROBLEM",
-      "message": "data/GATEWAY_PAUSED is present -- the gateway trades nothing on any pass until it is lifted"
+      "level": "OK",
+      "message": "data/GATEWAY_PAUSED is absent -- the gateway is not paused"
     },
     {
       "section": "CAN THE DESK TRADE  (data/GATEWAY_PAUSED, data/sleeves.json)",
