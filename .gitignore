@@ -701,3 +701,5 @@ desks/mt5/data/counterparty_accounts.local*.tmp
 !desks/mt5/reports/FUNNEL.json
 # THE PRODUCER HEARTBEAT (2026-11-25, libs/ops/producer_heartbeat.py): published by sync_shadow_to_git $reportPaths.
 !desks/mt5/reports/PRODUCER_HEARTBEAT.json
+# THE FTMO INACTIVITY MONITOR (2026-12-02, organ MT5-FTMOInactivity): published by sync_shadow_to_git $reportPaths.
+!desks/mt5/reports/FTMO_INACTIVITY.json

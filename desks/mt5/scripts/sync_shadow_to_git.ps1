@@ -870,6 +870,9 @@ $reportPaths = @(
     # the producer heartbeat (libs/ops/producer_heartbeat.py): every leg, contracted box task and
     # intelligence seat with ONE named status and its evidence -- the off-box proof of production
     "desks/mt5/reports/PRODUCER_HEARTBEAT.json",
+    # the FTMO inactivity monitor (organ MT5-FTMOInactivity, 2026-12-02): days since the FTMO
+    # account last traded and the dated breach line, so the off-box scoreboard can read it
+    "desks/mt5/reports/FTMO_INACTIVITY.json",
     # MT5-LocalConvert's output (2026-11-25 triage: the box rewrites it hourly and the published
     # copy was frozen at 2026-09-12, so the census could only read it PUBLISH_STALE)
     "desks/mt5/data/hypotheses/local_candidates.json",
