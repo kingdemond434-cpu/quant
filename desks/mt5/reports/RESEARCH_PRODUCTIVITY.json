@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-02T08:46:11.150573+00:00",
+ "generated_utc": "2026-12-02T19:29:38.622450+00:00",
  "stages": {
   "intake": {
-   "files": 65552,
+   "files": 65675,
    "files_7d": 2230,
    "rows_recent_files": 3016
   },
@@ -32,8 +32,8 @@
    "candidates": 30560
   },
   "deepening": {
-   "queued": 731,
-   "decided_total": 72424,
+   "queued": 732,
+   "decided_total": 72478,
    "backlog": 0
   },
   "judged": {
@@ -50,38 +50,58 @@
    "certificates": 13460,
    "banned_family_certificates": 0,
    "forward_eligible_certificates": 13460,
-   "moat_backup_ledgers": 76,
+   "moat_backup_ledgers": 60,
    "moat_backup_ledgers_updated_7d": 0,
-   "clock_rows": 1034,
-   "clocks_ticked_24h": 1016,
-   "clocks_ticked_7d": 1017,
-   "last_tick": "2026-12-02T08:28:29+00:00",
-   "engine_silent_hours": 0.3,
+   "clock_rows": 13160,
+   "clocks_ticked_24h": 2174,
+   "clocks_ticked_7d": 2175,
+   "last_tick": "2026-12-02T19:28:39+00:00",
+   "engine_silent_hours": 0.0,
    "n_certificates": 13460,
-   "n_enrolled": 1039,
-   "n_accruing": 428,
-   "n_blocked": 20,
+   "n_enrolled": 13460,
+   "n_accruing": 12544,
+   "n_blocked": 314,
    "n_missing": 0,
    "n_overdue": 0,
    "n_dropped_at_admission": 0,
    "blocked_by_status": {
-    "BLOCKED_NO_BARS": 5,
-    "IDENTITY_BROKEN": 13,
-    "BLOCKED_TIER_S": 2
+    "IDENTITY_BROKEN": 305,
+    "BLOCKED_TIER_S": 2,
+    "BLOCKED_SLEEVE_ERROR": 7
    },
-   "census_at": "2026-12-02T04:23:02+00:00"
+   "census_at": "2026-12-02T17:45:04+00:00"
   },
   "recommendations": {
    "total": 784,
    "open": 216,
-   "open_median_age_days": 97.0
+   "open_median_age_days": 98.0
+  },
+  "judge": {
+   "evidence": "universal_gates_external.json",
+   "sweep_report": "universal_gates_external.json",
+   "lease_source": "scripts/check_judge_coverage.STALE_H",
+   "stale_after_hours": 6.0,
+   "newest_ledger_verdict_at": "2026-12-01T13:38:30+00:00",
+   "sweep_n_judged": 87148,
+   "sweep_report_mtime": "2026-12-01T13:39:16.416334+00:00",
+   "status": "MEASURED",
+   "newest_verdict_at": "2026-12-01T13:39:16.416334+00:00",
+   "age_hours": 29.8,
+   "silent": true
   }
  },
  "conversion": {
   "intake_to_compiled": 10.1326,
   "judged_to_certified": 0.0105,
-  "certified_to_forward": 0.0318,
-  "certified_to_clock": 0.0772
+  "certified_to_forward": 0.9319,
+  "certified_to_clock": 1.0
  },
- "bottleneck": "none obvious"
+ "bottleneck": "judge_silent",
+ "bottleneck_detail": {
+  "stage": "judge",
+  "evidence": "universal_gates_external.json",
+  "age_hours": 29.8,
+  "newest_verdict_at": "2026-12-01T13:39:16.416334+00:00",
+  "why": "the judge's newest activity is 29.8h old (2026-12-01T13:39:16.416334+00:00), past the 6h judge-coverage lease; evidence universal_gates_external.json"
+ }
 }
