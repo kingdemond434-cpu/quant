@@ -703,3 +703,8 @@ desks/mt5/data/counterparty_accounts.local*.tmp
 !desks/mt5/reports/PRODUCER_HEARTBEAT.json
 # THE FTMO INACTIVITY MONITOR (2026-12-02, organ MT5-FTMOInactivity): published by sync_shadow_to_git $reportPaths.
 !desks/mt5/reports/FTMO_INACTIVITY.json
+# THE FREE-MODEL CONVERSION LANES (research/conversion_lanes.py): listed in sync_shadow_to_git $reportPaths
+# but never allowlisted, so stage 1 dropped them (test_every_report_survives_gitignore, 2026-12-02).
+!desks/mt5/reports/CONVERSION_LANES.json
+!desks/mt5/reports/JUDGE_FEEDBACK.json
+!desks/mt5/reports/FREE_MODEL_ROUTES.json
