@@ -1,0 +1,12 @@
+{
+ "file": "carry_hold96.ps1",
+ "commit": "9fe97599c2 (claude/final-r25)",
+ "sha256": "8015c6c543e593c65e7a5eb0c38f43f74d10ca53b5a645ab9a9e7a2c166007af",
+ "line": "AUDIT CLEAR 8015c6c543e593c65e7a5eb0c38f43f74d10ca53b5a645ab9a9e7a2c166007af runner-job",
+ "conditions": [
+  "copies only the 96 sha-pinned Audit HOLD files into C:\\opt\\bridge\\quant\\drop_local\\verdicts; registers no task (no A.2 needed)",
+  "runs under QuantGuard-Runner as SYSTEM; exact sha; no edits",
+  "report OK copied/already_present and the inbox done/refused counts; a STOP is reported, not retried by hand"
+ ],
+ "verified": "GitHub copy == autonomy/runner copy (8015c6c5); all 96 embedded sha256 equal Audit's own -br files in box_inbox/verdicts (0 bad, 0 missing, 0 extra); verifies every source before any copy; never overwrites (stops on a differing existing file); reads back each copy"
+}
