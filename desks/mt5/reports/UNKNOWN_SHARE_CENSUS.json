@@ -6,12 +6,12 @@
   "sample": 6000,
   "overlay": [],
   "complete": false,
-  "stage": "siblings_minted",
+  "stage": "building",
   "utc_day": "2026-12-02",
   "started_at": "2026-12-02T08:20:39+00:00",
-  "written_at": "2026-12-02T08:22:18+00:00",
+  "written_at": "2026-12-02T08:46:25+00:00",
   "cells_planned": 6004,
-  "cells_visited": 0,
+  "cells_visited": 977,
   "judge": {
     "named_unknowns": true,
     "cell_lockbox_cut": true,
@@ -22,12 +22,12 @@
   "memory": {
     "available_mb": 71931,
     "rss_cap_mb": 17983,
-    "peak_rss_mb": 560
+    "peak_rss_mb": 814
   },
-  "lockbox_cut": null,
-  "lockbox_frac": null,
-  "cells_carved_at_own_tail": null,
-  "elapsed_s": 93.1,
+  "lockbox_cut": "2023-03-25",
+  "lockbox_frac": 0.2,
+  "cells_carved_at_own_tail": 109,
+  "elapsed_s": 1539.8,
   "siblings": {
     "status": "MEASURED",
     "peerless_rows": 35,
@@ -42,38 +42,122 @@
     }
   },
   "sampled_cells": {
-    "cells": 0,
-    "gate0_rejected": {},
-    "preflight_refused": 0,
+    "cells": 977,
+    "gate0_rejected": {
+      "symbol_eligibility": 70
+    },
+    "preflight_refused": 407,
     "build_failed": 0,
     "build_failed_by_reason": {},
     "deferred": 0,
-    "judged_built": 0,
-    "unknown": 0,
-    "unknown_share_of_judged": null,
-    "wilson95": null,
-    "unknown_by_reason": {},
+    "judged_built": 500,
+    "unknown": 106,
+    "unknown_share_of_judged": 0.212,
+    "wilson95": [
+      0.1784,
+      0.25
+    ],
+    "unknown_by_reason": {
+      "no_signals": 81,
+      "short_history_after_cut": 10,
+      "too_rare": 10,
+      "lockbox_consumed_history": 5
+    },
     "unknown_by_cause": {},
-    "unknown_by_family": {},
-    "unknown_by_chart": {},
-    "judged_by_chart": {}
+    "unknown_by_family": {
+      "formula": 16,
+      "liquidity_regime": 16,
+      "orderflow_imbalance": 15,
+      "event_reaction": 5,
+      "session_range_breakout": 5,
+      "regime_transition": 5,
+      "joint_genome": 3,
+      "regime_split": 3,
+      "htf_anchor_trend": 3,
+      "comex_settlement": 3,
+      "alt_conditioned": 3,
+      "session_handoff": 3,
+      "vol_transition": 3,
+      "forced_flow": 2,
+      "level_breakout": 2
+    },
+    "unknown_by_chart": {
+      "H1": 32,
+      "M5": 18,
+      "M1": 14,
+      "M30": 13,
+      "H4": 12,
+      "M15": 11,
+      "D1": 6
+    },
+    "judged_by_chart": {
+      "H1": 206,
+      "M30": 91,
+      "M15": 73,
+      "M5": 71,
+      "M1": 30,
+      "H4": 23,
+      "D1": 6
+    }
   },
   "sampled_plus_siblings": {
-    "cells": 0,
-    "gate0_rejected": {},
-    "preflight_refused": 0,
+    "cells": 977,
+    "gate0_rejected": {
+      "symbol_eligibility": 70
+    },
+    "preflight_refused": 407,
     "build_failed": 0,
     "build_failed_by_reason": {},
     "deferred": 0,
-    "judged_built": 0,
-    "unknown": 0,
-    "unknown_share_of_judged": null,
-    "wilson95": null,
-    "unknown_by_reason": {},
+    "judged_built": 500,
+    "unknown": 106,
+    "unknown_share_of_judged": 0.212,
+    "wilson95": [
+      0.1784,
+      0.25
+    ],
+    "unknown_by_reason": {
+      "no_signals": 81,
+      "short_history_after_cut": 10,
+      "too_rare": 10,
+      "lockbox_consumed_history": 5
+    },
     "unknown_by_cause": {},
-    "unknown_by_family": {},
-    "unknown_by_chart": {},
-    "judged_by_chart": {}
+    "unknown_by_family": {
+      "formula": 16,
+      "liquidity_regime": 16,
+      "orderflow_imbalance": 15,
+      "event_reaction": 5,
+      "session_range_breakout": 5,
+      "regime_transition": 5,
+      "joint_genome": 3,
+      "regime_split": 3,
+      "htf_anchor_trend": 3,
+      "comex_settlement": 3,
+      "alt_conditioned": 3,
+      "session_handoff": 3,
+      "vol_transition": 3,
+      "forced_flow": 2,
+      "level_breakout": 2
+    },
+    "unknown_by_chart": {
+      "H1": 32,
+      "M5": 18,
+      "M1": 14,
+      "M30": 13,
+      "H4": 12,
+      "M15": 11,
+      "D1": 6
+    },
+    "judged_by_chart": {
+      "H1": 206,
+      "M30": 91,
+      "M15": 73,
+      "M5": 71,
+      "M1": 30,
+      "H4": 23,
+      "D1": 6
+    }
   },
   "siblings_only": {
     "cells": 0,

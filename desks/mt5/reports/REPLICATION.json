@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T06:48:32+00:00",
+ "at": "2026-12-02T08:49:40+00:00",
  "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
  "dry_run": false,
  "sharpe_metric_version": "daily-r-per-period-v2",
@@ -21,15 +21,15 @@
  "n": 16,
  "counts": {
   "REPLICATED": 0,
-  "MISMATCH": 8,
-  "UNMEASURED": 8
+  "MISMATCH": 3,
+  "UNMEASURED": 13
  },
  "verdicts": [
   {
    "lane": "certificate",
-   "key": "GBPJPY.formula.p=c72939b33a84d830",
-   "certificate": "external.GBPJPY.formula.p=c72939b33a84d830",
-   "fp": "6ac1de898d53e9dc",
+   "key": "GBPJPY.formula.p=48864a7a0b4fceaf",
+   "certificate": "external.GBPJPY.formula.p=48864a7a0b4fceaf",
+   "fp": "86d7566f924653e9",
    "symbol": "GBPJPY",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -41,9 +41,9 @@
   },
   {
    "lane": "certificate",
-   "key": "GBPJPY.formula.p=dad2d2da6d7028ce",
-   "certificate": "external.GBPJPY.formula.p=dad2d2da6d7028ce",
-   "fp": "885c3e2c13adf264",
+   "key": "GBPJPY.formula.p=298c0656a899c045",
+   "certificate": "external.GBPJPY.formula.p=298c0656a899c045",
+   "fp": "cf47fe4c40974c7f",
    "symbol": "GBPJPY",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -55,9 +55,9 @@
   },
   {
    "lane": "certificate",
-   "key": "GBPJPY.formula.p=a099fbcc524f7138",
-   "certificate": "external.GBPJPY.formula.p=a099fbcc524f7138",
-   "fp": "ae43921fcd4062f5",
+   "key": "GBPJPY.formula.p=ac771f530264bc63",
+   "certificate": "external.GBPJPY.formula.p=ac771f530264bc63",
+   "fp": "e770891d36746cf5",
    "symbol": "GBPJPY",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -69,9 +69,9 @@
   },
   {
    "lane": "certificate",
-   "key": "GBPJPY.formula.p=7eee342c5c00fcbe",
-   "certificate": "external.GBPJPY.formula.p=7eee342c5c00fcbe",
-   "fp": "72b07322b0da2eff",
+   "key": "GBPJPY.formula.p=0765f104fe87949f",
+   "certificate": "external.GBPJPY.formula.p=0765f104fe87949f",
+   "fp": "cb05a8b9093b1577",
    "symbol": "GBPJPY",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -83,9 +83,9 @@
   },
   {
    "lane": "certificate",
-   "key": "GBPJPY.formula.p=3673b2e539f6a5f7",
-   "certificate": "external.GBPJPY.formula.p=3673b2e539f6a5f7",
-   "fp": "bca2903750403ccd",
+   "key": "GBPJPY.formula.p=f3eefb4e869b9dca",
+   "certificate": "external.GBPJPY.formula.p=f3eefb4e869b9dca",
+   "fp": "b4049e2d7d673dcc",
    "symbol": "GBPJPY",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -97,9 +97,9 @@
   },
   {
    "lane": "certificate",
-   "key": "GBPJPY.formula.p=e1e206e18edc6f82",
-   "certificate": "external.GBPJPY.formula.p=e1e206e18edc6f82",
-   "fp": "eaacb238e05a0e4a",
+   "key": "GBPJPY.formula.p=acf0d9e91e2e06c4",
+   "certificate": "external.GBPJPY.formula.p=acf0d9e91e2e06c4",
+   "fp": "7b58845793ac0b51",
    "symbol": "GBPJPY",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -111,9 +111,9 @@
   },
   {
    "lane": "certificate",
-   "key": "GBPJPY.formula.p=33c5d654e978f425",
-   "certificate": "external.GBPJPY.formula.p=33c5d654e978f425",
-   "fp": "2a2e8cd3a12b2cb6",
+   "key": "GBPJPY.formula.p=4827a08cb1fc2ef9",
+   "certificate": "external.GBPJPY.formula.p=4827a08cb1fc2ef9",
+   "fp": "6838023534593163",
    "symbol": "GBPJPY",
    "family": "formula",
    "verdict": "UNMEASURED",
@@ -125,10 +125,10 @@
   },
   {
    "lane": "certificate",
-   "key": "GBPJPY.formula.p=f514d56d653f3cf3",
-   "certificate": "external.GBPJPY.formula.p=f514d56d653f3cf3",
-   "fp": "3cbd8820986ec27a",
-   "symbol": "GBPJPY",
+   "key": "GBPMXN.formula.p=cb067e28c1e95fba",
+   "certificate": "external.GBPMXN.formula.p=cb067e28c1e95fba",
+   "fp": "8e9510062b861205",
+   "symbol": "GBPMXN",
    "family": "formula",
    "verdict": "UNMEASURED",
    "why": [
@@ -139,12 +139,12 @@
   },
   {
    "lane": "forward",
-   "key": "CHFNOK.carry.asia#input_symbol=CHFNOK_session=ny",
+   "key": "CHFNOK.carry.asia@M15#input_symbol=CHFNOK",
    "symbol": "CHFNOK",
    "family": "carry",
    "verdict": "MISMATCH",
    "why": [
-    "the rebuild produced NO fill against 754 ledger trade(s)"
+    "the rebuild produced NO fill against 756 ledger trade(s)"
    ],
    "ours": {
     "n_fills": 0,
@@ -158,7 +158,7 @@
     "spec": "Side = the side with the larger nightly swap in money per lot (swap x point x contract_size, from the venue's latest recorded contract terms; any swap_mode but POINTS stands aside, as does a differential below min_edge_bp_per_day). On every bar from 5 x atr_n on where the mean bar range over atr_n bars is below its own median over 5 x atr_n bars (require_quiet), a signal at the bar close: stop stop_atr x ATR(atr_n), target rr x that, entry next open, time exit after hold_bars."
    },
    "theirs": {
-    "n_trades": 754,
+    "n_trades": 756,
     "cost_fields": {
      "spread_per_lot": 302.0,
      "commission_per_lot": 2.0,
@@ -166,21 +166,21 @@
      "quote_per_account": 10.82885,
      "swap_per_lot_per_night": 0.0
     },
-    "forward_start": "2026-10-07T11:59:23+00:00"
+    "forward_start": "2026-09-30T05:00:15+00:00"
    },
    "divergence": {
-    "n_ledger": 754,
+    "n_ledger": 756,
     "n_rebuilt": 0
    }
   },
   {
    "lane": "forward",
-   "key": "CHFNOK.carry.asia#input_symbol=GBPJPY_session=ny",
+   "key": "CHFNOK.carry.asia@M15#symbol=CHFNOK",
    "symbol": "CHFNOK",
    "family": "carry",
    "verdict": "MISMATCH",
    "why": [
-    "the rebuild produced NO fill against 754 ledger trade(s)"
+    "the rebuild produced NO fill against 756 ledger trade(s)"
    ],
    "ours": {
     "n_fills": 0,
@@ -194,7 +194,7 @@
     "spec": "Side = the side with the larger nightly swap in money per lot (swap x point x contract_size, from the venue's latest recorded contract terms; any swap_mode but POINTS stands aside, as does a differential below min_edge_bp_per_day). On every bar from 5 x atr_n on where the mean bar range over atr_n bars is below its own median over 5 x atr_n bars (require_quiet), a signal at the bar close: stop stop_atr x ATR(atr_n), target rr x that, entry next open, time exit after hold_bars."
    },
    "theirs": {
-    "n_trades": 754,
+    "n_trades": 756,
     "cost_fields": {
      "spread_per_lot": 302.0,
      "commission_per_lot": 2.0,
@@ -202,21 +202,21 @@
      "quote_per_account": 10.82885,
      "swap_per_lot_per_night": 0.0
     },
-    "forward_start": "2026-10-07T11:59:30+00:00"
+    "forward_start": "2026-09-30T05:00:21+00:00"
    },
    "divergence": {
-    "n_ledger": 754,
+    "n_ledger": 756,
     "n_rebuilt": 0
    }
   },
   {
    "lane": "forward",
-   "key": "CHFNOK.carry.asia#input_symbol=GBPJPY",
+   "key": "CHFNOK.carry.asia@M15",
    "symbol": "CHFNOK",
    "family": "carry",
    "verdict": "MISMATCH",
    "why": [
-    "the rebuild produced NO fill against 754 ledger trade(s)"
+    "the rebuild produced NO fill against 756 ledger trade(s)"
    ],
    "ours": {
     "n_fills": 0,
@@ -230,7 +230,7 @@
     "spec": "Side = the side with the larger nightly swap in money per lot (swap x point x contract_size, from the venue's latest recorded contract terms; any swap_mode but POINTS stands aside, as does a differential below min_edge_bp_per_day). On every bar from 5 x atr_n on where the mean bar range over atr_n bars is below its own median over 5 x atr_n bars (require_quiet), a signal at the bar close: stop stop_atr x ATR(atr_n), target rr x that, entry next open, time exit after hold_bars."
    },
    "theirs": {
-    "n_trades": 754,
+    "n_trades": 756,
     "cost_fields": {
      "spread_per_lot": 302.0,
      "commission_per_lot": 2.0,
@@ -238,246 +238,146 @@
      "quote_per_account": 10.82885,
      "swap_per_lot_per_night": 0.0
     },
-    "forward_start": "2026-09-30T03:50:31+00:00"
+    "forward_start": "2026-09-30T03:50:41+00:00"
    },
    "divergence": {
-    "n_ledger": 754,
+    "n_ledger": 756,
     "n_rebuilt": 0
    }
   },
   {
    "lane": "forward",
-   "key": "CHFNOK.carry.asia#input_symbol=eBay_session=ny",
+   "key": "CHFNOK.macro_conditional.asia@M30#atr_n=20_regime_high=0.5_session=ny_side_in_high=1_ttl_bars=96",
    "symbol": "CHFNOK",
-   "family": "carry",
-   "verdict": "MISMATCH",
+   "family": "macro_conditional",
+   "verdict": "UNMEASURED",
    "why": [
-    "the rebuild produced NO fill against 754 ledger trade(s)"
+    "no written specification in the spec book for family 'macro_conditional'"
    ],
-   "ours": {
-    "n_fills": 0,
-    "pnl_R": 0,
-    "cost": {
-     "spread_per_lot": 2060.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 10.72187,
-     "basis": "universe_registry"
-    },
-    "spec": "Side = the side with the larger nightly swap in money per lot (swap x point x contract_size, from the venue's latest recorded contract terms; any swap_mode but POINTS stands aside, as does a differential below min_edge_bp_per_day). On every bar from 5 x atr_n on where the mean bar range over atr_n bars is below its own median over 5 x atr_n bars (require_quiet), a signal at the bar close: stop stop_atr x ATR(atr_n), target rr x that, entry next open, time exit after hold_bars."
-   },
-   "theirs": {
-    "n_trades": 754,
-    "cost_fields": {
-     "spread_per_lot": 302.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 100000.0,
-     "quote_per_account": 10.82885,
-     "swap_per_lot_per_night": 0.0
-    },
-    "forward_start": "2026-10-07T11:59:37+00:00"
-   },
-   "divergence": {
-    "n_ledger": 754,
-    "n_rebuilt": 0
-   }
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
   },
   {
    "lane": "forward",
-   "key": "CHFNOK.carry.asia#session=ny_symbol=CHFNOK",
+   "key": "CHFNOK.macro_conditional.asia@M30#atr_n=20_regime_high=0.5_side_in_high=1_ttl_bars=96",
    "symbol": "CHFNOK",
-   "family": "carry",
-   "verdict": "MISMATCH",
+   "family": "macro_conditional",
+   "verdict": "UNMEASURED",
    "why": [
-    "the rebuild produced NO fill against 754 ledger trade(s)"
+    "no written specification in the spec book for family 'macro_conditional'"
    ],
-   "ours": {
-    "n_fills": 0,
-    "pnl_R": 0,
-    "cost": {
-     "spread_per_lot": 2060.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 10.72187,
-     "basis": "universe_registry"
-    },
-    "spec": "Side = the side with the larger nightly swap in money per lot (swap x point x contract_size, from the venue's latest recorded contract terms; any swap_mode but POINTS stands aside, as does a differential below min_edge_bp_per_day). On every bar from 5 x atr_n on where the mean bar range over atr_n bars is below its own median over 5 x atr_n bars (require_quiet), a signal at the bar close: stop stop_atr x ATR(atr_n), target rr x that, entry next open, time exit after hold_bars."
-   },
-   "theirs": {
-    "n_trades": 754,
-    "cost_fields": {
-     "spread_per_lot": 302.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 100000.0,
-     "quote_per_account": 10.82885,
-     "swap_per_lot_per_night": 0.0
-    },
-    "forward_start": "2026-10-07T11:59:50+00:00"
-   },
-   "divergence": {
-    "n_ledger": 754,
-    "n_rebuilt": 0
-   }
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
   },
   {
    "lane": "forward",
-   "key": "CHFNOK.carry.asia#session=ny",
+   "key": "CHFNOK.macro_conditional.asia@M30#atr_n=20_regime_high=0.7_session=ny_side_in_high=1_ttl_bars=96",
    "symbol": "CHFNOK",
-   "family": "carry",
-   "verdict": "MISMATCH",
+   "family": "macro_conditional",
+   "verdict": "UNMEASURED",
    "why": [
-    "the rebuild produced NO fill against 754 ledger trade(s)"
+    "no written specification in the spec book for family 'macro_conditional'"
    ],
-   "ours": {
-    "n_fills": 0,
-    "pnl_R": 0,
-    "cost": {
-     "spread_per_lot": 2060.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 10.72187,
-     "basis": "universe_registry"
-    },
-    "spec": "Side = the side with the larger nightly swap in money per lot (swap x point x contract_size, from the venue's latest recorded contract terms; any swap_mode but POINTS stands aside, as does a differential below min_edge_bp_per_day). On every bar from 5 x atr_n on where the mean bar range over atr_n bars is below its own median over 5 x atr_n bars (require_quiet), a signal at the bar close: stop stop_atr x ATR(atr_n), target rr x that, entry next open, time exit after hold_bars."
-   },
-   "theirs": {
-    "n_trades": 754,
-    "cost_fields": {
-     "spread_per_lot": 302.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 100000.0,
-     "quote_per_account": 10.82885,
-     "swap_per_lot_per_night": 0.0
-    },
-    "forward_start": "2026-10-07T11:59:52+00:00"
-   },
-   "divergence": {
-    "n_ledger": 754,
-    "n_rebuilt": 0
-   }
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
   },
   {
    "lane": "forward",
-   "key": "CHFNOK.carry.asia#symbol=CHFNOK",
+   "key": "CHFNOK.macro_conditional.asia@M30#atr_n=20_regime_high=0.7_side_in_high=1_ttl_bars=96",
    "symbol": "CHFNOK",
-   "family": "carry",
-   "verdict": "MISMATCH",
+   "family": "macro_conditional",
+   "verdict": "UNMEASURED",
    "why": [
-    "the rebuild produced NO fill against 754 ledger trade(s)"
+    "no written specification in the spec book for family 'macro_conditional'"
    ],
-   "ours": {
-    "n_fills": 0,
-    "pnl_R": 0,
-    "cost": {
-     "spread_per_lot": 2060.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 10.72187,
-     "basis": "universe_registry"
-    },
-    "spec": "Side = the side with the larger nightly swap in money per lot (swap x point x contract_size, from the venue's latest recorded contract terms; any swap_mode but POINTS stands aside, as does a differential below min_edge_bp_per_day). On every bar from 5 x atr_n on where the mean bar range over atr_n bars is below its own median over 5 x atr_n bars (require_quiet), a signal at the bar close: stop stop_atr x ATR(atr_n), target rr x that, entry next open, time exit after hold_bars."
-   },
-   "theirs": {
-    "n_trades": 754,
-    "cost_fields": {
-     "spread_per_lot": 302.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 100000.0,
-     "quote_per_account": 10.82885,
-     "swap_per_lot_per_night": 0.0
-    },
-    "forward_start": "2026-09-30T03:50:40+00:00"
-   },
-   "divergence": {
-    "n_ledger": 754,
-    "n_rebuilt": 0
-   }
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
   },
   {
    "lane": "forward",
-   "key": "CHFNOK.carry.asia",
+   "key": "CHFNOK.macro_conditional.asia@M5",
    "symbol": "CHFNOK",
-   "family": "carry",
-   "verdict": "MISMATCH",
+   "family": "macro_conditional",
+   "verdict": "UNMEASURED",
    "why": [
-    "the rebuild produced NO fill against 754 ledger trade(s)"
+    "no written specification in the spec book for family 'macro_conditional'"
    ],
-   "ours": {
-    "n_fills": 0,
-    "pnl_R": 0,
-    "cost": {
-     "spread_per_lot": 2060.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 10.72187,
-     "basis": "universe_registry"
-    },
-    "spec": "Side = the side with the larger nightly swap in money per lot (swap x point x contract_size, from the venue's latest recorded contract terms; any swap_mode but POINTS stands aside, as does a differential below min_edge_bp_per_day). On every bar from 5 x atr_n on where the mean bar range over atr_n bars is below its own median over 5 x atr_n bars (require_quiet), a signal at the bar close: stop stop_atr x ATR(atr_n), target rr x that, entry next open, time exit after hold_bars."
-   },
-   "theirs": {
-    "n_trades": 754,
-    "cost_fields": {
-     "spread_per_lot": 302.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 100000.0,
-     "quote_per_account": 10.82885,
-     "swap_per_lot_per_night": 0.0
-    },
-    "forward_start": "2026-09-30T03:50:29+00:00"
-   },
-   "divergence": {
-    "n_ledger": 754,
-    "n_rebuilt": 0
-   }
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
   }
  ],
  "quarantined": [
-  "CHFNOK.carry.asia#input_symbol=CHFNOK_session=ny",
-  "CHFNOK.carry.asia#input_symbol=GBPJPY_session=ny",
-  "CHFNOK.carry.asia#input_symbol=GBPJPY",
-  "CHFNOK.carry.asia#input_symbol=eBay_session=ny",
-  "CHFNOK.carry.asia#session=ny_symbol=CHFNOK",
-  "CHFNOK.carry.asia#session=ny",
-  "CHFNOK.carry.asia#symbol=CHFNOK",
-  "CHFNOK.carry.asia"
+  "CHFNOK.carry.asia@M15#input_symbol=CHFNOK",
+  "CHFNOK.carry.asia@M15#symbol=CHFNOK",
+  "CHFNOK.carry.asia@M15"
  ],
  "unmeasured": [
   {
-   "what": "GBPJPY.formula.p=c72939b33a84d830",
+   "what": "GBPJPY.formula.p=48864a7a0b4fceaf",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "GBPJPY.formula.p=dad2d2da6d7028ce",
+   "what": "GBPJPY.formula.p=298c0656a899c045",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "GBPJPY.formula.p=a099fbcc524f7138",
+   "what": "GBPJPY.formula.p=ac771f530264bc63",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "GBPJPY.formula.p=7eee342c5c00fcbe",
+   "what": "GBPJPY.formula.p=0765f104fe87949f",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "GBPJPY.formula.p=3673b2e539f6a5f7",
+   "what": "GBPJPY.formula.p=f3eefb4e869b9dca",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "GBPJPY.formula.p=e1e206e18edc6f82",
+   "what": "GBPJPY.formula.p=acf0d9e91e2e06c4",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "GBPJPY.formula.p=33c5d654e978f425",
+   "what": "GBPJPY.formula.p=4827a08cb1fc2ef9",
    "why": "no written specification in the spec book for family 'formula'"
   },
   {
-   "what": "GBPJPY.formula.p=f514d56d653f3cf3",
+   "what": "GBPMXN.formula.p=cb067e28c1e95fba",
    "why": "no written specification in the spec book for family 'formula'"
+  },
+  {
+   "what": "CHFNOK.macro_conditional.asia@M30#atr_n=20_regime_high=0.5_session=ny_side_in_high=1_ttl_bars=96",
+   "why": "no written specification in the spec book for family 'macro_conditional'"
+  },
+  {
+   "what": "CHFNOK.macro_conditional.asia@M30#atr_n=20_regime_high=0.5_side_in_high=1_ttl_bars=96",
+   "why": "no written specification in the spec book for family 'macro_conditional'"
+  },
+  {
+   "what": "CHFNOK.macro_conditional.asia@M30#atr_n=20_regime_high=0.7_session=ny_side_in_high=1_ttl_bars=96",
+   "why": "no written specification in the spec book for family 'macro_conditional'"
+  },
+  {
+   "what": "CHFNOK.macro_conditional.asia@M30#atr_n=20_regime_high=0.7_side_in_high=1_ttl_bars=96",
+   "why": "no written specification in the spec book for family 'macro_conditional'"
+  },
+  {
+   "what": "CHFNOK.macro_conditional.asia@M5",
+   "why": "no written specification in the spec book for family 'macro_conditional'"
   }
  ],
  "recorded": {
-  "quarantined": 8,
-  "memory": 8,
-  "candidates": 4600
+  "quarantined": 3,
+  "memory": 3,
+  "candidates": 1725
  },
  "cursor": {
-  "forward": 925,
-  "at": "2026-12-01T14:46:53+00:00",
+  "forward": 933,
+  "at": "2026-12-02T06:48:32+00:00",
   "certificates": 1411
  },
  "notes": [],
@@ -502,17 +402,17 @@
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_H1.parquet"
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPMXN_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFNOK_M5.parquet"
   ],
   "why": "the lane is handed the written rule, the parameters, the data name and the cost terms; signal, fills, exits and costs are rebuilt here and never imported"
  },
- "seconds": 908.56
+ "seconds": 727.3
 }
