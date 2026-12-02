@@ -2,16 +2,16 @@
   "label": "daily",
   "seed": 20260930,
   "docket": "C:\\opt\\quant\\desks\\mt5\\data\\hypotheses\\external_survivors.json",
-  "docket_unique_cells": 1883318,
+  "docket_unique_cells": 1883329,
   "sample": 6000,
   "overlay": [],
-  "complete": true,
-  "stage": "complete",
-  "utc_day": "2026-12-01",
-  "started_at": "2026-12-01T13:45:47+00:00",
-  "written_at": "2026-12-01T14:21:01+00:00",
+  "complete": false,
+  "stage": "siblings_minted",
+  "utc_day": "2026-12-02",
+  "started_at": "2026-12-02T08:20:39+00:00",
+  "written_at": "2026-12-02T08:22:18+00:00",
   "cells_planned": 6004,
-  "cells_visited": 6004,
+  "cells_visited": 0,
   "judge": {
     "named_unknowns": true,
     "cell_lockbox_cut": true,
@@ -20,14 +20,14 @@
   },
   "coarse_proxy": false,
   "memory": {
-    "available_mb": 67068,
-    "rss_cap_mb": 16767,
-    "peak_rss_mb": 1020
+    "available_mb": 71931,
+    "rss_cap_mb": 17983,
+    "peak_rss_mb": 560
   },
-  "lockbox_cut": "2022-05-29",
-  "lockbox_frac": 0.2,
-  "cells_carved_at_own_tail": 579,
-  "elapsed_s": 2109.8,
+  "lockbox_cut": null,
+  "lockbox_frac": null,
+  "cells_carved_at_own_tail": null,
+  "elapsed_s": 93.1,
   "siblings": {
     "status": "MEASURED",
     "peerless_rows": 35,
@@ -42,152 +42,46 @@
     }
   },
   "sampled_cells": {
-    "cells": 6000,
-    "gate0_rejected": {
-      "symbol_eligibility": 70
-    },
-    "preflight_refused": 2490,
-    "build_failed": 2,
-    "build_failed_by_reason": {
-      "family_raised:TypeError": 2
-    },
-    "deferred": 1630,
-    "judged_built": 1808,
-    "unknown": 408,
-    "unknown_share_of_judged": 0.2257,
-    "wilson95": [
-      0.207,
-      0.2455
-    ],
-    "unknown_by_reason": {
-      "no_signals": 285,
-      "too_rare": 54,
-      "short_history_after_cut": 43,
-      "lockbox_consumed_history": 26
-    },
-    "unknown_by_cause": {
-      "never_fires": 109,
-      "session_excludes_fire_hour": 78,
-      "input_absent:orderflow_imbalance": 51,
-      "input_absent:liquidity_regime": 47,
-      "too_rare": 44,
-      "short_history_after_cut": 43,
-      "lockbox_consumed_history": 26,
-      "session_thins_below_60": 10
-    },
-    "unknown_by_family": {
-      "formula": 60,
-      "orderflow_imbalance": 51,
-      "liquidity_regime": 47,
-      "session_range_breakout": 27,
-      "vol_transition": 23,
-      "event_reaction": 15,
-      "overnight_drift": 14,
-      "htf_anchor_trend": 12,
-      "regime_transition": 9,
-      "regime_split": 8,
-      "comex_settlement": 8,
-      "alt_series_momentum": 8,
-      "london_close_momentum": 7,
-      "forced_flow": 6,
-      "level_breakout": 6
-    },
-    "unknown_by_chart": {
-      "H1": 144,
-      "H4": 58,
-      "M30": 57,
-      "M5": 43,
-      "M15": 42,
-      "M1": 39,
-      "D1": 25
-    },
-    "judged_by_chart": {
-      "H1": 744,
-      "M30": 327,
-      "M15": 285,
-      "M5": 225,
-      "H4": 103,
-      "M1": 89,
-      "D1": 35
-    }
-  },
-  "sampled_plus_siblings": {
-    "cells": 6004,
-    "gate0_rejected": {
-      "symbol_eligibility": 70
-    },
-    "preflight_refused": 2490,
-    "build_failed": 2,
-    "build_failed_by_reason": {
-      "family_raised:TypeError": 2
-    },
-    "deferred": 1634,
-    "judged_built": 1808,
-    "unknown": 408,
-    "unknown_share_of_judged": 0.2257,
-    "wilson95": [
-      0.207,
-      0.2455
-    ],
-    "unknown_by_reason": {
-      "no_signals": 285,
-      "too_rare": 54,
-      "short_history_after_cut": 43,
-      "lockbox_consumed_history": 26
-    },
-    "unknown_by_cause": {
-      "never_fires": 109,
-      "session_excludes_fire_hour": 78,
-      "input_absent:orderflow_imbalance": 51,
-      "input_absent:liquidity_regime": 47,
-      "too_rare": 44,
-      "short_history_after_cut": 43,
-      "lockbox_consumed_history": 26,
-      "session_thins_below_60": 10
-    },
-    "unknown_by_family": {
-      "formula": 60,
-      "orderflow_imbalance": 51,
-      "liquidity_regime": 47,
-      "session_range_breakout": 27,
-      "vol_transition": 23,
-      "event_reaction": 15,
-      "overnight_drift": 14,
-      "htf_anchor_trend": 12,
-      "regime_transition": 9,
-      "regime_split": 8,
-      "comex_settlement": 8,
-      "alt_series_momentum": 8,
-      "london_close_momentum": 7,
-      "forced_flow": 6,
-      "level_breakout": 6
-    },
-    "unknown_by_chart": {
-      "H1": 144,
-      "H4": 58,
-      "M30": 57,
-      "M5": 43,
-      "M15": 42,
-      "M1": 39,
-      "D1": 25
-    },
-    "judged_by_chart": {
-      "H1": 744,
-      "M30": 327,
-      "M15": 285,
-      "M5": 225,
-      "H4": 103,
-      "M1": 89,
-      "D1": 35
-    }
-  },
-  "siblings_only": {
-    "cells": 4,
+    "cells": 0,
     "gate0_rejected": {},
     "preflight_refused": 0,
     "build_failed": 0,
     "build_failed_by_reason": {},
-    "deferred": 4,
+    "deferred": 0,
+    "judged_built": 0,
+    "unknown": 0,
+    "unknown_share_of_judged": null,
+    "wilson95": null,
+    "unknown_by_reason": {},
+    "unknown_by_cause": {},
+    "unknown_by_family": {},
+    "unknown_by_chart": {},
+    "judged_by_chart": {}
+  },
+  "sampled_plus_siblings": {
+    "cells": 0,
+    "gate0_rejected": {},
+    "preflight_refused": 0,
+    "build_failed": 0,
+    "build_failed_by_reason": {},
+    "deferred": 0,
+    "judged_built": 0,
+    "unknown": 0,
+    "unknown_share_of_judged": null,
+    "wilson95": null,
+    "unknown_by_reason": {},
+    "unknown_by_cause": {},
+    "unknown_by_family": {},
+    "unknown_by_chart": {},
+    "judged_by_chart": {}
+  },
+  "siblings_only": {
+    "cells": 0,
+    "gate0_rejected": {},
+    "preflight_refused": 0,
+    "build_failed": 0,
+    "build_failed_by_reason": {},
+    "deferred": 0,
     "judged_built": 0,
     "unknown": 0,
     "unknown_share_of_judged": null,
