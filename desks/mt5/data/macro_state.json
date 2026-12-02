@@ -1,138 +1,522 @@
 {
- "updated": "2026-12-02T21:14:31.850075+00:00",
+ "updated": "2026-12-02T22:14:30.721747+00:00",
+ "cadence": {
+  "interval_s": 3600,
+  "max_age_h": 6.0,
+  "runs_under": "MT5-ResearchSupervisor (desks/mt5/ops/box_tasks.manifest) -> research_supervisor.py worker 'macro_desk'",
+  "published_by": "desks/mt5/scripts/sync_shadow_to_git.ps1 $reportPaths"
+ },
  "series": {
-  "UNRATE": {
-   "series": "UNRATE",
-   "ok": true,
-   "last": 4.0,
-   "last_date": "2025-01-01",
-   "z": -0.984541688380747
-  },
   "PAYEMS": {
    "series": "PAYEMS",
-   "ok": true,
-   "last": 159069.0,
-   "last_date": "2025-01-01",
-   "z": 1.73441873917903,
-   "mom": 0.21593792998012537
+   "ok": false,
+   "source": {
+    "route": "bls",
+    "native": "CES0000000001",
+    "publisher": "US BLS (CES)",
+    "status": "UNMEASURED",
+    "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt answered HTML (text/html)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
+    "fetched_at": null
+   },
+   "status": "UNMEASURED",
+   "reason": "UNMEASURED: robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt answered HTML (text/html)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass"
   },
-  "CPIAUCSL": {
-   "series": "CPIAUCSL",
-   "ok": true,
-   "last": 319.086,
-   "last_date": "2025-01-01",
-   "z": 2.262197268791182,
-   "mom_yoy": 0.7090840921264062
-  },
-  "CPILFESL": {
-   "series": "CPILFESL",
-   "ok": true,
-   "last": 324.739,
-   "last_date": "2025-01-01",
-   "z": 2.141835461725848,
-   "mom_yoy": 0.6661826577732168
-  },
-  "DFF": {
-   "series": "DFF",
-   "ok": true,
-   "last": 3.88,
-   "last_date": "2026-11-09",
-   "z": -0.2014213569053256
-  },
-  "UMCSENT": {
-   "series": "UMCSENT",
-   "ok": false
-  },
-  "DGS10": {
-   "series": "DGS10",
-   "ok": true,
-   "last": 4.88,
-   "last_date": "2026-11-09",
-   "z": -0.3156145274129496
-  },
-  "T10YIE": {
-   "series": "T10YIE",
-   "ok": false
-  },
-  "RETAILSMxSA": {
-   "series": "RETAILSMxSA",
-   "ok": false
-  },
-  "T5YIE": {
-   "series": "T5YIE",
-   "ok": false
-  },
-  "DFEDTARU": {
-   "series": "DFEDTARU",
-   "ok": false
+  "UNRATE": {
+   "series": "UNRATE",
+   "ok": false,
+   "source": {
+    "route": "bls",
+    "native": "LNS14000000",
+    "publisher": "US BLS (CPS)",
+    "status": "UNMEASURED",
+    "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt answered HTML (text/html)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
+    "fetched_at": null
+   },
+   "status": "UNMEASURED",
+   "reason": "UNMEASURED: robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt answered HTML (text/html)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass"
   },
   "INDPRO": {
    "series": "INDPRO",
-   "ok": true,
-   "last": 103.9506,
-   "last_date": "2026-09-30",
-   "z": 1.6102357131955023,
-   "mom": 0.07768626914320542
+   "ok": false,
+   "source": {
+    "route": "none",
+    "native": "",
+    "publisher": "",
+    "status": "BLOCKED_ON_TERMS",
+    "reason": "the FRED route is refused; the primary publisher (Federal Reserve Board data download) has no reader and no terms evidence in this repo (G.17). missed_growth: GROWTH_STATE runs without industrial output",
+    "fetched_at": null
+   },
+   "status": "BLOCKED_ON_TERMS",
+   "reason": "BLOCKED_ON_TERMS: the FRED route is refused; the primary publisher (Federal Reserve Board data download) has no reader and no terms evidence in this repo (G.17). missed_growth: GROWTH_STATE runs without industrial output"
+  },
+  "RSAFS": {
+   "series": "RSAFS",
+   "ok": false,
+   "source": {
+    "route": "none",
+    "native": "",
+    "publisher": "",
+    "status": "BLOCKED_ON_TERMS",
+    "reason": "the FRED route is refused; the primary publisher (Census MARTS) has no reader and no terms evidence in this repo. missed_growth: GROWTH_STATE runs without retail sales",
+    "fetched_at": null
+   },
+   "status": "BLOCKED_ON_TERMS",
+   "reason": "BLOCKED_ON_TERMS: the FRED route is refused; the primary publisher (Census MARTS) has no reader and no terms evidence in this repo. missed_growth: GROWTH_STATE runs without retail sales"
+  },
+  "UMCSENT": {
+   "series": "UMCSENT",
+   "ok": false,
+   "source": {
+    "route": "none",
+    "native": "",
+    "publisher": "",
+    "status": "BLOCKED_ON_TERMS",
+    "reason": "the FRED route is refused; the University of Michigan survey has no reader and no terms evidence in this repo. missed_growth: GROWTH_STATE runs without consumer sentiment",
+    "fetched_at": null
+   },
+   "status": "BLOCKED_ON_TERMS",
+   "reason": "BLOCKED_ON_TERMS: the FRED route is refused; the University of Michigan survey has no reader and no terms evidence in this repo. missed_growth: GROWTH_STATE runs without consumer sentiment"
+  },
+  "CPIAUCSL": {
+   "series": "CPIAUCSL",
+   "ok": false,
+   "source": {
+    "route": "bls",
+    "native": "CUSR0000SA0",
+    "publisher": "US BLS (CPI-U SA)",
+    "status": "UNMEASURED",
+    "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt answered HTML (text/html)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
+    "fetched_at": null
+   },
+   "status": "UNMEASURED",
+   "reason": "UNMEASURED: robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt answered HTML (text/html)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass"
+  },
+  "CPILFESL": {
+   "series": "CPILFESL",
+   "ok": false,
+   "source": {
+    "route": "bls",
+    "native": "CUSR0000SA0L1E",
+    "publisher": "US BLS (CPI-U core SA)",
+    "status": "UNMEASURED",
+    "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt answered HTML (text/html)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
+    "fetched_at": null
+   },
+   "status": "UNMEASURED",
+   "reason": "UNMEASURED: robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt answered HTML (text/html)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass"
+  },
+  "T10YIE": {
+   "series": "T10YIE",
+   "ok": false,
+   "source": {
+    "route": "none",
+    "native": "",
+    "publisher": "",
+    "status": "BLOCKED_ON_TERMS",
+    "reason": "the FRED route is refused; the primary publisher, home.treasury.gov, is HELD in libs/research/equivalence_ontology.TERMS_EVIDENCE (its site policies carry no reuse clause, read 2026-10-06). missed_growth: the US rates/curve/breakeven legs of POLICY_STATE, CURVE_T10Y2Y and INFLATION_STATE are UNMEASURED; gold/USD/index cells conditioned on them see no state (a gap, not a neutral reading)",
+    "fetched_at": null
+   },
+   "status": "BLOCKED_ON_TERMS",
+   "reason": "BLOCKED_ON_TERMS: the FRED route is refused; the primary publisher, home.treasury.gov, is HELD in libs/research/equivalence_ontology.TERMS_EVIDENCE (its site policies carry no reuse clause, read 2026-10-06). missed_growth: the US rates/curve/breakeven legs of POLICY_STATE, CURVE_T10Y2Y and INFLATION_STATE are UNMEASURED; gold/USD/index cells conditioned on them see no state (a gap, not a neutral reading)"
+  },
+  "T5YIE": {
+   "series": "T5YIE",
+   "ok": false,
+   "source": {
+    "route": "none",
+    "native": "",
+    "publisher": "",
+    "status": "BLOCKED_ON_TERMS",
+    "reason": "the FRED route is refused; the primary publisher, home.treasury.gov, is HELD in libs/research/equivalence_ontology.TERMS_EVIDENCE (its site policies carry no reuse clause, read 2026-10-06). missed_growth: the US rates/curve/breakeven legs of POLICY_STATE, CURVE_T10Y2Y and INFLATION_STATE are UNMEASURED; gold/USD/index cells conditioned on them see no state (a gap, not a neutral reading)",
+    "fetched_at": null
+   },
+   "status": "BLOCKED_ON_TERMS",
+   "reason": "BLOCKED_ON_TERMS: the FRED route is refused; the primary publisher, home.treasury.gov, is HELD in libs/research/equivalence_ontology.TERMS_EVIDENCE (its site policies carry no reuse clause, read 2026-10-06). missed_growth: the US rates/curve/breakeven legs of POLICY_STATE, CURVE_T10Y2Y and INFLATION_STATE are UNMEASURED; gold/USD/index cells conditioned on them see no state (a gap, not a neutral reading)"
+  },
+  "DFEDTARU": {
+   "series": "DFEDTARU",
+   "ok": false,
+   "source": {
+    "route": "none",
+    "native": "",
+    "publisher": "",
+    "status": "BLOCKED_ON_TERMS",
+    "reason": "the FRED route is refused; the primary publisher (NY Fed markets API) has no terms evidence on file, so it is HELD (fail closed, never inferred). missed_growth: POLICY_RATE, EFF_RATE, POLICY_STATE and LIQUIDITY_STATE are UNMEASURED; the policy-path tilt is absent, not neutral",
+    "fetched_at": null
+   },
+   "status": "BLOCKED_ON_TERMS",
+   "reason": "BLOCKED_ON_TERMS: the FRED route is refused; the primary publisher (NY Fed markets API) has no terms evidence on file, so it is HELD (fail closed, never inferred). missed_growth: POLICY_RATE, EFF_RATE, POLICY_STATE and LIQUIDITY_STATE are UNMEASURED; the policy-path tilt is absent, not neutral"
+  },
+  "DFF": {
+   "series": "DFF",
+   "ok": false,
+   "source": {
+    "route": "none",
+    "native": "",
+    "publisher": "",
+    "status": "BLOCKED_ON_TERMS",
+    "reason": "the FRED route is refused; the primary publisher (NY Fed markets API) has no terms evidence on file, so it is HELD (fail closed, never inferred). missed_growth: POLICY_RATE, EFF_RATE, POLICY_STATE and LIQUIDITY_STATE are UNMEASURED; the policy-path tilt is absent, not neutral",
+    "fetched_at": null
+   },
+   "status": "BLOCKED_ON_TERMS",
+   "reason": "BLOCKED_ON_TERMS: the FRED route is refused; the primary publisher (NY Fed markets API) has no terms evidence on file, so it is HELD (fail closed, never inferred). missed_growth: POLICY_RATE, EFF_RATE, POLICY_STATE and LIQUIDITY_STATE are UNMEASURED; the policy-path tilt is absent, not neutral"
   },
   "SOFR": {
    "series": "SOFR",
-   "ok": false
+   "ok": false,
+   "source": {
+    "route": "none",
+    "native": "",
+    "publisher": "",
+    "status": "BLOCKED_ON_TERMS",
+    "reason": "the FRED route is refused; the primary publisher (NY Fed markets API) has no terms evidence on file, so it is HELD (fail closed, never inferred). missed_growth: POLICY_RATE, EFF_RATE, POLICY_STATE and LIQUIDITY_STATE are UNMEASURED; the policy-path tilt is absent, not neutral",
+    "fetched_at": null
+   },
+   "status": "BLOCKED_ON_TERMS",
+   "reason": "BLOCKED_ON_TERMS: the FRED route is refused; the primary publisher (NY Fed markets API) has no terms evidence on file, so it is HELD (fail closed, never inferred). missed_growth: POLICY_RATE, EFF_RATE, POLICY_STATE and LIQUIDITY_STATE are UNMEASURED; the policy-path tilt is absent, not neutral"
   },
   "DGS2": {
    "series": "DGS2",
-   "ok": true,
-   "last": 4.56,
-   "last_date": "2026-11-09",
-   "z": -0.10741589382402489
+   "ok": false,
+   "source": {
+    "route": "none",
+    "native": "",
+    "publisher": "",
+    "status": "BLOCKED_ON_TERMS",
+    "reason": "the FRED route is refused; the primary publisher, home.treasury.gov, is HELD in libs/research/equivalence_ontology.TERMS_EVIDENCE (its site policies carry no reuse clause, read 2026-10-06). missed_growth: the US rates/curve/breakeven legs of POLICY_STATE, CURVE_T10Y2Y and INFLATION_STATE are UNMEASURED; gold/USD/index cells conditioned on them see no state (a gap, not a neutral reading)",
+    "fetched_at": null
+   },
+   "status": "BLOCKED_ON_TERMS",
+   "reason": "BLOCKED_ON_TERMS: the FRED route is refused; the primary publisher, home.treasury.gov, is HELD in libs/research/equivalence_ontology.TERMS_EVIDENCE (its site policies carry no reuse clause, read 2026-10-06). missed_growth: the US rates/curve/breakeven legs of POLICY_STATE, CURVE_T10Y2Y and INFLATION_STATE are UNMEASURED; gold/USD/index cells conditioned on them see no state (a gap, not a neutral reading)"
+  },
+  "DGS10": {
+   "series": "DGS10",
+   "ok": false,
+   "source": {
+    "route": "none",
+    "native": "",
+    "publisher": "",
+    "status": "BLOCKED_ON_TERMS",
+    "reason": "the FRED route is refused; the primary publisher, home.treasury.gov, is HELD in libs/research/equivalence_ontology.TERMS_EVIDENCE (its site policies carry no reuse clause, read 2026-10-06). missed_growth: the US rates/curve/breakeven legs of POLICY_STATE, CURVE_T10Y2Y and INFLATION_STATE are UNMEASURED; gold/USD/index cells conditioned on them see no state (a gap, not a neutral reading)",
+    "fetched_at": null
+   },
+   "status": "BLOCKED_ON_TERMS",
+   "reason": "BLOCKED_ON_TERMS: the FRED route is refused; the primary publisher, home.treasury.gov, is HELD in libs/research/equivalence_ontology.TERMS_EVIDENCE (its site policies carry no reuse clause, read 2026-10-06). missed_growth: the US rates/curve/breakeven legs of POLICY_STATE, CURVE_T10Y2Y and INFLATION_STATE are UNMEASURED; gold/USD/index cells conditioned on them see no state (a gap, not a neutral reading)"
   },
   "T10Y2Y": {
    "series": "T10Y2Y",
-   "ok": false
+   "ok": false,
+   "source": {
+    "route": "none",
+    "native": "",
+    "publisher": "",
+    "status": "BLOCKED_ON_TERMS",
+    "reason": "the FRED route is refused; the primary publisher, home.treasury.gov, is HELD in libs/research/equivalence_ontology.TERMS_EVIDENCE (its site policies carry no reuse clause, read 2026-10-06). missed_growth: the US rates/curve/breakeven legs of POLICY_STATE, CURVE_T10Y2Y and INFLATION_STATE are UNMEASURED; gold/USD/index cells conditioned on them see no state (a gap, not a neutral reading)",
+    "fetched_at": null
+   },
+   "status": "BLOCKED_ON_TERMS",
+   "reason": "BLOCKED_ON_TERMS: the FRED route is refused; the primary publisher, home.treasury.gov, is HELD in libs/research/equivalence_ontology.TERMS_EVIDENCE (its site policies carry no reuse clause, read 2026-10-06). missed_growth: the US rates/curve/breakeven legs of POLICY_STATE, CURVE_T10Y2Y and INFLATION_STATE are UNMEASURED; gold/USD/index cells conditioned on them see no state (a gap, not a neutral reading)"
   },
   "RRPONTSYD": {
    "series": "RRPONTSYD",
-   "ok": false
+   "ok": false,
+   "source": {
+    "route": "none",
+    "native": "",
+    "publisher": "",
+    "status": "BLOCKED_ON_TERMS",
+    "reason": "the FRED route is refused; the primary publisher (NY Fed markets API) has no terms evidence on file, so it is HELD (fail closed, never inferred). missed_growth: POLICY_RATE, EFF_RATE, POLICY_STATE and LIQUIDITY_STATE are UNMEASURED; the policy-path tilt is absent, not neutral",
+    "fetched_at": null
+   },
+   "status": "BLOCKED_ON_TERMS",
+   "reason": "BLOCKED_ON_TERMS: the FRED route is refused; the primary publisher (NY Fed markets API) has no terms evidence on file, so it is HELD (fail closed, never inferred). missed_growth: POLICY_RATE, EFF_RATE, POLICY_STATE and LIQUIDITY_STATE are UNMEASURED; the policy-path tilt is absent, not neutral"
   },
   "WALCL": {
    "series": "WALCL",
-   "ok": false
+   "ok": false,
+   "source": {
+    "route": "none",
+    "native": "",
+    "publisher": "",
+    "status": "BLOCKED_ON_TERMS",
+    "reason": "the FRED route is refused; the primary publisher (Federal Reserve Board data download) has no reader and no terms evidence in this repo (H.4.1). missed_growth: POLICY_RATE, EFF_RATE, POLICY_STATE and LIQUIDITY_STATE are UNMEASURED; the policy-path tilt is absent, not neutral",
+    "fetched_at": null
+   },
+   "status": "BLOCKED_ON_TERMS",
+   "reason": "BLOCKED_ON_TERMS: the FRED route is refused; the primary publisher (Federal Reserve Board data download) has no reader and no terms evidence in this repo (H.4.1). missed_growth: POLICY_RATE, EFF_RATE, POLICY_STATE and LIQUIDITY_STATE are UNMEASURED; the policy-path tilt is absent, not neutral"
   },
   "BAMLH0A0HYM2": {
    "series": "BAMLH0A0HYM2",
-   "ok": false
+   "ok": false,
+   "source": {
+    "route": "none",
+    "native": "",
+    "publisher": "",
+    "status": "BLOCKED_ON_TERMS",
+    "reason": "the FRED route is refused, and the index owner (ICE) refuses automated collection of its data. missed_growth: RISK_STATE runs without HY credit spread",
+    "fetched_at": null
+   },
+   "status": "BLOCKED_ON_TERMS",
+   "reason": "BLOCKED_ON_TERMS: the FRED route is refused, and the index owner (ICE) refuses automated collection of its data. missed_growth: RISK_STATE runs without HY credit spread"
   },
   "VIXCLS": {
    "series": "VIXCLS",
-   "ok": false
-  },
-  "GOLDAMGBD228NLBM": {
-   "series": "GOLDAMGBD228NLBM",
-   "ok": false
+   "ok": false,
+   "source": {
+    "route": "none",
+    "native": "",
+    "publisher": "",
+    "status": "BLOCKED_ON_TERMS",
+    "reason": "the FRED route is refused, and Cboe refuses automated collection of its data. missed_growth: RISK_STATE runs without implied vol",
+    "fetched_at": null
+   },
+   "status": "BLOCKED_ON_TERMS",
+   "reason": "BLOCKED_ON_TERMS: the FRED route is refused, and Cboe refuses automated collection of its data. missed_growth: RISK_STATE runs without implied vol"
   },
   "DCOILWTICO": {
    "series": "DCOILWTICO",
-   "ok": false
+   "ok": true,
+   "source": {
+    "route": "eia_xls",
+    "native": "RWTC",
+    "publisher": "US EIA (Cushing WTI spot, daily)",
+    "status": "MEASURED",
+    "reason": "fetched; terms: permitted by https://www.eia.gov/about/copyrights_reuse.php",
+    "fetched_at": "2026-12-02T22:14:24.235762+00:00"
+   },
+   "last": 86.72,
+   "last_date": "2026-12-01",
+   "frequency": "daily",
+   "age_days": 1,
+   "z": 1.2201992319489092,
+   "mom": 0.45821422565999664
   },
   "DTWEXBGS": {
    "series": "DTWEXBGS",
-   "ok": false
+   "ok": false,
+   "source": {
+    "route": "none",
+    "native": "",
+    "publisher": "",
+    "status": "BLOCKED_ON_TERMS",
+    "reason": "the FRED route is refused; the primary publisher (Federal Reserve Board data download) has no reader and no terms evidence in this repo (H.10). missed_growth: DOLLAR_STATE is UNMEASURED; USD-leg tilts are absent",
+    "fetched_at": null
+   },
+   "status": "BLOCKED_ON_TERMS",
+   "reason": "BLOCKED_ON_TERMS: the FRED route is refused; the primary publisher (Federal Reserve Board data download) has no reader and no terms evidence in this repo (H.10). missed_growth: DOLLAR_STATE is UNMEASURED; USD-leg tilts are absent"
   }
  },
  "states": {
-  "GROWTH_STATE": 0.787,
-  "INFLATION_STATE": 2.142,
+  "GROWTH_STATE": null,
+  "INFLATION_STATE": null,
   "LIQUIDITY_STATE": null,
   "RISK_STATE": null,
   "DOLLAR_STATE": null,
   "POLICY_RATE": null,
-  "EFF_RATE": 3.88,
+  "EFF_RATE": null,
   "CURVE_T10Y2Y": null,
   "GOLD_USD": null,
-  "WTI": null,
+  "WTI": 86.72,
   "POLICY_STATE": null,
   "POLICY_PATH_HAWKISH": false
  },
  "differentials": {
-  "US10Y": 4.88
- }
+  "US10Y": null
+ },
+ "differential_inputs": {
+  "CP0000EZ19M086NEST": {
+   "series": "CP0000EZ19M086NEST",
+   "ok": false,
+   "source": {
+    "route": "ecb_sdmx",
+    "native": "ICP.M.U2.N.000000.4.INX",
+    "publisher": "Eurostat HICP via ECB Data Portal",
+    "status": "MEASURED",
+    "reason": "fetched; terms: permitted by https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html, https://ec.europa.eu/eurostat/about-us/p",
+    "fetched_at": "2026-12-02T22:14:24.235762+00:00"
+   },
+   "last": 129.54,
+   "last_date": "2025-12-31",
+   "frequency": "monthly",
+   "age_days": 336,
+   "stale": true,
+   "reason": "stale: last observation 2025-12-31 is 336 days old, past the 75-day ceiling for a monthly series"
+  },
+  "JPNCPIALLMINMEI": {
+   "series": "JPNCPIALLMINMEI",
+   "ok": false,
+   "source": {
+    "route": "none",
+    "native": "",
+    "publisher": "",
+    "status": "BLOCKED_ON_TERMS",
+    "reason": "the FRED route is refused; no national-CPI reader for the primary publisher (e-Stat) exists in this repo. missed_growth: US_MINUS_JP_CPI_YOY is UNMEASURED",
+    "fetched_at": null
+   },
+   "status": "BLOCKED_ON_TERMS",
+   "reason": "BLOCKED_ON_TERMS: the FRED route is refused; no national-CPI reader for the primary publisher (e-Stat) exists in this repo. missed_growth: US_MINUS_JP_CPI_YOY is UNMEASURED"
+  }
+ },
+ "dropped": {
+  "GOLDAMGBD228NLBM": "LBMA gold fix withdrawn from FRED (its PM sibling GOLDPMGBD228NLBM 404'd, measured 2026-08-26 in research/fetch_sge_premium.py), and FRED is now refused for automated use in any case. No primary gold reader is permitted in the repo, so none is guessed: GOLD_USD stays null.",
+  "RETAILSMxSA": "not a FRED series id (no other organ or doc uses it; 14 straight null reads, 2026-10-21). Its concept is RSAFS, the Census advance retail sales series, which is now in GROWTH and BLOCKED_ON_TERMS like every other id without a permitted reader."
+ },
+ "blocked": {
+  "DGS2": {
+   "status": "BLOCKED_ON_TERMS",
+   "why": "the FRED route is refused; the primary publisher, home.treasury.gov, is HELD in libs/research/equivalence_ontology.TERMS_EVIDENCE (its site policies carry no reuse clause, read 2026-10-06)",
+   "missed_growth": "missed_growth: the US rates/curve/breakeven legs of POLICY_STATE, CURVE_T10Y2Y and INFLATION_STATE are UNMEASURED; gold/USD/index cells conditioned on them see no state (a gap, not a neutral reading)"
+  },
+  "DGS10": {
+   "status": "BLOCKED_ON_TERMS",
+   "why": "the FRED route is refused; the primary publisher, home.treasury.gov, is HELD in libs/research/equivalence_ontology.TERMS_EVIDENCE (its site policies carry no reuse clause, read 2026-10-06)",
+   "missed_growth": "missed_growth: the US rates/curve/breakeven legs of POLICY_STATE, CURVE_T10Y2Y and INFLATION_STATE are UNMEASURED; gold/USD/index cells conditioned on them see no state (a gap, not a neutral reading)"
+  },
+  "T10Y2Y": {
+   "status": "BLOCKED_ON_TERMS",
+   "why": "the FRED route is refused; the primary publisher, home.treasury.gov, is HELD in libs/research/equivalence_ontology.TERMS_EVIDENCE (its site policies carry no reuse clause, read 2026-10-06)",
+   "missed_growth": "missed_growth: the US rates/curve/breakeven legs of POLICY_STATE, CURVE_T10Y2Y and INFLATION_STATE are UNMEASURED; gold/USD/index cells conditioned on them see no state (a gap, not a neutral reading)"
+  },
+  "T10YIE": {
+   "status": "BLOCKED_ON_TERMS",
+   "why": "the FRED route is refused; the primary publisher, home.treasury.gov, is HELD in libs/research/equivalence_ontology.TERMS_EVIDENCE (its site policies carry no reuse clause, read 2026-10-06)",
+   "missed_growth": "missed_growth: the US rates/curve/breakeven legs of POLICY_STATE, CURVE_T10Y2Y and INFLATION_STATE are UNMEASURED; gold/USD/index cells conditioned on them see no state (a gap, not a neutral reading)"
+  },
+  "T5YIE": {
+   "status": "BLOCKED_ON_TERMS",
+   "why": "the FRED route is refused; the primary publisher, home.treasury.gov, is HELD in libs/research/equivalence_ontology.TERMS_EVIDENCE (its site policies carry no reuse clause, read 2026-10-06)",
+   "missed_growth": "missed_growth: the US rates/curve/breakeven legs of POLICY_STATE, CURVE_T10Y2Y and INFLATION_STATE are UNMEASURED; gold/USD/index cells conditioned on them see no state (a gap, not a neutral reading)"
+  },
+  "DFEDTARU": {
+   "status": "BLOCKED_ON_TERMS",
+   "why": "the FRED route is refused; the primary publisher (NY Fed markets API) has no terms evidence on file, so it is HELD (fail closed, never inferred)",
+   "missed_growth": "missed_growth: POLICY_RATE, EFF_RATE, POLICY_STATE and LIQUIDITY_STATE are UNMEASURED; the policy-path tilt is absent, not neutral"
+  },
+  "DFF": {
+   "status": "BLOCKED_ON_TERMS",
+   "why": "the FRED route is refused; the primary publisher (NY Fed markets API) has no terms evidence on file, so it is HELD (fail closed, never inferred)",
+   "missed_growth": "missed_growth: POLICY_RATE, EFF_RATE, POLICY_STATE and LIQUIDITY_STATE are UNMEASURED; the policy-path tilt is absent, not neutral"
+  },
+  "SOFR": {
+   "status": "BLOCKED_ON_TERMS",
+   "why": "the FRED route is refused; the primary publisher (NY Fed markets API) has no terms evidence on file, so it is HELD (fail closed, never inferred)",
+   "missed_growth": "missed_growth: POLICY_RATE, EFF_RATE, POLICY_STATE and LIQUIDITY_STATE are UNMEASURED; the policy-path tilt is absent, not neutral"
+  },
+  "RRPONTSYD": {
+   "status": "BLOCKED_ON_TERMS",
+   "why": "the FRED route is refused; the primary publisher (NY Fed markets API) has no terms evidence on file, so it is HELD (fail closed, never inferred)",
+   "missed_growth": "missed_growth: POLICY_RATE, EFF_RATE, POLICY_STATE and LIQUIDITY_STATE are UNMEASURED; the policy-path tilt is absent, not neutral"
+  },
+  "WALCL": {
+   "status": "BLOCKED_ON_TERMS",
+   "why": "the FRED route is refused; the primary publisher (Federal Reserve Board data download) has no reader and no terms evidence in this repo (H.4.1)",
+   "missed_growth": "missed_growth: POLICY_RATE, EFF_RATE, POLICY_STATE and LIQUIDITY_STATE are UNMEASURED; the policy-path tilt is absent, not neutral"
+  },
+  "INDPRO": {
+   "status": "BLOCKED_ON_TERMS",
+   "why": "the FRED route is refused; the primary publisher (Federal Reserve Board data download) has no reader and no terms evidence in this repo (G.17)",
+   "missed_growth": "missed_growth: GROWTH_STATE runs without industrial output"
+  },
+  "DTWEXBGS": {
+   "status": "BLOCKED_ON_TERMS",
+   "why": "the FRED route is refused; the primary publisher (Federal Reserve Board data download) has no reader and no terms evidence in this repo (H.10)",
+   "missed_growth": "missed_growth: DOLLAR_STATE is UNMEASURED; USD-leg tilts are absent"
+  },
+  "UMCSENT": {
+   "status": "BLOCKED_ON_TERMS",
+   "why": "the FRED route is refused; the University of Michigan survey has no reader and no terms evidence in this repo",
+   "missed_growth": "missed_growth: GROWTH_STATE runs without consumer sentiment"
+  },
+  "RSAFS": {
+   "status": "BLOCKED_ON_TERMS",
+   "why": "the FRED route is refused; the primary publisher (Census MARTS) has no reader and no terms evidence in this repo",
+   "missed_growth": "missed_growth: GROWTH_STATE runs without retail sales"
+  },
+  "BAMLH0A0HYM2": {
+   "status": "BLOCKED_ON_TERMS",
+   "why": "the FRED route is refused, and the index owner (ICE) refuses automated collection of its data",
+   "missed_growth": "missed_growth: RISK_STATE runs without HY credit spread"
+  },
+  "VIXCLS": {
+   "status": "BLOCKED_ON_TERMS",
+   "why": "the FRED route is refused, and Cboe refuses automated collection of its data",
+   "missed_growth": "missed_growth: RISK_STATE runs without implied vol"
+  },
+  "JPNCPIALLMINMEI": {
+   "status": "BLOCKED_ON_TERMS",
+   "why": "the FRED route is refused; no national-CPI reader for the primary publisher (e-Stat) exists in this repo",
+   "missed_growth": "missed_growth: US_MINUS_JP_CPI_YOY is UNMEASURED"
+  }
+ },
+ "sources": {
+  "bls": {
+   "status": "UNMEASURED",
+   "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt answered HTML (text/html)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
+   "fetched_at": null,
+   "series": [
+    "PAYEMS",
+    "UNRATE",
+    "CPIAUCSL",
+    "CPILFESL"
+   ]
+  },
+  "eia_xls": {
+   "status": "MEASURED",
+   "reason": "fetched; terms: permitted by https://www.eia.gov/about/copyrights_reuse.php",
+   "fetched_at": "2026-12-02T22:14:24.235762+00:00",
+   "series": [
+    "DCOILWTICO"
+   ]
+  },
+  "ecb_sdmx": {
+   "status": "MEASURED",
+   "reason": "fetched; terms: permitted by https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html, https://ec.europa.eu/eurostat/about-us/p",
+   "fetched_at": "2026-12-02T22:14:24.235762+00:00",
+   "series": [
+    "CP0000EZ19M086NEST"
+   ]
+  },
+  "alfred_vintages": {
+   "status": "BLOCKED_ON_TERMS",
+   "reason": "ALFRED (alfred.stlouisfed.org) is refused for automated use (ruling 2026-11-13)",
+   "missed_growth": "missed_growth: no new point-in-time vintages of PAYEMS/CPIAUCSL/DGS10; data/macro_pointintime keeps what it holds and grows no further",
+   "series": []
+  },
+  "yahoo_anchors": {
+   "status": "BLOCKED_ON_TERMS",
+   "reason": "Yahoo's terms forbid automated collection (ruling 2026-11-13)",
+   "missed_growth": "missed_growth: anchors DXY/VIX/TNX/GC/CL/SPX stop advancing; their history in cross_asset_anchors.pkl is kept, never erased",
+   "series": []
+  }
+ },
+ "coverage": {
+  "n": 21,
+  "ok": 1,
+  "stale": [],
+  "blocked_on_terms": [
+   "BAMLH0A0HYM2",
+   "DFEDTARU",
+   "DFF",
+   "DGS10",
+   "DGS2",
+   "DTWEXBGS",
+   "INDPRO",
+   "RRPONTSYD",
+   "RSAFS",
+   "SOFR",
+   "T10Y2Y",
+   "T10YIE",
+   "T5YIE",
+   "UMCSENT",
+   "VIXCLS",
+   "WALCL"
+  ],
+  "unmeasured": [
+   "CPIAUCSL",
+   "CPILFESL",
+   "PAYEMS",
+   "UNRATE"
+  ]
+ },
+ "status": "MEASURED"
 }
