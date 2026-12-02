@@ -1,0 +1,13 @@
+{
+ "file": "sleeves_strcert_null.ps1",
+ "commit": "0a2029b65 (claude/final-r25)",
+ "sha256": "1dbfe27dfca70d44e5906f2cece33ecb5afb84656dd52733c417c2b3933aa1be",
+ "line": "AUDIT CLEAR 1dbfe27dfca70d44e5906f2cece33ecb5afb84656dd52733c417c2b3933aa1be runner-job",
+ "conditions": [
+  "data-only: touches desks/mt5/data/sleeves.json (NON_CODE state) and nothing else; no task registered, so no A.2 read is required",
+  "runs under QuantGuard-Runner as SYSTEM; exact sha; no edits; run it once, at a time no hourly cycle leg (promoter, decay_monitor) is due",
+  "readback: SLEEVES_STRCERT DONE with exactly 1 CHANGED row; the next MT5-AllocatorFast pass exits 0; the row's certificate stays null on the next promoter pass. A STOP or a non-zero exit is reported, never retried by hand",
+  "stopgap only: retire when 92b8edbbc lands (release 34d); a new bare-string STANDBY row before then is reported to Audit, not patched by re-running this job without a fresh look"
+ ],
+ "residual": "the STOP check looks for promoter.py only; decay_monitor.py also rewrites sleeves.json, and a write by it inside this job's read->replace window (milliseconds) would be lost. Accepted for a one-shot run timed away from the hourly legs"
+}
