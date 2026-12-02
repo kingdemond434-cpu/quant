@@ -1,0 +1,10 @@
+{
+ "file": "diag_adopt_release.ps1",
+ "commit": "ae9f0adb2 (claude/final-r25)",
+ "sha256": "286af63e0affa075c4d7a290c2c0d438b9d9c8dbe146554cae9068a3b7fdb804",
+ "line": "AUDIT CLEAR 286af63e0affa075c4d7a290c2c0d438b9d9c8dbe146554cae9068a3b7fdb804 runner-job",
+ "conditions": [
+  "runs under QuantGuard-Runner as SYSTEM; exact sha; no edits; READ-ONLY (Get/Test/Select-String only, nothing executed from the guard tree)",
+  "the adopt log tail may carry account or money lines: its output goes only to the project-files mirror, never to the public GitHub repo"
+ ]
+}
