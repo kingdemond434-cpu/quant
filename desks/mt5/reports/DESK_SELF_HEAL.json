@@ -1,0 +1,61 @@
+{
+ "at": "2026-11-29T08:39:09+00:00",
+ "status": "DEGRADED",
+ "applied": true,
+ "findings": [
+  {
+   "check": "shadow",
+   "ok": true,
+   "detail": "581 sleeve(s) accruing, 1 missing, ENROLMENT_GAP",
+   "fixable": false
+  },
+  {
+   "check": "published state",
+   "ok": true,
+   "detail": "all 4 present",
+   "fixable": false
+  },
+  {
+   "check": "certification",
+   "ok": true,
+   "detail": "0 of 3120 cells cleared the battery",
+   "fixable": false
+  },
+  {
+   "check": "export",
+   "ok": false,
+   "detail": "aurum_findings.jsonl absent -- the daily export has not run, so Aurum's inbox cannot grow no matter how well its own transport works.",
+   "fixable": true
+  },
+  {
+   "check": "universe data",
+   "ok": true,
+   "detail": "246 instrument file(s), newest 0.0h old",
+   "fixable": false
+  },
+  {
+   "check": "disk",
+   "ok": true,
+   "detail": "169.4GB free (floor 5GB)",
+   "fixable": false
+  },
+  {
+   "check": "cadence",
+   "ok": false,
+   "detail": "midnight_report.json does not exist, so no organ's last-run time is recorded anywhere this check can read.",
+   "fixable": true
+  }
+ ],
+ "repairs": [
+  {
+   "action": "run MT5-Hourly",
+   "ok": true
+  },
+  {
+   "action": "run MT5-Gauntlet",
+   "ok": true
+  }
+ ],
+ "unrepaired": [],
+ "boundary": "research evidence producers may be re-run; promotion, capital, gates, deadman state and orders are outside this actuator"
+}
