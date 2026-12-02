@@ -1,14 +1,24 @@
 {
- "generated_utc": "2026-12-02T17:30:34+00:00",
+ "generated_utc": "2026-12-02T18:35:29+00:00",
  "fence": "judge_alive",
  "verdict": "FAIL",
  "state": "FAIL",
- "why": "sweep pid 19552 reads RUNNING but its heartbeat is 54 min old (> 10 min): the sweep's watchdog is wedged or the process was frozen",
+ "why": "the judge STALLED (died_unrecorded) at 2026-12-02T18:18:39+00:00 in phase merge_and_publish, 1 consecutive; no sweep has finished since: sweep pid 19552 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 6117s old in phase merge_and_publish: it was killed from outside (OOM, reboot, hand ki",
  "checks": [
   {
    "metric": "judge_alive",
    "state": "FAIL",
-   "why": "sweep pid 19552 reads RUNNING but its heartbeat is 54 min old (> 10 min): the sweep's watchdog is wedged or the process was frozen"
+   "stall": {
+    "reason": "died_unrecorded",
+    "detail": "sweep pid 19552 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 6117s old in phase merge_and_publish: it was killed from outside (OOM, reboot, hand kill) before it could record why",
+    "stalled_utc": "2026-12-02T18:18:39+00:00",
+    "phase": "merge_and_publish",
+    "shard": null,
+    "consecutive": 1,
+    "pid": 19552,
+    "lost_s": 67544.0
+   },
+   "why": "the judge STALLED (died_unrecorded) at 2026-12-02T18:18:39+00:00 in phase merge_and_publish, 1 consecutive; no sweep has finished since: sweep pid 19552 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 6117s old in phase merge_and_publish: it was killed from outside (OOM, reboot, hand ki"
   },
   {
    "metric": "judge_stop",
