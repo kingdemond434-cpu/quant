@@ -2,91 +2,22 @@
  "pid": 11904,
  "started_utc": "2026-11-23T18:11:02+00:00",
  "task_limit_s": 0.0,
- "sweeps": 17,
- "failures": 4,
+ "sweeps": 18,
+ "failures": 5,
  "lane_held": 8,
- "hung_kills": 6,
- "busy_seconds": 704194.3,
+ "hung_kills": 7,
+ "busy_seconds": 777785.8,
  "status": "SWEEPING",
  "longest_sweep_s": 305023.5,
- "consecutive_hangs": 1,
- "sweep_started_utc": "2026-12-01T21:50:49+00:00",
+ "consecutive_hangs": 2,
+ "sweep_started_utc": "2026-12-02T18:18:21+00:00",
  "hang_limit_s": 172800.0,
  "last_rc": 124,
- "last_sweep_s": 8361.6,
- "uptime_s": 704361.5,
- "last_sweep_ended_utc": "2026-12-01T21:50:19+00:00",
- "last_hung_utc": "2026-12-01T21:50:19+00:00",
+ "last_sweep_s": 73591.5,
+ "uptime_s": 777983.1,
+ "last_sweep_ended_utc": "2026-12-02T18:17:21+00:00",
+ "last_hung_utc": "2026-12-02T18:17:21+00:00",
  "killed_in_phase": {
-  "pid": 25568,
-  "sweep_started_utc": "2026-12-01T19:31:25+00:00",
-  "phases": {},
-  "phase": "plan",
-  "phase_started_utc": "2026-12-01T19:31:25+00:00",
-  "plan_steps": {
-   "lane_and_docket": 75.4,
-   "docket_grouping": 103.5,
-   "gate0": 120.2,
-   "preflight": 182.5
-  },
-  "plan_step": "cache_prune",
-  "plan_step_started_utc": "2026-12-01T19:39:26+00:00",
-  "plan_counts": {
-   "docket_rows": 1883743,
-   "unique_cells": 1883323,
-   "gate0_advance": 1862054
-  },
-  "plan_last_marker": "Build preflight: 794480 incomplete input/variant(s) conserved without spending build/gate compute; 1067574 executable cell(s) remain",
-  "wall_profile": {
-   "every_s": 10.0,
-   "depth": 6,
-   "authority": "report_only",
-   "phases": {
-    "plan": {
-     "samples": 428,
-     "top": [
-      {
-       "stack": "__init__.py:stat:659 < external_gauntlet.py:main:3613 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731 < run_sharded_gauntlet.py:_sweep_once:3622 < run_sharded_gauntlet.py:main:3601",
-       "n": 181,
-       "share": 0.423
-      },
-      {
-       "stack": "__init__.py:unlink:1047 < external_gauntlet.py:main:3614 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731 < run_sharded_gauntlet.py:_sweep_once:3622 < run_sharded_gauntlet.py:main:3601",
-       "n": 43,
-       "share": 0.1
-      },
-      {
-       "stack": "__init__.py:open:776 < __init__.py:read_text:792 < family_policy.py:banned_families:86 < family_policy.py:family_banned:102 < external_gauntlet.py:main:3685 < external_gauntlet.py:run_sharded:4844",
-       "n": 41,
-       "share": 0.096
-      },
-      {
-       "stack": "frontier_identity.py:cell_id:41 < external_gauntlet.py:_is_new:3671 < external_gauntlet.py:main:3705 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731 < run_sharded_gauntlet.py:_sweep_once:3622",
-       "n": 32,
-       "share": 0.075
-      },
-      {
-       "stack": "external_gauntlet.py:_bucket:3698 < external_gauntlet.py:main:3706 < external_gauntlet.py:run_sharded:4844 < run_sharded_gauntlet.py:_sweep_logged:3731 < run_sharded_gauntlet.py:_sweep_once:3622 < run_sharded_gauntlet.py:main:3601",
-       "n": 14,
-       "share": 0.033
-      }
-     ],
-     "process": {
-      "cpu_s": 945.7,
-      "page_faults": 12750266.0,
-      "read_bytes": 8318387018.0,
-      "write_bytes": 264431.0,
-      "sampled_s": 4270.0,
-      "rss_mb_max": 4114.3,
-      "cpu_share_of_wall": 0.221
-     }
-    }
-   }
-  }
- },
- "backoff_s": 30,
- "heartbeat_utc": "2026-12-02T18:15:31+00:00",
- "sweep_phase": {
   "pid": 19552,
   "sweep_started_utc": "2026-12-01T21:51:10+00:00",
   "phases": {
@@ -485,5 +416,23 @@
     }
    }
   }
+ },
+ "backoff_s": 60,
+ "heartbeat_utc": "2026-12-02T18:20:03+00:00",
+ "sweep_phase": {
+  "pid": 2940,
+  "sweep_started_utc": "2026-12-02T18:18:39+00:00",
+  "phases": {},
+  "phase": "plan",
+  "phase_started_utc": "2026-12-02T18:18:39+00:00",
+  "plan_steps": {
+   "lane_and_docket": 68.4
+  },
+  "plan_step": "docket_grouping",
+  "plan_step_started_utc": "2026-12-02T18:19:47+00:00",
+  "plan_counts": {
+   "docket_rows": 1883748
+  },
+  "plan_last_marker": "Loaded 1883748 external survivors by streaming census"
  }
 }
