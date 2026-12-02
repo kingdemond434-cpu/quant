@@ -1,0 +1,5 @@
+{
+ "branch": "claude/gold-multiwindow",
+ "line": "AUDIT HOLD e5730d232b01e5787d7bf6c141707691827c5836 merge",
+ "why": "INTERIM chained-landing hold (Audit 12-02 18:15Z): the CLEAR at this head covered it merged onto the LIVE of its day, not chained with ~75 other money PRs in one r28 push; superseded trains could re-introduce replaced code. Lifted per PR once merge-base and supersession are reviewed (box_inbox/review/MONEY_PRS_CLEARED.md)."
+}

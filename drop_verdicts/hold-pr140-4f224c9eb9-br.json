@@ -1,0 +1,5 @@
+{
+ "branch": "claude/session-ldn-ny",
+ "line": "AUDIT HOLD 4f224c9eb9ab9b9d29a7314367c5ae46a04403f7 merge",
+ "why": "INTERIM chained-landing hold (Audit 12-02 18:15Z): the CLEAR at this head covered it merged onto the LIVE of its day, not chained with ~75 other money PRs in one r28 push; superseded trains could re-introduce replaced code. Lifted per PR once merge-base and supersession are reviewed (box_inbox/review/MONEY_PRS_CLEARED.md)."
+}

@@ -1,0 +1,5 @@
+{
+ "branch": "claude/emergency-kill-rules",
+ "line": "AUDIT HOLD 494da46127fc5b98e28252de2d0af020f0e37e3f merge",
+ "why": "INTERIM chained-landing hold (Audit 12-02 18:15Z): the CLEAR at this head covered it merged onto the LIVE of its day, not chained with ~75 other money PRs in one r28 push; superseded trains could re-introduce replaced code. Lifted per PR once merge-base and supersession are reviewed (box_inbox/review/MONEY_PRS_CLEARED.md)."
+}

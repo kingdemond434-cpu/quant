@@ -1,0 +1,5 @@
+{
+ "branch": "claude/docket-supply-100k-sf",
+ "line": "AUDIT HOLD 60069d9d72cf87ae5b6ac358e7fb3a5c696b0581 merge",
+ "why": "INTERIM chained-landing hold (Audit 12-02 18:15Z): the CLEAR at this head covered it merged onto the LIVE of its day, not chained with ~75 other money PRs in one r28 push; superseded trains could re-introduce replaced code. Lifted per PR once merge-base and supersession are reviewed (box_inbox/review/MONEY_PRS_CLEARED.md)."
+}

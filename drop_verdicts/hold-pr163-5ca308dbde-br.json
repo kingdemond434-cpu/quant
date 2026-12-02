@@ -1,0 +1,5 @@
+{
+ "branch": "claude/pkt-gdd-zero-spread-quality-5ca308dbd",
+ "line": "AUDIT HOLD 5ca308dbde9f54617b1faa7731f13081ad950424 merge",
+ "why": "INTERIM chained-landing hold (Audit 12-02 18:15Z): the CLEAR at this head covered it merged onto the LIVE of its day, not chained with ~75 other money PRs in one r28 push; superseded trains could re-introduce replaced code. Lifted per PR once merge-base and supersession are reviewed (box_inbox/review/MONEY_PRS_CLEARED.md)."
+}

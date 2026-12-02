@@ -1,0 +1,5 @@
+{
+ "branch": "claude/depth-imbalance-cells-r2",
+ "line": "AUDIT HOLD bfa48d9807a04f91fcad1d8db89d923bd18e81cf merge",
+ "why": "INTERIM chained-landing hold (Audit 12-02 18:15Z): the CLEAR at this head covered it merged onto the LIVE of its day, not chained with ~75 other money PRs in one r28 push; superseded trains could re-introduce replaced code. Lifted per PR once merge-base and supersession are reviewed (box_inbox/review/MONEY_PRS_CLEARED.md)."
+}
