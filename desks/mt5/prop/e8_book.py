@@ -266,14 +266,40 @@ CORRELATED_BLOCKS: dict[str, str] = {"JPY": "JPY"}
 
 def block_of(symbol: str) -> str | None:
     """The correlation block `symbol` belongs to, or None when it is in no MEASURED block."""
-    sym = symbol.upper()
+    # The leg must be one of the two sides of an FX pair THE REGISTRY CALLS FX (R8 accessor
+    # `universe_policy.fx_legs`), not a substring of a longer name and not a six-letter index or
+    # commodity ticker, which a `len == 6` shape rule would sweep into a currency block.
+    legs = _fx_legs(symbol)
+    if legs is None:
+        return None
     for leg, name in CORRELATED_BLOCKS.items():
-        # The leg must be one of the two sides of a 6-character FX pair, not a substring of a
-        # longer instrument name, or an index whose ticker happens to contain the letters would
-        # be swept into a currency block it has nothing to do with.
-        if len(sym) == 6 and leg in (sym[:3], sym[3:]):
+        if leg in legs:
             return name
     return None
+
+
+def _fx_legs(symbol: str) -> tuple[str, str] | None:
+    """`research.universe_policy.fx_legs`, reached from this lane's own path. Never raises."""
+    try:
+        if str(DESK / "research") not in sys.path:
+            sys.path.insert(0, str(DESK / "research"))
+        from universe_policy import fx_legs
+        return fx_legs(symbol)
+    except Exception:
+        return None
+
+
+def _unmeasured_blocks(chosen: list[dict[str, Any]]) -> list[str]:
+    """`family:quote-leg` concentrations (two or more chosen FX sleeves of one family sharing a
+    quote leg) that sit in no MEASURED block. Legs come from the R8 accessor only."""
+    seen: dict[tuple[str, str], int] = {}
+    for r in chosen:
+        legs = _fx_legs(str(r.get("symbol") or ""))
+        if legs is None or legs[1] in CORRELATED_BLOCKS:
+            continue
+        key = (str(r.get("family")), legs[1])
+        seen[key] = seen.get(key, 0) + 1
+    return sorted(f"{fam}:{leg}" for (fam, leg), n in seen.items() if n > 1)
 
 
 #: Per-cell measured distribution: n, win_rate, exp_r, profit_factor, max_dd_r for every
@@ -511,13 +537,7 @@ def select(tradeable: set[str] | None = None, max_sleeves: int = MAX_SLEEVES,
         #: Concentrations this rule can SEE but has not measured, so has not acted on (L1.28a:
         #: unmeasured is a verdict, not a zero). Published so the next correlation measurement
         #: has a named target rather than being rediscovered.
-        "unmeasured_blocks": sorted({
-            f"{fam}:{leg}" for fam, leg in {
-                (r["family"], r["symbol"][3:]) for r in chosen if len(r["symbol"]) == 6}
-            if block_of("XXX" + leg) is None
-            and sum(1 for x in chosen
-                    if x["family"] == fam and len(x["symbol"]) == 6 and x["symbol"][3:] == leg) > 1
-        }),
+        "unmeasured_blocks": _unmeasured_blocks(chosen),
         "by_chart": {tf: sum(1 for x in chosen if str((x.get("params") or {}).get(
             "timeframe") or "H1").upper() == tf)
             for tf in sorted({str((x.get("params") or {}).get("timeframe") or "H1").upper()
