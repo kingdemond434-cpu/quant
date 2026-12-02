@@ -1,33 +1,33 @@
 {
- "at": "2026-12-02T15:31:03+00:00",
+ "at": "2026-12-02T15:46:03+00:00",
  "incidents": {
   "no_verdict": {
    "open": false,
-   "hours": 25.88,
-   "why": "no new verdict for 25.9h (last 2026-12-01T13:38:30+00:00, gate_verdict_ledger.jsonl); limit 36h"
+   "hours": 26.13,
+   "why": "no new verdict for 26.1h (last 2026-12-01T13:38:30+00:00, gate_verdict_ledger.jsonl); limit 36h"
   },
   "cores_idle": {
    "open": true,
    "low": true,
    "floor": 4.0,
    "docket_depth": null,
-   "busy_judge_cores": 0.04,
-   "busy_other_cores": 12.17,
-   "why": "judge tree at 0.04 cores (others 12.17) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 4.2h (limit 1h)",
+   "busy_judge_cores": 0.07,
+   "busy_other_cores": 13.51,
+   "why": "judge tree at 0.07 cores (others 13.51) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 4.4h (limit 1h)",
    "low_since": "2026-12-02T11:21:21+00:00",
-   "hours": 4.17
+   "hours": 4.42
   },
   "resident_dead": {
    "open": false,
-   "heartbeat_age_min": 0.3,
+   "heartbeat_age_min": 0.2,
    "pid_alive": true,
-   "why": "resident SWEEPING pid 11904: heartbeat 0.3 min old (limit 10), pid alive"
+   "why": "resident SWEEPING pid 11904: heartbeat 0.2 min old (limit 10), pid alive"
   },
   "sweep_overdue": {
    "open": false,
-   "hours": 17.68,
+   "hours": 17.93,
    "limit_h": 25.59,
-   "why": "17.7h since the last sweep ended (2026-12-01T21:50:19+00:00), status SWEEPING; limit 25.59h"
+   "why": "17.9h since the last sweep ended (2026-12-01T21:50:19+00:00), status SWEEPING; limit 25.59h"
   },
   "zero_judged_sweep": {
    "open": false,
@@ -39,11 +39,11 @@
    "why": "sweep child pid 19552 alive"
   },
   "phase_overrun": {
-   "open": false,
+   "open": true,
    "phase": "merge_and_publish",
-   "hours": 2.83,
+   "hours": 3.08,
    "known_phase": true,
-   "why": "sweep phase merge_and_publish has run 2.8h since 2026-12-02T12:41:07+00:00 (limit 3h)"
+   "why": "sweep phase merge_and_publish has run 3.1h since 2026-12-02T12:41:07+00:00 (limit 3h)"
   },
   "host_unreadable": {
    "open": false,
@@ -88,18 +88,24 @@
  "resident": {
   "status": "SWEEPING",
   "pid": 11904,
-  "heartbeat_utc": "2026-12-02T15:30:47+00:00",
+  "heartbeat_utc": "2026-12-02T15:45:49+00:00",
   "last_sweep_ended_utc": "2026-12-01T21:50:19+00:00",
   "last_rc": 124
  },
  "host": "trading box",
  "page": {
-  "sent": false,
+  "sent": true,
   "open": [
-   "cores_idle"
+   "cores_idle",
+   "phase_overrun"
   ],
-  "opened": [],
+  "opened": [
+   "phase_overrun"
+  ],
   "reminded": [],
-  "resolved": []
+  "resolved": [],
+  "title": "JUDGE STALLED: cores_idle, phase_overrun",
+  "armed": 0,
+  "delivered": 0
  }
 }
