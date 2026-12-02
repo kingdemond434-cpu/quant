@@ -1,0 +1,11 @@
+{
+ "file": "diag_adopt_release3.ps1",
+ "commit": "4f817062f (claude/final-r25)",
+ "sha256": "9b7ad210de19627aa937f3484108a3e7ce5a3d78aab9420698bc22eb5b483098",
+ "line": "AUDIT CLEAR 9b7ad210de19627aa937f3484108a3e7ce5a3d78aab9420698bc22eb5b483098 runner-job",
+ "conditions": [
+  "runs under QuantGuard-Runner as SYSTEM; exact sha; no edits",
+  "executes only what MT5-AdoptRelease already executes every 15 min as SYSTEM (the pinned python -c probe, its sitecustomize, and the git_acl.ps1 function file printed in full by diag 2); no git, no adoption",
+  "leftover empty stdout temp file in SYSTEM %TEMP% accepted; output to the project-files mirror only"
+ ]
+}
