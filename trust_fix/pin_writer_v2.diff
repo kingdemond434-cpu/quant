@@ -1,0 +1,88 @@
+--- trust_fix/pin_writer.orig.py	2026-12-02 06:43:49.084556483 +0000
++++ trust_fix/pin_writer.py	2026-12-02 06:47:04.087561039 +0000
+@@ -43,6 +43,7 @@
+ CHECKER_FILES = ("trust_check.py", "TRUST_SET.json", "pin_writer.py", "protect.py")
+ AUTHORIZE = re.compile(r"AUTHORIZE TRUST ([0-9a-f]{40})")
+ OWNER_LOGIN = "quant-admin"
++PASS_BUDGET_S = 9000  # 2.5 h: under the task's 3 h ExecutionTimeLimit, which would lose the pass
+ 
+ 
+ def _load_checker(folder: Path) -> Any:
+@@ -242,34 +243,58 @@
+             log(rlog, {"class": cls, "head": live, "t_hash": ht, "why": why,
+                        "undo": "revert the merge; the pin follows back (RESTORE)"})
+     pin["live"] = live
++    save_pin(pin_path, pin)  # checkpoint: LIVE is recorded even if the PR loop dies or times out
+     if forge is None:
+         def forge(path: str) -> Any:
+             return forge_get(cfg, path)
++    budget = float(cfg.get("pin_pass_budget_s") or PASS_BUDGET_S)
++    start = time.monotonic()
++    tkey = str(pin.get("t_hash") or "")
++    cache: dict[str, Any] = {k: v for k, v in (pin.get("verdict_cache") or {}).items()
++                             if k.startswith(f"{live}:") and k.endswith(f":{tkey}")}
++    # a cached verdict is valid only for the same (LIVE, head, pinned T); anything else is dropped
++    pin["verdict_cache"] = cache
+     prs = forge("/repos/quant/quant/pulls?state=open&limit=50") or []
+     for p in prs:
+         if (p.get("base") or {}).get("ref") != LIVE:
+             continue
++        if time.monotonic() - start > budget:
++            out.append(f"BUDGET pass stopped after {int(time.monotonic() - start)}s; the rest next pass")
++            log(rlog, {"class": "BUDGET", "live": live, "after_s": int(time.monotonic() - start)})
++            break
+         head = str((p.get("head") or {}).get("sha") or "")
+-        ok, cls, why, ht = tc.verdict(git, live, head, pin, policy)
+-        if ok or not ht:
+-            continue
+         n = p.get("number")
+-        if cls == "CONTRACT" and ht not in (pin.get("contract_tried") or {}):
+-            _c, _w, _m, areas = tc.classify_full(git, live, head, [], policy)
+-            passed, what = (suites or run_suites)(cfg, folder, head, areas, policy)
+-            pin.setdefault("contract_tried", {})[ht] = {"head": head, "ok": passed, "at": _now()}
+-            if passed:
+-                pin.setdefault("contract_ok", {})[ht] = areas
+-            out.append(f"PR #{n} CONTRACT {areas}: {'passed' if passed else 'FAILED'}")
+-            log(rlog, {"class": "CONTRACT", "pr": n, "head": head, "t_hash": ht,
+-                       "areas": areas, "ok": passed, "evidence": what[-200:]})
+-        if cls in ("TRUST", "CONTRACT") and ht not in (pin.get("authorized") or {}):
+-            c = owner_typed(forge(f"/repos/quant/quant/issues/{n}/comments?limit=50") or [], head)
+-            if c:
+-                pin.setdefault("authorized", {})[ht] = {"head": head, "pr": n,
+-                                                        "comment": c.get("id"), "at": _now()}
+-                out.append(f"PR #{n} AUTHORIZED by the owner at {head[:12]}")
+-                log(rlog, {"class": "AUTHORIZED", "pr": n, "head": head, "t_hash": ht})
++        try:
++            key = f"{live}:{head}:{tkey}"
++            if key in cache:
++                ok, cls, why, ht = cache[key]
++            else:
++                ok, cls, why, ht = tc.verdict(git, live, head, pin, policy)
++                cache[key] = [ok, cls, str(why)[:300], ht]
++            if ok or not ht:
++                continue
++            if cls == "CONTRACT" and ht not in (pin.get("contract_tried") or {}):
++                _c, _w, _m, areas = tc.classify_full(git, live, head, [], policy)
++                passed, what = (suites or run_suites)(cfg, folder, head, areas, policy)
++                pin.setdefault("contract_tried", {})[ht] = {"head": head, "ok": passed, "at": _now()}
++                if passed:
++                    pin.setdefault("contract_ok", {})[ht] = areas
++                out.append(f"PR #{n} CONTRACT {areas}: {'passed' if passed else 'FAILED'}")
++                log(rlog, {"class": "CONTRACT", "pr": n, "head": head, "t_hash": ht,
++                           "areas": areas, "ok": passed, "evidence": what[-200:]})
++            if cls in ("TRUST", "CONTRACT") and ht not in (pin.get("authorized") or {}):
++                c = owner_typed(forge(f"/repos/quant/quant/issues/{n}/comments?limit=50") or [], head)
++                if c:
++                    pin.setdefault("authorized", {})[ht] = {"head": head, "pr": n,
++                                                            "comment": c.get("id"), "at": _now()}
++                    out.append(f"PR #{n} AUTHORIZED by the owner at {head[:12]}")
++                    log(rlog, {"class": "AUTHORIZED", "pr": n, "head": head, "t_hash": ht})
++        except Exception as e:  # noqa: BLE001 -- one PR never costs the pass: record it, go on
++            out.append(f"ALERT PR #{n} at {head[:12]}: {type(e).__name__}: {str(e)[:200]}")
++            log(rlog, {"class": "ALERT", "pr": n, "head": head,
++                       "why": f"pin pass error {type(e).__name__}: {str(e)[:300]}"})
++        finally:
++            save_pin(pin_path, pin)  # checkpoint after every PR: nothing done is lost
+     save_pin(pin_path, pin)
+     return out
+ 
