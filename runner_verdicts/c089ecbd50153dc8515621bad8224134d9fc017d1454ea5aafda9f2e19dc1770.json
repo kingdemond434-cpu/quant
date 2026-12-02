@@ -1,0 +1,13 @@
+{
+ "file": "install_e8_trades.ps1",
+ "commit": "98c990aa87a7e88772967a6aa0d874b0cf9ba3c6",
+ "sha256": "c089ecbd50153dc8515621bad8224134d9fc017d1454ea5aafda9f2e19dc1770",
+ "line": "AUDIT CLEAR c089ecbd50153dc8515621bad8224134d9fc017d1454ea5aafda9f2e19dc1770 runner-job",
+ "conditions": [
+  "registers a task: runs only with the A.2 independent second read present (B.3)",
+  "runs under QuantGuard-Runner as SYSTEM; exact sha; no edits; embedded files verified by Audit: e8_trades.py c66669b0 == CLEARed patch file, run.py 08fceedc",
+  "organ root protected (SYSTEM + Administrators only) or STOP; task action is python -I run.py; no world-creatable sys.path entry",
+  "E8_TRADES.json stays local; readback prints only E8_TRADES_PUBLIC.json",
+  "retire the organ and the task when a release carries the e8_trades module"
+ ]
+}
