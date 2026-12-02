@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-01T14:51:37.493426+00:00",
+ "generated_utc": "2026-12-02T00:38:04.816523+00:00",
  "stages": {
   "intake": {
-   "files": 65347,
-   "files_7d": 2224,
+   "files": 65464,
+   "files_7d": 2202,
    "rows_recent_files": 3016
   },
   "proposers": {
@@ -32,8 +32,8 @@
    "candidates": 30560
   },
   "deepening": {
-   "queued": 750,
-   "decided_total": 72089,
+   "queued": 739,
+   "decided_total": 72261,
    "backlog": 0
   },
   "judged": {
@@ -41,45 +41,44 @@
    "unmeasured": 61091
   },
   "certified": {
-   "cells": 13458,
-   "last_certified": "2026-11-28",
-   "certified_last_30d": 12476
+   "cells": 13460,
+   "last_certified": "2026-12-01",
+   "certified_last_30d": 12472
   },
   "forward": {
    "source": "reports/shadow/*_state.json + reports/FORWARD_ENROLMENT.json",
-   "certificates": 13458,
+   "certificates": 13460,
    "banned_family_certificates": 0,
-   "forward_eligible_certificates": 13458,
+   "forward_eligible_certificates": 13460,
    "moat_backup_ledgers": 76,
    "moat_backup_ledgers_updated_7d": 0,
    "clock_rows": 1034,
    "clocks_ticked_24h": 1016,
-   "clocks_ticked_7d": 1018,
-   "last_tick": "2026-12-01T14:40:07+00:00",
-   "engine_silent_hours": 0.2,
-   "n_certificates": 13458,
+   "clocks_ticked_7d": 1017,
+   "last_tick": "2026-12-02T00:37:57+00:00",
+   "engine_silent_hours": 0.0,
+   "n_certificates": 13460,
    "n_enrolled": 1039,
-   "n_accruing": 433,
-   "n_blocked": 18,
+   "n_accruing": 438,
+   "n_blocked": 13,
    "n_missing": 0,
    "n_overdue": 0,
    "n_dropped_at_admission": 0,
    "blocked_by_status": {
-    "BLOCKED_NO_BARS": 5,
     "IDENTITY_BROKEN": 13
    },
-   "census_at": "2026-12-01T11:08:26+00:00"
+   "census_at": "2026-12-01T18:11:54+00:00"
   },
   "recommendations": {
    "total": 784,
    "open": 216,
-   "open_median_age_days": 96.0
+   "open_median_age_days": 97.0
   }
  },
  "conversion": {
   "intake_to_compiled": 10.1326,
   "judged_to_certified": 0.0105,
-  "certified_to_forward": 0.0322,
+  "certified_to_forward": 0.0325,
   "certified_to_clock": 0.0772
  },
  "bottleneck": "none obvious"

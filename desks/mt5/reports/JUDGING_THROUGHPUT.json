@@ -1,21 +1,21 @@
 {
- "at": "2026-12-01T23:24:44+00:00",
+ "at": "2026-12-02T00:37:17+00:00",
  "status": "MEASURED",
  "box": {
   "cores": 18,
   "market_closed": false,
   "source": "GlobalMemoryStatusEx",
   "total_phys_mb": 98297,
-  "free_phys_mb": 65555,
+  "free_phys_mb": 63253,
   "commit_limit_mb": 262137,
-  "commit_free_mb": 169455,
+  "commit_free_mb": 121524,
   "cpu_source": "psutil",
-  "busy_other_cores": 14.03,
-  "busy_judge_cores": 0.02,
+  "busy_other_cores": 13.16,
+  "busy_judge_cores": 0.03,
   "cpu_sample_s": 1.0,
   "terminal_running": true,
   "gateway_running": true,
-  "n_python": 86,
+  "n_python": 105,
   "terminal_source": "psutil",
   "is_judging_box": true
  },
@@ -45,16 +45,16 @@
   "judge_env_torn_frames": 0,
   "judge_env_source": "GAUNTLET_PASSES.json",
   "source_at": "2026-12-01T13:15:44.176361+00:00",
-  "source_age_seconds": 36476.626407,
+  "source_age_seconds": 40851.718733,
   "file_at": "2026-12-01T13:49:59+00:00",
-  "file_age_seconds": 34421.802799,
+  "file_age_seconds": 38796.89512,
   "why": "backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
   "alarm": {
    "code": "BACKPRESSURE_STALE",
    "severity": "ALARM",
    "owner": "desks/mt5/research/gauntlet_backpressure.py",
-   "file_age_seconds": 34421.802799,
-   "sweep_age_seconds": 36476.626407,
+   "file_age_seconds": 38796.89512,
+   "sweep_age_seconds": 40851.718733,
    "max_age_seconds": 21600,
    "queue_reads": "UNMEASURED",
    "why": "the backpressure file itself has not been republished inside 6h: its producer is not running or not finishing"
@@ -71,7 +71,7 @@
   "shards_why": "the judge's fail-closed SHARD_PROTOCOL=2 partitions cell-local work across the measured worker allocation and computes program-level gates once on the union",
   "limiting_resource": "backlog_growing",
   "stood_down": false,
-  "why": "cores 15 (reserved 3), memory 42, commit 110 at 768MB a worker; the binding one is backlog_growing",
+  "why": "cores 15 (reserved 3), memory 41, commit 79 at 768MB a worker; the binding one is backlog_growing",
   "baseline": {
    "workers": 10,
    "memory_budget_mb": 8192.0,
@@ -129,12 +129,12 @@
    "status": "FAILED",
    "minutes": 1,
    "task": "MT5-Gauntlet",
-   "next_run_before": "12/2/2026 12:26:00 AM",
+   "next_run_before": "12/2/2026 1:41:00 AM",
    "attempts": [
     "attempt 1: TimeoutExpired: Command '['schtasks', '/Change', '/TN', 'MT5-Gauntlet', '/RI', '1', '/DU', '9999:59']' timed out after 30.0 seconds",
-    "attempt 2: TimeoutExpired: Command '['schtasks', '/Change', '/TN', 'MT5-Gauntlet', '/RI', '1', '/DU', '9999:59']' timed out after 58.577081199968234 seconds"
+    "attempt 2: TimeoutExpired: Command '['schtasks', '/Change', '/TN', 'MT5-Gauntlet', '/RI', '1', '/DU', '9999:59']' timed out after 47.52765220007859 seconds"
    ],
-   "why": "attempt 2: TimeoutExpired: Command '['schtasks', '/Change', '/TN', 'MT5-Gauntlet', '/RI', '1', '/DU', '9999:59']' timed out after 58.577081199968234 seconds",
+   "why": "attempt 2: TimeoutExpired: Command '['schtasks', '/Change', '/TN', 'MT5-Gauntlet', '/RI', '1', '/DU', '9999:59']' timed out after 47.52765220007859 seconds",
    "state_file": "C:\\opt\\quant\\desks\\mt5\\data\\gauntlet_cadence_state.json"
   },
   "process_env": {
@@ -147,8 +147,8 @@
    "code": "BACKPRESSURE_STALE",
    "severity": "ALARM",
    "owner": "desks/mt5/research/gauntlet_backpressure.py",
-   "file_age_seconds": 34421.802799,
-   "sweep_age_seconds": 36476.626407,
+   "file_age_seconds": 38796.89512,
+   "sweep_age_seconds": 40851.718733,
    "max_age_seconds": 21600,
    "queue_reads": "UNMEASURED",
    "why": "the backpressure file itself has not been republished inside 6h: its producer is not running or not finishing"
@@ -156,7 +156,7 @@
  ],
  "rule": "throughput is raised from OUTSIDE the sealed gauntlet, never by editing it; the plan is floored at the sealed baseline so this organ can never throttle the judge; the live terminal always wins and standing down means returning to that baseline, not below it",
  "rate": {
-  "at": "2026-12-01T23:23:40+00:00",
+  "at": "2026-12-02T00:36:35+00:00",
   "status": "MEASURED",
   "verdicts": {
    "status": "MEASURED",
@@ -193,11 +193,11 @@
   "created": {
    "status": "MEASURED",
    "counts": {
-    "24h": 8934,
+    "24h": 8931,
     "7d": 51066
    },
    "per_hour": {
-    "24h": 372.25,
+    "24h": 372.125,
     "7d": 303.964
    }
   },
@@ -207,7 +207,7 @@
   "first_judged_per_day": 1724.0,
   "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
   "coverage_backlog_fresh": false,
-  "created_per_day": 8934.0,
+  "created_per_day": 8931.0,
   "backlog": "UNMEASURED",
   "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
   "eta_to_drain": {
@@ -219,8 +219,8 @@
   "cores_basis": "fixed_reservation",
   "attempt": {
    "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-   "started_at": "2026-12-01T23:22:58+00:00",
-   "pid": 21856
+   "started_at": "2026-12-02T00:35:53+00:00",
+   "pid": 10808
   }
  },
  "blas_single_thread": {
@@ -259,11 +259,11 @@
    "cpu": "AMD64 AMD64 Family 23 Model 1 Stepping 2, AuthenticAMD"
   }
  },
- "measure_seconds": 107.8,
+ "measure_seconds": 89.4,
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-01T23:22:58+00:00",
-  "pid": 21856
+  "started_at": "2026-12-02T00:35:53+00:00",
+  "pid": 10808
  },
- "seconds": 198.3
+ "seconds": 180.1
 }
