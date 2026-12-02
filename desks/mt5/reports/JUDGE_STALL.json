@@ -1,33 +1,33 @@
 {
- "at": "2026-12-02T12:31:02+00:00",
+ "at": "2026-12-02T12:46:02+00:00",
  "incidents": {
   "no_verdict": {
    "open": false,
-   "hours": 22.88,
-   "why": "no new verdict for 22.9h (last 2026-12-01T13:38:30+00:00, gate_verdict_ledger.jsonl); limit 36h"
+   "hours": 23.13,
+   "why": "no new verdict for 23.1h (last 2026-12-01T13:38:30+00:00, gate_verdict_ledger.jsonl); limit 36h"
   },
   "cores_idle": {
    "open": true,
    "low": true,
    "floor": 4.0,
    "docket_depth": null,
-   "busy_judge_cores": 0.86,
-   "busy_other_cores": 12.55,
-   "why": "judge tree at 0.86 cores (others 12.55) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 1.2h (limit 1h)",
+   "busy_judge_cores": 0.67,
+   "busy_other_cores": 14.69,
+   "why": "judge tree at 0.67 cores (others 14.69) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 1.4h (limit 1h)",
    "low_since": "2026-12-02T11:21:21+00:00",
-   "hours": 1.16
+   "hours": 1.41
   },
   "resident_dead": {
    "open": false,
-   "heartbeat_age_min": 0.3,
+   "heartbeat_age_min": 0.2,
    "pid_alive": true,
-   "why": "resident SWEEPING pid 11904: heartbeat 0.3 min old (limit 10), pid alive"
+   "why": "resident SWEEPING pid 11904: heartbeat 0.2 min old (limit 10), pid alive"
   },
   "sweep_overdue": {
    "open": false,
-   "hours": 14.68,
+   "hours": 14.93,
    "limit_h": 25.59,
-   "why": "14.7h since the last sweep ended (2026-12-01T21:50:19+00:00), status SWEEPING; limit 25.59h"
+   "why": "14.9h since the last sweep ended (2026-12-01T21:50:19+00:00), status SWEEPING; limit 25.59h"
   },
   "zero_judged_sweep": {
    "open": false,
@@ -40,10 +40,10 @@
   },
   "phase_overrun": {
    "open": false,
-   "phase": "collect_and_cut",
-   "hours": 0.69,
+   "phase": "merge_and_publish",
+   "hours": 0.08,
    "known_phase": true,
-   "why": "sweep phase collect_and_cut has run 0.7h since 2026-12-02T11:49:54+00:00 (limit 1h)"
+   "why": "sweep phase merge_and_publish has run 0.1h since 2026-12-02T12:41:07+00:00 (limit 3h)"
   },
   "host_unreadable": {
    "open": false,
@@ -88,7 +88,7 @@
  "resident": {
   "status": "SWEEPING",
   "pid": 11904,
-  "heartbeat_utc": "2026-12-02T12:30:46+00:00",
+  "heartbeat_utc": "2026-12-02T12:45:48+00:00",
   "last_sweep_ended_utc": "2026-12-01T21:50:19+00:00",
   "last_rc": 124
  },
