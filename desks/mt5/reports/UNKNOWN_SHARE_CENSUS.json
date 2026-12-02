@@ -2,16 +2,16 @@
   "label": "daily",
   "seed": 20260930,
   "docket": "C:\\opt\\quant\\desks\\mt5\\data\\hypotheses\\external_survivors.json",
-  "docket_unique_cells": 1883329,
+  "docket_unique_cells": 1632402,
   "sample": 6000,
   "overlay": [],
   "complete": false,
-  "stage": "carving",
-  "utc_day": "2026-12-02",
-  "started_at": "2026-12-02T08:20:39+00:00",
-  "written_at": "2026-12-02T08:59:27+00:00",
-  "cells_planned": 6004,
-  "cells_visited": 6004,
+  "stage": "siblings_minted",
+  "utc_day": "2026-11-18",
+  "started_at": "2026-11-18T05:17:50+00:00",
+  "written_at": "2026-11-18T05:19:11+00:00",
+  "cells_planned": 6000,
+  "cells_visited": 0,
   "judge": {
     "named_unknowns": true,
     "cell_lockbox_cut": true,
@@ -20,152 +20,63 @@
   },
   "coarse_proxy": false,
   "memory": {
-    "available_mb": 71931,
-    "rss_cap_mb": 17983,
-    "peak_rss_mb": 571
+    "available_mb": 66217,
+    "rss_cap_mb": 16554,
+    "peak_rss_mb": 522
   },
-  "lockbox_cut": "2022-10-06",
-  "lockbox_frac": 0.2,
-  "cells_carved_at_own_tail": 217,
-  "elapsed_s": 2321.8,
+  "lockbox_cut": null,
+  "lockbox_frac": null,
+  "cells_carved_at_own_tail": null,
+  "elapsed_s": 66.3,
   "siblings": {
     "status": "MEASURED",
-    "peerless_rows": 35,
-    "siblings": 4,
+    "peerless_rows": 17,
+    "siblings": 0,
     "unfilled_by_family": {
-      "triangle": 16,
-      "correlation_regime": 6,
-      "lead_lag": 5,
-      "relative_value": 1,
-      "pca_residual": 2,
-      "cross_asset_residual": 1
+      "triangle": 17
     }
   },
   "sampled_cells": {
-    "cells": 6000,
-    "gate0_rejected": {
-      "symbol_eligibility": 70
-    },
-    "preflight_refused": 2490,
-    "build_failed": 0,
-    "build_failed_by_reason": {},
-    "deferred": 2722,
-    "judged_built": 718,
-    "unknown": 151,
-    "unknown_share_of_judged": 0.2103,
-    "wilson95": [
-      0.1821,
-      0.2416
-    ],
-    "unknown_by_reason": {
-      "no_signals": 115,
-      "too_rare": 17,
-      "short_history_after_cut": 12,
-      "lockbox_consumed_history": 7
-    },
-    "unknown_by_cause": {},
-    "unknown_by_family": {
-      "liquidity_regime": 20,
-      "orderflow_imbalance": 20,
-      "formula": 19,
-      "session_range_breakout": 11,
-      "regime_transition": 6,
-      "event_reaction": 5,
-      "session_handoff": 5,
-      "vol_transition": 5,
-      "alt_conditioned": 4,
-      "joint_genome": 3,
-      "regime_split": 3,
-      "htf_anchor_trend": 3,
-      "comex_settlement": 3,
-      "forced_flow": 3,
-      "overnight_drift": 3
-    },
-    "unknown_by_chart": {
-      "H1": 48,
-      "M5": 24,
-      "M30": 21,
-      "H4": 19,
-      "M1": 16,
-      "M15": 15,
-      "D1": 8
-    },
-    "judged_by_chart": {
-      "H1": 300,
-      "M30": 129,
-      "M15": 110,
-      "M5": 97,
-      "M1": 40,
-      "H4": 34,
-      "D1": 8
-    }
-  },
-  "sampled_plus_siblings": {
-    "cells": 6004,
-    "gate0_rejected": {
-      "symbol_eligibility": 70
-    },
-    "preflight_refused": 2490,
-    "build_failed": 0,
-    "build_failed_by_reason": {},
-    "deferred": 2726,
-    "judged_built": 718,
-    "unknown": 151,
-    "unknown_share_of_judged": 0.2103,
-    "wilson95": [
-      0.1821,
-      0.2416
-    ],
-    "unknown_by_reason": {
-      "no_signals": 115,
-      "too_rare": 17,
-      "short_history_after_cut": 12,
-      "lockbox_consumed_history": 7
-    },
-    "unknown_by_cause": {},
-    "unknown_by_family": {
-      "liquidity_regime": 20,
-      "orderflow_imbalance": 20,
-      "formula": 19,
-      "session_range_breakout": 11,
-      "regime_transition": 6,
-      "event_reaction": 5,
-      "session_handoff": 5,
-      "vol_transition": 5,
-      "alt_conditioned": 4,
-      "joint_genome": 3,
-      "regime_split": 3,
-      "htf_anchor_trend": 3,
-      "comex_settlement": 3,
-      "forced_flow": 3,
-      "overnight_drift": 3
-    },
-    "unknown_by_chart": {
-      "H1": 48,
-      "M5": 24,
-      "M30": 21,
-      "H4": 19,
-      "M1": 16,
-      "M15": 15,
-      "D1": 8
-    },
-    "judged_by_chart": {
-      "H1": 300,
-      "M30": 129,
-      "M15": 110,
-      "M5": 97,
-      "M1": 40,
-      "H4": 34,
-      "D1": 8
-    }
-  },
-  "siblings_only": {
-    "cells": 4,
+    "cells": 0,
     "gate0_rejected": {},
     "preflight_refused": 0,
     "build_failed": 0,
     "build_failed_by_reason": {},
-    "deferred": 4,
+    "deferred": 0,
+    "judged_built": 0,
+    "unknown": 0,
+    "unknown_share_of_judged": null,
+    "wilson95": null,
+    "unknown_by_reason": {},
+    "unknown_by_cause": {},
+    "unknown_by_family": {},
+    "unknown_by_chart": {},
+    "judged_by_chart": {}
+  },
+  "sampled_plus_siblings": {
+    "cells": 0,
+    "gate0_rejected": {},
+    "preflight_refused": 0,
+    "build_failed": 0,
+    "build_failed_by_reason": {},
+    "deferred": 0,
+    "judged_built": 0,
+    "unknown": 0,
+    "unknown_share_of_judged": null,
+    "wilson95": null,
+    "unknown_by_reason": {},
+    "unknown_by_cause": {},
+    "unknown_by_family": {},
+    "unknown_by_chart": {},
+    "judged_by_chart": {}
+  },
+  "siblings_only": {
+    "cells": 0,
+    "gate0_rejected": {},
+    "preflight_refused": 0,
+    "build_failed": 0,
+    "build_failed_by_reason": {},
+    "deferred": 0,
     "judged_built": 0,
     "unknown": 0,
     "unknown_share_of_judged": null,
