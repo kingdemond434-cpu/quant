@@ -304,13 +304,28 @@ def fx_legs(symbol: str) -> tuple[str, str] | None:
     THE ONE PLACE A SYMBOL IS SPLIT INTO CURRENCY LEGS (R8, rootcause 11-27). Money-path organs
     used `len(sym) == 6` and `sym[:3]`/`sym[3:]` on their own, which reads a six-letter index or
     commodity ticker as a currency pair; here the broker's own class decides first and only then
-    is the name split."""
+    is the name split.
+
+    FAILS CLOSED FOR A RISK CAP (Audit MF2, 12-02): when the registry cannot be read, a currency
+    block must not silently stop applying, so the split falls back to the ISO-leg test (both legs
+    ISO currencies, the MAYBE_EXOTIC basis). Index and commodity tickers still never split."""
     try:
+        if not registry_readable():
+            legs = _pair_legs(symbol)
+            return legs if legs is not None and legs[0] in ISO_FX and legs[1] in ISO_FX else None
         if asset_class_of(symbol) not in _FX_CLASSES:
             return None
     except Exception:
         return None
     return _pair_legs(symbol)
+
+
+def registry_readable() -> bool:
+    """True when the broker registry parsed to at least one instrument. Never raises."""
+    try:
+        return bool(_registry())
+    except Exception:
+        return False
 
 
 #: THE FAIL-CLOSED EXOTIC FALLBACK, for when the registry itself cannot be read (moved here from
