@@ -298,6 +298,48 @@ def _pair_legs(symbol: str) -> tuple[str, str] | None:
     return None
 
 
+def fx_legs(symbol: str) -> tuple[str, str] | None:
+    """The two currency legs of `symbol` WHEN THE REGISTRY SAYS IT IS FX, else None. Never raises.
+
+    THE ONE PLACE A SYMBOL IS SPLIT INTO CURRENCY LEGS (R8, rootcause 11-27). Money-path organs
+    used `len(sym) == 6` and `sym[:3]`/`sym[3:]` on their own, which reads a six-letter index or
+    commodity ticker as a currency pair; here the broker's own class decides first and only then
+    is the name split."""
+    try:
+        if asset_class_of(symbol) not in _FX_CLASSES:
+            return None
+    except Exception:
+        return None
+    return _pair_legs(symbol)
+
+
+#: THE FAIL-CLOSED EXOTIC FALLBACK, for when the registry itself cannot be read (moved here from
+#: mt5desk/live_policy.py under R8 so the accessor module owns every symbol-shape rule). Both legs
+#: must be ISO currencies for it to call a symbol FX at all, so oil (XTIUSD, XBRUSD), gas
+#: (XNGUSD), metals (XAU, XAG, XPT, XPD are ISO "X" units, excluded here) and crypto (BTCUSD,
+#: ETHUSD) are never refused by it (Auditor SF, 2026-11-14).
+FX_MAJORS = frozenset({"USD", "EUR", "JPY", "GBP", "CHF", "AUD", "NZD", "CAD"})
+ISO_FX = FX_MAJORS | frozenset({
+    "SEK", "NOK", "DKK", "PLN", "HUF", "CZK", "TRY", "ZAR", "MXN", "SGD", "HKD", "CNH", "CNY",
+    "ILS", "RUB", "THB", "INR", "KRW", "TWD", "BRL", "CLP", "COP", "PEN", "IDR", "PHP", "MYR",
+    "SAR", "AED", "KWD", "QAR", "BHD", "EGP", "NGN", "KES", "RON", "BGN", "HRK", "ISK", "ARS",
+    "VND", "PKR", "KZT", "UAH", "GEL", "MAD", "TND", "JOD", "OMR", "LKR", "BDT"})
+
+
+class _MaybeExotic(frozenset):  # type: ignore[type-arg]
+    """Membership = a six-letter pair of two ISO currencies with a leg outside the majors."""
+
+    def __contains__(self, sym: object) -> bool:
+        s = str(sym or "").upper()[:6]
+        a, b = s[:3], s[3:6]
+        return (len(s) == 6 and a in ISO_FX and b in ISO_FX
+                and not (a in FX_MAJORS and b in FX_MAJORS))
+
+
+#: Over-inclusive on purpose: used ONLY when the registry is unreadable or names no exotic.
+MAYBE_EXOTIC: frozenset[str] = _MaybeExotic()
+
+
 def peer_class(symbol: str) -> str | None:
     """The cross-sectional class `symbol` is ranked within, or None. Never raises.
 
