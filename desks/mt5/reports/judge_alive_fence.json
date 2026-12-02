@@ -1,24 +1,24 @@
 {
- "generated_utc": "2026-12-02T18:35:29+00:00",
+ "generated_utc": "2026-12-02T20:03:54+00:00",
  "fence": "judge_alive",
  "verdict": "FAIL",
  "state": "FAIL",
- "why": "the judge STALLED (died_unrecorded) at 2026-12-02T18:18:39+00:00 in phase merge_and_publish, 1 consecutive; no sweep has finished since: sweep pid 19552 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 6117s old in phase merge_and_publish: it was killed from outside (OOM, reboot, hand ki",
+ "why": "the judge STALLED (resident_kill) at 2026-12-02T19:40:50+00:00 in phase None, 3 consecutive; no sweep has finished since: sweep pid 8004: its whole tree burned < 0.02 core for 4221s (> 4200s), measured by the resident",
  "checks": [
   {
    "metric": "judge_alive",
    "state": "FAIL",
    "stall": {
-    "reason": "died_unrecorded",
-    "detail": "sweep pid 19552 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 6117s old in phase merge_and_publish: it was killed from outside (OOM, reboot, hand kill) before it could record why",
-    "stalled_utc": "2026-12-02T18:18:39+00:00",
-    "phase": "merge_and_publish",
+    "reason": "resident_kill",
+    "detail": "sweep pid 8004: its whole tree burned < 0.02 core for 4221s (> 4200s), measured by the resident",
+    "stalled_utc": "2026-12-02T19:40:50+00:00",
+    "phase": null,
     "shard": null,
-    "consecutive": 1,
-    "pid": 19552,
-    "lost_s": 67544.0
+    "consecutive": 3,
+    "pid": 8004,
+    "lost_s": 4942.3
    },
-   "why": "the judge STALLED (died_unrecorded) at 2026-12-02T18:18:39+00:00 in phase merge_and_publish, 1 consecutive; no sweep has finished since: sweep pid 19552 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 6117s old in phase merge_and_publish: it was killed from outside (OOM, reboot, hand ki"
+   "why": "the judge STALLED (resident_kill) at 2026-12-02T19:40:50+00:00 in phase None, 3 consecutive; no sweep has finished since: sweep pid 8004: its whole tree burned < 0.02 core for 4221s (> 4200s), measured by the resident"
   },
   {
    "metric": "judge_stop",
