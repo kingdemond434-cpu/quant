@@ -1,0 +1,12 @@
+{
+ "file": "restart_fusion_terminal.ps1",
+ "commit": "74515e581a (claude/final-r25)",
+ "sha256": "6062d5082d0a0c2bb2a093a67be610687e8e2def6b5d84be5825ed7bb549bb82",
+ "line": "AUDIT CLEAR 6062d5082d0a0c2bb2a093a67be610687e8e2def6b5d84be5825ed7bb549bb82 runner-job",
+ "conditions": [
+  "registers no task (no A.2 needed); SYSTEM via QuantGuard-Runner; exact sha; no edits; run ONCE",
+  "exit 3/4/5 is reported, not retried by hand; on exit 5 let MT5-TerminalBoot's own cadence retry and report its next verdict",
+  "readback: the next e8_gold, AccountState and ContractTerms passes attach (no -10004), and TerminalBoot no longer reports 'Fusion terminals span sessions'"
+ ],
+ "verified": "GitHub and autonomy copies identical (6062d508); kills only terminal64 whose Path -ieq the Fusion exe, STOPs before any kill if any terminal64 Path is unreadable (so the FTMO terminal can never be misclassified); verifies the kill; relaunch only via the existing MT5-TerminalBoot task; touches no order, position or file; Fusion is ruin-rail halted, so no trading is interrupted"
+}
