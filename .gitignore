@@ -708,3 +708,6 @@ desks/mt5/data/counterparty_accounts.local*.tmp
 !desks/mt5/reports/CONVERSION_LANES.json
 !desks/mt5/reports/JUDGE_FEEDBACK.json
 !desks/mt5/reports/FREE_MODEL_ROUTES.json
+# THE E8 TRADES PUBLIC FILE (2026-12-02, organ MT5-E8Trades): published by sync_shadow_to_git $reportPaths.
+# E8_TRADES.json (USD, lots) stays ignored by **/reports/* and is never allowlisted.
+!desks/mt5/reports/E8_TRADES_PUBLIC.json
