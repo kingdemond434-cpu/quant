@@ -1,33 +1,33 @@
 {
- "at": "2026-12-02T17:46:02+00:00",
+ "at": "2026-12-02T18:11:02+00:00",
  "incidents": {
   "no_verdict": {
    "open": false,
-   "hours": 28.13,
-   "why": "no new verdict for 28.1h (last 2026-12-01T13:38:30+00:00, gate_verdict_ledger.jsonl); limit 36h"
+   "hours": 28.54,
+   "why": "no new verdict for 28.5h (last 2026-12-01T13:38:30+00:00, gate_verdict_ledger.jsonl); limit 36h"
   },
   "cores_idle": {
-   "open": false,
+   "open": true,
    "low": true,
    "floor": 4.0,
    "docket_depth": null,
-   "busy_judge_cores": 0.02,
-   "busy_other_cores": 15.06,
-   "why": "judge tree at 0.02 cores (others 15.06) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 0.7h (limit 1h)",
+   "busy_judge_cores": 0.0,
+   "busy_other_cores": 15.02,
+   "why": "judge tree at 0.00 cores (others 15.02) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 1.1h (limit 1h)",
    "low_since": "2026-12-02T17:06:26+00:00",
-   "hours": 0.66
+   "hours": 1.08
   },
   "resident_dead": {
    "open": false,
-   "heartbeat_age_min": 0.1,
+   "heartbeat_age_min": 0.0,
    "pid_alive": true,
-   "why": "resident SWEEPING pid 11904: heartbeat 0.1 min old (limit 10), pid alive"
+   "why": "resident SWEEPING pid 11904: heartbeat 0.0 min old (limit 10), pid alive"
   },
   "sweep_overdue": {
    "open": false,
-   "hours": 19.93,
+   "hours": 20.35,
    "limit_h": 25.59,
-   "why": "19.9h since the last sweep ended (2026-12-01T21:50:19+00:00), status SWEEPING; limit 25.59h"
+   "why": "20.3h since the last sweep ended (2026-12-01T21:50:19+00:00), status SWEEPING; limit 25.59h"
   },
   "zero_judged_sweep": {
    "open": false,
@@ -41,9 +41,9 @@
   "phase_overrun": {
    "open": true,
    "phase": "merge_and_publish",
-   "hours": 5.08,
+   "hours": 5.5,
    "known_phase": true,
-   "why": "sweep phase merge_and_publish has run 5.1h since 2026-12-02T12:41:07+00:00 (limit 3h)"
+   "why": "sweep phase merge_and_publish has run 5.5h since 2026-12-02T12:41:07+00:00 (limit 3h)"
   },
   "host_unreadable": {
    "open": false,
@@ -88,18 +88,24 @@
  "resident": {
   "status": "SWEEPING",
   "pid": 11904,
-  "heartbeat_utc": "2026-12-02T17:45:54+00:00",
+  "heartbeat_utc": "2026-12-02T18:11:00+00:00",
   "last_sweep_ended_utc": "2026-12-01T21:50:19+00:00",
   "last_rc": 124
  },
  "host": "trading box",
  "page": {
-  "sent": false,
+  "sent": true,
   "open": [
+   "cores_idle",
    "phase_overrun"
   ],
-  "opened": [],
+  "opened": [
+   "cores_idle"
+  ],
   "reminded": [],
-  "resolved": []
+  "resolved": [],
+  "title": "JUDGE STALLED: cores_idle, phase_overrun",
+  "armed": 0,
+  "delivered": 0
  }
 }

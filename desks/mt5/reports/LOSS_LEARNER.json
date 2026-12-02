@@ -1,0 +1,247 @@
+{
+ "generated_at": "2026-12-02T18:01:11+00:00",
+ "source": "loss_learner",
+ "stage_seconds": {
+  "inputs": 0.0,
+  "graph": 20.59,
+  "diagnose": 0.23,
+  "donate": 3.17,
+  "replacements": 25.54
+ },
+ "trail_days": 60,
+ "books": {
+  "fusion": "MEASURED: 283 rows in live_ledger.jsonl",
+  "e8": "UNMEASURED: live_ledger_prop.jsonl holds no book=e8 rows",
+  "ftmo": "MEASURED: 12 rows in live_ledger_prop.jsonl"
+ },
+ "graph": "7652445 graph rows streamed, 245430 parsed for 1 live family",
+ "sleeves": {
+  "eurils_formula_asia_p_673857a649d3c271": {
+   "books": [
+    "fusion"
+   ],
+   "frac": 0.0075,
+   "identity": null,
+   "identity_how": "UNRESOLVED: no registry identity under eurils_formula_asia_p_673857a649d3c271 and the roster row carries no params",
+   "trades": 0,
+   "losses": 0,
+   "sum_r": 0,
+   "missed": {
+    "fusion": {
+     "status": "MEASURED",
+     "traded_days": 0,
+     "missed_days": 0,
+     "missed": []
+    }
+   }
+  },
+  "eurzar_carry_asia_p_8339edce23032d21": {
+   "books": [
+    "fusion"
+   ],
+   "frac": 0.0075,
+   "identity": null,
+   "identity_how": "UNRESOLVED: no registry identity under eurzar_carry_asia_p_8339edce23032d21 and the roster row carries no params",
+   "trades": 1,
+   "losses": 1,
+   "sum_r": -1.0497,
+   "missed": {
+    "fusion": {
+     "status": "MEASURED",
+     "traded_days": 0,
+     "missed_days": 0,
+     "missed": []
+    }
+   }
+  },
+  "gold_afternoon": {
+   "books": [
+    "fusion"
+   ],
+   "frac": 0.0075,
+   "identity": {
+    "clock": "XAUUSD.afternoon",
+    "symbol": "XAUUSD",
+    "family": "session_range_breakout",
+    "selector": "afternoon",
+    "params": {},
+    "direction": "LONG"
+   },
+   "identity_how": "gateway gold window",
+   "trades": 0,
+   "losses": 0,
+   "sum_r": 0,
+   "missed": {
+    "fusion": {
+     "status": "MEASURED",
+     "traded_days": 0,
+     "missed_days": 0,
+     "missed": []
+    }
+   },
+   "episodes": 0,
+   "bar_offset_h": 0,
+   "modes": {},
+   "unread": {},
+   "unmapped_modes": [],
+   "minted": []
+  },
+  "gold_asia": {
+   "books": [
+    "e8",
+    "ftmo",
+    "fusion"
+   ],
+   "frac": 0.009,
+   "identity": {
+    "clock": "XAUUSD.asia",
+    "symbol": "XAUUSD",
+    "family": "session_range_breakout",
+    "selector": "asia",
+    "params": {
+     "range_start": 7,
+     "rr": 2.0,
+     "ttl_bars": 12,
+     "wait_bars": 12
+    },
+    "direction": "LONG"
+   },
+   "identity_how": "gateway gold window",
+   "trades": 17,
+   "losses": 11,
+   "sum_r": -0.9992,
+   "missed": {
+    "e8": {
+     "status": "UNMEASURED: live_ledger_prop.jsonl holds no book=e8 rows"
+    },
+    "ftmo": {
+     "status": "MEASURED",
+     "traded_days": 12,
+     "missed_days": 3,
+     "missed": [
+      "2026-10-08",
+      "2026-10-09",
+      "2026-10-13"
+     ]
+    },
+    "fusion": {
+     "status": "MEASURED",
+     "traded_days": 5,
+     "missed_days": 10,
+     "missed": [
+      "2026-10-28",
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-11",
+      "2026-11-16",
+      "2026-11-18",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25"
+     ]
+    }
+   },
+   "episodes": 15,
+   "bar_offset_h": 0,
+   "modes": {
+    "GIVEBACK_ON_TIME": {
+     "episodes": 2,
+     "of": 15,
+     "share": 0.133,
+     "active": false
+    },
+    "STOP_THEN_TARGET": {
+     "episodes": 1,
+     "of": 15,
+     "share": 0.067,
+     "active": false
+    },
+    "TIME_EXIT_CONTINUATION": {
+     "episodes": 3,
+     "of": 15,
+     "share": 0.2,
+     "active": true
+    }
+   },
+   "unread": {},
+   "unmapped_modes": [],
+   "minted": [
+    "loss_ttl_bars_up"
+   ]
+  },
+  "gold_london_am": {
+   "books": [
+    "fusion"
+   ],
+   "frac": 0.0075,
+   "identity": {
+    "clock": "XAUUSD.london_am",
+    "symbol": "XAUUSD",
+    "family": "session_range_breakout",
+    "selector": "london_am",
+    "params": {
+     "range_end": 13,
+     "range_start": 10,
+     "rr": 2.0,
+     "signal_at": 13,
+     "ttl_bars": 12,
+     "wait_bars": 8
+    },
+    "direction": "LONG"
+   },
+   "identity_how": "gateway gold window",
+   "trades": 0,
+   "losses": 0,
+   "sum_r": 0,
+   "missed": {
+    "fusion": {
+     "status": "MEASURED",
+     "traded_days": 0,
+     "missed_days": 0,
+     "missed": []
+    }
+   },
+   "episodes": 0,
+   "bar_offset_h": 0,
+   "modes": {},
+   "unread": {},
+   "unmapped_modes": [],
+   "minted": []
+  },
+  "usdnok_carry_asia_p_ff35bb7c8427d66f": {
+   "books": [
+    "fusion"
+   ],
+   "frac": 0.0075,
+   "identity": null,
+   "identity_how": "UNRESOLVED: no registry identity under usdnok_carry_asia_p_ff35bb7c8427d66f and the roster row carries no params",
+   "trades": 23,
+   "losses": 22,
+   "sum_r": -9.3627,
+   "missed": {
+    "fusion": {
+     "status": "MEASURED",
+     "traded_days": 0,
+     "missed_days": 0,
+     "missed": []
+    }
+   }
+  }
+ },
+ "minted": 1,
+ "donation": {
+  "donated": 1,
+  "refused_unstamped": 0,
+  "refused_wrong_lane": 0,
+  "path": "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\loss_learner\\discoveries_20261202_1801.json"
+ },
+ "lineage_total": 1,
+ "replacements": {
+  "status": "MEASURED",
+  "certified_variants": 0,
+  "verdicts": []
+ },
+ "dry_run": false,
+ "rule": "variants are hypotheses: the gauntlet judges each at the charged trial count, and a parent is replaced only on forward superiority at alpha / lineage trials"
+}
