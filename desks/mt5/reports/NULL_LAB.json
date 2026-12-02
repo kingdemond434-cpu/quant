@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-01T18:40:42+00:00",
+ "generated_utc": "2026-12-02T14:01:37+00:00",
  "status": "MEASURED",
  "budget_s": 600.0,
- "elapsed_s": 573.19,
- "draws_this_pass": 279,
- "run_this_pass": 227,
- "ledger_draws": 20738,
+ "elapsed_s": 571.79,
+ "draws_this_pass": 88,
+ "run_this_pass": 52,
+ "ledger_draws": 20826,
  "families_hunted": 99,
  "families_measured": 72,
  "unmeasured_families": [
@@ -428,9 +428,9 @@
    "fpr_charge": 1.0
   },
   "analyst_cross_market_lead": {
-   "draws": 27,
+   "draws": 30,
    "run": 12,
-   "not_run": 15,
+   "not_run": 18,
    "not_run_why": [
     "build_cell: analyst_cross_market_lead raised TypeError: family_analyst_cross_market_lead() missing 3 required keyword-on"
    ],
@@ -524,9 +524,9 @@
    "fpr_charge": null
   },
   "anti_donchian_breakout": {
-   "draws": 183,
+   "draws": 186,
    "run": 0,
-   "not_run": 183,
+   "not_run": 186,
    "not_run_why": [
     "build_cell: no implementation of family 'anti_donchian_breakout' in families or families_orthogonal"
    ],
@@ -942,9 +942,9 @@
    "fpr_charge": null
   },
   "calendar_month": {
-   "draws": 210,
+   "draws": 213,
    "run": 70,
-   "not_run": 140,
+   "not_run": 143,
    "not_run_why": [
     "build_cell: BLOCKED_RULES: calendar_month requires a source-specified active_month and side_bias on the candidate",
     "build_cell: calendar_month raised TypeError: family_calendar_month() got an unexpected keyword argument 'chart'",
@@ -1640,9 +1640,9 @@
    "fpr_charge": 1.0
   },
   "conditioning_model": {
-   "draws": 210,
+   "draws": 213,
    "run": 0,
-   "not_run": 210,
+   "not_run": 213,
    "not_run_why": [
     "build_cell: no implementation of family 'conditioning_model' in families or families_orthogonal"
    ],
@@ -1993,9 +1993,9 @@
    "fpr_charge": 1.142857
   },
   "cot_change_momentum": {
-   "draws": 211,
+   "draws": 213,
    "run": 15,
-   "not_run": 196,
+   "not_run": 198,
    "not_run_why": [
     "build_cell: BLOCKED_DATA: raw COT for ADAUSD: KeyError: 'no COT mapping for ADAUSD'",
     "build_cell: BLOCKED_DATA: raw COT for AUDHUF: KeyError: 'no COT mapping for AUDHUF'",
@@ -2123,9 +2123,9 @@
    "fpr_charge": 1.0
   },
   "cot_comm_follow": {
-   "draws": 212,
+   "draws": 213,
    "run": 46,
-   "not_run": 166,
+   "not_run": 167,
    "not_run_why": [
     "build_cell: BLOCKED_DATA: raw COT for ADAUSD: KeyError: 'no COT mapping for ADAUSD'",
     "build_cell: BLOCKED_DATA: raw COT for AUDNZD: KeyError: 'no COT mapping for AUDNZD'",
@@ -2253,9 +2253,9 @@
    "fpr_charge": 1.0
   },
   "cot_net_fade": {
-   "draws": 210,
+   "draws": 213,
    "run": 2,
-   "not_run": 208,
+   "not_run": 211,
    "not_run_why": [
     "build_cell: BLOCKED_DATA: raw COT for ADAUSD: KeyError: 'no COT mapping for ADAUSD'",
     "build_cell: BLOCKED_DATA: raw COT for AUDCAD: KeyError: 'no COT mapping for AUDCAD'",
@@ -2830,8 +2830,8 @@
    "fpr_charge": null
   },
   "cross_sectional_class_carry": {
-   "draws": 21,
-   "run": 21,
+   "draws": 24,
+   "run": 24,
    "not_run": 0,
    "not_run_why": [],
    "gates": {
@@ -2843,7 +2843,7 @@
      "wilson": null,
      "posterior_rate": 0.05,
      "exceeds_nominal": false,
-     "unmeasured_draws": 21,
+     "unmeasured_draws": 24,
      "per_arm": {
       "block_shuffle": {
        "n": 0,
@@ -2871,7 +2871,7 @@
      "wilson": null,
      "posterior_rate": 0.025,
      "exceeds_nominal": false,
-     "unmeasured_draws": 21,
+     "unmeasured_draws": 24,
      "per_arm": {
       "block_shuffle": {
        "n": 0,
@@ -2899,7 +2899,7 @@
      "wilson": null,
      "posterior_rate": 0.5,
      "exceeds_nominal": false,
-     "unmeasured_draws": 21,
+     "unmeasured_draws": 24,
      "per_arm": {
       "block_shuffle": {
        "n": 0,
@@ -4298,8 +4298,8 @@
    "fpr_charge": 1.0
   },
   "discovered": {
-   "draws": 71,
-   "run": 71,
+   "draws": 74,
+   "run": 74,
    "not_run": 0,
    "not_run_why": [],
    "gates": {
@@ -4311,7 +4311,7 @@
      "wilson": null,
      "posterior_rate": 0.05,
      "exceeds_nominal": false,
-     "unmeasured_draws": 71,
+     "unmeasured_draws": 74,
      "per_arm": {
       "block_shuffle": {
        "n": 0,
@@ -4339,7 +4339,7 @@
      "wilson": null,
      "posterior_rate": 0.025,
      "exceeds_nominal": false,
-     "unmeasured_draws": 71,
+     "unmeasured_draws": 74,
      "per_arm": {
       "block_shuffle": {
        "n": 0,
@@ -4367,7 +4367,7 @@
      "wilson": null,
      "posterior_rate": 0.5,
      "exceeds_nominal": false,
-     "unmeasured_draws": 71,
+     "unmeasured_draws": 74,
      "per_arm": {
       "block_shuffle": {
        "n": 0,
@@ -4392,23 +4392,23 @@
    "fpr_charge": null
   },
   "dow_effect": {
-   "draws": 210,
-   "run": 210,
+   "draws": 213,
+   "run": 213,
    "not_run": 0,
    "not_run_why": [],
    "gates": {
     "deflated_sharpe_1trial": {
      "nominal": 0.050000000000000044,
-     "n": 105,
+     "n": 106,
      "passed": 0,
      "rate": 0.0,
      "wilson": [
       0.0,
-      0.035295
+      0.034974
      ],
-     "posterior_rate": 0.008,
+     "posterior_rate": 0.007937,
      "exceeds_nominal": false,
-     "unmeasured_draws": 105,
+     "unmeasured_draws": 107,
      "per_arm": {
       "block_shuffle": {
        "n": 35,
@@ -4416,7 +4416,7 @@
        "rate": 0.0
       },
       "random_walk": {
-       "n": 35,
+       "n": 36,
        "passed": 0,
        "rate": 0.0
       },
@@ -4430,23 +4430,23 @@
       "q05": 0.0,
       "q25": 0.0,
       "q50": 0.0,
-      "q75": 8.6e-05,
-      "q95": 0.148017,
-      "q99": 0.416874
+      "q75": 7.8e-05,
+      "q95": 0.144325,
+      "q99": 0.415776
      }
     },
     "screen_t": {
      "nominal": 0.025,
-     "n": 118,
+     "n": 119,
      "passed": 0,
      "rate": 0.0,
      "wilson": [
       0.0,
-      0.031529
+      0.031273
      ],
-     "posterior_rate": 0.003623,
+     "posterior_rate": 0.003597,
      "exceeds_nominal": false,
-     "unmeasured_draws": 92,
+     "unmeasured_draws": 94,
      "per_arm": {
       "block_shuffle": {
        "n": 36,
@@ -4454,7 +4454,7 @@
        "rate": 0.0
       },
       "random_walk": {
-       "n": 38,
+       "n": 39,
        "passed": 0,
        "rate": 0.0
       },
@@ -4465,26 +4465,26 @@
       }
      },
      "null_distribution": {
-      "q05": -11.064727,
-      "q25": -7.076259,
-      "q50": -5.102775,
-      "q75": -2.965257,
-      "q95": -1.214652,
-      "q99": -0.25928
+      "q05": -11.063299,
+      "q25": -7.071226,
+      "q50": -5.092765,
+      "q75": -2.97375,
+      "q95": -1.217607,
+      "q99": -0.262438
      }
     },
     "in_sample_screen": {
      "nominal": 0.5,
-     "n": 105,
+     "n": 106,
      "passed": 1,
-     "rate": 0.009524,
+     "rate": 0.009434,
      "wilson": [
-      0.001683,
-      0.051988
+      0.001667,
+      0.051515
      ],
-     "posterior_rate": 0.088,
+     "posterior_rate": 0.087302,
      "exceeds_nominal": false,
-     "unmeasured_draws": 105,
+     "unmeasured_draws": 107,
      "per_arm": {
       "block_shuffle": {
        "n": 35,
@@ -4492,9 +4492,9 @@
        "rate": 0.0
       },
       "random_walk": {
-       "n": 35,
+       "n": 36,
        "passed": 1,
-       "rate": 0.028571
+       "rate": 0.027778
       },
       "sign_permute": {
        "n": 35,
@@ -4503,12 +4503,12 @@
       }
      },
      "null_distribution": {
-      "q05": -0.565516,
-      "q25": -0.350307,
-      "q50": -0.196891,
-      "q75": -0.132477,
-      "q95": -0.051738,
-      "q99": -0.010924
+      "q05": -0.56503,
+      "q25": -0.347459,
+      "q50": -0.195954,
+      "q75": -0.132524,
+      "q95": -0.051914,
+      "q99": -0.011018
      }
     }
    },
@@ -4516,8 +4516,8 @@
    "fpr_charge": 1.0
   },
   "drawdown_conditional": {
-   "draws": 210,
-   "run": 103,
+   "draws": 213,
+   "run": 106,
    "not_run": 107,
    "not_run_why": [
     "build_cell: NOT_RUN_MODIFIER: conditioner='carry': no conditioning series is wired for a second information axis, so the",
@@ -4529,19 +4529,19 @@
    "gates": {
     "deflated_sharpe_1trial": {
      "nominal": 0.050000000000000044,
-     "n": 3,
+     "n": 4,
      "passed": 0,
      "rate": 0.0,
      "wilson": [
       0.0,
-      0.561506
+      0.4899
      ],
-     "posterior_rate": 0.043478,
+     "posterior_rate": 0.041667,
      "exceeds_nominal": false,
-     "unmeasured_draws": 100,
+     "unmeasured_draws": 102,
      "per_arm": {
       "block_shuffle": {
-       "n": 1,
+       "n": 2,
        "passed": 0,
        "rate": 0.0
       },
@@ -4559,65 +4559,65 @@
      "null_distribution": {
       "q05": 0.0,
       "q25": 0.0,
-      "q50": 0.0,
-      "q75": 0.042195,
-      "q95": 0.075951,
-      "q99": 0.082703
+      "q50": 0.018592,
+      "q75": 0.048986,
+      "q95": 0.077309,
+      "q99": 0.082974
      }
     },
     "screen_t": {
      "nominal": 0.025,
-     "n": 21,
+     "n": 24,
      "passed": 0,
      "rate": 0.0,
      "wilson": [
       0.0,
-      0.154644
+      0.137981
      ],
-     "posterior_rate": 0.012195,
+     "posterior_rate": 0.011364,
      "exceeds_nominal": false,
      "unmeasured_draws": 82,
      "per_arm": {
       "block_shuffle": {
-       "n": 4,
+       "n": 5,
        "passed": 0,
        "rate": 0.0
       },
       "random_walk": {
-       "n": 9,
+       "n": 10,
        "passed": 0,
        "rate": 0.0
       },
       "sign_permute": {
-       "n": 8,
+       "n": 9,
        "passed": 0,
        "rate": 0.0
       }
      },
      "null_distribution": {
-      "q05": -10.712217,
-      "q25": -2.352529,
-      "q50": -1.403701,
-      "q75": -0.834511,
-      "q95": 0.325869,
-      "q99": 1.420116
+      "q05": -10.218113,
+      "q25": -2.77775,
+      "q50": -1.525928,
+      "q75": -0.853258,
+      "q95": 0.281821,
+      "q99": 1.379082
      }
     },
     "in_sample_screen": {
      "nominal": 0.5,
-     "n": 3,
+     "n": 4,
      "passed": 0,
      "rate": 0.0,
      "wilson": [
       0.0,
-      0.561506
+      0.4899
      ],
-     "posterior_rate": 0.434783,
+     "posterior_rate": 0.416667,
      "exceeds_nominal": false,
-     "unmeasured_draws": 100,
+     "unmeasured_draws": 102,
      "per_arm": {
       "block_shuffle": {
-       "n": 1,
+       "n": 2,
        "passed": 0,
        "rate": 0.0
       },
@@ -4633,12 +4633,12 @@
       }
      },
      "null_distribution": {
-      "q05": -2.01616,
-      "q25": -1.606904,
-      "q50": -1.095335,
-      "q75": -0.611472,
-      "q95": -0.224382,
-      "q99": -0.146964
+      "q05": -1.965003,
+      "q25": -1.351119,
+      "q50": -0.627469,
+      "q75": -0.151605,
+      "q95": -0.132408,
+      "q99": -0.128569
      }
     }
    },
@@ -4646,8 +4646,8 @@
    "fpr_charge": 1.0
   },
   "engulfing_reversal": {
-   "draws": 210,
-   "run": 185,
+   "draws": 213,
+   "run": 188,
    "not_run": 25,
    "not_run_why": [
     "build_cell: NOT_RUN_MODIFIER: conditioner='event': no conditioning series is wired for a second information axis, so the",
@@ -4659,44 +4659,6 @@
    "gates": {
     "deflated_sharpe_1trial": {
      "nominal": 0.050000000000000044,
-     "n": 179,
-     "passed": 0,
-     "rate": 0.0,
-     "wilson": [
-      0.0,
-      0.021011
-     ],
-     "posterior_rate": 0.005025,
-     "exceeds_nominal": false,
-     "unmeasured_draws": 6,
-     "per_arm": {
-      "block_shuffle": {
-       "n": 55,
-       "passed": 0,
-       "rate": 0.0
-      },
-      "random_walk": {
-       "n": 62,
-       "passed": 0,
-       "rate": 0.0
-      },
-      "sign_permute": {
-       "n": 62,
-       "passed": 0,
-       "rate": 0.0
-      }
-     },
-     "null_distribution": {
-      "q05": 0.0,
-      "q25": 0.0,
-      "q50": 1e-06,
-      "q75": 0.020899,
-      "q95": 0.374389,
-      "q99": 0.732499
-     }
-    },
-    "screen_t": {
-     "nominal": 0.025,
      "n": 182,
      "passed": 0,
      "rate": 0.0,
@@ -4704,12 +4666,12 @@
       0.0,
       0.020671
      ],
-     "posterior_rate": 0.002475,
+     "posterior_rate": 0.00495,
      "exceeds_nominal": false,
-     "unmeasured_draws": 3,
+     "unmeasured_draws": 6,
      "per_arm": {
       "block_shuffle": {
-       "n": 57,
+       "n": 56,
        "passed": 0,
        "rate": 0.0
       },
@@ -4719,56 +4681,94 @@
        "rate": 0.0
       },
       "sign_permute": {
-       "n": 62,
+       "n": 63,
        "passed": 0,
        "rate": 0.0
       }
      },
      "null_distribution": {
-      "q05": -35.61919,
-      "q25": -12.048883,
-      "q50": -5.010081,
-      "q75": -2.084759,
-      "q95": -0.330795,
-      "q99": 0.571797
+      "q05": 0.0,
+      "q25": 0.0,
+      "q50": 2e-06,
+      "q75": 0.021083,
+      "q95": 0.371381,
+      "q99": 0.729435
+     }
+    },
+    "screen_t": {
+     "nominal": 0.025,
+     "n": 185,
+     "passed": 0,
+     "rate": 0.0,
+     "wilson": [
+      0.0,
+      0.020343
+     ],
+     "posterior_rate": 0.002439,
+     "exceeds_nominal": false,
+     "unmeasured_draws": 3,
+     "per_arm": {
+      "block_shuffle": {
+       "n": 58,
+       "passed": 0,
+       "rate": 0.0
+      },
+      "random_walk": {
+       "n": 64,
+       "passed": 0,
+       "rate": 0.0
+      },
+      "sign_permute": {
+       "n": 63,
+       "passed": 0,
+       "rate": 0.0
+      }
+     },
+     "null_distribution": {
+      "q05": -35.494554,
+      "q25": -11.778104,
+      "q50": -4.432101,
+      "q75": -1.989451,
+      "q95": -0.345228,
+      "q99": 0.567911
      }
     },
     "in_sample_screen": {
      "nominal": 0.5,
-     "n": 179,
+     "n": 182,
      "passed": 4,
-     "rate": 0.022346,
+     "rate": 0.021978,
      "wilson": [
-      0.008723,
-      0.056041
+      0.008579,
+      0.05514
      ],
-     "posterior_rate": 0.070352,
+     "posterior_rate": 0.069307,
      "exceeds_nominal": false,
      "unmeasured_draws": 6,
      "per_arm": {
       "block_shuffle": {
-       "n": 55,
+       "n": 56,
        "passed": 1,
-       "rate": 0.018182
+       "rate": 0.017857
       },
       "random_walk": {
-       "n": 62,
+       "n": 63,
        "passed": 2,
-       "rate": 0.032258
+       "rate": 0.031746
       },
       "sign_permute": {
-       "n": 62,
+       "n": 63,
        "passed": 1,
-       "rate": 0.016129
+       "rate": 0.015873
       }
      },
      "null_distribution": {
-      "q05": -1.266986,
-      "q25": -0.543866,
-      "q50": -0.225953,
-      "q75": -0.109756,
-      "q95": -0.018699,
-      "q99": 0.027353
+      "q05": -1.257357,
+      "q25": -0.532924,
+      "q50": -0.220643,
+      "q75": -0.107429,
+      "q95": -0.019234,
+      "q99": 0.026977
      }
     }
    },
@@ -4776,9 +4776,9 @@
    "fpr_charge": 1.0
   },
   "ensemble": {
-   "draws": 210,
-   "run": 122,
-   "not_run": 88,
+   "draws": 213,
+   "run": 124,
+   "not_run": 89,
    "not_run_why": [
     "build_cell: NOT_RUN_MODIFIER: selector='overlap': no declared session window; refusing rather than running the cell acro",
     "build_cell: ensemble raised TypeError: family_ensemble() got an unexpected keyword argument 'chart'"
@@ -4792,7 +4792,7 @@
      "wilson": null,
      "posterior_rate": 0.05,
      "exceeds_nominal": false,
-     "unmeasured_draws": 122,
+     "unmeasured_draws": 124,
      "per_arm": {
       "block_shuffle": {
        "n": 0,
@@ -4820,7 +4820,7 @@
      "wilson": null,
      "posterior_rate": 0.025,
      "exceeds_nominal": false,
-     "unmeasured_draws": 122,
+     "unmeasured_draws": 124,
      "per_arm": {
       "block_shuffle": {
        "n": 0,
@@ -4848,7 +4848,7 @@
      "wilson": null,
      "posterior_rate": 0.5,
      "exceeds_nominal": false,
-     "unmeasured_draws": 122,
+     "unmeasured_draws": 124,
      "per_arm": {
       "block_shuffle": {
        "n": 0,
@@ -4873,23 +4873,23 @@
    "fpr_charge": null
   },
   "entry_conditioned": {
-   "draws": 210,
-   "run": 210,
+   "draws": 213,
+   "run": 213,
    "not_run": 0,
    "not_run_why": [],
    "gates": {
     "deflated_sharpe_1trial": {
      "nominal": 0.050000000000000044,
-     "n": 97,
+     "n": 98,
      "passed": 3,
-     "rate": 0.030928,
+     "rate": 0.030612,
      "wilson": [
-      0.010573,
-      0.087021
+      0.010465,
+      0.086172
      ],
-     "posterior_rate": 0.034188,
+     "posterior_rate": 0.033898,
      "exceeds_nominal": false,
-     "unmeasured_draws": 113,
+     "unmeasured_draws": 115,
      "per_arm": {
       "block_shuffle": {
        "n": 22,
@@ -4897,9 +4897,9 @@
        "rate": 0.045455
       },
       "random_walk": {
-       "n": 29,
+       "n": 30,
        "passed": 2,
-       "rate": 0.068966
+       "rate": 0.066667
       },
       "sign_permute": {
        "n": 46,
@@ -4910,24 +4910,24 @@
      "null_distribution": {
       "q05": 0.0,
       "q25": 0.0,
-      "q50": 8e-06,
-      "q75": 0.020333,
-      "q95": 0.663702,
+      "q50": 7e-06,
+      "q75": 0.018752,
+      "q95": 0.657338,
       "q99": 0.999999
      }
     },
     "screen_t": {
      "nominal": 0.025,
-     "n": 102,
+     "n": 103,
      "passed": 2,
-     "rate": 0.019608,
+     "rate": 0.019417,
      "wilson": [
-      0.005394,
-      0.068694
+      0.005341,
+      0.068054
      ],
-     "posterior_rate": 0.020492,
+     "posterior_rate": 0.020325,
      "exceeds_nominal": false,
-     "unmeasured_draws": 108,
+     "unmeasured_draws": 110,
      "per_arm": {
       "block_shuffle": {
        "n": 25,
@@ -4935,9 +4935,9 @@
        "rate": 0.04
       },
       "random_walk": {
-       "n": 29,
+       "n": 30,
        "passed": 1,
-       "rate": 0.034483
+       "rate": 0.033333
       },
       "sign_permute": {
        "n": 48,
@@ -4946,26 +4946,26 @@
       }
      },
      "null_distribution": {
-      "q05": -16.533557,
-      "q25": -9.584692,
-      "q50": -4.029923,
-      "q75": -2.050353,
-      "q95": 0.411356,
-      "q99": 3.120617
+      "q05": -16.520106,
+      "q25": -9.555734,
+      "q50": -4.067033,
+      "q75": -2.066608,
+      "q95": 0.408579,
+      "q99": 3.100958
      }
     },
     "in_sample_screen": {
      "nominal": 0.5,
-     "n": 97,
+     "n": 98,
      "passed": 7,
-     "rate": 0.072165,
+     "rate": 0.071429,
      "wilson": [
-      0.035394,
-      0.141533
+      0.035028,
+      0.140162
      ],
-     "posterior_rate": 0.145299,
+     "posterior_rate": 0.144068,
      "exceeds_nominal": false,
-     "unmeasured_draws": 113,
+     "unmeasured_draws": 115,
      "per_arm": {
       "block_shuffle": {
        "n": 22,
@@ -4973,9 +4973,9 @@
        "rate": 0.090909
       },
       "random_walk": {
-       "n": 29,
+       "n": 30,
        "passed": 3,
-       "rate": 0.103448
+       "rate": 0.1
       },
       "sign_permute": {
        "n": 46,
@@ -4984,12 +4984,12 @@
       }
      },
      "null_distribution": {
-      "q05": -0.71217,
-      "q25": -0.418919,
-      "q50": -0.224603,
-      "q75": -0.099258,
-      "q95": 0.011807,
-      "q99": 0.115302
+      "q05": -0.711697,
+      "q25": -0.415762,
+      "q50": -0.223473,
+      "q75": -0.099921,
+      "q95": 0.010897,
+      "q99": 0.111601
      }
     }
    },
@@ -4997,8 +4997,8 @@
    "fpr_charge": 1.0
   },
   "event_reaction": {
-   "draws": 210,
-   "run": 152,
+   "draws": 213,
+   "run": 155,
    "not_run": 58,
    "not_run_why": [
     "build_cell: NOT_RUN_MODIFIER: conditioner='carry': no conditioning series is wired for a second information axis, so the",
@@ -5016,7 +5016,7 @@
      "wilson": null,
      "posterior_rate": 0.05,
      "exceeds_nominal": false,
-     "unmeasured_draws": 152,
+     "unmeasured_draws": 155,
      "per_arm": {
       "block_shuffle": {
        "n": 0,
@@ -5038,40 +5038,40 @@
     },
     "screen_t": {
      "nominal": 0.025,
-     "n": 63,
+     "n": 66,
      "passed": 1,
-     "rate": 0.015873,
+     "rate": 0.015152,
      "wilson": [
-      0.002807,
-      0.084587
+      0.00268,
+      0.080961
      ],
-     "posterior_rate": 0.018072,
+     "posterior_rate": 0.017442,
      "exceeds_nominal": false,
      "unmeasured_draws": 89,
      "per_arm": {
       "block_shuffle": {
-       "n": 23,
+       "n": 24,
        "passed": 0,
        "rate": 0.0
       },
       "random_walk": {
-       "n": 19,
+       "n": 20,
        "passed": 0,
        "rate": 0.0
       },
       "sign_permute": {
-       "n": 21,
+       "n": 22,
        "passed": 1,
-       "rate": 0.047619
+       "rate": 0.045455
       }
      },
      "null_distribution": {
-      "q05": -23.105675,
-      "q25": -6.048042,
-      "q50": -2.928174,
-      "q75": -1.615716,
-      "q95": 0.881205,
-      "q99": 1.691281
+      "q05": -22.613089,
+      "q25": -6.653851,
+      "q50": -2.919738,
+      "q75": -1.571699,
+      "q95": 0.834546,
+      "q99": 1.669839
      }
     },
     "in_sample_screen": {
@@ -5082,7 +5082,7 @@
      "wilson": null,
      "posterior_rate": 0.5,
      "exceeds_nominal": false,
-     "unmeasured_draws": 152,
+     "unmeasured_draws": 155,
      "per_arm": {
       "block_shuffle": {
        "n": 0,
@@ -5203,9 +5203,9 @@
    "fpr_charge": null
   },
   "execution_state": {
-   "draws": 210,
-   "run": 65,
-   "not_run": 145,
+   "draws": 213,
+   "run": 66,
+   "not_run": 147,
    "not_run_why": [
     "build_cell: NOT_RUN_MODIFIER: conditioner='carry': no conditioning series is wired for a second information axis, so the",
     "build_cell: NOT_RUN_MODIFIER: conditioner='cross_asset': no conditioning series is wired for a second information axis, ",
@@ -5216,19 +5216,19 @@
    "gates": {
     "deflated_sharpe_1trial": {
      "nominal": 0.050000000000000044,
-     "n": 19,
+     "n": 20,
      "passed": 0,
      "rate": 0.0,
      "wilson": [
       0.0,
-      0.168184
+      0.16113
      ],
-     "posterior_rate": 0.025641,
+     "posterior_rate": 0.025,
      "exceeds_nominal": false,
      "unmeasured_draws": 46,
      "per_arm": {
       "block_shuffle": {
-       "n": 4,
+       "n": 5,
        "passed": 0,
        "rate": 0.0
       },
@@ -5245,28 +5245,28 @@
      },
      "null_distribution": {
       "q05": 0.0,
-      "q25": 0.001151,
-      "q50": 0.121393,
-      "q75": 0.422008,
-      "q95": 0.635698,
-      "q99": 0.872176
+      "q25": 0.001726,
+      "q50": 0.112051,
+      "q75": 0.387701,
+      "q95": 0.619276,
+      "q99": 0.868891
      }
     },
     "screen_t": {
      "nominal": 0.025,
-     "n": 28,
+     "n": 29,
      "passed": 0,
      "rate": 0.0,
      "wilson": [
       0.0,
-      0.120647
+      0.116974
      ],
-     "posterior_rate": 0.010417,
+     "posterior_rate": 0.010204,
      "exceeds_nominal": false,
      "unmeasured_draws": 37,
      "per_arm": {
       "block_shuffle": {
-       "n": 9,
+       "n": 10,
        "passed": 0,
        "rate": 0.0
       },
@@ -5282,31 +5282,31 @@
       }
      },
      "null_distribution": {
-      "q05": -9.395449,
-      "q25": -5.842046,
-      "q50": -1.277431,
-      "q75": -0.637613,
-      "q95": 0.245912,
-      "q99": 1.090959
+      "q05": -9.279968,
+      "q25": -5.784309,
+      "q50": -1.2989,
+      "q75": -0.648155,
+      "q95": 0.244017,
+      "q99": 1.079565
      }
     },
     "in_sample_screen": {
      "nominal": 0.5,
-     "n": 19,
+     "n": 20,
      "passed": 4,
-     "rate": 0.210526,
+     "rate": 0.2,
      "wilson": [
-      0.085075,
-      0.433347
+      0.080656,
+      0.416022
      ],
-     "posterior_rate": 0.358974,
+     "posterior_rate": 0.35,
      "exceeds_nominal": false,
      "unmeasured_draws": 46,
      "per_arm": {
       "block_shuffle": {
-       "n": 4,
+       "n": 5,
        "passed": 1,
-       "rate": 0.25
+       "rate": 0.2
       },
       "random_walk": {
        "n": 10,
@@ -5320,12 +5320,12 @@
       }
      },
      "null_distribution": {
-      "q05": -0.601648,
-      "q25": -0.310759,
-      "q50": -0.108668,
-      "q75": -0.018915,
-      "q95": 0.031625,
-      "q99": 0.105011
+      "q05": -0.594586,
+      "q25": -0.274838,
+      "q50": -0.111738,
+      "q75": -0.027592,
+      "q95": 0.026529,
+      "q99": 0.103992
      }
     }
    },
@@ -5333,69 +5333,31 @@
    "fpr_charge": 1.0
   },
   "exit_operated": {
-   "draws": 210,
-   "run": 210,
+   "draws": 213,
+   "run": 213,
    "not_run": 0,
    "not_run_why": [],
    "gates": {
     "deflated_sharpe_1trial": {
      "nominal": 0.050000000000000044,
-     "n": 161,
+     "n": 164,
      "passed": 0,
      "rate": 0.0,
      "wilson": [
       0.0,
-      0.023305
+      0.022888
      ],
-     "posterior_rate": 0.005525,
+     "posterior_rate": 0.005435,
      "exceeds_nominal": false,
      "unmeasured_draws": 49,
      "per_arm": {
       "block_shuffle": {
-       "n": 52,
+       "n": 53,
        "passed": 0,
        "rate": 0.0
       },
       "random_walk": {
-       "n": 50,
-       "passed": 0,
-       "rate": 0.0
-      },
-      "sign_permute": {
-       "n": 59,
-       "passed": 0,
-       "rate": 0.0
-      }
-     },
-     "null_distribution": {
-      "q05": 0.0,
-      "q25": 0.0,
-      "q50": 1.5e-05,
-      "q75": 0.037633,
-      "q95": 0.493993,
-      "q99": 0.914061
-     }
-    },
-    "screen_t": {
-     "nominal": 0.025,
-     "n": 170,
-     "passed": 0,
-     "rate": 0.0,
-     "wilson": [
-      0.0,
-      0.022098
-     ],
-     "posterior_rate": 0.002632,
-     "exceeds_nominal": false,
-     "unmeasured_draws": 40,
-     "per_arm": {
-      "block_shuffle": {
-       "n": 55,
-       "passed": 0,
-       "rate": 0.0
-      },
-      "random_walk": {
-       "n": 55,
+       "n": 51,
        "passed": 0,
        "rate": 0.0
       },
@@ -5406,50 +5368,88 @@
       }
      },
      "null_distribution": {
-      "q05": -22.8306,
-      "q25": -7.036055,
-      "q50": -3.647131,
-      "q75": -1.712503,
-      "q95": -0.012689,
-      "q99": 0.972189
+      "q05": 0.0,
+      "q25": 0.0,
+      "q50": 1.3e-05,
+      "q75": 0.039541,
+      "q95": 0.495452,
+      "q99": 0.913992
+     }
+    },
+    "screen_t": {
+     "nominal": 0.025,
+     "n": 173,
+     "passed": 0,
+     "rate": 0.0,
+     "wilson": [
+      0.0,
+      0.021723
+     ],
+     "posterior_rate": 0.002591,
+     "exceeds_nominal": false,
+     "unmeasured_draws": 40,
+     "per_arm": {
+      "block_shuffle": {
+       "n": 56,
+       "passed": 0,
+       "rate": 0.0
+      },
+      "random_walk": {
+       "n": 56,
+       "passed": 0,
+       "rate": 0.0
+      },
+      "sign_permute": {
+       "n": 61,
+       "passed": 0,
+       "rate": 0.0
+      }
+     },
+     "null_distribution": {
+      "q05": -22.312228,
+      "q25": -7.075978,
+      "q50": -3.705438,
+      "q75": -1.711065,
+      "q95": 0.079246,
+      "q99": 1.168172
      }
     },
     "in_sample_screen": {
      "nominal": 0.5,
-     "n": 161,
-     "passed": 7,
-     "rate": 0.043478,
+     "n": 164,
+     "passed": 8,
+     "rate": 0.04878,
      "wilson": [
-      0.021218,
-      0.087017
+      0.024922,
+      0.093294
      ],
-     "posterior_rate": 0.093923,
+     "posterior_rate": 0.097826,
      "exceeds_nominal": false,
      "unmeasured_draws": 49,
      "per_arm": {
       "block_shuffle": {
-       "n": 52,
+       "n": 53,
        "passed": 1,
-       "rate": 0.019231
+       "rate": 0.018868
       },
       "random_walk": {
-       "n": 50,
-       "passed": 5,
-       "rate": 0.1
+       "n": 51,
+       "passed": 6,
+       "rate": 0.117647
       },
       "sign_permute": {
-       "n": 59,
+       "n": 60,
        "passed": 1,
-       "rate": 0.016949
+       "rate": 0.016667
       }
      },
      "null_distribution": {
-      "q05": -0.83626,
-      "q25": -0.272892,
-      "q50": -0.167049,
-      "q75": -0.088497,
-      "q95": -0.000397,
-      "q99": 0.043381
+      "q05": -0.829307,
+      "q25": -0.277083,
+      "q50": -0.165836,
+      "q75": -0.08831,
+      "q95": -0.000376,
+      "q99": 0.043379
      }
     }
    },
@@ -5457,8 +5457,8 @@
    "fpr_charge": 1.0
   },
   "exogenous_conditioner": {
-   "draws": 210,
-   "run": 209,
+   "draws": 213,
+   "run": 212,
    "not_run": 1,
    "not_run_why": [
     "build_cell: exogenous_conditioner raised TypeError: family_exogenous_conditioner() got an unexpected keyword argument 'c"
@@ -5466,16 +5466,16 @@
    "gates": {
     "deflated_sharpe_1trial": {
      "nominal": 0.050000000000000044,
-     "n": 119,
+     "n": 121,
      "passed": 0,
      "rate": 0.0,
      "wilson": [
       0.0,
-      0.031273
+      0.030772
      ],
-     "posterior_rate": 0.007194,
+     "posterior_rate": 0.007092,
      "exceeds_nominal": false,
-     "unmeasured_draws": 90,
+     "unmeasured_draws": 91,
      "per_arm": {
       "block_shuffle": {
        "n": 38,
@@ -5483,12 +5483,12 @@
        "rate": 0.0
       },
       "random_walk": {
-       "n": 40,
+       "n": 41,
        "passed": 0,
        "rate": 0.0
       },
       "sign_permute": {
-       "n": 41,
+       "n": 42,
        "passed": 0,
        "rate": 0.0
       }
@@ -5496,24 +5496,24 @@
      "null_distribution": {
       "q05": 0.0,
       "q25": 0.0,
-      "q50": 3e-06,
-      "q75": 0.01021,
-      "q95": 0.298834,
-      "q99": 0.46658
+      "q50": 1e-06,
+      "q75": 0.010029,
+      "q95": 0.29353,
+      "q99": 0.464582
      }
     },
     "screen_t": {
      "nominal": 0.025,
-     "n": 124,
+     "n": 126,
      "passed": 0,
      "rate": 0.0,
      "wilson": [
       0.0,
-      0.03005
+      0.029587
      ],
-     "posterior_rate": 0.003472,
+     "posterior_rate": 0.003425,
      "exceeds_nominal": false,
-     "unmeasured_draws": 85,
+     "unmeasured_draws": 86,
      "per_arm": {
       "block_shuffle": {
        "n": 38,
@@ -5521,37 +5521,37 @@
        "rate": 0.0
       },
       "random_walk": {
-       "n": 42,
+       "n": 43,
        "passed": 0,
        "rate": 0.0
       },
       "sign_permute": {
-       "n": 44,
+       "n": 45,
        "passed": 0,
        "rate": 0.0
       }
      },
      "null_distribution": {
-      "q05": -24.73404,
-      "q25": -10.488769,
-      "q50": -4.60744,
-      "q75": -2.312619,
-      "q95": -0.414491,
-      "q99": 0.350973
+      "q05": -28.239318,
+      "q25": -10.740249,
+      "q50": -4.72057,
+      "q75": -2.32566,
+      "q95": -0.427693,
+      "q99": 0.34087
      }
     },
     "in_sample_screen": {
      "nominal": 0.5,
-     "n": 119,
+     "n": 121,
      "passed": 1,
-     "rate": 0.008403,
+     "rate": 0.008264,
      "wilson": [
-      0.001485,
-      0.046069
+      0.00146,
+      0.045332
      ],
-     "posterior_rate": 0.079137,
+     "posterior_rate": 0.078014,
      "exceeds_nominal": false,
-     "unmeasured_draws": 90,
+     "unmeasured_draws": 91,
      "per_arm": {
       "block_shuffle": {
        "n": 38,
@@ -5559,23 +5559,23 @@
        "rate": 0.0
       },
       "random_walk": {
-       "n": 40,
+       "n": 41,
        "passed": 1,
-       "rate": 0.025
+       "rate": 0.02439
       },
       "sign_permute": {
-       "n": 41,
+       "n": 42,
        "passed": 0,
        "rate": 0.0
       }
      },
      "null_distribution": {
-      "q05": -0.97013,
-      "q25": -0.493707,
-      "q50": -0.245327,
-      "q75": -0.117067,
-      "q95": -0.030195,
-      "q99": -0.004093
+      "q05": -0.971165,
+      "q25": -0.495835,
+      "q50": -0.245458,
+      "q75": -0.11764,
+      "q95": -0.030931,
+      "q99": -0.004395
      }
     }
    },
@@ -5583,8 +5583,8 @@
    "fpr_charge": 1.0
   },
   "failed_breakout": {
-   "draws": 210,
-   "run": 209,
+   "draws": 213,
+   "run": 212,
    "not_run": 1,
    "not_run_why": [
     "build_cell: NOT_RUN_MODIFIER: conditioner='seasonality': no conditioning series is wired for a second information axis, "
@@ -5592,24 +5592,24 @@
    "gates": {
     "deflated_sharpe_1trial": {
      "nominal": 0.050000000000000044,
-     "n": 182,
+     "n": 184,
      "passed": 1,
-     "rate": 0.005495,
+     "rate": 0.005435,
      "wilson": [
-      0.000971,
-      0.030463
+      0.00096,
+      0.030139
      ],
-     "posterior_rate": 0.009901,
+     "posterior_rate": 0.009804,
      "exceeds_nominal": false,
-     "unmeasured_draws": 27,
+     "unmeasured_draws": 28,
      "per_arm": {
       "block_shuffle": {
-       "n": 58,
+       "n": 59,
        "passed": 0,
        "rate": 0.0
       },
       "random_walk": {
-       "n": 63,
+       "n": 64,
        "passed": 0,
        "rate": 0.0
       },
@@ -5623,31 +5623,31 @@
       "q05": 0.0,
       "q25": 0.0,
       "q50": 7e-06,
-      "q75": 0.02415,
-      "q95": 0.608905,
-      "q99": 0.773853
+      "q75": 0.026757,
+      "q95": 0.601395,
+      "q99": 0.769926
      }
     },
     "screen_t": {
      "nominal": 0.025,
-     "n": 197,
+     "n": 199,
      "passed": 0,
      "rate": 0.0,
      "wilson": [
       0.0,
-      0.019128
+      0.018939
      ],
-     "posterior_rate": 0.002304,
+     "posterior_rate": 0.002283,
      "exceeds_nominal": false,
-     "unmeasured_draws": 12,
+     "unmeasured_draws": 13,
      "per_arm": {
       "block_shuffle": {
-       "n": 65,
+       "n": 66,
        "passed": 0,
        "rate": 0.0
       },
       "random_walk": {
-       "n": 64,
+       "n": 65,
        "passed": 0,
        "rate": 0.0
       },
@@ -5658,36 +5658,36 @@
       }
      },
      "null_distribution": {
-      "q05": -8.346727,
-      "q25": -5.153904,
+      "q05": -8.336911,
+      "q25": -5.169732,
       "q50": -3.048972,
-      "q75": -1.755388,
-      "q95": 0.061705,
-      "q99": 0.601156
+      "q75": -1.742107,
+      "q95": 0.090492,
+      "q99": 0.5941
      }
     },
     "in_sample_screen": {
      "nominal": 0.5,
-     "n": 182,
-     "passed": 11,
-     "rate": 0.06044,
+     "n": 184,
+     "passed": 12,
+     "rate": 0.065217,
      "wilson": [
-      0.03408,
-      0.104972
+      0.037697,
+      0.110522
      ],
-     "posterior_rate": 0.10396,
+     "posterior_rate": 0.107843,
      "exceeds_nominal": false,
-     "unmeasured_draws": 27,
+     "unmeasured_draws": 28,
      "per_arm": {
       "block_shuffle": {
-       "n": 58,
-       "passed": 2,
-       "rate": 0.034483
+       "n": 59,
+       "passed": 3,
+       "rate": 0.050847
       },
       "random_walk": {
-       "n": 63,
+       "n": 64,
        "passed": 6,
-       "rate": 0.095238
+       "rate": 0.09375
       },
       "sign_permute": {
        "n": 61,
@@ -5696,12 +5696,12 @@
       }
      },
      "null_distribution": {
-      "q05": -0.504684,
-      "q25": -0.298167,
+      "q05": -0.50375,
+      "q25": -0.297079,
       "q50": -0.167326,
-      "q75": -0.089813,
-      "q95": 0.013473,
-      "q99": 0.032712
+      "q75": -0.089563,
+      "q95": 0.012592,
+      "q99": 0.032287
      }
     }
    },
@@ -5709,9 +5709,9 @@
    "fpr_charge": 1.0
   },
   "fair_value_gap": {
-   "draws": 168,
+   "draws": 171,
    "run": 0,
-   "not_run": 168,
+   "not_run": 171,
    "not_run_why": [
     "build_cell: no implementation of family 'fair_value_gap' in families or families_orthogonal"
    ],
@@ -5805,8 +5805,8 @@
    "fpr_charge": null
   },
   "forced_flow": {
-   "draws": 210,
-   "run": 109,
+   "draws": 213,
+   "run": 112,
    "not_run": 101,
    "not_run_why": [
     "build_cell: NOT_RUN_MODIFIER: conditioner='carry': no conditioning series is wired for a second information axis, so the",
@@ -5827,7 +5827,7 @@
      ],
      "posterior_rate": 0.041667,
      "exceeds_nominal": false,
-     "unmeasured_draws": 105,
+     "unmeasured_draws": 108,
      "per_arm": {
       "block_shuffle": {
        "n": 1,
@@ -5865,7 +5865,7 @@
      ],
      "posterior_rate": 0.01,
      "exceeds_nominal": false,
-     "unmeasured_draws": 79,
+     "unmeasured_draws": 82,
      "per_arm": {
       "block_shuffle": {
        "n": 13,
@@ -5903,7 +5903,7 @@
      ],
      "posterior_rate": 0.416667,
      "exceeds_nominal": false,
-     "unmeasured_draws": 105,
+     "unmeasured_draws": 108,
      "per_arm": {
       "block_shuffle": {
        "n": 1,
@@ -5935,51 +5935,13 @@
    "fpr_charge": 1.0
   },
   "formula": {
-   "draws": 210,
-   "run": 210,
+   "draws": 213,
+   "run": 213,
    "not_run": 0,
    "not_run_why": [],
    "gates": {
     "deflated_sharpe_1trial": {
      "nominal": 0.050000000000000044,
-     "n": 179,
-     "passed": 3,
-     "rate": 0.01676,
-     "wilson": [
-      0.005716,
-      0.04811
-     ],
-     "posterior_rate": 0.020101,
-     "exceeds_nominal": false,
-     "unmeasured_draws": 31,
-     "per_arm": {
-      "block_shuffle": {
-       "n": 62,
-       "passed": 1,
-       "rate": 0.016129
-      },
-      "random_walk": {
-       "n": 59,
-       "passed": 2,
-       "rate": 0.033898
-      },
-      "sign_permute": {
-       "n": 58,
-       "passed": 0,
-       "rate": 0.0
-      }
-     },
-     "null_distribution": {
-      "q05": 0.0,
-      "q25": 0.0,
-      "q50": 2.1e-05,
-      "q75": 0.016242,
-      "q95": 0.683901,
-      "q99": 0.993097
-     }
-    },
-    "screen_t": {
-     "nominal": 0.025,
      "n": 182,
      "passed": 3,
      "rate": 0.016484,
@@ -5987,19 +5949,19 @@
       0.005621,
       0.047336
      ],
-     "posterior_rate": 0.017327,
+     "posterior_rate": 0.019802,
      "exceeds_nominal": false,
-     "unmeasured_draws": 28,
+     "unmeasured_draws": 31,
      "per_arm": {
       "block_shuffle": {
-       "n": 62,
+       "n": 63,
        "passed": 1,
-       "rate": 0.016129
+       "rate": 0.015873
       },
       "random_walk": {
-       "n": 61,
+       "n": 60,
        "passed": 2,
-       "rate": 0.032787
+       "rate": 0.033333
       },
       "sign_permute": {
        "n": 59,
@@ -6008,50 +5970,88 @@
       }
      },
      "null_distribution": {
-      "q05": -47.538731,
-      "q25": -18.744697,
-      "q50": -4.476978,
-      "q75": -2.07397,
-      "q95": 0.48207,
-      "q99": 2.473762
+      "q05": 0.0,
+      "q25": 0.0,
+      "q50": 1.7e-05,
+      "q75": 0.016802,
+      "q95": 0.682679,
+      "q99": 0.992903
+     }
+    },
+    "screen_t": {
+     "nominal": 0.025,
+     "n": 185,
+     "passed": 3,
+     "rate": 0.016216,
+     "wilson": [
+      0.00553,
+      0.046586
+     ],
+     "posterior_rate": 0.017073,
+     "exceeds_nominal": false,
+     "unmeasured_draws": 28,
+     "per_arm": {
+      "block_shuffle": {
+       "n": 63,
+       "passed": 1,
+       "rate": 0.015873
+      },
+      "random_walk": {
+       "n": 62,
+       "passed": 2,
+       "rate": 0.032258
+      },
+      "sign_permute": {
+       "n": 60,
+       "passed": 0,
+       "rate": 0.0
+      }
+     },
+     "null_distribution": {
+      "q05": -46.833207,
+      "q25": -18.288174,
+      "q50": -4.478143,
+      "q75": -2.072059,
+      "q95": 0.480489,
+      "q99": 2.45881
      }
     },
     "in_sample_screen": {
      "nominal": 0.5,
-     "n": 179,
+     "n": 182,
      "passed": 12,
-     "rate": 0.067039,
+     "rate": 0.065934,
      "wilson": [
-      0.038761,
-      0.11351
+      0.038116,
+      0.111698
      ],
-     "posterior_rate": 0.110553,
+     "posterior_rate": 0.108911,
      "exceeds_nominal": false,
      "unmeasured_draws": 31,
      "per_arm": {
       "block_shuffle": {
-       "n": 62,
+       "n": 63,
        "passed": 3,
-       "rate": 0.048387
+       "rate": 0.047619
       },
       "random_walk": {
-       "n": 59,
+       "n": 60,
        "passed": 6,
-       "rate": 0.101695
+       "rate": 0.1
       },
       "sign_permute": {
-       "n": 58,
+       "n": 59,
        "passed": 3,
-       "rate": 0.051724
+       "rate": 0.050847
       }
      },
      "null_distribution": {
-      "q05": -1.636944,
-      "q25": -0.734452,
-      "q50": -0.218586,
-      "q75": -0.088905,
-      "q95": 0.019312,
-      "q99": 0.073175
+      "q05": -1.624906,
+      "q25": -0.728145,
+      "q50": -0.219965,
+      "q75": -0.088782,
+      "q95": 0.018927,
+      "q99": 0.072922
      }
     }
    },
@@ -6155,26 +6155,26 @@
    "fpr_charge": null
   },
   "fx_fixing_reversal": {
-   "draws": 210,
-   "run": 210,
+   "draws": 213,
+   "run": 213,
    "not_run": 0,
    "not_run_why": [],
    "gates": {
     "deflated_sharpe_1trial": {
      "nominal": 0.050000000000000044,
-     "n": 158,
+     "n": 160,
      "passed": 0,
      "rate": 0.0,
      "wilson": [
       0.0,
-      0.023737
+      0.023447
      ],
-     "posterior_rate": 0.005618,
+     "posterior_rate": 0.005556,
      "exceeds_nominal": false,
-     "unmeasured_draws": 52,
+     "unmeasured_draws": 53,
      "per_arm": {
       "block_shuffle": {
-       "n": 54,
+       "n": 55,
        "passed": 0,
        "rate": 0.0
       },
@@ -6184,7 +6184,7 @@
        "rate": 0.0
       },
       "sign_permute": {
-       "n": 50,
+       "n": 51,
        "passed": 0,
        "rate": 0.0
       }
@@ -6193,26 +6193,26 @@
       "q05": 0.0,
       "q25": 0.0,
       "q50": 0.0,
-      "q75": 3.3e-05,
-      "q95": 0.148587,
-      "q99": 0.51719
+      "q75": 3.1e-05,
+      "q95": 0.14759,
+      "q99": 0.515541
      }
     },
     "screen_t": {
      "nominal": 0.025,
-     "n": 158,
+     "n": 160,
      "passed": 0,
      "rate": 0.0,
      "wilson": [
       0.0,
-      0.023737
+      0.023447
      ],
-     "posterior_rate": 0.002809,
+     "posterior_rate": 0.002778,
      "exceeds_nominal": false,
-     "unmeasured_draws": 52,
+     "unmeasured_draws": 53,
      "per_arm": {
       "block_shuffle": {
-       "n": 54,
+       "n": 55,
        "passed": 0,
        "rate": 0.0
       },
@@ -6222,37 +6222,37 @@
        "rate": 0.0
       },
       "sign_permute": {
-       "n": 50,
+       "n": 51,
        "passed": 0,
        "rate": 0.0
       }
      },
      "null_distribution": {
-      "q05": -67.48561,
-      "q25": -29.540249,
+      "q05": -67.485298,
+      "q25": -29.414629,
       "q50": -10.942372,
-      "q75": -4.81029,
-      "q95": -1.059369,
-      "q99": 0.039975
+      "q75": -4.82964,
+      "q95": -1.064979,
+      "q99": 0.035973
      }
     },
     "in_sample_screen": {
      "nominal": 0.5,
-     "n": 158,
+     "n": 160,
      "passed": 2,
-     "rate": 0.012658,
+     "rate": 0.0125,
      "wilson": [
-      0.003478,
-      0.044974
+      0.003435,
+      0.044426
      ],
-     "posterior_rate": 0.067416,
+     "posterior_rate": 0.066667,
      "exceeds_nominal": false,
-     "unmeasured_draws": 52,
+     "unmeasured_draws": 53,
      "per_arm": {
       "block_shuffle": {
-       "n": 54,
+       "n": 55,
        "passed": 2,
-       "rate": 0.037037
+       "rate": 0.036364
       },
       "random_walk": {
        "n": 54,
@@ -6260,18 +6260,18 @@
        "rate": 0.0
       },
       "sign_permute": {
-       "n": 50,
+       "n": 51,
        "passed": 0,
        "rate": 0.0
       }
      },
      "null_distribution": {
-      "q05": -1.940872,
-      "q25": -0.967463,
+      "q05": -1.933101,
+      "q25": -0.962005,
       "q50": -0.449402,
-      "q75": -0.186429,
-      "q95": -0.034145,
-      "q99": 0.001117
+      "q75": -0.189731,
+      "q95": -0.034262,
+      "q99": 0.000877
      }
     }
    },
@@ -6279,8 +6279,8 @@
    "fpr_charge": 1.0
   },
   "generic": {
-   "draws": 210,
-   "run": 192,
+   "draws": 211,
+   "run": 193,
    "not_run": 18,
    "not_run_why": [
     "build_cell: generic raised TypeError: family_generic() got an unexpected keyword argument 'chart'"
@@ -6288,19 +6288,19 @@
    "gates": {
     "deflated_sharpe_1trial": {
      "nominal": 0.050000000000000044,
-     "n": 178,
+     "n": 179,
      "passed": 0,
      "rate": 0.0,
      "wilson": [
       0.0,
-      0.021126
+      0.021011
      ],
-     "posterior_rate": 0.005051,
+     "posterior_rate": 0.005025,
      "exceeds_nominal": false,
      "unmeasured_draws": 14,
      "per_arm": {
       "block_shuffle": {
-       "n": 56,
+       "n": 57,
        "passed": 0,
        "rate": 0.0
       },
@@ -6320,25 +6320,25 @@
       "q25": 0.0,
       "q50": 0.0,
       "q75": 0.0,
-      "q95": 0.062075,
-      "q99": 0.303162
+      "q95": 0.061247,
+      "q99": 0.300532
      }
     },
     "screen_t": {
      "nominal": 0.025,
-     "n": 180,
+     "n": 181,
      "passed": 0,
      "rate": 0.0,
      "wilson": [
       0.0,
-      0.020896
+      0.020783
      ],
-     "posterior_rate": 0.0025,
+     "posterior_rate": 0.002488,
      "exceeds_nominal": false,
      "unmeasured_draws": 12,
      "per_arm": {
       "block_shuffle": {
-       "n": 56,
+       "n": 57,
        "passed": 0,
        "rate": 0.0
       },
@@ -6354,31 +6354,31 @@
       }
      },
      "null_distribution": {
-      "q05": -93.665834,
-      "q25": -36.775355,
-      "q50": -19.632838,
-      "q75": -7.84803,
-      "q95": -1.392791,
-      "q99": -0.011361
+      "q05": -93.454029,
+      "q25": -36.658947,
+      "q50": -19.595471,
+      "q75": -7.744528,
+      "q95": -1.396454,
+      "q99": -0.011687
      }
     },
     "in_sample_screen": {
      "nominal": 0.5,
-     "n": 178,
+     "n": 179,
      "passed": 2,
-     "rate": 0.011236,
+     "rate": 0.011173,
      "wilson": [
-      0.003087,
-      0.040037
+      0.003069,
+      0.039818
      ],
-     "posterior_rate": 0.060606,
+     "posterior_rate": 0.060302,
      "exceeds_nominal": false,
      "unmeasured_draws": 14,
      "per_arm": {
       "block_shuffle": {
-       "n": 56,
+       "n": 57,
        "passed": 1,
-       "rate": 0.017857
+       "rate": 0.017544
       },
       "random_walk": {
        "n": 62,
@@ -6392,12 +6392,12 @@
       }
      },
      "null_distribution": {
-      "q05": -2.083958,
-      "q25": -1.099636,
-      "q50": -0.763219,
-      "q75": -0.319007,
-      "q95": -0.05527,
-      "q99": -0.016234
+      "q05": -2.08041,
+      "q25": -1.096717,
+      "q50": -0.762751,
+      "q75": -0.320085,
+      "q95": -0.055446,
+      "q99": -0.01645
      }
     }
    },
@@ -6659,8 +6659,8 @@
    "fpr_charge": 1.0
   },
   "hunt16_cell": {
-   "draws": 21,
-   "run": 21,
+   "draws": 24,
+   "run": 24,
    "not_run": 0,
    "not_run_why": [],
    "gates": {
@@ -6672,7 +6672,7 @@
      "wilson": null,
      "posterior_rate": 0.05,
      "exceeds_nominal": false,
-     "unmeasured_draws": 21,
+     "unmeasured_draws": 24,
      "per_arm": {
       "block_shuffle": {
        "n": 0,
@@ -6700,7 +6700,7 @@
      "wilson": null,
      "posterior_rate": 0.025,
      "exceeds_nominal": false,
-     "unmeasured_draws": 21,
+     "unmeasured_draws": 24,
      "per_arm": {
       "block_shuffle": {
        "n": 0,
@@ -6728,7 +6728,7 @@
      "wilson": null,
      "posterior_rate": 0.5,
      "exceeds_nominal": false,
-     "unmeasured_draws": 21,
+     "unmeasured_draws": 24,
      "per_arm": {
       "block_shuffle": {
        "n": 0,
@@ -9163,8 +9163,8 @@
    "fpr_charge": 1.0
   },
   "month_end_rebalance": {
-   "draws": 21,
-   "run": 21,
+   "draws": 24,
+   "run": 24,
    "not_run": 0,
    "not_run_why": [],
    "gates": {
@@ -9176,7 +9176,7 @@
      "wilson": null,
      "posterior_rate": 0.05,
      "exceeds_nominal": false,
-     "unmeasured_draws": 21,
+     "unmeasured_draws": 24,
      "per_arm": {
       "block_shuffle": {
        "n": 0,
@@ -9198,13 +9198,16 @@
     },
     "screen_t": {
      "nominal": 0.025,
-     "n": 0,
+     "n": 1,
      "passed": 0,
-     "rate": null,
-     "wilson": null,
-     "posterior_rate": 0.025,
+     "rate": 0.0,
+     "wilson": [
+      0.0,
+      0.793457
+     ],
+     "posterior_rate": 0.02381,
      "exceeds_nominal": false,
-     "unmeasured_draws": 21,
+     "unmeasured_draws": 23,
      "per_arm": {
       "block_shuffle": {
        "n": 0,
@@ -9212,9 +9215,9 @@
        "rate": null
       },
       "random_walk": {
-       "n": 0,
+       "n": 1,
        "passed": 0,
-       "rate": null
+       "rate": 0.0
       },
       "sign_permute": {
        "n": 0,
@@ -9222,7 +9225,14 @@
        "rate": null
       }
      },
-     "null_distribution": null
+     "null_distribution": {
+      "q05": -1.909144,
+      "q25": -1.909144,
+      "q50": -1.909144,
+      "q75": -1.909144,
+      "q95": -1.909144,
+      "q99": -1.909144
+     }
     },
     "in_sample_screen": {
      "nominal": 0.5,
@@ -9232,7 +9242,7 @@
      "wilson": null,
      "posterior_rate": 0.5,
      "exceeds_nominal": false,
-     "unmeasured_draws": 21,
+     "unmeasured_draws": 24,
      "per_arm": {
       "block_shuffle": {
        "n": 0,
@@ -10813,9 +10823,9 @@
    "fpr_charge": 1.0
   },
   "regional_information": {
-   "draws": 177,
+   "draws": 180,
    "run": 0,
-   "not_run": 177,
+   "not_run": 180,
    "not_run_why": [
     "build_cell: no implementation of family 'regional_information' in families or families_orthogonal"
    ],
@@ -11036,9 +11046,9 @@
    "fpr_charge": 1.0
   },
   "relative_value_dislocation": {
-   "draws": 186,
+   "draws": 189,
    "run": 0,
-   "not_run": 186,
+   "not_run": 189,
    "not_run_why": [
     "build_cell: no implementation of family 'relative_value_dislocation' in families or families_orthogonal"
    ],
@@ -12022,9 +12032,9 @@
    "fpr_charge": 1.0
   },
   "triangle": {
-   "draws": 207,
+   "draws": 210,
    "run": 0,
-   "not_run": 207,
+   "not_run": 210,
    "not_run_why": [
     "build_cell: BLOCKED_RULES: triangle: no leg_b_symbol on the candidate",
     "build_cell: triangle: no leg_b_symbol on the candidate"
@@ -12339,9 +12349,9 @@
    "fpr_charge": null
   },
   "usd_session_shock": {
-   "draws": 207,
+   "draws": 210,
    "run": 0,
-   "not_run": 207,
+   "not_run": 210,
    "not_run_why": [
     "build_cell: BLOCKED_RULES: usd_session_shock requires a named FX driver",
     "build_cell: NOT_RUN_MODIFIER: conditioner='cross_asset': no conditioning series is wired for a second information axis, ",
@@ -13048,8 +13058,8 @@
    "fpr_charge": 1.0
   },
   "world_macro_state": {
-   "draws": 132,
-   "run": 132,
+   "draws": 135,
+   "run": 135,
    "not_run": 0,
    "not_run_why": [],
    "gates": {
@@ -13061,7 +13071,7 @@
      "wilson": null,
      "posterior_rate": 0.05,
      "exceeds_nominal": false,
-     "unmeasured_draws": 132,
+     "unmeasured_draws": 135,
      "per_arm": {
       "block_shuffle": {
        "n": 0,
@@ -13089,7 +13099,7 @@
      "wilson": null,
      "posterior_rate": 0.025,
      "exceeds_nominal": false,
-     "unmeasured_draws": 132,
+     "unmeasured_draws": 135,
      "per_arm": {
       "block_shuffle": {
        "n": 0,
@@ -13117,7 +13127,7 @@
      "wilson": null,
      "posterior_rate": 0.5,
      "exceeds_nominal": false,
-     "unmeasured_draws": 132,
+     "unmeasured_draws": 135,
      "per_arm": {
       "block_shuffle": {
        "n": 0,

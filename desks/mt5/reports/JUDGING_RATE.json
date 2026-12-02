@@ -1,56 +1,30 @@
 {
- "at": "2026-12-02T12:43:17+00:00",
- "status": "MEASURED",
+ "at": "2026-12-02T13:59:34+00:00",
+ "status": "UNMEASURED",
+ "why": "verdicts: gate_verdict_ledger.jsonl stream overran its 150 s deadline after 1,499,136 rows (158 s): verdicts/hour is UNMEASURED this pass, never a partial count",
  "verdicts": {
-  "status": "MEASURED",
-  "rows_total": 1899499,
-  "rows_unstamped": 0,
-  "last_verdict_at": "2026-12-01T13:38:30+00:00",
-  "counts": {
-   "1h": 0,
-   "24h": 5849,
-   "7d": 12460,
-   "build_step_lo": 0,
-   "build_step_hi": 0
-  },
-  "count_basis": "changed verdict events; unchanged retests do not append",
-  "first_terminal_counts": {
-   "1h": 0,
-   "24h": 1724,
-   "7d": 2707,
-   "build_step_lo": 0,
-   "build_step_hi": 0
-  },
-  "first_terminal_cells": 872258,
-  "first_terminal_per_hour": {
-   "1h": 0.0,
-   "24h": 71.833,
-   "7d": 16.113
-  },
-  "per_hour": {
-   "1h": 0.0,
-   "24h": 243.708,
-   "7d": 74.167
-  }
+  "status": "UNMEASURED",
+  "rows_read": 1499136,
+  "why": "gate_verdict_ledger.jsonl stream overran its 150 s deadline after 1,499,136 rows (158 s): verdicts/hour is UNMEASURED this pass, never a partial count"
  },
  "created": {
   "status": "MEASURED",
   "counts": {
-   "24h": 10072,
-   "7d": 55143
+   "24h": 8260,
+   "7d": 55131
   },
   "per_hour": {
-   "24h": 419.667,
-   "7d": 328.232
+   "24h": 344.167,
+   "7d": 328.161
   }
  },
- "verdicts_per_hour": 243.708,
- "verdicts_per_day": 5849.0,
+ "verdicts_per_hour": "UNMEASURED",
+ "verdicts_per_day": "UNMEASURED",
  "verdict_rate_basis": "changed verdict events, not total completed tests",
- "first_judged_per_day": 1724.0,
+ "first_judged_per_day": "UNMEASURED",
  "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
  "coverage_backlog_fresh": false,
- "created_per_day": 10072.0,
+ "created_per_day": 8260.0,
  "backlog": "UNMEASURED",
  "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
  "eta_to_drain": {
@@ -62,7 +36,7 @@
  "cores_basis": "fixed_reservation",
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-02T12:43:05+00:00",
-  "pid": 4268
+  "started_at": "2026-12-02T13:59:23+00:00",
+  "pid": 30876
  }
 }
