@@ -1,0 +1,12 @@
+{
+ "file": "adopt_token_issue_read.ps1",
+ "commit": "fa5a6f3fd (claude/final-r25)",
+ "sha256": "65c42572b35b114fbd6eba499b342b8f692f2b9f87685967a5fc409dc0725ea3",
+ "line": "AUDIT CLEAR 65c42572b35b114fbd6eba499b342b8f692f2b9f87685967a5fc409dc0725ea3 runner-job",
+ "conditions": [
+  "runs under QuantGuard-Runner as SYSTEM; exact sha; no edits; runs only after the combined owner yes that Autonomy is requesting (Audit: not C9 in substance, but bundled with the C9 install by choice)",
+  "accepted gap: the old read:repository token is not revoked (no CLI delete); it stays renamed in box-tokens; revoke it at the next owner/admin-API moment",
+  "after the run, the next merge-gate status POST and pin pass must succeed (proves the SYSTEM CLI touched no Gitea DB/log file ownership); if not, report it and do not retry by hand",
+  "on any STOP line: report it, leave adopt.token.new for inspection"
+ ]
+}
