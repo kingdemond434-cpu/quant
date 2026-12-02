@@ -1,0 +1,84 @@
+diff --git a/desks/mt5/scripts/Adopt-And-Seal.ps1 b/desks/mt5/scripts/Adopt-And-Seal.ps1
+index 88858e898..78a7df68d 100644
+--- a/desks/mt5/scripts/Adopt-And-Seal.ps1
++++ b/desks/mt5/scripts/Adopt-And-Seal.ps1
+@@ -108,7 +108,10 @@ if ($Pinned) {
+     $env:QUANT_GUARD_ROOT = $GuardRoot
+     $env:GIT_CONFIG_PARAMETERS = "'core.hooksPath=NUL' 'core.fsmonitor=false' 'core.pager=' 'diff.external='"
+     $probe = (@(& $py -c "import sys, json; print(json.dumps([bool(getattr(sys.flags, 'safe_path', False)) and bool(getattr(sys, '_quant_pinned_fence', False))] + sys.path))" 2>$null) -join '')
+-    $sp = @(); try { $sp = @(ConvertFrom-Json -InputObject $probe) } catch { $sp = @() }
++    # PS 5.1 emits a JSON array as ONE Object[] that @() does not unroll: $sp.Count was 1, $sp[0] the whole
++    # list, and `$sp[0] -ne $true` FILTERED it to a truthy list -- "not isolated" on an isolated python,
++    # exit 2 on every run from 11-27 (measured 2026-12-02). ForEach-Object unrolls it on 5.1 and 7 alike.
++    $sp = @(); try { $sp = @(ConvertFrom-Json -InputObject $probe | ForEach-Object { $_ }) } catch { $sp = @() }
+     $rootLow = $RepoRoot.TrimEnd('\').ToLowerInvariant() + '\'
+     $leak = @($sp | Select-Object -Skip 1 | Where-Object { "$_" -eq '' -or ("$_".TrimEnd('\') + '\').ToLowerInvariant().StartsWith($rootLow) })
+     if ($sp.Count -lt 1 -or $sp[0] -ne $true -or $leak.Count -gt 0) {
+diff --git a/ops/box_git/box_guardian.ps1 b/ops/box_git/box_guardian.ps1
+index c54766807..50af4af9a 100644
+--- a/ops/box_git/box_guardian.ps1
++++ b/ops/box_git/box_guardian.ps1
+@@ -147,7 +147,7 @@ if ($py) {
+         $out = @(& $py -c $code 2>&1)
+         $rc = $LASTEXITCODE
+         Say ("adopt: probe rc={0} out={1}" -f $rc, (Cut (($out | ForEach-Object { "$_" }) -join ' | ') 1500))
+-        $sp = @(); try { $sp = @(ConvertFrom-Json -InputObject ((@($out | Where-Object { $_ -is [string] }) -join ''))) } catch { }
++        $sp = @(); try { $sp = @(ConvertFrom-Json -InputObject ((@($out | Where-Object { $_ -is [string] }) -join '')) | ForEach-Object { $_ }) } catch { }  # unroll: PS 5.1 (see Adopt-And-Seal.ps1)
+         $rootLow = $Live.TrimEnd('\').ToLowerInvariant() + '\'
+         $leak = @($sp | Select-Object -Skip 1 | Where-Object { "$_" -eq '' -or ("$_".TrimEnd('\') + '\').ToLowerInvariant().StartsWith($rootLow) })
+         Say ("adopt: probe verdict armed={0} leaks={1} -> {2}" -f ($sp.Count -ge 1 -and $sp[0] -eq $true), ($leak -join ', '),
+diff --git a/ops/box_git/runas/git_acl.ps1 b/ops/box_git/runas/git_acl.ps1
+index c67b81806..bd9885bf2 100644
+--- a/ops/box_git/runas/git_acl.ps1
++++ b/ops/box_git/runas/git_acl.ps1
+@@ -53,5 +53,9 @@ function Test-GitAclSealed {
+     foreach ($n in @('commondir', 'config.worktree')) {
+         if (Test-Path -LiteralPath (Join-Path $gitDir $n)) { $why += "$gitDir\$n exists" }
+     }
+-    return ,$why
++    # Plain return (2026-12-02): `return ,$why` wrapped the list so that `@(Test-GitAclSealed ...)` held ONE
++    # element (the empty list) on a sealed tree. Every pinned caller then read "not sealed" with an empty
++    # reason and MT5-AdoptRelease exited 2 on every run from 11-27 (measured on the box, PS 5.1.26100).
++    # Empty -> nothing; one reason -> a string; callers use @(...) or .Count, both right either way.
++    return $why
+ }
+diff --git a/tests/ops/test_ps51_array_unroll.py b/tests/ops/test_ps51_array_unroll.py
+new file mode 100644
+index 000000000..7f3ffbd73
+--- /dev/null
++++ b/tests/ops/test_ps51_array_unroll.py
+@@ -0,0 +1,34 @@
++"""Windows PowerShell 5.1 array semantics in the pinned adopter's pre-checks (measured 2026-12-02).
++
++MT5-AdoptRelease exited 2 on every run from 11-27 although its pinned python WAS isolated and the live
++.git WAS sealed (box diag, runner jobs diag-adopt-release 1-3):
++  * `@(ConvertFrom-Json $probe)` on PS 5.1 holds ONE Object[] (the whole JSON array), so
++    `$sp[0] -ne $true` filtered a list and read "not isolated";
++  * `return ,$why` from Test-GitAclSealed made `@(Test-GitAclSealed ...)` hold one empty element, so
++    every pinned caller read "not sealed" with an empty reason.
++No pwsh on CI: these pin the fixed forms at every call site."""
++from __future__ import annotations
++
++import re
++from pathlib import Path
++
++ROOT = Path(__file__).resolve().parents[2]
++
++
++def _read(rel: str) -> str:
++    return (ROOT / rel).read_text(encoding="utf-8")
++
++
++def test_git_acl_returns_a_plain_list() -> None:
++    code = _read("ops/box_git/runas/git_acl.ps1")
++    assert not re.search(r"^\s*return\s*,\s*\$why", code, re.M)
++    assert re.search(r"^\s*return \$why\s*$", code, re.M)
++
++
++def test_every_json_probe_parse_is_unrolled() -> None:
++    for rel in ("desks/mt5/scripts/Adopt-And-Seal.ps1", "ops/box_git/box_guardian.ps1"):
++        code = _read(rel)
++        parses = re.findall(r"\$sp = @\(ConvertFrom-Json[^\n]*", code)
++        assert parses, rel
++        for line in parses:
++            assert "| ForEach-Object { $_ })" in line, (rel, line)

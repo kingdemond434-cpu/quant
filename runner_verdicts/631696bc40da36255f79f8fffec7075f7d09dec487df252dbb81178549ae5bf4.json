@@ -1,0 +1,12 @@
+{
+ "file": "install_ftmo_inactivity.ps1 (re-cut 2)",
+ "commit": "5994f6ad7 (claude/final-r25)",
+ "sha256": "631696bc40da36255f79f8fffec7075f7d09dec487df252dbb81178549ae5bf4",
+ "line": "AUDIT CLEAR 631696bc40da36255f79f8fffec7075f7d09dec487df252dbb81178549ae5bf4 runner-job",
+ "conditions": [
+  "registers a task: runs only with the A.2 independent second read present (B.3)",
+  "runs under QuantGuard-Runner as SYSTEM; exact sha; no edits; embedded files verified by Audit: ftmo_inactivity.py 494d99f3 == CLEARed blob 96538b91, run.py 08d7390e == runner_jobs/src at 5994f6ad7",
+  "organ root created protected (SYSTEM + Administrators only) or STOP; task action is python -I run.py",
+  "retire the organ and the task when a release carries desks/mt5/prop/ftmo_inactivity.py"
+ ]
+}
