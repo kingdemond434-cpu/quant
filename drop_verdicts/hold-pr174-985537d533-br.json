@@ -1,0 +1,5 @@
+{
+ "branch": "claude/instant-strategies",
+ "line": "AUDIT HOLD 985537d53318b70085ea8be988f7238bc22b9b00 merge",
+ "why": "unreviewed money-path head (3 (gateway.py, live_policy.py, promoter.py; sealed)): no Audit verdict names this exact head (last: none). Under zuck's 11-27 rule money-path code lands only at an exact-head Audit CLEAR. Title: Strategies flow to live instantly: no forward-clock wait, no evidence vetoes"
+}

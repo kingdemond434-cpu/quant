@@ -1,0 +1,5 @@
+{
+ "branch": "claude/e8-ftmo-no-blockers",
+ "line": "AUDIT HOLD 4c316f23039c1418dedb39d46e02acd08233689e merge",
+ "why": "unreviewed money-path head (9 (decision_core, gateway, live_policy, prop/e8_book +5)): no Audit verdict names this exact head (last: CLEAR on 9dc6bbfe4ae6). Under zuck's 11-27 rule money-path code lands only at an exact-head Audit CLEAR; re-cut/bring this head to Audit for review. Title: e8-ftmo-no-blockers r2"
+}

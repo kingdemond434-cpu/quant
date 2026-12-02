@@ -1,0 +1,5 @@
+{
+ "branch": "claude/fusion-fill-proven",
+ "line": "AUDIT HOLD 8ce10eb2aa9302d7a80ea0cb2aef29637d9ef189 merge",
+ "why": "unreviewed money-path head (2 (pf_allocator.py, allocator_evidence.py)): no Audit verdict names this exact head (last: CLEAR on 88075765db74). Under zuck's 11-27 rule money-path code lands only at an exact-head Audit CLEAR; re-cut/bring this head to Audit for review. Title: Fusion sizing tilts toward fill-proven sleeves"
+}

@@ -1,0 +1,5 @@
+{
+ "branch": "claude/judge-unjudged-first",
+ "line": "AUDIT HOLD b06bbee0bb7a5de5554f2ff8610abeb1f6661bb9 merge",
+ "why": "unreviewed money-path head (1 (sealed external_gauntlet.py)): no Audit verdict names this exact head (last: HOLD on 154e66f6a8e3). Under zuck's 11-27 rule money-path code lands only at an exact-head Audit CLEAR; re-cut/bring this head to Audit for review. Title: Judge: cells with no real ledger verdict sort first"
+}
