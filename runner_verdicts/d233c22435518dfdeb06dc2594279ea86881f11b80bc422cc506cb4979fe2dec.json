@@ -1,0 +1,10 @@
+{
+ "file": "diag_adopt_release2.ps1",
+ "commit": "06256be80 (claude/final-r25)",
+ "sha256": "d233c22435518dfdeb06dc2594279ea86881f11b80bc422cc506cb4979fe2dec",
+ "line": "AUDIT CLEAR d233c22435518dfdeb06dc2594279ea86881f11b80bc422cc506cb4979fe2dec runner-job",
+ "conditions": [
+  "runs under QuantGuard-Runner as SYSTEM; exact sha; no edits; READ-ONLY (Get-Content/Test-Path/Get-FileHash/Get-ChildItem only)",
+  "output to the project-files mirror only, never the public repo"
+ ]
+}
