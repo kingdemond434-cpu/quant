@@ -1,0 +1,312 @@
+diff --git a/ops/box_git/pin_writer.py b/ops/box_git/pin_writer.py
+index ba33652fa..718c4f8c7 100644
+--- a/ops/box_git/pin_writer.py
++++ b/ops/box_git/pin_writer.py
+@@ -57,6 +57,7 @@ VETO = re.compile(r"VETO TRUST ([0-9a-f]{40})")
+ NEVER_BY_WINDOW: tuple[str, ...] = ()  # zuck 11-25 18:53Z: no path needs an owner line any more
+ PAGE = 50
+ MAX_PAGES = 40
++PASS_BUDGET_S = 9000  # 2.5 h: under the task's 3 h ExecutionTimeLimit, which would lose the pass
+ 
+ 
+ def _load_checker(folder: Path) -> Any:
+@@ -314,58 +315,88 @@ def one_pass(cfg: Mapping[str, Any], folder: Path = HERE,
+             log(rlog, {"class": cls, "head": live, "t_hash": ht, "why": why,
+                        "undo": "revert the merge; the pin follows back (RESTORE)"})
+     pin["live"] = live
++    save_pin(pin_path, pin)  # checkpoint: LIVE is recorded even if the PR loop dies or times out
+     if forge is None:
+         def forge(path: str) -> Any:
+             return forge_get(cfg, path)
++    budget = float(cfg.get("pin_pass_budget_s") or PASS_BUDGET_S)
++    start = time.monotonic()
++    tkey = str(pin.get("t_hash") or "")
++    cache: dict[str, Any] = {k: v for k, v in (pin.get("verdict_cache") or {}).items()
++                             if k.startswith(f"{live}:") and k.endswith(f":{tkey}")}
++    # a cached verdict is valid only for the same (LIVE, head, pinned T); anything else is dropped
++    pin["verdict_cache"] = cache
+     prs = forge_all(forge, "/repos/quant/quant/pulls?state=open")
+     for p in prs:
+         if (p.get("base") or {}).get("ref") != LIVE:
+             continue
++        if time.monotonic() - start > budget:
++            out.append(f"BUDGET pass stopped after {int(time.monotonic() - start)}s; the rest next pass")
++            log(rlog, {"class": "BUDGET", "live": live, "after_s": int(time.monotonic() - start)})
++            break
+         head = str((p.get("head") or {}).get("sha") or "")
+-        try:  # what LIVE would become: the same tree the gate and the door measure
+-            target = git("merge-tree", "--write-tree", live, head).split()[0]
+-        except Exception:  # a conflict or an unreadable head: nothing to authorize yet
+-            continue
+-        ok, cls, why, ht = tc.verdict(git, live, target, pin, policy)
+-        if ok or not ht:
+-            continue
+         n = p.get("number")
+-        if cls == "CONTRACT" and ht not in (pin.get("contract_tried") or {}):
+-            _c, _w, _m, areas = tc.classify_full(git, live, target, [], policy)
+-            passed, what = (suites or run_suites)(cfg, folder, head, areas, policy)
+-            pin.setdefault("contract_tried", {})[ht] = {"head": head, "ok": passed, "at": _now()}
+-            if passed:
+-                pin.setdefault("contract_ok", {})[ht] = areas
+-            out.append(f"PR #{n} CONTRACT {areas}: {'passed' if passed else 'FAILED'}")
+-            log(rlog, {"class": "CONTRACT", "pr": n, "head": head, "t_hash": ht,
+-                       "areas": areas, "ok": passed, "evidence": what[-200:]})
+-        if cls in ("TRUST", "CONTRACT") and ht not in (pin.get("authorized") or {}):
+-            c = owner_typed(forge_all(forge, f"/repos/quant/quant/issues/{n}/comments"), head)
+-            if c:
+-                pin.setdefault("authorized", {})[ht] = {"head": head, "pr": n,
+-                                                        "comment": c.get("id"), "at": _now()}
+-                out.append(f"PR #{n} AUTHORIZED by the owner at {head[:12]}")
+-                log(rlog, {"class": "AUTHORIZED", "pr": n, "head": head, "t_hash": ht})
++        try:
++            try:  # what LIVE would become: the same tree the gate and the door measure
++                target = git("merge-tree", "--write-tree", live, head).split()[0]
++            except Exception:  # a conflict or an unreadable head: nothing to authorize yet
+                 continue
+-            try:
+-                comments = all_comments(forge, n)
+-            except Exception as exc:  # unreadable: authorize nothing this pass
+-                out.append(f"PR #{n} {cls}: comments unreadable ({type(exc).__name__})")
++            key = f"{live}:{head}:{tkey}"
++            if key in cache:
++                ok, cls, why, ht = cache[key]
++            else:
++                ok, cls, why, ht = tc.verdict(git, live, target, pin, policy)
++                cache[key] = [ok, cls, str(why)[:300], ht]
++            if ok or not ht:
+                 continue
+-            touched = git("diff", "--name-only", live, head).split()
+-            if (not auditor_cleared(comments, head) or vetoed(comments, head)
+-                    or any(t.startswith(NEVER_BY_WINDOW) for t in touched)):
+-                continue
+-            left = window_open(pin, ht, head, now or datetime.now(UTC))
+-            if left > 0:
+-                out.append(f"PR #{n} {cls}: veto window, {left:.1f} h left")
+-                continue
+-            pin.setdefault("authorized", {})[ht] = {"head": head, "pr": n, "at": _now(),
+-                                                    "by": f"standing veto window {VETO_HOURS:g} h"}
+-            out.append(f"PR #{n} AUTHORIZED by the standing veto window at {head[:12]}")
+-            log(rlog, {"class": "AUTHORIZED", "pr": n, "head": head, "t_hash": ht,
+-                       "why": f"Auditor CLEAR + {VETO_HOURS:g} h, no owner veto",
+-                       "undo": f"VETO TRUST {head} before the window; or revert"})
++            if cls == "CONTRACT" and ht not in (pin.get("contract_tried") or {}):
++                _c, _w, _m, areas = tc.classify_full(git, live, target, [], policy)
++                passed, what = (suites or run_suites)(cfg, folder, head, areas, policy)
++                pin.setdefault("contract_tried", {})[ht] = {"head": head, "ok": passed, "at": _now()}
++                if passed:
++                    pin.setdefault("contract_ok", {})[ht] = areas
++                out.append(f"PR #{n} CONTRACT {areas}: {'passed' if passed else 'FAILED'}")
++                log(rlog, {"class": "CONTRACT", "pr": n, "head": head, "t_hash": ht,
++                           "areas": areas, "ok": passed, "evidence": what[-200:]})
++            if cls in ("TRUST", "CONTRACT") and ht not in (pin.get("authorized") or {}):
++                try:  # a forge error (403, timeout) means no authority this pass, never a dead pass
++                    c = owner_typed(forge_all(forge, f"/repos/quant/quant/issues/{n}/comments"), head)
++                except Exception as exc:  # noqa: BLE001
++                    out.append(f"PR #{n} {cls}: comments unreadable ({type(exc).__name__})")
++                    log(rlog, {"class": "ALERT", "pr": n, "head": head,
++                               "why": f"comments unreadable {type(exc).__name__}: {str(exc)[:300]}"})
++                    continue
++                if c:
++                    pin.setdefault("authorized", {})[ht] = {"head": head, "pr": n,
++                                                            "comment": c.get("id"), "at": _now()}
++                    out.append(f"PR #{n} AUTHORIZED by the owner at {head[:12]}")
++                    log(rlog, {"class": "AUTHORIZED", "pr": n, "head": head, "t_hash": ht})
++                    continue
++                try:
++                    comments = all_comments(forge, n)
++                except Exception as exc:  # unreadable: authorize nothing this pass
++                    out.append(f"PR #{n} {cls}: comments unreadable ({type(exc).__name__})")
++                    continue
++                touched = git("diff", "--name-only", live, head).split()
++                if (not auditor_cleared(comments, head) or vetoed(comments, head)
++                        or any(t.startswith(NEVER_BY_WINDOW) for t in touched)):
++                    continue
++                left = window_open(pin, ht, head, now or datetime.now(UTC))
++                if left > 0:
++                    out.append(f"PR #{n} {cls}: veto window, {left:.1f} h left")
++                    continue
++                pin.setdefault("authorized", {})[ht] = {"head": head, "pr": n, "at": _now(),
++                                                        "by": f"standing veto window {VETO_HOURS:g} h"}
++                out.append(f"PR #{n} AUTHORIZED by the standing veto window at {head[:12]}")
++                log(rlog, {"class": "AUTHORIZED", "pr": n, "head": head, "t_hash": ht,
++                           "why": f"Auditor CLEAR + {VETO_HOURS:g} h, no owner veto",
++                           "undo": f"VETO TRUST {head} before the window; or revert"})
++        except Exception as e:  # noqa: BLE001 -- one PR never costs the pass: record it, go on
++            out.append(f"ALERT PR #{n} at {head[:12]}: {type(e).__name__}: {str(e)[:200]}")
++            log(rlog, {"class": "ALERT", "pr": n, "head": head,
++                       "why": f"pin pass error {type(e).__name__}: {str(e)[:300]}"})
++        finally:
++            save_pin(pin_path, pin)  # checkpoint after every PR: nothing done is lost
+     save_pin(pin_path, pin)
+     return out
+ 
+diff --git a/tests/ops/test_pin_writer_pass.py b/tests/ops/test_pin_writer_pass.py
+new file mode 100644
+index 000000000..8b36b133a
+--- /dev/null
++++ b/tests/ops/test_pin_writer_pass.py
+@@ -0,0 +1,164 @@
++"""pin_writer.one_pass (ops/box_git/pin_writer.py): one PR's error never costs the pass.
++
++Measured 2026-12-02: a 403 reading PR #171's comments (token without issue scope) raised out of
++the PR loop on every pass, before save_pin, so LIVE was never recorded and no other PR's owner
++AUTHORIZE could be. These tests pin the repair: per-PR ALERT and continue, a save after every PR,
++a verdict cache keyed (LIVE, head, pinned T), and a pass budget under the task's 3 h limit.
++The authorization logic (owner_typed, auditor_cleared, vetoed, window_open, NEVER_BY_WINDOW) is
++unchanged; a forge error reading a PR's comments means no authority for it this pass."""
++from __future__ import annotations
++
++import json
++import sys
++import types
++import urllib.error
++from pathlib import Path
++from typing import Any
++
++ROOT = Path(__file__).resolve().parents[2]
++sys.path.insert(0, str(ROOT))
++
++from ops.box_git import pin_writer as PW  # noqa: E402
++
++LIVE_SHA = "1" * 40
++H171, H158 = "a" * 40, "b" * 40
++
++
++def _fake_checker(calls: list[str]) -> Any:
++    tc = types.SimpleNamespace()
++
++    def strict_git(*_pre: str) -> Any:
++        def g(*a: str) -> str:
++            if a[0] == "rev-parse":
++                return LIVE_SHA + "\n"
++            if a[0] == "merge-tree":  # the target tree IS the head here: verdicts key on it
++                return a[-1] + "\n"
++            if a[0] == "diff":
++                return "ops/box_git/x.py\n"
++            raise AssertionError(a)
++        return g
++
++    def verdict(_git: Any, base: str, head: str, _pin: Any, _policy: Any) -> tuple:
++        calls.append(head)
++        return (False, "TRUST", "frozen", {H171: "T171", H158: "T158"}[head])
++
++    tc.strict_git, tc.verdict = strict_git, verdict
++    tc.load_policy = lambda text: json.loads(text)
++    tc.classify_full = lambda *a, **k: ("TRUST", "", [], [])
++    return tc
++
++
++def _setup(tmp: Path, monkeypatch: Any, calls: list[str]) -> tuple[Path, dict[str, Any]]:
++    (tmp / "TRUST_SET.json").write_text("{}", encoding="utf-8")
++    (tmp / "pin.json").write_text(json.dumps({"t_hash": "T0", "live": "0" * 40, "history": [],
++                                              "files": {}}), encoding="utf-8")
++    monkeypatch.setattr(PW, "_load_checker", lambda folder: _fake_checker(calls))
++    cfg = {"bare": str(tmp), "rules_log": str(tmp / "rules.jsonl")}
++    return tmp, cfg
++
++
++def _forge(path: str) -> Any:
++    if "/pulls" in path:
++        return [{"number": n, "base": {"ref": PW.LIVE}, "head": {"sha": h}}
++                for n, h in ((171, H171), (158, H158))]
++    if "/issues/171/" in path:  # the token without issue scope (gitea tokenRequiresScopes)
++        raise urllib.error.HTTPError(path, 403, "Forbidden", None, None)  # type: ignore[arg-type]
++    return [{"id": 354, "body": f"AUTHORIZE TRUST {H158}", "user": {"login": PW.OWNER_LOGIN},
++             "created_at": "t", "updated_at": "t"}]
++
++
++def _rows(cfg: dict[str, Any]) -> list[dict[str, Any]]:
++    return [json.loads(x) for x in Path(cfg["rules_log"]).read_text().splitlines()]
++
++
++def test_a_403_on_one_pr_still_saves_the_pin_and_records_another_authorize(
++        tmp_path: Path, monkeypatch: Any) -> None:
++    calls: list[str] = []
++    folder, cfg = _setup(tmp_path, monkeypatch, calls)
++    # LIVE moved: the old verdict path must not run here, so pin live == LIVE_SHA
++    pin = json.loads((folder / "pin.json").read_text())
++    pin["live"] = LIVE_SHA
++    (folder / "pin.json").write_text(json.dumps(pin))
++    out = PW.one_pass(cfg, folder=folder, forge=_forge)
++    saved = json.loads((folder / "pin.json").read_text())
++    assert saved["live"] == LIVE_SHA
++    assert saved["authorized"]["T158"]["pr"] == 158 and saved["authorized"]["T158"]["head"] == H158
++    assert "T171" not in saved["authorized"]
++    assert any(line.startswith("PR #171") and "comments unreadable" in line for line in out)
++    alerts = [r for r in _rows(cfg) if r["class"] == "ALERT"]
++    assert alerts and alerts[0]["pr"] == 171 and "HTTPError" in alerts[0]["why"]
++
++
++def test_verdicts_are_cached_per_live_head_and_pinned_t(tmp_path: Path, monkeypatch: Any) -> None:
++    calls: list[str] = []
++    folder, cfg = _setup(tmp_path, monkeypatch, calls)
++    pin = json.loads((folder / "pin.json").read_text())
++    pin["live"] = LIVE_SHA
++    (folder / "pin.json").write_text(json.dumps(pin))
++    PW.one_pass(cfg, folder=folder, forge=_forge)
++    assert calls == [H171, H158]
++    PW.one_pass(cfg, folder=folder, forge=_forge)
++    assert calls == [H171, H158]  # second pass: both from the cache
++    pin = json.loads((folder / "pin.json").read_text())
++    pin["t_hash"] = "T1"  # a new pinned T invalidates every cached verdict
++    (folder / "pin.json").write_text(json.dumps(pin))
++    PW.one_pass(cfg, folder=folder, forge=_forge)
++    assert calls == [H171, H158, H171, H158]
++    keys = json.loads((folder / "pin.json").read_text())["verdict_cache"]
++    assert all(k.startswith(f"{LIVE_SHA}:") and k.endswith(":T1") for k in keys)
++
++
++def test_the_pass_budget_stops_the_loop_but_live_is_saved(tmp_path: Path, monkeypatch: Any) -> None:
++    calls: list[str] = []
++    folder, cfg = _setup(tmp_path, monkeypatch, calls)
++    pin = json.loads((folder / "pin.json").read_text())
++    pin["live"] = LIVE_SHA
++    (folder / "pin.json").write_text(json.dumps(pin))
++    cfg["pin_pass_budget_s"] = -1
++    out = PW.one_pass(cfg, folder=folder, forge=_forge)
++    saved = json.loads((folder / "pin.json").read_text())
++    assert calls == [] and any(line.startswith("BUDGET") for line in out)
++    assert saved["live"] == LIVE_SHA  # LIVE is recorded even when no PR was reached
++    assert PW.PASS_BUDGET_S < 3 * 3600
++
++
++def test_an_error_inside_the_live_moved_step_is_not_swallowed(tmp_path: Path, monkeypatch: Any) -> None:
++    """Only the PR loop is guarded: a failure deciding whether LIVE may move still stops the pass
++    with the pin untouched (fail closed), exactly as before."""
++    calls: list[str] = []
++    folder, cfg = _setup(tmp_path, monkeypatch, calls)
++    before = (folder / "pin.json").read_text()
++    tc = _fake_checker(calls)
++
++    def boom(*a: Any, **k: Any) -> tuple:
++        raise RuntimeError("cannot measure")
++    tc.verdict = boom
++    monkeypatch.setattr(PW, "_load_checker", lambda folder: tc)
++    try:
++        PW.one_pass(cfg, folder=folder, forge=_forge)
++    except RuntimeError:
++        pass
++    else:
++        raise AssertionError("the LIVE-moved verdict error must propagate")
++    assert (folder / "pin.json").read_text() == before
++
++
++def test_any_error_on_one_pr_is_an_alert_and_the_pass_goes_on(tmp_path: Path, monkeypatch: Any) -> None:
++    calls: list[str] = []
++    folder, cfg = _setup(tmp_path, monkeypatch, calls)
++    pin = json.loads((folder / "pin.json").read_text())
++    pin["live"] = LIVE_SHA
++    (folder / "pin.json").write_text(json.dumps(pin))
++    tc = _fake_checker(calls)
++    real = tc.verdict
++
++    def verdict(git: Any, base: str, head: str, p: Any, pol: Any) -> tuple:
++        if head == H171:
++            raise TimeoutError("git timed out after 300 s")
++        return real(git, base, head, p, pol)
++    tc.verdict = verdict
++    monkeypatch.setattr(PW, "_load_checker", lambda folder: tc)
++    out = PW.one_pass(cfg, folder=folder, forge=_forge)
++    saved = json.loads((folder / "pin.json").read_text())
++    assert any(line.startswith("ALERT PR #171") and "TimeoutError" in line for line in out)
++    assert saved["authorized"]["T158"]["pr"] == 158
