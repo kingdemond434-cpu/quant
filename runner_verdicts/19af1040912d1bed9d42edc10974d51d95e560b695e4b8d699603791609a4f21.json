@@ -1,0 +1,12 @@
+{
+ "file": "box_tokens_acl_tighten.ps1",
+ "commit": "a143cecaa (claude/final-r25)",
+ "sha256": "19af1040912d1bed9d42edc10974d51d95e560b695e4b8d699603791609a4f21",
+ "line": "AUDIT CLEAR 19af1040912d1bed9d42edc10974d51d95e560b695e4b8d699603791609a4f21 runner-job",
+ "conditions": [
+  "runs under QuantGuard-Runner as SYSTEM; exact sha; no edits; tightening only (not C9)",
+  "any STOP after the Set-Acl: report it to Audit, no retry and no manual re-grant",
+  "the un-elevated read-back lists the dir only; no session opens a token file",
+  "if any box workflow breaks because it read a token un-elevated, that workflow is the defect: fix it to run under its own account, never re-add the Administrator ACE"
+ ]
+}
