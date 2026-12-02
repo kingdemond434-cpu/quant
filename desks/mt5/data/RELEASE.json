@@ -1,13 +1,13 @@
 {
- "generated_utc": "2026-12-02T17:10:34.942040+00:00",
- "live_sha": "3702a38fe94b71dcd8d16e7e2fbc8afe79788f4f",
- "code_sha": "3702a38fe94b71dcd8d16e7e2fbc8afe79788f4f",
- "parent_sha": "794d257f6ba40ffe5f9889a5f4eb94ab1115e38a",
- "tree_sha": "b3da3559aa77b2165a3e7f46451e2161a1eceee5",
+ "generated_utc": "2026-12-02T20:31:42.614578+00:00",
+ "live_sha": "7c289eabe67a18053dd1fb0b47f54a2bff385313",
+ "code_sha": "7c289eabe67a18053dd1fb0b47f54a2bff385313",
+ "parent_sha": "bf882270e0d5af93e64ec64f9aa1edf65696bffa",
+ "tree_sha": "68c04950de8752cf70dc2a10d6187cef0f809e0c",
  "config_hash": "e0d1bfe75cb0d2c3",
  "survivor_registry_hash": "d3f308039b71e195",
  "allocator_hash": "ee2159fb519893cf",
- "money_path_hash": "e049d032c82aec6a",
+ "money_path_hash": "213f6a215723b9af",
  "data_schema_version": "pit-1;features-2026-09-04.1",
  "money_path": [
   "desks/mt5/mt5desk/gateway.py",
@@ -34,7 +34,7 @@
   "libs/portfolio/capital_modifiers.py"
  ],
  "money_path_files": {
-  "desks/mt5/mt5desk/gateway.py": "7fe0cefb5d1abbf5",
+  "desks/mt5/mt5desk/gateway.py": "fd638f1458536e36",
   "desks/mt5/mt5desk/decision_core.py": "424e67b95f028ed4",
   "desks/mt5/mt5desk/sizing.py": "1b00a8466361c3d6",
   "desks/mt5/mt5desk/gateway_config_fallback.py": "510a350593f45297",
@@ -47,9 +47,9 @@
   "desks/mt5/mt5desk/families.py": "a80d2bb008943776",
   "desks/mt5/research/pf_allocator.py": "d4e29c4aa3837cb2",
   "desks/mt5/research/heat_policy.py": "09ec45796cd4f34a",
-  "desks/mt5/research/promoter.py": "fed0c2c70b3b133a",
-  "desks/mt5/research/shadow_forward.py": "52358f6656e1a768",
-  "desks/mt5/research/scalp_shadow.py": "8a092b9ac20c30eb",
+  "desks/mt5/research/promoter.py": "b24251e8632e2c1a",
+  "desks/mt5/research/shadow_forward.py": "b6a3e7f1cc985851",
+  "desks/mt5/research/scalp_shadow.py": "60cc134fec0b7166",
   "desks/mt5/research/forward_verdict.py": "49b538184ad3e94e",
   "desks/mt5/research/sleeve_registry.py": "0e07e18d988b8adf",
   "libs/portfolio/robust_elog.py": "a784b9ecf89f23d9",
@@ -60,9 +60,9 @@
  "money_path_absent": [],
  "canon_sha256": "355aa79b27c15a1ef43273f5278fadf18fedea571f0704d4c32bf78a866c1e81",
  "immutable_manifest": {
-  "sha256_16": "5d5f9e3517a39a64",
-  "signed_utc": "2026-11-14T02:20:20.470283+00:00",
-  "signed_by": "auditor-clear",
+  "sha256_16": "974864c1b55f940b",
+  "signed_utc": "2026-12-02T20:27:05.547032+00:00",
+  "signed_by": "box Claude on zuck's 2026-12-02 instruction (instant live)",
   "n_files": 22
  },
  "allocator_certificate": null,
@@ -116,17 +116,17 @@
   "desks/mt5/reports/shadow/shadow_state.json",
   "desks/mt5/reports/tier_s/ONLINE_FDR_ROWS.json"
  ],
- "immutable_hash": "5d5f9e3517a39a64",
- "release_id": "4a9b5d32f441",
+ "immutable_hash": "974864c1b55f940b",
+ "release_id": "ab33fd9431ad",
  "sealed": true,
- "sealed_at": "2026-12-02T17:10:34.942040+00:00",
+ "sealed_at": "2026-12-02T20:31:42.614578+00:00",
  "sealed_by": "Deploy-Live",
  "ci_run_id": null,
  "tested_sha": null,
  "worktree_dirty": [],
  "worktree_dirty_scope": "release_code_paths",
- "previous_code_sha": "a1b1f51f89d6f018ef4de8ea04525ebb80bf3188",
- "previous_release_id": "88a391b8a9ef",
+ "previous_code_sha": "3702a38fe94b71dcd8d16e7e2fbc8afe79788f4f",
+ "previous_release_id": "4a9b5d32f441",
  "signature_algo": "hmac-sha256-v1",
- "signature": "9a5ea7f62fdd31d0914fc4b7c8b85a009c92dff07392a0620c944c86aeba6f88"
+ "signature": "9fdf236af9dae1d0b2f6dda0aa127741ede8d13f240a65afb3a938da62dbab9c"
 }
