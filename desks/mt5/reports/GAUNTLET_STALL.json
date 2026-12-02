@@ -1,35 +1,23 @@
 {
  "status": "STALLED",
- "reason": "no_progress",
- "detail": "the whole process tree burned < 0.02 core for 3621s in phase plan (deadlocked, or paging instead of computing)",
- "stalled_utc": "2026-12-02T19:30:30+00:00",
- "pid": 2940,
- "phase": "plan",
+ "reason": "resident_kill",
+ "detail": "sweep pid 8004: its whole tree burned < 0.02 core for 4221s (> 4200s), measured by the resident",
+ "stalled_utc": "2026-12-02T19:40:50+00:00",
+ "pid": 8004,
+ "phase": null,
  "shard": null,
- "last_progress": {
-  "beat_utc": "2026-12-02T19:30:22+00:00",
-  "phase": "plan",
-  "phase_elapsed_s": 4303.4,
-  "shards": {},
-  "tree": {
-   "procs": 1,
-   "rss_mb": 102.1,
-   "cpu_s": 433.4
-  },
-  "last_progress_utc": "2026-12-02T18:30:01+00:00",
-  "idle_s": 3620.7
- },
+ "last_progress": {},
  "counts_toward_widening": true,
- "lost_s": 4322.3,
+ "lost_s": 4942.3,
  "kill": {
-  "killed": 0,
+  "killed": 2,
   "orphans": [],
-  "wall_s": 0.71
+  "wall_s": 1.9
  },
  "restored_from_merge_snapshot": [],
  "lock": "LOCKED",
  "unlocked_writes": 0,
- "consecutive": 2,
+ "consecutive": 3,
  "history": [
   {
    "kind": "SLOW",
@@ -267,6 +255,24 @@
     "wall_s": 0.71
    },
    "restored_from_merge_snapshot": []
+  },
+  {
+   "status": "STALLED",
+   "reason": "resident_kill",
+   "detail": "sweep pid 8004: its whole tree burned < 0.02 core for 4221s (> 4200s), measured by the resident",
+   "stalled_utc": "2026-12-02T19:40:50+00:00",
+   "pid": 8004,
+   "phase": null,
+   "shard": null,
+   "last_progress": {},
+   "counts_toward_widening": true,
+   "lost_s": 4942.3,
+   "kill": {
+    "killed": 2,
+    "orphans": [],
+    "wall_s": 1.9
+   },
+   "restored_from_merge_snapshot": []
   }
  ],
  "missed_growth": [
@@ -353,6 +359,18 @@
    "reason": "no_progress",
    "lost_s": 4322.3,
    "why": "sweep pid 2940 no_progress: the whole process tree burned < 0.02 core for 3621s in phase plan (deadlocked, or paging instead of computing). Every unfinished shard is re-planned by the next sweep, so this wall bought no verdict; its E[log W] price is not measured"
+  },
+  {
+   "day": "2026-12-02",
+   "at": "2026-12-02T19:40:50+00:00",
+   "rail": "gauntlet_watchdog",
+   "kind": "opportunity_cost",
+   "value": null,
+   "verdict": "UNMEASURED",
+   "units": "judge wall-seconds discarded",
+   "reason": "resident_kill",
+   "lost_s": 4942.3,
+   "why": "sweep pid 8004 resident_kill: sweep pid 8004: its whole tree burned < 0.02 core for 4221s (> 4200s), measured by the resident. Every unfinished shard is re-planned by the next sweep, so this wall bought no verdict; its E[log W] price is not measured"
   }
  ],
  "last_clear_utc": "2026-11-19T04:57:33+00:00",
