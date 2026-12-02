@@ -2,8 +2,9 @@
 
 READ-ONLY. It never places, modifies or cancels anything on the venue. It reads TradeLocker's
 order history and position book, pairs each position's opening and closing fills, and writes
-`reports/E8_TRADES.json`. That file is meant for the PUBLIC repository (sync_shadow_to_git), so it
-carries only:
+`reports/E8_TRADES.json` (LOCAL: box and scoreboard only, never synced) and
+`reports/E8_TRADES_PUBLIC.json` (the ONLY one for the PUBLIC repository: prices, times, R and
+win/loss, no USD, no lots, no equity -- Audit 12-02). The local file carries:
 
   per trade : opened_utc, closed_utc, symbol, side, volume, entry, exit, profit (USD), status
   per day   : trades, closed, realised, day_pnl (equity minus the guard's own day anchor)
@@ -36,12 +37,19 @@ for _p in (str(DESK), str(DESK / "research"), str(ROOT)):
         sys.path.insert(0, _p)
 
 OUT = DESK / "reports" / "E8_TRADES.json"
+#: THE ONLY FILE THAT MAY BE PUBLISHED (Audit HOLD on 095b359e0b, 12-02): no USD, no lots, no
+#: equity. E8_TRADES.json above stays LOCAL (box + scoreboard) and is never in $reportPaths.
+PUBLIC_OUT = DESK / "reports" / "E8_TRADES_PUBLIC.json"
 LOOKBACK = "7D"
 SCHEMA = 1
 
 #: Keys a published row may carry. Anything else is dropped by `sanitise`.
 TRADE_KEYS = ("opened_utc", "closed_utc", "symbol", "side", "volume", "entry", "exit",
-              "profit", "status", "profit_basis")
+              "profit", "status", "profit_basis", "r", "r_why", "outcome")
+#: The PUBLIC whitelist: market data (time, symbol, side, prices) and unit-free results only.
+PUBLIC_TRADE_KEYS = ("opened_utc", "closed_utc", "symbol", "side", "entry", "exit", "status",
+                     "r", "r_why", "outcome")
+PUBLIC_DAY_KEYS = ("e8_day", "trades", "closed", "open")
 
 
 def _num(v: Any) -> float | None:
@@ -136,13 +144,37 @@ def pair_trades(hist_rows: list[dict[str, Any]], names: dict[int, str],
             status = "CLOSED" if sum(q for q, _ in cf) >= volume - 1e-9 else "PARTIAL"
         else:
             status = "OPEN" if pid in live else "UNPAIRED"
-        out.append({"_iid": iid, "_pid": pid,
+        entry_px = _wavg(of)
+        exit_px = _wavg(cf) if cf else None
+        out.append({"_iid": iid, "_pid": pid, **r_multiple(first, side, entry_px, exit_px, status),
                     "opened_utc": _iso(_ms(first)), "closed_utc": _iso(closed_ms) if cf else None,
                     "symbol": names.get(iid), "side": side, "volume": round(volume, 6),
-                    "entry": _wavg(of), "exit": _wavg(cf) if cf else None,
+                    "entry": entry_px, "exit": exit_px,
                     "closed_volume": sum(q for q, _ in cf), "status": status})
     out.sort(key=lambda r: r["opened_utc"] or "")
     return out
+
+
+def r_multiple(opening: dict[str, Any], side: str, entry: float | None, exit_px: float | None,
+               status: str) -> dict[str, Any]:
+    """The result in units of the PLANNED risk, from prices alone (no USD, no size): the price
+    move divided by the distance from the entry fill to the opening order's own absolute stop.
+    `outcome` (win/loss/flat) needs no stop. An open or unpaired trade has neither yet."""
+    if status not in ("CLOSED", "PARTIAL") or entry is None or exit_px is None:
+        return {"r": None, "r_why": "not closed", "outcome": None}
+    sign = 1.0 if side == "buy" else -1.0
+    move = (exit_px - entry) * sign
+    outcome = "win" if move > 0 else "loss" if move < 0 else "flat"
+    sl = _num(opening.get("stopLoss"))
+    sl_type = str(opening.get("stopLossType") or "absolute").lower()
+    if not sl or sl <= 0 or sl_type != "absolute":
+        return {"r": None, "r_why": "UNMEASURED: no absolute stop on the entry", "outcome": outcome}
+    dist = (entry - sl) * sign            # positive only when the stop is on the loss side
+    if not dist > 0:
+        return {"r": None, "r_why": "UNMEASURED: entry stop not on the loss side",
+                "outcome": outcome}
+    return {"r": round(move / dist, 3), "r_why": "move / (entry - planned stop)",
+            "outcome": outcome}
 
 
 def price_trades(rows: list[dict[str, Any]], venue: Any) -> None:
@@ -188,6 +220,16 @@ def sanitise(row: dict[str, Any]) -> dict[str, Any]:
             v = round(v, 6)
         out[k] = v
     return out
+
+
+def public_doc(doc: dict[str, Any]) -> dict[str, Any]:
+    """The publishable view of a built doc: second whitelist, trades and day both."""
+    day = doc.get("day")
+    return {"schema": doc.get("schema"), "generated_utc": doc.get("generated_utc"),
+            "status": doc.get("status"), "why": doc.get("why"),
+            "venue": "E8 (TradeLocker)", "lookback": doc.get("lookback"),
+            "trades": [{k: t.get(k) for k in PUBLIC_TRADE_KEYS} for t in doc.get("trades") or []],
+            "day": ({k: day.get(k) for k in PUBLIC_DAY_KEYS} if isinstance(day, dict) else None)}
 
 
 def day_summary(trades: list[dict[str, Any]], account: dict[str, Any] | None,
@@ -272,15 +314,26 @@ def build(venue: Any, *, now: datetime | None = None,
     return doc
 
 
-def write(doc: dict[str, Any], path: Path = OUT) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
+def write(doc: dict[str, Any], path: Path = OUT) -> bool:
+    """Whole file or nothing. If the replace is refused (WinError 5: a reader holds it open) the
+    previous COMPLETE file stays and the next pass retries -- a torn JSON read by the sync or the
+    scoreboard is worse than one a pass stale (Audit, 12-02). Never writes in place."""
     tmp = path.with_name(f".{path.name}.{os.getpid()}.tmp")
-    tmp.write_text(json.dumps(doc, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        tmp.write_text(json.dumps(doc, indent=1, sort_keys=True) + "\n", encoding="utf-8")
         os.replace(tmp, path)
-    except OSError:                                 # WinError 5: a reader holds it open
-        path.write_text(tmp.read_text(encoding="utf-8"), encoding="utf-8")
+        return True
+    except OSError as exc:
+        print(f"e8_trades: {path.name} not replaced ({type(exc).__name__}); previous file kept")
+        return False
+    finally:
         tmp.unlink(missing_ok=True)
+
+
+def write_both(doc: dict[str, Any]) -> None:
+    write(doc, OUT)
+    write(public_doc(doc), PUBLIC_OUT)
 
 
 def main() -> int:
@@ -289,17 +342,17 @@ def main() -> int:
         from prop.tradelocker_venue import TradeLockerVenue, load_credentials
         venue = TradeLockerVenue(creds=load_credentials()).connect()
     except Exception as exc:
-        write({"schema": SCHEMA, "generated_utc": _iso(int(now.timestamp() * 1000)),
-               "status": "UNMEASURED", "why": f"venue unavailable ({type(exc).__name__})",
-               "trades": [], "day": None})
+        write_both({"schema": SCHEMA, "generated_utc": _iso(int(now.timestamp() * 1000)),
+                    "status": "UNMEASURED", "why": f"venue unavailable ({type(exc).__name__})",
+                    "trades": [], "day": None})
         return 1
     ok, why = account_joins(venue)
     if not ok:
-        write({"schema": SCHEMA, "generated_utc": _iso(int(now.timestamp() * 1000)),
-               "status": "UNMEASURED", "why": why, "trades": [], "day": None})
+        write_both({"schema": SCHEMA, "generated_utc": _iso(int(now.timestamp() * 1000)),
+                    "status": "UNMEASURED", "why": why, "trades": [], "day": None})
         return 1
     doc = build(venue, now=now)
-    write(doc)
+    write_both(doc)
     d = doc.get("day") or {}
     print(f"e8_trades: {doc['status']} trades={len(doc['trades'])} "
           f"day={d.get('e8_day')} day_pnl={d.get('day_pnl')}")

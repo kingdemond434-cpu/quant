@@ -70,8 +70,10 @@ class FakeVenue:
 
 
 def _o(oid: str, pid: str | None, iid: int, side: str, qty: float, px: float | None, *,
-       status: str = "Filled", is_open: bool = True, at: int = T0) -> dict[str, Any]:
-    return {"id": int(oid), "positionId": int(pid) if pid else 0, "tradableInstrumentId": iid,
+       status: str = "Filled", is_open: bool = True, at: int = T0,
+       sl: float | None = None) -> dict[str, Any]:
+    return {"stopLoss": sl, "stopLossType": "absolute",
+            "id": int(oid), "positionId": int(pid) if pid else 0, "tradableInstrumentId": iid,
             "side": side, "qty": qty, "avgPrice": px, "status": status, "isOpen": is_open,
             "createdDate": at, "lastModified": at, "accountId": 88880099,
             "routeId": 4242, "stopPrice": 3570.78}
@@ -83,7 +85,7 @@ def _book() -> FakeVenue:
         _o("9123456781", "88880001", XAU, "buy", 0.15, 3610.69),
         _o("9123456782", None, XAU, "sell", 0.15, None, status="Cancelled"),
         # A closed EURGBP short from the same day: 1.0 lot, 0.8500 -> 0.8480 (GBP quote).
-        _o("9123456783", "88880002", EURGBP, "sell", 1.0, 0.8500, at=T0 - 3_600_000),
+        _o("9123456783", "88880002", EURGBP, "sell", 1.0, 0.8500, at=T0 - 3_600_000, sl=0.8520),
         _o("9123456784", "88880002", EURGBP, "buy", 1.0, 0.8480, is_open=False, at=T0),
         # A close whose opening fill is older than the lookback: no entry, never published.
         _o("9123456785", "88880003", XAU, "sell", 0.10, 3600.0, is_open=False),
@@ -112,6 +114,8 @@ def test_pairs_prices_and_summarises() -> None:
     assert eg["status"] == "CLOSED" and eg["entry"] == 0.85 and eg["exit"] == 0.848
     # 0.0020 x 100,000 GBP = 200 GBP, converted at the venue's GBPUSD mid.
     assert abs(eg["profit"] - 200 * 1.2701) < 0.02
+    assert eg["r"] == 1.0 and eg["outcome"] == "win"
+    assert gold["r"] is None and gold["outcome"] is None
     assert eg["opened_utc"] == "2026-12-02T04:21:00Z" and eg["closed_utc"] == "2026-12-02T05:21:00Z"
     day = doc["day"]
     assert day["trades"] == 2 and day["closed"] == 1 and day["open"] == 1
@@ -156,3 +160,60 @@ def test_unconvertible_profit_is_named_not_zero() -> None:
     eg = next(t for t in doc["trades"] if t["symbol"] == "EURGBP")
     assert eg["profit"] is None and eg["profit_basis"].startswith("UNMEASURED")
     assert doc["day"]["realised_unpriced"] == 1
+
+
+MONEY_WORDS = ("profit", "usd", "pnl", "realised", "equity", "balance", "volume", "lot", "qty",
+               "risk", "basis")
+
+
+def test_public_file_carries_no_money_and_no_size(tmp_path: Path) -> None:
+    doc = e8_trades.build(_book(), now=NOW, guard_state=_gs())
+    pub = e8_trades.public_doc(doc)
+    out = tmp_path / "E8_TRADES_PUBLIC.json"
+    assert e8_trades.write(pub, out)
+    text = out.read_text(encoding="utf-8")
+    got = json.loads(text)
+
+    def keys(o: Any) -> set[str]:
+        if isinstance(o, dict):
+            return set(o) | set().union(*(keys(v) for v in o.values()))
+        if isinstance(o, list):
+            return set().union(*(keys(v) for v in o)) if o else set()
+        return set()
+
+    for k in keys(got):
+        assert not any(w in k.lower() for w in MONEY_WORDS), k
+    for t in got["trades"]:
+        assert set(t) == set(e8_trades.PUBLIC_TRADE_KEYS)
+    assert set(got["day"]) == set(e8_trades.PUBLIC_DAY_KEYS)
+    # Neither the USD figures nor the lot sizes appear as values either.
+    for t in doc["trades"]:
+        if t["profit"] is not None:
+            assert str(t["profit"]) not in text
+    assert "216.9" not in text and "0.15," not in text and "100216" not in text
+    for s in SECRET_IDS | {str(XAU), str(EURGBP)}:
+        assert s not in text, s
+    eg = next(t for t in got["trades"] if t["symbol"] == "EURGBP")
+    assert eg["r"] == 1.0 and eg["outcome"] == "win" and eg["entry"] == 0.85
+
+
+def test_refused_replace_keeps_the_previous_whole_file(tmp_path: Path, monkeypatch: Any) -> None:
+    out = tmp_path / "E8_TRADES_PUBLIC.json"
+    assert e8_trades.write({"status": "OK", "n": 1}, out)
+
+    def refuse(*_: Any) -> None:
+        raise PermissionError(5, "Access is denied")
+
+    monkeypatch.setattr(e8_trades.os, "replace", refuse)
+    assert e8_trades.write({"status": "OK", "n": 2}, out) is False
+    assert json.loads(out.read_text(encoding="utf-8")) == {"status": "OK", "n": 1}
+    assert [p.name for p in tmp_path.iterdir()] == [out.name]
+
+
+def test_no_stop_gives_outcome_without_r() -> None:
+    v = _book()
+    for h in v._api.hist:
+        h["stopLoss"] = None
+    doc = e8_trades.build(v, now=NOW, guard_state=_gs())
+    eg = next(t for t in doc["trades"] if t["symbol"] == "EURGBP")
+    assert eg["r"] is None and eg["r_why"].startswith("UNMEASURED") and eg["outcome"] == "win"
