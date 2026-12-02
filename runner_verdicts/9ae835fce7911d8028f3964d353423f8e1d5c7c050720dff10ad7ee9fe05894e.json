@@ -1,0 +1,10 @@
+{
+ "file": "close_superseded_prs.ps1",
+ "commit": "305080209 (claude/final-r25)",
+ "sha256": "9ae835fce7911d8028f3964d353423f8e1d5c7c050720dff10ad7ee9fe05894e",
+ "line": "AUDIT CLEAR 9ae835fce7911d8028f3964d353423f8e1d5c7c050720dff10ad7ee9fe05894e runner-job",
+ "conditions": [
+  "runs under QuantGuard-Runner as SYSTEM; exact sha; no edits; closes only the 7 pinned (number, head prefix) pairs, each re-checked open + base LIVE",
+  "every closed branch returns as a merge-up onto LIVE after #158 and is re-CLEARed at its new head; #167's merge-up must not carry d91a9ebfd5"
+ ]
+}
