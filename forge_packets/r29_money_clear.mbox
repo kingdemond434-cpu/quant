@@ -1,0 +1,689 @@
+From 677f102c5c137a19cef60af235fc4eb8cc23a4ea Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 2 Dec 2026 18:50:00 +0000
+Subject: [PATCH] boot r29: instant live keeps merging; a money-path PR merges
+ only at an exact-head CLEAR
+
+Audit 2026-12-02 18:07Z, on zuck's 11-27 rule that kept "Audit CLEAR on money path". Under r26-r28,
+instant_merge_tick merged every claude/ PR with no verdict. Now a PR whose diff (from its merge-base,
+and again on the merge result) touches the money path (ops/money_closure.txt rows, the
+IMMUTABLE_MANIFEST files and append_only records, Audit's pattern list, and the gate's own inputs)
+merges only when the latest Auditor verdict is a CLEAR of exactly its head, or the head is the gate's
+own clean bring-up of a CLEARed head: 2 parents, first == the CLEARed sha, second already in LIVE,
+authored by merge-gate, empty remerge-diff. Unmeasured is money; unreadable comments never clear.
+Non-money PRs merge at once as before. MONEY_NEEDS_CLEAR = False is r28 exactly.
+
+A.2 second read: HOLD (MF1 case, MF2 quoted paths, SF3 gate inputs, SF4 landed diff), all fixed;
+re-read 2 CLEAR. tests/ops/test_instant_money_clear.py: 35 passed.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_015zQxS9Ccn9BdioVkBMDZ3i
+---
+ ops/box_git/box_loop.py               | 240 ++++++++++++++++-
+ tests/ops/test_instant_money_clear.py | 359 ++++++++++++++++++++++++++
+ 2 files changed, 593 insertions(+), 6 deletions(-)
+ create mode 100644 tests/ops/test_instant_money_clear.py
+
+diff --git a/ops/box_git/box_loop.py b/ops/box_git/box_loop.py
+index 34a6cc4..5e7f349 100644
+--- a/ops/box_git/box_loop.py
++++ b/ops/box_git/box_loop.py
+@@ -27,6 +27,7 @@ from __future__ import annotations
+ 
+ import contextlib
+ import difflib
++import fnmatch
+ import json
+ import os
+ import re
+@@ -1068,6 +1069,205 @@ def guard_check(cfg: Config, p: Mapping[str, Any], base: str, head: str,
+     return f"PR #{n}: guard {v.cls} ({mwhy})"
+ 
+ 
++#: (boot r29, Audit 2026-12-02 18:07Z; zuck 11-27 11:40Z kept "Audit CLEAR on money path") INSTANT
++#: LIVE STAYS FOR EVERYTHING ELSE; A MONEY-PATH PR MERGES ONLY AT AN EXACT-HEAD CLEAR. Under r26-r28
++#: instant_merge_tick merged every claude/ PR with no verdict at all, so an authored commit pushed
++#: on top of a CLEARed head, or a PR nobody reviewed, rode straight into LIVE (12-02: 100 open money
++#: PRs, 22 with no exact-head verdict, #174 "no evidence vetoes" among them). The one accepted
++#: descendant of a CLEARed head is the gate's own bring-up: a 2-parent merge whose FIRST parent is
++#: the CLEARed sha, whose SECOND parent is already in LIVE, and whose remerge-diff is EMPTY
++#: (computed here, by the gate itself): CLEARed content plus LIVE content, nothing typed by hand.
++#: Unmeasured is money and unreadable is not cleared: both wait, neither merges. False is r28.
++MONEY_NEEDS_CLEAR = True
++#: Where the money path is read from, at LIVE's own head (never the PR's): Audit's list.
++MONEY_CLOSURE = "ops/money_closure.txt"
++IMMUTABLE_MANIFEST = "desks/mt5/data/IMMUTABLE_MANIFEST.json"
++_MONEY_PATTERNS = ("desks/mt5/prop/*", "*/mt5desk/live_policy.py", "*gateway*.py",
++                   "*/decision_core.py", "*/research/pf_allocator.py", "*/promoter.py",
++                   "*/prop_challenge_allocator.py",
++                   # (A.2 SF3) the gate's OWN inputs are always money, whatever LIVE's closure says:
++                   # a PR that shrinks the closure or the manifest, or edits this loop, the guard,
++                   # the release gates or the trust set, could otherwise merge with no verdict and
++                   # open the door for every PR after it.
++                   MONEY_CLOSURE, IMMUTABLE_MANIFEST, "ops/box_git/*", "ops/release/*",
++                   ".github/scripts/*", "scripts/release_*", "scripts/sign_train.py")
++BRINGUP_AUTHOR = "merge-gate"
++#: (A.2) fewer exact money paths than this at LIVE is an unreadable source, not a small money path
++#: (measured 12-02: 356 closure rows + 22 sealed files + 195 append-only records).
++MONEY_EXACT_FLOOR = 100
++
++
++def _git_full(cfg: Config, *args: str, timeout: float = 300) -> tuple[int, str]:
++    """git in the bare repo with the WHOLE stdout (_run keeps only a 4,000-char tail, which would
++    cut a file list or a diff short and could read a non-empty diff as empty). stderr is separate,
++    so a git warning can never be read as diff content."""
++    if GUARD is not None:
++        GUARD.child(timeout)
++    try:
++        p = subprocess.run(["git", "-C", str(cfg.bare), *args], capture_output=True, text=True,
++                           encoding="utf-8", errors="replace", timeout=timeout, check=False)
++    except subprocess.TimeoutExpired:
++        return 124, ""
++    except OSError:
++        return 127, ""
++    finally:
++        if GUARD is not None:
++            GUARD.child_done()
++    return p.returncode, p.stdout
++
++
++def money_set(cfg: Config, live: str) -> tuple[set[str], tuple[str, ...]] | None:
++    """(exact paths, glob patterns) of the money path at `live`, or None when unreadable.
++
++    Never raises: anything unexpected is UNMEASURED (None), which the caller treats as money."""
++    try:
++        return _money_set(cfg, live)
++    except Exception:
++        return None
++
++
++def _money_set(cfg: Config, live: str) -> tuple[set[str], tuple[str, ...]] | None:
++    rc, closure = _git_full(cfg, "show", f"{live}:{MONEY_CLOSURE}")
++    if rc != 0 or not closure.strip():
++        return None
++    exact: set[str] = set()
++    pats: list[str] = list(_MONEY_PATTERNS)
++    # ops/release/independent_review.closure_rows: strip, drop blanks and "#" lines; every row is an
++    # exact repo path (measured 12-02: 356 rows, all .py). A glob or "dir/" row is honoured anyway.
++    for raw in closure.splitlines():
++        row = raw.strip().replace("\\", "/")
++        if not row or row.startswith("#"):
++            continue
++        if any(ch in row for ch in "*?["):
++            pats.append(row)
++        elif row.endswith("/"):
++            pats.append(row + "*")
++        else:
++            exact.add(row.casefold())
++    rc, man = _git_full(cfg, "show", f"{live}:{IMMUTABLE_MANIFEST}")
++    if rc != 0:
++        return None
++    try:
++        doc = json.loads(man)
++    except ValueError:
++        return None
++    if not isinstance(doc, dict):
++        return None
++    for key in ("files", "append_only"):
++        val = doc.get(key)
++        if not val:
++            return None   # (A.2) a renamed or emptied key is unmeasured, never a smaller set
++        if isinstance(val, Mapping):
++            exact.update(str(k).replace("\\", "/").casefold() for k in val)
++        elif isinstance(val, list):
++            for item in val:
++                if isinstance(item, str):
++                    exact.add(item.replace("\\", "/").casefold())
++                elif isinstance(item, Mapping) and item.get("path"):
++                    exact.add(str(item["path"]).replace("\\", "/").casefold())
++        else:
++            return None
++    if len(exact) < MONEY_EXACT_FLOOR:
++        return None
++    return exact, tuple(p.casefold() for p in pats)
++
++
++def is_money_path(path: str, ms: tuple[set[str], tuple[str, ...]]) -> bool:
++    # (A.2 MF1) path AND patterns casefolded (money_set folds the patterns): the box's disk is
++    # case-insensitive, so desks/mt5/Prop/x.py IS desks/mt5/prop/x.py there.
++    p = path.replace("\\", "/").casefold()
++    exact, pats = ms
++    return p in exact or any(fnmatch.fnmatchcase(p, pat) for pat in pats)
++
++
++def money_files(cfg: Config, live: str, head: str,
++                ms: tuple[set[str], tuple[str, ...]] | None) -> list[str] | None:
++    """The PR's changed files (merge-base(LIVE, head)..head) on the money path.
++
++    None is UNMEASURED, which the caller treats as money."""
++    if ms is None:
++        return None
++    rc, mb = _git_full(cfg, "merge-base", live, head, timeout=120)
++    if rc != 0 or not SHA40_RE.fullmatch(mb.strip()):
++        return None
++    return changed_money(cfg, mb.strip(), head, ms)
++
++
++def changed_money(cfg: Config, a: str, b: str,
++                  ms: tuple[set[str], tuple[str, ...]] | None) -> list[str] | None:
++    """Money-path files that differ between two commits or trees; None = UNMEASURED. NUL-separated
++    (A.2 MF2): without -z git C-quotes any path with a non-ASCII byte, a tab or a quote, and the
++    quoted name never matches."""
++    if ms is None:
++        return None
++    rc, names = _git_full(cfg, "-c", "core.quotepath=false", "diff", "-z", "--name-only",
++                          "--no-renames", a, b)
++    if rc != 0:
++        return None
++    return [c for c in names.split("\0") if c and is_money_path(c, ms)]
++
++
++SHA40_RE = re.compile(r"[0-9a-f]{40}")
++
++
++def last_verdict(comments: Sequence[Mapping[str, Any]] | None) -> tuple[str, str] | None:
++    """The latest AUDIT verdict line across a PR's comments, as the forge adapter shows them (only
++    the auditor's or the owner's CLEAR survives forge_api._CLEAR_LINE)."""
++    last = None
++    for c in comments or []:
++        for m in _VERDICT.finditer(str(c.get("body") or "")):
++            last = (m.group(1), m.group(2))
++    return last
++
++
++def bringup_of(cfg: Config, head: str, cleared: str, live: str) -> tuple[bool, str]:
++    """Is `head` the gate's own clean bring-up of the CLEARed `cleared`? Every part is measured
++    here: two parents, the first == `cleared`, the second already in LIVE, authored by the gate,
++    and an EMPTY remerge-diff (no conflict resolution, no hand edit)."""
++    rc, parents = _git_full(cfg, "rev-list", "--parents", "-n", "1", head, timeout=60)
++    shas = parents.split()
++    if rc != 0 or len(shas) != 3:
++        return False, "not a 2-parent merge"
++    _self, p1, p2 = shas
++    if p1 != cleared:
++        return False, f"first parent {p1[:12]} is not the CLEARed {cleared[:12]}"
++    if _git_full(cfg, "merge-base", "--is-ancestor", p2, live, timeout=120)[0] != 0:
++        return False, f"second parent {p2[:12]} is not in LIVE"
++    rc, who = _git_full(cfg, "log", "-1", "--format=%an", head, timeout=60)
++    if rc != 0 or who.strip() != BRINGUP_AUTHOR:
++        return False, f"authored by {who.strip()[:40]!r}, not {BRINGUP_AUTHOR}"
++    rc, diff = _git_full(cfg, "show", "--remerge-diff", "--format=", "--no-color", head,
++                         timeout=600)
++    if rc != 0:
++        return False, f"remerge-diff UNMEASURED (rc={rc})"
++    if diff.strip():
++        return False, "remerge-diff is not empty (hand-resolved or edited merge)"
++    return True, f"clean bring-up of CLEARed {cleared[:12]} with LIVE {p2[:12]}"
++
++
++def money_cleared(cfg: Config, comments: Sequence[Mapping[str, Any]] | None, head: str,
++                  live: str) -> tuple[bool, str]:
++    """A money PR may merge: the latest verdict is a CLEAR of exactly `head`, or a CLEAR of the
++    first parent of a clean gate bring-up `head` (bringup_of)."""
++    last = last_verdict(comments)
++    if last is None:
++        return False, "no Auditor verdict"
++    kind, sha = last
++    if kind != "CLEAR":
++        return False, f"latest verdict is {kind} {sha[:12]}"
++    if sha == head:
++        return True, "exact-head CLEAR"
++    ok, why = bringup_of(cfg, head, sha, live)
++    return ok, (why if ok else f"CLEAR names {sha[:12]}, head is {head[:12]}: {why}")
++
++
++def _comments(cfg: Config, n: Any) -> list[Mapping[str, Any]] | None:
++    try:
++        return list(_forge(cfg, forge_api.BOX_CI_USER).gh(f"repos/x/y/issues/{n}/comments") or [])
++    except Exception:
++        return None
++
++
+ def instant_merge_tick(cfg: Config) -> str:
+     """(boot r26) Merge every open claude/ PR into LIVE now, pinned to its head sha. One PR's
+     failure (a conflict, the door refusing a trust path) is reported and never stops the rest."""
+@@ -1087,19 +1287,32 @@ def instant_merge_tick(cfg: Config) -> str:
+         if len(got) < 50:
+             break
+     out: list[str] = []
+-    done: list[tuple[Any, str, str]] = []
++    done: list[tuple[Any, str, str, bool]] = []
+     ident = ["-c", "user.name=merge-gate", "-c", "user.email=merge-gate@box.invalid"]
++    # (r29) the money path, read ONCE per tick from LIVE's own tree; None = UNMEASURED = money
++    ms = money_set(cfg, base) if MONEY_NEEDS_CLEAR else None
+     for p in prs:
+         n, head = p.get("number"), str((p.get("head") or {}).get("sha") or "")
+         if not str((p.get("head") or {}).get("ref") or "").startswith("claude/") or len(head) != 40:
+             continue
+         if _run(["git", "-C", str(cfg.bare), "merge-base", "--is-ancestor", head, tip],
+                 timeout=120)[0] == 0:
+-            done.append((n, head, tip))   # already in LIVE: close it below
++            done.append((n, head, tip, False))   # already in LIVE: close it below
+             continue
+         if _held_by_audit(cfg, n, head):
+             out.append(f"#{n} HOLD")
+             continue
++        money = False
++        if MONEY_NEEDS_CLEAR:
++            mf = money_files(cfg, base, head, ms)
++            money = mf is None or bool(mf)
++            if money:
++                ok, why = money_cleared(cfg, _comments(cfg, n), head, base)
++                if not ok:
++                    what = ("money path UNMEASURED" if mf is None
++                            else f"{len(mf)} money file(s), e.g. {mf[0]}")
++                    out.append(f"#{n} MONEY waits for an exact-head CLEAR ({what}): {why}")
++                    continue
+         rc, mt = _run(["git", "-C", str(cfg.bare), "merge-tree", "--write-tree", "--name-only",
+                        "--no-messages", tip, head], timeout=600)
+         if rc != 0:
+@@ -1107,22 +1320,37 @@ def instant_merge_tick(cfg: Config) -> str:
+             out.append(f"#{n} CONFLICT {', '.join(files)}")
+             continue
+         tree = mt.splitlines()[0].strip()
++        if MONEY_NEEDS_CLEAR and not money:
++            # (A.2 SF4) classify what actually LANDS too: merge-tree merges onto `tip` (earlier
++            # merges of this tick) with ort's own base, so the head's diff from one merge-base can
++            # read clean while the merge result changes a money file.
++            landed = (changed_money(cfg, tip, tree, ms)
++                      if SHA40_RE.fullmatch(tree) else None)
++            if landed is None or landed:
++                money = True
++                ok, why = money_cleared(cfg, _comments(cfg, n), head, base)
++                if not ok:
++                    what = ("money path of the merge result UNMEASURED" if landed is None
++                            else f"the merge result changes {len(landed)} money file(s), "
++                                 f"e.g. {landed[0]}")
++                    out.append(f"#{n} MONEY waits for an exact-head CLEAR ({what}): {why}")
++                    continue
+         rc, c = _run(["git", "-C", str(cfg.bare), *ident, "commit-tree", tree, "-p", tip,
+                       "-p", head, "-m", f"Merge #{n} (instant live {head[:9]})"], timeout=120)
+         if rc != 0 or len(c.strip()) != 40:
+             out.append(f"#{n} not merged: commit-tree: {c.strip()[-160:]}")
+             continue
+         tip = c.strip()
+-        done.append((n, head, tip))
+-        out.append(f"#{n} merged")
++        done.append((n, head, tip, money))
++        out.append(f"#{n} merged{' (money, CLEARed)' if money else ''}")
+     if tip != base:
+         rc, why = _run(["git", "-C", str(cfg.bare), "push", "-q", cfg.remote(),
+                         f"{tip}:refs/heads/{LIVE}"], env=cfg.git_env("merge-gate"), timeout=900)
+         if rc != 0:
+             return f"push of {len(done)} merge(s) refused: {why.strip()[-300:]}"
+-    for n, head, merged in done:
++    for n, head, merged, was_money in done:
+         with contextlib.suppress(Exception):
+-            guard.record_merge(gd, n, head, merged, False)
++            guard.record_merge(gd, n, head, merged, was_money)
+         with contextlib.suppress(Exception):
+             f.gh(f"repos/x/y/pulls/{n}", "-X", "PATCH", data={"state": "closed"})
+     return "; ".join(out) or "nothing to merge"
+diff --git a/tests/ops/test_instant_money_clear.py b/tests/ops/test_instant_money_clear.py
+new file mode 100644
+index 0000000..3d73964
+--- /dev/null
++++ b/tests/ops/test_instant_money_clear.py
+@@ -0,0 +1,359 @@
++"""(boot r29) Instant live keeps merging non-money PRs at once; a money-path PR merges only at an
++exact-head CLEAR, or as the gate's own clean bring-up of a CLEARed head. Real git, fake forge."""
++from __future__ import annotations
++
++import importlib
++import json
++import subprocess
++import sys
++import types
++from pathlib import Path
++from typing import Any
++
++import pytest
++
++ROOT = Path(__file__).resolve().parents[2]
++if str(ROOT) not in sys.path:
++    sys.path.insert(0, str(ROOT))
++
++
++def _stub_siblings() -> None:
++    """box_loop imports its siblings at module load; only forge_api and guard are used here."""
++    pkg = sys.modules.get("ops.box_git")
++    if pkg is None:
++        import ops.box_git as pkg  # noqa: F401
++    for name in ("box_ci", "delivery_leadtime", "drop_pull", "forge_health", "impacted", "inbox",
++                 "state_publish", "forge_api", "guard"):
++        full = f"ops.box_git.{name}"
++        try:
++            importlib.import_module(full)
++        except Exception:
++            m = types.ModuleType(full)
++            sys.modules[full] = m
++            setattr(sys.modules["ops.box_git"], name, m)
++    fa = sys.modules["ops.box_git.forge_api"]
++    for k, v in {"BOX_CI_USER": "box-ci", "FORGE_REPO": "quant/quant", "FORGE_URL_ENV": "U",
++                 "FORGE_CA_ENV": "C", "FORGE_TOKEN_FILE_ENV": "T", "FORGE_BARE_ENV": "B"}.items():
++        if not hasattr(fa, k):
++            setattr(fa, k, v)
++    g = sys.modules["ops.box_git.guard"]
++    if not hasattr(g, "GUARD_DIR"):
++        g.GUARD_DIR = Path(".")
++
++
++_stub_siblings()
++from ops.box_git import box_loop as bl  # noqa: E402
++
++LIVE = bl.LIVE
++
++
++def sh(repo: Path, *args: str, env: dict[str, str] | None = None) -> str:
++    import os
++    e = {**os.environ, "GIT_AUTHOR_NAME": "claude", "GIT_AUTHOR_EMAIL": "c@x",
++         "GIT_COMMITTER_NAME": "claude", "GIT_COMMITTER_EMAIL": "c@x", **(env or {})}
++    return subprocess.run(["git", "-C", str(repo), *args], check=True, capture_output=True,
++                          text=True, env=e).stdout.strip()
++
++
++def commit(repo: Path, files: dict[str, str], msg: str, author: str = "claude") -> str:
++    for rel, text in files.items():
++        p = repo / rel
++        p.parent.mkdir(parents=True, exist_ok=True)
++        p.write_text(text, encoding="utf-8")
++    sh(repo, "add", "-A")
++    sh(repo, "commit", "-q", "-m", msg, env={"GIT_AUTHOR_NAME": author})
++    return sh(repo, "rev-parse", "HEAD")
++
++
++class World:
++    def __init__(self, tmp: Path) -> None:
++        self.work = tmp / "w"
++        self.work.mkdir()
++        sh(self.work, "init", "-q", "-b", LIVE)
++        self.base = commit(self.work, {
++            "ops/money_closure.txt":
++                "# money closure\ndesks/mt5/mt5desk/sizing.py\nlibs/portfolio/\n",
++            "desks/mt5/data/IMMUTABLE_MANIFEST.json": json.dumps(
++                {"files": {"desks/mt5/research/sealed_judge.py": "ab"},
++                 "append_only": {"desks/mt5/data/live_ledger.jsonl": "x"}}),
++            "desks/mt5/mt5desk/sizing.py": "X = 1\n", "docs/a.md": "a\n",
++            "desks/mt5/research/promoter.py": "P = 1\n",
++            "desks/mt5/research/sealed_judge.py": "J = 1\n",
++            "desks/mt5/data/live_ledger.jsonl": "{}\n"}, "base")
++        self.comments: dict[int, list[dict[str, str]]] = {}
++        self.prs: list[dict[str, Any]] = []
++        self.closed: list[Any] = []
++
++    def branch(self, name: str, files: dict[str, str], start: str | None = None,
++               author: str = "claude") -> str:
++        sh(self.work, "checkout", "-q", "-B", name, start or self.base)
++        head = commit(self.work, files, f"work on {name}", author)
++        sh(self.work, "checkout", "-q", LIVE)
++        return head
++
++    def pr(self, n: int, ref: str, head: str, verdict: str | None = None) -> None:
++        self.prs.append({"number": n, "head": {"ref": ref, "sha": head}})
++        self.comments[n] = [{"body": verdict}] if verdict else []
++
++
++class FakeForge:
++    def __init__(self, w: World) -> None:
++        self.w = w
++
++    def gh(self, path: str, *a: Any, **k: Any) -> Any:
++        if "/pulls?" in path:
++            return list(self.w.prs) if "page=1" in path else []
++        if "/comments" in path:
++            n = int(path.split("/issues/")[1].split("/")[0])
++            return self.w.comments.get(n, [])
++        if "/pulls/" in path and k.get("data", {}).get("state") == "closed":
++            self.w.closed.append(int(path.rsplit("/", 1)[1]))
++            return {}
++        return {}
++
++
++@pytest.fixture
++def world(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> World:
++    w = World(tmp_path)
++    cfg = types.SimpleNamespace(bare=w.work, remote=lambda: "unused",
++                                git_env=lambda acct: None, guard_dir=str(tmp_path / "g"))
++    (tmp_path / "g").mkdir()
++    w.cfg = cfg  # type: ignore[attr-defined]
++    monkeypatch.setattr(bl, "_forge", lambda cfg, acct: FakeForge(w))
++    monkeypatch.setattr(bl, "live_head", lambda cfg: sh(w.work, "rev-parse", LIVE))
++    pushed: list[str] = []
++    real_run = bl._run
++
++    def run(argv: list[str], **kw: Any) -> tuple[int, str]:
++        if "push" in argv:
++            tip = argv[-1].split(":")[0]
++            sh(w.work, "update-ref", f"refs/heads/{LIVE}", tip)
++            pushed.append(tip)
++            return 0, ""
++        return real_run(argv, **kw)
++    monkeypatch.setattr(bl, "_run", run)
++    monkeypatch.setattr(bl.guard, "record_merge", lambda *a, **k: None, raising=False)
++    monkeypatch.setattr(bl, "MONEY_EXACT_FLOOR", 1)   # the fixture's money set is tiny
++    w.pushed = pushed  # type: ignore[attr-defined]
++    return w
++
++
++def clear(sha: str) -> str:
++    return f"AUDIT CLEAR {sha} merge"
++
++
++def test_a_non_money_pr_merges_at_once_with_no_verdict(world: World) -> None:
++    h = world.branch("claude/docs", {"docs/a.md": "b\n"})
++    world.pr(1, "claude/docs", h)
++    out = bl.instant_merge_tick(world.cfg)
++    assert "#1 merged" in out and "money" not in out
++    assert world.closed == [1]
++
++
++def test_a_money_pr_with_no_verdict_waits(world: World) -> None:
++    h = world.branch("claude/size", {"desks/mt5/mt5desk/sizing.py": "X = 2\n"})
++    world.pr(2, "claude/size", h)
++    out = bl.instant_merge_tick(world.cfg)
++    assert "#2 MONEY waits" in out and "no Auditor verdict" in out
++    assert world.closed == [] and world.pushed == []
++
++
++@pytest.mark.parametrize("path", ["desks/mt5/mt5desk/sizing.py",      # closure, exact row
++                                  "libs/portfolio/rails.py",          # closure, directory row
++                                  "desks/mt5/research/promoter.py",   # Audit's pattern list
++                                  "desks/mt5/research/sealed_judge.py",  # manifest "files" only
++                                  "desks/mt5/data/live_ledger.jsonl",    # manifest "append_only"
++                                  "desks/mt5/Prop/x.py",              # A.2 MF1: case, pattern
++                                  "desks/mt5/mt5desk/Gateway.py",     # A.2 MF1: case, pattern
++                                  "desks/mt5/prop/\u00e9t\u00e9.py",       # A.2 MF2: non-ASCII
++                                  "ops/money_closure.txt",            # A.2 SF3: gate inputs
++                                  "desks/mt5/data/IMMUTABLE_MANIFEST.json",
++                                  "ops/box_git/box_loop.py",
++                                  "ops/release/ceilings.json",
++                                  "desks/mt5/prop/ftmo_executor.py",  # Audit's pattern list
++                                  "desks/mt5/mt5desk/gateway.py"])
++def test_every_money_source_is_read(world: World, path: str) -> None:
++    h = world.branch("claude/m", {path: "Y = 3\n"})
++    world.pr(3, "claude/m", h)
++    assert "#3 MONEY waits" in bl.instant_merge_tick(world.cfg)
++
++
++def test_a_money_pr_at_its_exact_cleared_head_merges(world: World) -> None:
++    h = world.branch("claude/size", {"desks/mt5/mt5desk/sizing.py": "X = 2\n"})
++    world.pr(4, "claude/size", h, clear(h))
++    out = bl.instant_merge_tick(world.cfg)
++    assert "#4 merged (money, CLEARed)" in out and world.closed == [4]
++
++
++def test_an_authored_commit_on_top_of_a_cleared_head_is_refused(world: World) -> None:
++    cleared = world.branch("claude/size", {"desks/mt5/mt5desk/sizing.py": "X = 2\n"})
++    head = world.branch("claude/size", {"desks/mt5/mt5desk/sizing.py": "X = 99\n"}, start=cleared)
++    world.pr(5, "claude/size", head, clear(cleared))
++    out = bl.instant_merge_tick(world.cfg)
++    assert "#5 MONEY waits" in out and "not a 2-parent merge" in out
++    assert world.pushed == []
++
++
++def _bringup(world: World, cleared: str, *, edit: bool, author: str = "merge-gate") -> str:
++    live2 = commit(world.work, {"docs/b.md": "live moved\n"}, "LIVE moves")
++    sh(world.work, "checkout", "-q", "-B", "claude/size", cleared)
++    env = {"GIT_AUTHOR_NAME": author, "GIT_COMMITTER_NAME": author}
++    sh(world.work, "merge", "-q", "--no-ff", "--no-commit", live2, env=env)
++    if edit:
++        (world.work / "desks/mt5/mt5desk/sizing.py").write_text("X = 777\n", encoding="utf-8")
++        sh(world.work, "add", "-A")
++    sh(world.work, "commit", "-q", "-m", "Merge branch LIVE into claude/size", env=env)
++    head = sh(world.work, "rev-parse", "HEAD")
++    sh(world.work, "checkout", "-q", LIVE)
++    return head
++
++
++def test_a_clean_gate_bring_up_of_a_cleared_head_merges(world: World) -> None:
++    cleared = world.branch("claude/size", {"desks/mt5/mt5desk/sizing.py": "X = 2\n"})
++    head = _bringup(world, cleared, edit=False)
++    world.pr(6, "claude/size", head, clear(cleared))
++    out = bl.instant_merge_tick(world.cfg)
++    assert "#6 merged (money, CLEARed)" in out, out
++
++
++def test_a_hand_edited_bring_up_is_refused(world: World) -> None:
++    cleared = world.branch("claude/size", {"desks/mt5/mt5desk/sizing.py": "X = 2\n"})
++    head = _bringup(world, cleared, edit=True)
++    world.pr(7, "claude/size", head, clear(cleared))
++    out = bl.instant_merge_tick(world.cfg)
++    assert "#7 MONEY waits" in out and "remerge-diff is not empty" in out, out
++
++
++def test_a_bring_up_not_made_by_the_gate_is_refused(world: World) -> None:
++    cleared = world.branch("claude/size", {"desks/mt5/mt5desk/sizing.py": "X = 2\n"})
++    head = _bringup(world, cleared, edit=False, author="someone")
++    world.pr(8, "claude/size", head, clear(cleared))
++    out = bl.instant_merge_tick(world.cfg)
++    assert "#8 MONEY waits" in out and "not merge-gate" in out, out
++
++
++def test_a_bring_up_whose_first_parent_is_not_the_cleared_sha_is_refused(world: World) -> None:
++    cleared = world.branch("claude/size", {"desks/mt5/mt5desk/sizing.py": "X = 2\n"})
++    other = world.branch("claude/other", {"desks/mt5/mt5desk/sizing.py": "X = 3\n"})
++    head = _bringup(world, other, edit=False)
++    world.pr(16, "claude/size", head, clear(cleared))
++    out = bl.instant_merge_tick(world.cfg)
++    assert "#16 MONEY waits" in out and "is not the CLEARed" in out, out
++
++
++def test_a_merge_with_a_second_parent_outside_live_is_refused(world: World) -> None:
++    cleared = world.branch("claude/size", {"desks/mt5/mt5desk/sizing.py": "X = 2\n"})
++    side = world.branch("claude/side", {"docs/c.md": "side\n"})
++    sh(world.work, "checkout", "-q", "-B", "claude/size", cleared)
++    env = {"GIT_AUTHOR_NAME": "merge-gate", "GIT_COMMITTER_NAME": "merge-gate"}
++    sh(world.work, "merge", "-q", "--no-ff", "-m", "Merge side", side, env=env)
++    head = sh(world.work, "rev-parse", "HEAD")
++    sh(world.work, "checkout", "-q", LIVE)
++    world.pr(17, "claude/size", head, clear(cleared))
++    out = bl.instant_merge_tick(world.cfg)
++    assert "#17 MONEY waits" in out and "is not in LIVE" in out, out
++
++
++def test_a_clear_of_another_sha_or_a_latest_hold_never_clears(world: World) -> None:
++    h = world.branch("claude/size", {"desks/mt5/mt5desk/sizing.py": "X = 2\n"})
++    world.pr(18, "claude/size", h, clear("0" * 40))
++    assert "#18 MONEY waits" in bl.instant_merge_tick(world.cfg)
++
++
++def test_a_pr_that_empties_the_closure_is_itself_money(world: World) -> None:
++    h = world.branch("claude/shrink", {"ops/money_closure.txt": "# nothing\n"})
++    world.pr(19, "claude/shrink", h)
++    assert "#19 MONEY waits" in bl.instant_merge_tick(world.cfg)
++
++
++def test_a_money_set_under_its_floor_is_unmeasured(world: World,
++                                                    monkeypatch: pytest.MonkeyPatch) -> None:
++    monkeypatch.setattr(bl, "MONEY_EXACT_FLOOR", 100)
++    assert bl.money_set(world.cfg, world.base) is None
++    h = world.branch("claude/docs", {"docs/a.md": "b\n"})
++    world.pr(20, "claude/docs", h)
++    assert "#20 MONEY waits" in bl.instant_merge_tick(world.cfg)
++
++
++def test_a_renamed_manifest_key_is_unmeasured(world: World) -> None:
++    commit(world.work, {"desks/mt5/data/IMMUTABLE_MANIFEST.json": json.dumps(
++        {"sealed": {"x": 1}, "append_only": {"y": 1}})}, "manifest key renamed")
++    assert bl.money_set(world.cfg, sh(world.work, "rev-parse", LIVE)) is None
++
++
++def test_the_merge_result_is_classified_too(world: World, monkeypatch: pytest.MonkeyPatch) -> None:
++    """A.2 SF4: when the head's own diff reads clean but the merge result moves a money file."""
++    h = world.branch("claude/docs", {"docs/a.md": "b\n"})
++    world.pr(21, "claude/docs", h)
++    real = bl.changed_money
++    calls: list[tuple[str, str]] = []
++
++    def spy(cfg: Any, a: str, b: str, ms: Any) -> list[str] | None:
++        calls.append((a, b))
++        if len(calls) == 2:          # the second call is tip..merge-result
++            return ["desks/mt5/mt5desk/sizing.py"]
++        return real(cfg, a, b, ms)
++    monkeypatch.setattr(bl, "changed_money", spy)
++    out = bl.instant_merge_tick(world.cfg)
++    assert len(calls) == 2 and "#21 MONEY waits" in out and "merge result" in out, out
++
++
++def test_closure_rows_match_case_insensitively_as_the_reviewer_does(world: World) -> None:
++    """independent_review.is_money_file compares after casefold; so does the gate (a unit check:
++    a case-only rename cannot be made on the box's case-insensitive disk)."""
++    ms = bl.money_set(world.cfg, world.base)
++    assert ms is not None
++    assert bl.is_money_path("DESKS/MT5/mt5desk/Sizing.py", ms)
++    assert bl.is_money_path("desks\\mt5\\research\\SEALED_JUDGE.py", ms)
++    assert not bl.is_money_path("docs/a.md", ms)
++
++
++def test_a_hold_still_beats_a_clear(world: World) -> None:
++    h = world.branch("claude/size", {"desks/mt5/mt5desk/sizing.py": "X = 2\n"})
++    world.pr(9, "claude/size", h)
++    world.comments[9] = [{"body": clear(h)}, {"body": f"AUDIT HOLD {h} merge"}]
++    assert "#9 HOLD" in bl.instant_merge_tick(world.cfg)
++    world.comments[9] = [{"body": f"AUDIT HOLD {'1' * 40} merge"}, {"body": clear(h)}]
++    out = bl.instant_merge_tick(world.cfg)
++    assert "#9 merged (money, CLEARed)" in out, out
++
++
++def test_a_latest_hold_on_another_sha_does_not_clear(world: World) -> None:
++    h = world.branch("claude/size", {"desks/mt5/mt5desk/sizing.py": "X = 2\n"})
++    world.pr(22, "claude/size", h)
++    world.comments[22] = [{"body": clear(h)}, {"body": f"AUDIT HOLD {'2' * 40} merge"}]
++    out = bl.instant_merge_tick(world.cfg)
++    assert "#22 MONEY waits" in out and "latest verdict is HOLD" in out, out
++
++
++
++
++def test_an_unreadable_money_path_is_money(world: World, monkeypatch: pytest.MonkeyPatch) -> None:
++    monkeypatch.setattr(bl, "MONEY_CLOSURE", "ops/absent.txt")
++    h = world.branch("claude/docs", {"docs/a.md": "b\n"})
++    world.pr(10, "claude/docs", h)
++    out = bl.instant_merge_tick(world.cfg)
++    assert "#10 MONEY waits" in out and "UNMEASURED" in out
++
++
++def test_unreadable_comments_never_clear(world: World, monkeypatch: pytest.MonkeyPatch) -> None:
++    h = world.branch("claude/size", {"desks/mt5/mt5desk/sizing.py": "X = 2\n"})
++    world.pr(11, "claude/size", h, clear(h))
++    monkeypatch.setattr(bl, "_comments", lambda cfg, n: None)
++    assert "#11 MONEY waits" in bl.instant_merge_tick(world.cfg)
++
++
++def test_one_waiting_money_pr_never_stops_the_rest(world: World) -> None:
++    m = world.branch("claude/size", {"desks/mt5/mt5desk/sizing.py": "X = 2\n"})
++    d = world.branch("claude/docs", {"docs/a.md": "b\n"})
++    world.pr(12, "claude/size", m)
++    world.pr(13, "claude/docs", d)
++    out = bl.instant_merge_tick(world.cfg)
++    assert "#12 MONEY waits" in out and "#13 merged" in out and world.closed == [13]
++
++
++def test_the_switch_off_is_r28(world: World, monkeypatch: pytest.MonkeyPatch) -> None:
++    monkeypatch.setattr(bl, "MONEY_NEEDS_CLEAR", False)
++    h = world.branch("claude/size", {"desks/mt5/mt5desk/sizing.py": "X = 2\n"})
++    world.pr(14, "claude/size", h)
++    assert "#14 merged" in bl.instant_merge_tick(world.cfg)
+-- 
+2.43.0
+
