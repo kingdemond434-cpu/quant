@@ -1,0 +1,11 @@
+{
+ "file": "diag_pin_writer.ps1",
+ "commit": "a096ae0af (claude/final-r25)",
+ "sha256": "079ef5d42048effacee4396427c1772911f443e35215a376e65351761c43531b",
+ "line": "AUDIT CLEAR 079ef5d42048effacee4396427c1772911f443e35215a376e65351761c43531b runner-job",
+ "conditions": [
+  "runs under QuantGuard-Runner as SYSTEM; no edits; READ-ONLY run",
+  "Audit checked pin_writer.py 9ab6dbdb (== LIVE 8ddb1bc3): every writer one_pass reaches (restore, archive, refresh, log, save_pin, run_suites) is a module global the job replaces; trust_check.py ea8a7625 has no write calls",
+  "the output is published masked; if it ever shows a token or Authorization header, stop and tell Audit"
+ ]
+}
