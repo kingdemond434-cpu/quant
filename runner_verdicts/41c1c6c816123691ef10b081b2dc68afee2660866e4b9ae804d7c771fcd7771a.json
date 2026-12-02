@@ -1,0 +1,10 @@
+{
+ "file": "box_tokens_acl_tighten.ps1 v2",
+ "commit": "38405a5db (claude/final-r25)",
+ "sha256": "41c1c6c816123691ef10b081b2dc68afee2660866e4b9ae804d7c771fcd7771a",
+ "line": "AUDIT CLEAR 41c1c6c816123691ef10b081b2dc68afee2660866e4b9ae804d7c771fcd7771a runner-job",
+ "conditions": [
+  "diff vs v1 19af1040 is lines 17-20 only (exact SID pin of the RID-1001 account named Administrator); same conditions as v1",
+  "runs under QuantGuard-Runner as SYSTEM; exact sha; no edits; any STOP after Set-Acl reported to Audit, no retry, no re-grant"
+ ]
+}
