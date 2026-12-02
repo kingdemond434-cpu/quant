@@ -190,7 +190,16 @@ def _accessor() -> Any:
 
 
 #: The fail-closed exotic fallback, owned by the accessor (R8): no local symbol-shape rule here.
-_MAYBE_EXOTIC: frozenset[str] = _accessor().MAYBE_EXOTIC
+#: AN ACCESSOR THAT CANNOT BE IMPORTED FAILS CLOSED (Audit MF1, 12-02): the import must not raise
+#: here, because `decision_core.load_sleeves_verbose` reads an ImportError of this module as
+#: "no policy" and returns the LIVE rows unfiltered. Instead the module loads and `refuse`
+#: refuses every row, naming why, until the accessor imports again.
+ACCESSOR_ERROR = ""
+try:
+    _MAYBE_EXOTIC: frozenset[str] = _accessor().MAYBE_EXOTIC
+except Exception as _exc:
+    _MAYBE_EXOTIC = frozenset()
+    ACCESSOR_ERROR = f"{type(_exc).__name__}: {_exc}"[:200]
 
 
 def _exotic_bar(cfg: Any) -> tuple[bool, frozenset[str], frozenset[str], str]:
@@ -230,6 +239,9 @@ def refuse(row: Mapping[str, Any], pol: Policy | None = None) -> str | None:
     A row with NO symbol is refused: an untradeable row is not a permission, and the gateway
     would otherwise size something it cannot name.
     """
+    if ACCESSOR_ERROR:
+        return ("the symbol accessor (research.universe_policy) is unavailable "
+                f"({ACCESSOR_ERROR}); no class rule can be read, so nothing is admitted -- R8")
     p = pol or policy()
     sym = str(row.get("symbol") or "").strip().upper()
     if not sym:

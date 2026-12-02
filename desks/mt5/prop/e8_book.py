@@ -278,13 +278,22 @@ def block_of(symbol: str) -> str | None:
     return None
 
 
-def _fx_legs(symbol: str) -> tuple[str, str] | None:
-    """`research.universe_policy.fx_legs`, reached from this lane's own path. Never raises."""
+def _accessor_fx_legs() -> Any:
+    """`research.universe_policy.fx_legs`, reached from this lane's own path, or None when the
+    accessor cannot be imported (then `select` chooses nothing: Audit MF2, 12-02)."""
     try:
         if str(DESK / "research") not in sys.path:
             sys.path.insert(0, str(DESK / "research"))
         from universe_policy import fx_legs
-        return fx_legs(symbol)
+        return fx_legs
+    except Exception:
+        return None
+
+
+def _fx_legs(symbol: str) -> tuple[str, str] | None:
+    fn = _accessor_fx_legs()
+    try:
+        return fn(symbol) if fn is not None else None
     except Exception:
         return None
 
@@ -403,6 +412,13 @@ def select(tradeable: set[str] | None = None, max_sleeves: int = MAX_SLEEVES,
             blocked.append({**r, "why": "not listed by the venue"})
         else:
             live.append(r)
+    if live and _accessor_fx_legs() is None:
+        # NO ACCESSOR, NO BOOK (Audit MF2, 12-02): without it the currency-block cap cannot be
+        # applied, and a cap that silently stops applying fails open. Every row is named.
+        print("E8 book: symbol accessor (universe_policy) unavailable; choosing nothing")
+        blocked.extend({**r, "why": "symbol accessor unavailable: the correlation-block cap "
+                                    "cannot be applied (R8)"} for r in live)
+        live = []
 
     # one row per (mechanism, symbol): the best ev wins, the rest are named as duplicates
     # THE CHART IS PART OF THE IDENTITY (fixed 2026-09-14).

@@ -60,3 +60,50 @@ def test_live_policy_fallback_is_the_accessors() -> None:
     from mt5desk import live_policy
     assert live_policy._MAYBE_EXOTIC is up.MAYBE_EXOTIC or \
         type(live_policy._MAYBE_EXOTIC).__name__ == "_MaybeExotic"
+
+
+def test_unimportable_accessor_admits_nothing(monkeypatch) -> None:  # type: ignore[no-untyped-def]
+    """MF1: an ImportError of the accessor must not raise at import (decision_core would then
+    return the LIVE rows unfiltered); the policy loads and refuses every row."""
+    import importlib
+
+    from mt5desk import live_policy
+
+    import research
+    monkeypatch.delattr(research, "universe_policy", raising=False)
+    monkeypatch.setitem(sys.modules, "research.universe_policy", None)
+    monkeypatch.setitem(sys.modules, "universe_policy", None)
+    try:
+        mod = importlib.reload(live_policy)
+        assert mod.ACCESSOR_ERROR
+        keep, refused = mod.admit([{"symbol": "XAUUSD", "name": "g", "timeframe": "H1"},
+                                   {"symbol": "EURUSD", "name": "e"}])
+        assert keep == [] and len(refused) == 2
+        assert all("accessor" in why for _, why in refused)
+    finally:
+        monkeypatch.undo()
+        importlib.reload(live_policy)
+    assert live_policy.ACCESSOR_ERROR == ""
+
+
+def test_unreadable_registry_keeps_the_jpy_block(monkeypatch) -> None:  # type: ignore[no-untyped-def]
+    """MF2: with the registry unreadable the split falls back to the ISO-leg test, so the JPY
+    cap still applies to yen pairs and an index or metal ticker still never joins a block."""
+    import universe_policy as up
+    from prop import e8_book
+    monkeypatch.setattr(up, "registry_readable", lambda: False)
+    assert up.fx_legs("USDJPY") == ("USD", "JPY")
+    assert up.fx_legs("AUDJPY") == ("AUD", "JPY")
+    assert up.fx_legs("XAUUSD") is None and up.fx_legs("US30JP") is None
+    assert e8_book.block_of("USDJPY") == "JPY" and e8_book.block_of("XAUUSD") is None
+
+
+def test_no_accessor_no_e8_book(monkeypatch) -> None:  # type: ignore[no-untyped-def]
+    """MF2: if the accessor cannot be imported at all, E8 select chooses nothing and names why."""
+    from prop import e8_book
+    monkeypatch.setattr(e8_book, "_accessor_fx_legs", lambda: None)
+    rows = [{"key": "k1", "symbol": "USDJPY", "family": "f", "ev": 0.2, "params": {}},
+            {"key": "k2", "symbol": "XAUUSD", "family": "g", "ev": 0.3, "params": {}}]
+    doc = e8_book.select(None, rows=rows)
+    assert doc["n_selected"] == 0
+    assert doc["n_blocked_by_venue"] == 2
