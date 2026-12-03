@@ -132,7 +132,8 @@ def test_retried_refusals_are_one_ledger_row_and_a_count(_box: Path) -> None:
         g.order_send(_close())
     rows = [json.loads(x) for x in door.ledger_path().read_text("utf-8").splitlines()]
     assert sum(1 for r in rows if r.get("reason") == "account_mismatch") == 1
-    assert _binding(_box)["attempts_since"] >= 1
+    assert door._BINDING_STATE["gateway"]["count"] == 5       # every retry is counted
+    assert _binding(_box)["attempts_since"] == 1              # report: on change or after 60s
 
 
 def test_ok_sends_rewrite_the_report_on_change_or_once_a_minute(_box: Path,
