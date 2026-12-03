@@ -536,3 +536,22 @@ def _e8_intent_journal_in_tmp(monkeypatch, tmp_path):
     except Exception:
         return
     monkeypatch.setattr(_ij, "JOURNAL", tmp_path / "E8_INTENT_JOURNAL.json")
+
+
+#: Test modules that exercise the REAL account binding (order_door.CALLER_ACCOUNT). Everywhere
+#: else a fake terminal stands in for "the declared Fusion live account", because a gateway test
+#: about sizing or stops is not about which account the box is logged into.
+_REAL_BINDING_MODULES = ("test_gateway_account_binding",)
+
+
+@pytest.fixture(autouse=True)
+def _fake_terminals_are_the_bound_account(request: pytest.FixtureRequest,
+                                          monkeypatch: pytest.MonkeyPatch) -> None:
+    if request.module.__name__.rsplit(".", 1)[-1] in _REAL_BINDING_MODULES:
+        return
+    try:
+        from mt5desk import order_door
+    except Exception:                                          # pragma: no cover - path only
+        return
+    monkeypatch.setattr(order_door, "account_binding",
+                        lambda mt5, caller: ("UNBOUND_CALLER", "test: binding not under test"))

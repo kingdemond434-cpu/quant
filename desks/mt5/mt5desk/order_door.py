@@ -126,7 +126,77 @@ class DoorRefused(SimpleNamespace):
 #: working, and two of them must never auto-pause the desk. `broker_check_rejected` is NOT here:
 #: it carries the broker's own retcode, the send would have failed with the same code, and it
 #: keeps counting, so a venue refusing everything still pauses the desk as it always did.
-DOOR_OWN_REFUSALS = frozenset({"duplicate_of_in_doubt", "in_doubt_venue_unreadable"})
+DOOR_OWN_REFUSALS = frozenset({"duplicate_of_in_doubt", "in_doubt_venue_unreadable",
+                               "account_mismatch"})
+
+
+# ------------------------------------------------------------------ the account binding
+#: WHICH ACCOUNT EACH MT5 CALLER MAY SEND TO (6h pass, 2026-12-03). The gateway's book (168 LIVE
+#: rows, rollover-class and cross-asset residuals among them) is a FUSION book. The box's one
+#: terminal was found logged into the FTMO challenge, and the only check on the account was
+#: `minlot_override_active`, which gates the min-lot book alone: GATEWAY_PAUSED was the only
+#: thing between that book and a funded prop account. So the binding lives HERE, in the one
+#: function every MT5 order_send on the desk passes through, and it FAILS CLOSED: an absent or
+#: unreadable declaration, an unreadable terminal, or a terminal on any other login or server
+#: sends NOTHING for that caller -- opens, closes, stops and cancels alike, because on the wrong
+#: account even a "close" acts on positions this book does not own. A caller with no binding
+#: (the FTMO lanes, which bind their own account) is unaffected.
+CALLER_ACCOUNT: dict[str, str] = {"gateway": "fusion"}
+ACCOUNT_BINDING_NAME = "ACCOUNT_BINDING.json"
+
+
+def account_binding(mt5: Any, caller: str) -> tuple[str, str]:
+    """(status, why) for a send by `caller` on the terminal in hand. Never raises.
+
+    `OK` or `UNBOUND_CALLER` let the send proceed; `ACCOUNT_MISMATCH`, `ACCOUNT_UNDECLARED` and
+    `ACCOUNT_UNREADABLE` refuse it. The reason never carries a login."""
+    want = CALLER_ACCOUNT.get(str(caller or ""))
+    if want is None:
+        return "UNBOUND_CALLER", f"caller {caller!r} carries no account binding"
+    if want != "fusion":                                     # pragma: no cover - one binding today
+        return "ACCOUNT_UNDECLARED", f"no reader for account {want!r}"
+    try:
+        from mt5desk.decision_core import FUSION_LIVE_SERVER, fusion_live_login
+        login, why = fusion_live_login()
+    except Exception as exc:
+        return "ACCOUNT_UNDECLARED", f"Fusion declaration unreadable ({type(exc).__name__})"
+    if login is None:
+        return "ACCOUNT_UNDECLARED", why
+    try:
+        acc = mt5.account_info()
+    except Exception as exc:
+        acc, err = None, type(exc).__name__
+    else:
+        err = "account_info() returned None"
+    if acc is None:
+        return "ACCOUNT_UNREADABLE", f"the terminal's account cannot be read ({err})"
+    server, have = getattr(acc, "server", None), getattr(acc, "login", None)
+    if server != FUSION_LIVE_SERVER:
+        return "ACCOUNT_MISMATCH", (f"the terminal is on another server than {FUSION_LIVE_SERVER}; "
+                                    f"the {caller} book trades the Fusion live account only")
+    if isinstance(have, bool) or have != login:
+        return "ACCOUNT_MISMATCH", (f"the terminal is on {FUSION_LIVE_SERVER} but not the declared "
+                                    f"Fusion live login; the {caller} book trades that one only")
+    return "OK", "the terminal is the declared Fusion live account"
+
+
+def publish_binding(caller: str, status: str, why: str, at: datetime,
+                    log: Callable[[str], None] | None = None) -> None:
+    """reports/ACCOUNT_BINDING.json, whole or not at all. Never raises; never carries a login."""
+    try:
+        path = _data_dir().parent / "reports" / ACCOUNT_BINDING_NAME
+        path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = path.with_name(f".{path.name}.{os.getpid()}.tmp")
+        try:
+            tmp.write_text(json.dumps({"at": at.isoformat(timespec="seconds"), "caller": caller,
+                                       "status": status, "why": why,
+                                       "sends": "allowed" if status in ("OK", "UNBOUND_CALLER")
+                                       else "REFUSED"}, indent=1) + "\n", encoding="utf-8")
+            os.replace(tmp, path)
+        finally:
+            tmp.unlink(missing_ok=True)
+    except Exception as exc:
+        _emit(log, f"{ACCOUNT_BINDING_NAME} not written ({type(exc).__name__}: {exc})")
 
 
 def is_door_own_refusal(res: Any) -> bool:
@@ -496,6 +566,22 @@ def send(mt5: Any, request: Mapping[str, Any], *, caller: str = "",
                            "kind": kind, "symbol": req.get("symbol"),
                            "comment": req.get("comment"), "request": req}
     where = f"[{caller or 'door'}] {kind} {req.get('symbol') or ''} {req.get('comment') or ''}"
+
+    # THE ACCOUNT BINDING COMES FIRST (see CALLER_ACCOUNT): nothing below may reach a venue the
+    # caller's book was not built for. Every kind, closes included; refused and ledgered.
+    bstatus, bwhy = account_binding(mt5, caller)
+    if bstatus not in ("OK", "UNBOUND_CALLER"):
+        row.update({"door": "refused", "reason": "account_mismatch", "binding": bstatus,
+                    "binding_why": bwhy, "retcode": None})
+        _emit(log, f"{where}: REFUSED -- {bstatus}: {bwhy}; nothing sent")
+        publish_binding(caller, bstatus, bwhy, t_now, log)
+        append_ledger(row, log=log)
+        return DoorRefused(retcode=None, comment=f"order_door: {bstatus}", order=0, deal=0,
+                           volume=0.0, price=0.0, door_refused=True,
+                           door_reason="account_mismatch", door_own=True)
+    if bstatus == "OK":
+        row["binding"] = "OK"
+        publish_binding(caller, bstatus, bwhy, t_now, log)
 
     if kind == OPEN and not (_num(req.get("sl")) or 0.0) > 0:
         # NOT a veto: recorded so a naked entry can never be invisible. Every lane on this desk
