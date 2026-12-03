@@ -7845,7 +7845,7 @@
     "max_dd_r": -0.7480958358002141,
     "first_entry": "2026-10-08 01:00:00+00:00",
     "last_entry": "2026-11-17 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-09-26T22:20:35+00:00",
     "n_historical": 20,
     "evidence_note": "15 forward observation(s) since the clock froze; 20 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -7870,7 +7870,7 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 15/20 trades",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "last_error_seen_at": null,
     "last_error_cleared": "no H1 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "runtime_windows_before": [
@@ -7924,7 +7924,10 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 6.0->3.0000000000000004 spread per lot; round-trip charge 10.6241->7.4368 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "AUDCHF.overnight_gap_decay.asia": {
     "n": 21,
@@ -7932,7 +7935,7 @@
     "max_dd_r": -1.2286924449732848,
     "first_entry": "2026-09-21 01:00:00+00:00",
     "last_entry": "2026-11-17 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-09-26T22:20:37+00:00",
     "n_historical": 14,
     "evidence_note": "21 forward observation(s) since the clock froze; 14 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -7957,7 +7960,7 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "MEASURED",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "last_error_seen_at": null,
     "last_error_cleared": "no H1 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "forward_evidence": {
@@ -7972,7 +7975,10 @@
     "certificate_at_revival": null,
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "AUDJPY.clock_transition.asia@M30#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_side=1_stamp_hour=0": {
     "n": 50,
@@ -61887,9 +61893,9 @@
     "max_dd_r": -0.5143501490111122,
     "first_entry": "2026-10-19 01:00:00+00:00",
     "last_entry": "2026-11-19 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-17T02:51:41+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "5 forward observation(s) since the clock froze; 11 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "runtime_windows_before": [
@@ -61946,7 +61952,10 @@
     "certificate_at_revival": null,
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "CHFSGD.overnight_gap_decay.asia#selector=asia": {
     "n": 2,
@@ -61999,9 +62008,9 @@
     "max_dd_r": -0.5143501490111122,
     "first_entry": "2026-10-19 01:00:00+00:00",
     "last_entry": "2026-11-19 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-17T02:51:41+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "5 forward observation(s) since the clock froze; 11 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "runtime_windows_before": [
@@ -62058,7 +62067,10 @@
     "certificate_at_revival": null,
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "AUDNZD.overnight_gap_decay.asia": {
     "n": 5,
@@ -62066,9 +62078,9 @@
     "max_dd_r": -0.5143501490111122,
     "first_entry": "2026-10-19 01:00:00+00:00",
     "last_entry": "2026-11-19 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-17T02:51:41+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "5 forward observation(s) since the clock froze; 11 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "n_historical": 11,
@@ -62106,7 +62118,10 @@
     "certificate_at_revival": null,
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "AUDNZD.overnight_gap_decay.asia#selector=asia_session=asia": {
     "n": 5,
@@ -62114,9 +62129,9 @@
     "max_dd_r": -0.5143501490111122,
     "first_entry": "2026-10-19 01:00:00+00:00",
     "last_entry": "2026-11-19 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-17T02:51:41+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "5 forward observation(s) since the clock froze; 11 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "runtime_windows_before": [
@@ -62173,7 +62188,10 @@
     "certificate_at_revival": null,
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "CHFSGD.overnight_gap_decay.asia#session=overlap": {
     "n": 2,
@@ -62229,9 +62247,9 @@
     "max_dd_r": -0.5143501490111122,
     "first_entry": "2026-10-19 01:00:00+00:00",
     "last_entry": "2026-11-19 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-17T02:51:41+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "5 forward observation(s) since the clock froze; 11 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "n_historical": 11,
@@ -62269,7 +62287,10 @@
     "certificate_at_revival": null,
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "AUDNZD.overnight_gap_decay.asia#selector=asia": {
     "n": 5,
@@ -62277,9 +62298,9 @@
     "max_dd_r": -0.5143501490111122,
     "first_entry": "2026-10-19 01:00:00+00:00",
     "last_entry": "2026-11-19 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-17T02:51:41+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "5 forward observation(s) since the clock froze; 11 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "n_historical": 11,
@@ -62317,7 +62338,10 @@
     "certificate_at_revival": null,
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "AUDNZD.overnight_gap_decay.asia#representation=price_only_session=overlap": {
     "n": 5,
@@ -62325,9 +62349,9 @@
     "max_dd_r": -0.5143501490111122,
     "first_entry": "2026-10-19 01:00:00+00:00",
     "last_entry": "2026-11-19 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-17T02:51:41+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "5 forward observation(s) since the clock froze; 11 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "n_historical": 11,
@@ -62365,7 +62389,10 @@
     "certificate_at_revival": null,
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "GBPZAR.overnight_gap_decay.asia#session=asia": {
     "n": 23,
@@ -62437,9 +62464,9 @@
     "max_dd_r": -0.5143501490111122,
     "first_entry": "2026-10-19 01:00:00+00:00",
     "last_entry": "2026-11-19 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-17T03:50:15+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "5 forward observation(s) since the clock froze; 11 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "n_historical": 11,
@@ -62477,7 +62504,10 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 6.0->3.0000000000000004 spread per lot; round-trip charge 5.0977->3.5684 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "AUDNZD.overnight_gap_decay.asia#representation=macro": {
     "n": 5,
@@ -62485,9 +62515,9 @@
     "max_dd_r": -0.5143501490111122,
     "first_entry": "2026-10-19 01:00:00+00:00",
     "last_entry": "2026-11-19 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-17T03:50:15+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "5 forward observation(s) since the clock froze; 11 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "n_historical": 11,
@@ -62525,7 +62555,10 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 6.0->3.0000000000000004 spread per lot; round-trip charge 5.0977->3.5684 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "CHFSGD.overnight_gap_decay.asia#representation=cross_asset": {
     "n": 2,
@@ -63022,9 +63055,9 @@
     "max_dd_r": -0.0032097052412134175,
     "first_entry": "2026-11-09 01:00:00+00:00",
     "last_entry": "2026-11-19 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-29T00:57:44+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "4 forward observation(s) since the clock froze; 12 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "runtime_windows_before": [
@@ -63080,7 +63113,10 @@
     "certificate_at_revival": null,
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "NZDCHF.overnight_gap_decay.asia#representation=price_only_session=asia": {
     "n": 4,
@@ -64113,9 +64149,9 @@
     "max_dd_r": -0.00401870179186492,
     "first_entry": "2026-11-02 01:00:00+00:00",
     "last_entry": "2026-11-19 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-29T05:01:23+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "5 forward observation(s) since the clock froze; 24 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "runtime_windows_before": [
@@ -64172,7 +64208,10 @@
     "certificate_at_revival": null,
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "NZDCAD.overnight_gap_decay.asia": {
     "n": 4,
@@ -64364,9 +64403,9 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-11-02 01:00:00+00:00",
     "last_entry": "2026-11-17 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-29T06:47:16+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "4 forward observation(s) since the clock froze; 31 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "n_historical": 31,
@@ -64404,7 +64443,10 @@
     "certificate_at_revival": null,
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "AUDCAD.overnight_gap_decay.asia#session=overlap": {
     "n": 0,
@@ -64551,9 +64593,9 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-11-02 01:00:00+00:00",
     "last_entry": "2026-11-17 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-29T06:47:16+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "4 forward observation(s) since the clock froze; 31 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "n_historical": 31,
@@ -64591,7 +64633,10 @@
     "certificate_at_revival": null,
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "AUDCAD.overnight_gap_decay.asia#representation=price_only_session=overlap": {
     "n": 0,
@@ -65495,9 +65540,9 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-11-02 01:00:00+00:00",
     "last_entry": "2026-11-17 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-29T15:50:49+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "4 forward observation(s) since the clock froze; 31 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "runtime_windows_before": [
@@ -65554,7 +65599,10 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->3.0000000000000004 spread per lot; round-trip charge 5.4295->7.6013 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "AUDNZD.overnight_gap_decay.asia#regime=low_vol_session=asia": {
     "n": 3,
@@ -65562,9 +65610,9 @@
     "max_dd_r": -0.0032097052412134452,
     "first_entry": "2026-11-12 01:00:00+00:00",
     "last_entry": "2026-11-19 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-29T15:50:49+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "3 forward observation(s) since the clock froze; 9 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "runtime_windows_before": [
@@ -65620,7 +65668,10 @@
     "certificate_at_revival": null,
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "AUDCHF.overnight_gap_decay.asia#selector=asia": {
     "n": 4,
@@ -65628,9 +65679,9 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-11-02 01:00:00+00:00",
     "last_entry": "2026-11-17 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-29T15:50:49+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "4 forward observation(s) since the clock froze; 31 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "n_historical": 31,
@@ -65668,7 +65719,10 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->3.0000000000000004 spread per lot; round-trip charge 5.4295->7.6013 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "CHFDKK.overnight_gap_decay.asia#regime=high_vol_session=asia": {
     "n": 6,
@@ -67235,9 +67289,9 @@
     "max_dd_r": -0.0032097052412134452,
     "first_entry": "2026-11-12 01:00:00+00:00",
     "last_entry": "2026-11-19 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-30T03:50:27+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "3 forward observation(s) since the clock froze; 9 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "n_historical": 9,
@@ -67274,7 +67328,10 @@
     "certificate_at_revival": null,
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "USDSEK.overnight_gap_decay.asia#selector=asia_session=asia": {
     "n": 19,
@@ -67436,9 +67493,9 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-11-09 01:00:00+00:00",
     "last_entry": "2026-11-09 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-30T03:50:27+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "1 forward observation(s) since the clock froze; 3 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "n_historical": 3,
@@ -67475,7 +67532,10 @@
     "certificate_at_revival": null,
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "AUDNZD.overnight_gap_decay.asia#regime=low_vol": {
     "n": 3,
@@ -67483,9 +67543,9 @@
     "max_dd_r": -0.0032097052412134452,
     "first_entry": "2026-11-12 01:00:00+00:00",
     "last_entry": "2026-11-19 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-30T03:50:27+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "3 forward observation(s) since the clock froze; 9 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "n_historical": 9,
@@ -67522,7 +67582,10 @@
     "certificate_at_revival": null,
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "USDSEK.overnight_gap_decay.asia#session=asia": {
     "n": 19,
@@ -68247,9 +68310,9 @@
     "max_dd_r": -0.0032097052412134175,
     "first_entry": "2026-11-09 01:00:00+00:00",
     "last_entry": "2026-11-19 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-30T07:55:17+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "4 forward observation(s) since the clock froze; 12 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "n_historical": 12,
@@ -68286,7 +68349,10 @@
     "certificate_at_revival": null,
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "USDMXN.overnight_gap_decay.asia#representation=price_only": {
     "n": 8,
@@ -68342,9 +68408,9 @@
     "max_dd_r": -0.0032097052412134175,
     "first_entry": "2026-11-09 01:00:00+00:00",
     "last_entry": "2026-11-19 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-30T07:55:17+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "4 forward observation(s) since the clock froze; 12 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "runtime_windows_before": [
@@ -68400,7 +68466,10 @@
     "certificate_at_revival": null,
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "EURSGD.overnight_gap_decay.asia#regime=low_vol": {
     "n": 2,
@@ -69435,9 +69504,9 @@
     "max_dd_r": -6.246662651981793,
     "first_entry": "2026-11-06 06:30:00+00:00",
     "last_entry": "2026-12-02 08:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-11-05T18:55:08+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "48 forward observation(s) since the clock froze; 164 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "runtime_windows_before": [
@@ -69494,7 +69563,10 @@
     "spread_basis": "fill_hour_02",
     "spread_pts_charged": 2.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->2.0 spread per lot; round-trip charge 5.4295->6.5154 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "AUDSGD.carry.asia@M15#regime=low_vol_session=asia": {
     "n": 37,
@@ -69568,9 +69640,9 @@
     "max_dd_r": -6.246662651981793,
     "first_entry": "2026-11-06 06:30:00+00:00",
     "last_entry": "2026-12-02 08:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-11-05T18:55:08+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "48 forward observation(s) since the clock froze; 164 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "runtime_windows_before": [
@@ -69627,7 +69699,10 @@
     "spread_basis": "fill_hour_02",
     "spread_pts_charged": 2.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->2.0 spread per lot; round-trip charge 5.4295->6.5154 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "AUDCHF.carry.asia@M15#input_symbol=CHFNOK_session=asia": {
     "n": 48,
@@ -69635,9 +69710,9 @@
     "max_dd_r": -6.246662651981793,
     "first_entry": "2026-11-06 06:30:00+00:00",
     "last_entry": "2026-12-02 08:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-11-05T18:55:08+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "48 forward observation(s) since the clock froze; 164 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "runtime_windows_before": [
@@ -69694,7 +69769,10 @@
     "spread_basis": "fill_hour_02",
     "spread_pts_charged": 2.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->2.0 spread per lot; round-trip charge 5.4295->6.5154 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "AUDCHF.carry.asia@M15#input_symbol=GBPJPY_session=asia": {
     "n": 48,
@@ -69702,9 +69780,9 @@
     "max_dd_r": -6.246662651981793,
     "first_entry": "2026-11-06 06:30:00+00:00",
     "last_entry": "2026-12-02 08:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-11-05T18:55:08+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "48 forward observation(s) since the clock froze; 164 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "runtime_windows_before": [
@@ -69761,7 +69839,10 @@
     "spread_basis": "fill_hour_02",
     "spread_pts_charged": 2.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->2.0 spread per lot; round-trip charge 5.4295->6.5154 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "AUDCHF.carry.asia@M15#input_symbol=CHFNOK_require_quiet=True_session=asia": {
     "n": 48,
@@ -69769,9 +69850,9 @@
     "max_dd_r": -6.246662651981793,
     "first_entry": "2026-11-06 06:30:00+00:00",
     "last_entry": "2026-12-02 08:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-11-05T18:55:08+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "48 forward observation(s) since the clock froze; 164 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "runtime_windows_before": [
@@ -69828,7 +69909,10 @@
     "spread_basis": "fill_hour_02",
     "spread_pts_charged": 2.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->2.0 spread per lot; round-trip charge 5.4295->6.5154 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "USDSGD.carry.asia@M15#input_symbol=USDSGD_session=asia": {
     "n": 46,
@@ -77548,7 +77632,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_SPREAD_UNMEASURED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -77581,7 +77665,10 @@
       "status": "MEASURED",
       "at": "2026-12-02T22:40:15+00:00"
     },
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "USDSGD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -199280,7 +199367,8 @@
       "status": "MEASURED",
       "at": "2026-12-02T23:23:17+00:00"
     },
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -255424,7 +255512,9 @@
       "status": "MEASURED",
       "at": "2026-12-02T22:03:48+00:00"
     },
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "executor_gap": "bracket window 'clock_transition' is not one the gateway runs"
   },
   "NZDSGD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -264362,7 +264452,8 @@
       "status": "MEASURED",
       "at": "2026-12-02T23:10:24+00:00"
     },
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "USDTHB.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -300041,7 +300132,8 @@
       "status": "MEASURED",
       "at": "2026-12-02T23:12:12+00:00"
     },
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,

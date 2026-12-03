@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T23:05:22+00:00",
+ "at": "2026-12-03T00:02:24+00:00",
  "ladder": {
   "counts": "first terminal verdicts (JUDGING_RATE verdicts.first_terminal_counts.24h)",
   "floor_now": 100000,
@@ -20,9 +20,9 @@
   "first_verdicts_per_day_7d": 386.7,
   "changed_verdicts_24h": 0.0,
   "created_24h": 7488.0,
-  "created_per_day_7d": 7681.0,
+  "created_per_day_7d": 7680.7,
   "judged_cells_last_sweep": null,
-  "last_sweep_s": null,
+  "last_sweep_s": 60.7,
   "judged_cells_per_day": null,
   "judged_cells_per_day_method": "JUDGE_STALL zero_judged_sweep.cells (n_judged of the last completed sweep) / JUDGE_RESIDENT last_sweep_s x 86400",
   "rejudge_rate": null,
@@ -30,22 +30,25 @@
   "cores": {
    "n_cpus": 18.0,
    "reserved": 6,
-   "judge_busy_sampled": 0.04,
-   "others_busy_sampled": 14.73,
-   "idle_sampled": 3.23,
-   "judge_tree_avg_this_sweep": 0.07,
+   "judge_busy_sampled": 0.03,
+   "others_busy_sampled": 15.82,
+   "idle_sampled": 2.15,
+   "judge_tree_avg_this_sweep": 0.2,
    "samples": "JUDGING_THROUGHPUT.box and JUDGE_STALL.cores_idle: two 1-s instants; judge_tree_avg = GAUNTLET_HEARTBEAT tree.cpu_s / run wall"
   },
-  "reservation_utilisation": 0.006,
+  "reservation_utilisation": 0.004,
   "time_split": {
    "plan_s": null,
    "cache_prune_s": null,
    "cache_prune_share_of_plan": null,
    "plan_stat_share": 0,
    "plan_unlink_share": 0,
-   "plan_steps": null,
+   "plan_steps": {
+    "lane_and_docket": 86.4,
+    "docket_grouping": 144.5
+   },
    "phase_now": "plan",
-   "phase_now_elapsed_s": 11559.8,
+   "phase_now_elapsed_s": 1381.3,
    "prewarm_main_thread_waiting_share": null,
    "prewarm_write_bytes": null,
    "build_vs_evaluate": "UNMEASURED",
@@ -71,7 +74,7 @@
  "after_estimate": {
   "elastic_cores": {
    "granted_cores_at_sample": 6,
-   "usable_cores": 0.04,
+   "usable_cores": 0.03,
    "speedup": 1.0,
    "method": "granted = clamp(n - 2 live reserve - others busy, 6, floor(0.75 n)); usable = granted x measured reservation fill (judge busy / 6); speedup = usable / judge busy, on the two sampled instants",
    "full_borrow_speedup_bound": 2.167

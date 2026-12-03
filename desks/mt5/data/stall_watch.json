@@ -6,62 +6,62 @@
                 ],
     "low_mem_strikes":  0,
     "procs":  {
+                  "moat_silver.tree2.25828":  {
+                                                  "cpu":  184.609375,
+                                                  "at":  "2026-12-03T00:50:05.5382977+01:00"
+                                              },
                   "shadow_cycle.tree2.15704":  {
-                                                   "cpu":  4246.28125,
-                                                   "at":  "2026-12-03T00:20:18.8167469+01:00"
-                                               },
-                  "qquant_gates.tree2.25088":  {
-                                                   "cpu":  148.203125,
-                                                   "at":  "2026-12-03T00:20:18.8167469+01:00"
+                                                   "cpu":  4257.09375,
+                                                   "at":  "2026-12-03T00:50:05.5382977+01:00"
                                                }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  84.3,
+    "free_gb":  72.5,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  65765,
+                   "free_phys_mb":  63601,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
                                           "pid":  14916,
                                           "name":  "pf_allocator.py",
-                                          "commit_mb":  9808,
-                                          "rss_mb":  93
+                                          "commit_mb":  9327,
+                                          "rss_mb":  92
                                       },
                                       {
                                           "pid":  19656,
                                           "name":  "frontier_map.py",
-                                          "commit_mb":  6617,
+                                          "commit_mb":  6620,
                                           "rss_mb":  98
                                       },
                                       {
                                           "pid":  18244,
                                           "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  5839,
-                                          "rss_mb":  4738
+                                          "commit_mb":  6204,
+                                          "rss_mb":  4859
                                       },
                                       {
                                           "pid":  20920,
                                           "name":  "prop_challenge_allocator.py",
                                           "commit_mb":  5839,
-                                          "rss_mb":  736
+                                          "rss_mb":  735
                                       },
                                       {
-                                          "pid":  21672,
-                                          "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  4484,
-                                          "rss_mb":  98
+                                          "pid":  27424,
+                                          "name":  "run_sharded_gauntlet.py",
+                                          "commit_mb":  4572,
+                                          "rss_mb":  1793
                                       },
                                       {
-                                          "pid":  6640,
-                                          "name":  "python.exe",
-                                          "commit_mb":  4285,
-                                          "rss_mb":  100
+                                          "pid":  27276,
+                                          "name":  "pf_allocator.py",
+                                          "commit_mb":  4290,
+                                          "rss_mb":  2852
                                       }
                                   ],
-                   "free_commit_mb":  142971
+                   "free_commit_mb":  134246
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-02T23:21:54.7193132Z"
+    "checked_at":  "2026-12-02T23:50:47.6834979Z"
 }
