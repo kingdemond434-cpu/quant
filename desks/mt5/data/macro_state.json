@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:14:30.721747+00:00",
+ "updated": "2026-12-02T23:18:18.086762+00:00",
  "cadence": {
   "interval_s": 3600,
   "max_age_h": 6.0,
@@ -281,7 +281,7 @@
     "native": "RWTC",
     "publisher": "US EIA (Cushing WTI spot, daily)",
     "status": "MEASURED",
-    "reason": "fetched; terms: permitted by https://www.eia.gov/about/copyrights_reuse.php",
+    "reason": "cache",
     "fetched_at": "2026-12-02T22:14:24.235762+00:00"
    },
    "last": 86.72,
@@ -332,7 +332,7 @@
     "native": "ICP.M.U2.N.000000.4.INX",
     "publisher": "Eurostat HICP via ECB Data Portal",
     "status": "MEASURED",
-    "reason": "fetched; terms: permitted by https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html, https://ec.europa.eu/eurostat/about-us/p",
+    "reason": "cache",
     "fetched_at": "2026-12-02T22:14:24.235762+00:00"
    },
    "last": 129.54,
@@ -462,7 +462,7 @@
   },
   "eia_xls": {
    "status": "MEASURED",
-   "reason": "fetched; terms: permitted by https://www.eia.gov/about/copyrights_reuse.php",
+   "reason": "cache",
    "fetched_at": "2026-12-02T22:14:24.235762+00:00",
    "series": [
     "DCOILWTICO"
@@ -470,7 +470,7 @@
   },
   "ecb_sdmx": {
    "status": "MEASURED",
-   "reason": "fetched; terms: permitted by https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html, https://ec.europa.eu/eurostat/about-us/p",
+   "reason": "cache",
    "fetched_at": "2026-12-02T22:14:24.235762+00:00",
    "series": [
     "CP0000EZ19M086NEST"
