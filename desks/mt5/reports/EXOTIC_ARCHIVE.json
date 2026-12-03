@@ -1,0 +1,141 @@
+{
+ "generated_at": "2026-12-03T00:53:12+00:00",
+ "organ": "exotic_archive",
+ "reason": "EXOTIC_BANNED zuck 2026-11-24/26",
+ "rule": "exotic FX is banned from mining, judging and trading (zuck 2026-11-24 18:06Z) and every queued exotic cell and certificate comes out of the pipeline (principal 2026-11-26 02:55Z); universe_policy.is_exotic_symbol is the one definition; rows are archived whole, never deleted; certificates are never voided or edited; no trial is charged",
+ "dry_run": false,
+ "forward_rows": {
+  "by_lane": {
+   "shadow": {
+    "lane": "shadow",
+    "store": "shadow_state.json",
+    "archived": 0,
+    "appended": 0,
+    "by_status": {},
+    "live_backed_kept": [],
+    "would_archive": 0,
+    "status": "APPLIED",
+    "archived_total_keys": 7157
+   },
+   "qquant": {
+    "lane": "qquant",
+    "store": "qquant_shadow_state.json",
+    "archived": 0,
+    "appended": 0,
+    "by_status": {},
+    "live_backed_kept": [],
+    "would_archive": 0,
+    "status": "APPLIED",
+    "archived_total_keys": 0
+   },
+   "external": {
+    "lane": "external",
+    "store": "external_shadow_state.json",
+    "archived": 0,
+    "appended": 0,
+    "by_status": {},
+    "live_backed_kept": [],
+    "would_archive": 0,
+    "status": "APPLIED",
+    "archived_total_keys": 0
+   },
+   "scalp": {
+    "lane": "scalp",
+    "store": "scalp_shadow_state.json",
+    "archived": 0,
+    "appended": 0,
+    "by_status": {},
+    "live_backed_kept": [],
+    "would_archive": 0,
+    "status": "APPLIED",
+    "archived_total_keys": 0
+   },
+   "precert": {
+    "lane": "precert",
+    "store": "precert_shadow_state.json",
+    "archived": 0,
+    "appended": 0,
+    "by_status": {},
+    "live_backed_kept": [],
+    "status": "ABSENT",
+    "archived_total_keys": 0
+   }
+  },
+  "archived_this_pass": 0,
+  "would_archive": null,
+  "left_in_stores": 0,
+  "archived_total_keys": 7157
+ },
+ "sleeves": {
+  "archived": 0,
+  "appended": 0,
+  "live_exotic_left": [],
+  "retired_left_in_place": 672,
+  "protected": 0,
+  "would_archive": 0,
+  "status": "APPLIED",
+  "archived_total_keys": 0
+ },
+ "queued_cells": {
+  "by_queue": {
+   "mechanism_naming_queue": {
+    "queue": "mechanism_naming_queue",
+    "path": "data/hypotheses/mechanism_naming_queue.json",
+    "set_aside": 0,
+    "appended": 0,
+    "charged_as_trial": false,
+    "would_set_aside": 0,
+    "rows_after": 4000,
+    "status": "APPLIED"
+   },
+   "requeue_named": {
+    "queue": "requeue_named",
+    "path": "data/hypotheses/requeue_named.json",
+    "set_aside": 0,
+    "appended": 0,
+    "charged_as_trial": false,
+    "would_set_aside": 0,
+    "rows_after": 1285,
+    "status": "APPLIED"
+   },
+   "judge_docket": {
+    "set_aside": "UNMEASURED",
+    "why": "set-aside bank absent"
+   },
+   "conversion_handoff": {
+    "set_aside": "UNMEASURED",
+    "why": "CONVERSION_HANDOFF.json absent or has no quota"
+   },
+   "graveyard_resurrection": {
+    "set_aside": "UNMEASURED",
+    "by": "research/graveyard_resurrection.py"
+   }
+  },
+  "archived_total_keys": {},
+  "charged_as_trial": false
+ },
+ "certificates": {
+  "voided_or_edited": 0,
+  "rule": "certificates are never voided, edited or restamped",
+  "exotic_in_canon": 7325,
+  "non_exotic_in_canon": 6135,
+  "excluded_from": {
+   "replication_civilization": "UNMEASURED",
+   "forward_slot_ranker_waiting": "UNMEASURED",
+   "funnel_certified_counts": "research/funnel.cert_chain counts non-exotic certificates only; exotic ones are shown in FUNNEL exotic_share.archived",
+   "forward_clocks": "shadow_forward.split_exotic + clock_coverage: no exotic clock"
+  }
+ },
+ "live_exotic_left": [],
+ "archives": {
+  "forward_rows": "data/archive/exotic_forward_rows.jsonl",
+  "sleeves": "data/archive/exotic_sleeves.jsonl",
+  "queues": "data/archive/exotic_queue_rows.jsonl"
+ },
+ "never": [
+  "void, edit or restamp a certificate",
+  "change a gate, DSR, FDR, trial count, lockbox or floor",
+  "touch an order, a position or the gateway",
+  "delete a row: every row leaves only by arriving in an archive first"
+ ]
+}

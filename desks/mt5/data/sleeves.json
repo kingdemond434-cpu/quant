@@ -88539,7 +88539,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.4h old and its admission scan 276.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T22:52:46+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -88557,7 +88557,18 @@
         "stamp_hour": 1,
         "timeframe": "M15"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
+      "artifact": {
+        "version_hash": "141b459c2ab3b680",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
@@ -88574,7 +88585,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.4h old and its admission scan 276.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T22:52:48+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -88593,7 +88604,18 @@
         "stamp_hour": 1,
         "timeframe": "M15"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+      "artifact": {
+        "version_hash": "5d1d6fd9bc0f5b64",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
@@ -88610,7 +88632,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.4h old and its admission scan 276.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T22:52:49+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -88628,7 +88650,18 @@
         "stamp_hour": 1,
         "timeframe": "M15"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
+      "artifact": {
+        "version_hash": "2e935952ee27090a",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=64",
@@ -88645,7 +88678,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.4h old and its admission scan 276.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T22:52:50+00:00",
       "shadow_exp": 0.0,
       "family": "overnight_gap_decay",
@@ -88659,7 +88692,18 @@
         "gap_atr": 1.0,
         "ttl_bars": 64
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=64",
+      "artifact": {
+        "version_hash": "bacec8bf0d8eb154",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=4",
@@ -88676,7 +88720,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.4h old and its admission scan 276.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T22:52:51+00:00",
       "shadow_exp": 0.0,
       "family": "overnight_gap_decay",
@@ -88690,7 +88734,18 @@
         "gap_atr": 1.0,
         "ttl_bars": 4
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=4",
+      "artifact": {
+        "version_hash": "fbaeccd057d518ba",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=128",
@@ -88707,7 +88762,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.4h old and its admission scan 276.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T22:52:53+00:00",
       "shadow_exp": 0.0,
       "family": "overnight_gap_decay",
@@ -88721,7 +88776,18 @@
         "gap_atr": 1.0,
         "ttl_bars": 128
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "ffb0975b36a62410",
+      "cost_basis_source": "clock identity AUDNZD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=128",
+      "artifact": {
+        "version_hash": "9af6d971a58e0844",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=32",
@@ -88738,7 +88804,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.4h old and its admission scan 276.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T22:52:55+00:00",
       "shadow_exp": 0.0,
       "family": "overnight_gap_decay",
@@ -88752,7 +88818,18 @@
         "gap_atr": 1.0,
         "ttl_bars": 32
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "ffb0975b36a62410",
+      "cost_basis_source": "clock identity AUDNZD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=32",
+      "artifact": {
+        "version_hash": "4b99b3615730ba1d",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=2",
@@ -88769,7 +88846,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.4h old and its admission scan 276.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T22:52:56+00:00",
       "shadow_exp": 0.0,
       "family": "overnight_gap_decay",
@@ -88783,7 +88860,18 @@
         "gap_atr": 1.0,
         "ttl_bars": 2
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "ffb0975b36a62410",
+      "cost_basis_source": "clock identity AUDNZD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=2",
+      "artifact": {
+        "version_hash": "50cbc1eb7f10e5d3",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@H4#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_side=-1_stamp_hour=12",
@@ -88800,7 +88888,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.4h old and its admission scan 276.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T22:52:58+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -88819,7 +88907,18 @@
         "stamp_hour": 12,
         "timeframe": "H4"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@H4#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_side=-1_stamp_hour=12",
+      "artifact": {
+        "version_hash": "5e0b4bbf3c698c30",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
@@ -88836,7 +88935,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.4h old and its admission scan 276.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T22:53:00+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -88854,7 +88953,18 @@
         "stamp_hour": 1,
         "timeframe": "M15"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
+      "artifact": {
+        "version_hash": "918d7f0652ca8fcf",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
@@ -88871,7 +88981,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.4h old and its admission scan 276.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T22:53:01+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -88889,7 +88999,18 @@
         "stamp_hour": 1,
         "timeframe": "M15"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
+      "artifact": {
+        "version_hash": "7f361249a015fef2",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=8",
@@ -88906,7 +89027,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.4h old and its admission scan 276.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T22:53:03+00:00",
       "shadow_exp": 0.0,
       "family": "overnight_gap_decay",
@@ -88920,7 +89041,18 @@
         "gap_atr": 1.0,
         "ttl_bars": 8
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=8",
+      "artifact": {
+        "version_hash": "c4bec2a7754901ec",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=16",
@@ -88937,7 +89069,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.4h old and its admission scan 276.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T22:53:04+00:00",
       "shadow_exp": 0.0,
       "family": "overnight_gap_decay",
@@ -88951,7 +89083,18 @@
         "gap_atr": 1.0,
         "ttl_bars": 16
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "ffb0975b36a62410",
+      "cost_basis_source": "clock identity AUDNZD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=16",
+      "artifact": {
+        "version_hash": "a54b0d7f9c511654",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
@@ -88968,7 +89111,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.4h old and its admission scan 276.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T22:53:06+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -88986,7 +89129,18 @@
         "stamp_hour": 1,
         "timeframe": "M15"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
+      "artifact": {
+        "version_hash": "08748fdc7f191c7c",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
@@ -89003,7 +89157,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.4h old and its admission scan 276.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T22:53:07+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -89021,7 +89175,18 @@
         "stamp_hour": 1,
         "timeframe": "M15"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "ffb0975b36a62410",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
+      "artifact": {
+        "version_hash": "6f3ba1ff79ca59ce",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -89038,7 +89203,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.6h old and its admission scan 277.0h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T23:07:39+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -89057,7 +89222,18 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+      "artifact": {
+        "version_hash": "d7b29ccbe3c5fd57",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -89074,7 +89250,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.6h old and its admission scan 277.0h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T23:07:40+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -89092,7 +89268,18 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "artifact": {
+        "version_hash": "d479553a30f6832b",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['mean', 'spread', 8], 48]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -89109,7 +89296,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.6h old and its admission scan 277.0h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T23:07:41+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -89138,7 +89325,18 @@
         "stop_atr": 2.0,
         "timeframe": "M15"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "45947fdcc0c9a4b4",
+      "cost_basis_source": "clock identity AUDNZD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['mean', 'spread', 8], 48]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "artifact": {
+        "version_hash": "fedc9099ee14ce24",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -89155,7 +89353,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.6h old and its admission scan 277.0h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T23:07:42+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -89173,7 +89371,18 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "artifact": {
+        "version_hash": "139d4d8df546f047",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -89190,7 +89399,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.6h old and its admission scan 277.0h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T23:07:43+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -89208,7 +89417,18 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "artifact": {
+        "version_hash": "d3ec840681be5042",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -89225,7 +89445,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.6h old and its admission scan 277.0h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T23:07:44+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -89243,7 +89463,18 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "artifact": {
+        "version_hash": "c17bb27315e2c5ad",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -89260,7 +89491,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.6h old and its admission scan 277.0h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T23:07:45+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -89279,7 +89510,18 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "ffb0975b36a62410",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+      "artifact": {
+        "version_hash": "39a3d871d5e52bdd",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -89296,7 +89538,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.6h old and its admission scan 277.0h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T23:07:47+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -89314,7 +89556,18 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "ffb0975b36a62410",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "artifact": {
+        "version_hash": "6cfd9852a18b564c",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -89331,7 +89584,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.6h old and its admission scan 277.0h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T23:07:49+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -89349,7 +89602,18 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "artifact": {
+        "version_hash": "77f1d201fdbf5a98",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -89366,7 +89630,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.6h old and its admission scan 277.0h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T23:07:51+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -89384,7 +89648,18 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "artifact": {
+        "version_hash": "c40749d0376b3c8e",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -89401,7 +89676,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.6h old and its admission scan 277.0h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T23:07:53+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -89420,7 +89695,18 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+      "artifact": {
+        "version_hash": "b09ffe9bd7a68b1c",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
@@ -89437,7 +89723,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.6h old and its admission scan 277.0h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T23:07:55+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -89455,7 +89741,18 @@
         "stamp_hour": 1,
         "timeframe": "M15"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "ffb0975b36a62410",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
+      "artifact": {
+        "version_hash": "f70d500db2b8d404",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -89472,7 +89769,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.6h old and its admission scan 277.0h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T23:07:57+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -89490,7 +89787,18 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "ffb0975b36a62410",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "artifact": {
+        "version_hash": "d97c230a325d49f8",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -89507,7 +89815,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.6h old and its admission scan 277.0h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T23:07:59+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -89525,7 +89833,18 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "artifact": {
+        "version_hash": "b3ffbc89ac531583",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -89542,7 +89861,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.6h old and its admission scan 277.0h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T23:08:04+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -89560,7 +89879,18 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "artifact": {
+        "version_hash": "f1b4e85257880dce",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -89577,7 +89907,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.6h old and its admission scan 277.0h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T23:08:14+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -89606,7 +89936,18 @@
         "stop_atr": 2.0,
         "timeframe": "M15"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "ffb0975b36a62410",
+      "cost_basis_source": "clock identity AUDNZD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "artifact": {
+        "version_hash": "3bb12983f60dac61",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -89623,7 +89964,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.9h old and its admission scan 277.3h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T23:23:38+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -89641,7 +89982,18 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "artifact": {
+        "version_hash": "4fc97ecb6ec4ec35",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.overnight_gap_decay.asia@M30#entry_timing=delayed_execution_style=market_regime=low_vol",
@@ -89658,7 +90010,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.3h old and its admission scan 277.6h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T23:43:32+00:00",
       "shadow_exp": 0.0,
       "family": "overnight_gap_decay",
@@ -89674,7 +90026,18 @@
         "regime": "low_vol",
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "2bc6968d723c7abd",
+      "cost_basis_source": "clock identity AUDNZD.overnight_gap_decay.asia@M30#entry_timing=delayed_execution_style=market_regime=low_vol",
+      "artifact": {
+        "version_hash": "c29143dffc761109",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -89691,7 +90054,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.3h old and its admission scan 277.6h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T23:43:35+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -89720,7 +90083,18 @@
         "stop_atr": 2.0,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "ffb0975b36a62410",
+      "cost_basis_source": "clock identity AUDNZD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "artifact": {
+        "version_hash": "0b18ea6304b754ad",
+        "ok": true,
+        "problems": []
+      }
     },
     {
       "name": "AUDNZD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -89737,7 +90111,7 @@
         "joined": "",
         "why": "no fresh dE[log W] measurement: the allocation is 0.3h old and its admission scan 277.6h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
       },
-      "status": "STANDBY",
+      "status": "LIVE",
       "promoted_at": "2026-12-02T23:43:36+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -89766,7 +90140,18 @@
         "stop_atr": 2.0,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "restored_from": "STANDBY",
+      "restored_at": "2026-12-03T00:48:01+00:00",
+      "restored_by": "heal_silent_demotions",
+      "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
+      "cost_hash": "ffb0975b36a62410",
+      "cost_basis_source": "clock identity AUDNZD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "artifact": {
+        "version_hash": "8b12b61a876b0f05",
+        "ok": true,
+        "problems": []
+      }
     }
   ]
 }
