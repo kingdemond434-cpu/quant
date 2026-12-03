@@ -503,3 +503,22 @@ def _control_plane_acks_and_lineage_in_tmp(tmp_path_factory, monkeypatch):
     monkeypatch.setattr(lease, "ACK_LOG", root / "artifact_acks.jsonl")
     monkeypatch.setattr(edges, "LINEAGE_DB", root / "lineage.sqlite")
     yield
+
+
+#: Test modules that exercise the REAL account binding (order_door.CALLER_ACCOUNT). Everywhere
+#: else a fake terminal stands in for "the declared Fusion live account", because a gateway test
+#: about sizing or stops is not about which account the box is logged into.
+_REAL_BINDING_MODULES = ("test_gateway_account_binding",)
+
+
+@pytest.fixture(autouse=True)
+def _fake_terminals_are_the_bound_account(request: pytest.FixtureRequest,
+                                          monkeypatch: pytest.MonkeyPatch) -> None:
+    if request.module.__name__.rsplit(".", 1)[-1] in _REAL_BINDING_MODULES:
+        return
+    try:
+        from mt5desk import order_door
+    except Exception:                                          # pragma: no cover - path only
+        return
+    monkeypatch.setattr(order_door, "account_binding",
+                        lambda mt5, caller: ("UNBOUND_CALLER", "test: binding not under test"))
