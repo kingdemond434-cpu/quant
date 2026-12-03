@@ -12,69 +12,73 @@
  "consecutive_hangs": 3,
  "sweep_started_utc": "2026-12-03T00:02:39+00:00",
  "hang_limit_s": 64800.0,
- "heartbeat_utc": "2026-12-03T00:05:41+00:00",
+ "heartbeat_utc": "2026-12-03T00:34:54+00:00",
  "sweep_phase": {
-  "pid": 27424,
-  "sweep_started_utc": "2026-12-02T23:39:06+00:00",
+  "pid": 30056,
+  "sweep_started_utc": "2026-12-03T00:06:13+00:00",
   "phases": {},
   "phase": "plan",
-  "phase_started_utc": "2026-12-02T23:39:06+00:00",
+  "phase_started_utc": "2026-12-03T00:06:13+00:00",
   "plan_steps": {
-   "lane_and_docket": 86.4,
-   "docket_grouping": 144.5
+   "lane_and_docket": 84.8,
+   "docket_grouping": 101.5,
+   "gate0": 227.6,
+   "preflight": 277.2,
+   "cache_prune": 601.7
   },
-  "plan_step": "gate0",
-  "plan_step_started_utc": "2026-12-02T23:42:57+00:00",
-  "plan_counts": {
-   "docket_rows": 1883748,
-   "unique_cells": 1883328
-  },
-  "plan_last_marker": "Unique cells to evaluate: 1883328",
+  "plan_step": "order",
+  "plan_step_started_utc": "2026-12-03T00:27:46+00:00",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 128,
+     "samples": 156,
      "top": [
       {
-       "stack": "__init__.py:exists:676 < external_gauntlet.py:symbol_is_tradeable:934 < external_gauntlet.py:partition_at_economic_prior:980 < external_gauntlet.py:main:3947 < external_gauntlet.py:run_sharded:5608 < run_sharded_gauntlet.py:_sweep_logged:3994",
-       "n": 20,
-       "share": 0.156
+       "stack": "__init__.py:unlink:1047 < external_gauntlet.py:_bounded_cache_prune:2193 < external_gauntlet.py:main:3989 < external_gauntlet.py:run_sharded:5608 < run_sharded_gauntlet.py:_sweep_logged:4002 < run_sharded_gauntlet.py:_sweep_once:3882",
+       "n": 59,
+       "share": 0.378
       },
       {
-       "stack": "core.py:__init__:1460 < core.py:read_table:1891 < parquet.py:read:265 < parquet.py:read_parquet:669 < external_gauntlet.py:_bars_for:481 < external_gauntlet.py:partition_at_economic_prior:988",
-       "n": 18,
-       "share": 0.141
+       "stack": "judge_coverage.py:judged_index:987 < external_gauntlet.py:_really_judged:1958 < external_gauntlet.py:main:4021 < external_gauntlet.py:run_sharded:5608 < run_sharded_gauntlet.py:_sweep_logged:4002 < run_sharded_gauntlet.py:_sweep_once:3882",
+       "n": 21,
+       "share": 0.135
       },
       {
        "stack": "core.py:read:1585 < core.py:read_table:1959 < parquet.py:read:265 < parquet.py:read_parquet:669 < external_gauntlet.py:_bars_for:481 < external_gauntlet.py:partition_at_economic_prior:988",
-       "n": 14,
-       "share": 0.109
+       "n": 6,
+       "share": 0.038
       },
       {
-       "stack": "external_gauntlet.py:timeframe_of:449 < external_gauntlet.py:partition_at_economic_prior:987 < external_gauntlet.py:main:3947 < external_gauntlet.py:run_sharded:5608 < run_sharded_gauntlet.py:_sweep_logged:3994 < run_sharded_gauntlet.py:_sweep_once:3874",
-       "n": 12,
-       "share": 0.094
+       "stack": "__init__.py:exists:676 < external_gauntlet.py:symbol_is_tradeable:934 < external_gauntlet.py:partition_at_economic_prior:980 < external_gauntlet.py:main:3947 < external_gauntlet.py:run_sharded:5608 < run_sharded_gauntlet.py:_sweep_logged:4002",
+       "n": 5,
+       "share": 0.032
       },
       {
-       "stack": "frontier_identity.py:economic_prior:129 < external_gauntlet.py:partition_at_economic_prior:1003 < external_gauntlet.py:main:3947 < external_gauntlet.py:run_sharded:5608 < run_sharded_gauntlet.py:_sweep_logged:3994 < run_sharded_gauntlet.py:_sweep_once:3874",
-       "n": 11,
-       "share": 0.086
+       "stack": "external_gauntlet.py:refill:3765 < external_gauntlet.py:iter_json_array:3799 < external_gauntlet.py:main:3842 < external_gauntlet.py:run_sharded:5608 < run_sharded_gauntlet.py:_sweep_logged:4002 < run_sharded_gauntlet.py:_sweep_once:3882",
+       "n": 5,
+       "share": 0.032
       }
      ],
      "process": {
-      "cpu_s": 253.3,
-      "page_faults": 8280150.0,
-      "read_bytes": 6032075555.0,
-      "write_bytes": 116822.0,
-      "sampled_s": 1270.0,
-      "rss_mb_max": 3323.9,
-      "cpu_share_of_wall": 0.199
+      "cpu_s": 514.2,
+      "page_faults": 11388918.0,
+      "read_bytes": 7910567347.0,
+      "write_bytes": 194746.0,
+      "sampled_s": 1550.0,
+      "rss_mb_max": 3484.1,
+      "cpu_share_of_wall": 0.332
      }
     }
    }
-  }
+  },
+  "plan_counts": {
+   "docket_rows": 1883748,
+   "unique_cells": 1883328,
+   "gate0_advance": 1862059
+  },
+  "plan_last_marker": "CACHE PRUNE: removed 6097 of 52279 examined in 600.2s (budget 600s, resumes next sweep)"
  }
 }

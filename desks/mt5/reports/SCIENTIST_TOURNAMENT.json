@@ -1,11 +1,11 @@
 {
- "at": "2026-12-02T00:30:02+00:00",
+ "at": "2026-12-03T00:30:07+00:00",
  "status": "OK",
- "n_critics_answered": 8,
+ "n_critics_answered": 5,
  "n_subjects_with_a_panel": 1,
  "n_subjects": 1,
  "calls_made": 14,
- "free_budget_left_after": 858,
+ "free_budget_left_after": 893,
  "roles": [
   "causal_critic",
   "statistician",
@@ -181,18 +181,11 @@
    "verdicts": [
     {
      "role": "causal_critic",
-     "status": "OK",
-     "model": "baidu/ernie-5.5-flash-preview:free",
+     "status": "ERROR",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"baidu/ernie-5.5-flash-preview:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Ba",
      "saw": [
       "mechanism"
-     ],
-     "verdict": "CANNOT_JUDGE",
-     "text": "(1) No payer can be named. USDMXN is a quote, and `mass_screen_cond` is a screening condition\u2014not a transaction with a party compelled to trade regardless of price. No hedger, issuer, liquidity provider, or forced participant is identified.\n\n(2) Persistence would require a stable, price-inelastic flow tied to the Asian selector and external-discovery signals, repeatedly translating into USDMXN orders. Nothing states that structure or its durability.\n\n(3) No direction is claimed, so I cannot assess whether the mechanism could produce it. An hourly screen can select a subset of bars; it does not itself create upward or downward price pressure.\n\nVERDICT: CANNOT_JUDGE",
-     "intake": {
-      "verdict": "NOT_A_RECOMMENDATION",
-      "matched": null,
-      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
-     }
+     ]
     },
     {
      "role": "statistician",
@@ -204,18 +197,11 @@
     },
     {
      "role": "leakage_hunter",
-     "status": "OK",
-     "model": "liquid/lfm-3-1.7b:free",
+     "status": "ERROR",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"liquid/lfm-3-1.7b:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Liquid\",\"is_by",
      "saw": [
       "construction"
-     ],
-     "verdict": "UNPARSED",
-     "text": "",
-     "intake": {
-      "verdict": "NOT_A_RECOMMENDATION",
-      "matched": null,
-      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
-     }
+     ]
     },
     {
      "role": "data_pit_critic",
@@ -224,8 +210,8 @@
      "saw": [
       "pit"
      ],
-     "verdict": "SUPPORTS",
-     "text": "The missing time fact is the **point-in-time certification timestamp on `live_ledger`** (path: `money_path_uncertified.live_ledger`).\n\nA live decision\u2014order routing, risk check, margin call\u2014reads `live_ledger` as truth. Without a certified `as_of` timestamp, the ledger may reflect fills that haven't settled, cancellations that haven't propagated, or corporate actions not yet applied. A wrong answer means trading on phantom equity: oversizing positions, breaching limits, or missing margin calls. The cost is immediate, uncapped P&L loss plus regulatory breach (e.g., Reg T, EMIR reporting failures).\n\nVERDICT: SUPPORTS",
+     "verdict": "UNDERMINES",
+     "text": "The empty `naive_timestamps` array alongside zero certified paths means **no timestamp in any money path has been proven non-naive**. The single most dangerous gap is the **`event_time` field on the `live_ledger` path**.\n\nA wrong `event_time` here causes **mis-ordered fills and phantom positions**\u2014the engine thinks it holds a hedge it never booked, or misses a margin call because the timestamp placed the trade after the cutoff. In a live session that error compounds per tick: a single mis-timestamped fill can flip a winning book into a margin breach before the next reconciliation. Cost is **unbounded mark-to-market loss plus operational liability** (counterparty disputes, regulatory fines).\n\nVERDICT: UNDERMINES",
      "intake": {
       "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
@@ -235,13 +221,13 @@
     {
      "role": "execution_critic",
      "status": "OK",
-     "model": "recursive/flint-v1.0:free",
+     "model": "recursive/flint-v1.1:free",
      "saw": [
       "construction",
       "costs"
      ],
-     "verdict": "CANNOT_JUDGE",
-     "text": "The construction implies close-to-open entry at the next bar open, ATR-based stop/target, two-bar hold, and TTL. Real fills would likely face spread differences by hour, slippage depending on order type, and overnight financing that the cost model ignores. The desk\u2019s cost audit already flags spread and financing simplifications, so the claimed edge\u2019s round-trip viability and consumed fraction cannot be reliably assessed. Entry reachability also depends on stop placement and gap handling not fully specified.\n\nWithout broker-specific spread, slippage, financing, and execution mechanics, the honest assessment is limited.\n\nVERDICT: CANNOT_JUDGE",
+     "verdict": "UNPARSED",
+     "text": "",
      "intake": {
       "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
@@ -258,19 +244,12 @@
     },
     {
      "role": "novelty_critic",
-     "status": "OK",
-     "model": "baidu/ernie-5.5-flash-preview:free",
+     "status": "ERROR",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"baidu/ernie-5.5-flash-preview:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Ba",
      "saw": [
       "mechanism",
       "known_families"
-     ],
-     "verdict": "UNDERMINES",
-     "text": "This is not a genuinely new mechanism. The mechanism\u2019s own family is `mass_screen_cond`, already listed among known families. The disclosed differences\u2014USDMXN, selector `asia`, `external_discoveries` hunt, and hourly bars\u2014look like re-parameterisation or deployment variation, not a new mechanism. With construction/costs withheld, I cannot judge whether the specific parameterization is independently funded, but it collapses into `mass_screen_cond` for novelty purposes.\n\nVERDICT: UNDERMINES",
-     "intake": {
-      "verdict": "NOT_A_RECOMMENDATION",
-      "matched": null,
-      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
-     }
+     ]
     },
     {
      "role": "alternative_explanation",
@@ -304,18 +283,18 @@
      "saw": [
       "forward"
      ],
-     "verdict": "SUPPORTS",
-     "text": "The forward lane passes 47.9% of eligible clocks against a noise admission rate of 24.3% (CI: 24.25\u201324.39%). That 1.97\u00d7 lift is real: ~46.7 passes are expected by chance, leaving a surplus of ~45 clocks. The lane therefore carries genuine forward information.\n\nWhat this **cannot** establish:\n- Whether the surplus clocks survive transaction costs, slippage, or financing (no cost data provided).\n- Whether the 92 passing clocks persist in a fresh period (single forward window only).\n- The distribution of true expectancy among passers (only a 0.05R threshold is enforced).\n- Portfolio-level behavior: correlations, drawdowns, capacity, or diversification benefits.\n- Which mechanisms or families drive the surplus (construction withheld).\n\nWhat would have to change for a forward pass to be **more** informative:\n- Cost-adjusted expectancy thresholds and net-of-cost pass rates.\n- Multi-period persistence testing (e.g., rolling forward windows).\n- Explicit portfolio construction rules and correlation controls.\n- Regime-stratified false-admission baselines.\n\nThe evidence supports that the lane is not pure noise. It does not support deployability.\n\nVERDICT: SUPPORTS",
+     "verdict": "UNPARSED",
+     "text": "The forward lane promotes 45.7% of eligible clocks against a noise floor of 22.2% (2.05\u00d7 lift). This establishes that the lane has discriminatory power: ~40 of 79 passing clocks are surplus to chance expectation. It cannot establish that any individual promoted clock has positive expectancy after costs, that the 49% false-discovery rate (38.5/79) is acceptable, that the edge survives portfolio aggregation, or that the rule parameters are optimal. The surplus could be concentrated in clocks that barely clear the threshold and bleed on costs. For a forward pass to be informative for trading, the false-discovery rate must drop (via stricter thresholds",
      "intake": {
-      "verdict": "NOT_A_RECOMMENDATION",
-      "matched": null,
-      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
+      "verdict": "ADMIT",
+      "matched": "drop ... noise",
+      "why": "reduces 'noise', which is a reduction that BUYS growth rather than selling it -- it improves the estimate or the independence of the bets, not the size of them."
      }
     },
     {
      "role": "generation",
      "status": "OK",
-     "model": "recursive/flint-v1.0:free",
+     "model": "recursive/flint-v1.1:free",
      "saw": [
       "mechanism",
       "frontier"
@@ -339,40 +318,31 @@
     }
    ],
    "tally": {
-    "supports": 2,
+    "supports": 0,
     "undermines": 1,
-    "cannot_judge": 2,
-    "errors": 4
+    "cannot_judge": 0,
+    "errors": 7
    },
-   "dissent_pairs": [
-    {
-     "supports": "data_pit_critic",
-     "undermines": "novelty_critic"
-    },
-    {
-     "supports": "forward_critic",
-     "undermines": "novelty_critic"
-    }
-   ],
-   "n_dissent_pairs": 2,
+   "dissent_pairs": [],
+   "n_dissent_pairs": 0,
    "review": {
     "status": "OK",
-    "text": "AGREEMENTS: None. No substantive point was addressed by more than one critic. The five critics who issued verdicts (causal_critic, data_pit_critic, execution_critic, novelty_critic, forward_critic) each evaluated disjoint evidence sets: mechanism, pit, construction+costs, mechanism+known_families, and forward respectively. Three critics (leakage_hunter, red_team, generation) returned UNPARSED with no text.\n\nDISSENTS: None. The two critics who saw mechanism (causal_critic, novelty_critic) assessed different properties \u2014 causality versus novelty \u2014 without contradiction. causal_critic finds the causal structure unjudgeable (no payer, no persistence claim, no direction); novelty_critic finds the mechanism non-novel (re-parameterization of mass_screen_cond). execution_critic (construction+costs) and forward_critic (forward) reach different verdicts (CANNOT_JUDGE vs SUPPORTS) on different evidence; they do not conflict on a shared point.\n\nVERDICT: CANNOT_JUDGE"
+    "text": "AGREEMENTS: No point was addressed by more than one critic; no agreements exist.\n\nDISSENTS: No point was addressed by more than one critic; no dissents exist.\n\nVERDICT: CANNOT_JUDGE"
    },
    "meta_review": {
     "status": "OK",
-    "text": "The review omits **data_pit_critic's SUPPORTS verdict entirely** from its dissents/agreements analysis\u2014it discusses only four of the five parsed critics. The review also imposes a meta-verdict of **CANNOT_JUDGE** that the verdicts do not jointly support: they are five disjoint assessments (2\u00d7SUPPORTS, 2\u00d7CANNOT_JUDGE, 1\u00d7UNDERMINES) on different evidence sets, not a coherent body that aggregates to CANNOT_JUDGE.\n\nVER"
+    "text": "The review correctly notes that only one critic (data_pit_critic) issued a substantive verdict (UNDERMINES) while the other four returned UNPARSED or empty. With no point addressed by multiple critics, there are no agreements or dissents to carry forward, and the review\u2019s CANNOT_JUDGE conclusion is consistent with the lack of consensus.\n\nVERDICT: SUPPORTS"
    },
    "refused_by_standing_order": []
   }
  ],
- "n_dissent_pairs": 2,
+ "n_dissent_pairs": 0,
  "ledger": {
   "appended": 1,
   "path": "C:\\opt\\quant\\desks\\mt5\\data\\scientist_tournament_ledger.jsonl"
  },
  "ledger_note": "tournament verdicts are recorded in data/scientist_tournament_ledger.jsonl and are deliberately NOT written to blind_review_ledger.jsonl: that ledger vetoes live promotion and adding a veto is refused under the never-reduce-aggressiveness standing order",
- "headline": "2 dissent pair(s) across 1 seated panel(s) -- each a place where two critics reading DIFFERENT evidence reached opposite verdicts, which is the only place a new experiment is worth running.",
+ "headline": "5 critic(s) answered and none contradicted another. Read that carefully: consensus among critics is nearly free to manufacture and carries little information, especially where the free catalogue seats them on one vendor.",
  "boundary": "NOTHING HERE CERTIFIES, SIZES OR PROMOTES. Verdicts are opinions with an audit trail. Every recommendation passes audit_intake first: anything touching the 20% heat floor and anything proposing a smaller book is REFUSED on sight and the refusal kept on the record. A critic may be timid; the desk may not act on it.",
  "why": "consensus among critics is nearly free to manufacture -- a shared brief and a shared model produce it by construction -- and carries almost no information. Two independent readers of different evidence reaching OPPOSITE verdicts have located the exact place where the desk's belief is unsupported."
 }
