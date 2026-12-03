@@ -1,71 +1,73 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
+                    "TASK CENSUS UNMEASURED: MT5-Gauntlet could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Universe could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 134.4h old -- delivery is broken, the desk is not idle | unpushed local commits: 1652 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-11-24T20:30:48.6470691+01:00 ABORT: BLOCKED_AUTH -- box state did not reach origin/claude/llm-auto-upgrade-verify-gcjac3 (no usable git credential)",
-                    "STATE FLOW PAGED: BOX STATE METER SILENT (still METER_SILENT after 6h; delivered 1 of  armed)",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 8.5h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 337.3h old -- delivery is broken, the desk is not idle",
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 8.9h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is never -- delivery is broken, the desk is not idle",
                     "ALERTS NOT ARMED: STALLED pages reach no one",
-                    "FEED LAG: 2 CLOCKED symbol(s) \u003e6h stale: EURGBP,NZDJPY",
-                    "FEED LAG fixer: re-selected 2 symbol(s) in MarketWatch"
+                    "FEED LAG: 3 CLOCKED symbol(s) \u003e6h stale: EURGBP,NZDJPY,USDCHF",
+                    "FEED LAG fixer: re-selected 3 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
+                  "shadow_cycle.tree2.13816":  {
+                                                   "cpu":  19.71875,
+                                                   "at":  "2026-12-03T07:50:11.9313134+01:00"
+                                               },
                   "moat_silver.tree2.30020":  {
-                                                  "cpu":  245.96875,
-                                                  "at":  "2026-12-03T07:22:12.2071706+01:00"
-                                              },
-                  "shadow_cycle.tree2.17180":  {
-                                                   "cpu":  85.125,
-                                                   "at":  "2026-12-03T07:22:12.2071706+01:00"
-                                               }
+                                                  "cpu":  380.359375,
+                                                  "at":  "2026-12-03T07:50:11.9313134+01:00"
+                                              }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  87.5,
+    "free_gb":  85.3,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  43240,
+                   "free_phys_mb":  60737,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  31688,
+                                          "pid":  6444,
                                           "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  7659,
-                                          "rss_mb":  8938
-                                      },
-                                      {
-                                          "pid":  21272,
-                                          "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  7326,
-                                          "rss_mb":  8399
-                                      },
-                                      {
-                                          "pid":  16464,
-                                          "name":  "hourly_cycle.py",
-                                          "commit_mb":  6986,
-                                          "rss_mb":  4870
-                                      },
-                                      {
-                                          "pid":  10868,
-                                          "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  6696,
-                                          "rss_mb":  5570
+                                          "commit_mb":  7469,
+                                          "rss_mb":  8749
                                       },
                                       {
                                           "pid":  30056,
                                           "name":  "run_sharded_gauntlet.py",
                                           "commit_mb":  5653,
-                                          "rss_mb":  64
+                                          "rss_mb":  24
+                                      },
+                                      {
+                                          "pid":  32084,
+                                          "name":  "prop_challenge_allocator.py",
+                                          "commit_mb":  5040,
+                                          "rss_mb":  3807
                                       },
                                       {
                                           "pid":  6640,
                                           "name":  "python.exe",
-                                          "commit_mb":  4358,
-                                          "rss_mb":  105
+                                          "commit_mb":  4366,
+                                          "rss_mb":  87
+                                      },
+                                      {
+                                          "pid":  22704,
+                                          "name":  "merge_hypotheses.py",
+                                          "commit_mb":  2732,
+                                          "rss_mb":  1174
+                                      },
+                                      {
+                                          "pid":  10956,
+                                          "name":  "terminal64.exe",
+                                          "commit_mb":  2542,
+                                          "rss_mb":  181
                                       }
                                   ],
-                   "free_commit_mb":  107122
+                   "free_commit_mb":  129843
                },
     "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-03T06:32:19.5106335Z"
+    "checked_at":  "2026-12-03T06:57:52.5293021Z"
 }
