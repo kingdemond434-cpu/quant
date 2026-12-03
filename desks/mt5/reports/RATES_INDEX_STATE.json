@@ -1,0 +1,136 @@
+{
+ "artifact": "RATES_INDEX_STATE",
+ "schema_version": 2,
+ "report_only": true,
+ "generated_at": "2026-12-03T12:47:22.992996+00:00",
+ "as_of": "2026-12-03",
+ "source": "desks/mt5/research/rates_index_state.py",
+ "idea_queue_row": 206,
+ "status": "UNMEASURED",
+ "hard_stop": null,
+ "sources": {
+  "treasury_nominal": {
+   "status": "UNMEASURED",
+   "why": "terms not PERMITTED by the desk terms ledger for home.treasury.gov; not fetched (fail closed)",
+   "hosts": [
+    "home.treasury.gov"
+   ]
+  },
+  "treasury_real": {
+   "status": "UNMEASURED",
+   "why": "terms not PERMITTED by the desk terms ledger for home.treasury.gov; not fetched (fail closed)",
+   "hosts": [
+    "home.treasury.gov"
+   ]
+  },
+  "nyfed_acm": {
+   "status": "UNMEASURED",
+   "why": "terms not PERMITTED by the desk terms ledger for www.newyorkfed.org; not fetched (fail closed)",
+   "hosts": [
+    "www.newyorkfed.org"
+   ]
+  }
+ },
+ "missed_growth": [],
+ "robots_rule": "before any PERMITTED fetch robots.txt is read under the fetch's own user agent and only an allow proceeds; unreadable robots (3xx, 401, 403, 429, 5xx, network) is no fetch plus a missed-growth line; no redirect is ever followed.",
+ "terms_rule": "every URL is checked against the desk terms ledger (libs/research/equivalence_ontology.py TERMS_EVIDENCE) before any request; anything but PERMITTED is not fetched and reads UNMEASURED. Terms-refused aggregators are never contacted.",
+ "pit_rule": "no source carries vintages: every row is stamped with the time this run first saw it, and rows dated after as_of are dropped.",
+ "stale_after_business_days": 5,
+ "metrics": {
+  "curve_level_10y": {
+   "status": "UNMEASURED",
+   "value": "UNMEASURED",
+   "why": "UST10Y: terms not PERMITTED by the desk terms ledger for home.treasury.gov; not fetched (fail closed)"
+  },
+  "curve_level_2y": {
+   "status": "UNMEASURED",
+   "value": "UNMEASURED",
+   "why": "UST2Y: terms not PERMITTED by the desk terms ledger for home.treasury.gov; not fetched (fail closed)"
+  },
+  "curve_slope_10y2y": {
+   "status": "UNMEASURED",
+   "value": "UNMEASURED",
+   "why": "UST10Y - UST2Y: UST10Y missing"
+  },
+  "curve_curvature_2s5s10s": {
+   "status": "UNMEASURED",
+   "value": "UNMEASURED",
+   "why": "2 x UST5Y - UST2Y - UST10Y: UST2Y missing"
+  },
+  "real_yield_10y": {
+   "status": "UNMEASURED",
+   "value": "UNMEASURED",
+   "why": "USTREAL10Y: terms not PERMITTED by the desk terms ledger for home.treasury.gov; not fetched (fail closed)"
+  },
+  "breakeven_10y": {
+   "status": "UNMEASURED",
+   "value": "UNMEASURED",
+   "why": "UST10Y - USTREAL10Y: UST10Y missing"
+  },
+  "term_premium_acm_10y": {
+   "status": "UNMEASURED",
+   "value": "UNMEASURED",
+   "why": "ACMTP10: terms not PERMITTED by the desk terms ledger for www.newyorkfed.org; not fetched (fail closed)"
+  },
+  "term_premium_acm_10y_change_20obs": {
+   "status": "UNMEASURED",
+   "value": "UNMEASURED",
+   "why": "ACMTP10: fewer than 21 observations"
+  },
+  "hy_oas_z": {
+   "status": "UNMEASURED",
+   "value": "UNMEASURED",
+   "why": "HY_OAS: ICE BofA US High Yield OAS is ICE-licensed and has no terms-permitted primary route; not fetched"
+  },
+  "vix_level": {
+   "status": "UNMEASURED",
+   "value": "UNMEASURED",
+   "why": "VIX: Cboe VIX is third-party Cboe data: owner-only under the 2026-11-13 terms ruling, never fetched automatically"
+  },
+  "vix_z": {
+   "status": "UNMEASURED",
+   "value": "UNMEASURED",
+   "why": "VIX: Cboe VIX is third-party Cboe data: owner-only under the 2026-11-13 terms ruling, never fetched automatically"
+  }
+ },
+ "inputs": {
+  "UST2Y": {
+   "status": "UNMEASURED",
+   "why": "terms not PERMITTED by the desk terms ledger for home.treasury.gov; not fetched (fail closed)"
+  },
+  "UST5Y": {
+   "status": "UNMEASURED",
+   "why": "terms not PERMITTED by the desk terms ledger for home.treasury.gov; not fetched (fail closed)"
+  },
+  "UST10Y": {
+   "status": "UNMEASURED",
+   "why": "terms not PERMITTED by the desk terms ledger for home.treasury.gov; not fetched (fail closed)"
+  },
+  "USTREAL10Y": {
+   "status": "UNMEASURED",
+   "why": "terms not PERMITTED by the desk terms ledger for home.treasury.gov; not fetched (fail closed)"
+  },
+  "ACMTP10": {
+   "status": "UNMEASURED",
+   "why": "terms not PERMITTED by the desk terms ledger for www.newyorkfed.org; not fetched (fail closed)"
+  },
+  "HY_OAS": {
+   "status": "UNMEASURED",
+   "why": "ICE BofA US High Yield OAS is ICE-licensed and has no terms-permitted primary route; not fetched"
+  },
+  "VIX": {
+   "status": "UNMEASURED",
+   "why": "Cboe VIX is third-party Cboe data: owner-only under the 2026-11-13 terms ruling, never fetched automatically"
+  }
+ },
+ "conditioner_for": [
+  "US500",
+  "NAS100",
+  "US30",
+  "GER40",
+  "JPN225",
+  "UKGILT",
+  "XAUUSD D1",
+  "XAUUSD H4"
+ ]
+}

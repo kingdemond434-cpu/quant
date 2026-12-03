@@ -160,69 +160,96 @@
   "outcome": "TIMED_OUT",
   "at_utc": "2026-12-03T08:56:55+00:00"
  },
- "heartbeat_utc": "2026-12-03T11:36:41+00:00",
+ "heartbeat_utc": "2026-12-03T12:50:11+00:00",
  "sweep_phase": {
   "pid": 20168,
   "sweep_started_utc": "2026-12-03T11:16:37+00:00",
-  "phases": {},
-  "phase": "plan",
-  "phase_started_utc": "2026-12-03T11:16:37+00:00",
+  "phases": {
+   "plan": 3115.1
+  },
+  "phase": "prewarm",
+  "phase_started_utc": "2026-12-03T12:08:32+00:00",
   "plan_steps": {
    "lane_and_docket": 188.9,
-   "docket_grouping": 173.2
+   "docket_grouping": 173.2,
+   "gate0": 913.5,
+   "preflight": 186.0,
+   "cache_prune": 600.2,
+   "order": 984.5,
+   "yield_allocation": 68.8
   },
-  "plan_step": "gate0",
-  "plan_step_started_utc": "2026-12-03T11:22:39+00:00",
+  "plan_step": "prewarm",
+  "plan_step_started_utc": "2026-12-03T12:08:32+00:00",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 102,
+     "samples": 286,
      "top": [
       {
        "stack": "__init__.py:exists:676 < external_gauntlet.py:symbol_is_tradeable:934 < external_gauntlet.py:partition_at_economic_prior:980 < external_gauntlet.py:main:3947 < external_gauntlet.py:run_sharded:5630 < run_sharded_gauntlet.py:_sweep_logged:4002",
-       "n": 28,
-       "share": 0.275
+       "n": 36,
+       "share": 0.126
+      },
+      {
+       "stack": "__init__.py:unlink:1047 < external_gauntlet.py:_bounded_cache_prune:2193 < external_gauntlet.py:main:3989 < external_gauntlet.py:run_sharded:5630 < run_sharded_gauntlet.py:_sweep_logged:4002 < run_sharded_gauntlet.py:_sweep_once:3882",
+       "n": 31,
+       "share": 0.108
+      },
+      {
+       "stack": "external_gauntlet.py:_bounded_cache_prune:2181 < external_gauntlet.py:main:3989 < external_gauntlet.py:run_sharded:5630 < run_sharded_gauntlet.py:_sweep_logged:4002 < run_sharded_gauntlet.py:_sweep_once:3882 < run_sharded_gauntlet.py:main:3861",
+       "n": 26,
+       "share": 0.091
       },
       {
        "stack": "core.py:read:1585 < core.py:read_table:1959 < parquet.py:read:265 < parquet.py:read_parquet:669 < external_gauntlet.py:_bars_for:481 < external_gauntlet.py:partition_at_economic_prior:988",
-       "n": 19,
-       "share": 0.186
+       "n": 20,
+       "share": 0.07
       },
       {
        "stack": "external_gauntlet.py:refill:3765 < external_gauntlet.py:iter_json_array:3799 < external_gauntlet.py:main:3842 < external_gauntlet.py:run_sharded:5630 < run_sharded_gauntlet.py:_sweep_logged:4002 < run_sharded_gauntlet.py:_sweep_once:3882",
        "n": 17,
-       "share": 0.167
-      },
-      {
-       "stack": "external_gauntlet.py:refill:3765 < external_gauntlet.py:iter_json_array:3799 < external_gauntlet.py:main:3894 < external_gauntlet.py:run_sharded:5630 < run_sharded_gauntlet.py:_sweep_logged:4002 < run_sharded_gauntlet.py:_sweep_once:3882",
-       "n": 10,
-       "share": 0.098
-      },
-      {
-       "stack": "core.py:__init__:1460 < core.py:read_table:1891 < parquet.py:read:265 < parquet.py:read_parquet:669 < external_gauntlet.py:_bars_for:481 < external_gauntlet.py:partition_at_economic_prior:988",
-       "n": 5,
-       "share": 0.049
+       "share": 0.059
       }
      ],
      "process": {
-      "cpu_s": 237.4,
-      "page_faults": 7871541.0,
-      "read_bytes": 5987752775.0,
-      "write_bytes": 100405.0,
-      "sampled_s": 1010.0,
-      "rss_mb_max": 3353.6,
-      "cpu_share_of_wall": 0.235
+      "cpu_s": 1036.4,
+      "page_faults": 19340126.0,
+      "read_bytes": 14078783158.0,
+      "write_bytes": 374640.0,
+      "sampled_s": 2850.0,
+      "rss_mb_max": 6863.1,
+      "cpu_share_of_wall": 0.364
+     }
+    },
+    "prewarm": {
+     "samples": 236,
+     "top": [
+      {
+       "stack": "threading.py:wait:373 < threading.py:wait:669 < _base.py:wait:299 < external_gauntlet.py:_prewarm_cache:2484 < external_gauntlet.py:main:4245 < external_gauntlet.py:run_sharded:5630",
+       "n": 236,
+       "share": 1.0
+      }
+     ],
+     "process": {
+      "cpu_s": 8.6,
+      "page_faults": 235483.0,
+      "read_bytes": 94951.0,
+      "write_bytes": 150171648.0,
+      "sampled_s": 2350.0,
+      "rss_mb_max": 2538.5,
+      "cpu_share_of_wall": 0.004
      }
     }
    }
   },
   "plan_counts": {
    "docket_rows": 1883748,
-   "unique_cells": 1883328
+   "unique_cells": 1883328,
+   "gate0_advance": 1862059
   },
-  "plan_last_marker": "Unique cells to evaluate: 1883328"
+  "plan_last_marker": "  docket order: 105777 never-judged cell(s) first, then 168053 in symbol-rotation order"
  }
 }
