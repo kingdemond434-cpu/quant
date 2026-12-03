@@ -73,6 +73,7 @@ def _box(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
     decl = data / "FUSION_LIVE_ACCOUNT.json"
     decl.write_text(json.dumps({"login": LOGIN, "server": dc.FUSION_LIVE_SERVER}), "utf-8")
     monkeypatch.setattr(dc, "FUSION_ACCOUNT_FILE", decl)
+    monkeypatch.setattr(door, "_BINDING_STATE", {})
     return tmp_path
 
 
@@ -123,6 +124,34 @@ def test_an_unbound_caller_is_untouched() -> None:
     t = Terminal(server="FTMO-Demo")
     door.guard(t, caller="ftmo_executor").order_send(_open())
     assert len(t.sent) == 1
+
+
+def test_retried_refusals_are_one_ledger_row_and_a_count(_box: Path) -> None:
+    g = door.guard(Terminal(server="FTMO-Demo"), caller="gateway")
+    for _ in range(5):
+        g.order_send(_close())
+    rows = [json.loads(x) for x in door.ledger_path().read_text("utf-8").splitlines()]
+    assert sum(1 for r in rows if r.get("reason") == "account_mismatch") == 1
+    assert _binding(_box)["attempts_since"] >= 1
+
+
+def test_ok_sends_rewrite_the_report_on_change_or_once_a_minute(_box: Path,
+                                                                monkeypatch: pytest.MonkeyPatch
+                                                                ) -> None:
+    writes: list[str] = []
+    real = door.publish_binding
+
+    def spy(caller: str, status: str, *a: Any, **k: Any) -> None:
+        writes.append(status)
+        real(caller, status, *a, **k)
+
+    monkeypatch.setattr(door, "publish_binding", spy)
+    g = door.guard(Terminal(), caller="gateway")
+    for _ in range(4):
+        g.order_send(_open())
+    assert writes == ["OK"]
+    door.guard(Terminal(server="FTMO-Demo"), caller="gateway").order_send(_open())
+    assert writes == ["OK", "ACCOUNT_MISMATCH"]
 
 
 # ------------------------------------------------------------------ the fence
