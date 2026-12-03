@@ -1,24 +1,24 @@
 {
- "generated_utc": "2026-12-02T21:50:14+00:00",
+ "generated_utc": "2026-12-03T04:38:17+00:00",
  "fence": "judge_alive",
  "verdict": "FAIL",
  "state": "FAIL",
- "why": "the judge STALLED (resident_kill) at 2026-12-02T19:40:50+00:00 in phase None, 3 consecutive; no sweep has finished since: sweep pid 8004: its whole tree burned < 0.02 core for 4221s (> 4200s), measured by the resident",
+ "why": "the judge STALLED (died_unrecorded) at 2026-12-03T00:06:14+00:00 in phase plan, 0 consecutive; no sweep has finished since: sweep pid 27424 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 247s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it ",
  "checks": [
   {
    "metric": "judge_alive",
    "state": "FAIL",
    "stall": {
-    "reason": "resident_kill",
-    "detail": "sweep pid 8004: its whole tree burned < 0.02 core for 4221s (> 4200s), measured by the resident",
-    "stalled_utc": "2026-12-02T19:40:50+00:00",
-    "phase": null,
+    "reason": "died_unrecorded",
+    "detail": "sweep pid 27424 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 247s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it could record why",
+    "stalled_utc": "2026-12-03T00:06:14+00:00",
+    "phase": "plan",
     "shard": null,
-    "consecutive": 3,
-    "pid": 8004,
-    "lost_s": 4942.3
+    "consecutive": 0,
+    "pid": 27424,
+    "lost_s": 1401.0
    },
-   "why": "the judge STALLED (resident_kill) at 2026-12-02T19:40:50+00:00 in phase None, 3 consecutive; no sweep has finished since: sweep pid 8004: its whole tree burned < 0.02 core for 4221s (> 4200s), measured by the resident"
+   "why": "the judge STALLED (died_unrecorded) at 2026-12-03T00:06:14+00:00 in phase plan, 0 consecutive; no sweep has finished since: sweep pid 27424 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 247s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it "
   },
   {
    "metric": "judge_stop",
