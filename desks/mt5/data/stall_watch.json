@@ -1,67 +1,66 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 134.4h old -- delivery is broken, the desk is not idle | unpushed local commits: 1652 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-11-24T20:30:48.6470691+01:00 ABORT: BLOCKED_AUTH -- box state did not reach origin/claude/llm-auto-upgrade-verify-gcjac3 (no usable git credential)",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 9.9h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 338.7h old -- delivery is broken, the desk is not idle",
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 10.4h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is never -- delivery is broken, the desk is not idle",
                     "ALERTS NOT ARMED: STALLED pages reach no one",
                     "FEED LAG: 3 CLOCKED symbol(s) \u003e6h stale: EURGBP,NZDJPY,USDCHF",
                     "FEED LAG fixer: re-selected 3 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "shadow_cycle.tree2.28348":  {
-                                                   "cpu":  62.109375,
-                                                   "at":  "2026-12-03T08:50:32.2927818+01:00"
+                  "shadow_cycle.tree2.31252":  {
+                                                   "cpu":  125.75,
+                                                   "at":  "2026-12-03T09:20:27.0201863+01:00"
                                                }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  87.1,
+    "free_gb":  86.9,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  41832,
+                   "free_phys_mb":  45603,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  16132,
+                                          "pid":  3632,
                                           "name":  "prop_challenge_allocator.py",
                                           "commit_mb":  9342,
                                           "rss_mb":  13031
                                       },
                                       {
+                                          "pid":  27836,
+                                          "name":  "prop_challenge_allocator.py",
+                                          "commit_mb":  8863,
+                                          "rss_mb":  12142
+                                      },
+                                      {
                                           "pid":  20140,
                                           "name":  "negative_knowledge.py",
-                                          "commit_mb":  8113,
-                                          "rss_mb":  526
-                                      },
-                                      {
-                                          "pid":  10160,
-                                          "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  7326,
-                                          "rss_mb":  8400
-                                      },
-                                      {
-                                          "pid":  8312,
-                                          "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  5913,
-                                          "rss_mb":  4642
-                                      },
-                                      {
-                                          "pid":  26000,
-                                          "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  5724,
-                                          "rss_mb":  4506
+                                          "commit_mb":  7753,
+                                          "rss_mb":  98
                                       },
                                       {
                                           "pid":  30056,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  5653,
-                                          "rss_mb":  34
+                                          "commit_mb":  5720,
+                                          "rss_mb":  131
+                                      },
+                                      {
+                                          "pid":  6640,
+                                          "name":  "python.exe",
+                                          "commit_mb":  4379,
+                                          "rss_mb":  105
+                                      },
+                                      {
+                                          "pid":  16772,
+                                          "name":  "powershell.exe",
+                                          "commit_mb":  2986,
+                                          "rss_mb":  2990
                                       }
                                   ],
-                   "free_commit_mb":  92044
+                   "free_commit_mb":  126098
                },
     "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-03T07:52:01.1199077Z"
+    "checked_at":  "2026-12-03T08:22:42.6143776Z"
 }

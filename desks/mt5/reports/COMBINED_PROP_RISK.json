@@ -1,0 +1,235 @@
+{
+ "artifact": "COMBINED_PROP_RISK",
+ "schema_version": 1,
+ "report_only": true,
+ "generated_at": "2026-12-03T08:30:47.408923+00:00",
+ "source": "desks/mt5/research/combined_prop_risk.py",
+ "idea_queue_row": 207,
+ "status": "PARTIAL",
+ "gaps": [
+  "E8 state UNMEASURED",
+  "FTMO state UNMEASURED",
+  "FTMO reset clock UNMEASURED"
+ ],
+ "assumptions": [
+  "worst case headline = 2 legs x 1R + 1.5R gap (3.5R); 3R (each stop slips to 1.5R) and clean 2R are published beside it",
+  "E8 leg risk 0.006, FTMO leg risk 0.009 of initial balance (row-207 brief)",
+  "daily limits of E8 and FTMO measured on initial balance, floating loss counted"
+ ],
+ "accounts": {
+  "E8": {
+   "rules": {
+    "firm": "E8",
+    "product": "E8 Pro",
+    "profit_target": 0.1,
+    "static_drawdown": 0.1,
+    "daily_drawdown": 0.025,
+    "daily_basis": "of initial balance below day-start balance, floating counted",
+    "daily_profit_cap": 0.02,
+    "source": "desks/mt5/prop/e8_guard.py (parsed, not imported)"
+   },
+   "reset_clock": {
+    "status": "MEASURED",
+    "tz": "America/New_York",
+    "local_hour": 17,
+    "next_reset_utc": "2026-12-03T22:00:00+00:00",
+    "hours_to_reset": 13.49,
+    "source": "desks/mt5/prop/e8_guard.py SERVER_ANCHOR_TZ: midnight server time = 17:00 US Eastern, confirmed 2026-09-13 from E8's help centre",
+    "note": "E8 server midnight (UTC+2 winter / UTC+3 summer) is 17:00 New York"
+   },
+   "state": {
+    "status": "UNMEASURED",
+    "equity": "UNMEASURED",
+    "day_start": "read",
+    "state_at": "UNMEASURED",
+    "state_age_h": "UNMEASURED",
+    "inputs": {
+     "E8_GUARD.json": "absent",
+     "e8_guard_state.json": "present"
+    },
+    "why": "no published E8 state: desks/mt5/reports/E8_GUARD.json and desks/mt5/data/e8_guard_state.json are absent or carry no equity/time"
+   },
+   "room": {
+    "static_floor_frac_of_initial": 0.9,
+    "room_to_static_floor_frac": "UNMEASURED",
+    "room_to_daily_floor_frac": "UNMEASURED"
+   },
+   "gold_asia_worst_case": {
+    "status": "MEASURED",
+    "leg_risk_frac": 0.006,
+    "legs": 2,
+    "daily_limit_frac": 0.025,
+    "headline": "both_legs_plus_1.5R_gap",
+    "scenarios": {
+     "both_legs_stopped_2R": {
+      "R": 2.0,
+      "loss_frac": 0.012,
+      "frac_of_daily_limit": 0.48,
+      "breaches_full_daily_limit": false,
+      "breaches_current_daily_room": "UNMEASURED"
+     },
+     "each_leg_gapped_to_1.5R": {
+      "R": 3.0,
+      "loss_frac": 0.018,
+      "frac_of_daily_limit": 0.72,
+      "breaches_full_daily_limit": false,
+      "breaches_current_daily_room": "UNMEASURED"
+     },
+     "both_legs_plus_1.5R_gap": {
+      "R": 3.5,
+      "loss_frac": 0.021,
+      "frac_of_daily_limit": 0.84,
+      "breaches_full_daily_limit": false,
+      "breaches_current_daily_room": "UNMEASURED"
+     }
+    }
+   }
+  },
+  "FTMO": {
+   "rules": {
+    "firm": "FTMO",
+    "product": "2-Step Challenge (100k nominal)",
+    "profit_target_by_phase": {
+     "1": 0.1,
+     "2": 0.05
+    },
+    "daily_loss_limit": 0.05,
+    "daily_loss_basis": "5% of initial balance below the day-start balance (including floating)",
+    "max_loss_limit": 0.1,
+    "max_loss_basis": "static: 10% of initial balance",
+    "min_trading_days": 4,
+    "source": "IDEA_QUEUE row 207 and reports/e8/PROP_FIRM_RACE_2026-10-20.md row 3 (FTMO public rules; not re-fetched: ftmo.com returned HTTP 403 via the proxy on 2026-10-21, a hard stop)"
+   },
+   "reset_clock": {
+    "status": "UNMEASURED",
+    "claimed": "00:00 Europe/Prague (CE(S)T)",
+    "claimed_by": "IDEA_QUEUE row 207 and the pass-17 brief",
+    "why": "no FTMO source in the repo and ftmo.com returned HTTP 403 via the proxy on 2026-10-21 (hard stop); verify on FTMO's own rule page",
+    "if_true_next_reset_utc": "2026-12-03T23:00:00+00:00"
+   },
+   "state": {
+    "input_file": "ftmo_manual_state.json",
+    "schema": {
+     "entered_at": "ISO-8601 UTC time the numbers were read off the FTMO dashboard by a human",
+     "phase": "1 or 2",
+     "initial_balance": "the product's starting balance",
+     "balance": "closed balance",
+     "equity": "balance plus floating",
+     "day_start_balance": "balance at the last FTMO daily reset",
+     "trading_days": "count of trading days so far in this phase"
+    },
+    "status": "UNMEASURED",
+    "why": "hand-entered file ftmo_manual_state.json absent or unreadable",
+    "equity": "UNMEASURED",
+    "day_start_balance": "UNMEASURED",
+    "entered_at": "UNMEASURED",
+    "state_age_h": "UNMEASURED",
+    "phase": "UNMEASURED",
+    "profit_target": "UNMEASURED",
+    "progress_to_target_frac": "UNMEASURED",
+    "trading_days": {
+     "count": "UNMEASURED",
+     "minimum": 4,
+     "remaining": "UNMEASURED"
+    }
+   },
+   "room": {
+    "static_floor_frac_of_initial": 0.9,
+    "room_to_static_floor_frac": "UNMEASURED",
+    "room_to_daily_floor_frac": "UNMEASURED"
+   },
+   "gold_asia_worst_case": {
+    "status": "MEASURED",
+    "leg_risk_frac": 0.009,
+    "legs": 2,
+    "daily_limit_frac": 0.05,
+    "headline": "both_legs_plus_1.5R_gap",
+    "scenarios": {
+     "both_legs_stopped_2R": {
+      "R": 2.0,
+      "loss_frac": 0.018,
+      "frac_of_daily_limit": 0.36,
+      "breaches_full_daily_limit": false,
+      "breaches_current_daily_room": "UNMEASURED"
+     },
+     "each_leg_gapped_to_1.5R": {
+      "R": 3.0,
+      "loss_frac": 0.027,
+      "frac_of_daily_limit": 0.54,
+      "breaches_full_daily_limit": false,
+      "breaches_current_daily_room": "UNMEASURED"
+     },
+     "both_legs_plus_1.5R_gap": {
+      "R": 3.5,
+      "loss_frac": 0.0315,
+      "frac_of_daily_limit": 0.63,
+      "breaches_full_daily_limit": false,
+      "breaches_current_daily_room": "UNMEASURED"
+     }
+    },
+    "follows_signal": "by hand (manual copy of gold_asia)"
+   }
+  },
+  "FUSION": {
+   "rules": {
+    "firm": "Fusion Markets (own account; desk rail, not a prop rule)",
+    "currency": "EUR",
+    "deadman_equity_floor": "parsed",
+    "deadman_daily_loss_pct": 0.1,
+    "daily_basis": "realised P&L since 00:00 UTC vs pct x max(peak_equity, equity)",
+    "source": "desks/mt5/proposals/fusion_deadman.py (parsed, not imported)"
+   },
+   "reset_clock": {
+    "status": "MEASURED",
+    "tz": "UTC",
+    "local_hour": 0,
+    "next_reset_utc": "2026-12-04T00:00:00+00:00",
+    "hours_to_reset": 15.49,
+    "source": "desks/mt5/proposals/fusion_deadman.py: day_start = 00:00 UTC",
+    "note": "the desk's own rail clock, not a broker rule"
+   },
+   "state": {
+    "status": "MEASURED",
+    "equity": "read",
+    "state_at": "2026-12-03T08:18:25+00:00",
+    "state_age_h": 0.21,
+    "today_pnl": "read",
+    "peak_equity": "read",
+    "peak_equity_at": "2026-12-03T08:30:39+00:00"
+   },
+   "room": {
+    "basis": "fractions of current equity",
+    "room_to_deadman_floor_frac": -999.0,
+    "room_to_daily_rail_frac": 2660.1,
+    "room_to_daily_rail_status": "MEASURED",
+    "daily_rail_note": "today_pnl is the broker-day figure from account_state; the rail counts realised P&L since 00:00 UTC. Approximate."
+   },
+   "gold_asia_worst_case": {
+    "status": "UNMEASURED",
+    "why": "Fusion's gold_asia per-leg risk is not readable here; pass --fusion-leg-risk"
+   }
+  }
+ },
+ "joint_worst_case": {
+  "scenario": "gold_asia both legs stopped + 1.5R gap, same night",
+  "per_account": {
+   "E8": {
+    "loss_frac": 0.021,
+    "frac_of_daily_limit": 0.84,
+    "breaches_full_daily_limit": false,
+    "breaches_current_daily_room": "UNMEASURED"
+   },
+   "FTMO": {
+    "loss_frac": 0.0315,
+    "frac_of_daily_limit": 0.63,
+    "breaches_full_daily_limit": false,
+    "breaches_current_daily_room": "UNMEASURED"
+   },
+   "FUSION": "UNMEASURED"
+  },
+  "any_account_breaches_full_daily_limit": false,
+  "unmeasured_accounts": [
+   "FUSION"
+  ]
+ }
+}

@@ -1,0 +1,252 @@
+{
+ "generated_utc": "2026-12-03T08:29:30.212895+00:00",
+ "report_only": true,
+ "rule": "RED when any scenario's worst case exceeds E8's daily drawdown; UNMEASURED (never GREEN) while any scenario is UNMEASURED; nothing here sizes, vetoes or places an order, and no execution code reads this file",
+ "flag": "UNMEASURED",
+ "unmeasured_scenarios": [
+  "stated_live_e8_slip",
+  "repo_resolved_e8_slip"
+ ],
+ "worst_case": {
+  "scenario": "stated_live_no_slip",
+  "fraction": 0.0225,
+  "pct": 2.25,
+  "daily_limit_pct": 2.5,
+  "headroom_to_daily_pct": 0.25,
+  "over_measured_scenarios_only": true
+ },
+ "arena": {
+  "daily_drawdown": 0.025,
+  "stand_down": 0.0075,
+  "static_drawdown": 0.1,
+  "static_floor_basis": "fraction of the start balance, checked against equity, never trails",
+  "source": "prop/e8_guard.py (ast-read)"
+ },
+ "schedule": {
+  "windows": [
+   {
+    "window": "asia",
+    "fill_from": 7.0,
+    "fill_until": 13.0,
+    "hold_until": 19.5
+   },
+   {
+    "window": "london_am",
+    "fill_from": 13.0,
+    "fill_until": 17.0,
+    "hold_until": 19.5
+   },
+   {
+    "window": "afternoon",
+    "fill_from": 17.0,
+    "fill_until": 19.5,
+    "hold_until": 19.5
+   }
+  ],
+  "max_concurrent": 3,
+  "max_concurrent_from_hour": 17.0,
+  "max_concurrent_until_hour": 19.5,
+  "same_direction_only": true,
+  "why": "e8_gold skips only the leg OPPOSING an open XAU position, so concurrent fills all lean one way on one instrument: one adverse move takes every stop",
+  "close_hour": 19.5,
+  "cancel_hour": 20.5,
+  "bracket_ttl_hours": 6.0,
+  "source": "mt5desk/decision_core.py GOLD_WINDOWS (ast-read)"
+ },
+ "guard": {
+  "cadence_s": 300.0,
+  "evaluates": "equity incl. floating P&L, on each E8-Executor pass",
+  "flatten": "close_all closes positions; resting brackets are NOT cancelled",
+  "placements": "e8_gold places nothing new while stood down"
+ },
+ "slippage": {
+  "e8": {
+   "value": null,
+   "status": "UNMEASURED",
+   "why": "no E8 fill markout exists in the repository (markout.json matches Fusion deals)"
+  },
+  "proxy": {
+   "value": 0.18159796133258066,
+   "status": "ARTIFACT_PROXY",
+   "mean_slip_r": -0.18159796133258066,
+   "n_matched": 255,
+   "at": "2026-11-29T09:07:20+00:00",
+   "why": "markout.json mean_slip_r is a unit artifact (markout.py:344-349 divides a price slip by account-money risk; 96% of it from a single fill; true ~+0.006R per trade, reports/markout_2026-10-20/README.md). Shown for reference only; never counted"
+  }
+ },
+ "risk_inputs": {
+  "cert_book_e8": {
+   "asia": 0.006,
+   "london_am": 0.0,
+   "afternoon": 0.0
+  },
+  "pinned_zero_e8": [],
+  "e8_cert_ceiling": 0.006,
+  "resolved_by": {
+   "asia": "cert_book",
+   "london_am": "cert_book",
+   "afternoon": "cert_book"
+  },
+  "kelly_survival_e8": "UNMEASURED: reports/KELLY_SURVIVAL.json absent or unreadable here",
+  "risk_frac_fallback": 0.005,
+  "kelly_max_age_s": 7200.0,
+  "unreachable_in_live_lane": [
+   "kelly_survival_e8",
+   "risk_frac_fallback",
+   "e8_gold.run overrides both: an enabled cert book is a whitelist (unnamed windows 0) and a void book sizes every window 0"
+  ],
+  "stated": 0.0075,
+  "disagreement": "repository files resolve {'asia': 0.006, 'london_am': 0.0, 'afternoon': 0.0}; the stated live book is 0.0075 per window. The box's own KELLY_SURVIVAL / CERT_BOOK_LIVE decides which is live; both are reported"
+ },
+ "scenarios": [
+  {
+   "scenario": "stated_live_no_slip",
+   "risk_source": "coordinator 2026-10-20: E8 live 16:45Z, three gold windows at 0.75% each",
+   "window_risk": {
+    "asia": 0.0075,
+    "london_am": 0.0075,
+    "afternoon": 0.0075
+   },
+   "slip_r_used": 0.0,
+   "stop_risk_all_fire": 0.0225,
+   "concurrent_slip_adjusted": 0.0225,
+   "sequential_with_stand_down": 0.015,
+   "stand_down_trips_after_losses": 1,
+   "worst_case": 0.0225,
+   "daily_limit": 0.025,
+   "headroom_to_daily_pct_of_day_start": 0.0025,
+   "stand_down_prevents_breach": "NOT_NEEDED",
+   "stand_down_why": "even all stops at once stay inside the daily floor",
+   "flag": "GREEN",
+   "counted": true
+  },
+  {
+   "scenario": "stated_live_e8_slip",
+   "risk_source": "coordinator 2026-10-20: E8 live 16:45Z, three gold windows at 0.75% each",
+   "window_risk": {
+    "asia": 0.0075,
+    "london_am": 0.0075,
+    "afternoon": 0.0075
+   },
+   "slip_r_used": "UNMEASURED",
+   "stop_risk_all_fire": 0.0225,
+   "concurrent_slip_adjusted": null,
+   "sequential_with_stand_down": null,
+   "stand_down_trips_after_losses": null,
+   "worst_case": null,
+   "daily_limit": 0.025,
+   "headroom_to_daily_pct_of_day_start": null,
+   "stand_down_prevents_breach": "UNMEASURED",
+   "stand_down_why": "the slip this scenario names is UNMEASURED (no usable markout)",
+   "flag": "UNMEASURED",
+   "counted": true
+  },
+  {
+   "scenario": "stated_live_fusion_artifact_proxy",
+   "risk_source": "coordinator 2026-10-20: E8 live 16:45Z, three gold windows at 0.75% each",
+   "window_risk": {
+    "asia": 0.0075,
+    "london_am": 0.0075,
+    "afternoon": 0.0075
+   },
+   "slip_r_used": 0.18159796133258066,
+   "stop_risk_all_fire": 0.0225,
+   "concurrent_slip_adjusted": 0.026586,
+   "sequential_with_stand_down": 0.017724,
+   "stand_down_trips_after_losses": 1,
+   "worst_case": 0.026586,
+   "daily_limit": 0.025,
+   "headroom_to_daily_pct_of_day_start": -0.001586,
+   "stand_down_prevents_breach": "NOT_GUARANTEED",
+   "stand_down_why": "sequential losses stop at 1.7724% (trip at 0.75% after 1 loss(es), plus one resting-bracket leak: close_all does not cancel resting orders), but 3 same-direction stops taken by one move reach 2.6586% before a guard pass (every 300s) can flatten; the gold move speed from -0.75% to -2.50% equity against that cadence is UNMEASURED",
+   "flag": "ARTIFACT_PROXY",
+   "counted": false,
+   "artifact_why": "markout.json mean_slip_r is a unit artifact (markout.py:344-349 divides a price slip by account-money risk; 96% of it from a single fill; true ~+0.006R per trade, reports/markout_2026-10-20/README.md). Shown for reference only; never counted"
+  },
+  {
+   "scenario": "repo_resolved_no_slip",
+   "risk_source": "{\"asia\": \"cert_book\", \"london_am\": \"cert_book\", \"afternoon\": \"cert_book\"}",
+   "window_risk": {
+    "asia": 0.006,
+    "london_am": 0.0,
+    "afternoon": 0.0
+   },
+   "slip_r_used": 0.0,
+   "stop_risk_all_fire": 0.006,
+   "concurrent_slip_adjusted": 0.006,
+   "sequential_with_stand_down": 0.006,
+   "stand_down_trips_after_losses": null,
+   "worst_case": 0.006,
+   "daily_limit": 0.025,
+   "headroom_to_daily_pct_of_day_start": 0.019,
+   "stand_down_prevents_breach": "NOT_NEEDED",
+   "stand_down_why": "even all stops at once stay inside the daily floor",
+   "flag": "GREEN",
+   "counted": true
+  },
+  {
+   "scenario": "repo_resolved_e8_slip",
+   "risk_source": "{\"asia\": \"cert_book\", \"london_am\": \"cert_book\", \"afternoon\": \"cert_book\"}",
+   "window_risk": {
+    "asia": 0.006,
+    "london_am": 0.0,
+    "afternoon": 0.0
+   },
+   "slip_r_used": "UNMEASURED",
+   "stop_risk_all_fire": 0.006,
+   "concurrent_slip_adjusted": null,
+   "sequential_with_stand_down": null,
+   "stand_down_trips_after_losses": null,
+   "worst_case": null,
+   "daily_limit": 0.025,
+   "headroom_to_daily_pct_of_day_start": null,
+   "stand_down_prevents_breach": "UNMEASURED",
+   "stand_down_why": "the slip this scenario names is UNMEASURED (no usable markout)",
+   "flag": "UNMEASURED",
+   "counted": true
+  },
+  {
+   "scenario": "repo_resolved_fusion_artifact_proxy",
+   "risk_source": "{\"asia\": \"cert_book\", \"london_am\": \"cert_book\", \"afternoon\": \"cert_book\"}",
+   "window_risk": {
+    "asia": 0.006,
+    "london_am": 0.0,
+    "afternoon": 0.0
+   },
+   "slip_r_used": 0.18159796133258066,
+   "stop_risk_all_fire": 0.006,
+   "concurrent_slip_adjusted": 0.00709,
+   "sequential_with_stand_down": 0.00709,
+   "stand_down_trips_after_losses": null,
+   "worst_case": 0.00709,
+   "daily_limit": 0.025,
+   "headroom_to_daily_pct_of_day_start": 0.01791,
+   "stand_down_prevents_breach": "NOT_NEEDED",
+   "stand_down_why": "even all stops at once stay inside the daily floor",
+   "flag": "ARTIFACT_PROXY",
+   "counted": false,
+   "artifact_why": "markout.json mean_slip_r is a unit artifact (markout.py:344-349 divides a price slip by account-money risk; 96% of it from a single fill; true ~+0.006R per trade, reports/markout_2026-10-20/README.md). Shown for reference only; never counted"
+  }
+ ],
+ "money_headroom": {
+  "status": "UNMEASURED",
+  "why": "no box-published E8 equity/day_start in this checkout (desks/mt5/reports/* and data/e8_guard_state.json are box-local)",
+  "room_to_daily_floor_frac": "UNMEASURED",
+  "room_to_static_floor_frac": "UNMEASURED",
+  "after_worst_case_daily_frac": "UNMEASURED",
+  "after_worst_case_static_frac": "UNMEASURED"
+ },
+ "box_state": {
+  "sources": {
+   "e8_guard_state": "read",
+   "E8_GUARD": "UNMEASURED: reports\\E8_GUARD.json absent or unreadable",
+   "E8_STATE": "UNMEASURED: reports\\E8_STATE.json absent or unreadable"
+  },
+  "equity": "UNMEASURED",
+  "day_start": "read"
+ },
+ "cross_account": {
+  "status": "UNMEASURED",
+  "why": "Fusion+E8 aggregate XAUUSD exposure needs both accounts' open positions; E8's are box-local and not in this checkout"
+ }
+}
