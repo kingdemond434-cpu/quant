@@ -147,7 +147,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-17T23:00:20.077397+00:00",
     "sleeve_id": "1a269f2517217b72418a",
-    "last_attempt_at": "2026-12-03T05:42:31+00:00",
+    "last_attempt_at": "2026-12-03T07:32:00+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -175,7 +175,7 @@
     "last_error_cleared": "no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-03T05:42:31+00:00"
+      "at": "2026-12-03T07:32:04+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -1163,7 +1163,7 @@
     "promoted_instant": true
   },
   "last_run": "2026-12-03",
-  "updated_at": "2026-12-03T07:17:56+00:00",
+  "updated_at": "2026-12-03T07:32:04+00:00",
   "configured_sleeves": 5935,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -29997,41 +29997,48 @@
   },
   "engine_pass": {
     "started_at": "2026-12-03T07:10:07+00:00",
-    "rows_reached": 7,
+    "rows_reached": 8,
     "rows": 5935,
     "complete": false,
+    "budget_s": 600.0,
+    "budget_exhausted": true,
+    "finished_at": "2026-12-03T07:32:04+00:00",
     "profile": {
-      "seconds": 2701.1,
-      "rows_timed": 7,
+      "seconds": 3548.6,
+      "rows_timed": 8,
       "phase_seconds": {
-        "backtest": 9.9,
+        "backtest": 11.3,
         "fetch": 61.7,
         "resolve": 0.2,
-        "signals": 11.3
+        "signals": 64.6
       },
       "phase_calls": {
-        "backtest": 7,
+        "backtest": 8,
         "fetch": 1,
-        "resolve": 7,
-        "signals": 7
+        "resolve": 8,
+        "signals": 8
       },
       "reused": {},
       "family_seconds": {
-        "session_range_breakout": 277.7,
+        "session_range_breakout": 1125.2,
         "clock_transition": 134.4,
         "mass_screen_clock": 10.4
       },
       "chart_seconds": {
-        "H1": 422.5
+        "H1": 1270.0
       },
       "slowest_rows": [
+        {
+          "key": "XAUUSD.asia#rr=1.5",
+          "seconds": 821.82
+        },
         {
           "key": "XAUUSD.asia#representation=price_only_rr=2.5_vol_filter=high",
           "seconds": 171.6
         },
         {
           "key": "XAUUSD.asia#rr=1.5_session=asia_vol_filter=high",
-          "seconds": 106.14
+          "seconds": 131.78
         },
         {
           "key": "XAUUSD.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_stamp_hour=23",
