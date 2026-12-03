@@ -141,7 +141,11 @@ DOOR_OWN_REFUSALS = frozenset({"duplicate_of_in_doubt", "in_doubt_venue_unreadab
 #: sends NOTHING for that caller -- opens, closes, stops and cancels alike, because on the wrong
 #: account even a "close" acts on positions this book does not own. A caller with no binding
 #: (the FTMO lanes, which bind their own account) is unaffected.
-CALLER_ACCOUNT: dict[str, str] = {"gateway": "fusion"}
+CALLER_ACCOUNT: dict[str, str] = {"gateway": "fusion",
+                                  # THE MIRROR IMAGE (Audit, 12-03): the FTMO lanes bind their
+                                  # account once per pass (`ftmo_follower.bound_account`); this
+                                  # re-reads it at every send, a second layer, not a replacement.
+                                  "ftmo_executor": "ftmo", "ftmo_follower": "ftmo"}
 ACCOUNT_BINDING_NAME = "ACCOUNT_BINDING.json"
 
 
@@ -153,7 +157,9 @@ def account_binding(mt5: Any, caller: str) -> tuple[str, str]:
     want = CALLER_ACCOUNT.get(str(caller or ""))
     if want is None:
         return "UNBOUND_CALLER", f"caller {caller!r} carries no account binding"
-    if want != "fusion":                                     # pragma: no cover - one binding today
+    if want == "ftmo":
+        return _ftmo_binding(mt5)
+    if want != "fusion":                                     # pragma: no cover - two readers
         return "ACCOUNT_UNDECLARED", f"no reader for account {want!r}"
     try:
         from mt5desk.decision_core import FUSION_LIVE_SERVER, fusion_live_login
@@ -202,6 +208,30 @@ def note_binding(caller: str, status: str, why: str, at: datetime,
         publish_binding(caller, status, why, at, log, since=st["since"], count=st["count"])
         st["written"] = at
     return changed
+
+
+def _ftmo_binding(mt5: Any) -> tuple[str, str]:
+    """The FTMO lanes' own binding (`prop.ftmo_follower.bound_account`: the declared login,
+    server and trade_mode equal the terminal's), read at the send. Never raises."""
+    try:
+        from prop.ftmo_follower import bound_account
+    except Exception as exc:
+        return "ACCOUNT_UNDECLARED", f"FTMO binding unreadable ({type(exc).__name__})"
+    try:
+        key, _decl, why = bound_account(mt5)
+    except Exception as exc:
+        return "ACCOUNT_UNREADABLE", f"FTMO binding raised ({type(exc).__name__})"
+    if key is not None:
+        return "OK", "the terminal is the declared FTMO account"
+    low = str(why)
+    if low.startswith("gold OCO identity"):
+        # The identity error's own text is not published: it may name what it could not key.
+        return "ACCOUNT_UNREADABLE", "gold OCO identity unavailable; the account cannot be keyed"
+    if "absent" in low or "unreadable" in low or "must " in low:
+        return "ACCOUNT_UNDECLARED", low
+    if "did not answer" in low:
+        return "ACCOUNT_UNREADABLE", low
+    return "ACCOUNT_MISMATCH", low
 
 
 def publish_binding(caller: str, status: str, why: str, at: datetime,

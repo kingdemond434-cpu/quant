@@ -122,8 +122,50 @@ def test_an_unreadable_declaration_module_sends_nothing(monkeypatch: pytest.Monk
 
 def test_an_unbound_caller_is_untouched() -> None:
     t = Terminal(server="FTMO-Demo")
-    door.guard(t, caller="ftmo_executor").order_send(_open())
+    door.guard(t, caller="probe_terminal").order_send(_open())
     assert len(t.sent) == 1
+
+
+@pytest.mark.parametrize("caller", ["ftmo_executor", "ftmo_follower"])
+def test_the_ftmo_lanes_re_read_their_binding_at_every_send(monkeypatch: pytest.MonkeyPatch,
+                                                            caller: str) -> None:
+    from prop import ftmo_follower as fw
+    answers = iter([("sha256:" + "a" * 16, {}, "account bound"),
+                    (None, {}, "the terminal is on another account than "
+                               "data/FTMO_LIVE_ACCOUNT.json declares; nothing is done")])
+    monkeypatch.setattr(fw, "bound_account", lambda mt5: next(answers))
+    t = Terminal(server="FTMO-Server2")
+    g = door.guard(t, caller=caller)
+    assert g.order_send(_open()).retcode == 10009              # bound: sent
+    res = g.order_send(_close())                               # switched under the lane: refused
+    assert res.door_refused and res.door_reason == "account_mismatch"
+    assert len(t.sent) == 1
+    assert door._BINDING_STATE[caller]["status"] == "ACCOUNT_MISMATCH"
+
+
+def test_an_unkeyable_ftmo_identity_is_unreadable_and_its_text_unpublished(
+        monkeypatch: pytest.MonkeyPatch) -> None:
+    from prop import ftmo_follower as fw
+    monkeypatch.setattr(fw, "bound_account",
+                        lambda mt5: (None, {}, "gold OCO identity: login 123 on FTMO-Server2"))
+    status, why = door.account_binding(Terminal(), "ftmo_executor")
+    assert status == "ACCOUNT_UNREADABLE" and "123" not in why and "Server2" not in why
+
+
+def test_an_undeclared_ftmo_account_sends_nothing(monkeypatch: pytest.MonkeyPatch) -> None:
+    from prop import ftmo_follower as fw
+    monkeypatch.setattr(fw, "ACCOUNT_FILE", Path("/nonexistent/FTMO_LIVE_ACCOUNT.json"))
+    t = Terminal(server="FTMO-Server2")
+    res = door.guard(t, caller="ftmo_executor").order_send(_open())
+    assert res.door_refused and t.sent == []
+    assert door._BINDING_STATE["ftmo_executor"]["status"] == "ACCOUNT_UNDECLARED"
+
+
+def test_the_ftmo_lanes_bind_through_the_door_with_their_own_caller_names() -> None:
+    assert door.CALLER_ACCOUNT["ftmo_executor"] == door.CALLER_ACCOUNT["ftmo_follower"] == "ftmo"
+    for rel, name in (("prop/ftmo_executor.py", "ftmo_executor"),
+                      ("prop/ftmo_follower.py", "ftmo_follower")):
+        assert f'_door.guard(mt5, caller="{name}"' in (DESK / rel).read_text("utf-8")
 
 
 def test_retried_refusals_are_one_ledger_row_and_a_count(_box: Path) -> None:
