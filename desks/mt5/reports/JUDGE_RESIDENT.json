@@ -12,15 +12,16 @@
  "consecutive_hangs": 3,
  "sweep_started_utc": "2026-12-03T00:02:39+00:00",
  "hang_limit_s": 64800.0,
- "heartbeat_utc": "2026-12-03T07:50:13+00:00",
+ "heartbeat_utc": "2026-12-03T08:05:00+00:00",
  "sweep_phase": {
   "pid": 30056,
   "sweep_started_utc": "2026-12-03T00:06:13+00:00",
   "phases": {
-   "plan": 17252.8
+   "plan": 17252.8,
+   "prewarm": 11075.0
   },
-  "phase": "prewarm",
-  "phase_started_utc": "2026-12-03T04:53:46+00:00",
+  "phase": "plan_handoff",
+  "phase_started_utc": "2026-12-03T07:58:21+00:00",
   "plan_steps": {
    "lane_and_docket": 84.8,
    "docket_grouping": 101.5,
@@ -28,10 +29,11 @@
    "preflight": 277.2,
    "cache_prune": 601.7,
    "order": 15834.4,
-   "yield_allocation": 125.4
+   "yield_allocation": 125.4,
+   "prewarm": 11075.0
   },
-  "plan_step": "prewarm",
-  "plan_step_started_utc": "2026-12-03T04:53:46+00:00",
+  "plan_step": "plan_handoff",
+  "plan_step_started_utc": "2026-12-03T07:58:21+00:00",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
@@ -77,12 +79,17 @@
      }
     },
     "prewarm": {
-     "samples": 1017,
+     "samples": 1077,
      "top": [
       {
        "stack": "threading.py:wait:373 < threading.py:wait:669 < _base.py:wait:299 < external_gauntlet.py:_prewarm_cache:2484 < external_gauntlet.py:main:4223 < external_gauntlet.py:run_sharded:5608",
-       "n": 1003,
-       "share": 0.986
+       "n": 1031,
+       "share": 0.957
+      },
+      {
+       "stack": "external_gauntlet.py:<genexpr>:2519 < external_gauntlet.py:_prewarm_cache:2519 < external_gauntlet.py:main:4223 < external_gauntlet.py:run_sharded:5608 < run_sharded_gauntlet.py:_sweep_logged:4002 < run_sharded_gauntlet.py:_sweep_once:3882",
+       "n": 29,
+       "share": 0.027
       },
       {
        "stack": "external_gauntlet.py:_submit_next:2423 < external_gauntlet.py:_prewarm_cache:2514 < external_gauntlet.py:main:4223 < external_gauntlet.py:run_sharded:5608 < run_sharded_gauntlet.py:_sweep_logged:4002 < run_sharded_gauntlet.py:_sweep_once:3882",
@@ -98,21 +105,35 @@
        "stack": "external_gauntlet.py:_prewarm_cache:2508 < external_gauntlet.py:main:4223 < external_gauntlet.py:run_sharded:5608 < run_sharded_gauntlet.py:_sweep_logged:4002 < run_sharded_gauntlet.py:_sweep_once:3882 < run_sharded_gauntlet.py:main:3861",
        "n": 2,
        "share": 0.002
-      },
-      {
-       "stack": "<frozen os>:__getitem__:709 < <frozen _collections_abc>:get:797 < external_gauntlet.py:_prewarm_cell_timeout_s:2337 < external_gauntlet.py:_prewarm_cache:2484 < external_gauntlet.py:main:4223 < external_gauntlet.py:run_sharded:5608",
-       "n": 1,
-       "share": 0.001
       }
      ],
      "process": {
-      "cpu_s": 83.1,
-      "page_faults": 3055399.0,
-      "read_bytes": 1468365.0,
-      "write_bytes": 3074826018.0,
-      "sampled_s": 10160.0,
+      "cpu_s": 92.1,
+      "page_faults": 3189689.0,
+      "read_bytes": 1476567.0,
+      "write_bytes": 3079790917.0,
+      "sampled_s": 10760.0,
       "rss_mb_max": 2744.1,
-      "cpu_share_of_wall": 0.008
+      "cpu_share_of_wall": 0.009
+     }
+    },
+    "plan_handoff": {
+     "samples": 17,
+     "top": [
+      {
+       "stack": "external_gauntlet.py:_pickle_atomic:5047 < external_gauntlet.py:_run_shards:5533 < external_gauntlet.py:main:4245 < external_gauntlet.py:run_sharded:5608 < run_sharded_gauntlet.py:_sweep_logged:4002 < run_sharded_gauntlet.py:_sweep_once:3882",
+       "n": 17,
+       "share": 1.0
+      }
+     ],
+     "process": {
+      "cpu_s": 8.8,
+      "page_faults": 114934.0,
+      "read_bytes": 1612.0,
+      "write_bytes": 18172528.0,
+      "sampled_s": 160.0,
+      "rss_mb_max": 835.3,
+      "cpu_share_of_wall": 0.055
      }
     }
    }
@@ -122,6 +143,6 @@
    "unique_cells": 1883328,
    "gate0_advance": 1862059
   },
-  "plan_last_marker": "  docket order: 172022 never-judged cell(s) first, then 278972 in symbol-rotation order"
+  "plan_last_marker": "PRE-WARM: 15 worker(s) warmed 4964 cell(s) in 11074s (0 already cached, 29 failed, 446001 not reached before the build budget); failures by kind {'CELL_TIMEOUT': 29}; ended deadline_grace_spent"
  }
 }
