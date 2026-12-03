@@ -2,20 +2,20 @@
  "pid": 1180,
  "started_utc": "2026-12-03T00:02:39+00:00",
  "task_limit_s": 0.0,
- "sweeps": 18,
+ "sweeps": 47,
  "failures": 1,
- "lane_held": 17,
+ "lane_held": 46,
  "hung_kills": 9,
- "busy_seconds": 33186.3,
+ "busy_seconds": 35386.6,
  "status": "SWEEPING",
  "longest_sweep_s": 305023.5,
  "consecutive_hangs": 4,
- "sweep_started_utc": "2026-12-03T09:35:33+00:00",
+ "sweep_started_utc": "2026-12-03T10:19:39+00:00",
  "hang_limit_s": 64800.0,
  "last_rc": 75,
- "last_sweep_s": 80.2,
- "uptime_s": 34358.1,
- "last_sweep_ended_utc": "2026-12-03T09:35:17+00:00",
+ "last_sweep_s": 69.0,
+ "uptime_s": 37005.1,
+ "last_sweep_ended_utc": "2026-12-03T10:19:23+00:00",
  "last_hung_utc": "2026-12-03T08:41:37+00:00",
  "killed_in_phase": {
   "pid": 30056,
@@ -160,48 +160,15 @@
   "outcome": "TIMED_OUT",
   "at_utc": "2026-12-03T08:56:55+00:00"
  },
- "heartbeat_utc": "2026-12-03T09:35:33+00:00",
+ "heartbeat_utc": "2026-12-03T10:20:09+00:00",
  "sweep_phase": {
-  "pid": 11528,
-  "sweep_started_utc": "2026-12-03T09:34:11+00:00",
-  "phases": {
-   "plan": 64.0
-  },
-  "phase": "done",
-  "phase_started_utc": "2026-12-03T09:35:15+00:00",
+  "pid": 19872,
+  "sweep_started_utc": "2026-12-03T10:20:05+00:00",
+  "phases": {},
+  "phase": "plan",
+  "phase_started_utc": "2026-12-03T10:20:05+00:00",
   "plan_steps": {},
   "plan_step": "lane_and_docket",
-  "plan_step_started_utc": "2026-12-03T09:34:11+00:00",
-  "wall_profile": {
-   "every_s": 10.0,
-   "depth": 6,
-   "authority": "report_only",
-   "phases": {
-    "plan": {
-     "samples": 6,
-     "top": [
-      {
-       "stack": "__init__.py:mkdir:1016 < job_lock.py:exclusive_job:605 < contextlib.py:__enter__:141 < external_gauntlet.py:run_sharded:5619 < run_sharded_gauntlet.py:_sweep_logged:4002 < run_sharded_gauntlet.py:_sweep_once:3882",
-       "n": 4,
-       "share": 0.667
-      },
-      {
-       "stack": "job_lock.py:_median_free:560 < job_lock.py:exclusive_job:581 < contextlib.py:__enter__:141 < external_gauntlet.py:run_sharded:5619 < run_sharded_gauntlet.py:_sweep_logged:4002 < run_sharded_gauntlet.py:_sweep_once:3882",
-       "n": 2,
-       "share": 0.333
-      }
-     ],
-     "process": {
-      "cpu_s": 0.0,
-      "page_faults": 2702.0,
-      "read_bytes": 202.0,
-      "write_bytes": 0.0,
-      "sampled_s": 50.0,
-      "rss_mb_max": 189.8,
-      "cpu_share_of_wall": 0.001
-     }
-    }
-   }
-  }
+  "plan_step_started_utc": "2026-12-03T10:20:05+00:00"
  }
 }

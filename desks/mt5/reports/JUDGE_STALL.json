@@ -1,53 +1,59 @@
 {
- "at": "2026-12-03T09:31:04+00:00",
+ "at": "2026-12-03T10:17:14+00:00",
  "incidents": {
   "no_verdict": {
    "open": true,
-   "hours": 43.88,
-   "why": "no new verdict for 43.9h (last 2026-12-01T13:38:30+00:00, gate_verdict_ledger.jsonl); limit 6h"
+   "hours": 44.65,
+   "why": "no new verdict for 44.6h (last 2026-12-01T13:38:30+00:00, gate_verdict_ledger.jsonl); limit 6h"
   },
   "first_verdicts_low": {
    "open": null,
    "floor": 100000,
-   "age_h": 9.48,
-   "why": "UNMEASURED: the rate in JUDGING_THROUGHPUT.json is 9.5h old (limit 6h)"
+   "age_h": 10.25,
+   "why": "UNMEASURED: the rate in JUDGING_THROUGHPUT.json is 10.2h old (limit 6h)"
   },
   "sweep_heartbeat_stale": {
    "open": false,
    "why": "sweep heartbeat status DEAD: not running"
   },
   "cores_idle": {
-   "open": null,
-   "low": null,
+   "open": false,
+   "low": true,
    "floor": 4.0,
    "docket_depth": null,
-   "busy_judge_cores": 0.09,
-   "busy_other_cores": 14.83,
-   "why": "UNMEASURED: judge at 0.09 cores, but neither a sweep in flight nor a readable queue depth says whether a docket is pending"
+   "busy_judge_cores": 0.78,
+   "busy_other_cores": 13.52,
+   "why": "judge tree at 0.78 cores (others 13.52) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 0.2h (limit 1h)",
+   "low_since": "2026-12-03T10:06:16+00:00",
+   "hours": 0.19
   },
   "resident_dead": {
    "open": false,
    "heartbeat_age_min": 0.1,
    "pid_alive": true,
-   "why": "resident BACKOFF pid 1180: heartbeat 0.1 min old (limit 10), pid alive"
+   "why": "resident SWEEPING pid 1180: heartbeat 0.1 min old (limit 10), pid alive"
   },
   "sweep_overdue": {
    "open": false,
-   "hours": 0.0,
-   "limit_h": 1.0,
-   "why": "0.0h since the last sweep ended (2026-12-03T09:30:58+00:00), status BACKOFF; limit 1h"
+   "hours": 0.07,
+   "limit_h": 25.59,
+   "why": "0.1h since the last sweep ended (2026-12-03T10:13:16+00:00), status SWEEPING; limit 25.59h"
   },
   "zero_judged_sweep": {
    "open": false,
    "why": "last sweep rc 75: not a completed sweep"
   },
   "sweep_dead": {
-   "open": false,
-   "why": "resident BACKOFF: no sweep in flight"
+   "open": true,
+   "pid": 27912,
+   "why": "sweep child pid 27912 NOT ALIVE"
   },
   "phase_overrun": {
    "open": false,
-   "why": "resident BACKOFF: no sweep in flight"
+   "phase": "done",
+   "hours": 0.07,
+   "known_phase": true,
+   "why": "sweep phase done has run 0.1h since 2026-12-03T10:13:14+00:00 (limit 1h)"
   },
   "host_unreadable": {
    "open": false,
@@ -58,7 +64,7 @@
    "incidents": [
     "first_verdicts_low"
    ],
-   "why": "first_verdicts_low UNMEASURED on 15/15 reads over 120 min: UNMEASURED: the rate in JUDGING_THROUGHPUT.json is 9.5h old (limit 6h)"
+   "why": "first_verdicts_low UNMEASURED on 18/18 reads over 120 min: UNMEASURED: the rate in JUDGING_THROUGHPUT.json is 10.2h old (limit 6h)"
   }
  },
  "thresholds": {
@@ -95,26 +101,22 @@
   "source": "gate_verdict_ledger.jsonl"
  },
  "resident": {
-  "status": "BACKOFF",
+  "status": "SWEEPING",
   "pid": 1180,
-  "heartbeat_utc": "2026-12-03T09:30:58+00:00",
-  "last_sweep_ended_utc": "2026-12-03T09:30:58+00:00",
+  "heartbeat_utc": "2026-12-03T10:17:07+00:00",
+  "last_sweep_ended_utc": "2026-12-03T10:13:16+00:00",
   "last_rc": 75
  },
  "host": "trading box",
  "page": {
-  "sent": true,
+  "sent": false,
   "open": [
    "inputs_unmeasured",
-   "no_verdict"
+   "no_verdict",
+   "sweep_dead"
   ],
   "opened": [],
   "reminded": [],
-  "resolved": [
-   "sweep_dead"
-  ],
-  "title": "JUDGE STALL RESOLVED: sweep_dead",
-  "armed": 0,
-  "delivered": 0
+  "resolved": []
  }
 }
