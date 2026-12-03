@@ -1,70 +1,73 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
+                    "STALLED shadow_cycle: pid 31252 alive 140m, TREE CPU +3.8s in 30m -- killed; next trigger resumes",
+                    "TASK CENSUS UNMEASURED: MT5-Shadow could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 134.4h old -- delivery is broken, the desk is not idle | unpushed local commits: 1652 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-11-24T20:30:48.6470691+01:00 ABORT: BLOCKED_AUTH -- box state did not reach origin/claude/llm-auto-upgrade-verify-gcjac3 (no usable git credential)",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 12.0h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: UNMEASURED -- no origin ref for this branch in this clone",
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 12.4h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is 0.0h old but origin\u0027s newest box-published state is 341.2h old -- delivery is broken, the desk is not idle",
                     "ALERTS NOT ARMED: STALLED pages reach no one",
-                    "FEED LAG: 14 CLOCKED symbol(s) \u003e6h stale: CADCHF,EURGBP,GBPUSD,NAS100,NZDCAD,NZDCHF,NZDJPY,US30,USCOCOA,USDCHF,XAGEUR,XAGUSD,XBRUSD,XTIUSD",
-                    "FEED LAG fixer: re-selected 14 symbol(s) in MarketWatch"
+                    "FEED LAG: 15 CLOCKED symbol(s) \u003e6h stale: CADCHF,GBPUSD,NAS100,NZDCAD,NZDCHF,NZDJPY,US30,USCOCOA,USDCHF,XAGEUR,XAGUSD,XBRUSD,XCUUSD,XNGUSD,XTIUSD",
+                    "FEED LAG fixer: re-selected 15 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
+                  "fail.MT5-Shadow":  {
+                                          "cpu":  -1,
+                                          "at":  "2026-12-03T11:20:11.4919549+01:00"
+                                      },
                   "qquant_gates.tree2.28580":  {
-                                                   "cpu":  10.5,
-                                                   "at":  "2026-12-03T10:50:15.6032604+01:00"
-                                               },
-                  "shadow_cycle.tree2.31252":  {
-                                                   "cpu":  379.984375,
-                                                   "at":  "2026-12-03T10:50:15.6032604+01:00"
+                                                   "cpu":  20.375,
+                                                   "at":  "2026-12-03T11:20:11.4919549+01:00"
                                                }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  63.5,
+    "free_gb":  64.8,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  46215,
+                   "free_phys_mb":  38268,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  11340,
+                                          "pid":  10468,
                                           "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  9341,
+                                          "commit_mb":  9342,
                                           "rss_mb":  13031
                                       },
                                       {
-                                          "pid":  29232,
+                                          "pid":  26016,
                                           "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  8863,
-                                          "rss_mb":  12142
+                                          "commit_mb":  7991,
+                                          "rss_mb":  6884
                                       },
                                       {
                                           "pid":  20140,
                                           "name":  "negative_knowledge.py",
                                           "commit_mb":  7753,
-                                          "rss_mb":  98
+                                          "rss_mb":  107
                                       },
                                       {
-                                          "pid":  26200,
-                                          "name":  "pf_allocator.py",
-                                          "commit_mb":  4275,
-                                          "rss_mb":  2825
+                                          "pid":  29232,
+                                          "name":  "prop_challenge_allocator.py",
+                                          "commit_mb":  7470,
+                                          "rss_mb":  8749
+                                      },
+                                      {
+                                          "pid":  18316,
+                                          "name":  "prop_challenge_allocator.py",
+                                          "commit_mb":  7465,
+                                          "rss_mb":  6362
                                       },
                                       {
                                           "pid":  6640,
                                           "name":  "python.exe",
-                                          "commit_mb":  3845,
-                                          "rss_mb":  105
-                                      },
-                                      {
-                                          "pid":  10956,
-                                          "name":  "terminal64.exe",
-                                          "commit_mb":  2973,
-                                          "rss_mb":  159
+                                          "commit_mb":  3816,
+                                          "rss_mb":  85
                                       }
                                   ],
-                   "free_commit_mb":  126287
+                   "free_commit_mb":  117772
                },
     "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-03T09:59:59.1506147Z"
+    "checked_at":  "2026-12-03T10:23:17.4972112Z"
 }
