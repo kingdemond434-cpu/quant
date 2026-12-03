@@ -2,20 +2,20 @@
  "pid": 1180,
  "started_utc": "2026-12-03T00:02:39+00:00",
  "task_limit_s": 0.0,
- "sweeps": 65,
+ "sweeps": 70,
  "failures": 1,
- "lane_held": 64,
+ "lane_held": 69,
  "hung_kills": 9,
- "busy_seconds": 36755.5,
+ "busy_seconds": 37721.9,
  "status": "SWEEPING",
  "longest_sweep_s": 305023.5,
  "consecutive_hangs": 4,
- "sweep_started_utc": "2026-12-03T10:47:02+00:00",
+ "sweep_started_utc": "2026-12-03T11:04:34+00:00",
  "hang_limit_s": 64800.0,
  "last_rc": 75,
- "last_sweep_s": 40.5,
- "uptime_s": 38647.9,
- "last_sweep_ended_utc": "2026-12-03T10:46:46+00:00",
+ "last_sweep_s": 56.3,
+ "uptime_s": 39700.7,
+ "last_sweep_ended_utc": "2026-12-03T11:04:19+00:00",
  "last_hung_utc": "2026-12-03T08:41:37+00:00",
  "killed_in_phase": {
   "pid": 30056,
@@ -160,40 +160,45 @@
   "outcome": "TIMED_OUT",
   "at_utc": "2026-12-03T08:56:55+00:00"
  },
- "heartbeat_utc": "2026-12-03T10:47:02+00:00",
+ "heartbeat_utc": "2026-12-03T11:04:59+00:00",
  "sweep_phase": {
-  "pid": 21524,
-  "sweep_started_utc": "2026-12-03T10:46:22+00:00",
+  "pid": 15564,
+  "sweep_started_utc": "2026-12-03T11:03:51+00:00",
   "phases": {
-   "plan": 23.5
+   "plan": 25.7
   },
   "phase": "done",
-  "phase_started_utc": "2026-12-03T10:46:45+00:00",
+  "phase_started_utc": "2026-12-03T11:04:17+00:00",
   "plan_steps": {},
   "plan_step": "lane_and_docket",
-  "plan_step_started_utc": "2026-12-03T10:46:22+00:00",
+  "plan_step_started_utc": "2026-12-03T11:03:51+00:00",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 2,
+     "samples": 3,
      "top": [
       {
        "stack": "job_lock.py:_median_free:560 < job_lock.py:exclusive_job:581 < contextlib.py:__enter__:141 < external_gauntlet.py:run_sharded:5619 < run_sharded_gauntlet.py:_sweep_logged:4002 < run_sharded_gauntlet.py:_sweep_once:3882",
        "n": 2,
-       "share": 1.0
+       "share": 0.667
+      },
+      {
+       "stack": "<frozen importlib._bootstrap_external>:get_data:953 < <frozen importlib._bootstrap_external>:get_code:854 < <frozen importlib._bootstrap_external>:exec_module:758 < <frozen importlib._bootstrap>:_load_unlocked:938 < <frozen importlib._bootstrap>:_find_and_load_unlocked:1342 < <frozen importlib._boot",
+       "n": 1,
+       "share": 0.333
       }
      ],
      "process": {
-      "cpu_s": 0.0,
-      "page_faults": 1286.0,
-      "read_bytes": 202.0,
-      "write_bytes": 0.0,
-      "sampled_s": 10.0,
-      "rss_mb_max": 189.2,
-      "cpu_share_of_wall": 0.002
+      "cpu_s": 1.6,
+      "page_faults": 9882.0,
+      "read_bytes": 8218194.0,
+      "write_bytes": 302.0,
+      "sampled_s": 20.0,
+      "rss_mb_max": 188.7,
+      "cpu_share_of_wall": 0.078
      }
     }
    }
