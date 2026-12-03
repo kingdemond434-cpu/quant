@@ -180,8 +180,33 @@ def account_binding(mt5: Any, caller: str) -> tuple[str, str]:
     return "OK", "the terminal is the declared Fusion live account"
 
 
+#: caller -> {"status", "since", "count", "written"}: this process's binding memory, so a
+#: refusal retried every pass is ONE ledger row per state change plus a count, and the report is
+#: written on a change or at most once a minute (Audit fix-forward, 12-03).
+_BINDING_STATE: dict[str, dict[str, Any]] = {}
+BINDING_REWRITE_S = 60.0
+
+
+def note_binding(caller: str, status: str, why: str, at: datetime,
+                 log: Callable[[str], None] | None = None) -> bool:
+    """Record one binding reading. True when the STATUS CHANGED for this caller (the caller then
+    writes its one ledger row); the report is rewritten on a change or after BINDING_REWRITE_S."""
+    st = _BINDING_STATE.get(caller)
+    changed = st is None or st["status"] != status
+    if changed:
+        st = {"status": status, "since": at, "count": 0, "written": None}
+        _BINDING_STATE[caller] = st
+    st["count"] += 1
+    stale = st["written"] is None or (at - st["written"]).total_seconds() >= BINDING_REWRITE_S
+    if changed or stale:
+        publish_binding(caller, status, why, at, log, since=st["since"], count=st["count"])
+        st["written"] = at
+    return changed
+
+
 def publish_binding(caller: str, status: str, why: str, at: datetime,
-                    log: Callable[[str], None] | None = None) -> None:
+                    log: Callable[[str], None] | None = None, *,
+                    since: datetime | None = None, count: int = 1) -> None:
     """reports/ACCOUNT_BINDING.json, whole or not at all. Never raises; never carries a login."""
     try:
         path = _data_dir().parent / "reports" / ACCOUNT_BINDING_NAME
@@ -190,6 +215,8 @@ def publish_binding(caller: str, status: str, why: str, at: datetime,
         try:
             tmp.write_text(json.dumps({"at": at.isoformat(timespec="seconds"), "caller": caller,
                                        "status": status, "why": why,
+                                       "since": (since or at).isoformat(timespec="seconds"),
+                                       "attempts_since": int(count),
                                        "sends": "allowed" if status in ("OK", "UNBOUND_CALLER")
                                        else "REFUSED"}, indent=1) + "\n", encoding="utf-8")
             os.replace(tmp, path)
@@ -538,15 +565,18 @@ def send(mt5: Any, request: Mapping[str, Any], *, caller: str = "",
     if bstatus not in ("OK", "UNBOUND_CALLER"):
         row.update({"door": "refused", "reason": "account_mismatch", "binding": bstatus,
                     "binding_why": bwhy, "retcode": None})
-        _emit(log, f"{where}: REFUSED -- {bstatus}: {bwhy}; nothing sent")
-        publish_binding(caller, bstatus, bwhy, t_now, log)
-        append_ledger(row, log=log)
+        if note_binding(caller, bstatus, bwhy, t_now, log):
+            # One ledger row and one log line per STATE CHANGE; the retries are counted in
+            # reports/ACCOUNT_BINDING.json (attempts_since), never a row each.
+            _emit(log, f"{where}: REFUSED -- {bstatus}: {bwhy}; nothing sent (further refusals "
+                       f"are counted in {ACCOUNT_BINDING_NAME})")
+            append_ledger(row, log=log)
         return DoorRefused(retcode=None, comment=f"order_door: {bstatus}", order=0, deal=0,
                            volume=0.0, price=0.0, door_refused=True,
                            door_reason="account_mismatch", door_own=True)
     if bstatus == "OK":
         row["binding"] = "OK"
-        publish_binding(caller, bstatus, bwhy, t_now, log)
+        note_binding(caller, bstatus, bwhy, t_now, log)
 
     if kind == OPEN and not (_num(req.get("sl")) or 0.0) > 0:
         # NOT a veto: recorded so a naked entry can never be invisible. Every lane on this desk
