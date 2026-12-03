@@ -12,7 +12,7 @@
  "consecutive_hangs": 3,
  "sweep_started_utc": "2026-12-03T00:02:39+00:00",
  "hang_limit_s": 64800.0,
- "heartbeat_utc": "2026-12-03T01:04:49+00:00",
+ "heartbeat_utc": "2026-12-03T01:35:29+00:00",
  "sweep_phase": {
   "pid": 30056,
   "sweep_started_utc": "2026-12-03T00:06:13+00:00",
@@ -34,42 +34,42 @@
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 334,
+     "samples": 514,
      "top": [
       {
        "stack": "judge_coverage.py:judged_index:987 < external_gauntlet.py:_really_judged:1958 < external_gauntlet.py:main:4021 < external_gauntlet.py:run_sharded:5608 < run_sharded_gauntlet.py:_sweep_logged:4002 < run_sharded_gauntlet.py:_sweep_once:3882",
-       "n": 198,
-       "share": 0.593
+       "n": 378,
+       "share": 0.735
       },
       {
        "stack": "__init__.py:unlink:1047 < external_gauntlet.py:_bounded_cache_prune:2193 < external_gauntlet.py:main:3989 < external_gauntlet.py:run_sharded:5608 < run_sharded_gauntlet.py:_sweep_logged:4002 < run_sharded_gauntlet.py:_sweep_once:3882",
        "n": 59,
-       "share": 0.177
+       "share": 0.115
       },
       {
        "stack": "core.py:read:1585 < core.py:read_table:1959 < parquet.py:read:265 < parquet.py:read_parquet:669 < external_gauntlet.py:_bars_for:481 < external_gauntlet.py:partition_at_economic_prior:988",
        "n": 6,
-       "share": 0.018
+       "share": 0.012
       },
       {
        "stack": "__init__.py:exists:676 < external_gauntlet.py:symbol_is_tradeable:934 < external_gauntlet.py:partition_at_economic_prior:980 < external_gauntlet.py:main:3947 < external_gauntlet.py:run_sharded:5608 < run_sharded_gauntlet.py:_sweep_logged:4002",
        "n": 5,
-       "share": 0.015
+       "share": 0.01
       },
       {
        "stack": "external_gauntlet.py:refill:3765 < external_gauntlet.py:iter_json_array:3799 < external_gauntlet.py:main:3842 < external_gauntlet.py:run_sharded:5608 < run_sharded_gauntlet.py:_sweep_logged:4002 < run_sharded_gauntlet.py:_sweep_once:3882",
        "n": 5,
-       "share": 0.015
+       "share": 0.01
       }
      ],
      "process": {
-      "cpu_s": 526.9,
-      "page_faults": 11490505.0,
-      "read_bytes": 8060057665.0,
-      "write_bytes": 296611.0,
-      "sampled_s": 3330.0,
+      "cpu_s": 540.5,
+      "page_faults": 11598064.0,
+      "read_bytes": 8209832970.0,
+      "write_bytes": 405845.0,
+      "sampled_s": 5130.0,
       "rss_mb_max": 3484.1,
-      "cpu_share_of_wall": 0.158
+      "cpu_share_of_wall": 0.105
      }
     }
    }

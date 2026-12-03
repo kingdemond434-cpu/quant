@@ -1,6 +1,6 @@
 {
  "schema": "backup_state/1",
- "at": "2026-12-03T01:02:36+00:00",
+ "at": "2026-12-03T01:31:01+00:00",
  "host": "vmi3571445",
  "last_backup_at": null,
  "last_restore_drill_at": null,
@@ -14,9 +14,9 @@
  },
  "offsite": {
   "job": "MT5-OffsiteBackup",
-  "state": "NOT_ARMED",
+  "state": "FAIL",
   "verdict": "UNMEASURED",
-  "at": "2026-12-02T17:43:01+00:00",
+  "at": "2026-12-02T23:43:06+00:00",
   "last_success_at": null,
   "last_check_at": null,
   "last_check_ok": null,
@@ -24,7 +24,7 @@
   "encrypted": true,
   "key_escrowed_off_box": false,
   "n_included": 7,
-  "n_missing": 1
+  "n_missing": 3
  },
  "ops_redundancy": {
   "state": "FAIL",

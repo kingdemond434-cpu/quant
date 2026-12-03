@@ -1,28 +1,24 @@
 {
- "ok": false,
- "running_sha": "a36220826c26cb641c4edaba276049e7485756ba",
- "release_sha": "3a5525afcf7f327715fe7a117a34cefab186b92d",
- "reason": "running a36220826c26 is the sealed code 3a5525afcf7f plus seal/state commits only (1 path(s)); money path drifted on disk: ['desks/mt5/mt5desk/engine.py', 'desks/mt5/research/pf_allocator.py', 'desks/mt5/research/shadow_forward.py']; the signed judge manifest on disk is not the one the release sealed",
- "age_h": 1.181,
+ "ok": true,
+ "running_sha": "2a539d55a13705ee222fa6de5ee1d169ac55a499",
+ "release_sha": "89f7202cb94abd0cb9bcf2d05b7dd2e9848fe391",
+ "reason": "running 2a539d55a137 is the sealed code 89f7202cb94a plus seal/state commits only (1 path(s))",
+ "age_h": 0.082,
  "stale": false,
  "measured": true,
  "stale_refuses": false,
  "source": "git",
- "release_id": "5b8d9df38eef",
+ "release_id": "fcdb8cefac20",
  "changed_paths": [],
- "drift": [
-  "desks/mt5/mt5desk/engine.py",
-  "desks/mt5/research/pf_allocator.py",
-  "desks/mt5/research/shadow_forward.py"
- ],
+ "drift": [],
  "report": [
   "survivor canon on disk differs from the sealed one (reported only)"
  ],
- "at": "2026-12-02T23:21:24+00:00",
+ "at": "2026-12-03T01:17:03+00:00",
  "tested_sha": "UNMEASURED",
  "tested_gates": "UNMEASURED",
- "allocator_certificate": "04949da40f51607a@2026-12-02T22:29:32.342972+00:00 proof=FAILED book=equal_weight",
+ "allocator_certificate": "cf09cb7ee4f07dc8@2026-12-03T00:44:18.905357+00:00 proof=FAILED book=posterior",
  "ci_run_id": "UNMEASURED",
- "allows_new_risk": false,
- "verdict": "REFUSED"
+ "allows_new_risk": true,
+ "verdict": "OK"
 }
