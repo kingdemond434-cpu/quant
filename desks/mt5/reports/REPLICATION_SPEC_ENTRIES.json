@@ -1,0 +1,43 @@
+{
+ "generated_utc": "2026-12-03T06:08:27+00:00",
+ "report_only": true,
+ "spec_file": "written_specs_p10.json",
+ "families_expected": [
+  "formula",
+  "clock_transition",
+  "cross_asset_residual",
+  "macro_conditional"
+ ],
+ "status": "VALID",
+ "families": [
+  {
+   "family": "formula",
+   "status": "WRITTEN",
+   "defaults": 8,
+   "certificates_at_write": 102,
+   "drift": "desks/mt5/mt5desk/family_formula.py moved 9edc383df6 -> 14bd661b5d; re-read family_formula against the text"
+  },
+  {
+   "family": "clock_transition",
+   "status": "WRITTEN",
+   "defaults": 9,
+   "certificates_at_write": 110,
+   "drift": "unchanged"
+  },
+  {
+   "family": "cross_asset_residual",
+   "status": "WRITTEN",
+   "defaults": 9,
+   "certificates_at_write": 363,
+   "drift": "desks/mt5/mt5desk/families_orthogonal.py moved 441c34c5ca -> 421ba9a194; re-read family_cross_asset_residual against the text"
+  },
+  {
+   "family": "macro_conditional",
+   "status": "WRITTEN",
+   "defaults": 7,
+   "certificates_at_write": 152,
+   "drift": "desks/mt5/mt5desk/families_orthogonal.py moved 441c34c5ca -> 421ba9a194; re-read family_macro_conditional against the text"
+  }
+ ],
+ "n_drifted": 3
+}

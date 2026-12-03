@@ -12,7 +12,7 @@
  "consecutive_hangs": 3,
  "sweep_started_utc": "2026-12-03T00:02:39+00:00",
  "hang_limit_s": 64800.0,
- "heartbeat_utc": "2026-12-03T05:49:58+00:00",
+ "heartbeat_utc": "2026-12-03T06:35:06+00:00",
  "sweep_phase": {
   "pid": 30056,
   "sweep_started_utc": "2026-12-03T00:06:13+00:00",
@@ -77,42 +77,42 @@
      }
     },
     "prewarm": {
-     "samples": 322,
+     "samples": 593,
      "top": [
       {
        "stack": "threading.py:wait:373 < threading.py:wait:669 < _base.py:wait:299 < external_gauntlet.py:_prewarm_cache:2484 < external_gauntlet.py:main:4223 < external_gauntlet.py:run_sharded:5608",
-       "n": 318,
+       "n": 586,
        "share": 0.988
+      },
+      {
+       "stack": "connection.py:_send_bytes:307 < connection.py:send_bytes:206 < process.py:wakeup:89 < process.py:submit:813 < external_gauntlet.py:_submit_next:2426 < external_gauntlet.py:_prewarm_cache:2514",
+       "n": 2,
+       "share": 0.003
+      },
+      {
+       "stack": "connection.py:_send_bytes:295 < connection.py:send_bytes:206 < process.py:wakeup:89 < process.py:submit:813 < external_gauntlet.py:_submit_next:2426 < external_gauntlet.py:_prewarm_cache:2514",
+       "n": 1,
+       "share": 0.002
       },
       {
        "stack": "external_gauntlet.py:_prewarm_cell_timeout_s:2336 < external_gauntlet.py:_prewarm_cache:2442 < external_gauntlet.py:main:4223 < external_gauntlet.py:run_sharded:5608 < run_sharded_gauntlet.py:_sweep_logged:4002 < run_sharded_gauntlet.py:_sweep_once:3882",
        "n": 1,
-       "share": 0.003
+       "share": 0.002
       },
       {
        "stack": "external_gauntlet.py:_submit_next:2423 < external_gauntlet.py:_prewarm_cache:2514 < external_gauntlet.py:main:4223 < external_gauntlet.py:run_sharded:5608 < run_sharded_gauntlet.py:_sweep_logged:4002 < run_sharded_gauntlet.py:_sweep_once:3882",
        "n": 1,
-       "share": 0.003
-      },
-      {
-       "stack": "threading.py:__init__:307 < threading.py:__init__:603 < _base.py:__init__:56 < _base.py:_create_and_install_waiters:153 < _base.py:wait:297 < external_gauntlet.py:_prewarm_cache:2484",
-       "n": 1,
-       "share": 0.003
-      },
-      {
-       "stack": "threading.py:__init__:307 < threading.py:__init__:603 < _base.py:__init__:56 < _base.py:_create_and_install_waiters:153 < _base.py:wait:299 < external_gauntlet.py:_prewarm_cache:2484",
-       "n": 1,
-       "share": 0.003
+       "share": 0.002
       }
      ],
      "process": {
-      "cpu_s": 37.8,
-      "page_faults": 1498197.0,
-      "read_bytes": 739680.0,
-      "write_bytes": 1607343769.0,
-      "sampled_s": 3210.0,
+      "cpu_s": 57.2,
+      "page_faults": 2164256.0,
+      "read_bytes": 1053376.0,
+      "write_bytes": 2242657695.0,
+      "sampled_s": 5920.0,
       "rss_mb_max": 2744.1,
-      "cpu_share_of_wall": 0.012
+      "cpu_share_of_wall": 0.01
      }
     }
    }

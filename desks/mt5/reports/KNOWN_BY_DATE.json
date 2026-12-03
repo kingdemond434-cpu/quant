@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-02T18:42:20+00:00",
+ "generated_utc": "2026-12-03T06:08:28+00:00",
  "trees": [
   "desks/mt5/research",
   "desks/mt5/mt5desk",
@@ -14,6 +14,7 @@
   "cross_asset_anchors",
   "eur_cot_blocked",
   "event_calendar",
+  "exotic_state_features",
   "fred_macro",
   "gdelt",
   "lbma_vaults",
@@ -24,14 +25,16 @@
   "shfe_gold",
   "spdr_gld_holdings",
   "swiss_customs_gold",
+  "tick_features",
   "tick_tape",
   "wgc_goldhub",
   "xauusd_scalp_bars"
  ],
- "readers": 72,
+ "readers": 77,
  "routed": {
   "desks/mt5/research/alt_proxies.py": [
-   "gdelt"
+   "gdelt",
+   "spdr_gld_holdings"
   ],
   "desks/mt5/research/causal_lab.py": [
    "cot",
@@ -82,6 +85,9 @@
   ],
   "desks/mt5/research/run_macro_conditioned_sweep.py": [
    "cross_asset_anchors"
+  ],
+  "desks/mt5/research/tick_features.py": [
+   "event_calendar"
   ],
   "desks/mt5/research/world_dataset_hunter.py": [
    "bis_eer",
@@ -194,6 +200,9 @@
    "desks/mt5/research/macro_region/mandate.py": [
     "cot"
    ],
+   "desks/mt5/research/macro_sources.py": [
+    "cross_asset_anchors"
+   ],
    "desks/mt5/research/miner_candidate_compiler.py": [
     "event_calendar"
    ],
@@ -206,6 +215,9 @@
    ],
    "desks/mt5/research/pit_audit.py": [
     "cot"
+   ],
+   "desks/mt5/research/rates_index_state.py": [
+    "macro_state"
    ],
    "desks/mt5/research/regime_allocation_contract.py": [
     "fred_macro"
@@ -286,6 +298,15 @@
     "basis": "maps families to data paths to test existence; reads no values",
     "assumed": false
    },
+   "desks/mt5/research/source_conversion.py": {
+    "sources": [
+     "cot_fx",
+     "macro_state"
+    ],
+    "route": "mention",
+    "basis": "FIXED_PATHS maps each family's source to its data paths and tests only that they exist (source_inventory); it reads no COT or macro values and joins nothing to a bar",
+    "assumed": false
+   },
    "desks/mt5/research/south_america_interaction.py": {
     "sources": [
      "cot"
@@ -300,6 +321,14 @@
     ],
     "route": "live_read",
     "basis": "counts series in the current snapshot for a coverage score; no bar join",
+    "assumed": false
+   },
+   "desks/mt5/mt5desk/cot_contracts.py": {
+    "sources": [
+     "cot_fx"
+    ],
+    "route": "mention",
+    "basis": "the one symbol -> CFTC contract table (market names, codes, slugs); pure data, standard library only, reads no COT values and joins nothing. Its readers (fetch_cot, the zcache builder, mt5desk.data) load COT through the loaders that apply COT_RELEASE_LAG_DAYS",
     "assumed": false
    },
    "desks/mt5/mt5desk/macro_view.py": {
@@ -358,14 +387,14 @@
   ]
  },
  "accounting": {
-  "readers": 72,
-  "joining": 19,
-  "joining_routed": 19,
-  "no_join_routed_in_code": 38,
-  "no_join_declared": 13,
+  "readers": 77,
+  "joining": 20,
+  "joining_routed": 20,
+  "no_join_routed_in_code": 40,
+  "no_join_declared": 15,
   "undeclared": 2,
   "offenders": 0,
-  "routed_or_declared": 70
+  "routed_or_declared": 75
  },
  "floor": [],
  "arrived": [],

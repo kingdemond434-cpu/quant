@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-02T18:42:20+00:00",
+ "generated_utc": "2026-12-03T06:08:29+00:00",
  "publication_lags": {
   "bis_eer": {
    "lag_s": 1728000,
@@ -43,6 +43,12 @@
    "basis": "assumed, conservative: a calendar is published ahead of the event, so the schedule is known before it; a DAY-precision `event_date` anchors the reaction window at 00:00 and is the flagged risk",
    "assumed": true,
    "knowledge_column": "event_date"
+  },
+  "exotic_state_features": {
+   "lag_s": 0,
+   "valid": "the broker day whose signals are summed",
+   "basis": "stamped the start of the next broker day, after every close it sums; post-sample days only (gated_at + 3h)",
+   "knowledge_column": "available_time"
   },
   "fred_macro": {
    "lag_s": 97200,
@@ -97,6 +103,12 @@
    "lag_s": 2160000,
    "valid": "reference month end",
    "basis": "FOCBS monthly trade data, about three weeks after month end"
+  },
+  "tick_features": {
+   "lag_s": 0,
+   "valid": "end of the hour / post-release window summarised",
+   "basis": "stamped at the instant the last tick it summarises could be seen; trailing windows over strictly earlier rows only (tick_features.KNOWLEDGE_RULE)",
+   "knowledge_column": "available_time"
   },
   "tick_tape": {
    "lag_s": 0,
