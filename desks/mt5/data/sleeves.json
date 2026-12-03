@@ -550,13 +550,13 @@
         "direction": "family returns list[Signal]; each signal carries its own side, so no direction is assumed by this row"
       },
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of ['audchf_overnight_gap_decay_asia_p_44136fa355b3678a', 'audchf|overnight_gap_decay|asia', 'audchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of ['audchf_overnight_gap_decay_asia_p_44136fa355b3678a', 'audchf|overnight_gap_decay|asia', 'audchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'carry', not 'overnight_gap_decay'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
       "admit_streak": 0,
       "restored_at": "2026-12-02T21:58:09+00:00",
@@ -7837,13 +7837,13 @@
         "direction": "family returns list[Signal]; each signal carries its own side, so no direction is assumed by this row"
       },
       "admission": {
-        "status": "STANDBY",
+        "status": "UNMEASURED",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
-        "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['gbpchf_formula_asia_p_1438f41876142275', 'gbpchf|formula|asia', 'gbpchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['gbpchf_formula_asia_p_1438f41876142275', 'gbpchf|formula|asia', 'gbpchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
       "admit_streak": 0,
       "canonical_identity": "gbpchf|formula|asia",
@@ -7912,7 +7912,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_23bfd695203b99b4' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -7984,7 +7984,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_98222c4efafe0748' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -34557,7 +34557,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_3deb33132d59a3aa' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -34629,7 +34629,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_449c3280438f8a09' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -34701,7 +34701,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_5f84a1eb52b3deb7' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -34773,7 +34773,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_7e4cd1775e8c1a48' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -34845,7 +34845,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_fab62283ef2e8f4f' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -36505,11 +36505,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.060794,
+        "heat_earned": 0.052853,
         "joined": "joined on 'cadchf|formula|asia' (funded book)",
-        "allocator_heat": 0.060794,
+        "allocator_heat": 0.052853,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 6.08% heat; the allocator's current solve gives this sleeve 6.08% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'cadchf|formula|asia' (funded book))"
+        "why": "already funded by the allocator at 5.29% heat; the allocator's current solve gives this sleeve 5.29% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'cadchf|formula|asia' (funded book))"
       },
       "admit_streak": 1,
       "canonical_identity": "cadchf|formula|asia",
@@ -36579,11 +36579,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.060794,
+        "heat_earned": 0.052853,
         "joined": "joined on 'cadchf|formula|asia' (funded book)",
-        "allocator_heat": 0.060794,
+        "allocator_heat": 0.052853,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 6.08% heat; the allocator's current solve gives this sleeve 6.08% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'cadchf|formula|asia' (funded book))"
+        "why": "already funded by the allocator at 5.29% heat; the allocator's current solve gives this sleeve 5.29% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'cadchf|formula|asia' (funded book))"
       },
       "admit_streak": 1,
       "canonical_identity": "cadchf|formula|asia",
@@ -36653,11 +36653,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.060794,
+        "heat_earned": 0.052853,
         "joined": "joined on 'cadchf|formula|asia' (funded book)",
-        "allocator_heat": 0.060794,
+        "allocator_heat": 0.052853,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 6.08% heat; the allocator's current solve gives this sleeve 6.08% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'cadchf|formula|asia' (funded book))"
+        "why": "already funded by the allocator at 5.29% heat; the allocator's current solve gives this sleeve 5.29% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'cadchf|formula|asia' (funded book))"
       },
       "admit_streak": 1,
       "canonical_identity": "cadchf|formula|asia",
@@ -37944,7 +37944,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_0ff78ed4867fd89f' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -38016,7 +38016,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_a372bfca96506f01' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -38054,9 +38054,9 @@
         "timeframe": "H1"
       },
       "lot": "auto_ramp",
-      "risk_frac": 0.0,
-      "status": "STANDBY",
-      "risk_frac_source": "none",
+      "risk_frac": 0.0158,
+      "status": "LIVE",
+      "risk_frac_source": "allocator_marginal",
       "certificate": {
         "source": "UNIVERSAL_SURVIVORS",
         "cell": "external.GBPCHF.formula.p=a8eb157690a3d2f8",
@@ -38083,25 +38083,27 @@
         "direction": "family returns list[Signal]; each signal carries its own side, so no direction is assumed by this row"
       },
       "admission": {
-        "status": "STANDBY",
-        "risk_frac": 0.0,
-        "streak": 0,
+        "status": "LIVE",
+        "risk_frac": 0.0158,
+        "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
-        "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
+        "heat_earned": 0.0158,
+        "joined": "joined on 'gbpchf_formula_asia_p_a8eb157690a3d2f8' (funded book)",
+        "allocator_heat": 0.0158,
+        "written_at_promoter_ceiling": false,
+        "why": "already funded by the allocator at 1.58% heat; the allocator's current solve gives this sleeve 1.58% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'gbpchf_formula_asia_p_a8eb157690a3d2f8' (funded book))"
       },
-      "admit_streak": 0,
+      "admit_streak": 1,
       "canonical_identity": "gbpchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "restored_at": "2026-12-02T22:48:01+00:00",
+      "restored_at": "2026-12-03T13:08:31+00:00",
       "restored_by": "heal_silent_demotions",
       "policy_retirement": {
         "retired_at": "2026-09-26T17:58:54+00:00",
         "retire_reason": "GBPCHF is outside the live sleeve universe ['USDJPY', 'XAUUSD'] -- principal 2026-09-24: the gold-only restriction on the live account is LIFTED (it existed because gold was the profitable book, not because gold was the only permitted instrument); the 'discovered' family ban STANDS permanently; add ONE yen cross -- the best of the four on maximum growth -- rather than all four, because EURJPY/GBPJPY correlate +0.891 and four yen crosses are barely two independent bets, while gold against that block is -0.117",
         "retired_by": "live_policy"
       },
-      "restore_reason": "the live policy that retired this row no longer refuses it; capital is the allocator's decision on the streak",
+      "restore_reason": "already funded by the allocator at 1.58% heat; the allocator's current solve gives this sleeve 1.58% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'gbpchf_formula_asia_p_a8eb157690a3d2f8' (funded book))",
       "restored_from": "STANDBY",
       "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
       "cost_hash": "716d83bce51ca0f2",
@@ -38111,9 +38113,7 @@
         "ok": true,
         "problems": []
       },
-      "admit_scan": "2026-12-03T01:17:38.794197+00:00",
-      "demoted_at": "2026-12-03T11:59:51+00:00",
-      "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
+      "admit_scan": "2026-12-03T01:17:38.794197+00:00"
     },
     {
       "name": "gbpchf_formula_asia_p_ae824242c174aa2a",
@@ -38160,7 +38160,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_ae824242c174aa2a' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -52539,7 +52539,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_494964b273059ae1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -52611,7 +52611,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_5f13d684f7dd61a0' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -52683,7 +52683,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_7482ae13f4fdf515' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -52755,7 +52755,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_832ecb9b202233cd' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -52827,7 +52827,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_99418fd16389ad7b' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -52899,7 +52899,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_a2c1be5ce222fa45' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -52971,7 +52971,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_abecc0e93287a4f5' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -53043,7 +53043,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_c93d27417f9fe733' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -53115,7 +53115,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_cde77829782fd6cd' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -53187,7 +53187,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_d3de6cd540c4d657' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -53259,7 +53259,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_d6d30ff9808fb230' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -53331,7 +53331,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_d958ae4f491c1cd5' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -53403,7 +53403,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpchf_formula_asia_p_f5b697dc3ae02496' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "admit_streak": 0,
@@ -62259,13 +62259,13 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "STANDBY",
+        "status": "UNMEASURED",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.0,
-        "joined": "joined on 'gbpchf|formula|asia' (zeroed by this solve)",
-        "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"gbpchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\", 'gbpchf|formula|asia', 'gbpchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"gbpchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\", 'gbpchf|formula|asia', 'gbpchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
       "status": "STANDBY",
       "promoted_at": "2026-12-02T21:58:27+00:00",
@@ -82206,13 +82206,13 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "STANDBY",
+        "status": "UNMEASURED",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.0,
-        "joined": "joined on 'audcad|mass_screen_clock|asia' (zeroed by this solve)",
-        "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audcad.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1', 'audcad|mass_screen_clock|asia', 'audcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audcad.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1', 'audcad|mass_screen_clock|asia', 'audcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
       "status": "STANDBY",
       "promoted_at": "2026-12-02T22:05:59+00:00",
@@ -93047,7 +93047,7 @@
       "restored_by": "heal_silent_demotions",
       "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
       "cost_hash": "9506bfab1579b877",
-      "cost_basis_source": "clock identity XAUUSD.london_am@M15#atr_n=20_rr=3.0_session=london",
+      "cost_basis_source": "row",
       "artifact": {
         "version_hash": "484e58ad9414efc8",
         "ok": true,

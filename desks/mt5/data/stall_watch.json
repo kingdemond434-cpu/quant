@@ -2,69 +2,66 @@
     "state_flow":  "STALLED",
     "actions":  [
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 134.4h old -- delivery is broken, the desk is not idle | unpushed local commits: 1652 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-11-24T20:30:48.6470691+01:00 ABORT: BLOCKED_AUTH -- box state did not reach origin/claude/llm-auto-upgrade-verify-gcjac3 (no usable git credential)",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 14.4h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 343.2h old -- delivery is broken, the desk is not idle",
+                    "STATE FLOW PAGED: BOX STATE METER SILENT (still METER_SILENT after 6h; delivered 1 of  armed)",
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 14.9h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 343.7h old -- delivery is broken, the desk is not idle",
                     "ALERTS NOT ARMED: STALLED pages reach no one",
-                    "FEED LAG: 18 CLOCKED symbol(s) \u003e6h stale: EURNZD,FRA40,GBPAUD,GBPCAD,GBPCHF,GBPJPY,GBPNZD,GBPUSD,NAS100,NZDCAD,NZDCHF,NZDJPY,US30,USCOCOA,XBRUSD,XCUUSD,XNGUSD,XTIUSD",
-                    "FEED LAG fixer: re-selected 18 symbol(s) in MarketWatch"
+                    "FEED LAG: 17 CLOCKED symbol(s) \u003e6h stale: FRA40,GBPAUD,GBPCAD,GBPCHF,GBPJPY,GBPNZD,GBPUSD,NAS100,NZDCAD,NZDCHF,NZDJPY,US30,USCOCOA,XBRUSD,XCUUSD,XNGUSD,XTIUSD",
+                    "FEED LAG fixer: re-selected 17 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "shadow_cycle.tree2.32188":  {
-                                                   "cpu":  28.84375,
-                                                   "at":  "2026-12-03T13:20:46.3437990+01:00"
-                                               },
-                  "moat_silver.tree2.27928":  {
-                                                  "cpu":  212.171875,
-                                                  "at":  "2026-12-03T13:20:46.3437990+01:00"
-                                              }
+                  "shadow_cycle.tree2.19232":  {
+                                                   "cpu":  2.15625,
+                                                   "at":  "2026-12-03T13:50:02.8148924+01:00"
+                                               }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  60,
+    "free_gb":  56.4,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  14188,
+                   "free_phys_mb":  63639,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  22652,
-                                          "name":  "git.exe",
-                                          "commit_mb":  12335,
-                                          "rss_mb":  24364
-                                      },
-                                      {
                                           "pid":  10360,
                                           "name":  "git.exe",
                                           "commit_mb":  12331,
-                                          "rss_mb":  98
-                                      },
-                                      {
-                                          "pid":  18292,
-                                          "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  9517,
-                                          "rss_mb":  13317
-                                      },
-                                      {
-                                          "pid":  4548,
-                                          "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  8007,
-                                          "rss_mb":  6901
+                                          "rss_mb":  1139
                                       },
                                       {
                                           "pid":  20140,
                                           "name":  "negative_knowledge.py",
                                           "commit_mb":  7753,
-                                          "rss_mb":  99
+                                          "rss_mb":  127
                                       },
                                       {
-                                          "pid":  17928,
+                                          "pid":  856,
                                           "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  7486,
-                                          "rss_mb":  6335
+                                          "commit_mb":  7394,
+                                          "rss_mb":  8467
+                                      },
+                                      {
+                                          "pid":  20168,
+                                          "name":  "run_sharded_gauntlet.py",
+                                          "commit_mb":  5723,
+                                          "rss_mb":  98
+                                      },
+                                      {
+                                          "pid":  6640,
+                                          "name":  "python.exe",
+                                          "commit_mb":  3654,
+                                          "rss_mb":  105
+                                      },
+                                      {
+                                          "pid":  10956,
+                                          "name":  "terminal64.exe",
+                                          "commit_mb":  2720,
+                                          "rss_mb":  241
                                       }
                                   ],
-                   "free_commit_mb":  67846
+                   "free_commit_mb":  117860
                },
     "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-03T12:23:53.5413103Z"
+    "checked_at":  "2026-12-03T12:50:44.1285684Z"
 }
