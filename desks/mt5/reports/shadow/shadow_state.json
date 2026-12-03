@@ -147,7 +147,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-17T23:00:20.077397+00:00",
     "sleeve_id": "1a269f2517217b72418a",
-    "last_attempt_at": "2026-12-03T07:32:00+00:00",
+    "last_attempt_at": "2026-12-03T07:43:00+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -175,7 +175,7 @@
     "last_error_cleared": "no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-03T07:32:04+00:00"
+      "at": "2026-12-03T07:43:01+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -408,7 +408,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-17T23:00:20.156721+00:00",
     "sleeve_id": "36b5e66267a75f0f84c3",
-    "last_attempt_at": "2026-12-03T05:42:51+00:00",
+    "last_attempt_at": "2026-12-03T07:44:53+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -433,7 +433,7 @@
     "last_error_cleared": "no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-03T05:42:51+00:00"
+      "at": "2026-12-03T07:44:55+00:00"
     },
     "last_error": "OSError: [Errno 28] No space left on device",
     "last_error_at": "2026-11-20T17:37:11+00:00",
@@ -1163,7 +1163,7 @@
     "promoted_instant": true
   },
   "last_run": "2026-12-03",
-  "updated_at": "2026-12-03T07:32:04+00:00",
+  "updated_at": "2026-12-03T07:44:55+00:00",
   "configured_sleeves": 5935,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -29996,69 +29996,70 @@
     "certificate_at_revival": null
   },
   "engine_pass": {
-    "started_at": "2026-12-03T07:10:07+00:00",
-    "rows_reached": 8,
+    "started_at": "2026-12-03T07:40:35+00:00",
+    "rows_reached": 9,
     "rows": 5935,
     "complete": false,
-    "budget_s": 600.0,
-    "budget_exhausted": true,
-    "finished_at": "2026-12-03T07:32:04+00:00",
     "profile": {
-      "seconds": 3548.6,
-      "rows_timed": 8,
+      "seconds": 284.3,
+      "rows_timed": 9,
       "phase_seconds": {
-        "backtest": 11.3,
-        "fetch": 61.7,
-        "resolve": 0.2,
-        "signals": 64.6
+        "backtest": 0.9,
+        "fetch": 77.2,
+        "resolve": 0.1,
+        "signals": 0.3
       },
       "phase_calls": {
-        "backtest": 8,
+        "backtest": 9,
         "fetch": 1,
-        "resolve": 8,
-        "signals": 8
+        "resolve": 9,
+        "signals": 9
       },
       "reused": {},
       "family_seconds": {
-        "session_range_breakout": 1125.2,
-        "clock_transition": 134.4,
-        "mass_screen_clock": 10.4
+        "session_range_breakout": 137.1,
+        "clock_transition": 105.6,
+        "mass_screen_clock": 16.3
       },
       "chart_seconds": {
-        "H1": 1270.0
+        "H1": 258.9
       },
       "slowest_rows": [
         {
-          "key": "XAUUSD.asia#rr=1.5",
-          "seconds": 821.82
-        },
-        {
-          "key": "XAUUSD.asia#representation=price_only_rr=2.5_vol_filter=high",
-          "seconds": 171.6
-        },
-        {
-          "key": "XAUUSD.asia#rr=1.5_session=asia_vol_filter=high",
-          "seconds": 131.78
+          "key": "XAUUSD.asia#rr=1.5_wait_bars=8",
+          "seconds": 114.85
         },
         {
           "key": "XAUUSD.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_stamp_hour=23",
-          "seconds": 102.41
-        },
-        {
-          "key": "XAUUSD.clock_transition.asia#label=broker_rollover_stamp_hour=23",
-          "seconds": 17.12
+          "seconds": 91.51
         },
         {
           "key": "XAUUSD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=2_hour=23_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
-          "seconds": 10.39
+          "seconds": 16.28
+        },
+        {
+          "key": "XAUUSD.asia#representation=price_only_rr=2.5_vol_filter=high",
+          "seconds": 16.21
         },
         {
           "key": "XAUUSD.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_side=1_stamp_hour=1",
-          "seconds": 8.08
+          "seconds": 7.6
         },
         {
           "key": "XAUUSD.clock_transition.asia#hold_bars=2_label=cash_equity_close_lead_bars=2_mode=out_of_stamp_hour=23",
-          "seconds": 6.78
+          "seconds": 4.01
+        },
+        {
+          "key": "XAUUSD.asia#rr=1.5",
+          "seconds": 3.29
+        },
+        {
+          "key": "XAUUSD.asia#rr=1.5_session=asia_vol_filter=high",
+          "seconds": 2.71
+        },
+        {
+          "key": "XAUUSD.clock_transition.asia#label=broker_rollover_stamp_hour=23",
+          "seconds": 2.45
         }
       ]
     }
@@ -33333,7 +33334,7 @@
     "n_historical": 24,
     "broker_offset_h": 0.0,
     "sleeve_id": "9fef9fdbddc5f6b97616",
-    "last_attempt_at": "2026-12-03T07:16:28+00:00",
+    "last_attempt_at": "2026-12-03T07:42:57+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -33350,7 +33351,7 @@
     "e_status": "UNMEASURED: 9/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-03T07:17:56+00:00"
+      "at": "2026-12-03T07:42:57+00:00"
     },
     "last_error_seen_at": null,
     "last_error_cleared": "no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
@@ -40233,7 +40234,7 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 24.0->24.0 spread per lot; round-trip charge 24.1704->24.1704 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "13baf8d3d9d396017227",
-    "last_attempt_at": "2026-12-03T07:12:43+00:00",
+    "last_attempt_at": "2026-12-03T07:42:12+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -40264,7 +40265,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-03T07:12:43+00:00"
+      "at": "2026-12-03T07:42:12+00:00"
     }
   },
   "GBPJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 5], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -62255,7 +62256,7 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 24.0->24.0 spread per lot; round-trip charge 24.1704->24.1704 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "6e0761c4ff907d66a660",
-    "last_attempt_at": "2026-12-03T07:13:18+00:00",
+    "last_attempt_at": "2026-12-03T07:42:38+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -62286,7 +62287,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-03T07:13:18+00:00"
+      "at": "2026-12-03T07:42:38+00:00"
     }
   },
   "AUDJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
@@ -67992,7 +67993,7 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 24.0->24.0 spread per lot; round-trip charge 24.1704->24.1704 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "4ce5f15359260372a4d4",
-    "last_attempt_at": "2026-12-03T07:13:08+00:00",
+    "last_attempt_at": "2026-12-03T07:42:22+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -68023,7 +68024,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-03T07:13:08+00:00"
+      "at": "2026-12-03T07:42:22+00:00"
     }
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -81882,7 +81883,7 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 24.0->4.0 spread per lot; round-trip charge 24.1704->6.9058 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "e15301fd40fa21a4473d",
-    "last_attempt_at": "2026-12-03T07:15:56+00:00",
+    "last_attempt_at": "2026-12-03T07:42:55+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -81906,7 +81907,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-03T07:15:56+00:00"
+      "at": "2026-12-03T07:42:55+00:00"
     }
   },
   "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPMXN": {
@@ -127423,7 +127424,7 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 24.0->24.0 spread per lot; round-trip charge 24.1704->24.1704 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "d67174b7c01654a4fe40",
-    "last_attempt_at": "2026-12-03T07:12:51+00:00",
+    "last_attempt_at": "2026-12-03T07:42:20+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -127454,7 +127455,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-03T07:12:51+00:00"
+      "at": "2026-12-03T07:42:20+00:00"
     }
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -132156,7 +132157,7 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 24.0->24.0 spread per lot; round-trip charge 24.1704->24.1704 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "f9ee4c7d5896ff151392",
-    "last_attempt_at": "2026-12-03T07:12:35+00:00",
+    "last_attempt_at": "2026-12-03T07:42:06+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -132187,7 +132188,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-03T07:12:35+00:00"
+      "at": "2026-12-03T07:42:06+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {

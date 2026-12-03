@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T06:22:38+00:00",
+  "updated_at": "2026-12-03T07:38:36+00:00",
   "configured_sleeves": 1243,
   "represented_sleeves": 1243,
   "certified_sleeves_total": 6135,
@@ -12,17 +12,17 @@
   },
   "certified_non_exotic_total": 6135,
   "clock_rotation": {
-    "at": "2026-12-03T05:45:28+00:00",
+    "at": "2026-12-03T07:32:25+00:00",
     "n_clocks": 5935,
-    "reached_this_pass": 11,
-    "rows_reached": 11,
+    "reached_this_pass": 8,
+    "rows_reached": 8,
     "pass_complete": false,
     "never_evaluated": 4595,
     "budget_s": 600.0,
-    "elapsed_s": 709.4,
-    "est_passes_per_full_rotation": 540,
-    "oldest_age_h": 375.727,
-    "median_age_h": 11.744,
+    "elapsed_s": 1338.4,
+    "est_passes_per_full_rotation": 742,
+    "oldest_age_h": 377.51,
+    "median_age_h": 13.527,
     "next_cursor_symbol": "XAUUSD",
     "priority_source": "FORWARD_SLOT_RANKER.json at 2026-12-02T17:29:18.532602+00:00 (12360 ranked clocks)",
     "excluded": {
@@ -50,7 +50,7 @@
       "PROMOTION CANDIDATE": 507
     },
     "age_measured": 976,
-    "median_age_days": 0.536,
+    "median_age_days": 0.588,
     "mature_14d_without_trade": 44,
     "fresh_attempts": 1,
     "naturally_inactive": 0,
@@ -104,84 +104,72 @@
     "4760 certified sleeve(s)"
   ],
   "errors": {},
-  "seconds": 3149.598,
+  "seconds": 3948.673,
   "stage_seconds": {
-    "scalp_bar_refresh": 24.5,
-    "external_state_reconcile": 2.2,
-    "legacy_shadow": 943.9,
-    "scalp_shadow": 1047.9,
-    "qquant_shadow": 226.5,
-    "exotic_archive": 57.2,
-    "promoter": 0.1
+    "scalp_bar_refresh": 0.0,
+    "external_state_reconcile": 4.2,
+    "legacy_shadow": 3609.8,
+    "scalp_shadow": 238.1,
+    "qquant_shadow": 13.8,
+    "exotic_archive": 45.8,
+    "promoter": 0.0
   },
   "engine_profile": {
-    "seconds": 858.7,
-    "rows_timed": 11,
+    "seconds": 3548.6,
+    "rows_timed": 8,
     "phase_seconds": {
-      "backtest": 2.9,
-      "fetch": 29.8,
-      "resolve": 0.0,
-      "signals": 2.0
+      "backtest": 11.3,
+      "fetch": 61.7,
+      "resolve": 0.2,
+      "signals": 64.6
     },
     "phase_calls": {
-      "backtest": 11,
+      "backtest": 8,
       "fetch": 1,
-      "resolve": 11,
-      "signals": 11
+      "resolve": 8,
+      "signals": 8
     },
     "reused": {},
     "family_seconds": {
-      "session_range_breakout": 194.5,
-      "clock_transition": 152.5,
-      "mass_screen_clock": 59.8
+      "session_range_breakout": 1125.2,
+      "clock_transition": 134.4,
+      "mass_screen_clock": 10.4
     },
     "chart_seconds": {
-      "H1": 406.9
+      "H1": 1270.0
     },
     "slowest_rows": [
       {
-        "key": "XAUUSD.asia",
-        "seconds": 83.29
-      },
-      {
-        "key": "XAUUSD.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_side=1_stamp_hour=1",
-        "seconds": 62.69
-      },
-      {
-        "key": "XAUUSD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=2_hour=23_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
-        "seconds": 59.83
-      },
-      {
-        "key": "XAUUSD.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_stamp_hour=23",
-        "seconds": 50.99
-      },
-      {
-        "key": "XAUUSD.asia#session=asia_vol_filter=high",
-        "seconds": 39.61
-      },
-      {
-        "key": "XAUUSD.clock_transition.asia#label=broker_rollover_stamp_hour=23",
-        "seconds": 32.9
+        "key": "XAUUSD.asia#rr=1.5",
+        "seconds": 821.82
       },
       {
         "key": "XAUUSD.asia#representation=price_only_rr=2.5_vol_filter=high",
-        "seconds": 28.05
-      },
-      {
-        "key": "XAUUSD.asia#rr=1.5_wait_bars=8",
-        "seconds": 21.61
-      },
-      {
-        "key": "XAUUSD.asia#rr=1.5",
-        "seconds": 15.4
+        "seconds": 171.6
       },
       {
         "key": "XAUUSD.asia#rr=1.5_session=asia_vol_filter=high",
-        "seconds": 6.58
+        "seconds": 131.78
+      },
+      {
+        "key": "XAUUSD.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_stamp_hour=23",
+        "seconds": 102.41
+      },
+      {
+        "key": "XAUUSD.clock_transition.asia#label=broker_rollover_stamp_hour=23",
+        "seconds": 17.12
+      },
+      {
+        "key": "XAUUSD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=2_hour=23_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
+        "seconds": 10.39
+      },
+      {
+        "key": "XAUUSD.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_side=1_stamp_hour=1",
+        "seconds": 8.08
       },
       {
         "key": "XAUUSD.clock_transition.asia#hold_bars=2_label=cash_equity_close_lead_bars=2_mode=out_of_stamp_hour=23",
-        "seconds": 5.91
+        "seconds": 6.78
       }
     ]
   },
