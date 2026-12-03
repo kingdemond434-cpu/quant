@@ -143,6 +143,15 @@ def test_the_ftmo_lanes_re_read_their_binding_at_every_send(monkeypatch: pytest.
     assert door._BINDING_STATE[caller]["status"] == "ACCOUNT_MISMATCH"
 
 
+def test_an_unkeyable_ftmo_identity_is_unreadable_and_its_text_unpublished(
+        monkeypatch: pytest.MonkeyPatch) -> None:
+    from prop import ftmo_follower as fw
+    monkeypatch.setattr(fw, "bound_account",
+                        lambda mt5: (None, {}, "gold OCO identity: login 123 on FTMO-Server2"))
+    status, why = door.account_binding(Terminal(), "ftmo_executor")
+    assert status == "ACCOUNT_UNREADABLE" and "123" not in why and "Server2" not in why
+
+
 def test_an_undeclared_ftmo_account_sends_nothing(monkeypatch: pytest.MonkeyPatch) -> None:
     from prop import ftmo_follower as fw
     monkeypatch.setattr(fw, "ACCOUNT_FILE", Path("/nonexistent/FTMO_LIVE_ACCOUNT.json"))

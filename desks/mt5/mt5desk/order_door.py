@@ -224,6 +224,9 @@ def _ftmo_binding(mt5: Any) -> tuple[str, str]:
     if key is not None:
         return "OK", "the terminal is the declared FTMO account"
     low = str(why)
+    if low.startswith("gold OCO identity"):
+        # The identity error's own text is not published: it may name what it could not key.
+        return "ACCOUNT_UNREADABLE", "gold OCO identity unavailable; the account cannot be keyed"
     if "absent" in low or "unreadable" in low or "must " in low:
         return "ACCOUNT_UNDECLARED", low
     if "did not answer" in low:
