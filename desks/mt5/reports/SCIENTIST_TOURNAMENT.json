@@ -1,11 +1,11 @@
 {
- "at": "2026-12-03T00:30:07+00:00",
+ "at": "2026-12-04T00:30:05+00:00",
  "status": "OK",
- "n_critics_answered": 5,
+ "n_critics_answered": 8,
  "n_subjects_with_a_panel": 1,
  "n_subjects": 1,
  "calls_made": 14,
- "free_budget_left_after": 893,
+ "free_budget_left_after": 863,
  "roles": [
   "causal_critic",
   "statistician",
@@ -73,11 +73,13 @@
    "google",
    "liquid",
    "nvidia",
+   "particle-ai",
    "recursive",
-   "scaledown"
+   "scaledown",
+   "~recursive"
   ],
-  "n_vendors": 6,
-  "priors_caveat": "roles were dealt round-robin across 6 free VENDOR(s): baidu, google, liquid, nvidia, recursive, scaledown. Every verdict records the model that produced it, so a reader can check whether an agreement is corroboration or duplication."
+  "n_vendors": 8,
+  "priors_caveat": "roles were dealt round-robin across 8 free VENDOR(s): baidu, google, liquid, nvidia, particle-ai, recursive, scaledown, ~recursive. Every verdict records the model that produced it, so a reader can check whether an agreement is corroboration or duplication."
  },
  "results": [
   {
@@ -181,11 +183,18 @@
    "verdicts": [
     {
      "role": "causal_critic",
-     "status": "ERROR",
-     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"baidu/ernie-5.5-flash-preview:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Ba",
+     "status": "OK",
+     "model": "baidu/ernie-5.5-flash-preview:free",
      "saw": [
       "mechanism"
-     ]
+     ],
+     "verdict": "CANNOT_JUDGE",
+     "text": "(1) **Payer:** None can be named. USDMXN is a floating FX rate with voluntary participants; absent construction, no captive party must transact regardless of price. MT5/Fusion hourly bars are execution/data conventions, not a payer.\n\n(2) **Persistence structure:** It would require deep two-way FX liquidity, no binding capital controls or official fix, exogenous signals not instantly arbitraged, and enough heterogeneous participants for a mass-screen condition to matter. The mechanism definition is withheld, so this cannot be verified.\n\n(3) **Direction:** No claimed direction is stated, and `mass_screen_cond` alone is not directional; it could be long, short, or neutral depending on construction. Cannot judge whether it could produce any claimed direction.\n\nNo payer identified; evidence insufficient.\n\nVERDICT: CANNOT_JUDGE",
+     "intake": {
+      "verdict": "UNCLASSIFIED",
+      "matched": null,
+      "why": "neither additive nor reductive on its face. Ranked, not auto-accepted: it reaches the CEO docket for a human-grade read."
+     }
     },
     {
      "role": "statistician",
@@ -197,34 +206,10 @@
     },
     {
      "role": "leakage_hunter",
-     "status": "ERROR",
-     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"liquid/lfm-3-1.7b:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Liquid\",\"is_by",
+     "status": "OK",
+     "model": "liquid/lfm-3-1.7b:free",
      "saw": [
       "construction"
-     ]
-    },
-    {
-     "role": "data_pit_critic",
-     "status": "OK",
-     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-     "saw": [
-      "pit"
-     ],
-     "verdict": "UNDERMINES",
-     "text": "The empty `naive_timestamps` array alongside zero certified paths means **no timestamp in any money path has been proven non-naive**. The single most dangerous gap is the **`event_time` field on the `live_ledger` path**.\n\nA wrong `event_time` here causes **mis-ordered fills and phantom positions**\u2014the engine thinks it holds a hedge it never booked, or misses a margin call because the timestamp placed the trade after the cutoff. In a live session that error compounds per tick: a single mis-timestamped fill can flip a winning book into a margin breach before the next reconciliation. Cost is **unbounded mark-to-market loss plus operational liability** (counterparty disputes, regulatory fines).\n\nVERDICT: UNDERMINES",
-     "intake": {
-      "verdict": "NOT_A_RECOMMENDATION",
-      "matched": null,
-      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
-     }
-    },
-    {
-     "role": "execution_critic",
-     "status": "OK",
-     "model": "recursive/flint-v1.1:free",
-     "saw": [
-      "construction",
-      "costs"
      ],
      "verdict": "UNPARSED",
      "text": "",
@@ -235,17 +220,48 @@
      }
     },
     {
-     "role": "portfolio_critic",
+     "role": "data_pit_critic",
+     "status": "OK",
+     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+     "saw": [
+      "pit"
+     ],
+     "verdict": "SUPPORTS",
+     "text": "The missing time fact that most endangers a live decision is the **live_ledger** certification \u2014 the point-in-time state of positions, cash, and realised P&L.\n\n**Field:** `live_ledger`  \n**Path:** `money_path_uncertified.live_ledger`\n\nA wrong answer here means every order is sized against a phantom ledger. You will over- or under-hedge, breach risk limits invisibly, report false P&L to regulators and LPs, and compound errors into the next rebalance. The cost is not a bad trade \u2014 it is an un-auditable book that can lose the entire fund before the next reconciliation.\n\nVERDICT: SUPPORTS",
+     "intake": {
+      "verdict": "NOT_A_RECOMMENDATION",
+      "matched": null,
+      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
+     }
+    },
+    {
+     "role": "execution_critic",
      "status": "ERROR",
-     "why": "HTTP 400: {\"error\":{\"message\":\"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice\",\"code\":400,\"metadata\":{\"provider_name\":\"ScaleDown\"}},\"user_id\":\"user_3GNQ3av363TbrI2bc5pw6swFaim\"}",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"particle-ai/particle-1:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Particle ",
+     "saw": [
+      "construction",
+      "costs"
+     ]
+    },
+    {
+     "role": "portfolio_critic",
+     "status": "OK",
+     "model": "recursive/flint-v1.1:free",
      "saw": [
       "portfolio"
-     ]
+     ],
+     "verdict": "UNPARSED",
+     "text": "",
+     "intake": {
+      "verdict": "NOT_A_RECOMMENDATION",
+      "matched": null,
+      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
+     }
     },
     {
      "role": "novelty_critic",
      "status": "ERROR",
-     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"baidu/ernie-5.5-flash-preview:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Ba",
+     "why": "HTTP 400: {\"error\":{\"message\":\"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice\",\"code\":400,\"metadata\":{\"provider_name\":\"ScaleDown\"}},\"user_id\":\"user_3GNQ3av363TbrI2bc5pw6swFaim\"}",
      "saw": [
       "mechanism",
       "known_families"
@@ -253,17 +269,24 @@
     },
     {
      "role": "alternative_explanation",
-     "status": "ERROR",
-     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI ",
+     "status": "OK",
+     "model": "~recursive/flint-latest:free",
      "saw": [
       "mechanism",
       "numbers"
-     ]
+     ],
+     "verdict": "UNPARSED",
+     "text": "",
+     "intake": {
+      "verdict": "NOT_A_RECOMMENDATION",
+      "matched": null,
+      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
+     }
     },
     {
      "role": "red_team",
      "status": "OK",
-     "model": "liquid/lfm-3-1.7b:free",
+     "model": "baidu/ernie-5.5-flash-preview:free",
      "saw": [
       "mechanism",
       "construction"
@@ -278,23 +301,16 @@
     },
     {
      "role": "forward_critic",
-     "status": "OK",
-     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+     "status": "ERROR",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI ",
      "saw": [
       "forward"
-     ],
-     "verdict": "UNPARSED",
-     "text": "The forward lane promotes 45.7% of eligible clocks against a noise floor of 22.2% (2.05\u00d7 lift). This establishes that the lane has discriminatory power: ~40 of 79 passing clocks are surplus to chance expectation. It cannot establish that any individual promoted clock has positive expectancy after costs, that the 49% false-discovery rate (38.5/79) is acceptable, that the edge survives portfolio aggregation, or that the rule parameters are optimal. The surplus could be concentrated in clocks that barely clear the threshold and bleed on costs. For a forward pass to be informative for trading, the false-discovery rate must drop (via stricter thresholds",
-     "intake": {
-      "verdict": "ADMIT",
-      "matched": "drop ... noise",
-      "why": "reduces 'noise', which is a reduction that BUYS growth rather than selling it -- it improves the estimate or the independence of the bets, not the size of them."
-     }
+     ]
     },
     {
      "role": "generation",
      "status": "OK",
-     "model": "recursive/flint-v1.1:free",
+     "model": "liquid/lfm-3-1.7b:free",
      "saw": [
       "mechanism",
       "frontier"
@@ -309,29 +325,36 @@
     },
     {
      "role": "simulation",
-     "status": "ERROR",
-     "why": "HTTP 400: {\"error\":{\"message\":\"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice\",\"code\":400,\"metadata\":{\"provider_name\":\"ScaleDown\"}},\"user_id\":\"user_3GNQ3av363TbrI2bc5pw6swFaim\"}",
+     "status": "OK",
+     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
      "saw": [
       "construction",
       "worlds"
-     ]
+     ],
+     "verdict": "CANNOT_JUDGE",
+     "text": "The construction specifies a mean-reversion long on hourly bars when the 1-bar return drops below \u22121.53% during hours 0\u20138, with a 2-bar hold, 2.5 ATR stop, and no target. However, the synthetic regimes themselves are not provided\u2014only a meta-rule about profit not being a merit. Without the actual regime definitions (e.g., trend, chop, volatility expansion, session-specific dynamics), I cannot identify which world this construction breaks first, describe the failure mode, or name a settling regime. The evidence is insufficient to simulate a failure.\n\nVERDICT: CANNOT_JUDGE",
+     "intake": {
+      "verdict": "NOT_A_RECOMMENDATION",
+      "matched": null,
+      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
+     }
     }
    ],
    "tally": {
-    "supports": 0,
-    "undermines": 1,
-    "cannot_judge": 0,
-    "errors": 7
+    "supports": 1,
+    "undermines": 0,
+    "cannot_judge": 2,
+    "errors": 4
    },
    "dissent_pairs": [],
    "n_dissent_pairs": 0,
    "review": {
     "status": "OK",
-    "text": "AGREEMENTS: No point was addressed by more than one critic; no agreements exist.\n\nDISSENTS: No point was addressed by more than one critic; no dissents exist.\n\nVERDICT: CANNOT_JUDGE"
+    "text": "AGREEMENTS: No point was addressed by more than one critic with parsed text; thus no agreements exist.\n\nDISSENTS: No point was addressed by two critics with parsed text; thus no dissents exist.\n\nVERDICT: CANNOT_JUDGE"
    },
    "meta_review": {
     "status": "OK",
-    "text": "The review correctly notes that only one critic (data_pit_critic) issued a substantive verdict (UNDERMINES) while the other four returned UNPARSED or empty. With no point addressed by multiple critics, there are no agreements or dissents to carry forward, and the review\u2019s CANNOT_JUDGE conclusion is consistent with the lack of consensus.\n\nVERDICT: SUPPORTS"
+    "text": "The review overlooks a direct verdict-level conflict: **data_pit_critic** returns **SUPPORTS** (missing `live_ledger` certification endangers live decisions), while **causal_critic** and **simulation** both return **CANNOT_JUDGE**. Five other critics return **UNPARSED**. The review states \u201cno agreements exist\u201d and \u201cno dissents exist\u201d because no *textual point* was addressed by multiple parsed critics, but it never acknowledges that the *verdict labels themselves* disagree (SUPPORTS vs. CANNOT_JUDGE). This inconsistency is not carried forward.\n\nThe review\u2019s final **CANNOT_JUDGE** is not jointly supported by the verdicts: one parsed verdict explicitly **SUPPORTS** a concrete failure mode (uncertified ledger), while only two parsed verdicts say **CANNOT_JUDGE**. The review does not explain why the SUPPORTS verdict is discounted or how the aggregate maps to CANNOT_JUDGE.\n\nVERDICT: UNDERMINES"
    },
    "refused_by_standing_order": []
   }
@@ -342,7 +365,7 @@
   "path": "C:\\opt\\quant\\desks\\mt5\\data\\scientist_tournament_ledger.jsonl"
  },
  "ledger_note": "tournament verdicts are recorded in data/scientist_tournament_ledger.jsonl and are deliberately NOT written to blind_review_ledger.jsonl: that ledger vetoes live promotion and adding a veto is refused under the never-reduce-aggressiveness standing order",
- "headline": "5 critic(s) answered and none contradicted another. Read that carefully: consensus among critics is nearly free to manufacture and carries little information, especially where the free catalogue seats them on one vendor.",
+ "headline": "8 critic(s) answered and none contradicted another. Read that carefully: consensus among critics is nearly free to manufacture and carries little information, especially where the free catalogue seats them on one vendor.",
  "boundary": "NOTHING HERE CERTIFIES, SIZES OR PROMOTES. Verdicts are opinions with an audit trail. Every recommendation passes audit_intake first: anything touching the 20% heat floor and anything proposing a smaller book is REFUSED on sight and the refusal kept on the record. A critic may be timid; the desk may not act on it.",
  "why": "consensus among critics is nearly free to manufacture -- a shared brief and a shared model produce it by construction -- and carries almost no information. Two independent readers of different evidence reaching OPPOSITE verdicts have located the exact place where the desk's belief is unsupported."
 }

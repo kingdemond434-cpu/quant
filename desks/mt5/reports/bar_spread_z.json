@@ -1,0 +1,175 @@
+{
+ "schema": "bar-spread-z/1",
+ "idea_row": 225,
+ "report_only": true,
+ "veto_wired": false,
+ "generated_at_utc": "2026-12-03T22:21:10+00:00",
+ "bar_clock": "broker (NY+7)",
+ "bar_clock_note": "bar and leg timestamps are broker wall-clock (NY+7), not UTC",
+ "login_fence": "libs.ops.login_fence.is_login_key",
+ "params": {
+  "lookback_same_minute_bars": 104,
+  "min_history": 4,
+  "scale_floor_points": 1.0,
+  "pre_bars": 5,
+  "fwd_bars": 15,
+  "min_legs": 10
+ },
+ "budget": {
+  "max_rows_per_symbol": 1200000,
+  "time_budget_s": 120.0,
+  "exceeded": true,
+  "rows_truncated": []
+ },
+ "symbols": {
+  "XAUUSD": {
+   "symbol": "XAUUSD",
+   "clock": "broker (NY+7)",
+   "first_bar_broker": "2026-11-13T06:47",
+   "last_bar_broker": "2026-12-03T23:23",
+   "n_bars": 20018,
+   "rows_truncated_to_budget": false,
+   "n_z": 0,
+   "scale_floor_share": "UNMEASURED",
+   "spread_points_median": 3.0,
+   "status": "UNMEASURED",
+   "reason": "no minute-of-week has 4 earlier bars yet",
+   "next15_range": {
+    "status": "UNMEASURED",
+    "reason": "no z"
+   }
+  },
+  "EURUSD": {
+   "symbol": "EURUSD",
+   "clock": "broker (NY+7)",
+   "first_bar_broker": "2026-08-27T13:59",
+   "last_bar_broker": "2026-12-03T23:01",
+   "n_bars": 100881,
+   "rows_truncated_to_budget": false,
+   "n_z": 72125,
+   "scale_floor_share": 0.9975,
+   "spread_points_median": 0.0,
+   "status": "MEASURED",
+   "next15_range": {
+    "status": "MEASURED",
+    "n_pairs": 70421,
+    "spearman_z_vs_range": -0.0063,
+    "by_z_bucket": {
+     "z<1": {
+      "n": 70320,
+      "mean_range_bps": 5.084
+     },
+     "1<=z<2": {
+      "n": 45,
+      "mean_range_bps": 3.143
+     },
+     "z>=2": {
+      "n": 56,
+      "mean_range_bps": 2.829
+     }
+    },
+    "min_bucket": 30
+   }
+  },
+  "USDJPY": {
+   "symbol": "USDJPY",
+   "clock": "broker (NY+7)",
+   "first_bar_broker": "2026-08-27T18:03",
+   "last_bar_broker": "2026-12-03T12:17",
+   "n_bars": 100000,
+   "rows_truncated_to_budget": false,
+   "n_z": 71244,
+   "scale_floor_share": 0.9621,
+   "spread_points_median": 0.0,
+   "status": "MEASURED",
+   "next15_range": {
+    "status": "MEASURED",
+    "n_pairs": 69874,
+    "spearman_z_vs_range": -0.0112,
+    "by_z_bucket": {
+     "z<1": {
+      "n": 68852,
+      "mean_range_bps": 5.579
+     },
+     "1<=z<2": {
+      "n": 680,
+      "mean_range_bps": 4.193
+     },
+     "z>=2": {
+      "n": 342,
+      "mean_range_bps": 3.95
+     }
+    },
+    "min_bucket": 30
+   }
+  },
+  "GBPUSD": {
+   "symbol": "GBPUSD",
+   "status": "UNMEASURED",
+   "reason": "time budget spent before this symbol"
+  }
+ },
+ "gold_asia_pre_trigger": {
+  "sleeve": "gold_asia",
+  "symbol": "XAUUSD",
+  "clock": "broker (NY+7)",
+  "pre_window_bars": 5,
+  "skipped": {
+   "no_entry_time": 16,
+   "clock_not_broker_deal_epoch": 0,
+   "r_unusable": 0,
+   "unparseable": 0
+  },
+  "n_legs": 6,
+  "legs": [
+   {
+    "entry_broker": "2026-09-30T08:17",
+    "r": -1.0983,
+    "z_pre_max": "UNMEASURED",
+    "z_pre_mean": "UNMEASURED",
+    "reason": "trigger outside the held bars"
+   },
+   {
+    "entry_broker": "2026-10-08T20:17",
+    "r": -0.0565,
+    "z_pre_max": "UNMEASURED",
+    "z_pre_mean": "UNMEASURED",
+    "reason": "trigger outside the held bars"
+   },
+   {
+    "entry_broker": "2026-10-09T07:12",
+    "r": 0.2815,
+    "z_pre_max": "UNMEASURED",
+    "z_pre_mean": "UNMEASURED",
+    "reason": "trigger outside the held bars"
+   },
+   {
+    "entry_broker": "2026-10-13T07:07",
+    "r": -0.0072,
+    "z_pre_max": "UNMEASURED",
+    "z_pre_mean": "UNMEASURED",
+    "reason": "trigger outside the held bars"
+   },
+   {
+    "entry_broker": "2026-10-29T07:26",
+    "r": -0.035,
+    "z_pre_max": "UNMEASURED",
+    "z_pre_mean": "UNMEASURED",
+    "reason": "trigger outside the held bars"
+   },
+   {
+    "entry_broker": "2026-10-30T07:41",
+    "r": 0.2543,
+    "z_pre_max": "UNMEASURED",
+    "z_pre_mean": "UNMEASURED",
+    "reason": "trigger outside the held bars"
+   }
+  ],
+  "n_joined": 0,
+  "status": "UNMEASURED",
+  "reason": "0 leg(s) joined to a pre-trigger z, need 10",
+  "spearman_zpre_vs_r": "UNMEASURED"
+ },
+ "status": "PARTIAL",
+ "elapsed_s": 153.656
+}

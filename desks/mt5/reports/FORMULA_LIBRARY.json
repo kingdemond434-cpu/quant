@@ -1,0 +1,762 @@
+{
+ "source": "formula_library",
+ "generated_at": "2026-12-03T19:00:55+00:00",
+ "dry_run": false,
+ "budget_s": 480.0,
+ "family": "formula",
+ "timeframe": "H1",
+ "horizons": [
+  8,
+  24
+ ],
+ "side_mode": "follow",
+ "recipe": {
+  "norm": 240,
+  "entry_z": 1.5,
+  "hold_bars": 8,
+  "atr_n": 20,
+  "stop_atr": 2.0,
+  "rr": 1.5
+ },
+ "status": "RAN",
+ "libraries": {
+  "gtja191": {
+   "published": 191,
+   "testable": 140,
+   "nontestable": 51,
+   "nontestable_by_reason": {
+    "MALFORMED:text": 7,
+    "MISSING_FIELD:amount": 4,
+    "MISSING_FIELD:benchmark_close": 2,
+    "MISSING_FIELD:benchmark_close,benchmark_open": 2,
+    "MISSING_FIELD:vwap": 36
+   },
+   "cross_sectional": 30,
+   "volume_proxy_tick": 53,
+   "source": "Guotai Junan Securities, 'Multi-factor stock selection based on short-period price-volume features' (\u57fa\u4e8e\u77ed\u5468\u671f\u4ef7\u91cf\u7279\u5f81\u7684\u591a\u56e0\u5b50\u9009\u80a1\u4f53\u7cfb, \u6570\u91cf\u5316\u4e13\u9898\u4e4b\u4e5d\u5341\u4e09), 2017-06-15, appendix: 191 alpha factors",
+   "minted": true,
+   "not_minted_because": ""
+  },
+  "alpha158": {
+   "published": 158,
+   "testable": 157,
+   "nontestable": 1,
+   "nontestable_by_reason": {
+    "MISSING_FIELD:vwap": 1
+   },
+   "cross_sectional": 0,
+   "volume_proxy_tick": 40,
+   "source": "Microsoft Qlib (MIT), qlib/contrib/data/loader.py, Alpha158DL.get_feature_config, pyqlib 0.9.7",
+   "minted": true,
+   "not_minted_because": ""
+  },
+  "alpha360": {
+   "published": 360,
+   "testable": 300,
+   "nontestable": 60,
+   "nontestable_by_reason": {
+    "MISSING_FIELD:vwap": 60
+   },
+   "cross_sectional": 0,
+   "volume_proxy_tick": 60,
+   "source": "Microsoft Qlib (MIT), qlib/contrib/data/loader.py, Alpha360DL.get_feature_config, pyqlib 0.9.7",
+   "minted": false,
+   "not_minted_because": "implemented and verified; not minted: its testable rows are raw lagged prices Qlib feeds to a learner (Ref($close, i)/$close, i = 1..59), not standalone signals; minting them would charge hundreds of trials on one lag structure"
+  }
+ },
+ "formulas_implemented": {
+  "gtja191": 140,
+  "alpha158": 157,
+  "alpha360": 300
+ },
+ "nontestable": {
+  "gtja191": [
+   {
+    "id": "alpha007",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha008",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha012",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha013",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha016",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha017",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha026",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha030",
+    "why": "MALFORMED: multi-factor REGRESI on Fama-French MKT/SMB/HML returns the desk does not have"
+   },
+   {
+    "id": "alpha036",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha039",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha041",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha044",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha045",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha054",
+    "why": "MALFORMED: STD(ABS(CLOSE-OPEN)) is printed without a window: the only computable reading is a full-sample std, which reads the future"
+   },
+   {
+    "id": "alpha061",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha064",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha070",
+    "why": "MISSING_FIELD: amount not on an MT5 feed"
+   },
+   {
+    "id": "alpha073",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha074",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha075",
+    "why": "MISSING_FIELD: benchmark_close, benchmark_open not on an MT5 feed"
+   },
+   {
+    "id": "alpha077",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha087",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha090",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha092",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha095",
+    "why": "MISSING_FIELD: amount not on an MT5 feed"
+   },
+   {
+    "id": "alpha101",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha108",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha114",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha119",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha120",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha121",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha124",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha125",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha127",
+    "why": "MALFORMED: MEAN(...) is printed without a window"
+   },
+   {
+    "id": "alpha130",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha131",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha132",
+    "why": "MISSING_FIELD: amount not on an MT5 feed"
+   },
+   {
+    "id": "alpha138",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha143",
+    "why": "MALFORMED: SELF recursion with no published initial value: the series depends on where the sample starts"
+   },
+   {
+    "id": "alpha144",
+    "why": "MISSING_FIELD: amount not on an MT5 feed"
+   },
+   {
+    "id": "alpha149",
+    "why": "MISSING_FIELD: benchmark_close not on an MT5 feed"
+   },
+   {
+    "id": "alpha154",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha156",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha163",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha165",
+    "why": "MALFORMED: MAX/MIN of a cumulative sum printed without a window: the only computable reading spans the whole sample"
+   },
+   {
+    "id": "alpha166",
+    "why": "MALFORMED: unbalanced printed expression (a missing operator and a two-element tuple inside SUM)"
+   },
+   {
+    "id": "alpha170",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha179",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   },
+   {
+    "id": "alpha181",
+    "why": "MISSING_FIELD: benchmark_close not on an MT5 feed"
+   },
+   {
+    "id": "alpha182",
+    "why": "MISSING_FIELD: benchmark_close, benchmark_open not on an MT5 feed"
+   },
+   {
+    "id": "alpha183",
+    "why": "MALFORMED: MAX/MIN of a cumulative sum printed without a window: the only computable reading spans the whole sample"
+   }
+  ],
+  "alpha158": [
+   {
+    "id": "VWAP0",
+    "why": "MISSING_FIELD: vwap not on an MT5 feed"
+   }
+  ]
+ },
+ "scope": {
+  "classes": [
+   ""
+  ],
+  "symbols": [
+   "ADAUSD",
+   "AUDCAD",
+   "AUDCHF",
+   "AUDJPY",
+   "AUDNZD",
+   "AUDUSD",
+   "AUS200",
+   "AVAXUSD",
+   "BCHUSD",
+   "BNBUSD",
+   "BTCUSD",
+   "CA60",
+   "CADCHF",
+   "CADJPY",
+   "CHFJPY",
+   "CHINAH",
+   "COFARA",
+   "COFROB",
+   "CORN",
+   "COTTON",
+   "DOGEUSD",
+   "DOTUSD",
+   "E35",
+   "EOSUSD",
+   "ETHUSD",
+   "EURAUD",
+   "EURCAD",
+   "EURCHF",
+   "EURGBP",
+   "EURJPY",
+   "EURNZD",
+   "EURUSD",
+   "EUSTX50",
+   "FRA40",
+   "GBPAUD",
+   "GBPCAD",
+   "GBPCHF",
+   "GBPJPY",
+   "GBPNZD",
+   "GBPUSD",
+   "GER40",
+   "HK50",
+   "JPN225",
+   "LNKUSD",
+   "LTCUSD",
+   "MATICUSD",
+   "NAS100",
+   "NETH25",
+   "NZDCAD",
+   "NZDCHF",
+   "NZDJPY",
+   "NZDUSD",
+   "SOLUSD",
+   "SOYBEAN",
+   "SUGAR",
+   "SUGARRAW",
+   "UK100",
+   "UKCOCOA",
+   "UKGILT",
+   "US2000",
+   "US30",
+   "US500",
+   "USCOCOA",
+   "USDCAD",
+   "USDCHF",
+   "USDJPY",
+   "USDX",
+   "UST05Y",
+   "UST10Y",
+   "WHEAT",
+   "XAGEUR",
+   "XAGUSD",
+   "XALUSD",
+   "XAUAUD",
+   "XAUEUR",
+   "XAUUSD",
+   "XBRUSD",
+   "XCUUSD",
+   "XLMUSD",
+   "XNGUSD",
+   "XNIUSD",
+   "XPBUSD",
+   "XPDUSD",
+   "XPTUSD",
+   "XTIUSD",
+   "XZNUSD"
+  ],
+  "n_symbols": 86,
+  "by_class": {
+   "": [
+    "ADAUSD",
+    "AUDCAD",
+    "AUDCHF",
+    "AUDJPY",
+    "AUDNZD",
+    "AUDUSD",
+    "AUS200",
+    "AVAXUSD",
+    "BCHUSD",
+    "BNBUSD",
+    "BTCUSD",
+    "CA60",
+    "CADCHF",
+    "CADJPY",
+    "CHFJPY",
+    "CHINAH",
+    "COFARA",
+    "COFROB",
+    "CORN",
+    "COTTON",
+    "DOGEUSD",
+    "DOTUSD",
+    "E35",
+    "EOSUSD",
+    "ETHUSD",
+    "EURAUD",
+    "EURCAD",
+    "EURCHF",
+    "EURGBP",
+    "EURJPY",
+    "EURNZD",
+    "EURUSD",
+    "EUSTX50",
+    "FRA40",
+    "GBPAUD",
+    "GBPCAD",
+    "GBPCHF",
+    "GBPJPY",
+    "GBPNZD",
+    "GBPUSD",
+    "GER40",
+    "HK50",
+    "JPN225",
+    "LNKUSD",
+    "LTCUSD",
+    "MATICUSD",
+    "NAS100",
+    "NETH25",
+    "NZDCAD",
+    "NZDCHF",
+    "NZDJPY",
+    "NZDUSD",
+    "SOLUSD",
+    "SOYBEAN",
+    "SUGAR",
+    "SUGARRAW",
+    "UK100",
+    "UKCOCOA",
+    "UKGILT",
+    "US2000",
+    "US30",
+    "US500",
+    "USCOCOA",
+    "USDCAD",
+    "USDCHF",
+    "USDJPY",
+    "USDX",
+    "UST05Y",
+    "UST10Y",
+    "WHEAT",
+    "XAGEUR",
+    "XAGUSD",
+    "XALUSD",
+    "XAUAUD",
+    "XAUEUR",
+    "XAUUSD",
+    "XBRUSD",
+    "XCUUSD",
+    "XLMUSD",
+    "XNGUSD",
+    "XNIUSD",
+    "XPBUSD",
+    "XPDUSD",
+    "XPTUSD",
+    "XTIUSD",
+    "XZNUSD"
+   ]
+  },
+  "excluded": {
+   "lane:event": 103,
+   "lane:hypothesis": 58
+  },
+  "rule": "universe_policy.may_hypothesise(symbol, 'formula'): every hypothesis-discovery class; share CFDs only in the cross-sectional families, which formula is not"
+ },
+ "dedupe": {
+  "rho": 0.999,
+  "reference_symbols": [
+   "EURUSD",
+   "XAUUSD",
+   "US500"
+  ],
+  "n_clusters": 17,
+  "n_duplicate_formulas": 17,
+  "cells_not_minted": 2924,
+  "clusters": [
+   {
+    "representative": "gtja191_alpha018",
+    "members": [
+     "gtja191_alpha018",
+     "gtja191_alpha019"
+    ]
+   },
+   {
+    "representative": "gtja191_alpha050",
+    "members": [
+     "gtja191_alpha050",
+     "gtja191_alpha051"
+    ]
+   },
+   {
+    "representative": "gtja191_alpha058",
+    "members": [
+     "gtja191_alpha058",
+     "alpha158_CNTP20"
+    ]
+   },
+   {
+    "representative": "gtja191_alpha103",
+    "members": [
+     "gtja191_alpha103",
+     "alpha158_IMIN20"
+    ]
+   },
+   {
+    "representative": "gtja191_alpha133",
+    "members": [
+     "gtja191_alpha133",
+     "alpha158_IMXD20"
+    ]
+   },
+   {
+    "representative": "gtja191_alpha158",
+    "members": [
+     "gtja191_alpha158",
+     "alpha158_KLEN"
+    ]
+   },
+   {
+    "representative": "gtja191_alpha177",
+    "members": [
+     "gtja191_alpha177",
+     "alpha158_IMAX20"
+    ]
+   },
+   {
+    "representative": "alpha158_SUMD10",
+    "members": [
+     "alpha158_SUMD10",
+     "alpha158_SUMP10"
+    ]
+   },
+   {
+    "representative": "alpha158_SUMD20",
+    "members": [
+     "alpha158_SUMD20",
+     "alpha158_SUMP20"
+    ]
+   },
+   {
+    "representative": "alpha158_SUMD30",
+    "members": [
+     "alpha158_SUMD30",
+     "alpha158_SUMP30"
+    ]
+   },
+   {
+    "representative": "alpha158_SUMD5",
+    "members": [
+     "alpha158_SUMD5",
+     "alpha158_SUMP5"
+    ]
+   },
+   {
+    "representative": "alpha158_SUMD60",
+    "members": [
+     "alpha158_SUMD60",
+     "alpha158_SUMP60"
+    ]
+   },
+   {
+    "representative": "alpha158_VSUMD10",
+    "members": [
+     "alpha158_VSUMD10",
+     "alpha158_VSUMP10"
+    ]
+   },
+   {
+    "representative": "alpha158_VSUMD20",
+    "members": [
+     "alpha158_VSUMD20",
+     "alpha158_VSUMP20"
+    ]
+   },
+   {
+    "representative": "alpha158_VSUMD30",
+    "members": [
+     "alpha158_VSUMD30",
+     "alpha158_VSUMP30"
+    ]
+   },
+   {
+    "representative": "alpha158_VSUMD5",
+    "members": [
+     "alpha158_VSUMD5",
+     "alpha158_VSUMP5"
+    ]
+   },
+   {
+    "representative": "alpha158_VSUMD60",
+    "members": [
+     "alpha158_VSUMD60",
+     "alpha158_VSUMP60"
+    ]
+   }
+  ],
+  "computed_at": "2026-12-03T19:02:45+00:00",
+  "max_age_days": 7.0,
+  "rule": "SIGNED corr > rho between evaluated series on every reference symbol: one representative per cluster is minted, the same signal under another name. Reads formula values, never a return; a formula not minted is never tested and is no trial"
+ },
+ "bound": {
+  "new_cells_per_pass": 500,
+  "judge_intake": 148,
+  "judge_intake_basis": "JUDGE_COVERAGE.json families.formula.quota = 148 at 2026-11-23T16:46:25+00:00",
+  "floor": 500,
+  "rule": "max(judge's measured formula intake, floor): never below what the judge accepts"
+ },
+ "cell_space": {
+  "total": 47920,
+  "by_library": {
+   "alpha158": 24424,
+   "gtja191": 23496
+  },
+  "held_out": {
+   "no_peer_class_panel": 120,
+   "near_duplicate": 1462
+  },
+  "id_rule": "fl_ + sha256(formula_key|symbol|timeframe|horizon)[:24]"
+ },
+ "pass": {
+  "scanned": 516,
+  "new": 500,
+  "already_charged": 0,
+  "unevaluable": 16,
+  "new_by_library": {
+   "alpha158": 257,
+   "gtja191": 243
+  },
+  "unevaluable_by_reason": {
+   "mostly_nan": 7,
+   "z_never_reaches_entry": 9
+  },
+  "symbols_with_new_cells": [
+   "ADAUSD",
+   "AUDCAD",
+   "AUDCHF",
+   "AUDJPY",
+   "AUDNZD",
+   "AUDUSD",
+   "AUS200",
+   "AVAXUSD",
+   "BCHUSD",
+   "BNBUSD",
+   "BTCUSD",
+   "CA60",
+   "CADCHF",
+   "CADJPY",
+   "CHFJPY",
+   "CHINAH",
+   "COFARA",
+   "COFROB",
+   "CORN",
+   "COTTON",
+   "DOGEUSD",
+   "DOTUSD",
+   "E35",
+   "EOSUSD",
+   "ETHUSD",
+   "EURAUD",
+   "EURCAD",
+   "EURCHF",
+   "EURGBP",
+   "EURJPY",
+   "EURNZD",
+   "EURUSD",
+   "EUSTX50",
+   "FRA40",
+   "GBPAUD",
+   "GBPCAD",
+   "GBPCHF",
+   "GBPJPY",
+   "GBPNZD",
+   "GBPUSD",
+   "GER40",
+   "HK50",
+   "JPN225",
+   "LNKUSD",
+   "LTCUSD",
+   "MATICUSD",
+   "NAS100",
+   "NETH25",
+   "NZDCAD",
+   "NZDCHF",
+   "NZDJPY",
+   "NZDUSD",
+   "SOLUSD",
+   "SOYBEAN",
+   "SUGAR",
+   "SUGARRAW",
+   "UK100",
+   "UKCOCOA",
+   "UKGILT",
+   "US2000",
+   "US30",
+   "US500",
+   "USCOCOA",
+   "USDCAD",
+   "USDCHF",
+   "USDJPY",
+   "USDX",
+   "UST05Y",
+   "UST10Y",
+   "WHEAT",
+   "XAGEUR",
+   "XAGUSD",
+   "XALUSD",
+   "XAUAUD",
+   "XAUEUR",
+   "XAUUSD",
+   "XBRUSD",
+   "XCUUSD",
+   "XLMUSD",
+   "XNGUSD",
+   "XNIUSD",
+   "XPBUSD",
+   "XPDUSD",
+   "XPTUSD",
+   "XTIUSD",
+   "XZNUSD"
+  ],
+  "stop": "bound_reached",
+  "cursor_from": "",
+  "cursor_to": "fl_02a107114ee65b0ebbc78cc1",
+  "rule": "every donated cell is charged as a trial once, through family_donation's per-family tests_run (post chart x session expansion); a cell already in its ledger is skipped, never re-offered and never charged twice"
+ },
+ "donation": {
+  "offered": 500,
+  "already_charged": 0,
+  "incomplete": 0,
+  "tests_run_by_family": {
+   "formula": 500
+  },
+  "tests_run_total": 500,
+  "donated_by_family": {
+   "formula": 500
+  },
+  "donated_total": 500,
+  "refused_wrong_lane": {
+   "formula": 0
+  },
+  "files": [
+   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261203_1906_formula.json"
+  ]
+ },
+ "trials_charged": 500,
+ "charged_by_library": {
+  "alpha158": 257,
+  "gtja191": 243
+ },
+ "seconds": 497.4,
+ "volume_proxy": "every formula reading VOLUME/$volume reads the broker's TICK count (Fusion publishes no exchange volume); the cell's lineage carries volume_proxy='tick'",
+ "live_yield": "UNMEASURED until the gauntlet judges the donated cells on the box's own bars"
+}

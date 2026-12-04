@@ -1,47 +1,46 @@
 {
- "at": "2026-12-03T12:46:05+00:00",
+ "at": "2026-12-04T18:36:20+00:00",
  "incidents": {
   "no_verdict": {
    "open": true,
-   "hours": 47.13,
-   "why": "no new verdict for 47.1h (last 2026-12-01T13:38:30+00:00, gate_verdict_ledger.jsonl); limit 6h"
+   "hours": 20.59,
+   "why": "no new verdict for 20.6h (last 2026-12-03T22:00:46+00:00, gate_verdict_ledger.jsonl); limit 6h"
   },
   "first_verdicts_low": {
-   "open": true,
-   "first_verdicts_24h": 0,
+   "open": null,
    "floor": 100000,
-   "age_h": 2.1,
-   "why": "0 cells got their first verdict in the last 24h (floor 100,000)"
+   "age_h": 21.29,
+   "why": "UNMEASURED: the rate in JUDGING_THROUGHPUT.json is 21.3h old (limit 6h)"
   },
   "sweep_heartbeat_stale": {
    "open": false,
-   "pid": 20168,
-   "hours": 0.01,
-   "phase": "prewarm",
-   "why": "sweep pid 20168 heartbeat 0.0h old in phase prewarm (last 2026-12-03T12:45:43+00:00); limit 1h"
+   "pid": 16636,
+   "hours": 0.0,
+   "phase": "build_shards",
+   "why": "sweep pid 16636 heartbeat 0.0h old in phase build_shards (last 2026-12-04T18:36:03+00:00); limit 1h"
   },
   "cores_idle": {
    "open": false,
    "low": true,
    "floor": 4.0,
    "docket_depth": null,
-   "busy_judge_cores": 1.53,
-   "busy_other_cores": 13.01,
-   "why": "judge tree at 1.53 cores (others 13.01) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 0.0h (limit 1h)",
-   "low_since": "2026-12-03T12:46:22+00:00",
-   "hours": 0.0
+   "busy_judge_cores": 2.38,
+   "busy_other_cores": 13.42,
+   "why": "judge tree at 2.38 cores (others 13.42) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 0.5h (limit 1h)",
+   "low_since": "2026-12-04T18:06:39+00:00",
+   "hours": 0.5
   },
   "resident_dead": {
    "open": false,
-   "heartbeat_age_min": 0.4,
+   "heartbeat_age_min": 0.6,
    "pid_alive": true,
-   "why": "resident SWEEPING pid 1180: heartbeat 0.4 min old (limit 10), pid alive"
+   "why": "resident SWEEPING pid 1180: heartbeat 0.6 min old (limit 10), pid alive"
   },
   "sweep_overdue": {
    "open": false,
-   "hours": 1.5,
+   "hours": 6.17,
    "limit_h": 25.59,
-   "why": "1.5h since the last sweep ended (2026-12-03T11:16:05+00:00), status SWEEPING; limit 25.59h"
+   "why": "6.2h since the last sweep ended (2026-12-04T12:25:57+00:00), status SWEEPING; limit 25.59h"
   },
   "zero_judged_sweep": {
    "open": false,
@@ -49,23 +48,26 @@
   },
   "sweep_dead": {
    "open": false,
-   "pid": 20168,
-   "why": "sweep child pid 20168 alive"
+   "pid": 16636,
+   "why": "sweep child pid 16636 alive"
   },
   "phase_overrun": {
    "open": false,
-   "phase": "prewarm",
-   "hours": 0.63,
+   "phase": "build_shards",
+   "hours": 1.96,
    "known_phase": true,
-   "why": "sweep phase prewarm has run 0.6h since 2026-12-03T12:08:32+00:00 (limit 11.71h)"
+   "why": "sweep phase build_shards has run 2.0h since 2026-12-04T16:38:57+00:00 (limit 18h)"
   },
   "host_unreadable": {
    "open": false,
    "why": "host identity read"
   },
   "inputs_unmeasured": {
-   "open": false,
-   "why": "no incident has stayed UNMEASURED past its bound"
+   "open": true,
+   "incidents": [
+    "first_verdicts_low"
+   ],
+   "why": "first_verdicts_low UNMEASURED on 6/6 reads over 120 min: UNMEASURED: the rate in JUDGING_THROUGHPUT.json is 21.3h old (limit 6h)"
   }
  },
  "thresholds": {
@@ -98,21 +100,21 @@
   "cores_gap_max_min": 15.0
  },
  "last_verdict": {
-  "at": "2026-12-01T13:38:30+00:00",
+  "at": "2026-12-03T22:00:46+00:00",
   "source": "gate_verdict_ledger.jsonl"
  },
  "resident": {
   "status": "SWEEPING",
   "pid": 1180,
-  "heartbeat_utc": "2026-12-03T12:45:39+00:00",
-  "last_sweep_ended_utc": "2026-12-03T11:16:05+00:00",
+  "heartbeat_utc": "2026-12-04T18:35:47+00:00",
+  "last_sweep_ended_utc": "2026-12-04T12:25:57+00:00",
   "last_rc": 75
  },
  "host": "trading box",
  "page": {
   "sent": false,
   "open": [
-   "first_verdicts_low",
+   "inputs_unmeasured",
    "no_verdict"
   ],
   "opened": [],

@@ -1,21 +1,21 @@
 {
  "schema": "bars_state/2",
- "generated_at": "2026-12-03T12:09:01+00:00",
+ "generated_at": "2026-12-04T13:26:42+00:00",
  "host": "vmi<redacted-numeric>",
  "time_clock": "broker",
  "utc_conversion": "prop.e8_guard: server = America/New_York + 7h (UTC+2 winter / UTC+3 summer)",
  "budget_s": 20.0,
- "elapsed_s": 38.898,
+ "elapsed_s": 28.204,
  "budget_exhausted": true,
  "summary": {
   "bar_files": 1727,
   "bar_files_measured": 1,
   "bars_measured_share": 0.001,
   "bars_verdict": "PARTIAL",
-  "newest_bar_time": "2026-12-01T00:00:00",
-  "newest_bar_time_utc": "2026-11-30T22:00:00+00:00",
-  "newest_bar_age_h": 62.15,
-  "newest_bar_file_mtime_age_h": 1.51,
+  "newest_bar_time": "2026-12-02T00:00:00",
+  "newest_bar_time_utc": "2026-12-01T22:00:00+00:00",
+  "newest_bar_age_h": 63.45,
+  "newest_bar_file_mtime_age_h": 6.77,
   "tape_symbols": 250,
   "tape_symbols_measured": 0,
   "tape_measured_share": 0.0,
@@ -35,14 +35,14 @@
    "timeframe": "D1",
    "file": "3M_D1.parquet",
    "time_clock": "broker",
-   "row_count": 1456,
-   "file_mtime": "2026-12-03T10:38:16+00:00",
-   "mtime_age_h": 1.51,
+   "row_count": 1457,
+   "file_mtime": "2026-12-04T06:40:41+00:00",
+   "mtime_age_h": 6.77,
    "status": "MEASURED",
-   "last_bar_time": "2026-12-01T00:00:00",
+   "last_bar_time": "2026-12-02T00:00:00",
    "source": "footer_statistics",
-   "last_bar_time_utc": "2026-11-30T22:00:00+00:00",
-   "age_h": 62.15
+   "last_bar_time_utc": "2026-12-01T22:00:00+00:00",
+   "age_h": 63.45
   },
   {
    "symbol": "3M",
@@ -13386,6 +13386,6 @@
   "ages": "every age is from a true UTC source: the server anchor, the file mtime, or tape_state.last_run; never a broker stamp read as UTC"
  },
  "resources": {
-  "peak_rss_mb": 98.3
+  "peak_rss_mb": 98.4
  }
 }

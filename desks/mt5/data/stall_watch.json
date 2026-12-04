@@ -1,67 +1,80 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
+                    "TASK CENSUS UNMEASURED: MT5-Shadow could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-MoatRecorder could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 134.4h old -- delivery is broken, the desk is not idle | unpushed local commits: 1652 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-11-24T20:30:48.6470691+01:00 ABORT: BLOCKED_AUTH -- box state did not reach origin/claude/llm-auto-upgrade-verify-gcjac3 (no usable git credential)",
-                    "STATE FLOW PAGED: BOX STATE METER SILENT (still METER_SILENT after 6h; delivered 1 of  armed)",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 14.9h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 343.7h old -- delivery is broken, the desk is not idle",
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 45.0h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 373.8h old -- delivery is broken, the desk is not idle",
                     "ALERTS NOT ARMED: STALLED pages reach no one",
-                    "FEED LAG: 17 CLOCKED symbol(s) \u003e6h stale: FRA40,GBPAUD,GBPCAD,GBPCHF,GBPJPY,GBPNZD,GBPUSD,NAS100,NZDCAD,NZDCHF,NZDJPY,US30,USCOCOA,XBRUSD,XCUUSD,XNGUSD,XTIUSD",
-                    "FEED LAG fixer: re-selected 17 symbol(s) in MarketWatch"
+                    "FEED LAG: 5 CLOCKED symbol(s) \u003e6h stale: CHFJPY,GBPAUD,NZDCHF,XCUUSD,XNGUSD",
+                    "FEED LAG fixer: re-selected 5 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "shadow_cycle.tree2.19232":  {
-                                                   "cpu":  2.15625,
-                                                   "at":  "2026-12-03T13:50:02.8148924+01:00"
-                                               }
+                  "shadow_cycle.tree2.16484":  {
+                                                   "cpu":  93.078125,
+                                                   "at":  "2026-12-04T19:50:30.4944859+01:00"
+                                               },
+                  "external_gauntlet.tree2.22088":  {
+                                                        "cpu":  1997,
+                                                        "at":  "2026-12-04T19:50:30.4944859+01:00"
+                                                    },
+                  "moat_silver.tree2.15496":  {
+                                                  "cpu":  167.5625,
+                                                  "at":  "2026-12-04T19:50:30.4944859+01:00"
+                                              }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  56.4,
+    "free_gb":  59.6,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  63639,
+                   "free_phys_mb":  41531,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  10360,
-                                          "name":  "git.exe",
-                                          "commit_mb":  12331,
-                                          "rss_mb":  1139
+                                          "pid":  15784,
+                                          "name":  "prop_challenge_allocator.py",
+                                          "commit_mb":  9431,
+                                          "rss_mb":  13157
+                                      },
+                                      {
+                                          "pid":  7876,
+                                          "name":  "merge_hypotheses.py",
+                                          "commit_mb":  8911,
+                                          "rss_mb":  108
                                       },
                                       {
                                           "pid":  20140,
                                           "name":  "negative_knowledge.py",
-                                          "commit_mb":  7753,
-                                          "rss_mb":  127
-                                      },
-                                      {
-                                          "pid":  856,
-                                          "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  7394,
-                                          "rss_mb":  8467
-                                      },
-                                      {
-                                          "pid":  20168,
-                                          "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  5723,
+                                          "commit_mb":  7755,
                                           "rss_mb":  98
                                       },
                                       {
-                                          "pid":  6640,
+                                          "pid":  5732,
                                           "name":  "python.exe",
-                                          "commit_mb":  3654,
-                                          "rss_mb":  105
+                                          "commit_mb":  7705,
+                                          "rss_mb":  190
                                       },
                                       {
-                                          "pid":  10956,
-                                          "name":  "terminal64.exe",
-                                          "commit_mb":  2720,
-                                          "rss_mb":  241
+                                          "pid":  18200,
+                                          "name":  "prop_challenge_allocator.py",
+                                          "commit_mb":  7518,
+                                          "rss_mb":  8854
+                                      },
+                                      {
+                                          "pid":  22172,
+                                          "name":  "python.exe",
+                                          "commit_mb":  6234,
+                                          "rss_mb":  4208
                                       }
                                   ],
-                   "free_commit_mb":  117860
+                   "free_commit_mb":  104509
                },
     "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-03T12:50:44.1285684Z"
+    "checked_at":  "2026-12-04T18:59:11.5164535Z"
 }

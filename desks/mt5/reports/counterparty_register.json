@@ -1,0 +1,186 @@
+{
+ "schema": "counterparty-register-report/1",
+ "generated_at": "2026-12-03T22:21:09+00:00",
+ "idea_row": 227,
+ "report_only": true,
+ "feeds_allocator": false,
+ "login_fence": "libs.ops.login_fence.is_login_key",
+ "horizon_days": 30.0,
+ "budget": {
+  "max_input_bytes": 1000000,
+  "max_accounts": 50,
+  "time_budget_s": 10.0,
+  "exceeded": false
+ },
+ "p_default_prior": {
+  "values": {
+   "E8 Markets": 0.15,
+   "FTMO": 0.03,
+   "Fusion Markets": 0.01
+  },
+  "assumption": true,
+  "overridden": [],
+  "basis": "Judgement prior, NOT a measurement. No default-rate dataset for prop firms or retail CFD brokers is held. Values are ordered by the public trust evidence below (regulator, review grade, recent rule churn, restriction events) and are meant to be overridden with --p-default FIRM=VALUE."
+ },
+ "firms": {
+  "E8 Markets": {
+   "kind": "prop_firm",
+   "entity": "E8 Markets (legal entity name not recorded here; UNVERIFIED)",
+   "regulator": "none (proprietary evaluation firm, not a licensed broker)",
+   "payout": {
+    "per_payout_cap": "recorded",
+    "per_payout_cap_unit": "USD",
+    "per_payout_cap_basis": "E8 Zero, 50k account",
+    "max_payouts_per_account": 5,
+    "payout_interval_days": 14,
+    "payout_interval_assumption": true,
+    "rules": [
+     "E8 Zero terms (2026-07-07): each account is capped at 5 payouts.",
+     "E8 Zero terms (2026-07-07): per-payout cap of 3,000 USD on a 50k account.",
+     "Profit above the remaining cap schedule is treated by the report as not withdrawable (value 0)."
+    ],
+    "source": {
+     "url": "https://www.financemagnates.com/",
+     "date": "2026-07-07",
+     "note": "Finance Magnates article on the E8 Zero terms; exact article URL not recorded in IDEA_QUEUE row 227."
+    }
+   },
+   "last_rule_change": {
+    "date": "2026-07-07",
+    "url": "https://www.financemagnates.com/",
+    "what": "E8 Zero terms published (payout count and per-payout caps)."
+   },
+   "trust_events": [
+    {
+     "date": "2026-08-22",
+     "event": "TrustPilot profile restricted for a guideline breach",
+     "url": "https://propfirmmap.com/trust-check/e8markets"
+    },
+    {
+     "date": "2026-08-23",
+     "event": "PropFirmMap safety grade cut from A+ to D; trust score 2.9 of 10",
+     "url": "https://propfirmmap.com/trust-check/e8markets"
+    }
+   ]
+  },
+  "FTMO": {
+   "kind": "prop_firm",
+   "entity": "FTMO (FTMO s.r.o., Czech Republic)",
+   "regulator": "none (proprietary evaluation firm, not a licensed broker)",
+   "payout": {
+    "per_payout_cap": null,
+    "per_payout_cap_unit": "USD",
+    "per_payout_cap_basis": "no per-payout cap recorded in this register (UNVERIFIED, not a claim that none exists)",
+    "max_payouts_per_account": null,
+    "payout_interval_days": 14,
+    "payout_interval_assumption": true,
+    "rules": [
+     "Rules rewritten 2026-04-15 and 2026-04-22 (PropFirmMap timeline). Current payout terms not transcribed here."
+    ],
+    "source": {
+     "url": "https://propfirmmap.com/trust-check/ftmo",
+     "date": "2026-04-22",
+     "note": "Rule-change dates from the PropFirmMap trust timeline."
+    }
+   },
+   "last_rule_change": {
+    "date": "2026-04-22",
+    "url": "https://propfirmmap.com/trust-check/ftmo",
+    "what": "Rules rewritten (second of two rewrites, after 2026-04-15)."
+   },
+   "trust_events": [
+    {
+     "date": "2026-04-15",
+     "event": "Rules rewritten",
+     "url": "https://propfirmmap.com/trust-check/ftmo"
+    },
+    {
+     "date": "2026-04-22",
+     "event": "Rules rewritten again",
+     "url": "https://propfirmmap.com/trust-check/ftmo"
+    },
+    {
+     "date": "2026-10-21",
+     "event": "PropFirmMap grade A+; 4.8 on about 54k reviews (reading as of this register's date)",
+     "url": "https://propfirmmap.com/trust-check/ftmo"
+    }
+   ]
+  },
+  "Fusion Markets": {
+   "kind": "broker",
+   "entity": "Fusion Markets Pty Ltd",
+   "regulator": "ASIC (Australia)",
+   "payout": {
+    "per_payout_cap": null,
+    "per_payout_cap_unit": "USD",
+    "per_payout_cap_basis": "broker account: the balance is the client's own money, no payout cap",
+    "max_payouts_per_account": null,
+    "payout_interval_days": 0,
+    "payout_interval_assumption": false,
+    "rules": [
+     "Withdrawals processed 24/7 since 2026-06-05."
+    ],
+    "source": {
+     "url": "https://tradersunion.com/",
+     "date": "2026-06-08",
+     "note": "Traders Union report on Fusion 24/7 withdrawals; exact article URL not recorded in IDEA_QUEUE row 227."
+    }
+   },
+   "last_rule_change": {
+    "date": "2026-06-05",
+    "url": "https://tradersunion.com/",
+    "what": "Moved to 24/7 withdrawals."
+   },
+   "trust_events": [
+    {
+     "date": "2026-06-05",
+     "event": "24/7 withdrawals introduced (reported 2026-06-08)",
+     "url": "https://tradersunion.com/"
+    }
+   ]
+  }
+ },
+ "accounts": [
+  {
+   "label": "e8_zero_50k",
+   "firm": "E8 Markets",
+   "p_default_annual": 0.15,
+   "p_default_is_assumption": true,
+   "status": "UNMEASURED",
+   "delta_elogw_withdraw_now_vs_hold": "UNMEASURED",
+   "reasons": [
+    "withdrawable_usd not supplied",
+    "payouts_taken unknown under a payout-count cap"
+   ]
+  },
+  {
+   "label": "ftmo",
+   "firm": "FTMO",
+   "p_default_annual": 0.03,
+   "p_default_is_assumption": true,
+   "status": "UNMEASURED",
+   "delta_elogw_withdraw_now_vs_hold": "UNMEASURED",
+   "reasons": [
+    "withdrawable_usd not supplied"
+   ]
+  },
+  {
+   "label": "fusion_live",
+   "firm": "Fusion Markets",
+   "p_default_annual": 0.01,
+   "p_default_is_assumption": true,
+   "status": "UNMEASURED",
+   "delta_elogw_withdraw_now_vs_hold": "UNMEASURED",
+   "reasons": [
+    "withdrawable_usd not supplied"
+   ]
+  }
+ ],
+ "n_accounts": 3,
+ "n_measured": 0,
+ "status": "UNMEASURED",
+ "elapsed_s": 0.0006,
+ "owner_other_wealth": "UNMEASURED",
+ "total_haircut_frac_of_withdrawable": "UNMEASURED",
+ "money": "no amount of money is published; every figure is a ratio"
+}
