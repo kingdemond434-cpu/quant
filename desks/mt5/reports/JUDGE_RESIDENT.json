@@ -12,7 +12,7 @@
  "consecutive_hangs": 1,
  "sweep_started_utc": "2026-12-05T00:36:11+00:00",
  "hang_limit_s": 64800.0,
- "heartbeat_utc": "2026-12-05T02:51:31+00:00",
+ "heartbeat_utc": "2026-12-05T03:06:02+00:00",
  "sweep_phase": {
   "pid": 1812,
   "sweep_started_utc": "2026-12-05T00:36:25+00:00",
@@ -86,42 +86,42 @@
      }
     },
     "build_shards": {
-     "samples": 672,
+     "samples": 756,
      "top": [
       {
        "stack": "threading.py:wait:373 < threading.py:wait:669 < _base.py:wait:299 < run_sharded_gauntlet.py:_admitted_wave:261 < run_sharded_gauntlet.py:dispatch:1447 < run_sharded_gauntlet.py:_timed_dispatch:4084",
-       "n": 559,
-       "share": 0.832
+       "n": 616,
+       "share": 0.815
       },
       {
        "stack": "glob.py:scandir:529 < glob.py:select_wildcard:427 < run_sharded_gauntlet.py:_wave_peaks_mb:160 < run_sharded_gauntlet.py:estimate_mb:186 < run_sharded_gauntlet.py:admits:203 < run_sharded_gauntlet.py:_admitted_wave:255",
-       "n": 50,
-       "share": 0.074
+       "n": 59,
+       "share": 0.078
       },
       {
        "stack": "_pswindows.py:cmdline:768 < _pswindows.py:wrapper:684 < _pswindows.py:wrapper:666 < __init__.py:cmdline:748 < run_sharded_gauntlet.py:_wave_children_rss_mb:149 < run_sharded_gauntlet.py:admits:202",
-       "n": 38,
-       "share": 0.057
+       "n": 49,
+       "share": 0.065
       },
       {
        "stack": "glob.py:scandir:528 < glob.py:select_wildcard:427 < run_sharded_gauntlet.py:_wave_peaks_mb:160 < run_sharded_gauntlet.py:estimate_mb:186 < run_sharded_gauntlet.py:admits:203 < run_sharded_gauntlet.py:_admitted_wave:255",
        "n": 12,
-       "share": 0.018
+       "share": 0.016
       },
       {
        "stack": "__init__.py:children:978 < run_sharded_gauntlet.py:_wave_children_rss_mb:143 < run_sharded_gauntlet.py:admits:202 < run_sharded_gauntlet.py:_admitted_wave:255 < run_sharded_gauntlet.py:dispatch:1447 < run_sharded_gauntlet.py:_timed_dispatch:4084",
-       "n": 7,
-       "share": 0.01
+       "n": 10,
+       "share": 0.013
       }
      ],
      "process": {
-      "cpu_s": 312.1,
-      "page_faults": 10819789.0,
-      "read_bytes": 101754.0,
-      "write_bytes": 618467.0,
-      "sampled_s": 6710.0,
+      "cpu_s": 360.3,
+      "page_faults": 12731595.0,
+      "read_bytes": 115068.0,
+      "write_bytes": 700933.0,
+      "sampled_s": 7550.0,
       "rss_mb_max": 4622.6,
-      "cpu_share_of_wall": 0.047
+      "cpu_share_of_wall": 0.048
      }
     }
    }
@@ -129,15 +129,15 @@
   "shards": {
    "phase": "build",
    "total": 18,
-   "started": 6,
+   "started": 7,
    "done_ok": 1,
    "failed": 0,
    "retries": 0,
-   "running": 5,
+   "running": 6,
    "last_finish_epoch": 1796434718.3322856,
    "last_finish_utc": "2026-12-05T01:38:38+00:00",
    "longest_shard_s": 2390.4,
-   "seconds_since_last_finish": 4372.9,
+   "seconds_since_last_finish": 5244.4,
    "stalled_hint": true,
    "stalled_hint_authority": "report_only"
   }

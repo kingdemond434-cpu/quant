@@ -1,12 +1,12 @@
 {
- "at": "2026-12-05T02:50:55+00:00",
+ "at": "2026-12-05T03:05:49+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=164/889, swarm=11/29, judge=20/73, allocator=15/29, execution=49/71, data=22/65, risk=10/23",
+   "why": "components with at least one measured scoreboard row: miners=164/889, swarm=10/29, judge=21/73, allocator=15/29, execution=49/71, data=22/65, risk=10/23",
    "gap": null
   },
   {
@@ -24,26 +24,26 @@
   {
    "metric": "sweeper.component.swarm",
    "value": {
-    "ok": 11,
-    "below": 16,
+    "ok": 10,
+    "below": 17,
     "unmeasured": 2
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "swarm.ideas_built; swarm.ideas_survived; swarm.topics_covered_today; component.seat.agentrouter; component.seat.cohere; component.seat.gemini",
-   "gap": 0.5517
+   "why": "swarm.ideas_built; swarm.ideas_survived; swarm.topics_covered_today; watcher.Quant-SwarmSupervisor; component.seat.agentrouter; component.seat.cohere",
+   "gap": 0.5862
   },
   {
    "metric": "sweeper.component.judge",
    "value": {
-    "ok": 20,
-    "below": 43,
+    "ok": 21,
+    "below": 42,
     "unmeasured": 10
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "moat.judged_24h; factory.cells_judged_24h; regime.verdicts_24h; component.judge-throughput-report; component.promoter; judge.alarms",
-   "gap": 0.589
+   "why": "moat.judged_24h; factory.cells_judged_24h; regime.verdicts_24h; component.judge-throughput-report; judge.alarms; producer.MT5-Gauntlet",
+   "gap": 0.5753
   },
   {
    "metric": "sweeper.component.allocator",
@@ -90,7 +90,7 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "disk.free_pct; producer.auto_disk_census; producer.auto_drawdown_alpha; producer.drawdown_alpha_miner; producer.plumbing_watchdog; box.disk_queue",
+   "why": "box.disk_queue; disk.free_pct; producer.auto_disk_census; producer.auto_drawdown_alpha; producer.drawdown_alpha_miner; producer.plumbing_watchdog",
    "gap": 0.3043
   },
   {
@@ -20897,7 +20897,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 27.8,
+   "value": 42.7,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -20908,7 +20908,7 @@
    "value": 19,
    "target": ">= 8",
    "status": "OK",
-   "why": "top precision: provider=0.993, asks=0.993, forest=0.993, census=0.992, coverage=0.991",
+   "why": "top precision: provider=0.994, forest=0.994, asks=0.993, coverage=0.992, census=0.992",
    "gap": null
   },
   {
@@ -20937,7 +20937,7 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 2.2,
+   "value": 0.0,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",
