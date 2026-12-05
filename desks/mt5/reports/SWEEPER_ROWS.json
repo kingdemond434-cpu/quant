@@ -1,12 +1,12 @@
 {
- "at": "2026-12-05T17:04:22+00:00",
+ "at": "2026-12-05T17:19:22+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=404/965, swarm=26/62, judge=48/99, allocator=18/32, execution=53/72, data=38/77, risk=9/26",
+   "why": "components with at least one measured scoreboard row: miners=404/965, swarm=34/68, judge=49/99, allocator=18/32, execution=53/72, data=38/77, risk=9/26",
    "gap": null
   },
   {
@@ -24,26 +24,26 @@
   {
    "metric": "sweeper.component.swarm",
    "value": {
-    "ok": 26,
-    "below": 35,
-    "unmeasured": 1
+    "ok": 34,
+    "below": 34,
+    "unmeasured": 0
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.hcnsec; swarm.provider.huggingface; swarm.provider.mistral; swarm.provider.modelscope",
-   "gap": 0.5645
+   "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.modelscope; swarm.provider.nvidia; swarm.provider.zhipu; swarm.ideas_built",
+   "gap": 0.5
   },
   {
    "metric": "sweeper.component.judge",
    "value": {
-    "ok": 48,
-    "below": 44,
+    "ok": 49,
+    "below": 43,
     "unmeasured": 7
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "moat.judged_24h; convert.cell_types_unsupported; judge.cost_unmeasured_fails; brain.ideas_survived_judge; paperclip.judge_survivors_7d; factory.cells_judged_24h",
-   "gap": 0.4444
+   "gap": 0.4343
   },
   {
    "metric": "sweeper.component.allocator",
@@ -78,7 +78,7 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "component.task.MT5-TapeRecord; component.task.MT5-Dept-Data; generator.calendar_and_seasonal_anomalies_turn_of_; generator.money_flow_factors_from_signed_tick_volu; generator.sakata_candlestick_patterns_as_systemati; producer.MT5-Dept-Macro (signal combiner)",
+   "why": "component.task.MT5-TapeRecord; component.task.MT5-StateVector; generator.calendar_and_seasonal_anomalies_turn_of_; generator.money_flow_factors_from_signed_tick_volu; generator.sakata_candlestick_patterns_as_systemati; producer.MT5-Dept-Macro (signal combiner)",
    "gap": 0.4416
   },
   {
@@ -22450,7 +22450,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 31.7,
+   "value": 46.7,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -22461,7 +22461,7 @@
    "value": 21,
    "target": ">= 8",
    "status": "OK",
-   "why": "top precision: asks=0.999, tier1=0.999, coverage=0.998, regime=0.998, plan=0.997",
+   "why": "top precision: asks=0.999, tier1=0.999, coverage=0.998, regime=0.998, provider=0.997",
    "gap": null
   },
   {

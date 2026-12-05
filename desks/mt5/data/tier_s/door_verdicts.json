@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T16:35:16.503148+00:00",
+ "generated_utc": "2026-12-05T17:17:41.193808+00:00",
  "rows": {
   "external.AUDCHF.overnight_gap_decay.p=44136fa355b3678a": {
    "verdict": "CHALLENGED",
@@ -147930,6 +147930,226 @@
     "confidence": 0.1143,
     "sd": 0.053,
     "status": "REFUTED"
+   }
+  },
+  "external.AUDCHF@M5.formula.p=c1140f62a531ca3e": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 89,
+    "confidence": 0.5828,
+    "sd": 0.0392,
+    "status": "SUPPORTED"
+   }
+  },
+  "external.AUDCHF@M5.formula.p=d638baf8febb026a": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 89,
+    "confidence": 0.5828,
+    "sd": 0.0392,
+    "status": "SUPPORTED"
+   }
+  },
+  "external.AUDCHF@M5.formula.p=8aad1c1e5e26fda6": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 89,
+    "confidence": 0.5828,
+    "sd": 0.0392,
+    "status": "SUPPORTED"
+   }
+  },
+  "external.AUDCHF@M5.formula.p=5d1e21232406acc4": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 89,
+    "confidence": 0.5828,
+    "sd": 0.0392,
+    "status": "SUPPORTED"
+   }
+  },
+  "external.AUDCAD@M15.clock_transition.p=38cff2c534dc7e97": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 20,
+    "confidence": 0.3818,
+    "sd": 0.0649,
+    "status": "CONTESTED"
+   }
+  },
+  "external.AUDCHF@M15.clock_transition.p=ee51170b8b0e90a9": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 20,
+    "confidence": 0.3818,
+    "sd": 0.0649,
+    "status": "CONTESTED"
+   }
+  },
+  "external.AUDCHF@M15.clock_transition.p=3e5ebdc42159220d": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 20,
+    "confidence": 0.3818,
+    "sd": 0.0649,
+    "status": "CONTESTED"
+   }
+  },
+  "external.AUDCHF@M15.clock_transition.p=f0bb6fc5b39fe29d": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 20,
+    "confidence": 0.3818,
+    "sd": 0.0649,
+    "status": "CONTESTED"
+   }
+  },
+  "external.AUDCHF@M15.clock_transition.p=eb55b984fcfd02df": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 20,
+    "confidence": 0.3818,
+    "sd": 0.0649,
+    "status": "CONTESTED"
+   }
+  },
+  "external.AUDCHF@M15.clock_transition.p=a08ae2ccfb92c227": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 20,
+    "confidence": 0.3818,
+    "sd": 0.0649,
+    "status": "CONTESTED"
+   }
+  },
+  "external.AUDCHF@M15.cross_asset_residual.p=3992c70c08d1e92e": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "cross_asset_residual",
+   "theory": {
+    "n_oos": 20,
+    "confidence": 0.4835,
+    "sd": 0.0733,
+    "status": "CONTESTED"
+   }
+  },
+  "external.AUDCHF@M15.cross_asset_residual.p=221cce486b56f6ce": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "cross_asset_residual",
+   "theory": {
+    "n_oos": 20,
+    "confidence": 0.4835,
+    "sd": 0.0733,
+    "status": "CONTESTED"
+   }
+  },
+  "external.AUDCHF@M15.cross_asset_residual.p=c89e11435d547044": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "cross_asset_residual",
+   "theory": {
+    "n_oos": 20,
+    "confidence": 0.4835,
+    "sd": 0.0733,
+    "status": "CONTESTED"
+   }
+  },
+  "external.AUDCHF@M15.cross_asset_residual.p=4004bbfd0cff8825": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "cross_asset_residual",
+   "theory": {
+    "n_oos": 20,
+    "confidence": 0.4835,
+    "sd": 0.0733,
+    "status": "CONTESTED"
+   }
+  },
+  "external.AUDCHF@M15.cross_asset_residual.p=8339fe8df18b8df6": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "cross_asset_residual",
+   "theory": {
+    "n_oos": 20,
+    "confidence": 0.4835,
+    "sd": 0.0733,
+    "status": "CONTESTED"
+   }
+  },
+  "external.AUDCHF@M15.cross_asset_residual.p=f486e16712f723a4": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "cross_asset_residual",
+   "theory": {
+    "n_oos": 20,
+    "confidence": 0.4835,
+    "sd": 0.0733,
+    "status": "CONTESTED"
+   }
+  },
+  "external.AUDCHF@M15.cross_asset_residual.p=d3eef20f661c6057": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "cross_asset_residual",
+   "theory": {
+    "n_oos": 20,
+    "confidence": 0.4835,
+    "sd": 0.0733,
+    "status": "CONTESTED"
+   }
+  },
+  "external.AUDCHF@M15.formula.p=7f41de34c9408f74": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 89,
+    "confidence": 0.5828,
+    "sd": 0.0392,
+    "status": "SUPPORTED"
+   }
+  },
+  "external.AUDCHF@M15.formula.p=f27d6a254bdfe5c7": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 89,
+    "confidence": 0.5828,
+    "sd": 0.0392,
+    "status": "SUPPORTED"
+   }
+  },
+  "external.AUDCHF@M15.formula.p=359db1c685aae191": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 89,
+    "confidence": 0.5828,
+    "sd": 0.0392,
+    "status": "SUPPORTED"
    }
   }
  },
