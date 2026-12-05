@@ -1,18 +1,19 @@
 {
  "schema": "tape_freshness/2",
- "generated_at": "2026-11-22T05:38:29+00:00",
+ "generated_at": "2026-12-05T12:06:34+00:00",
  "max_age_h": 2.0,
  "status": "RED",
  "red": [
-  "bronze"
+  "bronze",
+  "silver"
  ],
- "n_red": 1,
+ "n_red": 2,
  "n_unmeasured": 0,
- "cause": "the terminal link is up and the recorder reports no pause: it is not running or not advancing -- read desks/mt5/logs/MT5-TickRecorder.log",
+ "cause": "the bronze recorder is PAUSED: source not connected",
  "terminal_link": {
   "status": "UP",
-  "last_ok": "2026-11-22T05:30:03.193186+00:00",
-  "age_h": 0.14,
+  "last_ok": "2026-12-05T12:01:25.216404+00:00",
+  "age_h": 0.09,
   "why": ""
  },
  "tapes": [
@@ -20,20 +21,36 @@
    "tape": "bronze",
    "artifact": "desks/mt5/reports/TAPE_RECORDER.json",
    "producer": "MT5-TickRecorder: recorders/tick_recorder.py",
-   "n_symbols": 251,
-   "n_not_enrolled": 3,
+   "n_symbols": 249,
+   "n_not_enrolled": 5,
    "not_enrolled": [
     "BeyondMeat",
     "BlockInc",
+    "ElectronicArts",
+    "Roku",
     "Walgreens"
    ],
    "counts": {
-    "CLOSED": 234,
-    "FRESH": 13,
+    "CLOSED": 232,
+    "STALE": 13,
     "UNMEASURED": 4
    },
-   "newest_tick_venue": "2026-11-22T07:38:33.926000",
-   "stale": [],
+   "newest_tick_venue": "2026-12-05T02:32:08.956000",
+   "stale": [
+    "ADAUSD",
+    "AVAXUSD",
+    "BCHUSD",
+    "BNBUSD",
+    "BTCUSD",
+    "DOGEUSD",
+    "DOTUSD",
+    "ETHUSD",
+    "LNKUSD",
+    "LTCUSD",
+    "MATICUSD",
+    "SOLUSD",
+    "XLMUSD"
+   ],
    "unmeasured": [
     "Anthropic",
     "EOSUSD",
@@ -42,114 +59,127 @@
    ],
    "symbols": {
     "ADAUSD": {
-     "last_tick_ms": 1795333112622,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
+     "last_tick_ms": 1796437928029,
+     "age_h": 11.57,
+     "open_age_h": 11.57,
+     "status": "STALE",
+     "why": "no tick for 11.57 h of its own open session"
     },
     "AVAXUSD": {
-     "last_tick_ms": 1795333112648,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
+     "last_tick_ms": 1796437928530,
+     "age_h": 11.57,
+     "open_age_h": 11.57,
+     "status": "STALE",
+     "why": "no tick for 11.57 h of its own open session"
     },
     "Anthropic": {
-     "last_tick_ms": 1795215599888,
-     "age_h": 32.64,
-     "open_age_h": 32.64,
+     "last_tick_ms": 1796425199874,
+     "age_h": 15.11,
+     "open_age_h": 15.11,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "BCHUSD": {
-     "last_tick_ms": 1795333104928,
-     "age_h": 0.0,
-     "open_age_h": 0.0,
-     "status": "FRESH"
+     "last_tick_ms": 1796437926550,
+     "age_h": 11.57,
+     "open_age_h": 11.57,
+     "status": "STALE",
+     "why": "no tick for 11.57 h of its own open session"
     },
     "BNBUSD": {
-     "last_tick_ms": 1795333112598,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
+     "last_tick_ms": 1796437927673,
+     "age_h": 11.57,
+     "open_age_h": 11.57,
+     "status": "STALE",
+     "why": "no tick for 11.57 h of its own open session"
     },
     "BTCUSD": {
-     "last_tick_ms": 1795333113926,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
+     "last_tick_ms": 1796437928880,
+     "age_h": 11.57,
+     "open_age_h": 11.57,
+     "status": "STALE",
+     "why": "no tick for 11.57 h of its own open session"
     },
     "DOGEUSD": {
-     "last_tick_ms": 1795333113073,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
+     "last_tick_ms": 1796437928604,
+     "age_h": 11.57,
+     "open_age_h": 11.57,
+     "status": "STALE",
+     "why": "no tick for 11.57 h of its own open session"
     },
     "DOTUSD": {
-     "last_tick_ms": 1795333100241,
-     "age_h": 0.0,
-     "open_age_h": 0.0,
-     "status": "FRESH"
+     "last_tick_ms": 1796437928431,
+     "age_h": 11.57,
+     "open_age_h": 11.57,
+     "status": "STALE",
+     "why": "no tick for 11.57 h of its own open session"
     },
     "EOSUSD": {
      "status": "UNMEASURED",
      "why": "no tick stamp for this symbol"
     },
     "ETHUSD": {
-     "last_tick_ms": 1795333113024,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
+     "last_tick_ms": 1796437928906,
+     "age_h": 11.57,
+     "open_age_h": 11.57,
+     "status": "STALE",
+     "why": "no tick for 11.57 h of its own open session"
     },
     "LNKUSD": {
-     "last_tick_ms": 1795333112295,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
+     "last_tick_ms": 1796437928431,
+     "age_h": 11.57,
+     "open_age_h": 11.57,
+     "status": "STALE",
+     "why": "no tick for 11.57 h of its own open session"
     },
     "LTCUSD": {
-     "last_tick_ms": 1795333109939,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
+     "last_tick_ms": 1796437928379,
+     "age_h": 11.57,
+     "open_age_h": 11.57,
+     "status": "STALE",
+     "why": "no tick for 11.57 h of its own open session"
     },
     "MATICUSD": {
-     "last_tick_ms": 1795333112622,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
+     "last_tick_ms": 1796437924996,
+     "age_h": 11.57,
+     "open_age_h": 11.57,
+     "status": "STALE",
+     "why": "no tick for 11.57 h of its own open session"
     },
     "Palantir": {
-     "last_tick_ms": 1794937530362,
-     "age_h": 109.88,
-     "open_age_h": 109.88,
+     "last_tick_ms": 1796425199899,
+     "age_h": 15.11,
+     "open_age_h": 15.11,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "SOLUSD": {
-     "last_tick_ms": 1795333112997,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
+     "last_tick_ms": 1796437928956,
+     "age_h": 11.57,
+     "open_age_h": 11.57,
+     "status": "STALE",
+     "why": "no tick for 11.57 h of its own open session"
     },
     "SpaceX": {
-     "last_tick_ms": 1795210734535,
-     "age_h": 33.99,
-     "open_age_h": 33.99,
+     "last_tick_ms": 1796425199779,
+     "age_h": 15.11,
+     "open_age_h": 15.11,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "XLMUSD": {
-     "last_tick_ms": 1795333112571,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
+     "last_tick_ms": 1796437928629,
+     "age_h": 11.57,
+     "open_age_h": 11.57,
+     "status": "STALE",
+     "why": "no tick for 11.57 h of its own open session"
     }
    },
    "status": "STALE",
-   "why": "4 of 17 open symbol(s) have no tick within 2 h of their own session"
+   "why": "17 of 17 open symbol(s) have no tick within 2 h of their own session"
   },
   {
    "tape": "silver",
@@ -169,93 +199,120 @@
    ],
    "counts": {
     "CLOSED": 230,
-    "FRESH": 13
+    "STALE": 13
    },
-   "newest_tick_venue": "2026-11-22T07:37:18.932000",
-   "stale": [],
+   "newest_tick_venue": "2026-12-04T21:25:39.974000",
+   "stale": [
+    "ADAUSD",
+    "AVAXUSD",
+    "BCHUSD",
+    "BNBUSD",
+    "BTCUSD",
+    "DOGEUSD",
+    "DOTUSD",
+    "ETHUSD",
+    "LNKUSD",
+    "LTCUSD",
+    "MATICUSD",
+    "SOLUSD",
+    "XLMUSD"
+   ],
    "unmeasured": [],
    "symbols": {
     "ADAUSD": {
-     "last_tick_ms": 1795333038681,
-     "age_h": 0.02,
-     "open_age_h": 0.02,
-     "status": "FRESH"
+     "last_tick_ms": 1796419537738,
+     "age_h": 16.68,
+     "open_age_h": 16.68,
+     "status": "STALE",
+     "why": "no tick for 16.68 h of its own open session"
     },
     "AVAXUSD": {
-     "last_tick_ms": 1795333038731,
-     "age_h": 0.02,
-     "open_age_h": 0.02,
-     "status": "FRESH"
+     "last_tick_ms": 1796419539241,
+     "age_h": 16.68,
+     "open_age_h": 16.68,
+     "status": "STALE",
+     "why": "no tick for 16.68 h of its own open session"
     },
     "BCHUSD": {
-     "last_tick_ms": 1795333034068,
-     "age_h": 0.02,
-     "open_age_h": 0.02,
-     "status": "FRESH"
+     "last_tick_ms": 1796419539896,
+     "age_h": 16.68,
+     "open_age_h": 16.68,
+     "status": "STALE",
+     "why": "no tick for 16.68 h of its own open session"
     },
     "BNBUSD": {
-     "last_tick_ms": 1795333029407,
-     "age_h": 0.02,
-     "open_age_h": 0.02,
-     "status": "FRESH"
+     "last_tick_ms": 1796419510948,
+     "age_h": 16.69,
+     "open_age_h": 16.69,
+     "status": "STALE",
+     "why": "no tick for 16.69 h of its own open session"
     },
     "BTCUSD": {
-     "last_tick_ms": 1795333038907,
-     "age_h": 0.02,
-     "open_age_h": 0.02,
-     "status": "FRESH"
+     "last_tick_ms": 1796419539970,
+     "age_h": 16.68,
+     "open_age_h": 16.68,
+     "status": "STALE",
+     "why": "no tick for 16.68 h of its own open session"
     },
     "DOGEUSD": {
-     "last_tick_ms": 1795333037878,
-     "age_h": 0.02,
-     "open_age_h": 0.02,
-     "status": "FRESH"
+     "last_tick_ms": 1796419539668,
+     "age_h": 16.68,
+     "open_age_h": 16.68,
+     "status": "STALE",
+     "why": "no tick for 16.68 h of its own open session"
     },
     "DOTUSD": {
-     "last_tick_ms": 1795333037454,
-     "age_h": 0.02,
-     "open_age_h": 0.02,
-     "status": "FRESH"
+     "last_tick_ms": 1796419534329,
+     "age_h": 16.68,
+     "open_age_h": 16.68,
+     "status": "STALE",
+     "why": "no tick for 16.68 h of its own open session"
     },
     "ETHUSD": {
-     "last_tick_ms": 1795333038932,
-     "age_h": 0.02,
-     "open_age_h": 0.02,
-     "status": "FRESH"
+     "last_tick_ms": 1796419539974,
+     "age_h": 16.68,
+     "open_age_h": 16.68,
+     "status": "STALE",
+     "why": "no tick for 16.68 h of its own open session"
     },
     "LNKUSD": {
-     "last_tick_ms": 1795333038530,
-     "age_h": 0.02,
-     "open_age_h": 0.02,
-     "status": "FRESH"
+     "last_tick_ms": 1796419536936,
+     "age_h": 16.68,
+     "open_age_h": 16.68,
+     "status": "STALE",
+     "why": "no tick for 16.68 h of its own open session"
     },
     "LTCUSD": {
-     "last_tick_ms": 1795333038380,
-     "age_h": 0.02,
-     "open_age_h": 0.02,
-     "status": "FRESH"
+     "last_tick_ms": 1796419539848,
+     "age_h": 16.68,
+     "open_age_h": 16.68,
+     "status": "STALE",
+     "why": "no tick for 16.68 h of its own open session"
     },
     "MATICUSD": {
-     "last_tick_ms": 1795333023643,
-     "age_h": 0.02,
-     "open_age_h": 0.02,
-     "status": "FRESH"
+     "last_tick_ms": 1796419520693,
+     "age_h": 16.69,
+     "open_age_h": 16.69,
+     "status": "STALE",
+     "why": "no tick for 16.69 h of its own open session"
     },
     "SOLUSD": {
-     "last_tick_ms": 1795333038304,
-     "age_h": 0.02,
-     "open_age_h": 0.02,
-     "status": "FRESH"
+     "last_tick_ms": 1796419539869,
+     "age_h": 16.68,
+     "open_age_h": 16.68,
+     "status": "STALE",
+     "why": "no tick for 16.68 h of its own open session"
     },
     "XLMUSD": {
-     "last_tick_ms": 1795333038079,
-     "age_h": 0.02,
-     "open_age_h": 0.02,
-     "status": "FRESH"
+     "last_tick_ms": 1796419539598,
+     "age_h": 16.68,
+     "open_age_h": 16.68,
+     "status": "STALE",
+     "why": "no tick for 16.68 h of its own open session"
     }
    },
-   "status": "FRESH",
-   "why": ""
+   "status": "STALE",
+   "why": "13 of 13 open symbol(s) have no tick within 2 h of their own session"
   }
  ]
 }

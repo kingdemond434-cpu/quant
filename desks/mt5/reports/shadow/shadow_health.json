@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05T11:14:24+00:00",
-  "configured_sleeves": 1428,
-  "represented_sleeves": 1428,
+  "updated_at": "2026-12-05T12:11:26+00:00",
+  "configured_sleeves": 1437,
+  "represented_sleeves": 1437,
   "certified_sleeves_total": 6135,
   "certified_canon_total": 13460,
   "certified_excluded": {
@@ -12,17 +12,17 @@
   },
   "certified_non_exotic_total": 6135,
   "clock_rotation": {
-    "at": "2026-12-05T10:55:35+00:00",
+    "at": "2026-12-05T12:09:57+00:00",
     "n_clocks": 5935,
-    "reached_this_pass": 8,
-    "rows_reached": 8,
+    "reached_this_pass": 54,
+    "rows_reached": 54,
     "pass_complete": false,
-    "never_evaluated": 4221,
+    "never_evaluated": 4209,
     "budget_s": 600.0,
-    "elapsed_s": 903.7,
-    "est_passes_per_full_rotation": 742,
-    "oldest_age_h": 428.896,
-    "median_age_h": 61.644,
+    "elapsed_s": 601.9,
+    "est_passes_per_full_rotation": 110,
+    "oldest_age_h": 430.135,
+    "median_age_h": 62.868,
     "next_cursor_symbol": "GBPCAD",
     "priority_source": "FORWARD_SLOT_RANKER.json at 2026-12-02T17:29:18.532602+00:00 (12360 ranked clocks)",
     "excluded": {
@@ -34,7 +34,7 @@
     "rule": "stalest symbol first, never-evaluated first of all, ties by forward_slot_ranker rank; `last_attempt_at` is the cursor, so successive budgeted passes cover every clock; a clock deploys no capital and no gate is touched"
   },
   "clock_coverage": {
-    "at": "2026-12-05T10:51:06+00:00",
+    "at": "2026-12-05T12:08:56+00:00",
     "status": "GREEN",
     "n_certified": 13460,
     "n_owed": 6135,
@@ -42,29 +42,29 @@
     "n_missing": 0,
     "missing_by_reason": {}
   },
-  "forward_clocks_total": 1428,
+  "forward_clocks_total": 1437,
   "certificate_basis": "reports/UNIVERSAL_SURVIVORS.json exact ten-gate policy",
   "n_distinct_param_hashes": 760,
-  "n_mechanisms": 17,
+  "n_mechanisms": 18,
   "retired_shadow_sleeves": 167,
   "quarantined_uncertified_candidates": 0,
-  "sleeves_with_forward_trades": 323,
+  "sleeves_with_forward_trades": 328,
   "zero_trade_clocks": {
-    "count": 1105,
+    "count": 1109,
     "by_status": {
       "ACTIVE": 33,
       "BLOCKED_NO_BARS": 1,
       "HELD_REVIVED_UNCERTIFIED": 2,
       "HELD_SPREAD_UNMEASURED": 17,
       "IDENTITY_BROKEN": 468,
-      "PROMOTION CANDIDATE": 584
+      "PROMOTION CANDIDATE": 588
     },
-    "age_measured": 1105,
-    "median_age_days": 2.737,
+    "age_measured": 1109,
+    "median_age_days": 2.776,
     "mature_14d_without_trade": 85,
     "fresh_attempts": 15,
     "naturally_inactive": 0,
-    "suppressed_or_unproven": 1105,
+    "suppressed_or_unproven": 1109,
     "suppressed_examples": [
       "UNKNOWN",
       "UNKNOWN",
@@ -109,75 +109,106 @@
     ],
     "rule": "zero trades is not automatically a plumbing failure: blocked statuses name a repair; only ACTIVE + fresh attempt + valid bar source + no current error is natural inactivity. An ACTIVE clock older than 14 days is a low-frequency/selection finding routed to forward exploitation; no synthetic or backdated trade is ever created"
   },
-  "evidence_blocked_sleeves": 1105,
+  "evidence_blocked_sleeves": 1109,
   "missing_sleeves": [
-    "4540 certified sleeve(s)"
+    "4531 certified sleeve(s)"
   ],
   "errors": {},
-  "seconds": 2365.744,
+  "seconds": 2564.009,
   "stage_seconds": {
     "scalp_bar_refresh": 0.0,
-    "external_state_reconcile": 2.2,
-    "legacy_shadow": 1297.0,
-    "scalp_shadow": 246.5,
-    "qquant_shadow": 169.4,
-    "exotic_archive": 81.6,
+    "external_state_reconcile": 67.9,
+    "legacy_shadow": 2407.4,
+    "scalp_shadow": 11.0,
+    "qquant_shadow": 2.0,
+    "exotic_archive": 6.8,
     "promoter": 0.0
   },
   "engine_profile": {
-    "seconds": 1168.4,
-    "rows_timed": 8,
+    "seconds": 2330.4,
+    "rows_timed": 54,
     "phase_seconds": {
-      "backtest": 1.3,
-      "fetch": 124.6,
-      "resolve": 0.1,
-      "signals": 2.6
+      "backtest": 4.7,
+      "fetch": 127.7,
+      "resolve": 0.0,
+      "signals": 8.6
     },
     "phase_calls": {
-      "backtest": 8,
-      "fetch": 1,
-      "resolve": 8,
-      "signals": 8
+      "backtest": 50,
+      "fetch": 2,
+      "resolve": 54,
+      "signals": 54
     },
     "reused": {},
     "family_seconds": {
-      "clock_transition": 846.3
+      "formula": 444.9,
+      "clock_transition": 105.8,
+      "turn_of_month": 3.9
     },
     "chart_seconds": {
-      "M30": 846.3
+      "M30": 436.9,
+      "M15": 117.7
     },
     "slowest_rows": [
       {
-        "key": "GBPCAD.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-        "seconds": 268.86
+        "key": "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+        "seconds": 96.38
       },
       {
-        "key": "GBPCAD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-        "seconds": 160.39
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 43.77
       },
       {
-        "key": "GBPCAD.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-        "seconds": 125.23
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 40.89
       },
       {
-        "key": "GBPCAD.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-        "seconds": 122.44
+        "key": "GBPCAD.clock_transition.asia@M30#entry_timing=delayed_execution_style=market_label=tokyo_open_session=asia_side=1_stamp_hour=0",
+        "seconds": 39.31
       },
       {
-        "key": "GBPCAD.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-        "seconds": 71.66
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 22.96
       },
       {
-        "key": "GBPCAD.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-        "seconds": 53.28
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 18.4
       },
       {
-        "key": "GBPCAD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-        "seconds": 27.22
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 17.29
       },
       {
-        "key": "GBPCAD.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-        "seconds": 17.19
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 16.19
+      },
+      {
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 16.03
+      },
+      {
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 13.85
+      },
+      {
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 11.95
+      },
+      {
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 11.55
+      },
+      {
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 11.33
+      },
+      {
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 11.26
+      },
+      {
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 9.56
       }
     ]
   },

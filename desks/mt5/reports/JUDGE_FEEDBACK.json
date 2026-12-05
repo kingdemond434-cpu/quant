@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T11:50:06+00:00",
+ "generated_utc": "2026-12-05T12:11:06+00:00",
  "inputs": {
   "compiler": "READ",
   "judge_reach": "READ",
@@ -9,14 +9,14 @@
  "rule": "deterministic aggregates per generator; no cell, metric or held-out gate is named (Tier S layer 4); generators only read the block",
  "seats": {
   "deepseek": {
-   "block": "WHAT BECAME OF YOUR EARLIER PROPOSALS (aggregate counts from this desk's records):\n- 60 compiled rows, 48 carried an exact testable rule.\n- 10 not testable: only the rule's defaults were given: state the settings that differ.\n- 2 not testable: the rule was prose only: state settings as name=value.\n- 0 of your cells survived every test so far.",
+   "block": "WHAT BECAME OF YOUR EARLIER PROPOSALS (aggregate counts from this desk's records):\n- 21 compiled rows, 15 carried an exact testable rule.\n- 5 not testable: only the rule's defaults were given: state the settings that differ.\n- 1 not testable: the rule was prose only: state settings as name=value.\n- 0 of your cells survived every test so far.",
    "summary": {
-    "compiled_rows": 60,
+    "compiled_rows": 21,
     "died_of": "UNMEASURED",
     "judged": 148,
     "not_testable": {
-     "DEFAULTS_ONLY": 10,
-     "PROSE_ONLY": 2
+     "DEFAULTS_ONLY": 5,
+     "PROSE_ONLY": 1
     },
     "producer_keys": [
      "deepseek",
@@ -25,7 +25,7 @@
     ],
     "reach": "REACHING",
     "survived": 0,
-    "testable_rows": 48
+    "testable_rows": 15
    }
   },
   "kimi_hunt": {
