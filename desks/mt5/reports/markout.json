@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-29T09:07:20+00:00",
+  "at": "2026-12-05T18:32:48+00:00",
   "usable": true,
   "n_matched": 255,
   "n_unfilled_intents": 46,
@@ -8,7 +8,475 @@
   "attributed_deals": 255,
   "attributed_share": 0.901060070671378,
   "mean_slip_quote": 0.2627861568627486,
-  "mean_slip_r": -0.18159796133258066,
-  "edge_share": -1.1421255429722055,
-  "why": "matched on the position id (entry order == intent ticket), and legacy key-less deals on the exact stop/target echo; slip against the ENTRY fill, signed by the intent's side (the ledger's `side` is the closing deal's) so a bad buy and a bad sell do not cancel"
+  "mean_slip_r": 0.0017761923526437616,
+  "median_slip_r": -0.0,
+  "edge_share": 0.01117102108580982,
+  "why": "matched on the position id (entry order == intent ticket), and legacy key-less deals on the exact stop/target echo; slip against the ENTRY fill, signed by the intent's side (the ledger's `side` is the closing deal's) so a bad buy and a bad sell do not cancel; positive = worse than asked; R = slip over the intended entry-to-stop distance",
+  "sign": "positive slip = filled worse than asked",
+  "by_sleeve": {
+    "usdnok_carry_asia_p_ff35bb7": {
+      "n": 23,
+      "mean_slip_r": -0.011049080984947304,
+      "median_slip_r": -0.0,
+      "worse": 7,
+      "better": 11,
+      "at_price": 5,
+      "mean_realized_r": -0.4070739130434783
+    },
+    "xau_m5_anti_momentum_ny": {
+      "n": 23,
+      "mean_slip_r": -0.039867826473607114,
+      "median_slip_r": -0.022870369251084918,
+      "worse": 6,
+      "better": 16,
+      "at_price": 1,
+      "mean_realized_r": 0.001543478260869545
+    },
+    "xauusd_macro_conditional_as": {
+      "n": 23,
+      "mean_slip_r": 0.005709162860075226,
+      "median_slip_r": -0.0,
+      "worse": 10,
+      "better": 10,
+      "at_price": 3,
+      "mean_realized_r": -0.12109130434782608
+    },
+    "gold_asia": {
+      "n": 22,
+      "mean_slip_r": 0.013904525741969659,
+      "median_slip_r": 0.009975313760199556,
+      "worse": 22,
+      "better": 0,
+      "at_price": 0,
+      "mean_realized_r": 0.16090000000000002
+    },
+    "xau_m15_anti_breakout": {
+      "n": 19,
+      "mean_slip_r": 0.07695465070001128,
+      "median_slip_r": 0.03891596896909502,
+      "worse": 13,
+      "better": 6,
+      "at_price": 0,
+      "mean_realized_r": -0.516821052631579
+    },
+    "xau_m5_anti_breakout_overla": {
+      "n": 17,
+      "mean_slip_r": -0.04884050661155872,
+      "median_slip_r": 0.001893700096210181,
+      "worse": 9,
+      "better": 7,
+      "at_price": 1,
+      "mean_realized_r": 0.12237058823529408
+    },
+    "gold_london_am": {
+      "n": 13,
+      "mean_slip_r": 0.12111464622716676,
+      "median_slip_r": 0.010170870626525661,
+      "worse": 12,
+      "better": 1,
+      "at_price": 0,
+      "mean_realized_r": 0.1349
+    },
+    "audcad_discovered_asia_p_80": {
+      "n": 10,
+      "mean_slip_r": -0.030452651519393366,
+      "median_slip_r": -0.015519917227095227,
+      "worse": 4,
+      "better": 5,
+      "at_price": 1,
+      "mean_realized_r": -0.1699
+    },
+    "audusd_discovered_asia_p_8e": {
+      "n": 9,
+      "mean_slip_r": 0.06733576864522244,
+      "median_slip_r": 0.03194888178913308,
+      "worse": 6,
+      "better": 3,
+      "at_price": 0,
+      "mean_realized_r": -0.1018
+    },
+    "chfnok_carry_asia_p_98d776f": {
+      "n": 9,
+      "mean_slip_r": -0.03712719207630292,
+      "median_slip_r": -0.0,
+      "worse": 4,
+      "better": 4,
+      "at_price": 1,
+      "mean_realized_r": -0.4374
+    },
+    "audusd_discovered_asia_p_a5": {
+      "n": 8,
+      "mean_slip_r": -0.029739146434901016,
+      "median_slip_r": -0.007473841554525307,
+      "worse": 3,
+      "better": 4,
+      "at_price": 1,
+      "mean_realized_r": 0.14223750000000002
+    },
+    "eurchf_discovered_asia_p_16": {
+      "n": 7,
+      "mean_slip_r": -0.0320575043284454,
+      "median_slip_r": -0.020590253946447243,
+      "worse": 1,
+      "better": 5,
+      "at_price": 1,
+      "mean_realized_r": -0.3406285714285714
+    },
+    "eurchf_discovered_asia_p_6c": {
+      "n": 7,
+      "mean_slip_r": -0.026111345556542643,
+      "median_slip_r": -0.041425020712505325,
+      "worse": 1,
+      "better": 6,
+      "at_price": 0,
+      "mean_realized_r": -0.2670142857142857
+    },
+    "eurchf_discovered_asia_p_a5": {
+      "n": 7,
+      "mean_slip_r": -0.0062626575161900955,
+      "median_slip_r": -0.014054813773730931,
+      "worse": 3,
+      "better": 4,
+      "at_price": 0,
+      "mean_realized_r": -0.3975857142857143
+    },
+    "usdchf_discovered_asia_p_19": {
+      "n": 6,
+      "mean_slip_r": -0.0020401720138188122,
+      "median_slip_r": -0.0,
+      "worse": 1,
+      "better": 2,
+      "at_price": 3,
+      "mean_realized_r": 0.0708
+    },
+    "audnzd_discovered_asia_p_c7": {
+      "n": 5,
+      "mean_slip_r": -0.011488996546018291,
+      "median_slip_r": -0.029249268768253848,
+      "worse": 1,
+      "better": 4,
+      "at_price": 0,
+      "mean_realized_r": -0.1111
+    },
+    "eurchf_discovered_asia_p_4c": {
+      "n": 5,
+      "mean_slip_r": -0.040507260777586304,
+      "median_slip_r": -0.04566210045661313,
+      "worse": 0,
+      "better": 5,
+      "at_price": 0,
+      "mean_realized_r": -0.21151999999999999
+    },
+    "eurgbp_discovered_asia_p_8e": {
+      "n": 5,
+      "mean_slip_r": 0.009915691698429376,
+      "median_slip_r": 0.02926829268290041,
+      "worse": 3,
+      "better": 2,
+      "at_price": 0,
+      "mean_realized_r": -0.57804
+    },
+    "gold_afternoon": {
+      "n": 5,
+      "mean_slip_r": 0.006095883179283641,
+      "median_slip_r": 0.004834510970591226,
+      "worse": 5,
+      "better": 0,
+      "at_price": 0,
+      "mean_realized_r": 0.08068
+    },
+    "eurchf_discovered_asia_p_e2": {
+      "n": 4,
+      "mean_slip_r": -0.015485492283157716,
+      "median_slip_r": -0.024846366259635586,
+      "worse": 1,
+      "better": 3,
+      "at_price": 0,
+      "mean_realized_r": -0.11785
+    },
+    "eurchf_discovered_asia_p_9b": {
+      "n": 3,
+      "mean_slip_r": -0.01342663048651623,
+      "median_slip_r": -0.009569377990386397,
+      "worse": 0,
+      "better": 3,
+      "at_price": 0,
+      "mean_realized_r": -0.028933333333333335
+    },
+    "#222705159 by #222707411": {
+      "n": 2,
+      "mean_slip_r": 0.0021331058020617444,
+      "median_slip_r": 0.0021331058020617444,
+      "worse": 1,
+      "better": 0,
+      "at_price": 1,
+      "mean_realized_r": -0.008
+    },
+    "#222707420 by #222707412": {
+      "n": 2,
+      "mean_slip_r": 0.01336898395715893,
+      "median_slip_r": 0.01336898395715893,
+      "worse": 1,
+      "better": 0,
+      "at_price": 1,
+      "mean_realized_r": -0.00605
+    },
+    "#222717257 by #222707411": {
+      "n": 2,
+      "mean_slip_r": 0.0,
+      "median_slip_r": 0.0,
+      "worse": 0,
+      "better": 0,
+      "at_price": 2,
+      "mean_realized_r": 0.0174
+    },
+    "#222720444 by #222707412": {
+      "n": 2,
+      "mean_slip_r": 0.03069400128217335,
+      "median_slip_r": 0.03069400128217335,
+      "worse": 2,
+      "better": 0,
+      "at_price": 0,
+      "mean_realized_r": -0.00315
+    },
+    "#222731812 by #222705155": {
+      "n": 2,
+      "mean_slip_r": -0.04010695187162521,
+      "median_slip_r": -0.04010695187162521,
+      "worse": 0,
+      "better": 1,
+      "at_price": 1,
+      "mean_realized_r": 0.0259
+    },
+    "#222732639 by #222705158": {
+      "n": 2,
+      "mean_slip_r": -0.018632363467922634,
+      "median_slip_r": -0.018632363467922634,
+      "worse": 1,
+      "better": 1,
+      "at_price": 0,
+      "mean_realized_r": -0.01045
+    },
+    "#225568363 by #225378614": {
+      "n": 2,
+      "mean_slip_r": 0.0015749504876901776,
+      "median_slip_r": 0.0015749504876901776,
+      "worse": 2,
+      "better": 0,
+      "at_price": 0,
+      "mean_realized_r": 0.0166
+    },
+    "audchf_overnight_gap_decay_": {
+      "n": 2,
+      "mean_slip_r": 0.0,
+      "median_slip_r": 0.0,
+      "worse": 0,
+      "better": 0,
+      "at_price": 2,
+      "mean_realized_r": -0.4985
+    },
+    "gbpmxn_overnight_gap_decay_": {
+      "n": 2,
+      "mean_slip_r": 0.023593434915497938,
+      "median_slip_r": 0.023593434915497938,
+      "worse": 2,
+      "better": 0,
+      "at_price": 0,
+      "mean_realized_r": -0.0422
+    },
+    "gbpsek_overnight_gap_decay_": {
+      "n": 2,
+      "mean_slip_r": -0.014752217106969872,
+      "median_slip_r": -0.014752217106969872,
+      "worse": 0,
+      "better": 2,
+      "at_price": 0,
+      "mean_realized_r": -0.0236
+    },
+    "audcad_discovered_asia_p_a7": {
+      "n": 1,
+      "mean_slip_r": -0.08348240906381973,
+      "median_slip_r": -0.08348240906381973,
+      "worse": 0,
+      "better": 1,
+      "at_price": 0,
+      "mean_realized_r": -0.0782
+    },
+    "eurgbp_discovered_asia_p_f3": {
+      "n": 1,
+      "mean_slip_r": 0.11709601873534717,
+      "median_slip_r": 0.11709601873534717,
+      "worse": 1,
+      "better": 0,
+      "at_price": 0,
+      "mean_realized_r": 1.2543
+    },
+    "eurzar_carry_asia_p_8339edc": {
+      "n": 1,
+      "mean_slip_r": -0.0968544919665545,
+      "median_slip_r": -0.0968544919665545,
+      "worse": 0,
+      "better": 1,
+      "at_price": 0,
+      "mean_realized_r": -1.0497
+    },
+    "nzdcad_discovered_asia_p_0f": {
+      "n": 1,
+      "mean_slip_r": 0.06393180607352576,
+      "median_slip_r": 0.06393180607352576,
+      "worse": 1,
+      "better": 0,
+      "at_price": 0,
+      "mean_realized_r": -0.2708
+    },
+    "usdmxn_overnight_gap_decay_": {
+      "n": 1,
+      "mean_slip_r": 0.0,
+      "median_slip_r": 0.0,
+      "worse": 0,
+      "better": 0,
+      "at_price": 1,
+      "mean_realized_r": 0.0101
+    }
+  },
+  "by_symbol": {
+    "XAUUSD": {
+      "n": 124,
+      "mean_slip_r": 0.014195320741457917,
+      "median_slip_r": 0.00568729874231424,
+      "worse": 79,
+      "better": 40,
+      "at_price": 5,
+      "mean_realized_r": -0.03837741935483872
+    },
+    "EURCHF": {
+      "n": 45,
+      "mean_slip_r": -0.01735255921965924,
+      "median_slip_r": -0.014054813773730931,
+      "worse": 11,
+      "better": 28,
+      "at_price": 6,
+      "mean_realized_r": -0.19158
+    },
+    "USDNOK": {
+      "n": 23,
+      "mean_slip_r": -0.011049080984947304,
+      "median_slip_r": -0.0,
+      "worse": 7,
+      "better": 11,
+      "at_price": 5,
+      "mean_realized_r": -0.4070739130434783
+    },
+    "AUDUSD": {
+      "n": 17,
+      "mean_slip_r": 0.02165345566634081,
+      "median_slip_r": 0.007473841554608283,
+      "worse": 9,
+      "better": 7,
+      "at_price": 1,
+      "mean_realized_r": 0.013041176470588237
+    },
+    "AUDCAD": {
+      "n": 11,
+      "mean_slip_r": -0.03527353856888667,
+      "median_slip_r": -0.031039834454190455,
+      "worse": 4,
+      "better": 6,
+      "at_price": 1,
+      "mean_realized_r": -0.16156363636363638
+    },
+    "CHFNOK": {
+      "n": 9,
+      "mean_slip_r": -0.03712719207630292,
+      "median_slip_r": -0.0,
+      "worse": 4,
+      "better": 4,
+      "at_price": 1,
+      "mean_realized_r": -0.4374
+    },
+    "EURGBP": {
+      "n": 6,
+      "mean_slip_r": 0.027779079537915672,
+      "median_slip_r": 0.03557655471843364,
+      "worse": 4,
+      "better": 2,
+      "at_price": 0,
+      "mean_realized_r": -0.27265
+    },
+    "USDCHF": {
+      "n": 6,
+      "mean_slip_r": -0.0020401720138188122,
+      "median_slip_r": -0.0,
+      "worse": 1,
+      "better": 2,
+      "at_price": 3,
+      "mean_realized_r": 0.0708
+    },
+    "AUDNZD": {
+      "n": 5,
+      "mean_slip_r": -0.011488996546018291,
+      "median_slip_r": -0.029249268768253848,
+      "worse": 1,
+      "better": 4,
+      "at_price": 0,
+      "mean_realized_r": -0.1111
+    },
+    "AUDCHF": {
+      "n": 2,
+      "mean_slip_r": 0.0,
+      "median_slip_r": 0.0,
+      "worse": 0,
+      "better": 0,
+      "at_price": 2,
+      "mean_realized_r": -0.4985
+    },
+    "GBPMXN": {
+      "n": 2,
+      "mean_slip_r": 0.023593434915497938,
+      "median_slip_r": 0.023593434915497938,
+      "worse": 2,
+      "better": 0,
+      "at_price": 0,
+      "mean_realized_r": -0.0422
+    },
+    "GBPSEK": {
+      "n": 2,
+      "mean_slip_r": -0.014752217106969872,
+      "median_slip_r": -0.014752217106969872,
+      "worse": 0,
+      "better": 2,
+      "at_price": 0,
+      "mean_realized_r": -0.0236
+    },
+    "EURZAR": {
+      "n": 1,
+      "mean_slip_r": -0.0968544919665545,
+      "median_slip_r": -0.0968544919665545,
+      "worse": 0,
+      "better": 1,
+      "at_price": 0,
+      "mean_realized_r": -1.0497
+    },
+    "NZDCAD": {
+      "n": 1,
+      "mean_slip_r": 0.06393180607352576,
+      "median_slip_r": 0.06393180607352576,
+      "worse": 1,
+      "better": 0,
+      "at_price": 0,
+      "mean_realized_r": -0.2708
+    },
+    "USDMXN": {
+      "n": 1,
+      "mean_slip_r": 0.0,
+      "median_slip_r": 0.0,
+      "worse": 0,
+      "better": 0,
+      "at_price": 1,
+      "mean_realized_r": 0.0101
+    }
+  },
+  "risk_basis": {
+    "intent_sl": 255
+  }
 }

@@ -1,0 +1,307 @@
+{
+ "accounts": {
+  "e8": {
+   "freshness": {
+    "age_days": null,
+    "fresh": false,
+    "max_age_days": 14.0
+   },
+   "mean_ci95": null,
+   "mean_slip_r": null,
+   "median_sign": "UNMEASURED",
+   "median_slip_r": null,
+   "n_measured": 0,
+   "n_rows": 0,
+   "n_sent_intents": 185,
+   "sign": "UNMEASURED",
+   "status": "UNMEASURED",
+   "unmeasured_by_reason": {},
+   "why": "no E8 fill record in the repository: E8 intents carry order_id, but the venue fill price is box-only. Supply --e8-fills to measure"
+  },
+  "fusion": {
+   "account": {
+    "kind": "live",
+    "n_deals": 283
+   },
+   "by_order_type": {
+    "market": {
+     "mean_ci95": null,
+     "mean_slip_r": null,
+     "median_sign": "STALE",
+     "median_slip_r": null,
+     "n_measured": 207,
+     "n_rows": 207,
+     "sign": "STALE",
+     "stale_mean_slip_r": -0.006542,
+     "stale_median_slip_r": -0.001212,
+     "status": "STALE",
+     "unmeasured_by_reason": {}
+    },
+    "pending": {
+     "mean_ci95": null,
+     "mean_slip_r": null,
+     "median_sign": "STALE",
+     "median_slip_r": null,
+     "n_measured": 42,
+     "n_rows": 42,
+     "sign": "STALE",
+     "stale_mean_slip_r": 0.045572,
+     "stale_median_slip_r": 0.00964,
+     "status": "STALE",
+     "unmeasured_by_reason": {}
+    }
+   },
+   "by_symbol": {
+    "AUDCAD": {
+     "mean_ci95": null,
+     "mean_slip_r": null,
+     "median_sign": "STALE",
+     "median_slip_r": null,
+     "n_measured": 11,
+     "n_rows": 11,
+     "sign": "STALE",
+     "stale_mean_slip_r": -0.035273,
+     "stale_median_slip_r": -0.03104,
+     "status": "STALE",
+     "unmeasured_by_reason": {}
+    },
+    "AUDCHF": {
+     "mean_ci95": null,
+     "mean_slip_r": null,
+     "median_sign": "STALE",
+     "median_slip_r": null,
+     "n_measured": 2,
+     "n_rows": 2,
+     "sign": "STALE",
+     "stale_mean_slip_r": 0.0,
+     "stale_median_slip_r": 0.0,
+     "status": "STALE",
+     "unmeasured_by_reason": {}
+    },
+    "AUDNZD": {
+     "mean_ci95": null,
+     "mean_slip_r": null,
+     "median_sign": "STALE",
+     "median_slip_r": null,
+     "n_measured": 5,
+     "n_rows": 5,
+     "sign": "STALE",
+     "stale_mean_slip_r": -0.011489,
+     "stale_median_slip_r": -0.029249,
+     "status": "STALE",
+     "unmeasured_by_reason": {}
+    },
+    "AUDUSD": {
+     "mean_ci95": null,
+     "mean_slip_r": null,
+     "median_sign": "STALE",
+     "median_slip_r": null,
+     "n_measured": 17,
+     "n_rows": 17,
+     "sign": "STALE",
+     "stale_mean_slip_r": 0.021654,
+     "stale_median_slip_r": 0.007474,
+     "status": "STALE",
+     "unmeasured_by_reason": {}
+    },
+    "CHFNOK": {
+     "mean_ci95": null,
+     "mean_slip_r": null,
+     "median_sign": "STALE",
+     "median_slip_r": null,
+     "n_measured": 9,
+     "n_rows": 9,
+     "sign": "STALE",
+     "stale_mean_slip_r": -0.037127,
+     "stale_median_slip_r": 0.0,
+     "status": "STALE",
+     "unmeasured_by_reason": {}
+    },
+    "EURCHF": {
+     "mean_ci95": null,
+     "mean_slip_r": null,
+     "median_sign": "STALE",
+     "median_slip_r": null,
+     "n_measured": 39,
+     "n_rows": 39,
+     "sign": "STALE",
+     "stale_mean_slip_r": -0.01728,
+     "stale_median_slip_r": -0.014055,
+     "status": "STALE",
+     "unmeasured_by_reason": {}
+    },
+    "EURGBP": {
+     "mean_ci95": null,
+     "mean_slip_r": null,
+     "median_sign": "STALE",
+     "median_slip_r": null,
+     "n_measured": 6,
+     "n_rows": 6,
+     "sign": "STALE",
+     "stale_mean_slip_r": 0.027779,
+     "stale_median_slip_r": 0.035576,
+     "status": "STALE",
+     "unmeasured_by_reason": {}
+    },
+    "EURZAR": {
+     "mean_ci95": null,
+     "mean_slip_r": null,
+     "median_sign": "STALE",
+     "median_slip_r": null,
+     "n_measured": 1,
+     "n_rows": 1,
+     "sign": "STALE",
+     "stale_mean_slip_r": -0.096854,
+     "stale_median_slip_r": -0.096854,
+     "status": "STALE",
+     "unmeasured_by_reason": {}
+    },
+    "GBPMXN": {
+     "mean_ci95": null,
+     "mean_slip_r": null,
+     "median_sign": "STALE",
+     "median_slip_r": null,
+     "n_measured": 2,
+     "n_rows": 2,
+     "sign": "STALE",
+     "stale_mean_slip_r": 0.023593,
+     "stale_median_slip_r": 0.023593,
+     "status": "STALE",
+     "unmeasured_by_reason": {}
+    },
+    "GBPSEK": {
+     "mean_ci95": null,
+     "mean_slip_r": null,
+     "median_sign": "STALE",
+     "median_slip_r": null,
+     "n_measured": 2,
+     "n_rows": 2,
+     "sign": "STALE",
+     "stale_mean_slip_r": -0.014752,
+     "stale_median_slip_r": -0.014752,
+     "status": "STALE",
+     "unmeasured_by_reason": {}
+    },
+    "NZDCAD": {
+     "mean_ci95": null,
+     "mean_slip_r": null,
+     "median_sign": "STALE",
+     "median_slip_r": null,
+     "n_measured": 1,
+     "n_rows": 1,
+     "sign": "STALE",
+     "stale_mean_slip_r": 0.063932,
+     "stale_median_slip_r": 0.063932,
+     "status": "STALE",
+     "unmeasured_by_reason": {}
+    },
+    "USDCHF": {
+     "mean_ci95": null,
+     "mean_slip_r": null,
+     "median_sign": "STALE",
+     "median_slip_r": null,
+     "n_measured": 6,
+     "n_rows": 6,
+     "sign": "STALE",
+     "stale_mean_slip_r": -0.00204,
+     "stale_median_slip_r": 0.0,
+     "status": "STALE",
+     "unmeasured_by_reason": {}
+    },
+    "USDMXN": {
+     "mean_ci95": null,
+     "mean_slip_r": null,
+     "median_sign": "STALE",
+     "median_slip_r": null,
+     "n_measured": 1,
+     "n_rows": 1,
+     "sign": "STALE",
+     "stale_mean_slip_r": 0.0,
+     "stale_median_slip_r": 0.0,
+     "status": "STALE",
+     "unmeasured_by_reason": {}
+    },
+    "USDNOK": {
+     "mean_ci95": null,
+     "mean_slip_r": null,
+     "median_sign": "STALE",
+     "median_slip_r": null,
+     "n_measured": 23,
+     "n_rows": 23,
+     "sign": "STALE",
+     "stale_mean_slip_r": -0.011049,
+     "stale_median_slip_r": 0.0,
+     "status": "STALE",
+     "unmeasured_by_reason": {}
+    },
+    "XAUUSD": {
+     "mean_ci95": null,
+     "mean_slip_r": null,
+     "median_sign": "STALE",
+     "median_slip_r": null,
+     "n_measured": 124,
+     "n_rows": 124,
+     "sign": "STALE",
+     "stale_mean_slip_r": 0.014195,
+     "stale_median_slip_r": 0.005687,
+     "status": "STALE",
+     "unmeasured_by_reason": {}
+    }
+   },
+   "freshness": {
+    "age_days": 36.328,
+    "fresh": false,
+    "max_age_days": 14.0
+   },
+   "mean_ci95": null,
+   "mean_slip_r": null,
+   "median_sign": "STALE",
+   "median_slip_r": null,
+   "n_deals": 283,
+   "n_measured": 249,
+   "n_positions": 249,
+   "n_rows": 249,
+   "n_unjoined_deals": 28,
+   "sign": "STALE",
+   "stale_mean_slip_r": 0.002249,
+   "stale_median_slip_r": 0.0,
+   "status": "STALE",
+   "unmeasured_by_reason": {}
+  }
+ },
+ "as_of": "2026-12-05T18:32:48+00:00",
+ "e8_headroom_input": {
+  "e8_slip_r": "UNMEASURED",
+  "fusion_slip_r": "UNMEASURED",
+  "statistic": "median"
+ },
+ "inputs": {
+  "e8_fills_path": null,
+  "e8_intent_files_present": [
+   "e8_intents.jsonl",
+   "e8_gold_intents.jsonl"
+  ],
+  "garbage_lines": {
+   "e8_gold_intents": 0,
+   "e8_intents": 0,
+   "order_intents": 0
+  },
+  "live_ledger_raw_garbage_lines": 0,
+  "live_ledger_rows": 283
+ },
+ "legacy_markout": {
+  "label": "ARTIFACT",
+  "mean_slip_r": 0.0017761923526437616,
+  "n_matched": 255,
+  "why": "markout.json: one account at a time or MIXED; reference only, never a slip input here"
+ },
+ "report_only": true,
+ "rules": {
+  "max_age_days": 14.0,
+  "min_n": 20,
+  "sign": "from the bootstrap 95% CI of the mean; median_sign is raw",
+  "stop_floor": "max(point, 1e-05 * intended)"
+ },
+ "schema": "markout_v2/3",
+ "unit": "R = |intended - intent stop| in PRICE units; positive = worse than asked"
+}
