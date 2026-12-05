@@ -100252,7 +100252,9 @@
         "thr": 0.0,
         "weekday": 1
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-04T16:18:55.327024+00:00"
     },
     {
       "name": "GBPCAD.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_label=tokyo_open_session=asia_side=1_stamp_hour=0",
@@ -100288,7 +100290,9 @@
         "stamp_hour": 0,
         "timeframe": "M15"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-04T16:18:55.327024+00:00"
     },
     {
       "name": "GBPCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
@@ -100331,7 +100335,9 @@
         "thr": 0.0,
         "weekday": -1
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-04T16:18:55.327024+00:00"
     },
     {
       "name": "GBPCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0",
@@ -100375,7 +100381,9 @@
         "thr": 0.0,
         "weekday": 0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-04T16:18:55.327024+00:00"
     },
     {
       "name": "GBPCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=1",
@@ -100418,6 +100426,222 @@
         "stop_atr": 2.5,
         "thr": 0.0,
         "weekday": 1
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-04T16:18:55.327024+00:00"
+    },
+    {
+      "name": "GBPCAD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['gbpcad.clock_transition.asia@m15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1', 'gbpcad|clock_transition|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['gbpcad.clock_transition.asia@m15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1', 'gbpcad|clock_transition|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-05T09:12:02+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+      "sleeve_id": "668e3eabd6f7b8b2c77c",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 16,
+        "label": "cme_fx_close",
+        "lead_bars": 2,
+        "mode": "into",
+        "session": "asia",
+        "stamp_hour": 1,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "GBPCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['gbpcad.clock_transition.asia@m15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'gbpcad|clock_transition|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['gbpcad.clock_transition.asia@m15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'gbpcad|clock_transition|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-05T09:12:15+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+      "sleeve_id": "716dd614d3bfa5476f2c",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 1,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "session": "asia",
+        "stamp_hour": 1,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "GBPCAD.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['gbpcad.clock_transition.asia@m15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'gbpcad|clock_transition|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['gbpcad.clock_transition.asia@m15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'gbpcad|clock_transition|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-05T09:12:32+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+      "sleeve_id": "3203b982e8b57736d448",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 2,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "session": "asia",
+        "stamp_hour": 1,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "GBPCAD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['gbpcad.clock_transition.asia@m15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'gbpcad|clock_transition|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['gbpcad.clock_transition.asia@m15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'gbpcad|clock_transition|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-05T09:12:40+00:00",
+      "shadow_exp": -0.12034125553597833,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "sleeve_id": "cc17528563955d27ce89",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 16,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "stamp_hour": 1,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "GBPCAD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['gbpcad.clock_transition.asia@m15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'gbpcad|clock_transition|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['gbpcad.clock_transition.asia@m15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'gbpcad|clock_transition|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-05T09:12:46+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+      "sleeve_id": "adbe8f01abad7a4db949",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 16,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "session": "asia",
+        "stamp_hour": 1,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "GBPCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['gbpcad.clock_transition.asia@m15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'gbpcad|clock_transition|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['gbpcad.clock_transition.asia@m15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'gbpcad|clock_transition|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-05T09:12:55+00:00",
+      "shadow_exp": -0.12034125553597833,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "sleeve_id": "91646eddfcb00419bafc",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 1,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "stamp_hour": 1,
+        "timeframe": "M15"
       },
       "exec": "family_market"
     }
