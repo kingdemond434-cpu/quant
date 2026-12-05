@@ -1,12 +1,12 @@
 {
- "at": "2026-12-05T09:37:27+00:00",
+ "at": "2026-12-05T09:51:23+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=224/920, swarm=28/60, judge=30/83, allocator=13/30, execution=54/74, data=21/73, risk=11/25",
+   "why": "components with at least one measured scoreboard row: miners=224/920, swarm=28/60, judge=30/83, allocator=13/30, execution=53/74, data=21/73, risk=11/25",
    "gap": null
   },
   {
@@ -60,14 +60,14 @@
   {
    "metric": "sweeper.component.execution",
    "value": {
-    "ok": 54,
-    "below": 8,
+    "ok": 53,
+    "below": 9,
     "unmeasured": 12
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "book_fresh.fusion; component.ftmo-executor; producer.MT5-GatewayResident; producer.edges_macro_fusion_sweep; producer.release_authority; producer.release_identity",
-   "gap": 0.1081
+   "why": "book_fresh.fusion; component.ftmo-executor; deploy.landing_latency; producer.MT5-GatewayResident; producer.edges_macro_fusion_sweep; producer.release_authority",
+   "gap": 0.1216
   },
   {
    "metric": "sweeper.component.data",
@@ -90,7 +90,7 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "disk.free_pct; box.disk_queue; optflow.fx_risk_reversal; producer.auto_disk_census; producer.auto_drawdown_alpha; producer.drawdown_alpha_miner",
+   "why": "box.disk_queue; disk.free_pct; optflow.fx_risk_reversal; producer.auto_disk_census; producer.auto_drawdown_alpha; producer.drawdown_alpha_miner",
    "gap": 0.32
   },
   {
@@ -21523,7 +21523,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 9.3,
+   "value": 23.3,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -21534,7 +21534,7 @@
    "value": 21,
    "target": ">= 8",
    "status": "OK",
-   "why": "top precision: provider=0.997, coverage=0.997, asks=0.997, forest=0.997, tier1=0.997",
+   "why": "top precision: asks=0.998, provider=0.997, coverage=0.997, forest=0.997, tier1=0.997",
    "gap": null
   },
   {
@@ -21563,7 +21563,7 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 4.1,
+   "value": 1.0,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",

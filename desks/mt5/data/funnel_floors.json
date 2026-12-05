@@ -1,0 +1,897 @@
+{
+ "law": "Per-stage count floors and per-transition rate floors of the end-to-end funnel (research/funnel.py). A floor met lifts to RATCHET_SHARE of the measured value when that is higher; it never falls, and there are no ceilings. Seeded unset: the box sets each on its first measured pass.",
+ "move_coverage": {
+  "by_class": {
+   "bond": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "crypto": {
+    "coverage_floor": 1.0485,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "equities": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "equity": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "fx_cross": {
+    "coverage_floor": 28.5813,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "fx_exotic": {
+    "coverage_floor": 8.4735,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "fx_major": {
+    "coverage_floor": 7.7643,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "index": {
+    "coverage_floor": 3.7134,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "metal": {
+    "coverage_floor": 21.4632,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "soft": {
+    "coverage_floor": 0.954,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   }
+  },
+  "by_session": {
+   "asia": {
+    "coverage_floor": 7.0497,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "london": {
+    "coverage_floor": 10.152,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "ny": {
+    "coverage_floor": 3.0267,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "overlap": {
+    "coverage_floor": 11.0304,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   }
+  },
+  "by_symbol": {
+   "3M": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "ACCENTURE": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "ADAUSD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "ADOBE": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "ADP": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "AIRBNB": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "ALIBABAGROUP": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "ALPHABET-A": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "ALPHABET-C": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "AMAZON": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "AMD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "AMGEN": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "APPLE": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "AT&T": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "ATLASSIAN": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "AUDCAD": {
+    "coverage_floor": 32.0004,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "AUDCHF": {
+    "coverage_floor": 23.5071,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "AUDJPY": {
+    "coverage_floor": 19.4895,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "AUS200": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "AVAXUSD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "BAIDU": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "BCHUSD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "BERKSHIRE": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "BEYONDMEAT": {
+    "coverage_floor": null,
+    "raised_at": null
+   },
+   "BLACKROCK": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "BLOCKINC": {
+    "coverage_floor": null,
+    "raised_at": null
+   },
+   "BNBUSD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "BOEING": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "BOOKING": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "BROADCOM": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "BTCUSD": {
+    "coverage_floor": 10.8468,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "CA60": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "CADCHF": {
+    "coverage_floor": 12.7359,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "CADJPY": {
+    "coverage_floor": 21.114,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "CATERPILLAR": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "CHARTER": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "CHEVRON": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "CHFJPY": {
+    "coverage_floor": 62.2458,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "CHINAH": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "CISCO": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "CITIGROUP": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "COCA-COLA": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "COFARA": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "COFROB": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "COINBASE": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "COMCAST": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "CORN": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "COTTON": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "CVSHEALTH": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "DOCUSIGN": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "DOGEUSD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "DOORDASH": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "DOTUSD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "DOW": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "E35": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "EBAY": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "EOSUSD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "ETHUSD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "EURCAD": {
+    "coverage_floor": 14.7789,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "EURCHF": {
+    "coverage_floor": 25.7355,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "EURJPY": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "EURNZD": {
+    "coverage_floor": 22.7475,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "EURUSD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "EUSTX50": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "EXXONMOBIL": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "FORD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "FRA40": {
+    "coverage_floor": 11.7324,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "GBPAUD": {
+    "coverage_floor": 59.3802,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "GBPCAD": {
+    "coverage_floor": 31.1949,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "GBPCHF": {
+    "coverage_floor": 36.4392,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "GBPJPY": {
+    "coverage_floor": 35.1144,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "GBPNZD": {
+    "coverage_floor": 29.8332,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "GBPUSD": {
+    "coverage_floor": 0.2997,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "GER40": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "GOLDMANSACHS": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "HK50": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "HOMEDEPOT": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "HONEYWELL": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "IBM": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "INTEL": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "INTUIT": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "JOHNSON&JOHNSON": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "JPN225": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "LNKUSD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "LTCUSD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "LUCIDGROUP": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "LYFT": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "MATICUSD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "MCDONALDS": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "MERCK": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "META": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "MICROSOFT": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "NAS100": {
+    "coverage_floor": 16.947,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "NETFLIX": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "NETH25": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "NIKE": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "NIO": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "NVIDIA": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "NZDCAD": {
+    "coverage_floor": 36.9207,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "NZDCHF": {
+    "coverage_floor": 39.2391,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "NZDUSD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "OJ": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "ORACLE": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "PAYPAL": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "PEPSI": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "PINTEREST": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "PROCTER&GAMBLE": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "Pfizer": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "QUALCOMM": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "ROKU": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "S&PGLOBAL": {
+    "coverage_floor": null,
+    "raised_at": null
+   },
+   "SALESFORCE": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "SERVICENOW": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "SHOPIFY": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "SNAPCHAT": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "SNOWFLAKE": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "SOLUSD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "SOYBEAN": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "SPOTIFY": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "SUGAR": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "SUGARRAW": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "TESLA": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "TMEGROUP": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "TOYOTA": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "TRAVELERS": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "TSMC": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "TWILIO": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "UBER": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "UK100": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "UKCOCOA": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "UKGILT": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "UNIONPACIFIC": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "UNITEDHEALTH": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "US2000": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "US30": {
+    "coverage_floor": 19.4013,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "US500": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "USCOCOA": {
+    "coverage_floor": 11.4156,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "USDCAD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "USDJPY": {
+    "coverage_floor": 43.7958,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "USDX": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "UST05Y": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "UST10Y": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "VERIZON": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "VISA": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "WALGREENS": {
+    "coverage_floor": null,
+    "raised_at": null
+   },
+   "WALMART": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "WALTDISNEY": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "WHEAT": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "XAGEUR": {
+    "coverage_floor": 12.5352,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "XAGUSD": {
+    "coverage_floor": 10.7559,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "XALUSD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "XAUAUD": {
+    "coverage_floor": 56.1582,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "XAUEUR": {
+    "coverage_floor": 11.9943,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "XAUUSD": {
+    "coverage_floor": 50.2101,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "XBRUSD": {
+    "coverage_floor": 17.1342,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "XCUUSD": {
+    "coverage_floor": 11.3976,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "XLMUSD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "XNGUSD": {
+    "coverage_floor": 21.771,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "XNIUSD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "XPBUSD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "XPDUSD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "XPTUSD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "XTIUSD": {
+    "coverage_floor": 22.3371,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "XZNUSD": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   }
+  },
+  "by_timeframe": {
+   "D1": {
+    "coverage_floor": 1.5039,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "H1": {
+    "coverage_floor": 7.3881,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "H4": {
+    "coverage_floor": 3.5802,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   }
+  },
+  "by_type": {
+   "breakout": {
+    "coverage_floor": 3.5379,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "event_news": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "gap": {
+    "coverage_floor": 0.4779,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "mean_reversion": {
+    "coverage_floor": 17.8902,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "regime_shift": {
+    "coverage_floor": 0.2907,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "session_open_close": {
+    "coverage_floor": 9.8577,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   },
+   "trend_continuation": {
+    "coverage_floor": 0.0,
+    "raised_at": "2026-12-05T09:44:44+00:00"
+   }
+  }
+ },
+ "non_exotic_supply": {
+  "by_class": {
+   "bonds": {
+    "count_floor": 0,
+    "raised_at": "2026-12-05T09:49:16+00:00"
+   },
+   "crypto": {
+    "count_floor": 3,
+    "raised_at": "2026-12-05T09:49:16+00:00"
+   },
+   "energy": {
+    "count_floor": 0,
+    "raised_at": "2026-12-05T09:49:16+00:00"
+   },
+   "fx_cross": {
+    "count_floor": 637,
+    "raised_at": "2026-12-05T09:49:16+00:00"
+   },
+   "fx_major": {
+    "count_floor": 6,
+    "raised_at": "2026-12-05T09:49:16+00:00"
+   },
+   "indices": {
+    "count_floor": 0,
+    "raised_at": "2026-12-05T09:49:16+00:00"
+   },
+   "metals": {
+    "count_floor": 12,
+    "raised_at": "2026-12-05T09:49:16+00:00"
+   },
+   "softs": {
+    "count_floor": 0,
+    "raised_at": "2026-12-05T09:49:16+00:00"
+   }
+  },
+  "weekly_promotable": {
+   "count_floor": 659,
+   "raised_at": "2026-12-05T09:49:16+00:00"
+  }
+ },
+ "ratchet_share": 0.9,
+ "stages": {
+  "CERTIFIED": {
+   "count_floor": null,
+   "raised_at": null
+  },
+  "FILL_PROVEN": {
+   "count_floor": null,
+   "raised_at": null
+  },
+  "FORWARD_CLOCKED": {
+   "count_floor": null,
+   "raised_at": null
+  },
+  "JUDGED": {
+   "count_floor": null,
+   "raised_at": null
+  },
+  "LIVE": {
+   "count_floor": null,
+   "raised_at": null
+  },
+  "LIVE_PROFIT": {
+   "count_floor": null,
+   "raised_at": null
+  },
+  "NON_EXOTIC_CERTIFIED": {
+   "count_floor": null,
+   "raised_at": null
+  },
+  "PROMOTED": {
+   "count_floor": null,
+   "raised_at": null
+  },
+  "RAW": {
+   "count_floor": null,
+   "raised_at": null
+  },
+  "ROWS": {
+   "count_floor": null,
+   "raised_at": null
+  },
+  "TESTABLE": {
+   "count_floor": null,
+   "raised_at": null
+  }
+ },
+ "transitions": {
+  "CERTIFIED->NON_EXOTIC_CERTIFIED": {
+   "raised_at": null,
+   "rate_floor": null
+  },
+  "FILL_PROVEN->LIVE": {
+   "raised_at": null,
+   "rate_floor": null
+  },
+  "FORWARD_CLOCKED->PROMOTED": {
+   "raised_at": null,
+   "rate_floor": null
+  },
+  "JUDGED->CERTIFIED": {
+   "raised_at": null,
+   "rate_floor": null
+  },
+  "LIVE->LIVE_PROFIT": {
+   "raised_at": null,
+   "rate_floor": null
+  },
+  "NON_EXOTIC_CERTIFIED->FORWARD_CLOCKED": {
+   "raised_at": null,
+   "rate_floor": null
+  },
+  "PROMOTED->FILL_PROVEN": {
+   "raised_at": null,
+   "rate_floor": null
+  },
+  "RAW->ROWS": {
+   "raised_at": null,
+   "rate_floor": null
+  },
+  "ROWS->TESTABLE": {
+   "raised_at": null,
+   "rate_floor": null
+  },
+  "TESTABLE->JUDGED": {
+   "raised_at": null,
+   "rate_floor": null
+  }
+ },
+ "updated_at": null
+}

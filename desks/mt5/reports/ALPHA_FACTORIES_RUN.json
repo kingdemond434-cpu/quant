@@ -1,0 +1,167 @@
+{
+ "generated_at": "2026-12-05T09:38:58+00:00",
+ "budget_s": 420.0,
+ "dry_run": false,
+ "family": "formula",
+ "timeframe": "H1",
+ "generators": {
+  "gplearn": {
+   "seat": "gplearn_factory",
+   "symbols": [
+    {
+     "symbol": "ADAUSD",
+     "found": 7,
+     "donated": 7,
+     "programs_evaluated": 1500,
+     "episodes": null,
+     "rows": 2000
+    }
+   ],
+   "cells": 7,
+   "trials": 7,
+   "status": "RAN"
+  },
+  "alphagen": {
+   "seat": "alphagen_factory",
+   "symbols": [
+    {
+     "symbol": "ADAUSD",
+     "found": 10,
+     "donated": 10,
+     "programs_evaluated": null,
+     "episodes": 400,
+     "rows": null
+    },
+    {
+     "symbol": "AUDCAD",
+     "found": 10,
+     "donated": 10,
+     "programs_evaluated": null,
+     "episodes": 92,
+     "rows": null
+    },
+    {
+     "symbol": "AUDCHF",
+     "found": 10,
+     "donated": 10,
+     "programs_evaluated": null,
+     "episodes": 81,
+     "rows": null
+    }
+   ],
+   "cells": 30,
+   "trials": 30,
+   "status": "RAN"
+  }
+ },
+ "scope": {
+  "n_symbols": 86,
+  "excluded": {
+   "lane:event": 103,
+   "lane:hypothesis": 58
+  },
+  "rule": "universe_policy.may_hypothesise(symbol, 'formula'): every hypothesis-discovery class; share CFDs only in the cross-sectional families, which formula is not"
+ },
+ "leaves": [
+  "alpha158_KMID",
+  "alpha158_KLEN",
+  "alpha158_KSFT",
+  "alpha158_KUP",
+  "alpha158_KLOW",
+  "alpha158_ROC5",
+  "alpha158_ROC20",
+  "alpha158_ROC60",
+  "alpha158_MA20",
+  "alpha158_STD20",
+  "alpha158_BETA20",
+  "alpha158_RSQR20",
+  "alpha158_RESI20",
+  "alpha158_MAX20",
+  "alpha158_MIN20",
+  "alpha158_QTLU20",
+  "alpha158_RANK20",
+  "alpha158_RSV20",
+  "alpha158_IMAX20",
+  "alpha158_IMIN20",
+  "alpha158_CNTP20",
+  "alpha158_SUMP20",
+  "alpha158_CORR20",
+  "alpha158_CORD20",
+  "alpha158_VMA20",
+  "alpha158_VSTD20",
+  "alpha158_WVMA20",
+  "alpha101_alpha006",
+  "alpha101_alpha009",
+  "alpha101_alpha012",
+  "alpha101_alpha023",
+  "alpha101_alpha026",
+  "alpha101_alpha046",
+  "alpha101_alpha049",
+  "alpha101_alpha051",
+  "alpha101_alpha053",
+  "alpha101_alpha054",
+  "alpha101_alpha101"
+ ],
+ "horizon": 8,
+ "alphagen_policy": {
+  "baseline": -0.001493,
+  "episodes": 1959,
+  "top_tokens": [
+   [
+    "op:sub",
+    8.0
+   ],
+   [
+    "op:LEAF",
+    7.817327405124088
+   ],
+   [
+    "leaf:activity",
+    7.491961206155976
+   ],
+   [
+    "leaf:flow",
+    6.848764944337806
+   ],
+   [
+    "leaf:high",
+    2.097424174026379
+   ],
+   [
+    "leaf:lib:alpha101_alpha053",
+    1.1537079443767748
+   ],
+   [
+    "leaf:lib:alpha101_alpha006",
+    1.0260931424984185
+   ],
+   [
+    "leaf:low",
+    0.9831478313595481
+   ],
+   [
+    "leaf:lib:alpha101_alpha054",
+    0.9806409860360628
+   ],
+   [
+    "op:corr",
+    0.9762482871890134
+   ],
+   [
+    "leaf:lib:alpha101_alpha023",
+    0.859055291874874
+   ],
+   [
+    "op:div",
+    0.8173752983603947
+   ]
+  ]
+ },
+ "alphalens": {
+  "tearsheets": 37,
+  "median_abs_ic_h8": 0.06051,
+  "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen"
+ },
+ "cells_total": 37,
+ "seconds": 428.1
+}
