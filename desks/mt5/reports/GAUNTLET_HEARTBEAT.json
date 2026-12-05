@@ -3,12 +3,12 @@
  "create_time": 1796461172.4272425,
  "status": "RUNNING",
  "started_utc": "2026-12-05T08:59:32+00:00",
- "beat_utc": "2026-12-05T09:52:00+00:00",
- "beats": 104,
+ "beat_utc": "2026-12-05T10:05:01+00:00",
+ "beats": 130,
  "beat_every_s": 30.0,
  "phase": "build_shards",
  "phase_started_utc": "2026-12-05T09:16:16+00:00",
- "phase_elapsed_s": 2144.1,
+ "phase_elapsed_s": 2925.9,
  "phases_done": {
   "plan": 980.1,
   "prewarm": 0.4
@@ -27,7 +27,7 @@
  "shards": {
   "phase": "build",
   "total": 18,
-  "done": 8,
+  "done": 12,
   "failed": 0,
   "running": 4,
   "stalled": 0,
@@ -39,11 +39,11 @@
  },
  "tree": {
   "procs": 9,
-  "rss_mb": 10170.2,
-  "cpu_s": 2940.0
+  "rss_mb": 9796.4,
+  "cpu_s": 3381.0
  },
  "progress": "MEASURED",
- "last_progress_utc": "2026-12-05T09:52:00+00:00",
+ "last_progress_utc": "2026-12-05T10:05:01+00:00",
  "idle_s": 0.0,
  "progress_gaps": 0
 }
