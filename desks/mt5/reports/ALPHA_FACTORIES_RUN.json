@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T21:57:01+00:00",
+ "generated_at": "2026-12-05T23:10:11+00:00",
  "budget_s": 420.0,
  "dry_run": false,
  "family": "formula",
@@ -9,31 +9,39 @@
    "seat": "gplearn_factory",
    "symbols": [
     {
-     "symbol": "COFROB",
+     "symbol": "CORN",
+     "found": 3,
+     "donated": 3,
+     "programs_evaluated": 1500,
+     "episodes": null,
+     "rows": 1714
+    },
+    {
+     "symbol": "COTTON",
+     "found": 4,
+     "donated": 4,
+     "programs_evaluated": 900,
+     "episodes": null,
+     "rows": 2000
+    },
+    {
+     "symbol": "DOGEUSD",
      "found": 8,
      "donated": 8,
-     "programs_evaluated": 600,
+     "programs_evaluated": 300,
      "episodes": null,
      "rows": 2000
     }
    ],
-   "cells": 8,
-   "trials": 8,
+   "cells": 15,
+   "trials": 15,
    "status": "RAN"
   },
   "alphagen": {
    "seat": "alphagen_factory",
    "symbols": [
     {
-     "symbol": "EURCAD",
-     "found": 10,
-     "donated": 10,
-     "programs_evaluated": null,
-     "episodes": 58,
-     "rows": null
-    },
-    {
-     "symbol": "EURCHF",
+     "symbol": "EURJPY",
      "found": 10,
      "donated": 10,
      "programs_evaluated": null,
@@ -41,11 +49,19 @@
      "rows": null
     },
     {
-     "symbol": "EURGBP",
+     "symbol": "EURNZD",
      "found": 10,
      "donated": 10,
      "programs_evaluated": null,
-     "episodes": 16,
+     "episodes": 42,
+     "rows": null
+    },
+    {
+     "symbol": "EURUSD",
+     "found": 10,
+     "donated": 10,
+     "programs_evaluated": null,
+     "episodes": 39,
      "rows": null
     }
    ],
@@ -102,66 +118,66 @@
   "alpha101_alpha054",
   "alpha101_alpha101"
  ],
- "horizon": 8,
+ "horizon": 24,
  "alphagen_policy": {
-  "baseline": -0.001,
-  "episodes": 33570,
+  "baseline": -0.000871,
+  "episodes": 38130,
   "top_tokens": [
    [
-    "leaf:activity",
+    "op:LEAF",
+    8.0
+   ],
+   [
+    "op:sub",
     8.0
    ],
    [
     "leaf:high",
-    7.480373722123917
+    8.0
    ],
    [
-    "op:LEAF",
-    7.256369577546676
-   ],
-   [
-    "op:sub",
-    7.254567359551896
+    "leaf:activity",
+    7.765632734372601
    ],
    [
     "leaf:flow",
-    6.398171454783993
+    7.464173507478579
    ],
    [
     "op:div",
-    2.4251466878938976
+    2.872337291631326
    ],
    [
     "leaf:lib:alpha101_alpha006",
-    1.3847157396867922
-   ],
-   [
-    "op:corr",
-    1.2790727389942735
+    1.3194655147458478
    ],
    [
     "leaf:lib:alpha101_alpha012",
-    1.2594445631398299
+    1.2869964194362427
    ],
    [
-    "leaf:lib:alpha158_CORR20",
-    0.9406356239788245
+    "op:corr",
+    1.2779484415351314
    ],
    [
     "leaf:lib:alpha158_WVMA20",
-    0.9040529500275433
+    0.9715336349294815
+   ],
+   [
+    "leaf:lib:alpha158_CORR20",
+    0.7792982694910033
    ],
    [
     "leaf:lib:alpha101_alpha023",
-    0.7175414393928042
+    0.7539961020919925
    ]
   ]
  },
  "alphalens": {
-  "tearsheets": 38,
-  "median_abs_ic_h8": 0.07746,
+  "tearsheets": 45,
+  "median_abs_ic_h8": 0.03156,
   "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen"
  },
- "cells_total": 38,
- "seconds": 474.7
+ "cells_total": 45,
+ "seconds": 438.3
 }
