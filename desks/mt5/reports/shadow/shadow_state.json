@@ -1404,7 +1404,7 @@
     "missed_growth_risk_frac": 0.0
   },
   "last_run": "2026-12-05",
-  "updated_at": "2026-12-05T04:49:32+00:00",
+  "updated_at": "2026-12-05T05:07:36+00:00",
   "configured_sleeves": 5935,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -38099,39 +38099,46 @@
   },
   "engine_pass": {
     "started_at": "2026-12-05T04:42:27+00:00",
-    "rows_reached": 2,
+    "rows_reached": 3,
     "rows": 5935,
     "complete": false,
+    "budget_s": 600.0,
+    "budget_exhausted": true,
+    "finished_at": "2026-12-05T05:07:36+00:00",
     "profile": {
-      "seconds": 2076.1,
-      "rows_timed": 2,
+      "seconds": 3163.7,
+      "rows_timed": 3,
       "phase_seconds": {
-        "backtest": 0.7,
+        "backtest": 19.9,
         "fetch": 128.9,
         "resolve": 0.1,
-        "signals": 8.8
+        "signals": 16.0
       },
       "phase_calls": {
-        "backtest": 2,
+        "backtest": 3,
         "fetch": 1,
-        "resolve": 2,
-        "signals": 2
+        "resolve": 3,
+        "signals": 3
       },
       "reused": {},
       "family_seconds": {
-        "formula": 416.6
+        "formula": 1504.2
       },
       "chart_seconds": {
-        "H1": 416.6
+        "H1": 1504.2
       },
       "slowest_rows": [
+        {
+          "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_representation=price_only_rr=1.5_side_mode=follow_stop_atr=2.0",
+          "seconds": 1040.79
+        },
         {
           "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
           "seconds": 315.79
         },
         {
           "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 100.81
+          "seconds": 147.65
         }
       ]
     }
@@ -192310,13 +192317,27 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending",
+    "evidence_note": "2 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "integrity_hold": "HELD_UNREPLICATED (UNMEASURED): no independent replication under this spec yet -- no written specification in the spec book for family 'formula'",
-    "forward_start": "2026-12-03T00:57:34.310736+00:00"
+    "forward_start": "2026-12-03T00:57:34.310736+00:00",
+    "spread_basis": "fill_hour_01",
+    "spread_pts_charged": 7.0,
+    "n_historical": 78,
+    "broker_offset_h": 0.0,
+    "identity_drift": [
+      "code_hash",
+      "cost_hash"
+    ],
+    "identity_reason": "code_hash, cost_hash changed after the clock froze",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
+      "at": "2026-12-05T05:07:26+00:00"
+    }
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=12_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
