@@ -6,59 +6,60 @@
                     "TASK CENSUS UNMEASURED: MT5-Shadow could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-Hourly could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-MoatRecorder could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-Universe could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 134.4h old -- delivery is broken, the desk is not idle | unpushed local commits: 1652 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-11-24T20:30:48.6470691+01:00 ABORT: BLOCKED_AUTH -- box state did not reach origin/claude/llm-auto-upgrade-verify-gcjac3 (no usable git credential)",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 55.9h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is 0.0h old but origin\u0027s newest box-published state is 384.8h old -- delivery is broken, the desk is not idle",
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 56.9h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 385.8h old -- delivery is broken, the desk is not idle",
                     "ALERTS NOT ARMED: STALLED pages reach no one"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "moat_silver.tree2.12676":  {
-                                                  "cpu":  0.859375,
-                                                  "at":  "2026-12-05T06:50:45.6739457+01:00"
-                                              },
-                  "external_gauntlet.tree2.18880":  {
-                                                        "cpu":  1634.09375,
-                                                        "at":  "2026-12-05T06:50:45.6739457+01:00"
+                  "external_gauntlet.tree2.13704":  {
+                                                        "cpu":  704.578125,
+                                                        "at":  "2026-12-05T07:51:04.1726330+01:00"
                                                     },
+                  "moat_silver.tree2.12676":  {
+                                                  "cpu":  79.390625,
+                                                  "at":  "2026-12-05T07:51:04.1726330+01:00"
+                                              },
                   "fail.MT5-MoatRecorder":  {
                                                 "cpu":  1,
-                                                "at":  "2026-12-05T06:50:45.6739457+01:00"
+                                                "at":  "2026-12-05T07:51:04.1726330+01:00"
                                             },
                   "shadow_cycle.tree2.11880":  {
-                                                   "cpu":  62.484375,
-                                                   "at":  "2026-12-05T06:50:45.6739457+01:00"
+                                                   "cpu":  100.90625,
+                                                   "at":  "2026-12-05T07:51:04.1726330+01:00"
                                                }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  87.3,
+    "free_gb":  136.4,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  30750,
+                   "free_phys_mb":  36338,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  2680,
-                                          "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  8791,
-                                          "rss_mb":  11852
+                                          "pid":  6620,
+                                          "name":  "research_tree.py",
+                                          "commit_mb":  8963,
+                                          "rss_mb":  136
                                       },
                                       {
-                                          "pid":  29960,
+                                          "pid":  34380,
                                           "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  7314,
-                                          "rss_mb":  6178
+                                          "commit_mb":  6013,
+                                          "rss_mb":  4749
                                       },
                                       {
-                                          "pid":  10012,
+                                          "pid":  4008,
                                           "name":  "python.exe",
-                                          "commit_mb":  5837,
-                                          "rss_mb":  4264
+                                          "commit_mb":  5893,
+                                          "rss_mb":  3557
                                       },
                                       {
                                           "pid":  12488,
@@ -67,20 +68,20 @@
                                           "rss_mb":  4674
                                       },
                                       {
-                                          "pid":  17644,
-                                          "name":  "python.exe",
-                                          "commit_mb":  5761,
-                                          "rss_mb":  4167
+                                          "pid":  33308,
+                                          "name":  "warm_gauntlet_cache.py",
+                                          "commit_mb":  4289,
+                                          "rss_mb":  3036
                                       },
                                       {
-                                          "pid":  26248,
-                                          "name":  "python.exe",
-                                          "commit_mb":  5617,
-                                          "rss_mb":  3208
+                                          "pid":  9756,
+                                          "name":  "pf_allocator.py",
+                                          "commit_mb":  4150,
+                                          "rss_mb":  2641
                                       }
                                   ],
-                   "free_commit_mb":  114358
+                   "free_commit_mb":  113898
                },
     "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-05T05:53:30.4773885Z"
+    "checked_at":  "2026-12-05T06:53:34.1773928Z"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:21:43.886910+00:00",
+ "updated": "2026-12-05T06:29:51.013468+00:00",
  "cadence": {
   "interval_s": 3600,
   "max_age_h": 6.0,
@@ -15,11 +15,11 @@
     "native": "CES0000000001",
     "publisher": "US BLS (CES)",
     "status": "UNMEASURED",
-    "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt unreachable (URLError)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
+    "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt unreachable (RemoteDisconnected)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
     "fetched_at": null
    },
    "status": "UNMEASURED",
-   "reason": "UNMEASURED: robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt unreachable (URLError)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass"
+   "reason": "UNMEASURED: robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt unreachable (RemoteDisconnected)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass"
   },
   "UNRATE": {
    "series": "UNRATE",
@@ -29,11 +29,11 @@
     "native": "LNS14000000",
     "publisher": "US BLS (CPS)",
     "status": "UNMEASURED",
-    "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt unreachable (URLError)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
+    "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt unreachable (RemoteDisconnected)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
     "fetched_at": null
    },
    "status": "UNMEASURED",
-   "reason": "UNMEASURED: robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt unreachable (URLError)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass"
+   "reason": "UNMEASURED: robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt unreachable (RemoteDisconnected)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass"
   },
   "INDPRO": {
    "series": "INDPRO",
@@ -85,11 +85,11 @@
     "native": "CUSR0000SA0",
     "publisher": "US BLS (CPI-U SA)",
     "status": "UNMEASURED",
-    "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt unreachable (URLError)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
+    "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt unreachable (RemoteDisconnected)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
     "fetched_at": null
    },
    "status": "UNMEASURED",
-   "reason": "UNMEASURED: robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt unreachable (URLError)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass"
+   "reason": "UNMEASURED: robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt unreachable (RemoteDisconnected)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass"
   },
   "CPILFESL": {
    "series": "CPILFESL",
@@ -99,11 +99,11 @@
     "native": "CUSR0000SA0L1E",
     "publisher": "US BLS (CPI-U core SA)",
     "status": "UNMEASURED",
-    "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt unreachable (URLError)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
+    "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt unreachable (RemoteDisconnected)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
     "fetched_at": null
    },
    "status": "UNMEASURED",
-   "reason": "UNMEASURED: robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt unreachable (URLError)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass"
+   "reason": "UNMEASURED: robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt unreachable (RemoteDisconnected)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass"
   },
   "T10YIE": {
    "series": "T10YIE",
@@ -280,9 +280,9 @@
     "route": "eia_xls",
     "native": "RWTC",
     "publisher": "US EIA (Cushing WTI spot, daily)",
-    "status": "UNMEASURED",
-    "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt unreachable (ConnectionAbortedError)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
-    "fetched_at": "2026-12-04T22:17:52.484982+00:00"
+    "status": "MEASURED",
+    "reason": "fetched; terms: permitted by https://www.eia.gov/about/copyrights_reuse.php",
+    "fetched_at": "2026-12-05T06:12:19.570795+00:00"
    },
    "last": 86.72,
    "last_date": "2026-12-01",
@@ -451,7 +451,7 @@
  "sources": {
   "bls": {
    "status": "UNMEASURED",
-   "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt unreachable (URLError)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
+   "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt unreachable (RemoteDisconnected)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
    "fetched_at": null,
    "series": [
     "PAYEMS",
@@ -461,9 +461,9 @@
    ]
   },
   "eia_xls": {
-   "status": "UNMEASURED",
-   "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt unreachable (ConnectionAbortedError)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
-   "fetched_at": "2026-12-04T22:17:52.484982+00:00",
+   "status": "MEASURED",
+   "reason": "fetched; terms: permitted by https://www.eia.gov/about/copyrights_reuse.php",
+   "fetched_at": "2026-12-05T06:12:19.570795+00:00",
    "series": [
     "DCOILWTICO"
    ]
