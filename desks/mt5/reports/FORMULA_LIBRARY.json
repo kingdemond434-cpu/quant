@@ -1,6 +1,6 @@
 {
  "source": "formula_library",
- "generated_at": "2026-12-03T19:00:55+00:00",
+ "generated_at": "2026-12-05T14:34:55+00:00",
  "dry_run": false,
  "budget_s": 480.0,
  "family": "formula",
@@ -62,12 +62,26 @@
    "source": "Microsoft Qlib (MIT), qlib/contrib/data/loader.py, Alpha360DL.get_feature_config, pyqlib 0.9.7",
    "minted": false,
    "not_minted_because": "implemented and verified; not minted: its testable rows are raw lagged prices Qlib feeds to a learner (Ref($close, i)/$close, i = 1..59), not standalone signals; minting them would charge hundreds of trials on one lag structure"
+  },
+  "alpha101": {
+   "published": 101,
+   "testable": 100,
+   "nontestable": 1,
+   "nontestable_by_reason": {
+    "MISSING_FIELD:cap": 1
+   },
+   "cross_sectional": 62,
+   "volume_proxy_tick": 70,
+   "source": "Kakushadze, '101 Formulaic Alphas', Wilmott 2016 (arXiv:1601.00991); evaluated by libs/research/formulaic_alphas.py (desk numpy operators)",
+   "minted": true,
+   "not_minted_because": ""
   }
  },
  "formulas_implemented": {
   "gtja191": 140,
   "alpha158": 157,
-  "alpha360": 300
+  "alpha360": 300,
+  "alpha101": 100
  },
  "nontestable": {
   "gtja191": [
@@ -281,6 +295,12 @@
     "id": "VWAP0",
     "why": "MISSING_FIELD: vwap not on an MT5 feed"
    }
+  ],
+  "alpha101": [
+   {
+    "id": "alpha056",
+    "why": "MISSING_FIELD: cap not on an MT5 feed"
+   }
   ]
  },
  "scope": {
@@ -479,15 +499,29 @@
    "XAUUSD",
    "US500"
   ],
-  "n_clusters": 17,
-  "n_duplicate_formulas": 17,
-  "cells_not_minted": 2924,
+  "n_clusters": 25,
+  "n_duplicate_formulas": 25,
+  "cells_not_minted": 4284,
   "clusters": [
+   {
+    "representative": "gtja191_alpha005",
+    "members": [
+     "gtja191_alpha005",
+     "alpha101_alpha026"
+    ]
+   },
    {
     "representative": "gtja191_alpha018",
     "members": [
      "gtja191_alpha018",
      "gtja191_alpha019"
+    ]
+   },
+   {
+    "representative": "gtja191_alpha038",
+    "members": [
+     "gtja191_alpha038",
+     "alpha101_alpha023"
     ]
    },
    {
@@ -505,6 +539,34 @@
     ]
    },
    {
+    "representative": "gtja191_alpha062",
+    "members": [
+     "gtja191_alpha062",
+     "alpha101_alpha044"
+    ]
+   },
+   {
+    "representative": "gtja191_alpha085",
+    "members": [
+     "gtja191_alpha085",
+     "alpha101_alpha043"
+    ]
+   },
+   {
+    "representative": "gtja191_alpha086",
+    "members": [
+     "gtja191_alpha086",
+     "alpha101_alpha046"
+    ]
+   },
+   {
+    "representative": "gtja191_alpha098",
+    "members": [
+     "gtja191_alpha098",
+     "alpha101_alpha024"
+    ]
+   },
+   {
     "representative": "gtja191_alpha103",
     "members": [
      "gtja191_alpha103",
@@ -512,10 +574,24 @@
     ]
    },
    {
+    "representative": "gtja191_alpha105",
+    "members": [
+     "gtja191_alpha105",
+     "alpha101_alpha003"
+    ]
+   },
+   {
     "representative": "gtja191_alpha133",
     "members": [
      "gtja191_alpha133",
      "alpha158_IMXD20"
+    ]
+   },
+   {
+    "representative": "gtja191_alpha139",
+    "members": [
+     "gtja191_alpha139",
+     "alpha101_alpha006"
     ]
    },
    {
@@ -603,41 +679,43 @@
     ]
    }
   ],
-  "computed_at": "2026-12-03T19:02:45+00:00",
+  "computed_at": "2026-12-05T14:37:48+00:00",
   "max_age_days": 7.0,
   "rule": "SIGNED corr > rho between evaluated series on every reference symbol: one representative per cluster is minted, the same signal under another name. Reads formula values, never a return; a formula not minted is never tested and is no trial"
  },
  "bound": {
   "new_cells_per_pass": 500,
-  "judge_intake": 148,
-  "judge_intake_basis": "JUDGE_COVERAGE.json families.formula.quota = 148 at 2026-11-23T16:46:25+00:00",
+  "judge_intake": 76,
+  "judge_intake_basis": "JUDGE_COVERAGE.json families.formula.quota = 76 at 2026-12-05T12:32:38+00:00",
   "floor": 500,
   "rule": "max(judge's measured formula intake, floor): never below what the judge accepts"
  },
  "cell_space": {
-  "total": 47920,
+  "total": 63264,
   "by_library": {
+   "alpha101": 15344,
    "alpha158": 24424,
    "gtja191": 23496
   },
   "held_out": {
-   "no_peer_class_panel": 120,
-   "near_duplicate": 1462
+   "no_peer_class_panel": 368,
+   "near_duplicate": 2142
   },
   "id_rule": "fl_ + sha256(formula_key|symbol|timeframe|horizon)[:24]"
  },
  "pass": {
-  "scanned": 516,
-  "new": 500,
+  "scanned": 233,
+  "new": 200,
   "already_charged": 0,
-  "unevaluable": 16,
+  "unevaluable": 33,
   "new_by_library": {
-   "alpha158": 257,
-   "gtja191": 243
+   "alpha158": 90,
+   "gtja191": 82,
+   "alpha101": 28
   },
   "unevaluable_by_reason": {
-   "mostly_nan": 7,
-   "z_never_reaches_entry": 9
+   "mostly_nan": 26,
+   "z_never_reaches_entry": 7
   },
   "symbols_with_new_cells": [
    "ADAUSD",
@@ -648,7 +726,6 @@
    "AUDUSD",
    "AUS200",
    "AVAXUSD",
-   "BCHUSD",
    "BNBUSD",
    "BTCUSD",
    "CA60",
@@ -660,7 +737,6 @@
    "COFROB",
    "CORN",
    "COTTON",
-   "DOGEUSD",
    "DOTUSD",
    "E35",
    "EOSUSD",
@@ -673,7 +749,6 @@
    "EURNZD",
    "EURUSD",
    "EUSTX50",
-   "FRA40",
    "GBPAUD",
    "GBPCAD",
    "GBPCHF",
@@ -699,16 +774,13 @@
    "UK100",
    "UKCOCOA",
    "UKGILT",
-   "US2000",
    "US30",
    "US500",
    "USCOCOA",
    "USDCAD",
    "USDCHF",
-   "USDJPY",
    "USDX",
    "UST05Y",
-   "UST10Y",
    "WHEAT",
    "XAGEUR",
    "XAGUSD",
@@ -727,36 +799,40 @@
    "XTIUSD",
    "XZNUSD"
   ],
-  "stop": "bound_reached",
-  "cursor_from": "",
-  "cursor_to": "fl_02a107114ee65b0ebbc78cc1",
+  "stop": "deadline_reserve",
+  "cursor_from": "fl_02a107114ee65b0ebbc78cc1",
+  "cursor_to": "fl_039fbe3bc3d4e479c46297c5",
+  "donate_chunk": 100,
+  "chunk_s": 101.0,
   "rule": "every donated cell is charged as a trial once, through family_donation's per-family tests_run (post chart x session expansion); a cell already in its ledger is skipped, never re-offered and never charged twice"
  },
  "donation": {
-  "offered": 500,
+  "offered": 200,
   "already_charged": 0,
   "incomplete": 0,
   "tests_run_by_family": {
-   "formula": 500
+   "formula": 200
   },
-  "tests_run_total": 500,
+  "tests_run_total": 200,
   "donated_by_family": {
-   "formula": 500
+   "formula": 200
   },
-  "donated_total": 500,
+  "donated_total": 200,
   "refused_wrong_lane": {
    "formula": 0
   },
   "files": [
-   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261203_1906_formula.json"
+   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261205_1438_formula.json",
+   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261205_1440_formula.json"
   ]
  },
- "trials_charged": 500,
+ "trials_charged": 200,
  "charged_by_library": {
-  "alpha158": 257,
-  "gtja191": 243
+  "alpha101": 28,
+  "alpha158": 347,
+  "gtja191": 325
  },
- "seconds": 497.4,
+ "seconds": 457.7,
  "volume_proxy": "every formula reading VOLUME/$volume reads the broker's TICK count (Fusion publishes no exchange volume); the cell's lineage carries volume_proxy='tick'",
  "live_yield": "UNMEASURED until the gauntlet judges the donated cells on the box's own bars"
 }

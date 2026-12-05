@@ -1,55 +1,68 @@
 {
- "generated_at": "2026-12-05T13:40:47+00:00",
+ "generated_at": "2026-12-05T14:42:34+00:00",
  "window_h": 24.0,
  "stale_after_h": 26.0,
  "generators": {
   "alpha101": {
    "name": "WorldQuant Alpha101",
    "carrier": "research/formula_library.py",
-   "status": "NEVER_RUN",
-   "cells_24h": 0,
+   "status": "LIVE",
+   "cells_24h": 28,
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": null,
-   "last_status": null,
-   "last_cells": null
+   "last_run": "2026-12-05T14:42:34+00:00",
+   "last_status": "RAN",
+   "last_cells": 28,
+   "formulas_testable": 100,
+   "pass_status": "RAN",
+   "stop": "deadline_reserve"
   },
   "gtja191": {
    "name": "GTJA Alpha191 (\u56fd\u6cf0\u541b\u5b89)",
    "carrier": "research/formula_library.py",
-   "status": "NEVER_RUN",
-   "cells_24h": 0,
+   "status": "LIVE",
+   "cells_24h": 82,
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": null,
-   "last_status": null,
-   "last_cells": null
+   "last_run": "2026-12-05T14:42:34+00:00",
+   "last_status": "RAN",
+   "last_cells": 82,
+   "formulas_testable": 140,
+   "pass_status": "RAN",
+   "stop": "deadline_reserve"
   },
   "alpha158": {
    "name": "Qlib Alpha158",
    "carrier": "research/formula_library.py",
-   "status": "NEVER_RUN",
-   "cells_24h": 0,
+   "status": "LIVE",
+   "cells_24h": 90,
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": null,
-   "last_status": null,
-   "last_cells": null
+   "last_run": "2026-12-05T14:42:34+00:00",
+   "last_status": "RAN",
+   "last_cells": 90,
+   "formulas_testable": 157,
+   "pass_status": "RAN",
+   "stop": "deadline_reserve"
   },
   "alpha360": {
    "name": "Qlib Alpha360",
    "carrier": "research/formula_library.py",
-   "status": "NEVER_RUN",
+   "status": "NOT_MINTED",
    "cells_24h": 0,
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": null,
-   "last_status": null,
-   "last_cells": null
+   "last_run": "2026-12-05T14:42:34+00:00",
+   "last_status": "RAN",
+   "last_cells": 0,
+   "formulas_testable": 300,
+   "pass_status": "RAN",
+   "stop": "deadline_reserve",
+   "not_minted_because": "implemented and verified; not minted: its testable rows are raw lagged prices Qlib feeds to a learner (Ref($close, i)/$close, i = 1..59), not standalone signals; minting them would charge hundreds of trials on one lag structure"
   },
   "gplearn": {
    "name": "gplearn genetic factor mining",
@@ -117,11 +130,11 @@
  },
  "verdict_scan": {
   "status": "OK",
-  "bytes_read": 0,
-  "offset": 592053617,
-  "size": 592053617,
+  "bytes_read": 1086064,
+  "offset": 593140073,
+  "size": 593140073,
   "caught_up": true,
-  "ledger_last_verdict_at": "2026-12-05T12:04:02+00:00"
+  "ledger_last_verdict_at": "2026-12-05T14:42:24+00:00"
  },
  "rule": "written by the generator legs themselves at the end of each pass; survivors credited only through the exact graph_id of a donated cell"
 }
