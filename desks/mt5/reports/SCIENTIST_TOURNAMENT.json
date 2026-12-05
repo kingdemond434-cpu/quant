@@ -1,11 +1,11 @@
 {
- "at": "2026-12-04T00:30:05+00:00",
+ "at": "2026-12-05T04:17:31+00:00",
  "status": "OK",
  "n_critics_answered": 8,
  "n_subjects_with_a_panel": 1,
  "n_subjects": 1,
  "calls_made": 14,
- "free_budget_left_after": 863,
+ "free_budget_left_after": 824,
  "roles": [
   "causal_critic",
   "statistician",
@@ -189,11 +189,11 @@
       "mechanism"
      ],
      "verdict": "CANNOT_JUDGE",
-     "text": "(1) **Payer:** None can be named. USDMXN is a floating FX rate with voluntary participants; absent construction, no captive party must transact regardless of price. MT5/Fusion hourly bars are execution/data conventions, not a payer.\n\n(2) **Persistence structure:** It would require deep two-way FX liquidity, no binding capital controls or official fix, exogenous signals not instantly arbitraged, and enough heterogeneous participants for a mass-screen condition to matter. The mechanism definition is withheld, so this cannot be verified.\n\n(3) **Direction:** No claimed direction is stated, and `mass_screen_cond` alone is not directional; it could be long, short, or neutral depending on construction. Cannot judge whether it could produce any claimed direction.\n\nNo payer identified; evidence insufficient.\n\nVERDICT: CANNOT_JUDGE",
+     "text": "**(1) Payer:** none nameable. USDMXN spot carries no expiry, no delivery obligation, no margin call forcing one side. Exporters, importers, USD-debt corporates and carry accounts all transact \u2014 but each is price-elastic, can defer, hedge elsewhere, or substitute. Nothing in this spec compels a counterparty to trade at any price. Without that, there is no mispricing for anything to harvest.\n\n**(2) Structure required for persistence:** a rigid, price-insensitive flow \u2014 Banxico rule-based intervention, an oil/current-account transfer, mandated repatriation, a managed band \u2014 plus microstructure that stays open: no arbitrage crowding, no dealer widening absorbing the effect. What the spec actually gestures at is hourly MT5/Fusion bars filtered to the asia session: thin, indicative, widest-spread hours. The likelier generator of an \"edge\" there is spread and gap noise, not flow.\n\n**(3) Direction:** none was stated, so there is nothing to sign. `mass_screen_cond` is a cross-sectional screen across many instruments; `external_discoveries` says it was not produced by an internal hunt. Construction, costs and horizon are withheld, so I cannot ask whether the sign survives friction.\n\nAbsent a payer, this is not yet a mechanism \u2014 it is a screen over thin-session quotes. I cannot judge from what I was given.\n\nVERDICT: CANNOT_JUDGE",
      "intake": {
-      "verdict": "UNCLASSIFIED",
+      "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
-      "why": "neither additive nor reductive on its face. Ranked, not auto-accepted: it reaches the CEO docket for a human-grade read."
+      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
      }
     },
     {
@@ -227,7 +227,7 @@
       "pit"
      ],
      "verdict": "SUPPORTS",
-     "text": "The missing time fact that most endangers a live decision is the **live_ledger** certification \u2014 the point-in-time state of positions, cash, and realised P&L.\n\n**Field:** `live_ledger`  \n**Path:** `money_path_uncertified.live_ledger`\n\nA wrong answer here means every order is sized against a phantom ledger. You will over- or under-hedge, breach risk limits invisibly, report false P&L to regulators and LPs, and compound errors into the next rebalance. The cost is not a bad trade \u2014 it is an un-auditable book that can lose the entire fund before the next reconciliation.\n\nVERDICT: SUPPORTS",
+     "text": "The missing time fact that most endangers a live decision is **live_ledger.as_of** \u2014 the certification timestamp on the live ledger path.\n\nA wrong answer here means you do not know whether the positions, cash balances, and margin state you are reading are current or stale by minutes, hours, or days. Every downstream decision \u2014 sizing, hedging, risk checks, funding \u2014 compounds that ignorance. The cost of a wrong answer is **unbounded**: phantom positions trigger double buys or missed margin calls; stale cash balances cause oversizing or failed settlements; stale margin state permits lethal leverage drift. In a live book, ledger staleness is the single point of failure that turns every other signal into noise.\n\nVERDICT: SUPPORTS",
      "intake": {
       "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
@@ -236,12 +236,19 @@
     },
     {
      "role": "execution_critic",
-     "status": "ERROR",
-     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"particle-ai/particle-1:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Particle ",
+     "status": "OK",
+     "model": "particle-ai/particle-1:free",
      "saw": [
       "construction",
       "costs"
-     ]
+     ],
+     "verdict": "CANNOT_JUDGE",
+     "text": "The construction implies a market entry at the next hourly open after a closed-bar signal, with a 2-bar hold and ATR stop/target. Entry is mechanically reachable, but real-fill viability cannot be established: the cost audit gives only one spread scalar per symbol, not the hour-specific spread for the hours this condition selects (0\u20138), and slippage for the implied next-open market order is unspecified. The 2-bar hold may cross session/overnight boundaries, yet financing is not charged, so round-trip costs are understated. The claimed edge magnitude is not provided, so I cannot compute what fraction the round trip consumes. I also cannot verify whether the threshold/ATR levels are realistic without price data. On the evidence given, the cost model is too coarse for an hour-conditioned strategy and omits a potentially relevant cost.\n\nVERDICT: CANNOT_JUDGE",
+     "intake": {
+      "verdict": "NOT_A_RECOMMENDATION",
+      "matched": null,
+      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
+     }
     },
     {
      "role": "portfolio_critic",
@@ -309,19 +316,12 @@
     },
     {
      "role": "generation",
-     "status": "OK",
-     "model": "liquid/lfm-3-1.7b:free",
+     "status": "ERROR",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"liquid/lfm-3-1.7b:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Liquid\",\"is_by",
      "saw": [
       "mechanism",
       "frontier"
-     ],
-     "verdict": "UNPARSED",
-     "text": "",
-     "intake": {
-      "verdict": "NOT_A_RECOMMENDATION",
-      "matched": null,
-      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
-     }
+     ]
     },
     {
      "role": "simulation",
@@ -331,8 +331,8 @@
       "construction",
       "worlds"
      ],
-     "verdict": "CANNOT_JUDGE",
-     "text": "The construction specifies a mean-reversion long on hourly bars when the 1-bar return drops below \u22121.53% during hours 0\u20138, with a 2-bar hold, 2.5 ATR stop, and no target. However, the synthetic regimes themselves are not provided\u2014only a meta-rule about profit not being a merit. Without the actual regime definitions (e.g., trend, chop, volatility expansion, session-specific dynamics), I cannot identify which world this construction breaks first, describe the failure mode, or name a settling regime. The evidence is insufficient to simulate a failure.\n\nVERDICT: CANNOT_JUDGE",
+     "verdict": "UNPARSED",
+     "text": "The construction breaks first in the **Timezone/Session Ambiguity World**.\n\n**Failure mode**: The condition `cond_feat: \"hour\", cond_lo: 0.0, cond_hi: 8.0` treats \"hour\" as a raw integer without session anchoring. In any world where bar timestamps shift by \u22651 hour (broker vs exchange time, DST transitions, UTC vs local), the 0\u20138 window captures a different market regime\u2014Asian range (mean-reverting) vs London open (trend-initiating). The threshold `thr: -1.53191` on `ret_1` was implicitly calibrated on one regime but applied to both. In the \"wrong\" regime, 1.5% hourly drops are trend starts, not mean-reversion entries; the 2.5 ATR stop is",
      "intake": {
       "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
@@ -350,11 +350,11 @@
    "n_dissent_pairs": 0,
    "review": {
     "status": "OK",
-    "text": "AGREEMENTS: No point was addressed by more than one critic with parsed text; thus no agreements exist.\n\nDISSENTS: No point was addressed by two critics with parsed text; thus no dissents exist.\n\nVERDICT: CANNOT_JUDGE"
+    "text": "AGREEMENTS: None \u2014 no substantive point was addressed by more than one critic with parsed text. The four critics who produced text (causal_critic, data_pit_critic, execution_critic, simulation) each examined disjoint evidence slices (mechanism, pit, construction+costs, construction+worlds respectively).\n\nDISSENTS: None \u2014 no point was addressed by two critics with inconsistent parsed verdicts. Execution_critic and simulation both saw construction but raised different, non-contradictory failure modes (cost-model coarseness vs. timezone/session ambiguity). Critics viewing mechanism (alternative_explanation, red_team) and construction (leakage_hunter) returned UNPARSED, yielding no conflict.\n\nVERDICT: CANNOT_JUDGE"
    },
    "meta_review": {
     "status": "OK",
-    "text": "The review overlooks a direct verdict-level conflict: **data_pit_critic** returns **SUPPORTS** (missing `live_ledger` certification endangers live decisions), while **causal_critic** and **simulation** both return **CANNOT_JUDGE**. Five other critics return **UNPARSED**. The review states \u201cno agreements exist\u201d and \u201cno dissents exist\u201d because no *textual point* was addressed by multiple parsed critics, but it never acknowledges that the *verdict labels themselves* disagree (SUPPORTS vs. CANNOT_JUDGE). This inconsistency is not carried forward.\n\nThe review\u2019s final **CANNOT_JUDGE** is not jointly supported by the verdicts: one parsed verdict explicitly **SUPPORTS** a concrete failure mode (uncertified ledger), while only two parsed verdicts say **CANNOT_JUDGE**. The review does not explain why the SUPPORTS verdict is discounted or how the aggregate maps to CANNOT_JUDGE.\n\nVERDICT: UNDERMINES"
+    "text": "The review accurately characterizes the verdicts: four critics produced text addressing disjoint aspects (mechanism, data pit, execution costs, timezone ambiguity), zero agreements on any shared point, zero contradictory verdicts on any shared point, and an overall CANNOT_JUDGE consistent with the fragmented evidence.\n\nVERDICT: SUPPORTS"
    },
    "refused_by_standing_order": []
   }

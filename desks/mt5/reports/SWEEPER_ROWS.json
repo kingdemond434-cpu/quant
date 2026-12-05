@@ -1,25 +1,25 @@
 {
- "at": "2026-12-05T04:35:19+00:00",
+ "at": "2026-12-05T04:51:30+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=165/889, swarm=12/31, judge=22/74, allocator=12/29, execution=50/71, data=21/65, risk=9/23",
+   "why": "components with at least one measured scoreboard row: miners=163/889, swarm=12/31, judge=22/74, allocator=12/29, execution=48/73, data=21/65, risk=8/23",
    "gap": null
   },
   {
    "metric": "sweeper.component.miners",
    "value": {
-    "ok": 165,
-    "below": 671,
+    "ok": 163,
+    "below": 673,
     "unmeasured": 53
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "component.task.MT5-DashboardFence; component.task.MT5-MoatFence; component.task.MT5-MoatSilver; component.task.MT5-ResearchReports; component.vps-research-box; generator.paper_forum_video_claim_mining_every_lan",
-   "gap": 0.7548
+   "why": "component.task.MT5-DashboardFence; component.task.MT5-MoatFence; component.task.MT5-MoatRecorder; component.task.MT5-MoatMiner; component.task.MT5-MoatSilver; component.task.MT5-ResearchReports",
+   "gap": 0.757
   },
   {
    "metric": "sweeper.component.swarm",
@@ -42,7 +42,7 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "moat.judged_24h; factory.cells_judged_24h; regime.verdicts_24h; component.task.MT5-ShadowSync; component.judge-throughput-report; judge.alarms",
+   "why": "moat.judged_24h; factory.cells_judged_24h; regime.verdicts_24h; component.task.MT5-QQuantGatesCertify; component.judge-throughput-report; judge.alarms",
    "gap": 0.5676
   },
   {
@@ -54,20 +54,20 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "allocator.evolution; component.task.MT5-AllocatorFast; component.task.MT5-E8-Allocator; component.task.MT5-FTMO-Allocator; producer.MT5-FrontierAudit (chart allocation); producer.allocator_join",
+   "why": "allocator.evolution; component.task.MT5-E8-Allocator; component.task.MT5-FTMO-Allocator; component.task.MT5-AllocatorFast; producer.MT5-FrontierAudit (chart allocation); producer.allocator_join",
    "gap": 0.4828
   },
   {
    "metric": "sweeper.component.execution",
    "value": {
-    "ok": 50,
-    "below": 8,
-    "unmeasured": 13
+    "ok": 48,
+    "below": 13,
+    "unmeasured": 12
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "component.ftmo-executor; component.task.MT5-Gateway; producer.MT5-GatewayResident; producer.edges_macro_fusion_sweep; producer.release_authority; producer.release_identity",
-   "gap": 0.1127
+   "why": "deploy.release_accepted; component.task.E8-Gold; component.ftmo-executor; component.task.MT5-FTMO-Follower; component.task.MT5-Gateway; component.task.Quant-FTMOSundayOpen",
+   "gap": 0.1781
   },
   {
    "metric": "sweeper.component.data",
@@ -84,14 +84,14 @@
   {
    "metric": "sweeper.component.risk",
    "value": {
-    "ok": 9,
-    "below": 8,
+    "ok": 8,
+    "below": 9,
     "unmeasured": 6
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "box.disk_queue; component.task.MT5-MoatRecorder-Watchdog; disk.free_pct; component.task.Quant-RiskEngine; producer.auto_disk_census; producer.auto_drawdown_alpha",
-   "gap": 0.3478
+   "why": "box.disk_queue; component.task.MT5-MoatRecorder-Watchdog; component.task.MT5-PlumbingWatchdog; disk.free_pct; component.task.Quant-RiskEngine; producer.auto_disk_census",
+   "gap": 0.3913
   },
   {
    "metric": "sweeper.swarm.providers_live",
@@ -20905,7 +20905,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 6.0,
+   "value": 22.2,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -20916,7 +20916,7 @@
    "value": 19,
    "target": ">= 8",
    "status": "OK",
-   "why": "top precision: provider=0.995, forest=0.995, asks=0.994, census=0.994, tier1=0.994",
+   "why": "top precision: provider=0.995, asks=0.995, forest=0.995, coverage=0.994, census=0.994",
    "gap": null
   },
   {
@@ -20945,7 +20945,7 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 0.0,
+   "value": 2.0,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",
