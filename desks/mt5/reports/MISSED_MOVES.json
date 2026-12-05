@@ -1,7 +1,7 @@
 {
  "by_class": {
   "bond": {
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "live_coverage_pct": 0.0,
    "mass_atr": 4222.037,
@@ -63,7 +63,7 @@
    "unclassified_share": 0.1928
   },
   "crypto": {
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 1.0485,
    "coverage_pct": 1.165,
    "live_coverage_pct": 0.0,
    "mass_atr": 16580.429,
@@ -125,7 +125,7 @@
    "unclassified_share": 0.1306
   },
   "equities": {
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "live_coverage_pct": 0.0,
    "mass_atr": 843.222,
@@ -187,7 +187,7 @@
    "unclassified_share": 0.1335
   },
   "equity": {
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "live_coverage_pct": 0.0,
    "mass_atr": 34257.088,
@@ -249,8 +249,8 @@
    "unclassified_share": 0.1645
   },
   "fx_cross": {
-   "coverage_floor": "UNMEASURED",
-   "coverage_pct": 31.757,
+   "coverage_floor": 28.5813,
+   "coverage_pct": 32.024,
    "live_coverage_pct": 7.221,
    "mass_atr": 13682.876,
    "n_moves": 2998,
@@ -258,7 +258,7 @@
    "status": "STALE",
    "top_gaps": [
     {
-     "mass_share": 0.1805,
+     "mass_share": 0.1797,
      "timeframe": "H1",
      "type": "breakout"
     },
@@ -268,7 +268,7 @@
      "type": "trend_continuation"
     },
     {
-     "mass_share": 0.0689,
+     "mass_share": 0.0685,
      "timeframe": "H1",
      "type": "regime_shift"
     },
@@ -283,7 +283,7 @@
      "type": "session_open_close"
     },
     {
-     "mass_share": 0.0294,
+     "mass_share": 0.0273,
      "timeframe": "H1",
      "type": "mean_reversion"
     },
@@ -298,7 +298,7 @@
      "type": "regime_shift"
     },
     {
-     "mass_share": 0.0077,
+     "mass_share": 0.0074,
      "timeframe": "H4",
      "type": "mean_reversion"
     },
@@ -311,7 +311,7 @@
    "unclassified_share": 0.2061
   },
   "fx_exotic": {
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 8.4735,
    "coverage_pct": 9.415,
    "live_coverage_pct": 0.0,
    "mass_atr": 10284.297,
@@ -373,8 +373,8 @@
    "unclassified_share": 0.165
   },
   "fx_major": {
-   "coverage_floor": "UNMEASURED",
-   "coverage_pct": 8.627,
+   "coverage_floor": 7.7643,
+   "coverage_pct": 15.032,
    "live_coverage_pct": 0.0,
    "mass_atr": 5078.928,
    "n_moves": 1058,
@@ -382,27 +382,27 @@
    "status": "STALE",
    "top_gaps": [
     {
-     "mass_share": 0.2576,
+     "mass_share": 0.1936,
      "timeframe": "H1",
      "type": "session_open_close"
     },
     {
-     "mass_share": 0.2127,
+     "mass_share": 0.191,
      "timeframe": "H1",
      "type": "trend_continuation"
     },
     {
-     "mass_share": 0.1819,
+     "mass_share": 0.1649,
      "timeframe": "H1",
      "type": "breakout"
     },
     {
-     "mass_share": 0.138,
+     "mass_share": 0.1236,
      "timeframe": "H1",
      "type": "regime_shift"
     },
     {
-     "mass_share": 0.1278,
+     "mass_share": 0.1212,
      "timeframe": "H1",
      "type": "mean_reversion"
     },
@@ -435,7 +435,7 @@
    "unclassified_share": 0.1941
   },
   "index": {
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 3.7134,
    "coverage_pct": 4.126,
    "live_coverage_pct": 0.0,
    "mass_atr": 16854.981,
@@ -497,7 +497,7 @@
    "unclassified_share": 0.1709
   },
   "metal": {
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 21.4632,
    "coverage_pct": 23.848,
    "live_coverage_pct": 11.335,
    "mass_atr": 6079.929,
@@ -559,7 +559,7 @@
    "unclassified_share": 0.2236
   },
   "soft": {
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.954,
    "coverage_pct": 1.06,
    "live_coverage_pct": 0.0,
    "mass_atr": 6601.057,
@@ -623,8 +623,8 @@
  },
  "by_session": {
   "asia": {
-   "coverage_floor": "UNMEASURED",
-   "coverage_pct": 7.833,
+   "coverage_floor": 7.0497,
+   "coverage_pct": 7.978,
    "live_coverage_pct": 0.787,
    "mass_atr": 16213.263,
    "n_moves": 3598,
@@ -645,7 +645,7 @@
     },
     {
      "class": "fx_cross",
-     "mass_share": 0.0675,
+     "mass_share": 0.0668,
      "timeframe": "H1",
      "type": "breakout"
     },
@@ -695,8 +695,8 @@
    "unclassified_share": 0.1941
   },
   "london": {
-   "coverage_floor": "UNMEASURED",
-   "coverage_pct": 11.28,
+   "coverage_floor": 10.152,
+   "coverage_pct": 11.846,
    "live_coverage_pct": 2.42,
    "mass_atr": 20845.696,
    "n_moves": 4389,
@@ -758,17 +758,17 @@
      "type": "session_open_close"
     },
     {
-     "class": "fx_major",
-     "mass_share": 0.0262,
+     "class": "index",
+     "mass_share": 0.0251,
      "timeframe": "H1",
-     "type": "trend_continuation"
+     "type": "breakout"
     }
    ],
    "unclassified_share": 0.269
   },
   "ny": {
-   "coverage_floor": "UNMEASURED",
-   "coverage_pct": 3.363,
+   "coverage_floor": 3.0267,
+   "coverage_pct": 3.519,
    "live_coverage_pct": 0.645,
    "mass_atr": 49228.175,
    "n_moves": 9967,
@@ -839,8 +839,8 @@
    "unclassified_share": 0.1422
   },
   "overlap": {
-   "coverage_floor": "UNMEASURED",
-   "coverage_pct": 12.256,
+   "coverage_floor": 11.0304,
+   "coverage_pct": 12.869,
    "live_coverage_pct": 3.125,
    "mass_atr": 22789.701,
    "n_moves": 4909,
@@ -914,7 +914,7 @@
  "by_symbol": {
   "3M": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -979,7 +979,7 @@
   },
   "ACCENTURE": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -1044,7 +1044,7 @@
   },
   "ADAUSD": {
    "class": "crypto",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -1109,7 +1109,7 @@
   },
   "ADOBE": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -1174,7 +1174,7 @@
   },
   "ADP": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -1239,7 +1239,7 @@
   },
   "AIRBNB": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -1304,7 +1304,7 @@
   },
   "ALIBABAGROUP": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -1369,7 +1369,7 @@
   },
   "ALPHABET-A": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -1434,7 +1434,7 @@
   },
   "ALPHABET-C": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -1499,7 +1499,7 @@
   },
   "AMAZON": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -1564,7 +1564,7 @@
   },
   "AMD": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -1629,7 +1629,7 @@
   },
   "AMGEN": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -1694,7 +1694,7 @@
   },
   "APPLE": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -1759,7 +1759,7 @@
   },
   "AT&T": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -1824,7 +1824,7 @@
   },
   "ATLASSIAN": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -1889,7 +1889,7 @@
   },
   "AUDCAD": {
    "class": "fx_cross",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 32.0004,
    "coverage_pct": 35.556,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -1939,8 +1939,8 @@
   },
   "AUDCHF": {
    "class": "fx_cross",
-   "coverage_floor": "UNMEASURED",
-   "coverage_pct": 26.119,
+   "coverage_floor": 23.5071,
+   "coverage_pct": 31.581,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
    "live_coverage_pct": 26.119,
@@ -1950,7 +1950,7 @@
    "status": "STALE",
    "top_gaps": [
     {
-     "mass_share": 0.2272,
+     "mass_share": 0.211,
      "timeframe": "H1",
      "type": "breakout"
     },
@@ -1965,7 +1965,7 @@
      "type": "breakout"
     },
     {
-     "mass_share": 0.0674,
+     "mass_share": 0.0589,
      "timeframe": "H1",
      "type": "regime_shift"
     },
@@ -1973,11 +1973,6 @@
      "mass_share": 0.0516,
      "timeframe": "H4",
      "type": "trend_continuation"
-    },
-    {
-     "mass_share": 0.043,
-     "timeframe": "H1",
-     "type": "mean_reversion"
     },
     {
      "mass_share": 0.0107,
@@ -1990,11 +1985,6 @@
      "type": "trend_continuation"
     },
     {
-     "mass_share": 0.0063,
-     "timeframe": "H4",
-     "type": "mean_reversion"
-    },
-    {
      "mass_share": 0.0062,
      "timeframe": "D1",
      "type": "breakout"
@@ -2004,7 +1994,7 @@
   },
   "AUDJPY": {
    "class": "fx_cross",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 19.4895,
    "coverage_pct": 21.655,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -2069,7 +2059,7 @@
   },
   "AUS200": {
    "class": "index",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -2134,7 +2124,7 @@
   },
   "AVAXUSD": {
    "class": "crypto",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -2199,7 +2189,7 @@
   },
   "BAIDU": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -2264,7 +2254,7 @@
   },
   "BCHUSD": {
    "class": "crypto",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -2329,7 +2319,7 @@
   },
   "BERKSHIRE": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -2403,7 +2393,7 @@
   },
   "BLACKROCK": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -2477,7 +2467,7 @@
   },
   "BNBUSD": {
    "class": "fx_exotic",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -2542,7 +2532,7 @@
   },
   "BOEING": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -2607,7 +2597,7 @@
   },
   "BOOKING": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -2672,7 +2662,7 @@
   },
   "BROADCOM": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -2737,7 +2727,7 @@
   },
   "BTCUSD": {
    "class": "crypto",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 10.8468,
    "coverage_pct": 12.052,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -2802,7 +2792,7 @@
   },
   "CA60": {
    "class": "index",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -2867,7 +2857,7 @@
   },
   "CADCHF": {
    "class": "fx_cross",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 12.7359,
    "coverage_pct": 14.151,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -2927,7 +2917,7 @@
   },
   "CADJPY": {
    "class": "fx_cross",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 21.114,
    "coverage_pct": 23.46,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -2992,7 +2982,7 @@
   },
   "CATERPILLAR": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -3057,7 +3047,7 @@
   },
   "CHARTER": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -3122,7 +3112,7 @@
   },
   "CHEVRON": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -3187,7 +3177,7 @@
   },
   "CHFJPY": {
    "class": "fx_cross",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 62.2458,
    "coverage_pct": 69.162,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -3227,7 +3217,7 @@
   },
   "CHINAH": {
    "class": "index",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -3292,7 +3282,7 @@
   },
   "CISCO": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -3357,7 +3347,7 @@
   },
   "CITIGROUP": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -3422,7 +3412,7 @@
   },
   "COCA-COLA": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -3487,7 +3477,7 @@
   },
   "COFARA": {
    "class": "soft",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -3552,7 +3542,7 @@
   },
   "COFROB": {
    "class": "soft",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -3617,7 +3607,7 @@
   },
   "COINBASE": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -3682,7 +3672,7 @@
   },
   "COMCAST": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -3747,7 +3737,7 @@
   },
   "CORN": {
    "class": "soft",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -3812,7 +3802,7 @@
   },
   "COTTON": {
    "class": "soft",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -3877,7 +3867,7 @@
   },
   "CVSHEALTH": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -3942,7 +3932,7 @@
   },
   "DOCUSIGN": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -4007,7 +3997,7 @@
   },
   "DOGEUSD": {
    "class": "crypto",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -4072,7 +4062,7 @@
   },
   "DOORDASH": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -4137,7 +4127,7 @@
   },
   "DOTUSD": {
    "class": "crypto",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -4202,7 +4192,7 @@
   },
   "DOW": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -4267,7 +4257,7 @@
   },
   "E35": {
    "class": "index",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -4332,7 +4322,7 @@
   },
   "EBAY": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -4397,7 +4387,7 @@
   },
   "EOSUSD": {
    "class": "fx_exotic",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -4462,7 +4452,7 @@
   },
   "ETHUSD": {
    "class": "crypto",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -4527,7 +4517,7 @@
   },
   "EURCAD": {
    "class": "fx_cross",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 14.7789,
    "coverage_pct": 16.421,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -4582,7 +4572,7 @@
   },
   "EURCHF": {
    "class": "fx_cross",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 25.7355,
    "coverage_pct": 28.595,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -4647,7 +4637,7 @@
   },
   "EURJPY": {
    "class": "fx_cross",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -4712,7 +4702,7 @@
   },
   "EURNZD": {
    "class": "fx_cross",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 22.7475,
    "coverage_pct": 25.275,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -4767,7 +4757,7 @@
   },
   "EURUSD": {
    "class": "fx_major",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -4832,7 +4822,7 @@
   },
   "EUSTX50": {
    "class": "index",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -4887,7 +4877,7 @@
   },
   "EXXONMOBIL": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -4952,7 +4942,7 @@
   },
   "FORD": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -5017,7 +5007,7 @@
   },
   "FRA40": {
    "class": "index",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 11.7324,
    "coverage_pct": 13.036,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5082,7 +5072,7 @@
   },
   "GBPAUD": {
    "class": "fx_cross",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 59.3802,
    "coverage_pct": 65.978,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5117,7 +5107,7 @@
   },
   "GBPCAD": {
    "class": "fx_cross",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 31.1949,
    "coverage_pct": 34.661,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5177,7 +5167,7 @@
   },
   "GBPCHF": {
    "class": "fx_cross",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 36.4392,
    "coverage_pct": 40.488,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5232,7 +5222,7 @@
   },
   "GBPJPY": {
    "class": "fx_cross",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 35.1144,
    "coverage_pct": 39.016,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5292,7 +5282,7 @@
   },
   "GBPNZD": {
    "class": "fx_cross",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 29.8332,
    "coverage_pct": 33.148,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5342,8 +5332,8 @@
   },
   "GBPUSD": {
    "class": "fx_major",
-   "coverage_floor": "UNMEASURED",
-   "coverage_pct": 0.333,
+   "coverage_floor": 0.2997,
+   "coverage_pct": 28.297,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
    "live_coverage_pct": 0.0,
@@ -5353,29 +5343,24 @@
    "status": "STALE",
    "top_gaps": [
     {
-     "mass_share": 0.2796,
-     "timeframe": "H1",
-     "type": "session_open_close"
-    },
-    {
-     "mass_share": 0.2313,
+     "mass_share": 0.1365,
      "timeframe": "H1",
      "type": "trend_continuation"
     },
     {
-     "mass_share": 0.1999,
+     "mass_share": 0.1258,
      "timeframe": "H1",
      "type": "breakout"
     },
     {
-     "mass_share": 0.1543,
-     "timeframe": "H1",
-     "type": "regime_shift"
-    },
-    {
-     "mass_share": 0.1396,
+     "mass_share": 0.1108,
      "timeframe": "H1",
      "type": "mean_reversion"
+    },
+    {
+     "mass_share": 0.0915,
+     "timeframe": "H1",
+     "type": "regime_shift"
     },
     {
      "mass_share": 0.064,
@@ -5401,13 +5386,18 @@
      "mass_share": 0.0062,
      "timeframe": "D1",
      "type": "breakout"
+    },
+    {
+     "mass_share": 0.0029,
+     "timeframe": "D1",
+     "type": "trend_continuation"
     }
    ],
    "unclassified_share": 0.2239
   },
   "GER40": {
    "class": "index",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5472,7 +5462,7 @@
   },
   "GOLDMANSACHS": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -5537,7 +5527,7 @@
   },
   "HK50": {
    "class": "index",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5602,7 +5592,7 @@
   },
   "HOMEDEPOT": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -5667,7 +5657,7 @@
   },
   "HONEYWELL": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -5732,7 +5722,7 @@
   },
   "IBM": {
    "class": "equities",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -5797,7 +5787,7 @@
   },
   "INTEL": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -5862,7 +5852,7 @@
   },
   "INTUIT": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -5927,7 +5917,7 @@
   },
   "JOHNSON&JOHNSON": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -5992,7 +5982,7 @@
   },
   "JPN225": {
    "class": "index",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -6057,7 +6047,7 @@
   },
   "LNKUSD": {
    "class": "fx_exotic",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -6122,7 +6112,7 @@
   },
   "LTCUSD": {
    "class": "crypto",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -6187,7 +6177,7 @@
   },
   "LUCIDGROUP": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -6252,7 +6242,7 @@
   },
   "LYFT": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -6317,7 +6307,7 @@
   },
   "MATICUSD": {
    "class": "crypto",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -6382,7 +6372,7 @@
   },
   "MCDONALDS": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -6447,7 +6437,7 @@
   },
   "MERCK": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -6512,7 +6502,7 @@
   },
   "META": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -6577,7 +6567,7 @@
   },
   "MICROSOFT": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -6642,7 +6632,7 @@
   },
   "NAS100": {
    "class": "index",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 16.947,
    "coverage_pct": 18.83,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -6702,7 +6692,7 @@
   },
   "NETFLIX": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -6767,7 +6757,7 @@
   },
   "NETH25": {
    "class": "index",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -6832,7 +6822,7 @@
   },
   "NIKE": {
    "class": "index",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -6897,7 +6887,7 @@
   },
   "NIO": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -6962,7 +6952,7 @@
   },
   "NVIDIA": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -7027,7 +7017,7 @@
   },
   "NZDCAD": {
    "class": "fx_cross",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 36.9207,
    "coverage_pct": 41.023,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -7067,7 +7057,7 @@
   },
   "NZDCHF": {
    "class": "fx_cross",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 39.2391,
    "coverage_pct": 43.599,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -7112,7 +7102,7 @@
   },
   "NZDUSD": {
    "class": "fx_major",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -7177,7 +7167,7 @@
   },
   "OJ": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -7242,7 +7232,7 @@
   },
   "ORACLE": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -7307,7 +7297,7 @@
   },
   "PAYPAL": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -7372,7 +7362,7 @@
   },
   "PEPSI": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -7437,7 +7427,7 @@
   },
   "PINTEREST": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -7502,7 +7492,7 @@
   },
   "PROCTER&GAMBLE": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -7567,7 +7557,7 @@
   },
   "Pfizer": {
    "class": "equities",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -7632,7 +7622,7 @@
   },
   "QUALCOMM": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -7697,7 +7687,7 @@
   },
   "ROKU": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -7771,7 +7761,7 @@
   },
   "SALESFORCE": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -7836,7 +7826,7 @@
   },
   "SERVICENOW": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -7901,7 +7891,7 @@
   },
   "SHOPIFY": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -7966,7 +7956,7 @@
   },
   "SNAPCHAT": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -8031,7 +8021,7 @@
   },
   "SNOWFLAKE": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -8096,7 +8086,7 @@
   },
   "SOLUSD": {
    "class": "crypto",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -8161,7 +8151,7 @@
   },
   "SOYBEAN": {
    "class": "soft",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -8226,7 +8216,7 @@
   },
   "SPOTIFY": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -8291,7 +8281,7 @@
   },
   "SUGAR": {
    "class": "soft",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -8356,7 +8346,7 @@
   },
   "SUGARRAW": {
    "class": "soft",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -8421,7 +8411,7 @@
   },
   "TESLA": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -8486,7 +8476,7 @@
   },
   "TMEGROUP": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -8551,7 +8541,7 @@
   },
   "TOYOTA": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -8616,7 +8606,7 @@
   },
   "TRAVELERS": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -8681,7 +8671,7 @@
   },
   "TSMC": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -8746,7 +8736,7 @@
   },
   "TWILIO": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -8811,7 +8801,7 @@
   },
   "UBER": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -8876,7 +8866,7 @@
   },
   "UK100": {
    "class": "index",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -8941,7 +8931,7 @@
   },
   "UKCOCOA": {
    "class": "soft",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -9006,7 +8996,7 @@
   },
   "UKGILT": {
    "class": "bond",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.2114,
    "lane": "hypothesis",
@@ -9071,7 +9061,7 @@
   },
   "UNIONPACIFIC": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -9136,7 +9126,7 @@
   },
   "UNITEDHEALTH": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -9201,7 +9191,7 @@
   },
   "US2000": {
    "class": "index",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.1198,
    "lane": "hypothesis",
@@ -9266,7 +9256,7 @@
   },
   "US30": {
    "class": "index",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 19.4013,
    "coverage_pct": 21.557,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -9326,7 +9316,7 @@
   },
   "US500": {
    "class": "index",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -9391,7 +9381,7 @@
   },
   "USCOCOA": {
    "class": "soft",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 11.4156,
    "coverage_pct": 12.684,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -9456,7 +9446,7 @@
   },
   "USDCAD": {
    "class": "fx_major",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -9521,7 +9511,7 @@
   },
   "USDJPY": {
    "class": "fx_major",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 43.7958,
    "coverage_pct": 48.662,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -9586,7 +9576,7 @@
   },
   "USDX": {
    "class": "index",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -9646,7 +9636,7 @@
   },
   "UST05Y": {
    "class": "bond",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -9711,7 +9701,7 @@
   },
   "UST10Y": {
    "class": "bond",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -9776,7 +9766,7 @@
   },
   "VERIZON": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -9841,7 +9831,7 @@
   },
   "VISA": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -9915,7 +9905,7 @@
   },
   "WALMART": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -9980,7 +9970,7 @@
   },
   "WALTDISNEY": {
    "class": "equity",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "event",
@@ -10045,7 +10035,7 @@
   },
   "WHEAT": {
    "class": "soft",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -10105,7 +10095,7 @@
   },
   "XAGEUR": {
    "class": "metal",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 12.5352,
    "coverage_pct": 13.928,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -10170,7 +10160,7 @@
   },
   "XAGUSD": {
    "class": "metal",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 10.7559,
    "coverage_pct": 11.951,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -10230,7 +10220,7 @@
   },
   "XALUSD": {
    "class": "fx_exotic",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -10295,7 +10285,7 @@
   },
   "XAUAUD": {
    "class": "metal",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 56.1582,
    "coverage_pct": 62.398,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -10340,7 +10330,7 @@
   },
   "XAUEUR": {
    "class": "metal",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 11.9943,
    "coverage_pct": 13.327,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -10405,7 +10395,7 @@
   },
   "XAUUSD": {
    "class": "metal",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 50.2101,
    "coverage_pct": 55.789,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -10445,7 +10435,7 @@
   },
   "XBRUSD": {
    "class": "fx_exotic",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 17.1342,
    "coverage_pct": 19.038,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -10505,7 +10495,7 @@
   },
   "XCUUSD": {
    "class": "fx_exotic",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 11.3976,
    "coverage_pct": 12.664,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -10570,7 +10560,7 @@
   },
   "XLMUSD": {
    "class": "crypto",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -10635,7 +10625,7 @@
   },
   "XNGUSD": {
    "class": "fx_exotic",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 21.771,
    "coverage_pct": 24.19,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -10695,7 +10685,7 @@
   },
   "XNIUSD": {
    "class": "fx_exotic",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -10760,7 +10750,7 @@
   },
   "XPBUSD": {
    "class": "fx_exotic",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -10825,7 +10815,7 @@
   },
   "XPDUSD": {
    "class": "metal",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -10890,7 +10880,7 @@
   },
   "XPTUSD": {
    "class": "metal",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -10955,7 +10945,7 @@
   },
   "XTIUSD": {
    "class": "fx_exotic",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 22.3371,
    "coverage_pct": 24.819,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -11020,7 +11010,7 @@
   },
   "XZNUSD": {
    "class": "fx_exotic",
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -11086,8 +11076,8 @@
  },
  "by_timeframe": {
   "D1": {
-   "coverage_floor": "UNMEASURED",
-   "coverage_pct": 1.671,
+   "coverage_floor": 1.5039,
+   "coverage_pct": 1.737,
    "live_coverage_pct": 0.281,
    "mass_atr": 5408.009,
    "n_moves": 1246,
@@ -11148,8 +11138,8 @@
    "unclassified_share": 0.1846
   },
   "H1": {
-   "coverage_floor": "UNMEASURED",
-   "coverage_pct": 8.209,
+   "coverage_floor": 7.3881,
+   "coverage_pct": 8.611,
    "live_coverage_pct": 1.755,
    "mass_atr": 88174.79,
    "n_moves": 18325,
@@ -11210,8 +11200,8 @@
    "unclassified_share": 0.1566
   },
   "H4": {
-   "coverage_floor": "UNMEASURED",
-   "coverage_pct": 3.978,
+   "coverage_floor": 3.5802,
+   "coverage_pct": 3.998,
    "live_coverage_pct": 0.548,
    "mass_atr": 20902.045,
    "n_moves": 4538,
@@ -11274,7 +11264,7 @@
  },
  "by_type": {
   "breakout": {
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 3.5379,
    "coverage_pct": 3.931,
    "live_coverage_pct": 0.683,
    "mass_atr": 37206.188,
@@ -11336,7 +11326,7 @@
    "unclassified_share": 0.0
   },
   "event_news": {
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "live_coverage_pct": 0.0,
    "mass_atr": 24.397,
@@ -11363,7 +11353,7 @@
    "unclassified_share": 0.0
   },
   "gap": {
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.4779,
    "coverage_pct": 0.531,
    "live_coverage_pct": 0.128,
    "mass_atr": 2871.821,
@@ -11425,8 +11415,8 @@
    "unclassified_share": 0.0
   },
   "mean_reversion": {
-   "coverage_floor": "UNMEASURED",
-   "coverage_pct": 19.878,
+   "coverage_floor": 17.8902,
+   "coverage_pct": 20.218,
    "live_coverage_pct": 1.431,
    "mass_atr": 18275.327,
    "n_moves": 3667,
@@ -11469,13 +11459,13 @@
      "timeframe": "H1"
     },
     {
-     "class": "fx_cross",
-     "mass_share": 0.0336,
+     "class": "fx_exotic",
+     "mass_share": 0.0307,
      "timeframe": "H1"
     },
     {
-     "class": "fx_exotic",
-     "mass_share": 0.0307,
+     "class": "fx_cross",
+     "mass_share": 0.0306,
      "timeframe": "H1"
     },
     {
@@ -11487,7 +11477,7 @@
    "unclassified_share": 0.0
   },
   "regime_shift": {
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.2907,
    "coverage_pct": 0.323,
    "live_coverage_pct": 0.0,
    "mass_atr": 20626.901,
@@ -11549,8 +11539,8 @@
    "unclassified_share": 0.0
   },
   "session_open_close": {
-   "coverage_floor": "UNMEASURED",
-   "coverage_pct": 10.953,
+   "coverage_floor": 9.8577,
+   "coverage_pct": 11.939,
    "live_coverage_pct": 3.791,
    "mass_atr": 33010.022,
    "n_moves": 7013,
@@ -11594,7 +11584,7 @@
     },
     {
      "class": "fx_major",
-     "mass_share": 0.0396,
+     "mass_share": 0.0298,
      "timeframe": "H1"
     },
     {
@@ -11611,7 +11601,7 @@
    "unclassified_share": 0.0
   },
   "trend_continuation": {
-   "coverage_floor": "UNMEASURED",
+   "coverage_floor": 0.0,
    "coverage_pct": 0.0,
    "live_coverage_pct": 0.0,
    "mass_atr": 30379.639,
@@ -11698,7 +11688,7 @@
    "H4": 6
   }
  },
- "elapsed_s": 103.69,
+ "elapsed_s": 5.68,
  "gap_targets": {
   "classes": [
    {
@@ -11758,14 +11748,6 @@
     "type": "trend_continuation"
    },
    {
-    "class": "fx_major",
-    "lane": "hypothesis",
-    "level": "class",
-    "mass_share": 0.2576,
-    "timeframe": "H1",
-    "type": "session_open_close"
-   },
-   {
     "class": "equities",
     "lane": "event",
     "level": "class",
@@ -11822,14 +11804,6 @@
     "type": "trend_continuation"
    },
    {
-    "class": "fx_major",
-    "lane": "hypothesis",
-    "level": "class",
-    "mass_share": 0.2127,
-    "timeframe": "H1",
-    "type": "trend_continuation"
-   },
-   {
     "class": "metal",
     "lane": "hypothesis",
     "level": "class",
@@ -11846,12 +11820,28 @@
     "type": "regime_shift"
    },
    {
+    "class": "fx_major",
+    "lane": "hypothesis",
+    "level": "class",
+    "mass_share": 0.1936,
+    "timeframe": "H1",
+    "type": "session_open_close"
+   },
+   {
     "class": "equity",
     "lane": "event",
     "level": "class",
     "mass_share": 0.1929,
     "timeframe": "H1",
     "type": "session_open_close"
+   },
+   {
+    "class": "fx_major",
+    "lane": "hypothesis",
+    "level": "class",
+    "mass_share": 0.191,
+    "timeframe": "H1",
+    "type": "trend_continuation"
    },
    {
     "class": "metal",
@@ -11870,28 +11860,20 @@
     "type": "breakout"
    },
    {
-    "class": "fx_major",
-    "lane": "hypothesis",
-    "level": "class",
-    "mass_share": 0.1819,
-    "timeframe": "H1",
-    "type": "breakout"
-   },
-   {
-    "class": "fx_cross",
-    "lane": "hypothesis",
-    "level": "class",
-    "mass_share": 0.1805,
-    "timeframe": "H1",
-    "type": "breakout"
-   },
-   {
     "class": "equities",
     "lane": "event",
     "level": "class",
     "mass_share": 0.1803,
     "timeframe": "H1",
     "type": "trend_continuation"
+   },
+   {
+    "class": "fx_cross",
+    "lane": "hypothesis",
+    "level": "class",
+    "mass_share": 0.1797,
+    "timeframe": "H1",
+    "type": "breakout"
    },
    {
     "class": "equity",
@@ -11908,6 +11890,14 @@
     "mass_share": 0.1679,
     "timeframe": "H1",
     "type": "regime_shift"
+   },
+   {
+    "class": "fx_major",
+    "lane": "hypothesis",
+    "level": "class",
+    "mass_share": 0.1649,
+    "timeframe": "H1",
+    "type": "breakout"
    },
    {
     "class": "index",
@@ -11990,14 +11980,6 @@
     "type": "mean_reversion"
    },
    {
-    "class": "fx_major",
-    "lane": "hypothesis",
-    "level": "class",
-    "mass_share": 0.138,
-    "timeframe": "H1",
-    "type": "regime_shift"
-   },
-   {
     "class": "index",
     "lane": "hypothesis",
     "level": "class",
@@ -12014,18 +11996,26 @@
     "type": "mean_reversion"
    },
    {
-    "class": "fx_major",
-    "lane": "hypothesis",
-    "level": "class",
-    "mass_share": 0.1278,
-    "timeframe": "H1",
-    "type": "mean_reversion"
-   },
-   {
     "class": "equity",
     "lane": "event",
     "level": "class",
     "mass_share": 0.1272,
+    "timeframe": "H1",
+    "type": "mean_reversion"
+   },
+   {
+    "class": "fx_major",
+    "lane": "hypothesis",
+    "level": "class",
+    "mass_share": 0.1236,
+    "timeframe": "H1",
+    "type": "regime_shift"
+   },
+   {
+    "class": "fx_major",
+    "lane": "hypothesis",
+    "level": "class",
+    "mass_share": 0.1212,
     "timeframe": "H1",
     "type": "mean_reversion"
    },
@@ -12081,7 +12071,7 @@
     "class": "fx_cross",
     "lane": "hypothesis",
     "level": "class",
-    "mass_share": 0.0689,
+    "mass_share": 0.0685,
     "timeframe": "H1",
     "type": "regime_shift"
    },
@@ -12728,7 +12718,7 @@
   ],
   "rule": "hunt a GENERAL mechanism of this type on this symbol / class and timeframe; no move, date or price is given on purpose -- the judge and forward clocks decide, every trial is charged"
  },
- "generated_at": "2026-12-05T09:44:44+00:00",
+ "generated_at": "2026-12-05T21:33:00+00:00",
  "inputs": {
   "certificates": "READ",
   "family_map": "READ",
@@ -12822,9 +12812,9 @@
  "status": "OK",
  "summary": {
   "deferred_by_budget": 0,
-  "desk_coverage_pct": 7.128,
-  "n_edges": 10838,
-  "relabelled_this_pass": 513,
+  "desk_coverage_pct": 7.444,
+  "n_edges": 10472,
+  "relabelled_this_pass": 0,
   "symbols_measured": 160,
   "symbols_set_aside": {
    "exotic": 58,
@@ -12833,17 +12823,18 @@
   "symbols_unmeasured": 4
  },
  "unmapped_families": {
-  "carry": 11,
-  "entry_conditioned": 157,
+  "asia": 1,
+  "carry": 19,
+  "entry_conditioned": 171,
   "exit_operated": 10,
-  "formula": 8210,
+  "formula": 7692,
   "london_am": 1,
   "macro_conditional": 67,
   "mass_screen_clock": 147,
   "mass_screen_cond": 18,
-  "spread_state": 17,
+  "spread_state": 19,
   "style_premia": 1,
-  "turn_of_month": 2
+  "turn_of_month": 3
  },
  "unmapped_on_purpose": {
   "calendar_month": "a calendar drift, not one of the seven move types",
