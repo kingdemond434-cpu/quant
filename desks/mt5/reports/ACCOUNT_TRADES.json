@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-05T10:01:56+00:00",
- "at": "2026-12-05T10:01:56+00:00",
+ "generated_utc": "2026-12-05T10:16:56+00:00",
+ "at": "2026-12-05T10:16:56+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
@@ -17,7 +17,7 @@
     "volume": 0.02,
     "r_multiple": -0.9892
    },
-   "days_since_last_deal": 1.72,
+   "days_since_last_deal": 1.73,
    "symbols_30d": [
     "EURCAD",
     "XAUUSD"
@@ -32,7 +32,7 @@
   },
   "ftmo": {
    "status": "MEASURED",
-   "deals_24h": 1,
+   "deals_24h": 0,
    "deals_7d": 1,
    "deals_30d": 8,
    "last_deal_utc": "2026-12-04T10:10:33+00:00",
@@ -43,7 +43,7 @@
     "volume": 1.24,
     "r_multiple": 0.7681
    },
-   "days_since_last_deal": 0.99,
+   "days_since_last_deal": 1.0,
    "symbols_30d": [
     "EURGBP",
     "XAUUSD"
@@ -62,7 +62,7 @@
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-05T10:01:56+00:00",
+   "measured_at": "2026-12-05T10:16:56+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-03T16:46:33+00:00",
    "deals_24h": 0,
@@ -72,10 +72,10 @@
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-05T10:01:56+00:00",
+   "measured_at": "2026-12-05T10:16:56+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-04T10:10:33+00:00",
-   "deals_24h": 1,
+   "deals_24h": 0,
    "deals_7d": 1,
    "deals_30d": 8
   }

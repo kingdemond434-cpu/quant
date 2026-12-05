@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T09:38:57+00:00",
+ "at": "2026-12-05T10:16:36+00:00",
  "windows": {
   "24h": {
    "hours": 24.0,
@@ -10649,7 +10649,7 @@
   },
   "measured": {
    "swept_at": "2026-12-05T07:43:22.183749+00:00",
-   "age_h": 1.93,
+   "age_h": 2.55,
    "n_cells": 29996,
    "n_judged": 223,
    "n_unmeasured": 29773,
@@ -10775,7 +10775,7 @@
   "why": "report published before the registry write"
  },
  "core": {
-  "at": "2026-12-05T09:38:57+00:00",
+  "at": "2026-12-05T10:16:36+00:00",
   "inputs": {},
   "testing_24h": {
    "status": "MEASURED",
@@ -10784,7 +10784,7 @@
    "per_hour": 9.375,
    "passed": 0,
    "ledger": "READ",
-   "measured_at": "2026-12-05T09:38:57+00:00",
+   "measured_at": "2026-12-05T10:16:36+00:00",
    "source": "build_core"
   },
   "re_measured": [
@@ -10792,8 +10792,8 @@
    "core.testing_24h"
   ],
   "carried_from_full_at": "2026-11-23T19:13:14+00:00",
-  "carried_age_h": 278.43,
+  "carried_age_h": 279.06,
   "why": "every block other than `capacity` and `core.testing_24h` is the last FULL build's, stamped `full_at`, and unchanged; a reader that needs a fresh window must check `full_at`, never `at` -- and `full_age_h` is that gap in hours, so it never has to be derived to be noticed"
  },
- "full_age_h": 278.43
+ "full_age_h": 279.06
 }
