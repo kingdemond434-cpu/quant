@@ -1,0 +1,236 @@
+{
+ "call_shares": {
+  "math_proposer": 4,
+  "near_miss": 4,
+  "translator": 4
+ },
+ "donated": 0,
+ "elapsed_s": 301.35,
+ "generated_utc": "2026-12-05T10:30:40+00:00",
+ "jobs": [
+  {
+   "added_at": "2026-11-25T00:00:00+00:00",
+   "added_by": "claude:conversion-lanes",
+   "kind": "alt_generation",
+   "name": "alt_generation",
+   "refine": true,
+   "refine_verdict": "UNMEASURED",
+   "status": "ACTIVE",
+   "template": "alt_catalog_v1",
+   "weight": 1.0,
+   "why": "par: yield UNMEASURED or no pooled rate yet"
+  },
+  {
+   "added_at": "2026-11-25T00:00:00+00:00",
+   "added_by": "claude:conversion-lanes",
+   "kind": "data_discovery",
+   "name": "data_discovery",
+   "refine": true,
+   "status": "PLACEHOLDER",
+   "template": "data_discovery_v1",
+   "weight": 1.0
+  },
+  {
+   "added_at": "2026-11-25T00:00:00+00:00",
+   "added_by": "claude:conversion-lanes",
+   "kind": "translate",
+   "name": "translator",
+   "refine": false,
+   "refine_verdict": "UNMEASURED",
+   "status": "ACTIVE",
+   "template": "translate_v1",
+   "weight": 1.0,
+   "why": "par: yield UNMEASURED or no pooled rate yet"
+  },
+  {
+   "added_at": "2026-11-25T00:00:00+00:00",
+   "added_by": "claude:conversion-lanes",
+   "kind": "feedback",
+   "name": "judge_feedback",
+   "refine": false,
+   "status": "ACTIVE",
+   "template": "feedback_v1",
+   "weight": 1.0
+  },
+  {
+   "added_at": "2026-11-25T00:00:00+00:00",
+   "added_by": "claude:conversion-lanes",
+   "kind": "near_miss",
+   "name": "near_miss",
+   "refine": false,
+   "refine_verdict": "UNMEASURED",
+   "status": "ACTIVE",
+   "template": "near_miss_v1",
+   "weight": 1.0,
+   "why": "par: yield UNMEASURED or no pooled rate yet"
+  },
+  {
+   "added_at": "2026-11-25T00:00:00+00:00",
+   "added_by": "claude:conversion-lanes",
+   "kind": "critic",
+   "name": "redundancy_critic",
+   "refine": false,
+   "status": "ACTIVE",
+   "template": "critic_v1",
+   "weight": 1.0
+  },
+  {
+   "added_at": "2026-11-25T00:00:00+00:00",
+   "added_by": "claude:mathlab-llm-proposer",
+   "kind": "math_proposer",
+   "name": "math_proposer",
+   "refine": false,
+   "refine_verdict": "UNMEASURED",
+   "status": "ACTIVE",
+   "template": "math_proposer_v1",
+   "weight": 1.0,
+   "why": "par: yield UNMEASURED or no pooled rate yet"
+  }
+ ],
+ "lanes": {
+  "judge_feedback": {
+   "blocks_written": 0,
+   "seats": {
+    "deepseek": {
+     "compiled_rows": 0,
+     "died_of": "UNMEASURED",
+     "judged": "UNMEASURED",
+     "not_testable": {},
+     "producer_keys": [
+      "deepseek",
+      "deepseek_cycle",
+      "deepseek_lab"
+     ],
+     "reach": "REACHING",
+     "survived": "UNMEASURED",
+     "testable_rows": 0
+    },
+    "kimi_hunt": {
+     "compiled_rows": 0,
+     "died_of": "UNMEASURED",
+     "judged": "UNMEASURED",
+     "not_testable": {},
+     "producer_keys": [
+      "kimi",
+      "kimi_hunt",
+      "kimi_hunter",
+      "kimi_k3_deep_forest"
+     ],
+     "reach": "REACHING",
+     "survived": "UNMEASURED",
+     "testable_rows": 0
+    }
+   }
+  },
+  "math_proposer": {
+   "accepted": 0,
+   "calls": 0,
+   "context": {
+    "canonicals": 0,
+    "columns": 0,
+    "status": "READ",
+    "targets": 0,
+    "yields": 0
+   },
+   "dropped": {
+    "alt_not_offered": 0,
+    "alt_not_on_panel": 0,
+    "duplicate_batch": 0,
+    "duplicate_existing": 0,
+    "invalid_structure": 0,
+    "look_ahead": 0,
+    "no_mechanism": 0,
+    "no_variable": 0,
+    "over_k": 0,
+    "unknown_operator": 0,
+    "unknown_variable": 0,
+    "unparseable": 0
+   },
+   "errors": [
+    "deadline"
+   ],
+   "models": {},
+   "proposed": 0,
+   "queue": "C:\\opt\\quant\\desks\\mt5\\data\\conversion_lanes\\math_proposals.jsonl",
+   "registry": "READ",
+   "status": "OK"
+  },
+  "near_miss": {
+   "calls": 0,
+   "exotic_untradable_set_aside": 0,
+   "parents": 2,
+   "roster": "READ",
+   "skipped": {
+    "budget": 2
+   }
+  },
+  "redundancy_critic": {
+   "model": "none (deterministic by design)",
+   "near_miss": {
+    "in": 0,
+    "kept": 0
+   },
+   "translator": {
+    "in": 0,
+    "kept": 0
+   }
+  },
+  "translator": {
+   "by_input": {
+    "compiler_prose": 3762,
+    "registry_sandbox": 1869
+   },
+   "calls": 2,
+   "dropped": {
+    "model_skipped": 20,
+    "not_testable:DEFAULTS_ONLY": 20,
+    "unread_keys": 12
+   },
+   "errors": [],
+   "exotic_untradable_set_aside": 1222,
+   "inputs": 5631,
+   "lake": "READ",
+   "llm_queue": 5631,
+   "models": {
+    "hcnsec/glm-5.3": 2
+   },
+   "pending": 5631,
+   "registry": "READ"
+  }
+ },
+ "ledger": {
+  "judge_feedback": {
+   "inputs": 2,
+   "outputs": 0
+  },
+  "math_proposer": {
+   "dropped": 0,
+   "inputs": 0,
+   "outputs": 0,
+   "proposals": 0
+  },
+  "near_miss": {
+   "inputs": 2,
+   "outputs": 0,
+   "proposals": 0
+  },
+  "redundancy_critic": {
+   "inputs": 0,
+   "outputs": 0
+  },
+  "translator": {
+   "dropped": 52,
+   "inputs": 5631,
+   "outputs": 0,
+   "proposals": 0
+  }
+ },
+ "organ": "conversion_lanes",
+ "refused_jobs": [],
+ "summary": {
+  "donated": 0,
+  "near_miss_mutants": 0,
+  "refused_jobs": 0,
+  "translated": 0
+ }
+}

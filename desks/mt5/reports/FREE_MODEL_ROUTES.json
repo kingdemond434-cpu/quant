@@ -1,0 +1,1401 @@
+{
+ "generated_at": "2026-12-05T10:35:42+00:00",
+ "writer": "libs/ops/free_chain.py",
+ "rule": "every LLM key this host holds is one route of ONE shared free chain; ask() rotates the starting route per call and fails over. A new key lights with no code: FREE_LLM_<NAME>_KEY + FREE_LLM_<NAME>_BASE (https) [+ _MODELS, _DAILY, _WEEKLY, _RELAY=1], or an entry in the box's cn_providers file. NO GENERIC PROMPTS (zuck 2026-11-25 21:59Z): no route is public-only; every lane prompt carries the desk's context (jobs.<job>.context_sections, restricted False); each route tries its strongest model first (providers.<p>.model_chosen, is_flagship) at its own output ceiling (max_tokens); the only prompt refusal is secret material. No key value is ever written here.",
+ "prompt_policy": {
+  "public_only_providers": [],
+  "refusal": "secrets only (libs/ops/secret_guard.py)",
+  "blinding": "held-out gate outcomes and per-cell metrics never reach a generator (libs/tiers/blinding.strip_outcomes in research/lane_context.py; Tier S layer 4)"
+ },
+ "summary": {
+  "providers": 27,
+  "lit": 20,
+  "capped": 2,
+  "dark": 5,
+  "calls_24h": 2021,
+  "ok_24h": 1120,
+  "serving_24h": 9,
+  "restricted_jobs": [
+   "six_hour_builder",
+   "six_hour_builder_alive",
+   "six_hour_builder_dedupe",
+   "six_hour_builder_review",
+   "six_hour_builder_spec"
+  ],
+  "refined_jobs": [
+   "alt_generation"
+  ]
+ },
+ "providers": [
+  {
+   "provider": "openrouter_free",
+   "kind": "openrouter_free",
+   "key_envs": [
+    "OPENROUTER_API_KEY"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "LIT",
+   "why": null,
+   "reset_at": null,
+   "models": [],
+   "n_models": 0,
+   "model_chosen": "strongest listed :free id per call",
+   "is_flagship": null,
+   "max_tokens": 16000,
+   "context_tokens": 128000,
+   "last_served_model": "[redacted]",
+   "flagship_ok_24h": 0,
+   "daily_cap": null,
+   "weekly_cap": null,
+   "calls_24h": 33,
+   "ok_24h": 33,
+   "by_job": {
+    "math_proposer": {
+     "calls": 22,
+     "ok": 22
+    },
+    "deepseek": {
+     "calls": 2,
+     "ok": 2
+    },
+    "alt_generation": {
+     "calls": 4,
+     "ok": 4
+    },
+    "six_hour_builder": {
+     "calls": 4,
+     "ok": 4
+    },
+    "six_hour_builder_alive": {
+     "calls": 1,
+     "ok": 1
+    }
+   },
+   "last_ok": "2026-12-05T10:34:38+00:00"
+  },
+  {
+   "provider": "openrouter",
+   "kind": "seat",
+   "key_envs": [
+    "llm_panel.json"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "LIT",
+   "why": null,
+   "reset_at": null,
+   "models": [
+    "[redacted]"
+   ],
+   "n_models": 1,
+   "model_chosen": "[redacted]",
+   "is_flagship": true,
+   "max_tokens": 16000,
+   "context_tokens": 128000,
+   "last_served_model": "~recursive/flint-latest:free",
+   "flagship_ok_24h": 23,
+   "daily_cap": null,
+   "weekly_cap": null,
+   "calls_24h": 750,
+   "ok_24h": 583,
+   "by_job": {
+    "swarm": {
+     "calls": 725,
+     "ok": 560
+    },
+    "alt_generation": {
+     "calls": 13,
+     "ok": 11
+    },
+    "deepseek": {
+     "calls": 1,
+     "ok": 1
+    },
+    "six_hour_builder_spec": {
+     "calls": 4,
+     "ok": 4
+    },
+    "math_proposer": {
+     "calls": 1,
+     "ok": 1
+    },
+    "six_hour_builder_alive": {
+     "calls": 1,
+     "ok": 1
+    },
+    "six_hour_builder": {
+     "calls": 4,
+     "ok": 4
+    },
+    "six_hour_builder_review": {
+     "calls": 1,
+     "ok": 1
+    }
+   },
+   "last_ok": "2026-12-05T10:35:37+00:00"
+  },
+  {
+   "provider": "openrouter_2",
+   "kind": "seat",
+   "key_envs": [
+    "llm_panel.json"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "LIT",
+   "why": null,
+   "reset_at": null,
+   "models": [
+    "[redacted]"
+   ],
+   "n_models": 1,
+   "model_chosen": "[redacted]",
+   "is_flagship": true,
+   "max_tokens": 16000,
+   "context_tokens": 128000,
+   "last_served_model": null,
+   "flagship_ok_24h": 0,
+   "daily_cap": null,
+   "weekly_cap": null,
+   "calls_24h": 6,
+   "ok_24h": 0,
+   "by_job": {
+    "alt_generation": {
+     "calls": 1,
+     "ok": 0
+    },
+    "six_hour_builder_dedupe": {
+     "calls": 2,
+     "ok": 0
+    },
+    "six_hour_builder": {
+     "calls": 3,
+     "ok": 0
+    }
+   },
+   "last_ok": null
+  },
+  {
+   "provider": "openrouter_3",
+   "kind": "seat",
+   "key_envs": [
+    "llm_panel.json"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "LIT",
+   "why": null,
+   "reset_at": null,
+   "models": [
+    "[redacted]"
+   ],
+   "n_models": 1,
+   "model_chosen": "[redacted]",
+   "is_flagship": true,
+   "max_tokens": 16000,
+   "context_tokens": 128000,
+   "last_served_model": null,
+   "flagship_ok_24h": 0,
+   "daily_cap": null,
+   "weekly_cap": null,
+   "calls_24h": 29,
+   "ok_24h": 0,
+   "by_job": {
+    "alt_generation": {
+     "calls": 1,
+     "ok": 0
+    },
+    "math_proposer": {
+     "calls": 21,
+     "ok": 0
+    },
+    "six_hour_builder_dedupe": {
+     "calls": 4,
+     "ok": 0
+    },
+    "six_hour_builder": {
+     "calls": 3,
+     "ok": 0
+    }
+   },
+   "last_ok": null
+  },
+  {
+   "provider": "openrouter_4",
+   "kind": "seat",
+   "key_envs": [
+    "llm_panel.json"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "LIT",
+   "why": null,
+   "reset_at": null,
+   "models": [
+    "[redacted]"
+   ],
+   "n_models": 1,
+   "model_chosen": "[redacted]",
+   "is_flagship": true,
+   "max_tokens": 16000,
+   "context_tokens": 128000,
+   "last_served_model": null,
+   "flagship_ok_24h": 0,
+   "daily_cap": null,
+   "weekly_cap": null,
+   "calls_24h": 45,
+   "ok_24h": 0,
+   "by_job": {
+    "math_proposer": {
+     "calls": 30,
+     "ok": 0
+    },
+    "deepseek": {
+     "calls": 4,
+     "ok": 0
+    },
+    "alt_generation": {
+     "calls": 1,
+     "ok": 0
+    },
+    "six_hour_builder_dedupe": {
+     "calls": 7,
+     "ok": 0
+    },
+    "six_hour_builder": {
+     "calls": 3,
+     "ok": 0
+    }
+   },
+   "last_ok": null
+  },
+  {
+   "provider": "openrouter_5",
+   "kind": "seat",
+   "key_envs": [
+    "llm_panel.json"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "LIT",
+   "why": null,
+   "reset_at": null,
+   "models": [
+    "[redacted]"
+   ],
+   "n_models": 1,
+   "model_chosen": "[redacted]",
+   "is_flagship": true,
+   "max_tokens": 16000,
+   "context_tokens": 128000,
+   "last_served_model": null,
+   "flagship_ok_24h": 0,
+   "daily_cap": null,
+   "weekly_cap": null,
+   "calls_24h": 56,
+   "ok_24h": 0,
+   "by_job": {
+    "math_proposer": {
+     "calls": 37,
+     "ok": 0
+    },
+    "deepseek": {
+     "calls": 5,
+     "ok": 0
+    },
+    "alt_generation": {
+     "calls": 1,
+     "ok": 0
+    },
+    "six_hour_builder_dedupe": {
+     "calls": 10,
+     "ok": 0
+    },
+    "six_hour_builder": {
+     "calls": 3,
+     "ok": 0
+    }
+   },
+   "last_ok": null
+  },
+  {
+   "provider": "openrouter_6",
+   "kind": "seat",
+   "key_envs": [
+    "llm_panel.json"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "LIT",
+   "why": null,
+   "reset_at": null,
+   "models": [
+    "[redacted]"
+   ],
+   "n_models": 1,
+   "model_chosen": "[redacted]",
+   "is_flagship": true,
+   "max_tokens": 16000,
+   "context_tokens": 128000,
+   "last_served_model": null,
+   "flagship_ok_24h": 0,
+   "daily_cap": null,
+   "weekly_cap": null,
+   "calls_24h": 59,
+   "ok_24h": 0,
+   "by_job": {
+    "math_proposer": {
+     "calls": 37,
+     "ok": 0
+    },
+    "alt_generation": {
+     "calls": 3,
+     "ok": 0
+    },
+    "deepseek": {
+     "calls": 5,
+     "ok": 0
+    },
+    "six_hour_builder_dedupe": {
+     "calls": 11,
+     "ok": 0
+    },
+    "six_hour_builder": {
+     "calls": 3,
+     "ok": 0
+    }
+   },
+   "last_ok": null
+  },
+  {
+   "provider": "openrouter_7",
+   "kind": "seat",
+   "key_envs": [
+    "llm_panel.json"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "LIT",
+   "why": null,
+   "reset_at": null,
+   "models": [
+    "[redacted]"
+   ],
+   "n_models": 1,
+   "model_chosen": "[redacted]",
+   "is_flagship": true,
+   "max_tokens": 16000,
+   "context_tokens": 128000,
+   "last_served_model": null,
+   "flagship_ok_24h": 0,
+   "daily_cap": null,
+   "weekly_cap": null,
+   "calls_24h": 77,
+   "ok_24h": 0,
+   "by_job": {
+    "math_proposer": {
+     "calls": 52,
+     "ok": 0
+    },
+    "deepseek": {
+     "calls": 8,
+     "ok": 0
+    },
+    "alt_generation": {
+     "calls": 1,
+     "ok": 0
+    },
+    "six_hour_builder_dedupe": {
+     "calls": 12,
+     "ok": 0
+    },
+    "six_hour_builder": {
+     "calls": 3,
+     "ok": 0
+    },
+    "six_hour_builder_alive": {
+     "calls": 1,
+     "ok": 0
+    }
+   },
+   "last_ok": null
+  },
+  {
+   "provider": "openrouter_8",
+   "kind": "seat",
+   "key_envs": [
+    "llm_panel.json"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "LIT",
+   "why": null,
+   "reset_at": null,
+   "models": [
+    "[redacted]"
+   ],
+   "n_models": 1,
+   "model_chosen": "[redacted]",
+   "is_flagship": true,
+   "max_tokens": 16000,
+   "context_tokens": 128000,
+   "last_served_model": "[redacted]",
+   "flagship_ok_24h": 88,
+   "daily_cap": null,
+   "weekly_cap": null,
+   "calls_24h": 95,
+   "ok_24h": 88,
+   "by_job": {
+    "math_proposer": {
+     "calls": 63,
+     "ok": 60
+    },
+    "deepseek": {
+     "calls": 8,
+     "ok": 8
+    },
+    "alt_generation": {
+     "calls": 8,
+     "ok": 5
+    },
+    "six_hour_builder_dedupe": {
+     "calls": 12,
+     "ok": 12
+    },
+    "six_hour_builder": {
+     "calls": 3,
+     "ok": 2
+    },
+    "six_hour_builder_alive": {
+     "calls": 1,
+     "ok": 1
+    }
+   },
+   "last_ok": "2026-12-05T10:34:41+00:00"
+  },
+  {
+   "provider": "openrouter_9",
+   "kind": "seat",
+   "key_envs": [
+    "llm_panel.json"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "LIT",
+   "why": null,
+   "reset_at": null,
+   "models": [
+    "[redacted]"
+   ],
+   "n_models": 1,
+   "model_chosen": "[redacted]",
+   "is_flagship": true,
+   "max_tokens": 16000,
+   "context_tokens": 128000,
+   "last_served_model": null,
+   "flagship_ok_24h": 0,
+   "daily_cap": null,
+   "weekly_cap": null,
+   "calls_24h": 7,
+   "ok_24h": 0,
+   "by_job": {
+    "deepseek": {
+     "calls": 1,
+     "ok": 0
+    },
+    "alt_generation": {
+     "calls": 1,
+     "ok": 0
+    },
+    "math_proposer": {
+     "calls": 2,
+     "ok": 0
+    },
+    "six_hour_builder": {
+     "calls": 3,
+     "ok": 0
+    }
+   },
+   "last_ok": null
+  },
+  {
+   "provider": "openrouter_10",
+   "kind": "seat",
+   "key_envs": [
+    "llm_panel.json"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "LIT",
+   "why": null,
+   "reset_at": null,
+   "models": [
+    "[redacted]"
+   ],
+   "n_models": 1,
+   "model_chosen": "[redacted]",
+   "is_flagship": true,
+   "max_tokens": 16000,
+   "context_tokens": 128000,
+   "last_served_model": null,
+   "flagship_ok_24h": 0,
+   "daily_cap": null,
+   "weekly_cap": null,
+   "calls_24h": 7,
+   "ok_24h": 0,
+   "by_job": {
+    "deepseek": {
+     "calls": 1,
+     "ok": 0
+    },
+    "alt_generation": {
+     "calls": 1,
+     "ok": 0
+    },
+    "math_proposer": {
+     "calls": 2,
+     "ok": 0
+    },
+    "six_hour_builder": {
+     "calls": 3,
+     "ok": 0
+    }
+   },
+   "last_ok": null
+  },
+  {
+   "provider": "openrouter_11",
+   "kind": "seat",
+   "key_envs": [
+    "llm_panel.json"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "LIT",
+   "why": null,
+   "reset_at": null,
+   "models": [
+    "[redacted]"
+   ],
+   "n_models": 1,
+   "model_chosen": "[redacted]",
+   "is_flagship": true,
+   "max_tokens": 16000,
+   "context_tokens": 128000,
+   "last_served_model": "[redacted]",
+   "flagship_ok_24h": 7,
+   "daily_cap": null,
+   "weekly_cap": null,
+   "calls_24h": 10,
+   "ok_24h": 7,
+   "by_job": {
+    "alt_generation": {
+     "calls": 3,
+     "ok": 3
+    },
+    "deepseek": {
+     "calls": 1,
+     "ok": 0
+    },
+    "math_proposer": {
+     "calls": 3,
+     "ok": 2
+    },
+    "six_hour_builder": {
+     "calls": 3,
+     "ok": 2
+    }
+   },
+   "last_ok": "2026-12-05T10:26:35+00:00"
+  },
+  {
+   "provider": "openrouter_12",
+   "kind": "seat",
+   "key_envs": [
+    "llm_panel.json"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "LIT",
+   "why": null,
+   "reset_at": null,
+   "models": [
+    "[redacted]"
+   ],
+   "n_models": 1,
+   "model_chosen": "[redacted]",
+   "is_flagship": true,
+   "max_tokens": 16000,
+   "context_tokens": 128000,
+   "last_served_model": null,
+   "flagship_ok_24h": 0,
+   "daily_cap": null,
+   "weekly_cap": null,
+   "calls_24h": 4,
+   "ok_24h": 0,
+   "by_job": {
+    "deepseek": {
+     "calls": 1,
+     "ok": 0
+    },
+    "six_hour_builder": {
+     "calls": 3,
+     "ok": 0
+    }
+   },
+   "last_ok": null
+  },
+  {
+   "provider": "openrouter_13",
+   "kind": "seat",
+   "key_envs": [
+    "llm_panel.json"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "LIT",
+   "why": null,
+   "reset_at": null,
+   "models": [
+    "[redacted]"
+   ],
+   "n_models": 1,
+   "model_chosen": "[redacted]",
+   "is_flagship": true,
+   "max_tokens": 16000,
+   "context_tokens": 128000,
+   "last_served_model": null,
+   "flagship_ok_24h": 0,
+   "daily_cap": null,
+   "weekly_cap": null,
+   "calls_24h": 9,
+   "ok_24h": 0,
+   "by_job": {
+    "math_proposer": {
+     "calls": 5,
+     "ok": 0
+    },
+    "deepseek": {
+     "calls": 1,
+     "ok": 0
+    },
+    "six_hour_builder": {
+     "calls": 3,
+     "ok": 0
+    }
+   },
+   "last_ok": null
+  },
+  {
+   "provider": "openrouter_14",
+   "kind": "seat",
+   "key_envs": [
+    "llm_panel.json"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "LIT",
+   "why": null,
+   "reset_at": null,
+   "models": [
+    "[redacted]"
+   ],
+   "n_models": 1,
+   "model_chosen": "[redacted]",
+   "is_flagship": true,
+   "max_tokens": 16000,
+   "context_tokens": 128000,
+   "last_served_model": null,
+   "flagship_ok_24h": 0,
+   "daily_cap": null,
+   "weekly_cap": null,
+   "calls_24h": 32,
+   "ok_24h": 0,
+   "by_job": {
+    "deepseek": {
+     "calls": 1,
+     "ok": 0
+    },
+    "math_proposer": {
+     "calls": 27,
+     "ok": 0
+    },
+    "six_hour_builder": {
+     "calls": 3,
+     "ok": 0
+    },
+    "translator": {
+     "calls": 1,
+     "ok": 0
+    }
+   },
+   "last_ok": null
+  },
+  {
+   "provider": "openrouter_15",
+   "kind": "seat",
+   "key_envs": [
+    "llm_panel.json"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "LIT",
+   "why": null,
+   "reset_at": null,
+   "models": [
+    "[redacted]"
+   ],
+   "n_models": 1,
+   "model_chosen": "[redacted]",
+   "is_flagship": true,
+   "max_tokens": 16000,
+   "context_tokens": 128000,
+   "last_served_model": null,
+   "flagship_ok_24h": 0,
+   "daily_cap": null,
+   "weekly_cap": null,
+   "calls_24h": 35,
+   "ok_24h": 0,
+   "by_job": {
+    "deepseek": {
+     "calls": 1,
+     "ok": 0
+    },
+    "math_proposer": {
+     "calls": 29,
+     "ok": 0
+    },
+    "six_hour_builder": {
+     "calls": 3,
+     "ok": 0
+    },
+    "translator": {
+     "calls": 2,
+     "ok": 0
+    }
+   },
+   "last_ok": null
+  },
+  {
+   "provider": "hcnsec",
+   "kind": "cn",
+   "key_envs": [
+    "HCNSEC"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "LIT",
+   "why": null,
+   "reset_at": null,
+   "models": [
+    "glm-5.3",
+    "glm-5.3-flash",
+    "DeepSeek-V4.1-Flash",
+    "kimi-k3",
+    "kimi-k3.1-pro",
+    "MiniMax-M3.1-Flash",
+    "step-5",
+    "step-5-preview",
+    "Qwen3.6-35B-A3B",
+    "Qwen3.8-27B",
+    "Qwen3-Embedding-8B",
+    "sensenova-6.8-flash"
+   ],
+   "n_models": 17,
+   "model_chosen": "glm-5.3",
+   "is_flagship": true,
+   "max_tokens": 8000,
+   "context_tokens": 64000,
+   "last_served_model": "glm-5.3",
+   "flagship_ok_24h": 2,
+   "daily_cap": 240,
+   "weekly_cap": 500,
+   "calls_24h": 38,
+   "ok_24h": 17,
+   "by_job": {
+    "swarm": {
+     "calls": 36,
+     "ok": 15
+    },
+    "translator": {
+     "calls": 2,
+     "ok": 2
+    }
+   },
+   "last_ok": "2026-12-05T10:35:05+00:00"
+  },
+  {
+   "provider": "agentrouter",
+   "kind": "cn",
+   "key_envs": [
+    "AGENTROUTER"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "DARK",
+   "why": "DARK: DENIED agentrouter: unofficial key-resale relay (official providers only)",
+   "reset_at": null,
+   "models": [],
+   "n_models": 0,
+   "model_chosen": null,
+   "is_flagship": null,
+   "max_tokens": 8000,
+   "context_tokens": 32000,
+   "last_served_model": null,
+   "flagship_ok_24h": 0,
+   "daily_cap": 240,
+   "weekly_cap": null,
+   "calls_24h": 0,
+   "ok_24h": 0,
+   "by_job": {},
+   "last_ok": null
+  },
+  {
+   "provider": "yjs",
+   "kind": "cn",
+   "key_envs": [
+    "YJS",
+    "YJSS"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "LIT",
+   "why": null,
+   "reset_at": null,
+   "models": [
+    "claude-opus-4-8",
+    "claude-opus-4-7",
+    "claude-opus-4-6",
+    "claude-sonnet-4-6",
+    "gpt-5.6-sol",
+    "glm-5.4",
+    "glm-5.3",
+    "glm-5.3-flash",
+    "glm-5.3-prime",
+    "glm-5.3-flashx",
+    "glm-5.3-flashx-legal",
+    "glm-5.2"
+   ],
+   "n_models": 123,
+   "model_chosen": "claude-opus-4-8",
+   "is_flagship": true,
+   "max_tokens": 8000,
+   "context_tokens": 64000,
+   "last_served_model": "[A]gemini-3.1-flash-lite",
+   "flagship_ok_24h": 0,
+   "daily_cap": 240,
+   "weekly_cap": null,
+   "calls_24h": 36,
+   "ok_24h": 1,
+   "by_job": {
+    "swarm": {
+     "calls": 36,
+     "ok": 1
+    }
+   },
+   "last_ok": "2026-12-05T07:13:04+00:00"
+  },
+  {
+   "provider": "groq",
+   "kind": "cn",
+   "key_envs": [
+    "GROQ",
+    "GROQ_API_KEY"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "LIT",
+   "why": null,
+   "reset_at": null,
+   "models": [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b"
+   ],
+   "n_models": 2,
+   "model_chosen": "openai/gpt-oss-120b",
+   "is_flagship": true,
+   "max_tokens": 4000,
+   "context_tokens": 8000,
+   "last_served_model": "allam-2-7b",
+   "flagship_ok_24h": 13,
+   "daily_cap": 90,
+   "weekly_cap": null,
+   "calls_24h": 300,
+   "ok_24h": 195,
+   "by_job": {
+    "swarm": {
+     "calls": 235,
+     "ok": 175
+    },
+    "math_proposer": {
+     "calls": 57,
+     "ok": 20
+    },
+    "six_hour_builder_spec": {
+     "calls": 2,
+     "ok": 0
+    },
+    "six_hour_builder": {
+     "calls": 6,
+     "ok": 0
+    }
+   },
+   "last_ok": "2026-12-05T10:23:36+00:00"
+  },
+  {
+   "provider": "cloudflare",
+   "kind": "cn",
+   "key_envs": [
+    "CLOUDFLARE_AI",
+    "CLOUDFLARE_API_TOKEN",
+    "CLOUDFLARE_WORKERS_AI",
+    "CLOUDFLARE_ACCOUNT_ID"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "CAPPED",
+   "why": "CAPPED: daily 24/20 calls",
+   "reset_at": "2026-12-06T00:00:00+00:00",
+   "models": [
+    "@cf/openai/gpt-oss-120b",
+    "@cf/openai/gpt-oss-20b"
+   ],
+   "n_models": 2,
+   "model_chosen": "@cf/openai/gpt-oss-120b",
+   "is_flagship": true,
+   "max_tokens": 4000,
+   "context_tokens": 128000,
+   "last_served_model": "@cf/openai/gpt-oss-120b",
+   "flagship_ok_24h": 4,
+   "daily_cap": 20,
+   "weekly_cap": null,
+   "calls_24h": 45,
+   "ok_24h": 13,
+   "by_job": {
+    "swarm": {
+     "calls": 21,
+     "ok": 8
+    },
+    "math_proposer": {
+     "calls": 24,
+     "ok": 5
+    }
+   },
+   "last_ok": "2026-12-05T08:21:34+00:00"
+  },
+  {
+   "provider": "siliconflow",
+   "kind": "cn",
+   "key_envs": [
+    "SILICONFLOW"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "LIT",
+   "why": null,
+   "reset_at": null,
+   "models": [
+    "Qwen/Qwen3-8B",
+    "Qwen/Qwen2.5-7B-Instruct"
+   ],
+   "n_models": 2,
+   "model_chosen": "Qwen/Qwen3-8B",
+   "is_flagship": true,
+   "max_tokens": 8000,
+   "context_tokens": 32768,
+   "last_served_model": null,
+   "flagship_ok_24h": 0,
+   "daily_cap": 240,
+   "weekly_cap": null,
+   "calls_24h": 55,
+   "ok_24h": 0,
+   "by_job": {
+    "swarm": {
+     "calls": 15,
+     "ok": 0
+    },
+    "math_proposer": {
+     "calls": 40,
+     "ok": 0
+    }
+   },
+   "last_ok": null
+  },
+  {
+   "provider": "cerebras",
+   "kind": "owner",
+   "key_envs": [
+    "CEREBRAS",
+    "CEREBRAS_API_KEY"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "CAPPED",
+   "why": "CAPPED: daily 196/150 calls",
+   "reset_at": "2026-12-06T00:00:00+00:00",
+   "models": [
+    "gpt-oss-120b"
+   ],
+   "n_models": 1,
+   "model_chosen": "gpt-oss-120b",
+   "is_flagship": true,
+   "max_tokens": 8000,
+   "context_tokens": 16384,
+   "last_served_model": "gpt-oss-120b",
+   "flagship_ok_24h": 9,
+   "daily_cap": 150,
+   "weekly_cap": null,
+   "calls_24h": 208,
+   "ok_24h": 183,
+   "by_job": {
+    "math_proposer": {
+     "calls": 12,
+     "ok": 9
+    },
+    "alt_generation": {
+     "calls": 1,
+     "ok": 0
+    },
+    "deepseek": {
+     "calls": 1,
+     "ok": 0
+    },
+    "swarm": {
+     "calls": 193,
+     "ok": 174
+    },
+    "six_hour_builder_spec": {
+     "calls": 1,
+     "ok": 0
+    }
+   },
+   "last_ok": "2026-12-05T10:22:02+00:00"
+  },
+  {
+   "provider": "github_models",
+   "kind": "owner",
+   "key_envs": [
+    "GITHUB_MODELS_TOKEN",
+    "GITHUB_TOKEN"
+   ],
+   "public_prompts_only": false,
+   "paid_tail": false,
+   "status": "DARK",
+   "why": "DARK: refused (/models unreachable: RuntimeError)",
+   "reset_at": null,
+   "models": [],
+   "n_models": 0,
+   "model_chosen": null,
+   "is_flagship": null,
+   "max_tokens": 4000,
+   "context_tokens": 12000,
+   "last_served_model": null,
+   "flagship_ok_24h": 0,
+   "daily_cap": 50,
+   "weekly_cap": null,
+   "calls_24h": 36,
+   "ok_24h": 0,
+   "by_job": {
+    "swarm": {
+     "calls": 36,
+     "ok": 0
+    }
+   },
+   "last_ok": null
+  },
+  {
+   "provider": "mistral",
+   "kind": "?",
+   "status": "DARK",
+   "why": "DARK: no longer configured on this host",
+   "calls_24h": 36,
+   "ok_24h": 0,
+   "by_job": {
+    "swarm": {
+     "calls": 36,
+     "ok": 0
+    }
+   },
+   "last_ok": null
+  },
+  {
+   "provider": "sambanova",
+   "kind": "?",
+   "status": "DARK",
+   "why": "DARK: no longer configured on this host",
+   "calls_24h": 10,
+   "ok_24h": 0,
+   "by_job": {
+    "swarm": {
+     "calls": 10,
+     "ok": 0
+    }
+   },
+   "last_ok": null
+  },
+  {
+   "provider": "huggingface",
+   "kind": "?",
+   "status": "DARK",
+   "why": "DARK: no longer configured on this host",
+   "calls_24h": 3,
+   "ok_24h": 0,
+   "by_job": {
+    "swarm": {
+     "calls": 3,
+     "ok": 0
+    }
+   },
+   "last_ok": null
+  }
+ ],
+ "jobs": {
+  "swarm": {
+   "calls_24h": 1346,
+   "ok_24h": 933,
+   "refined": false,
+   "refined_calls_24h": 0,
+   "restricted": false,
+   "restricted_calls_24h": 0,
+   "refused_secret_24h": 0,
+   "providers": [
+    "cerebras",
+    "cloudflare",
+    "github_models",
+    "groq",
+    "hcnsec",
+    "huggingface",
+    "mistral",
+    "openrouter",
+    "sambanova",
+    "siliconflow",
+    "yjs"
+   ],
+   "prompt_chars_mean": 6807.8,
+   "context_sections": []
+  },
+  "math_proposer": {
+   "calls_24h": 464,
+   "ok_24h": 119,
+   "refined": false,
+   "refined_calls_24h": 0,
+   "restricted": false,
+   "restricted_calls_24h": 0,
+   "refused_secret_24h": 0,
+   "providers": [
+    "cerebras",
+    "cloudflare",
+    "groq",
+    "openrouter",
+    "openrouter_10",
+    "openrouter_11",
+    "openrouter_13",
+    "openrouter_14",
+    "openrouter_15",
+    "openrouter_3",
+    "openrouter_4",
+    "openrouter_5",
+    "openrouter_6",
+    "openrouter_7",
+    "openrouter_8",
+    "openrouter_9",
+    "openrouter_free",
+    "siliconflow"
+   ],
+   "prompt_chars_mean": 12038.5,
+   "context_sections": [
+    "box_state",
+    "desk_rules",
+    "exhausted",
+    "survivors",
+    "universe_policy"
+   ]
+  },
+  "alt_generation": {
+   "calls_24h": 39,
+   "ok_24h": 23,
+   "refined": true,
+   "refined_calls_24h": 39,
+   "restricted": false,
+   "restricted_calls_24h": 0,
+   "refused_secret_24h": 0,
+   "providers": [
+    "cerebras",
+    "openrouter",
+    "openrouter_10",
+    "openrouter_11",
+    "openrouter_2",
+    "openrouter_3",
+    "openrouter_4",
+    "openrouter_5",
+    "openrouter_6",
+    "openrouter_7",
+    "openrouter_8",
+    "openrouter_9",
+    "openrouter_free"
+   ],
+   "prompt_chars_mean": 36534.2,
+   "context_sections": [
+    "box_state",
+    "desk_rules",
+    "exhausted",
+    "survivors",
+    "universe_policy"
+   ]
+  },
+  "deepseek": {
+   "calls_24h": 41,
+   "ok_24h": 11,
+   "refined": false,
+   "refined_calls_24h": 0,
+   "restricted": false,
+   "restricted_calls_24h": 0,
+   "refused_secret_24h": 0,
+   "providers": [
+    "cerebras",
+    "openrouter",
+    "openrouter_10",
+    "openrouter_11",
+    "openrouter_12",
+    "openrouter_13",
+    "openrouter_14",
+    "openrouter_15",
+    "openrouter_4",
+    "openrouter_5",
+    "openrouter_6",
+    "openrouter_7",
+    "openrouter_8",
+    "openrouter_9",
+    "openrouter_free"
+   ],
+   "prompt_chars_mean": 28886.1,
+   "context_sections": [
+    "box_state",
+    "desk_rules",
+    "exhausted",
+    "survivors",
+    "universe_policy"
+   ]
+  },
+  "six_hour_builder_spec": {
+   "calls_24h": 7,
+   "ok_24h": 4,
+   "refined": false,
+   "refined_calls_24h": 0,
+   "restricted": true,
+   "restricted_calls_24h": 7,
+   "refused_secret_24h": 0,
+   "providers": [
+    "cerebras",
+    "groq",
+    "openrouter"
+   ],
+   "prompt_chars_mean": 14043.7,
+   "context_sections": []
+  },
+  "six_hour_builder_dedupe": {
+   "calls_24h": 58,
+   "ok_24h": 12,
+   "refined": false,
+   "refined_calls_24h": 0,
+   "restricted": true,
+   "restricted_calls_24h": 58,
+   "refused_secret_24h": 0,
+   "providers": [
+    "openrouter_2",
+    "openrouter_3",
+    "openrouter_4",
+    "openrouter_5",
+    "openrouter_6",
+    "openrouter_7",
+    "openrouter_8"
+   ],
+   "prompt_chars_mean": 1490.1,
+   "context_sections": []
+  },
+  "six_hour_builder_alive": {
+   "calls_24h": 4,
+   "ok_24h": 3,
+   "refined": false,
+   "refined_calls_24h": 0,
+   "restricted": true,
+   "restricted_calls_24h": 4,
+   "refused_secret_24h": 0,
+   "providers": [
+    "openrouter",
+    "openrouter_7",
+    "openrouter_8",
+    "openrouter_free"
+   ],
+   "prompt_chars_mean": 1795.0,
+   "context_sections": []
+  },
+  "six_hour_builder": {
+   "calls_24h": 56,
+   "ok_24h": 12,
+   "refined": false,
+   "refined_calls_24h": 0,
+   "restricted": true,
+   "restricted_calls_24h": 56,
+   "refused_secret_24h": 14,
+   "providers": [
+    "groq",
+    "openrouter",
+    "openrouter_10",
+    "openrouter_11",
+    "openrouter_12",
+    "openrouter_13",
+    "openrouter_14",
+    "openrouter_15",
+    "openrouter_2",
+    "openrouter_3",
+    "openrouter_4",
+    "openrouter_5",
+    "openrouter_6",
+    "openrouter_7",
+    "openrouter_8",
+    "openrouter_9",
+    "openrouter_free"
+   ],
+   "prompt_chars_mean": 16421.8,
+   "context_sections": []
+  },
+  "six_hour_builder_review": {
+   "calls_24h": 1,
+   "ok_24h": 1,
+   "refined": false,
+   "refined_calls_24h": 0,
+   "restricted": true,
+   "restricted_calls_24h": 1,
+   "refused_secret_24h": 0,
+   "providers": [
+    "openrouter"
+   ],
+   "prompt_chars_mean": 6019.0,
+   "context_sections": []
+  },
+  "translator": {
+   "calls_24h": 5,
+   "ok_24h": 2,
+   "refined": false,
+   "refined_calls_24h": 0,
+   "restricted": false,
+   "restricted_calls_24h": 0,
+   "refused_secret_24h": 0,
+   "providers": [
+    "hcnsec",
+    "openrouter_14",
+    "openrouter_15"
+   ],
+   "prompt_chars_mean": 20389.0,
+   "context_sections": [
+    "box_state",
+    "desk_rules",
+    "exhausted",
+    "survivors",
+    "universe_policy"
+   ]
+  }
+ }
+}

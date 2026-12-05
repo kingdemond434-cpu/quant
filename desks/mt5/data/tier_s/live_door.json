@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-05T10:02:42.292150+00:00",
- "n_live": 94,
+ "generated_utc": "2026-12-05T10:43:13.996028+00:00",
+ "n_live": 87,
  "rows": {
   "AUDCAD.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
   "AUDCAD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
@@ -54,13 +54,6 @@
   "GBPCAD.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
   "GBPCAD.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
   "GBPCAD.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
-  "GBPCAD.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_label=tokyo_open_session=asia_side=1_stamp_hour=0": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
-  "GBPCAD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
-  "GBPCAD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
-  "GBPCAD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
-  "GBPCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
-  "GBPCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
-  "GBPCAD.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
