@@ -1,0 +1,22 @@
+﻿{
+    "at":  "2026-12-05T00:40:05.8003377Z",
+    "verdict":  "ESCALATED",
+    "watchdog_session":  1,
+    "gateway_terminal":  [
+                             {
+                                 "pid":  7848,
+                                 "session":  1,
+                                 "owner":  "VMI3571445\\Administrator"
+                             }
+                         ],
+    "twins":  [
+                  {
+                      "pid":  12348,
+                      "session":  0,
+                      "owner":  "NT AUTHORITY\\SYSTEM",
+                      "started_utc":  "2026-12-05T00:35:43.4914740Z"
+                  }
+              ],
+    "note":  "gateway terminal pid 7848 in session 1; twin left running for an operator",
+    "action":  "report and escalate only; the watchdog never ends a terminal"
+}

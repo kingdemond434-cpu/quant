@@ -1,0 +1,81 @@
+{
+ "generated_utc": "2026-12-05T00:41:58+00:00",
+ "at": "2026-12-05T00:41:58+00:00",
+ "source": "live_ledger_prop.jsonl",
+ "rule": "counted from closed deals only; a status row never counts as a trade",
+ "books": {
+  "e8": {
+   "status": "MEASURED",
+   "deals_24h": 0,
+   "deals_7d": 3,
+   "deals_30d": 3,
+   "last_deal_utc": "2026-12-03T16:46:33+00:00",
+   "last_deal": {
+    "symbol": "EURCAD",
+    "lane": "e8_sleeve",
+    "side": "buy",
+    "volume": 0.02,
+    "r_multiple": -0.9892
+   },
+   "days_since_last_deal": 1.33,
+   "symbols_30d": [
+    "EURCAD",
+    "XAUUSD"
+   ],
+   "edges_30d": 2,
+   "edge_keys_30d": [
+    "e8_gold:XAUUSD:buy",
+    "e8_sleeve:EURCAD:buy"
+   ],
+   "r_measured_30d": 3,
+   "r_sum_30d": 1.8139
+  },
+  "ftmo": {
+   "status": "MEASURED",
+   "deals_24h": 0,
+   "deals_7d": 0,
+   "deals_30d": 7,
+   "last_deal_utc": "2026-11-25T11:13:37+00:00",
+   "last_deal": {
+    "symbol": "XAUUSD",
+    "lane": "ftmo_follower",
+    "side": "sell",
+    "volume": 0.07,
+    "r_multiple": 0.0462
+   },
+   "days_since_last_deal": 9.56,
+   "symbols_30d": [
+    "XAUUSD"
+   ],
+   "edges_30d": 2,
+   "edge_keys_30d": [
+    "ftmo_follower:XAUUSD:buy",
+    "ftmo_follower:XAUUSD:sell"
+   ],
+   "r_measured_30d": 7,
+   "r_sum_30d": -1.1829
+  }
+ },
+ "accounts": {
+  "E8": {
+   "status": "MEASURED",
+   "why": null,
+   "measured_at": "2026-12-05T00:41:58+00:00",
+   "source": "MT5 deal history via live_ledger_prop.jsonl",
+   "last_deal_utc": "2026-12-03T16:46:33+00:00",
+   "deals_24h": 0,
+   "deals_7d": 3,
+   "deals_30d": 3
+  },
+  "FTMO": {
+   "status": "MEASURED",
+   "why": null,
+   "measured_at": "2026-12-05T00:41:58+00:00",
+   "source": "MT5 deal history via live_ledger_prop.jsonl",
+   "last_deal_utc": "2026-11-25T11:13:37+00:00",
+   "deals_24h": 0,
+   "deals_7d": 0,
+   "deals_30d": 7
+  }
+ }
+}

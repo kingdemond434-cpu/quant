@@ -1,73 +1,71 @@
 {
- "at": "2026-12-04T19:36:06+00:00",
+ "at": "2026-12-05T00:41:03+00:00",
  "incidents": {
   "no_verdict": {
    "open": true,
-   "hours": 21.59,
-   "why": "no new verdict for 21.6h (last 2026-12-03T22:00:46+00:00, gate_verdict_ledger.jsonl); limit 6h"
+   "hours": 26.67,
+   "why": "no new verdict for 26.7h (last 2026-12-03T22:00:46+00:00, gate_verdict_ledger.jsonl); limit 6h"
   },
   "first_verdicts_low": {
-   "open": null,
+   "open": true,
+   "first_verdicts_24h": 473,
    "floor": 100000,
-   "age_h": 22.29,
-   "why": "UNMEASURED: the rate in JUDGING_THROUGHPUT.json is 22.3h old (limit 6h)"
+   "age_h": 3.14,
+   "why": "473 cells got their first verdict in the last 24h (floor 100,000)"
   },
   "sweep_heartbeat_stale": {
    "open": false,
-   "pid": 16636,
+   "pid": 1812,
    "hours": 0.0,
-   "phase": "build_shards",
-   "why": "sweep pid 16636 heartbeat 0.0h old in phase build_shards (last 2026-12-04T19:36:00+00:00); limit 1h"
+   "phase": "plan",
+   "why": "sweep pid 1812 heartbeat 0.0h old in phase plan (last 2026-12-05T00:40:56+00:00); limit 1h"
   },
   "cores_idle": {
    "open": false,
    "low": true,
    "floor": 4.0,
    "docket_depth": null,
-   "busy_judge_cores": 0.06,
-   "busy_other_cores": 20.42,
-   "why": "judge tree at 0.06 cores (others 20.42) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 0.0h (limit 1h)",
-   "low_since": "2026-12-04T19:36:32+00:00",
-   "hours": 0.0
+   "busy_judge_cores": 0.99,
+   "busy_other_cores": 13.53,
+   "why": "judge tree at 0.99 cores (others 13.53) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 0.1h (limit 1h)",
+   "low_since": "2026-12-05T00:36:24+00:00",
+   "hours": 0.08
   },
   "resident_dead": {
    "open": false,
-   "heartbeat_age_min": 0.3,
+   "heartbeat_age_min": 0.4,
    "pid_alive": true,
-   "why": "resident SWEEPING pid 1180: heartbeat 0.3 min old (limit 10), pid alive"
+   "why": "resident SWEEPING pid 10832: heartbeat 0.4 min old (limit 10), pid alive"
   },
   "sweep_overdue": {
    "open": false,
-   "hours": 7.17,
+   "hours": 0.08,
    "limit_h": 25.59,
-   "why": "7.2h since the last sweep ended (2026-12-04T12:25:57+00:00), status SWEEPING; limit 25.59h"
+   "why": "0.1h since the last sweep ended (None), status SWEEPING; limit 25.59h"
   },
   "zero_judged_sweep": {
    "open": false,
-   "why": "last sweep rc 75: not a completed sweep"
+   "why": "no completed sweep since this resident started"
   },
   "sweep_dead": {
    "open": false,
-   "pid": 16636,
-   "why": "sweep child pid 16636 alive"
+   "pid": 1812,
+   "why": "sweep child pid 1812 alive"
   },
   "phase_overrun": {
    "open": false,
-   "phase": "build_shards",
-   "hours": 2.95,
+   "phase": "plan",
+   "hours": 0.08,
    "known_phase": true,
-   "why": "sweep phase build_shards has run 3.0h since 2026-12-04T16:38:57+00:00 (limit 18h)"
+   "why": "sweep phase plan has run 0.1h since 2026-12-05T00:36:25+00:00 (limit 4.5h)"
   },
   "host_unreadable": {
    "open": false,
    "why": "host identity read"
   },
   "inputs_unmeasured": {
-   "open": true,
-   "incidents": [
-    "first_verdicts_low"
-   ],
-   "why": "first_verdicts_low UNMEASURED on 5/5 reads over 120 min: UNMEASURED: the rate in JUDGING_THROUGHPUT.json is 22.3h old (limit 6h)"
+   "open": false,
+   "why": "no incident has stayed UNMEASURED past its bound"
   }
  },
  "thresholds": {
@@ -105,20 +103,25 @@
  },
  "resident": {
   "status": "SWEEPING",
-  "pid": 1180,
-  "heartbeat_utc": "2026-12-04T19:35:48+00:00",
-  "last_sweep_ended_utc": "2026-12-04T12:25:57+00:00",
-  "last_rc": 75
+  "pid": 10832,
+  "heartbeat_utc": "2026-12-05T00:40:40+00:00",
+  "last_sweep_ended_utc": null,
+  "last_rc": null
  },
  "host": "trading box",
  "page": {
-  "sent": false,
+  "sent": true,
   "open": [
-   "inputs_unmeasured",
+   "first_verdicts_low",
    "no_verdict"
   ],
   "opened": [],
   "reminded": [],
-  "resolved": []
+  "resolved": [
+   "sweep_dead"
+  ],
+  "title": "JUDGE STALL RESOLVED: sweep_dead",
+  "armed": 0,
+  "delivered": 0
  }
 }
