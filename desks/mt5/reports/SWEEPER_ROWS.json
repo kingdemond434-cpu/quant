@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T13:49:22+00:00",
+ "at": "2026-12-05T14:04:23+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
@@ -42,7 +42,7 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "moat.judged_24h; convert.untestable_in; brain.ideas_survived_judge; paperclip.judge_survivors_7d; verdicts_first_terminal.1h; verdicts_first_terminal.24h",
+   "why": "moat.judged_24h; convert.untestable_in; verdicts_first_terminal.1h; brain.ideas_survived_judge; paperclip.judge_survivors_7d; verdicts_first_terminal.24h",
    "gap": 0.4796
   },
   {
@@ -90,7 +90,7 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "disk.free_pct; optflow.fx_risk_reversal; producer.auto_disk_census; producer.auto_drawdown_alpha; producer.drawdown_alpha_miner; producer.plumbing_watchdog",
+   "why": "disk.free_pct; optflow.fx_risk_reversal; box.disk_queue; producer.auto_disk_census; producer.auto_drawdown_alpha; producer.drawdown_alpha_miner",
    "gap": 0.3462
   },
   {
@@ -22255,7 +22255,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 17.7,
+   "value": 32.7,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",

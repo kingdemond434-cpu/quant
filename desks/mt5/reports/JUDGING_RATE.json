@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T13:00:53+00:00",
+ "at": "2026-12-05T13:54:45+00:00",
  "status": "MEASURED",
  "verdicts": {
   "status": "MEASURED",
@@ -7,7 +7,7 @@
   "rows_unstamped": 0,
   "last_verdict_at": "2026-12-05T12:04:02+00:00",
   "counts": {
-   "1h": 8,
+   "1h": 0,
    "24h": 582,
    "7d": 13615,
    "build_step_lo": 357,
@@ -15,7 +15,7 @@
   },
   "count_basis": "changed verdict events; unchanged retests do not append",
   "first_terminal_counts": {
-   "1h": 8,
+   "1h": 0,
    "24h": 580,
    "7d": 3860,
    "build_step_lo": 357,
@@ -23,12 +23,12 @@
   },
   "first_terminal_cells": 873411,
   "first_terminal_per_hour": {
-   "1h": 8.0,
+   "1h": 0.0,
    "24h": 24.167,
    "7d": 22.976
   },
   "per_hour": {
-   "1h": 8.0,
+   "1h": 0.0,
    "24h": 24.25,
    "7d": 81.042
   },
@@ -38,12 +38,12 @@
  "created": {
   "status": "MEASURED",
   "counts": {
-   "24h": 13442,
-   "7d": 60945
+   "24h": 23559,
+   "7d": 71072
   },
   "per_hour": {
-   "24h": 560.083,
-   "7d": 362.768
+   "24h": 981.625,
+   "7d": 423.048
   }
  },
  "verdicts_per_hour": 24.25,
@@ -51,26 +51,22 @@
  "verdict_rate_basis": "changed verdict events, not total completed tests",
  "first_judged_per_day": 580.0,
  "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
- "coverage_backlog_fresh": false,
- "created_per_day": 13442.0,
- "backlog": "UNMEASURED",
- "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
+ "coverage_backlog_fresh": true,
+ "created_per_day": 23559.0,
+ "backlog": 797911,
+ "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\JUDGE_COVERAGE.json totals.unjudged_total",
  "eta_to_drain": {
-  "status": "UNMEASURED",
-  "why": "JUDGE_COVERAGE.json: stale: 284.2h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
-  "missing_inputs": [
-   "JUDGE_COVERAGE.json",
-   "GAUNTLET_BACKPRESSURE.json"
-  ],
-  "unmeasured_readings": 23,
-  "unmeasured_since": "2026-12-02T16:06:29+00:00"
+  "status": "GROWING",
+  "hours": null,
+  "net_per_day": -22979.0,
+  "why": "the judge returns fewer verdicts an hour than the desk creates cells; the backlog cannot drain at this rate"
  },
- "workers_planned": 18,
+ "workers_planned": 17,
  "workers_last_sweep": 1,
  "cores_basis": "fixed_reservation",
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-05T13:00:37+00:00",
-  "pid": 5728
+  "started_at": "2026-12-05T13:54:25+00:00",
+  "pid": 34568
  }
 }
