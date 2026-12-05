@@ -47297,7 +47297,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T13:58:04+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -87545,7 +87546,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T14:00:21+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -97570,7 +97572,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T13:58:40+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "AUDJPY.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
     "n": 0,
@@ -154212,7 +154215,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T14:05:36+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -170252,7 +170256,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T13:59:41+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -194824,7 +194829,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T14:01:50+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['delay', 'spread', 24], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
