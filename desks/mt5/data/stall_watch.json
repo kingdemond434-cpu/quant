@@ -2,74 +2,71 @@
     "state_flow":  "STALLED",
     "actions":  [
                     "FAILING MT5-MoatRecorder: last result 1 twice in a row -- re-run",
-                    "TASK CENSUS UNMEASURED: MT5-Shadow could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-MoatRecorder could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 391.3h old -- delivery is broken, the desk is not idle | unpushed local commits: 1995 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-05T13:23:26.0856274+01:00 SKIP: another state-sync pass held Global\\MT5-StateSync-v1 for the full 2 min; this pass yields",
                     "ALERTS NOT ARMED: STALLED pages reach no one"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
+                  "shadow_cycle.tree2.27176":  {
+                                                   "cpu":  40.84375,
+                                                   "at":  "2026-12-05T14:20:06.7041382+01:00"
+                                               },
                   "fail.MT5-MoatRecorder":  {
                                                 "cpu":  1,
-                                                "at":  "2026-12-05T13:50:07.1145471+01:00"
+                                                "at":  "2026-12-05T14:20:06.7041382+01:00"
                                             },
-                  "shadow_cycle.tree2.21112":  {
-                                                   "cpu":  20.78125,
-                                                   "at":  "2026-12-05T13:50:07.1145471+01:00"
-                                               },
-                  "external_gauntlet.tree2.35304":  {
-                                                        "cpu":  567.328125,
-                                                        "at":  "2026-12-05T13:50:07.1145471+01:00"
+                  "external_gauntlet.tree2.18400":  {
+                                                        "cpu":  528.8125,
+                                                        "at":  "2026-12-05T14:20:06.7041382+01:00"
                                                     }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  124.9,
+    "free_gb":  121.5,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  28581,
+                   "free_phys_mb":  31997,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
                                           "pid":  10424,
                                           "name":  "merge_hypotheses.py",
-                                          "commit_mb":  26021,
-                                          "rss_mb":  24726
+                                          "commit_mb":  19866,
+                                          "rss_mb":  18611
                                       },
                                       {
                                           "pid":  38880,
                                           "name":  "research_tree.py",
                                           "commit_mb":  9060,
-                                          "rss_mb":  98
+                                          "rss_mb":  187
                                       },
                                       {
-                                          "pid":  5084,
-                                          "name":  "run_external_backtest.py",
-                                          "commit_mb":  7122,
-                                          "rss_mb":  6530
-                                      },
-                                      {
-                                          "pid":  13828,
-                                          "name":  "frontier_map.py",
-                                          "commit_mb":  6699,
-                                          "rss_mb":  98
+                                          "pid":  20444,
+                                          "name":  "world_model.py",
+                                          "commit_mb":  6684,
+                                          "rss_mb":  6038
                                       },
                                       {
                                           "pid":  11820,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  6080,
-                                          "rss_mb":  4855
+                                          "commit_mb":  6081,
+                                          "rss_mb":  4857
                                       },
                                       {
-                                          "pid":  11176,
-                                          "name":  "python.exe",
-                                          "commit_mb":  5075,
-                                          "rss_mb":  3339
+                                          "pid":  25952,
+                                          "name":  "warm_gauntlet_cache.py",
+                                          "commit_mb":  4702,
+                                          "rss_mb":  3511
+                                      },
+                                      {
+                                          "pid":  9364,
+                                          "name":  "pf_allocator.py",
+                                          "commit_mb":  4165,
+                                          "rss_mb":  2670
                                       }
                                   ],
-                   "free_commit_mb":  100969
+                   "free_commit_mb":  120769
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-05T12:51:54.7249478Z"
+    "checked_at":  "2026-12-05T13:20:50.8917295Z"
 }
