@@ -1,61 +1,61 @@
 {
- "at": "2026-12-05T02:19:46+00:00",
+ "at": "2026-12-05T02:36:37+00:00",
  "heavy": false,
  "components": {
   "miners": {
    "total": 889,
-   "ok": 143,
-   "below": 693,
+   "ok": 165,
+   "below": 671,
    "unmeasured": 53
   },
   "swarm": {
    "total": 29,
-   "ok": 12,
+   "ok": 11,
    "below": 16,
-   "unmeasured": 1
+   "unmeasured": 2
   },
   "judge": {
    "total": 73,
-   "ok": 18,
-   "below": 45,
+   "ok": 21,
+   "below": 42,
    "unmeasured": 10
   },
   "allocator": {
    "total": 29,
-   "ok": 13,
-   "below": 13,
+   "ok": 15,
+   "below": 11,
    "unmeasured": 3
   },
   "execution": {
    "total": 71,
-   "ok": 40,
-   "below": 19,
+   "ok": 50,
+   "below": 9,
    "unmeasured": 12
   },
   "data": {
    "total": 65,
-   "ok": 18,
-   "below": 45,
+   "ok": 22,
+   "below": 41,
    "unmeasured": 2
   },
   "risk": {
    "total": 23,
-   "ok": 9,
-   "below": 8,
+   "ok": 10,
+   "below": 7,
    "unmeasured": 6
   },
   "ops": {
    "total": 556,
-   "ok": 141,
-   "below": 108,
-   "unmeasured": 307
+   "ok": 146,
+   "below": 97,
+   "unmeasured": 313
   }
  },
  "providers": {
   "openrouter": {
    "state": "LIT",
-   "lit": 7,
-   "cooling": 2,
+   "lit": 9,
+   "cooling": 0,
    "ok_calls": 1222,
    "day_calls": 47,
    "reason": "",
@@ -193,9 +193,9 @@
    "key": "row:executor.ftmo",
    "component": "execution",
    "what": "executor.ftmo = EMERGENCY_UNMEASURED",
-   "why": "the emergency rules could not read equity or today's start balance this pass; no new risk until they can (fail closed, repair F10) (report 1 min old)",
+   "why": "the emergency rules could not read equity or today's start balance this pass; no new risk until they can (fail closed, repair F10) (report 2 min old)",
    "repair": "watchdog restarts exhausted or not applicable",
-   "elog_bp_day": 29.52,
+   "elog_bp_day": 29.58,
    "detector": "watchdog:row",
    "first_seen": "2026-12-04T22:11:16+00:00"
   },
@@ -203,59 +203,39 @@
    "key": "row:executor.ftmo_gold",
    "component": "execution",
    "what": "executor.ftmo_gold = \"CLOCK_MISMATCH\" (target OK (not NO_BOOK))",
-   "why": "the FTMO server clock is unreadable: a tick -2.35h off the box clock is not the server clock (not within 300s of a whole-hour offset) (report 0 min old)",
-   "repair": "watchdog restarts exhausted or not applicable",
-   "elog_bp_day": 29.52,
+   "why": "the FTMO server clock is unreadable: a tick -2.44h off the box clock is not the server clock (not within 300s of a whole-hour offset) (report 7 min old)",
+   "repair": "Claude fix runs: 1",
+   "elog_bp_day": 29.58,
    "detector": "watchdog:row",
    "first_seen": "2026-12-04T23:21:59+00:00"
   },
   {
-   "key": "row:decay.columns_covered",
-   "component": "execution",
-   "what": "decay.columns_covered = {\"prop\": 3, \"prop_live\": 119, \"fusion_decay_monitor\": 17} (target every live prop column)",
-   "why": "uncovered: ['AUDCAD_clock_transition_asia', 'AUDCAD_cross_asset_residual_asia', 'AUDCAD_exit_operated_asia', 'AUDCAD_formula_asia', 'AUDCAD_mass_screen_clock_asia', 'AUDCAD_overnight_gap_decay_asia']",
-   "repair": "watchdog restarts exhausted or not applicable",
-   "elog_bp_day": 28.78,
-   "detector": "watchdog:row",
-   "first_seen": "2026-12-05T01:14:55+00:00"
-  },
-  {
    "key": "judge:ledger_stalled",
    "component": "judge",
-   "what": "no verdict written for 27.4 h",
+   "what": "no verdict written for 28.4 h",
    "why": "gate_verdict_ledger.jsonl last verdict 2026-12-03T22:00:46+00:00",
    "repair": "watchdog repair_judge / MT5-Gauntlet restart; still stalled",
    "severity": 1.0,
    "detector": "judge_ledger",
-   "elog_bp_day": 14.8
-  },
-  {
-   "key": "judge:compiler_docket_stale",
-   "component": "judge",
-   "what": "candidate compiler output absent",
-   "why": "miner_candidate_compiler exceeds its time budget every cycle: no donated row (evolution, transfer, combiner, swarm) reaches the docket",
-   "repair": "none automatic: compiler throughput root fix (judge stream)",
-   "severity": 1.0,
-   "detector": "docket",
-   "elog_bp_day": 14.76
+   "elog_bp_day": 14.82
   },
   {
    "key": "row:allocator.evolution",
    "component": "judge",
    "what": "allocator.evolution = {\"variants_tested_24h\": 132, \"adopted_columns\": 10, \"last_adoption\": \"2026-12-05T01:28:13+00:00\", \"live_columns\": 117} (target >= 1 varian",
-   "why": "status RUNNING; last {\"action\": \"ADOPT\", \"at\": \"2026-12-05T01:28:13+00:00\", \"column\": \"AUDCHF_overnight_gap_decay_asia\", \"size_mult\": 2.0, \"v (report 44 min old)",
-   "repair": "watchdog restarts exhausted or not applicable",
-   "elog_bp_day": 14.76,
+   "why": "status RUNNING; last {\"action\": \"ADOPT\", \"at\": \"2026-12-05T01:28:13+00:00\", \"column\": \"AUDCHF_overnight_gap_decay_asia\", \"size_mult\": 2.0, \"v (report 56 min old)",
+   "repair": "Claude fix runs: 1",
+   "elog_bp_day": 14.79,
    "detector": "watchdog:row",
    "first_seen": "2026-12-05T02:07:33+00:00"
   },
   {
    "key": "row:component.ftmo-executor",
    "component": "execution",
-   "what": "component.ftmo-executor = {\"state\": \"failing\", \"last_output\": \"2026-12-05T02:15:32+00:00\"} (target producing)",
+   "what": "component.ftmo-executor = {\"state\": \"failing\", \"last_output\": \"2026-12-05T02:30:35+00:00\"} (target producing)",
    "why": "status EMERGENCY_UNMEASURED; 1 min old",
    "repair": "watchdog restarts exhausted or not applicable",
-   "elog_bp_day": 14.76,
+   "elog_bp_day": 14.79,
    "detector": "watchdog:row",
    "first_seen": "2026-12-04T22:11:16+00:00"
   },
@@ -265,7 +245,7 @@
    "what": "factory.cells_judged_24h = 0 (target >= 100000)",
    "why": "EDGE_FACTORY.json (Quant-EdgeFactory)",
    "repair": "watchdog restarts exhausted or not applicable",
-   "elog_bp_day": 14.76,
+   "elog_bp_day": 14.79,
    "detector": "watchdog:row",
    "first_seen": "2026-12-05T00:12:01+00:00"
   },
@@ -275,90 +255,110 @@
    "what": "moat.judged_24h = 0 (target > 0 of the 24h donations)",
    "why": "0 moat verdicts among 0 verdicts in 24h; verdict ledger SILENT since 2026-12-03T22:00:46+00:00 (judge stalled)",
    "repair": "watchdog restarts exhausted or not applicable",
-   "elog_bp_day": 14.76,
+   "elog_bp_day": 14.79,
    "detector": "watchdog:row",
    "first_seen": "2026-12-04T22:11:16+00:00"
   },
   {
+   "key": "judge:compiler_docket_stale",
+   "component": "judge",
+   "what": "candidate compiler output absent",
+   "why": "miner_candidate_compiler exceeds its time budget every cycle: no donated row (evolution, transfer, combiner, swarm) reaches the docket",
+   "repair": "none automatic: compiler throughput root fix (judge stream)",
+   "severity": 1.0,
+   "detector": "docket",
+   "elog_bp_day": 14.78
+  },
+  {
    "key": "disk:free",
    "component": "risk",
-   "what": "disk free 10.13% < 15%",
+   "what": "disk free 10.16% < 15%",
    "why": "safe cleanup ran 3+ times and the disk is still below the guard: find what is growing (never evidence)",
    "repair": "watchdog restarts exhausted or not applicable",
-   "elog_bp_day": 14.69,
+   "elog_bp_day": 14.71,
    "detector": "watchdog:disk",
    "first_seen": "2026-12-04T20:59:42+00:00"
+  },
+  {
+   "key": "row:regime.verdicts_24h",
+   "component": "judge",
+   "what": "regime.verdicts_24h = {\"rounds\": 2, \"model_changes\": 1} (target >= 24 arena rounds/day)",
+   "why": "every round re-judges every challenger",
+   "repair": "watchdog restarts exhausted or not applicable",
+   "elog_bp_day": 13.56,
+   "detector": "watchdog:row",
+   "first_seen": "2026-12-05T01:14:55+00:00"
   }
  ],
  "detectors": {
   "provider": {
    "found": 12,
-   "confirmed": 1608,
+   "confirmed": 1776,
    "cleared": 0,
-   "precision": 0.992,
+   "precision": 0.993,
    "stick_rate": 0.0
   },
   "judge_ledger": {
    "found": 1,
-   "confirmed": 134,
+   "confirmed": 148,
    "cleared": 0,
-   "precision": 0.987,
+   "precision": 0.988,
    "stick_rate": 0.0
   },
   "coverage": {
    "found": 2,
-   "confirmed": 267,
-   "cleared": 0,
-   "precision": 0.99,
-   "stick_rate": 0.0
-  },
-  "plan": {
-   "found": 20,
-   "confirmed": 2005,
-   "cleared": 5,
-   "precision": 0.99,
-   "stick_rate": 0.25
-  },
-  "watchdog:row": {
-   "found": 1712,
-   "confirmed": 108519,
-   "cleared": 827,
-   "precision": 0.984,
-   "stick_rate": 0.483
-  },
-  "watchdog:task": {
-   "found": 38,
-   "confirmed": 1371,
-   "cleared": 31,
-   "precision": 0.973,
-   "stick_rate": 0.816
-  },
-  "watchdog:disk": {
-   "found": 2,
-   "confirmed": 132,
-   "cleared": 1,
-   "precision": 0.979,
-   "stick_rate": 0.5
-  },
-  "logsig": {
-   "found": 4,
-   "confirmed": 128,
-   "cleared": 2,
-   "precision": 0.964,
-   "stick_rate": 0.5
-  },
-  "asks": {
-   "found": 5,
-   "confirmed": 660,
+   "confirmed": 295,
    "cleared": 0,
    "precision": 0.991,
    "stick_rate": 0.0
   },
-  "forest": {
-   "found": 17,
-   "confirmed": 2144,
+  "plan": {
+   "found": 22,
+   "confirmed": 2213,
+   "cleared": 7,
+   "precision": 0.99,
+   "stick_rate": 0.318
+  },
+  "watchdog:row": {
+   "found": 1714,
+   "confirmed": 120895,
+   "cleared": 831,
+   "precision": 0.986,
+   "stick_rate": 0.485
+  },
+  "watchdog:task": {
+   "found": 38,
+   "confirmed": 1469,
+   "cleared": 31,
+   "precision": 0.974,
+   "stick_rate": 0.816
+  },
+  "watchdog:disk": {
+   "found": 2,
+   "confirmed": 146,
+   "cleared": 1,
+   "precision": 0.981,
+   "stick_rate": 0.5
+  },
+  "logsig": {
+   "found": 6,
+   "confirmed": 180,
+   "cleared": 2,
+   "precision": 0.964,
+   "stick_rate": 0.333
+  },
+  "asks": {
+   "found": 5,
+   "confirmed": 730,
    "cleared": 0,
    "precision": 0.992,
+   "stick_rate": 0.0
+  },
+  "forest": {
+   "found": 17,
+   "confirmed": 2382,
+   "cleared": 0,
+   "precision": 0.993,
    "stick_rate": 0.0
   },
   "watchdog:scoreboard": {
@@ -370,51 +370,58 @@
   },
   "census": {
    "found": 7,
-   "confirmed": 759,
+   "confirmed": 857,
    "cleared": 0,
-   "precision": 0.99,
+   "precision": 0.991,
    "stick_rate": 0.0
   },
   "regime": {
    "found": 1,
-   "confirmed": 123,
+   "confirmed": 137,
    "cleared": 0,
-   "precision": 0.986,
+   "precision": 0.987,
    "stick_rate": 0.0
   },
   "tier1": {
    "found": 3,
-   "confirmed": 369,
+   "confirmed": 411,
    "cleared": 0,
-   "precision": 0.99,
+   "precision": 0.991,
    "stick_rate": 0.0
   },
   "watchdog:component": {
    "found": 70,
    "confirmed": 393,
-   "cleared": 55,
+   "cleared": 70,
    "precision": 0.848,
-   "stick_rate": 0.786
+   "stick_rate": 1.0
   },
   "docket": {
    "found": 1,
-   "confirmed": 107,
+   "confirmed": 121,
    "cleared": 0,
-   "precision": 0.984,
+   "precision": 0.985,
    "stick_rate": 0.0
   },
   "pass_jobs": {
-   "found": 1,
-   "confirmed": 107,
+   "found": 5,
+   "confirmed": 169,
    "cleared": 0,
-   "precision": 0.984,
+   "precision": 0.967,
    "stick_rate": 0.0
   },
   "asia": {
    "found": 46,
-   "confirmed": 2530,
+   "confirmed": 3174,
    "cleared": 0,
-   "precision": 0.982,
+   "precision": 0.985,
+   "stick_rate": 0.0
+  },
+  "cadence": {
+   "found": 1,
+   "confirmed": 12,
+   "cleared": 0,
+   "precision": 0.88,
    "stick_rate": 0.0
   }
  },
@@ -424,27 +431,27 @@
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=143/889, swarm=12/29, judge=18/73, allocator=13/29, execution=40/71, data=18/65, risk=9/23",
+   "why": "components with at least one measured scoreboard row: miners=165/889, swarm=11/29, judge=21/73, allocator=15/29, execution=50/71, data=22/65, risk=10/23",
    "gap": null
   },
   {
    "metric": "sweeper.component.miners",
    "value": {
-    "ok": 143,
-    "below": 693,
+    "ok": 165,
+    "below": 671,
     "unmeasured": 53
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "component.task.MT5-DashboardFence; component.task.MT5-MoatFence; component.task.MT5-MoatRecorder; component.task.MT5-MoatSilver; component.task.MT5-Dept-Execution; component.task.MT5-Dept-Intel",
-   "gap": 0.7795
+   "why": "component.vps-research-box; generator.paper_forum_video_claim_mining_every_lan; generator.worldquant_alpha101_as_published_cross_s; generator.worldquant_alpha101_rank_alphas_as_their; producer.MT5-AuditLane (research tree); producer.MT5-Dept-Mathlab",
+   "gap": 0.7548
   },
   {
    "metric": "sweeper.component.swarm",
    "value": {
-    "ok": 12,
+    "ok": 11,
     "below": 16,
-    "unmeasured": 1
+    "unmeasured": 2
    },
    "target": "0 below",
    "status": "BELOW",
@@ -454,62 +461,62 @@
   {
    "metric": "sweeper.component.judge",
    "value": {
-    "ok": 18,
-    "below": 45,
+    "ok": 21,
+    "below": 42,
     "unmeasured": 10
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "moat.judged_24h; factory.cells_judged_24h; regime.verdicts_24h; component.task.MT5-QQuantGatesCertify; component.judge-throughput-report; judge.alarms",
-   "gap": 0.6164
+   "why": "moat.judged_24h; factory.cells_judged_24h; regime.verdicts_24h; component.judge-throughput-report; judge.alarms; producer.MT5-Gauntlet",
+   "gap": 0.5753
   },
   {
    "metric": "sweeper.component.allocator",
    "value": {
-    "ok": 13,
-    "below": 13,
+    "ok": 15,
+    "below": 11,
     "unmeasured": 3
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "allocator.evolution; component.task.MT5-AllocatorFast; component.task.MT5-E8-Allocator; producer.MT5-FrontierAudit (chart allocation); producer.allocator_join; producer.allocator_liveness",
-   "gap": 0.4483
+   "why": "allocator.evolution; producer.MT5-FrontierAudit (chart allocation); producer.allocator_join; producer.allocator_liveness; producer.allocator_trigger; producer.auto_check_sizing_derivation",
+   "gap": 0.3793
   },
   {
    "metric": "sweeper.component.execution",
    "value": {
-    "ok": 40,
-    "below": 19,
+    "ok": 50,
+    "below": 9,
     "unmeasured": 12
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "executor.ftmo; executor.ftmo_gold; component.ftmo-executor; component.task.E8-Executor; component.task.E8-Gold; component.task.MT5-FTMO-Executor",
-   "gap": 0.2676
+   "why": "executor.ftmo; executor.ftmo_gold; component.ftmo-executor; producer.MT5-GatewayResident; producer.edges_macro_fusion_sweep; producer.release_authority",
+   "gap": 0.1268
   },
   {
    "metric": "sweeper.component.data",
    "value": {
-    "ok": 18,
-    "below": 45,
+    "ok": 22,
+    "below": 41,
     "unmeasured": 2
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "component.task.MT5-Dept-Data; component.task.MT5-Dept-Macro; component.task.MT5-StateVector; component.task.Quant-StatePublisher; generator.broker_factor_report_replication_as_publ; generator.calendar_and_seasonal_anomalies_turn_of_",
-   "gap": 0.6923
+   "why": "generator.broker_factor_report_replication_as_publ; generator.calendar_and_seasonal_anomalies_turn_of_; generator.money_flow_factors_from_signed_tick_volu; generator.sakata_candlestick_patterns_as_systemati; producer.MT5-Dept-Macro (signal combiner); producer.MT5-Dept-Macro (world lab)",
+   "gap": 0.6308
   },
   {
    "metric": "sweeper.component.risk",
    "value": {
-    "ok": 9,
-    "below": 8,
+    "ok": 10,
+    "below": 7,
     "unmeasured": 6
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "component.task.MT5-MoatRecorder-Watchdog; component.task.Quant-RiskEngine; component.task.Quant-Watchdog; disk.free_pct; producer.auto_disk_census; producer.auto_drawdown_alpha",
-   "gap": 0.3478
+   "why": "disk.free_pct; box.disk_queue; producer.auto_disk_census; producer.auto_drawdown_alpha; producer.drawdown_alpha_miner; producer.plumbing_watchdog",
+   "gap": 0.3043
   },
   {
    "metric": "sweeper.swarm.providers_live",
@@ -524,7 +531,7 @@
    "value": 0,
    "target": 100000,
    "status": "BELOW",
-   "why": "gate_verdict_ledger.jsonl; newest verdict 2026-12-03T22:00:46+00:00 (27.4 h ago)",
+   "why": "gate_verdict_ledger.jsonl; newest verdict 2026-12-03T22:00:46+00:00 (28.4 h ago)",
    "gap": 1.0
   },
   {
@@ -545,11 +552,11 @@
   },
   {
    "metric": "swarm.novelty_mean",
-   "value": 0.891,
+   "value": null,
    "target": ">= 0.5",
-   "status": "OK",
-   "why": "per seat: {'openrouter': 0.891}; top ideas -> data/sweeper/SWARM_TOP_IDEAS.json for the brain",
-   "gap": null
+   "status": "UNMEASURED",
+   "why": "per seat: {}; top ideas -> data/sweeper/SWARM_TOP_IDEAS.json for the brain",
+   "gap": 0.3
   },
   {
    "metric": "swarm.topics_covered_today",
@@ -595,7 +602,7 @@
    "metric": "sweeper.coverage.stat",
    "value": {
     "sources_live": 10,
-    "ideas_24h": 189,
+    "ideas_24h": 180,
     "tests_24h": 0,
     "lenses": 1
    },
@@ -608,7 +615,7 @@
    "metric": "sweeper.coverage.macro",
    "value": {
     "sources_live": 9,
-    "ideas_24h": 18,
+    "ideas_24h": 17,
     "tests_24h": 0,
     "lenses": 1
    },
@@ -647,7 +654,7 @@
    "metric": "sweeper.coverage.cross_asset",
    "value": {
     "sources_live": 3,
-    "ideas_24h": 594,
+    "ideas_24h": 568,
     "tests_24h": 0,
     "lenses": 1
    },
@@ -726,7 +733,7 @@
    "value": 5625,
    "target": ">= 1 per hour while parents exist",
    "status": "OK",
-   "why": "36 queued this hour from 992 LIVE/STANDBY parents; 5625 queued in total (sessions x adjacent timeframes x class siblings) -> data/intelligence/transfer/; judged when the judge runs",
+   "why": "0 queued this hour from 992 LIVE/STANDBY parents; 5625 queued in total (sessions x adjacent timeframes x class siblings) -> data/intelligence/transfer/; judged when the judge runs",
    "gap": null
   },
   {
@@ -750,7 +757,7 @@
    "value": 216,
    "target": ">0 per hour",
    "status": "OK",
-   "why": "round 8: 12 families mutated; 0 retired on honest causes only",
+   "why": "round 9: 12 families mutated; 0 retired on honest causes only",
    "gap": null
   },
   {
@@ -758,7 +765,7 @@
    "value": 27,
    "target": ">= 12 and every edge type",
    "status": "OK",
-   "why": "bred [], retired [], added ['ext_regime_vol_synch', 'ext_cfd_spread_drift', 'ext_session_fatigue', 'ext_weather_flow_alpha', 'ext_pattern_decay']",
+   "why": "bred [], retired [], added []",
    "gap": null
   },
   {
@@ -766,7 +773,7 @@
    "value": 5,
    "target": ">= 1 per day",
    "status": "OK",
-   "why": "5 new proposals this hour; each built as a judged lens",
+   "why": "0 new proposals this hour; each built as a judged lens",
    "gap": null
   },
   {
@@ -790,24 +797,24 @@
    "value": {
     "total": 2105,
     "probed": 184,
-    "ok": 140
+    "ok": 148
    },
    "target": "every probed plan meets its floor",
    "status": "BELOW",
-   "why": "44 broken; 1921 name nothing checkable (UNMEASURED)",
-   "gap": 0.2391
+   "why": "36 broken; 1921 name nothing checkable (UNMEASURED)",
+   "gap": 0.1957
   },
   {
    "metric": "sweeper.master_plan",
    "value": {
     "total": 370,
     "probed": 77,
-    "ok": 55
+    "ok": 57
    },
    "target": "every item a 24/7 job meeting its floor",
    "status": "BELOW",
    "why": "source from_cloud/MASTER_COVERAGE_PLAN_2026-12-04.md; owners: judge stream=4, sweeper loop=180, allocator stream=53, main session=47, component_sweeper=74, disk stream=5, memecoin stream=7",
-   "gap": 0.8514
+   "gap": 0.8459
   },
   {
    "metric": "plan.T1.1",
@@ -846,7 +853,7 @@
    "metric": "plan.T1.4",
    "value": {
     "owner": "judge stream",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -956,7 +963,7 @@
    "metric": "plan.T1.14",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1044,7 +1051,7 @@
    "metric": "plan.T1.22",
    "value": {
     "owner": "allocator stream",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1088,7 +1095,7 @@
    "metric": "plan.T1.26",
    "value": {
     "owner": "main session",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1132,7 +1139,7 @@
    "metric": "plan.T1.30",
    "value": {
     "owner": "main session",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1209,7 +1216,7 @@
    "metric": "plan.T1.37",
    "value": {
     "owner": "main session",
-    "probe": "task MT5-TerminalBoot last result 0"
+    "probe": "task MT5-TerminalBoot last result 267009"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1231,7 +1238,7 @@
    "metric": "plan.T1.39",
    "value": {
     "owner": "sweeper loop",
-    "probe": "COMPONENT_GAPS.md 50.3 h old"
+    "probe": "COMPONENT_GAPS.md 51.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -1308,7 +1315,7 @@
    "metric": "plan.T2.46",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1341,7 +1348,7 @@
    "metric": "plan.T2.49",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1374,7 +1381,7 @@
    "metric": "plan.T2.52",
    "value": {
     "owner": "allocator stream",
-    "probe": "sleeves.json 0.1 h old"
+    "probe": "sleeves.json 1.1 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1440,7 +1447,7 @@
    "metric": "plan.T2.58",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1451,7 +1458,7 @@
    "metric": "plan.T2.59",
    "value": {
     "owner": "component_sweeper",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1473,7 +1480,7 @@
    "metric": "plan.T2.61",
    "value": {
     "owner": "component_sweeper",
-    "probe": "LOOP_COVERAGE.md 50.3 h old"
+    "probe": "LOOP_COVERAGE.md 51.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -1539,7 +1546,7 @@
    "metric": "plan.T2.67",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BLIND_SPOTS.md 50.3 h old"
+    "probe": "BLIND_SPOTS.md 51.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -1649,7 +1656,7 @@
    "metric": "plan.T2.77",
    "value": {
     "owner": "allocator stream",
-    "probe": "decay_live.json 12.8 h old"
+    "probe": "decay_live.json 13.8 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1660,7 +1667,7 @@
    "metric": "plan.T3.78",
    "value": {
     "owner": "allocator stream",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1715,7 +1722,7 @@
    "metric": "plan.T3.83",
    "value": {
     "owner": "allocator stream",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1737,7 +1744,7 @@
    "metric": "plan.T3.85",
    "value": {
     "owner": "allocator stream",
-    "probe": "LOOP_COVERAGE.md 50.3 h old"
+    "probe": "LOOP_COVERAGE.md 51.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -1759,7 +1766,7 @@
    "metric": "plan.T3.87",
    "value": {
     "owner": "allocator stream",
-    "probe": "BLIND_SPOTS.md 50.3 h old"
+    "probe": "BLIND_SPOTS.md 51.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -1770,7 +1777,7 @@
    "metric": "plan.T3.88",
    "value": {
     "owner": "allocator stream",
-    "probe": "LOOP_COVERAGE.md 50.3 h old"
+    "probe": "LOOP_COVERAGE.md 51.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -1803,7 +1810,7 @@
    "metric": "plan.T3.91",
    "value": {
     "owner": "main session",
-    "probe": "ACCOUNT_TRADES.json 0.0 h old"
+    "probe": "ACCOUNT_TRADES.json 0.1 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1880,7 +1887,7 @@
    "metric": "plan.T3.98",
    "value": {
     "owner": "main session",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1891,7 +1898,7 @@
    "metric": "plan.T3.99",
    "value": {
     "owner": "sweeper loop",
-    "probe": "COMPONENT_GAPS.md 50.3 h old"
+    "probe": "COMPONENT_GAPS.md 51.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -2452,7 +2459,7 @@
    "metric": "plan.T5.150",
    "value": {
     "owner": "sweeper loop",
-    "probe": "COMPONENT_REPAIR.json 50.3 h old"
+    "probe": "COMPONENT_REPAIR.json 51.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -2518,7 +2525,7 @@
    "metric": "plan.T5.156",
    "value": {
     "owner": "sweeper loop",
-    "probe": "task MT5-RiskUnitsFence last result 0"
+    "probe": "task MT5-RiskUnitsFence last result 267009"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -2529,7 +2536,7 @@
    "metric": "plan.T5.157",
    "value": {
     "owner": "sweeper loop",
-    "probe": "CERTIFICATE_HYGIENE.json 0.5 h old"
+    "probe": "CERTIFICATE_HYGIENE.json 1.5 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -2551,7 +2558,7 @@
    "metric": "plan.T5.159",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -2606,12 +2613,12 @@
    "metric": "plan.T5.164",
    "value": {
     "owner": "sweeper loop",
-    "probe": "task MT5-Daily last result 267014"
+    "probe": "task MT5-Daily last result 267009"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
-   "status": "BELOW",
+   "status": "OK",
    "why": "deepen_bars walks symbols most-stale first instead of restarting at A and standing down on budget (XAUUSD untouched since 11-17); MT5-Daily step-completion chec",
-   "gap": 0.3
+   "gap": null
   },
   {
    "metric": "plan.T5.165",
@@ -2628,7 +2635,7 @@
    "metric": "plan.T5.166",
    "value": {
     "owner": "main session",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -2650,7 +2657,7 @@
    "metric": "plan.T5.168",
    "value": {
     "owner": "component_sweeper",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -2716,7 +2723,7 @@
    "metric": "plan.T5.174",
    "value": {
     "owner": "main session",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -2925,7 +2932,7 @@
    "metric": "plan.T6.193",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -2936,7 +2943,7 @@
    "metric": "plan.T6.194",
    "value": {
     "owner": "main session",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -2947,7 +2954,7 @@
    "metric": "plan.T6.195",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -2958,7 +2965,7 @@
    "metric": "plan.T6.196",
    "value": {
     "owner": "component_sweeper",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -3068,7 +3075,7 @@
    "metric": "plan.T6.206",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -3079,7 +3086,7 @@
    "metric": "plan.T6.207",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -3090,7 +3097,7 @@
    "metric": "plan.T6.208",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -3101,7 +3108,7 @@
    "metric": "plan.T6.209",
    "value": {
     "owner": "allocator stream",
-    "probe": "UNIFIED_MODEL_ROADMAP.md 50.3 h old"
+    "probe": "UNIFIED_MODEL_ROADMAP.md 51.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -3189,7 +3196,7 @@
    "metric": "plan.T6.217",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BLIND_SPOTS.md 50.3 h old"
+    "probe": "BLIND_SPOTS.md 51.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -3420,7 +3427,7 @@
    "metric": "plan.T6.238",
    "value": {
     "owner": "main session",
-    "probe": "alpha_evolution.json 21.5 h old"
+    "probe": "alpha_evolution.json 22.5 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -3530,12 +3537,12 @@
    "metric": "plan.T7.248",
    "value": {
     "owner": "component_sweeper",
-    "probe": "task MT5-Daily last result 267014"
+    "probe": "task MT5-Daily last result 267009"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
-   "status": "BELOW",
+   "status": "OK",
    "why": "Producer census loop: PRODUCER_YIELD.json (cells reaching the judge, not certs), labels SET_ASIDE_TERMS / STALE_CODE wired to the scorecard, breadth fence (symb",
-   "gap": 0.3
+   "gap": null
   },
   {
    "metric": "plan.T7.249",
@@ -3574,7 +3581,7 @@
    "metric": "plan.T7.252",
    "value": {
     "owner": "component_sweeper",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -3607,7 +3614,7 @@
    "metric": "plan.T7.255",
    "value": {
     "owner": "allocator stream",
-    "probe": "COMPONENT_GAPS.md 50.3 h old"
+    "probe": "COMPONENT_GAPS.md 51.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -3673,7 +3680,7 @@
    "metric": "plan.T7.261",
    "value": {
     "owner": "component_sweeper",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -3893,7 +3900,7 @@
    "metric": "plan.T7.281",
    "value": {
     "owner": "component_sweeper",
-    "probe": "BLIND_SPOTS.md 50.3 h old"
+    "probe": "BLIND_SPOTS.md 51.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -3915,7 +3922,7 @@
    "metric": "plan.T7.283",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -4069,7 +4076,7 @@
    "metric": "plan.T8.297",
    "value": {
     "owner": "component_sweeper",
-    "probe": "STATE_SNAPSHOT.json 0.0 h old"
+    "probe": "STATE_SNAPSHOT.json 0.1 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -4157,7 +4164,7 @@
    "metric": "plan.T8.305",
    "value": {
     "owner": "sweeper loop",
-    "probe": "IDEA_CONVERSION.json 50.3 h old"
+    "probe": "IDEA_CONVERSION.json 51.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -4190,7 +4197,7 @@
    "metric": "plan.T8.308",
    "value": {
     "owner": "allocator stream",
-    "probe": "PREMORTEM.md 50.3 h old"
+    "probe": "PREMORTEM.md 51.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -4223,7 +4230,7 @@
    "metric": "plan.T8.311",
    "value": {
     "owner": "main session",
-    "probe": "DAILY_RUN.md 4.2 h old"
+    "probe": "DAILY_RUN.md 5.2 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -4234,7 +4241,7 @@
    "metric": "plan.T8.312",
    "value": {
     "owner": "sweeper loop",
-    "probe": "COMPONENT_GAPS.md 50.3 h old"
+    "probe": "COMPONENT_GAPS.md 51.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -4245,7 +4252,7 @@
    "metric": "plan.T8.313",
    "value": {
     "owner": "sweeper loop",
-    "probe": "COMPONENT_GAPS.md 50.3 h old"
+    "probe": "COMPONENT_GAPS.md 51.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -4278,7 +4285,7 @@
    "metric": "plan.T8.316",
    "value": {
     "owner": "component_sweeper",
-    "probe": "COMPONENT_RULE_MATRIX.md 50.3 h old"
+    "probe": "COMPONENT_RULE_MATRIX.md 51.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -4311,7 +4318,7 @@
    "metric": "plan.T8.319",
    "value": {
     "owner": "component_sweeper",
-    "probe": "COMPONENT_GAPS.md 50.3 h old"
+    "probe": "COMPONENT_GAPS.md 51.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -4322,7 +4329,7 @@
    "metric": "plan.T8.320",
    "value": {
     "owner": "component_sweeper",
-    "probe": "LOOP_COVERAGE.md 50.3 h old"
+    "probe": "LOOP_COVERAGE.md 51.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -4608,7 +4615,7 @@
    "metric": "plan.T9.346",
    "value": {
     "owner": "disk stream",
-    "probe": "COMPONENT_GAPS.md 50.3 h old"
+    "probe": "COMPONENT_GAPS.md 51.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -4696,7 +4703,7 @@
    "metric": "plan.T9.354",
    "value": {
     "owner": "main session",
-    "probe": "task MT5-E8Trades last result 0"
+    "probe": "task MT5-E8Trades last result 267009"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -4718,7 +4725,7 @@
    "metric": "plan.T10.356",
    "value": {
     "owner": "main session",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -4806,7 +4813,7 @@
    "metric": "plan.T10.364",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.8 h old"
+    "probe": "BRAIN_QUEUE.md 1.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -4881,10 +4888,10 @@
   },
   {
    "metric": "sweeper.master_plan.live_pct",
-   "value": 14.86,
-   "target": ">= 14.6 (rising floor)",
+   "value": 15.41,
+   "target": ">= 15.1 (rising floor)",
    "status": "OK",
-   "why": "55 of 370 MASTER_COVERAGE_PLAN items proven live by their probe",
+   "why": "57 of 370 MASTER_COVERAGE_PLAN items proven live by their probe",
    "gap": null
   },
   {
@@ -4900,7 +4907,7 @@
    "value": 0.1574,
    "target": ">= rising floor",
    "status": "BELOW",
-   "why": "{'OK': 156, 'STALE': 458, 'DEAD': 178, 'ERROR': 6, 'TIMEOUT': 98, 'SILENT': 17, 'NO_INPUT': 1, 'RETIRED': 9, 'NO_CONTRACT': 68}; started 0 dead/stale producer tasks this pass; 7 intelligence folders missing from the census",
+   "why": "{'OK': 156, 'STALE': 458, 'DEAD': 178, 'ERROR': 6, 'TIMEOUT': 98, 'SILENT': 17, 'NO_INPUT': 1, 'RETIRED': 9, 'NO_CONTRACT': 68}; started 1 dead/stale producer tasks this pass; 7 intelligence folders missing from the census",
    "gap": 0.8426
   },
   {
@@ -19773,7 +19780,7 @@
    "value": 0.659268,
    "target": ">= 0.646083",
    "status": "UNMEASURED",
-   "why": "STALE 70 h; 2469991 -> 1628386; leaks {\"donated\": 331533, \"retired\": 503235, \"study\": 6837}",
+   "why": "STALE 71 h; 2469991 -> 1628386; leaks {\"donated\": 331533, \"retired\": 503235, \"study\": 6837}",
    "gap": 0.3407
   },
   {
@@ -19781,7 +19788,7 @@
    "value": 0.531804,
    "target": ">= 0.521168",
    "status": "UNMEASURED",
-   "why": "STALE 70 h; 1628386 -> 865983; leaks {}",
+   "why": "STALE 71 h; 1628386 -> 865983; leaks {}",
    "gap": 0.4682
   },
   {
@@ -19789,7 +19796,7 @@
    "value": 1.0,
    "target": ">= 0.980000",
    "status": "UNMEASURED",
-   "why": "STALE 70 h; 865983 -> 865983; leaks {\"BUDGET_DEFERRED\": 933, \"BUILD_FAILED\": 1139, \"NO_STATUS\": 534616}",
+   "why": "STALE 71 h; 865983 -> 865983; leaks {\"BUDGET_DEFERRED\": 933, \"BUILD_FAILED\": 1139, \"NO_STATUS\": 534616}",
    "gap": 0.0
   },
   {
@@ -19797,7 +19804,7 @@
    "value": 0.000323,
    "target": ">= 0.000317",
    "status": "UNMEASURED",
-   "why": "STALE 70 h; 865983 -> 280; leaks {}",
+   "why": "STALE 71 h; 865983 -> 280; leaks {}",
    "gap": 0.9997
   },
   {
@@ -19805,7 +19812,7 @@
    "value": 0.95,
    "target": ">= 0.931000",
    "status": "UNMEASURED",
-   "why": "STALE 70 h; 280 -> 266; leaks {\"BANNED_FAMILY\": 7, \"RETIRED_AFTER_CERTIFICATION\": 6, \"UNEXPLAINED\": 1}",
+   "why": "STALE 71 h; 280 -> 266; leaks {\"BANNED_FAMILY\": 7, \"RETIRED_AFTER_CERTIFICATION\": 6, \"UNEXPLAINED\": 1}",
    "gap": 0.05
   },
   {
@@ -19813,7 +19820,7 @@
    "value": 3.906015,
    "target": ">= 3.827895",
    "status": "UNMEASURED",
-   "why": "STALE 70 h; 266 -> 1039; leaks {\"CLOCKLESS\": 0, \"NOT_ACCRUING\": 13}",
+   "why": "STALE 71 h; 266 -> 1039; leaks {\"CLOCKLESS\": 0, \"NOT_ACCRUING\": 13}",
    "gap": 0.0
   },
   {
@@ -19834,16 +19841,16 @@
   },
   {
    "metric": "paperclip.rows_24h",
-   "value": 14,
+   "value": 22,
    "target": ">= 1 per day",
    "status": "OK",
-   "why": "status OK; repos read 73, re-screened 14, survivors 14",
+   "why": "status OK; repos read 106, re-screened 22, survivors 22",
    "gap": null
   },
   {
    "metric": "pass_job.J01",
    "value": {
-    "status": "RETRYING",
+    "status": "FAILING",
     "last_ok": null,
     "outputs_age_h": {
      "SYSTEM_BOARD.json": null
@@ -19857,10 +19864,10 @@
   {
    "metric": "pass_job.J02",
    "value": {
-    "status": "RETRYING",
+    "status": "FAILING",
     "last_ok": null,
     "outputs_age_h": {
-     "RULE_ENFORCEMENT.json": 50.19
+     "RULE_ENFORCEMENT.json": 51.2
     }
    },
    "target": "OK every 1.0 h",
@@ -19871,7 +19878,7 @@
   {
    "metric": "pass_job.J03",
    "value": {
-    "status": "RETRYING",
+    "status": "FAILING",
     "last_ok": null,
     "outputs_age_h": {
      "COMPONENT_CHECK.json": null
@@ -19888,7 +19895,7 @@
     "status": "RETRYING",
     "last_ok": null,
     "outputs_age_h": {
-     "DEEP_READ_COUNTS.json": 50.19
+     "DEEP_READ_COUNTS.json": 51.2
     }
    },
    "target": "OK every 6.0 h",
@@ -19928,9 +19935,9 @@
    "metric": "pass_job.J07",
    "value": {
     "status": "OK",
-    "last_ok": "2026-12-05T00:43:29+00:00",
+    "last_ok": "2026-12-05T01:52:02+00:00",
     "outputs_age_h": {
-     "ACCOUNT_TRADES.json": 0.03
+     "ACCOUNT_TRADES.json": 0.04
     }
    },
    "target": "OK every 1.0 h",
@@ -19944,8 +19951,8 @@
     "status": "RETRYING",
     "last_ok": null,
     "outputs_age_h": {
-     "LAB_STATUS.json": 50.19,
-     "OPEN_ASKS_3D.json": 50.19
+     "LAB_STATUS.json": 51.2,
+     "OPEN_ASKS_3D.json": 51.2
     }
    },
    "target": "OK every 6.0 h",
@@ -19956,7 +19963,7 @@
   {
    "metric": "pass_job.J09",
    "value": {
-    "status": "RETRYING",
+    "status": "FAILING",
     "last_ok": null,
     "outputs_age_h": {
      "STAMP_LINT.json": null
@@ -19973,12 +19980,12 @@
     "status": "STALE_OUTPUT",
     "last_ok": "2026-12-05T00:03:00+00:00",
     "outputs_age_h": {
-     "LENS_RUN.json": 50.19
+     "LENS_RUN.json": 51.2
     }
    },
    "target": "OK every 6.0 h",
    "status": "BELOW",
-   "why": "mechanical lens families: output older than 2.5x cadence: {'LENS_RUN.json': 50.19}",
+   "why": "mechanical lens families: output older than 2.5x cadence: {'LENS_RUN.json': 51.2}",
    "gap": 0.4
   },
   {
@@ -19987,7 +19994,7 @@
     "status": "RETRYING",
     "last_ok": null,
     "outputs_age_h": {
-     "ASK_LEDGER.md": 0.18
+     "ASK_LEDGER.md": 0.19
     }
    },
    "target": "OK every 24.0 h",
@@ -20055,11 +20062,11 @@
   },
   {
    "metric": "factory.cells_generated_24h",
-   "value": 40532,
+   "value": 39872,
    "target": ">= 1000000",
    "status": "BELOW",
    "why": "EDGE_FACTORY.json (Quant-EdgeFactory)",
-   "gap": 0.9595
+   "gap": 0.9601
   },
   {
    "metric": "factory.cells_judged_24h",
@@ -20219,7 +20226,7 @@
    "metric": "generator.llm_proposed_expressions_and_ideas_rd_ag",
    "value": {
     "status": "LIVE",
-    "cells_24h": 51,
+    "cells_24h": 45,
     "survivors_24h": 0,
     "unique_families": 14
    },
@@ -20297,7 +20304,7 @@
    "metric": "generator.mechanism_descendants_instrument_horizon",
    "value": {
     "status": "LIVE",
-    "cells_24h": 7184,
+    "cells_24h": 3594,
     "survivors_24h": 0,
     "unique_families": 16
    },
@@ -20817,7 +20824,7 @@
    "metric": "generator.cross_method_combiner_rule_x_volatility_",
    "value": {
     "status": "LIVE",
-    "cells_24h": 861,
+    "cells_24h": 1075,
     "survivors_24h": 0,
     "unique_families": 1
    },
@@ -20830,7 +20837,7 @@
    "metric": "generator.failure_axis_family_evolution_timeframe_",
    "value": {
     "status": "LIVE",
-    "cells_24h": 1512,
+    "cells_24h": 1728,
     "survivors_24h": 0,
     "unique_families": 17
    },
@@ -20856,7 +20863,7 @@
    "metric": "generator.llm_swarm_lens_steered_ideas_from_every_",
    "value": {
     "status": "LIVE",
-    "cells_24h": 807,
+    "cells_24h": 789,
     "survivors_24h": 0,
     "unique_families": 7
    },
@@ -20869,7 +20876,7 @@
    "metric": "generator.other_donating_seats_no_generator_method",
    "value": {
     "status": "LIVE",
-    "cells_24h": 30115,
+    "cells_24h": 32639,
     "survivors_24h": null,
     "unique_families": 62
    },
@@ -20881,7 +20888,7 @@
   {
    "metric": "sweeper.region.africa",
    "value": {
-    "age_h": 35.5,
+    "age_h": 36.5,
     "grounds": 240,
     "new_claims": 8,
     "languages": [
@@ -20901,7 +20908,7 @@
   {
    "metric": "sweeper.region.asean",
    "value": {
-    "age_h": 32.1,
+    "age_h": 33.2,
     "grounds": 154,
     "new_claims": 5,
     "languages": [
@@ -20921,7 +20928,7 @@
   {
    "metric": "sweeper.region.china",
    "value": {
-    "age_h": 29.7,
+    "age_h": 30.7,
     "grounds": 123,
     "new_claims": 8,
     "languages": [
@@ -20939,7 +20946,7 @@
   {
    "metric": "sweeper.region.europe",
    "value": {
-    "age_h": 19.0,
+    "age_h": 20.0,
     "grounds": 175,
     "new_claims": 1,
     "languages": [
@@ -20954,12 +20961,12 @@
    "target": "report < 6 h; grounds >= 172",
    "status": "BELOW",
    "why": "MT5-Forest-Europe: 1 new claims, 236 duplicates last pass",
-   "gap": 0.791
+   "gap": 0.8335
   },
   {
    "metric": "sweeper.region.global_academic_code",
    "value": {
-    "age_h": 56.6,
+    "age_h": 57.7,
     "grounds": 67,
     "new_claims": 5,
     "languages": [
@@ -20974,7 +20981,7 @@
   {
    "metric": "sweeper.region.global_market_data",
    "value": {
-    "age_h": 66.3,
+    "age_h": 67.3,
     "grounds": 33,
     "new_claims": 11,
     "languages": [
@@ -20989,7 +20996,7 @@
   {
    "metric": "sweeper.region.global_physical_data",
    "value": {
-    "age_h": 66.6,
+    "age_h": 67.7,
     "grounds": 49,
     "new_claims": 1,
     "languages": [
@@ -21004,7 +21011,7 @@
   {
    "metric": "sweeper.region.global_web",
    "value": {
-    "age_h": 8.5,
+    "age_h": 9.5,
     "grounds": 56,
     "new_claims": 11,
     "languages": [
@@ -21014,12 +21021,12 @@
    "target": "report < 6 h; grounds >= 55",
    "status": "BELOW",
    "why": "MT5-Forest-GlobalWeb: 11 new claims, 255 duplicates last pass",
-   "gap": 0.3525
+   "gap": 0.3949
   },
   {
    "metric": "sweeper.region.japan",
    "value": {
-    "age_h": 17.5,
+    "age_h": 18.5,
     "grounds": 34,
     "new_claims": 13,
     "languages": [
@@ -21029,12 +21036,12 @@
    "target": "report < 6 h; grounds >= 33",
    "status": "BELOW",
    "why": "MT5-Forest-Japan: 13 new claims, 73 duplicates last pass",
-   "gap": 0.7277
+   "gap": 0.7702
   },
   {
    "metric": "sweeper.region.korea",
    "value": {
-    "age_h": 33.8,
+    "age_h": 34.8,
     "grounds": 31,
     "new_claims": 8,
     "languages": [
@@ -21049,7 +21056,7 @@
   {
    "metric": "sweeper.region.latam",
    "value": {
-    "age_h": 18.6,
+    "age_h": 19.7,
     "grounds": 189,
     "new_claims": 1,
     "languages": [
@@ -21063,12 +21070,12 @@
    "target": "report < 6 h; grounds >= 185",
    "status": "BELOW",
    "why": "MT5-Forest-Latam: 1 new claims, 267 duplicates last pass",
-   "gap": 0.7768
+   "gap": 0.8192
   },
   {
    "metric": "sweeper.region.mena",
    "value": {
-    "age_h": 12.8,
+    "age_h": 13.8,
     "grounds": 64,
     "new_claims": 1,
     "languages": [
@@ -21083,12 +21090,12 @@
    "target": "report < 6 h; grounds >= 63",
    "status": "BELOW",
    "why": "MT5-Forest-Mena: 1 new claims, 76 duplicates last pass",
-   "gap": 0.534
+   "gap": 0.5764
   },
   {
    "metric": "sweeper.region.north_america",
    "value": {
-    "age_h": 6.3,
+    "age_h": 7.3,
     "grounds": 83,
     "new_claims": 3,
     "languages": [
@@ -21099,12 +21106,12 @@
    "target": "report < 6 h; grounds >= 81",
    "status": "BELOW",
    "why": "MT5-Forest-NorthAmerica: 3 new claims, 125 duplicates last pass",
-   "gap": 0.2635
+   "gap": 0.306
   },
   {
    "metric": "sweeper.region.oceania",
    "value": {
-    "age_h": 16.4,
+    "age_h": 17.5,
     "grounds": 72,
     "new_claims": 0,
     "languages": [
@@ -21117,12 +21124,12 @@
    "target": "report < 6 h; grounds >= 71",
    "status": "BELOW",
    "why": "MT5-Forest-Oceania: 0 new claims, 129 duplicates last pass",
-   "gap": 0.6847
+   "gap": 0.7272
   },
   {
    "metric": "sweeper.region.onion",
    "value": {
-    "age_h": 24.4,
+    "age_h": 25.4,
     "grounds": 0,
     "new_claims": 0,
     "languages": [
@@ -21142,7 +21149,7 @@
   {
    "metric": "sweeper.region.russia_cis",
    "value": {
-    "age_h": 15.6,
+    "age_h": 16.7,
     "grounds": 50,
     "new_claims": 10,
     "languages": [
@@ -21157,12 +21164,12 @@
    "target": "report < 6 h; grounds >= 49",
    "status": "BELOW",
    "why": "MT5-Forest-RussiaCis: 10 new claims, 358 duplicates last pass",
-   "gap": 0.6515
+   "gap": 0.694
   },
   {
    "metric": "sweeper.region.south_asia",
    "value": {
-    "age_h": 9.7,
+    "age_h": 10.7,
     "grounds": 112,
     "new_claims": 4,
     "languages": [
@@ -21177,7 +21184,7 @@
    "target": "report < 6 h; grounds >= 110",
    "status": "BELOW",
    "why": "MT5-Forest-SouthAsia: 4 new claims, 182 duplicates last pass",
-   "gap": 0.4033
+   "gap": 0.4458
   },
   {
    "metric": "sweeper.regions_live",
@@ -21211,10 +21218,10 @@
   },
   {
    "metric": "sweeper.discretionary.variants_24h",
-   "value": 18557,
+   "value": 18913,
    "target": ">= 500",
    "status": "OK",
-   "why": "22 sources, 13861 claims -> judge-bound rule variants (Quant-DiscretionaryVariants)",
+   "why": "22 sources, 22096 claims -> judge-bound rule variants (Quant-DiscretionaryVariants)",
    "gap": null
   },
   {
@@ -21246,7 +21253,7 @@
    "value": null,
    "target": ">= 0.5 on scored predictions",
    "status": "UNMEASURED",
-   "why": "102 pending; lesson candidates: 0; scored by component_sweeper",
+   "why": "119 pending; lesson candidates: 0; scored by component_sweeper",
    "gap": 0.5
   },
   {
@@ -21315,7 +21322,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 57.8,
+   "value": 13.5,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -21323,10 +21330,10 @@
   },
   {
    "metric": "sweeper.meta.detectors",
-   "value": 18,
+   "value": 19,
    "target": ">= 8",
    "status": "OK",
-   "why": "top precision: provider=0.992, forest=0.992, asks=0.991, coverage=0.99, plan=0.99",
+   "why": "top precision: provider=0.993, forest=0.993, asks=0.992, coverage=0.991, census=0.991",
    "gap": null
   },
   {
@@ -21355,12 +21362,12 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 2.0,
+   "value": 2.8,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",
    "gap": null
   }
  ],
- "elapsed_s": 0.13
+ "elapsed_s": 0.11
 }
