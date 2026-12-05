@@ -1,14 +1,73 @@
 {
- "at": "2026-12-05T10:17:28.220086+00:00",
+ "at": "2026-12-05T10:27:58.018141+00:00",
  "partial": true,
- "phase": "panels",
+ "phase": "donated",
  "dry_run": false,
- "elapsed_s": 38.12,
+ "elapsed_s": 667.92,
  "objects": {
-  "admitted": 0
+  "admitted": 154
  },
  "donation": {
-  "status": "NOT_YET: the pass is past its panels"
+  "donated": 50,
+  "path": "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\mathlab\\discoveries_20261205_1025.json",
+  "refused_untradeable": 76,
+  "refusal_classes": {
+   "NON_BAR_SERIES": 59,
+   "NO_TRADE_OPERATOR": 7,
+   "UNIT_ALGEBRA_OR_DEPTH": 4,
+   "CONSTANT_LEAF": 6
+  },
+  "offered_rows": 50,
+  "refusals": [],
+  "already_donated_in_a_previous_pass": 28,
+  "ledger": {
+   "ledger": "v1 rebuilt from writes",
+   "files_read": 56,
+   "offered_v1": 610,
+   "written": 610,
+   "reoffered": 0
+  },
+  "source": "mathlab",
+  "refused_unstamped": 0,
+  "refused_wrong_lane": 0,
+  "lane_refusals": [],
+  "blinded": {
+   "rows": 50,
+   "violations": 50,
+   "fields_stripped": 120
+  },
+  "prereg": {
+   "preregistered": 50,
+   "failed": 0,
+   "already": 0,
+   "reasons": {},
+   "failures": []
+  },
+  "registry_seconds": 142.062,
+  "registry_rows_per_s": 0.4,
+  "by_tradition": {
+   "meta_mathematics": 2,
+   "dynamical_systems": 3,
+   "spectral": 7,
+   "stochastic_processes": 3,
+   "causal": 3,
+   "information_theory": 2,
+   "transfer_entropy": 2,
+   "kernel_regression": 1,
+   "microstructure": 1,
+   "nonequilibrium": 2,
+   "anomalous_diffusion": 2,
+   "renormalisation": 3,
+   "chaos_tests": 2,
+   "field_continuum": 2,
+   "turbulence": 2,
+   "information_physics": 2,
+   "dimensional_analysis": 2,
+   "symmetry_invariance": 1,
+   "monte_carlo_abm": 6,
+   "inverse_problems": 2
+  },
+  "status": "DONATED"
  },
  "completed_at": "2026-12-05T07:03:06.192111+00:00"
 }

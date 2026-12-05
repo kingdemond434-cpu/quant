@@ -1,0 +1,47 @@
+{
+ "generated_utc": "2026-12-05T10:30:40+00:00",
+ "inputs": {
+  "compiler": "READ",
+  "judge_reach": "READ",
+  "producer_loop": "UNMEASURED"
+ },
+ "organ": "conversion_lanes",
+ "rule": "deterministic aggregates per generator; no cell, metric or held-out gate is named (Tier S layer 4); generators only read the block",
+ "seats": {
+  "deepseek": {
+   "block": "",
+   "summary": {
+    "compiled_rows": 0,
+    "died_of": "UNMEASURED",
+    "judged": "UNMEASURED",
+    "not_testable": {},
+    "producer_keys": [
+     "deepseek",
+     "deepseek_cycle",
+     "deepseek_lab"
+    ],
+    "reach": "REACHING",
+    "survived": "UNMEASURED",
+    "testable_rows": 0
+   }
+  },
+  "kimi_hunt": {
+   "block": "",
+   "summary": {
+    "compiled_rows": 0,
+    "died_of": "UNMEASURED",
+    "judged": "UNMEASURED",
+    "not_testable": {},
+    "producer_keys": [
+     "kimi",
+     "kimi_hunt",
+     "kimi_hunter",
+     "kimi_k3_deep_forest"
+    ],
+    "reach": "REACHING",
+    "survived": "UNMEASURED",
+    "testable_rows": 0
+   }
+  }
+ }
+}

@@ -27,7 +27,7 @@
   "outcome": "TOOK_TURN",
   "at_utc": "2026-12-05T04:42:52+00:00"
  },
- "heartbeat_utc": "2026-12-05T10:19:46+00:00",
+ "heartbeat_utc": "2026-12-05T10:35:22+00:00",
  "sweep_phase": {
   "pid": 27448,
   "sweep_started_utc": "2026-12-05T10:17:51+00:00",
@@ -35,56 +35,63 @@
   "phase": "plan",
   "phase_started_utc": "2026-12-05T10:17:51+00:00",
   "plan_steps": {
-   "lane_and_docket": 61.7
+   "lane_and_docket": 61.7,
+   "docket_grouping": 89.3,
+   "gate0": 108.2,
+   "preflight": 166.8,
+   "cache_prune": 22.7,
+   "order": 556.5
   },
-  "plan_step": "docket_grouping",
-  "plan_step_started_utc": "2026-12-05T10:18:52+00:00",
+  "plan_step": "yield_allocation",
+  "plan_step_started_utc": "2026-12-05T10:34:36+00:00",
   "plan_counts": {
-   "docket_rows": 1923748
+   "docket_rows": 1923748,
+   "unique_cells": 1923328,
+   "gate0_advance": 1899311
   },
-  "plan_last_marker": "Loaded 1923748 external survivors by streaming census",
+  "plan_last_marker": "  novelty: 1500 of 1500 screened cell(s) set aside as REDUNDANT (twins named) -> NOVELTY_SET_ASIDE.json",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 11,
+     "samples": 92,
      "top": [
       {
-       "stack": "external_gauntlet.py:refill:3917 < external_gauntlet.py:iter_json_array:3951 < external_gauntlet.py:main:3994 < external_gauntlet.py:run_sharded:5854 < run_sharded_gauntlet.py:_sweep_logged:4200 < run_sharded_gauntlet.py:_sweep_once:3987",
-       "n": 3,
-       "share": 0.273
+       "stack": "__init__.py:open:776 < __init__.py:read_text:792 < family_policy.py:banned_families:86 < family_policy.py:family_banned:102 < external_gauntlet.py:main:4239 < external_gauntlet.py:run_sharded:5854",
+       "n": 17,
+       "share": 0.185
+      },
+      {
+       "stack": "__init__.py:read_text:792 < family_policy.py:banned_families:86 < family_policy.py:family_banned:102 < external_gauntlet.py:main:4239 < external_gauntlet.py:run_sharded:5854 < run_sharded_gauntlet.py:_sweep_logged:4200",
+       "n": 7,
+       "share": 0.076
+      },
+      {
+       "stack": "__init__.py:exists:676 < external_gauntlet.py:symbol_is_tradeable:953 < external_gauntlet.py:partition_at_economic_prior:999 < external_gauntlet.py:main:4102 < external_gauntlet.py:run_sharded:5854 < run_sharded_gauntlet.py:_sweep_logged:4200",
+       "n": 6,
+       "share": 0.065
       },
       {
        "stack": "external_gauntlet.py:refill:3917 < external_gauntlet.py:iter_json_array:3951 < external_gauntlet.py:main:4046 < external_gauntlet.py:run_sharded:5854 < run_sharded_gauntlet.py:_sweep_logged:4200 < run_sharded_gauntlet.py:_sweep_once:3987",
-       "n": 3,
-       "share": 0.273
+       "n": 5,
+       "share": 0.054
       },
       {
-       "stack": "job_lock.py:_median_free:571 < job_lock.py:exclusive_job:592 < contextlib.py:__enter__:141 < external_gauntlet.py:run_sharded:5843 < run_sharded_gauntlet.py:_sweep_logged:4200 < run_sharded_gauntlet.py:_sweep_once:3987",
-       "n": 2,
-       "share": 0.182
-      },
-      {
-       "stack": "<frozen importlib._bootstrap_external>:_path_stat:152 < <frozen importlib._bootstrap_external>:find_spec:1368 < <frozen importlib._bootstrap_external>:_get_spec:1269 < <frozen importlib._bootstrap_external>:find_spec:1295 < <frozen importlib._bootstrap>:_find_spec:1267 < <frozen importlib._bootstrap",
-       "n": 1,
-       "share": 0.091
-      },
-      {
-       "stack": "decoder.py:__init__:32 < decoder.py:raw_decode:361 < external_gauntlet.py:iter_json_array:3947 < external_gauntlet.py:main:3994 < external_gauntlet.py:run_sharded:5854 < run_sharded_gauntlet.py:_sweep_logged:4200",
-       "n": 1,
-       "share": 0.091
+       "stack": "__init__.py:read_text:793 < family_policy.py:banned_families:86 < family_policy.py:family_banned:102 < external_gauntlet.py:main:4239 < external_gauntlet.py:run_sharded:5854 < run_sharded_gauntlet.py:_sweep_logged:4200",
+       "n": 4,
+       "share": 0.043
       }
      ],
      "process": {
-      "cpu_s": 78.1,
-      "page_faults": 4356872.0,
-      "read_bytes": 3743909516.0,
-      "write_bytes": 38959.0,
-      "sampled_s": 100.0,
-      "rss_mb_max": 1646.7,
-      "cpu_share_of_wall": 0.781
+      "cpu_s": 744.7,
+      "page_faults": 10958222.0,
+      "read_bytes": 8431878967.0,
+      "write_bytes": 62976235.0,
+      "sampled_s": 910.0,
+      "rss_mb_max": 7922.0,
+      "cpu_share_of_wall": 0.818
      }
     }
    }
