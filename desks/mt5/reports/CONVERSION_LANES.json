@@ -4,9 +4,9 @@
   "near_miss": 4,
   "translator": 4
  },
- "donated": 0,
- "elapsed_s": 970.9,
- "generated_utc": "2026-12-05T15:16:15+00:00",
+ "donated": 26,
+ "elapsed_s": 176.59,
+ "generated_utc": "2026-12-05T15:46:39+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -144,52 +144,58 @@
    }
   },
   "math_proposer": {
-   "accepted": 0,
-   "calls": 0,
+   "accepted": 2,
+   "calls": 4,
    "context": {
-    "canonicals": 0,
-    "columns": 0,
+    "canonicals": 12,
+    "columns": 28,
     "status": "READ",
-    "targets": 0,
-    "yields": 0
+    "targets": 4,
+    "yields": 53
    },
    "dropped": {
     "alt_not_offered": 0,
     "alt_not_on_panel": 0,
     "duplicate_batch": 0,
     "duplicate_existing": 0,
-    "invalid_structure": 0,
+    "invalid_structure": 2,
     "look_ahead": 0,
     "no_mechanism": 0,
     "no_variable": 0,
-    "over_k": 0,
+    "over_k": 2,
     "unknown_operator": 0,
-    "unknown_variable": 0,
-    "unparseable": 0
+    "unknown_variable": 2,
+    "unparseable": 2
    },
    "errors": [
-    "deadline"
+    "free-tier lane budget held: swarm_producer has spent its open share and the rest of today's 900 requests is reserved for other research lanes (run_cn_ensemble, ",
+    "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `allam-2-7b` in organization `org_01m88846k0ebj8cv2krsrpxj41` service tier `on_demand` on tokens per",
+    "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m88846k0ebj8cv2krsrpxj41` service tier `on_demand` on toke"
    ],
-   "models": {},
-   "proposed": 0,
+   "models": {
+    "groq/allam-2-7b": 1
+   },
+   "proposed": 10,
    "queue": "C:\\opt\\quant\\desks\\mt5\\data\\conversion_lanes\\math_proposals.jsonl",
    "registry": "READ",
    "status": "OK"
   },
   "near_miss": {
-   "calls": 0,
+   "calls": 4,
+   "donated_to": "C:\\opt\\quant\\data\\intelligence\\conversion_near_miss\\discoveries_20261205_154639.json",
    "exotic_untradable_set_aside": 0,
    "parents": 8,
    "roster": "READ",
    "skipped": {
-    "budget": 8
+    "already_minted": 2,
+    "not_testable:UNREGISTERED_FAMILY": 4
    }
   },
   "redundancy_critic": {
    "model": "none (deterministic by design)",
    "near_miss": {
-    "in": 0,
-    "kept": 0
+    "in": 26,
+    "kept": 26
    },
    "translator": {
     "in": 0,
@@ -202,9 +208,14 @@
     "registry_sandbox": 1869,
     "sandbox_queue": 108
    },
-   "calls": 0,
+   "calls": 4,
    "dropped": {},
-   "errors": [],
+   "errors": [
+    "no free headroom on any model",
+    "no free headroom on any model",
+    "no free headroom on any model",
+    "no free headroom on any model"
+   ],
    "exotic_untradable_set_aside": 1222,
    "inputs": 14763,
    "lake": "READ",
@@ -216,27 +227,27 @@
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 10,
-   "outputs": 8
+   "inputs": 12,
+   "outputs": 10
   },
   "math_proposer": {
-   "dropped": 0,
-   "inputs": 0,
-   "outputs": 0,
-   "proposals": 0
+   "dropped": 8,
+   "inputs": 4,
+   "outputs": 2,
+   "proposals": 10
   },
   "near_miss": {
-   "inputs": 10,
-   "outputs": 0,
-   "proposals": 0
+   "inputs": 18,
+   "outputs": 26,
+   "proposals": 26
   },
   "redundancy_critic": {
-   "inputs": 0,
-   "outputs": 0
+   "inputs": 26,
+   "outputs": 26
   },
   "translator": {
    "dropped": 52,
-   "inputs": 34627,
+   "inputs": 49358,
    "outputs": 0,
    "proposals": 0
   }
@@ -244,8 +255,8 @@
  "organ": "conversion_lanes",
  "refused_jobs": [],
  "summary": {
-  "donated": 0,
-  "near_miss_mutants": 0,
+  "donated": 26,
+  "near_miss_mutants": 26,
   "refused_jobs": 0,
   "translated": 0
  }

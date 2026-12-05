@@ -1,25 +1,25 @@
 {
- "at": "2026-12-05T15:35:23+00:00",
+ "at": "2026-12-05T15:49:22+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=355/957, swarm=35/68, judge=45/98, allocator=16/32, execution=54/72, data=36/77, risk=11/26",
+   "why": "components with at least one measured scoreboard row: miners=370/960, swarm=35/68, judge=45/98, allocator=17/32, execution=54/72, data=39/77, risk=11/26",
    "gap": null
   },
   {
    "metric": "sweeper.component.miners",
    "value": {
-    "ok": 355,
-    "below": 547,
+    "ok": 370,
+    "below": 535,
     "unmeasured": 55
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "producers.healthy_pct; producers.producing_share; producers.idle_count; component.vps-research-box; generator.worldquant_alpha101_as_published_cross_s; generator.worldquant_alpha101_rank_alphas_as_their",
-   "gap": 0.5716
+   "why": "producers.healthy_pct; producers.producing_share; producers.idle_count; component.vps-research-box; generator.worldquant_alpha101_rank_alphas_as_their; producers.retired_without_successor",
+   "gap": 0.5573
   },
   {
    "metric": "sweeper.component.swarm",
@@ -42,20 +42,20 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "moat.judged_24h; convert.untestable_in; judge.cost_unmeasured_fails; brain.ideas_survived_judge; paperclip.judge_survivors_7d; factory.cells_judged_24h",
+   "why": "moat.judged_24h; convert.untestable_in; judge.cost_unmeasured_fails; brain.ideas_survived_judge; paperclip.judge_survivors_7d; verdicts_first_terminal.24h",
    "gap": 0.4694
   },
   {
    "metric": "sweeper.component.allocator",
    "value": {
-    "ok": 16,
-    "below": 12,
+    "ok": 17,
+    "below": 11,
     "unmeasured": 4
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "component.fusion-allocator; producer.MT5-AllocatorFast; producer.allocator_join; producer.allocator_liveness; producer.allocator_trigger; producer.auto_allocator_attribution",
-   "gap": 0.375
+   "why": "component.fusion-allocator; producer.MT5-AllocatorFast; producer.allocator_join; producer.allocator_liveness; producer.allocator_trigger; producer.auto_check_sizing_derivation",
+   "gap": 0.3438
   },
   {
    "metric": "sweeper.component.execution",
@@ -72,14 +72,14 @@
   {
    "metric": "sweeper.component.data",
    "value": {
-    "ok": 36,
-    "below": 36,
+    "ok": 39,
+    "below": 33,
     "unmeasured": 5
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "generator.broker_factor_report_replication_as_publ; generator.calendar_and_seasonal_anomalies_turn_of_; generator.money_flow_factors_from_signed_tick_volu; generator.sakata_candlestick_patterns_as_systemati; producer.MT5-Dept-Macro (signal combiner); producer.MT5-Hourly (tick features)",
-   "gap": 0.4675
+   "why": "generator.calendar_and_seasonal_anomalies_turn_of_; generator.money_flow_factors_from_signed_tick_volu; generator.sakata_candlestick_patterns_as_systemati; producer.MT5-Dept-Macro (signal combiner); producer.MT5-Hourly (tick features); producer.MT5-TickRecorder",
+   "gap": 0.4286
   },
   {
    "metric": "sweeper.component.risk",
@@ -90,7 +90,7 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "box.disk_queue; disk.free_pct; optflow.fx_risk_reversal; producer.auto_disk_census; producer.auto_drawdown_alpha; producer.drawdown_alpha_miner",
+   "why": "disk.free_pct; optflow.fx_risk_reversal; box.disk_queue; producer.auto_disk_census; producer.auto_drawdown_alpha; producer.drawdown_alpha_miner",
    "gap": 0.3462
   },
   {
@@ -22310,7 +22310,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 2.4,
+   "value": 16.4,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -22350,7 +22350,7 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 2.4,
+   "value": 1.0,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",

@@ -27,7 +27,7 @@
   "outcome": "TOOK_TURN",
   "at_utc": "2026-12-05T04:42:52+00:00"
  },
- "heartbeat_utc": "2026-12-05T15:35:27+00:00",
+ "heartbeat_utc": "2026-12-05T15:50:30+00:00",
  "sweep_phase": {
   "pid": 6660,
   "sweep_started_utc": "2026-12-05T14:50:42+00:00",
@@ -101,22 +101,22 @@
      }
     },
     "build_shards": {
-     "samples": 201,
+     "samples": 285,
      "top": [
       {
        "stack": "threading.py:wait:373 < threading.py:wait:669 < _base.py:wait:299 < run_sharded_gauntlet.py:_admitted_wave:282 < run_sharded_gauntlet.py:dispatch:1468 < run_sharded_gauntlet.py:_timed_dispatch:4254",
-       "n": 201,
+       "n": 285,
        "share": 1.0
       }
      ],
      "process": {
-      "cpu_s": 83.6,
-      "page_faults": 4116303.0,
-      "read_bytes": 26364.0,
-      "write_bytes": 204468.0,
-      "sampled_s": 2000.0,
+      "cpu_s": 121.5,
+      "page_faults": 5892070.0,
+      "read_bytes": 37749.0,
+      "write_bytes": 281059.0,
+      "sampled_s": 2840.0,
       "rss_mb_max": 3665.2,
-      "cpu_share_of_wall": 0.042
+      "cpu_share_of_wall": 0.043
      }
     }
    }
@@ -124,15 +124,15 @@
   "shards": {
    "phase": "build",
    "total": 17,
-   "started": 14,
-   "done_ok": 6,
+   "started": 16,
+   "done_ok": 8,
    "failed": 0,
    "retries": 0,
    "running": 8,
-   "last_finish_epoch": 1796484675.49662,
-   "last_finish_utc": "2026-12-05T15:31:15+00:00",
-   "longest_shard_s": 1804.3,
-   "seconds_since_last_finish": 251.6,
+   "last_finish_epoch": 1796485787.696169,
+   "last_finish_utc": "2026-12-05T15:49:47+00:00",
+   "longest_shard_s": 2544.8,
+   "seconds_since_last_finish": 43.3,
    "stalled_hint": false,
    "stalled_hint_authority": "report_only"
   }
