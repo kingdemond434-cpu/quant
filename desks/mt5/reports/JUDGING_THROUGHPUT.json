@@ -1,21 +1,21 @@
 {
- "at": "2026-12-05T18:57:47+00:00",
+ "at": "2026-12-05T19:59:06+00:00",
  "status": "MEASURED",
  "box": {
   "cores": 18,
   "market_closed": true,
   "source": "GlobalMemoryStatusEx",
   "total_phys_mb": 98297,
-  "free_phys_mb": 48016,
+  "free_phys_mb": 49539,
   "commit_limit_mb": 262137,
-  "commit_free_mb": 133143,
+  "commit_free_mb": 143313,
   "cpu_source": "psutil",
-  "busy_other_cores": 11.86,
-  "busy_judge_cores": 4.61,
+  "busy_other_cores": 9.18,
+  "busy_judge_cores": 3.96,
   "cpu_sample_s": 1.0,
   "terminal_running": true,
   "gateway_running": true,
-  "n_python": 145,
+  "n_python": 131,
   "terminal_source": "psutil",
   "is_judging_box": true
  },
@@ -45,9 +45,9 @@
   "judge_env_torn_frames": 0,
   "judge_env_source": "GAUNTLET_PASSES.json",
   "source_at": "2026-12-05T18:39:59.127049+00:00",
-  "source_age_seconds": 1065.590258,
-  "file_at": "2026-12-05T18:43:19+00:00",
-  "file_age_seconds": 865.717329,
+  "source_age_seconds": 4745.641145,
+  "file_at": "2026-12-05T19:44:33+00:00",
+  "file_age_seconds": 871.768212,
   "discovered": 1270867,
   "depth_scope": "sweep",
   "judged_last_sweep": 3943,
@@ -74,7 +74,7 @@
   "shards_why": "the judge's fail-closed SHARD_PROTOCOL=2 partitions cell-local work across the measured worker allocation and computes program-level gates once on the union",
   "limiting_resource": "judge_value_at_risk",
   "stood_down": false,
-  "why": "cores 18 (reserved 0), memory 31, commit 86 at 768MB a worker; the binding one is judge_value_at_risk",
+  "why": "cores 18 (reserved 0), memory 32, commit 93 at 768MB a worker; the binding one is judge_value_at_risk",
   "baseline": {
    "workers": 10,
    "memory_budget_mb": 8192.0,
@@ -108,7 +108,8 @@
     "2026-12-05T17:14:12+00:00",
     "2026-12-05T17:47:25+00:00",
     "2026-12-05T18:11:23+00:00",
-    "2026-12-05T18:43:19+00:00"
+    "2026-12-05T18:43:19+00:00",
+    "2026-12-05T19:44:47+00:00"
    ],
    "baseline_vph": null,
    "hold_left": 2,
@@ -117,7 +118,7 @@
    "state_written": true
   },
   "fresh_budget_s": 5407.799999999999,
-  "fresh_budget_why": "task execution is unlimited; build step: measuring 5408s, 11 of 2 whole sweeps over 10.9 h",
+  "fresh_budget_why": "task execution is unlimited; build step: measuring 5408s, 12 of 2 whole sweeps over 11.9 h",
   "e10_build_cap": {
    "window_s": 43200.0,
    "overhead_s": 2183.9,
@@ -150,7 +151,7 @@
   "task_time_limit_basis": "schtasks"
  },
  "floor": {
-  "at": "2026-12-05T18:57:47+00:00",
+  "at": "2026-12-05T19:59:06+00:00",
   "status": "BELOW",
   "floor_first_verdicts_per_day": 100000,
   "first_verdicts_last_24h": 13666,
@@ -200,7 +201,7 @@
    "status": "FAILED",
    "minutes": 1,
    "task": "MT5-Gauntlet",
-   "next_run_before": "12/5/2026 7:58:00 PM",
+   "next_run_before": "12/5/2026 9:00:00 PM",
    "attempts": [
     "attempt 1: TimeoutExpired",
     "attempt 2: TimeoutExpired"
@@ -216,7 +217,7 @@
  "alarms": [],
  "rule": "throughput is raised from OUTSIDE the sealed gauntlet, never by editing it; the plan is floored at the sealed baseline so this organ can never throttle the judge; the live terminal always wins and standing down means returning to that baseline, not below it",
  "rate": {
-  "at": "2026-12-05T18:57:44+00:00",
+  "at": "2026-12-05T19:59:04+00:00",
   "status": "MEASURED",
   "verdicts": {
    "status": "MEASURED",
@@ -224,7 +225,7 @@
    "rows_unstamped": 0,
    "last_verdict_at": "2026-12-05T18:42:18+00:00",
    "counts": {
-    "1h": 7997,
+    "1h": 0,
     "24h": 39796,
     "7d": 49394,
     "build_step_lo": 39571,
@@ -232,7 +233,7 @@
    },
    "count_basis": "changed verdict events; unchanged retests do not append",
    "first_terminal_counts": {
-    "1h": 3052,
+    "1h": 0,
     "24h": 13666,
     "7d": 16788,
     "build_step_lo": 13443,
@@ -240,27 +241,27 @@
    },
    "first_terminal_cells": 886497,
    "first_terminal_per_hour": {
-    "1h": 3052.0,
+    "1h": 0.0,
     "24h": 569.417,
     "7d": 99.929
    },
    "per_hour": {
-    "1h": 7997.0,
+    "1h": 0.0,
     "24h": 1658.167,
     "7d": 294.012
    },
-   "resumed_from_row": 1931871,
+   "resumed_from_row": 1939868,
    "checkpoint": "saved"
   },
   "created": {
    "status": "MEASURED",
    "counts": {
-    "24h": 89385,
-    "7d": 134750
+    "24h": 95456,
+    "7d": 140821
    },
    "per_hour": {
-    "24h": 3724.375,
-    "7d": 802.083
+    "24h": 3977.333,
+    "7d": 838.22
    }
   },
   "verdicts_per_hour": 1658.167,
@@ -268,23 +269,27 @@
   "verdict_rate_basis": "changed verdict events, not total completed tests",
   "first_judged_per_day": 13666.0,
   "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
-  "coverage_backlog_fresh": true,
-  "created_per_day": 89385.0,
-  "backlog": 903216,
-  "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\JUDGE_COVERAGE.json totals.unjudged_total",
+  "coverage_backlog_fresh": false,
+  "created_per_day": 95456.0,
+  "backlog": "UNMEASURED",
+  "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
   "eta_to_drain": {
-   "status": "GROWING",
-   "hours": null,
-   "net_per_day": -75719.0,
-   "why": "the judge returns fewer verdicts an hour than the desk creates cells; the backlog cannot drain at this rate"
+   "status": "UNMEASURED",
+   "why": "JUDGE_COVERAGE.json: stale: 2.1h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
+   "missing_inputs": [
+    "JUDGE_COVERAGE.json",
+    "GAUNTLET_BACKPRESSURE.json"
+   ],
+   "unmeasured_readings": 1,
+   "unmeasured_since": "2026-12-05T19:59:04+00:00"
   },
   "workers_planned": 18,
   "workers_last_sweep": 1,
   "cores_basis": "fixed_reservation",
   "attempt": {
    "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-   "started_at": "2026-12-05T18:57:25+00:00",
-   "pid": 22608
+   "started_at": "2026-12-05T19:58:51+00:00",
+   "pid": 33508
   }
  },
  "blas_single_thread": {
@@ -308,7 +313,7 @@
    "why": "desks/mt5/data/JUDGE_BLAS_SINGLE_THREAD.json absent or not exactly {\"enabled\": true}: defaults"
   },
   "identity": {
-   "release_id": "bd50498b187a",
+   "release_id": "ab58c85cdd23",
    "cores": 18,
    "numpy": "2.5.3",
    "python": "3.14.0",
@@ -316,11 +321,11 @@
    "cpu": "AMD64 AMD64 Family 23 Model 1 Stepping 2, AuthenticAMD"
   }
  },
- "measure_seconds": 24.2,
+ "measure_seconds": 16.4,
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-05T18:57:25+00:00",
-  "pid": 22608
+  "started_at": "2026-12-05T19:58:51+00:00",
+  "pid": 33508
  },
- "seconds": 115.2
+ "seconds": 107.0
 }
