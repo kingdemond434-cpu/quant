@@ -2,78 +2,69 @@
     "state_flow":  "STALLED",
     "actions":  [
                     "FAILING MT5-MoatRecorder: last result 1 twice in a row -- re-run",
-                    "TASK CENSUS UNMEASURED: MT5-MoatRecorder could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-Universe could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 134.4h old -- delivery is broken, the desk is not idle | unpushed local commits: 1652 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-11-24T20:30:48.6470691+01:00 ABORT: BLOCKED_AUTH -- box state did not reach origin/claude/llm-auto-upgrade-verify-gcjac3 (no usable git credential)",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 61.5h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 390.3h old -- delivery is broken, the desk is not idle",
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 61.9h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is 0.0h old but origin\u0027s newest box-published state is 390.7h old -- delivery is broken, the desk is not idle",
                     "ALERTS NOT ARMED: STALLED pages reach no one"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "external_gauntlet.tree2.32352":  {
-                                                        "cpu":  529.890625,
-                                                        "at":  "2026-12-05T12:20:23.6839633+01:00"
-                                                    },
+                  "shadow_cycle.tree2.17956":  {
+                                                   "cpu":  18.46875,
+                                                   "at":  "2026-12-05T12:50:12.5288977+01:00"
+                                               },
                   "fail.MT5-MoatRecorder":  {
                                                 "cpu":  1,
-                                                "at":  "2026-12-05T12:20:23.6839633+01:00"
-                                            },
-                  "shadow_cycle.tree2.26952":  {
-                                                   "cpu":  50.375,
-                                                   "at":  "2026-12-05T12:20:23.6839633+01:00"
-                                               }
+                                                "at":  "2026-12-05T12:50:12.5288977+01:00"
+                                            }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  126.2,
+    "free_gb":  126.4,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  40552,
+                   "free_phys_mb":  18555,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  29444,
-                                          "name":  "causal_lab.py",
-                                          "commit_mb":  7252,
-                                          "rss_mb":  6211
+                                          "pid":  10424,
+                                          "name":  "merge_hypotheses.py",
+                                          "commit_mb":  17030,
+                                          "rss_mb":  15775
                                       },
                                       {
-                                          "pid":  13828,
-                                          "name":  "frontier_map.py",
-                                          "commit_mb":  6680,
-                                          "rss_mb":  98
+                                          "pid":  38684,
+                                          "name":  "mutation_yield.py",
+                                          "commit_mb":  12785,
+                                          "rss_mb":  12766
                                       },
                                       {
                                           "pid":  38880,
                                           "name":  "research_tree.py",
-                                          "commit_mb":  6322,
-                                          "rss_mb":  6084
+                                          "commit_mb":  9060,
+                                          "rss_mb":  98
                                       },
                                       {
                                           "pid":  14844,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  6094,
-                                          "rss_mb":  4874
+                                          "commit_mb":  7483,
+                                          "rss_mb":  6262
                                       },
                                       {
-                                          "pid":  23884,
-                                          "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  4773,
-                                          "rss_mb":  3572
+                                          "pid":  13828,
+                                          "name":  "frontier_map.py",
+                                          "commit_mb":  6689,
+                                          "rss_mb":  99
                                       },
                                       {
-                                          "pid":  10424,
-                                          "name":  "merge_hypotheses.py",
-                                          "commit_mb":  2937,
-                                          "rss_mb":  1882
+                                          "pid":  2008,
+                                          "name":  "model_zoo.py",
+                                          "commit_mb":  6585,
+                                          "rss_mb":  5814
                                       }
                                   ],
-                   "free_commit_mb":  115951
+                   "free_commit_mb":  87147
                },
     "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-05T11:26:56.5762853Z"
+    "checked_at":  "2026-12-05T11:51:25.6783275Z"
 }

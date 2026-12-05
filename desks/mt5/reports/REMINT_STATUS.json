@@ -1,5 +1,5 @@
 {
- "at": "2026-11-21T22:04:02+00:00",
+ "at": "2026-12-05T11:55:56+00:00",
  "attestation_in_force": {
   "version": "mt5-original-universal-10-v3-reserved-lockbox",
   "fingerprint": "7bec8da705e664a8",
@@ -15,8 +15,8 @@
   "version": "mt5-original-universal-10-v3-reserved-lockbox",
   "fingerprint": "7bec8da705e664a8",
   "differs_in": [],
-  "swept_at": "2026-11-21T19:43:11.526264+00:00",
-  "n": 12051,
+  "swept_at": "2026-12-05T07:48:11.393317+00:00",
+  "n": 13460,
   "restamped_not_rejudged": [],
   "undated_unmeasured": [],
   "pending_rejudge": 0,
@@ -28,8 +28,8 @@
   "version": "mt5-original-universal-10-v3-reserved-lockbox",
   "fingerprint": "7bec8da705e664a8",
   "differs_in": [],
-  "swept_at": "2026-11-10T07:52:43.192649+00:00",
-  "n": 11725,
+  "swept_at": "2026-11-22T06:38:04.689634+00:00",
+  "n": 13460,
   "restamped_not_rejudged": [],
   "undated_unmeasured": [],
   "pending_rejudge": 0,
@@ -43,33 +43,167 @@
  "enrolment_frozen": false,
  "authorized_runs": {
   "status": "MEASURED",
-  "n": 12051
+  "n": 13460
  },
- "certificates_pending_rejudge": 0,
- "queueable_cells": 0,
+ "certificates_pending_rejudge": 7,
+ "queueable_cells": 7,
  "not_queueable": [],
- "restamped_not_rejudged": [],
+ "restamped_not_rejudged": [
+  "external.USDJPY.session_range_breakout.rr=1.5_wb=12",
+  "external.USDJPY.session_range_breakout.rr=2.0_wb=12",
+  "external.USDJPY.session_range_breakout.rr=2.5_wb=12",
+  "external.XAUUSD.session_range_breakout.rr=1.5_wb=12",
+  "external.XAUUSD.session_range_breakout.rr=1.5_wb=8",
+  "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
+  "external.XAUUSD.session_range_breakout.rr=2.5_wb=12"
+ ],
+ "lockbox_restamped": [
+  "external.USDJPY.session_range_breakout.rr=1.5_wb=12",
+  "external.USDJPY.session_range_breakout.rr=2.0_wb=12",
+  "external.USDJPY.session_range_breakout.rr=2.5_wb=12",
+  "external.XAUUSD.session_range_breakout.rr=1.5_wb=12",
+  "external.XAUUSD.session_range_breakout.rr=1.5_wb=8",
+  "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
+  "external.XAUUSD.session_range_breakout.rr=2.5_wb=12"
+ ],
+ "restamp_holds": {
+  "status": "MEASURED",
+  "n": 5,
+  "oldest_held_since": "2026-12-03T05:42:31+00:00",
+  "clocks": [
+   {
+    "key": "USDJPY.asia#rr=2.5",
+    "certificate": "external.USDJPY.session_range_breakout.rr=2.5_wb=12",
+    "status": "PROMOTION CANDIDATE",
+    "n": 52,
+    "exp_r": 0.07753361726244747,
+    "held_since": "2026-12-03T13:33:26+00:00"
+   },
+   {
+    "key": "XAUUSD.asia",
+    "certificate": "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
+    "status": "HELD_REVIVED_UNCERTIFIED",
+    "n": 48,
+    "exp_r": 0.2588543077967426,
+    "held_since": "2026-12-03T05:44:56+00:00"
+   },
+   {
+    "key": "XAUUSD.asia#rr=1.5",
+    "certificate": "external.XAUUSD.session_range_breakout.rr=1.5_wb=12",
+    "status": "HELD_REVIVED_UNCERTIFIED",
+    "n": 48,
+    "exp_r": 0.24437834808164074,
+    "held_since": "2026-12-03T05:42:31+00:00"
+   },
+   {
+    "key": "XAUUSD.asia#rr=1.5_wait_bars=8",
+    "certificate": "external.XAUUSD.session_range_breakout.rr=1.5_wb=8",
+    "status": "HELD_REVIVED_UNCERTIFIED",
+    "n": 44,
+    "exp_r": 0.24989765562770241,
+    "held_since": "2026-12-03T05:42:51+00:00"
+   },
+   {
+    "key": "XAUUSD.asia#rr=2.5",
+    "certificate": "external.XAUUSD.session_range_breakout.rr=2.5_wb=12",
+    "status": "HELD_REVIVED_UNCERTIFIED",
+    "n": 48,
+    "exp_r": 0.29611051649101844,
+    "held_since": "2026-12-03T07:45:15+00:00"
+   }
+  ]
+ },
  "oldest_pending_since": null,
- "oldest_pending_age_hours": 0.0,
- "oldest_pending_evidence_at": null,
+ "oldest_pending_age_hours": null,
+ "oldest_pending_evidence_at": "2026-08-26T01:44:33+00:00",
  "sealed_patch_applied": true,
  "eta": {
-  "status": "NONE_PENDING",
-  "hours": 0.0
+  "status": "FRONT_OF_DOCKET",
+  "hours": 0.75,
+  "basis": "pending certificates / measured verdicts per hour; they are judged first, so the next sweep reaches them before any other cell",
+  "rate": {
+   "status": "MEASURED",
+   "verdicts_per_hour": 9.375,
+   "measured_at": "2026-12-05T11:01:26+00:00",
+   "backlog": "UNMEASURED",
+   "eta_to_drain": {
+    "status": "UNMEASURED",
+    "why": "JUDGE_COVERAGE.json: stale: 282.3h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
+    "missing_inputs": [
+     "JUDGE_COVERAGE.json",
+     "GAUNTLET_BACKPRESSURE.json"
+    ],
+    "unmeasured_readings": 20,
+    "unmeasured_since": "2026-12-02T16:06:29+00:00"
+   },
+   "source": "JUDGING_RATE.json verdicts_per_hour (24h window of the gate ledger)"
+  }
  },
  "frozen_at": null,
  "first_sweep_started_after_freeze": null,
- "last_sweep_started_at": "2026-11-21T19:54:13+00:00",
- "last_sweep_completed_at": "2026-11-21T19:31:59+00:00",
+ "last_sweep_started_at": "2026-12-05T10:52:05+00:00",
+ "last_sweep_completed_at": "2026-12-05T07:47:19+00:00",
  "reminted_at": null,
  "frozen_hours": 0.0,
- "breach": false,
- "breach_why": [],
+ "breach": true,
+ "breach_why": [
+  "7 row(s) carry the current attestation but were judged before it came into force (None): re-stamped, not re-judged"
+ ],
  "rule": "a certificate whose gates predate the attestation in force is re-JUDGED under it, at the front of the next sweep, never re-stamped; enrolment may stay frozen for at most one sweep",
  "applied": {
-  "queued": 0,
+  "queued": 7,
   "already_on_docket": 0,
   "priority": "C:\\opt\\quant\\desks\\mt5\\data\\hypotheses\\priority_remint.json"
  },
- "queued_cells": []
+ "queued_cells": [
+  {
+   "key": "external.USDJPY.session_range_breakout.rr=1.5_wb=12",
+   "symbol": "USDJPY",
+   "family": "session_range_breakout",
+   "cell_id": "USDJPY.session_range_breakout.rr=1.5_wb=12",
+   "identity_matches_certificate": true
+  },
+  {
+   "key": "external.USDJPY.session_range_breakout.rr=2.0_wb=12",
+   "symbol": "USDJPY",
+   "family": "session_range_breakout",
+   "cell_id": "USDJPY.session_range_breakout.rr=2.0_wb=12",
+   "identity_matches_certificate": true
+  },
+  {
+   "key": "external.USDJPY.session_range_breakout.rr=2.5_wb=12",
+   "symbol": "USDJPY",
+   "family": "session_range_breakout",
+   "cell_id": "USDJPY.session_range_breakout.rr=2.5_wb=12",
+   "identity_matches_certificate": true
+  },
+  {
+   "key": "external.XAUUSD.session_range_breakout.rr=1.5_wb=12",
+   "symbol": "XAUUSD",
+   "family": "session_range_breakout",
+   "cell_id": "XAUUSD.session_range_breakout.rr=1.5_wb=12",
+   "identity_matches_certificate": true
+  },
+  {
+   "key": "external.XAUUSD.session_range_breakout.rr=1.5_wb=8",
+   "symbol": "XAUUSD",
+   "family": "session_range_breakout",
+   "cell_id": "XAUUSD.session_range_breakout.rr=1.5_wb=8",
+   "identity_matches_certificate": true
+  },
+  {
+   "key": "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
+   "symbol": "XAUUSD",
+   "family": "session_range_breakout",
+   "cell_id": "XAUUSD.session_range_breakout.rr=2.0_wb=12",
+   "identity_matches_certificate": true
+  },
+  {
+   "key": "external.XAUUSD.session_range_breakout.rr=2.5_wb=12",
+   "symbol": "XAUUSD",
+   "family": "session_range_breakout",
+   "cell_id": "XAUUSD.session_range_breakout.rr=2.5_wb=12",
+   "identity_matches_certificate": true
+  }
+ ]
 }

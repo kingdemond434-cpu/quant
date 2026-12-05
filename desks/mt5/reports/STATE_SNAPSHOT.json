@@ -1,47 +1,41 @@
 {
- "at": "2026-12-05T11:48:23+00:00",
+ "at": "2026-12-05T12:03:23+00:00",
  "schema": 1,
  "scoreboard": {
-  "at": "2026-12-05T11:43:52+00:00",
+  "at": "2026-12-05T12:01:52+00:00",
   "counts": {
-   "BELOW": 845,
-   "UNMEASURED": 405,
+   "BELOW": 878,
+   "UNMEASURED": 399,
    "PARKED": 1,
-   "OK": 584
+   "OK": 753
   },
   "money_and_judge": [
    {
     "metric": "book_fresh.fusion",
-    "value": 377.1,
+    "value": 395.1,
     "status": "BELOW",
     "why": "age in minutes"
    },
    {
-    "metric": "verdicts_first_terminal.1h",
-    "value": 0,
-    "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 41 min old; floor 100k/day +25%/wk from 11-26"
-   },
-   {
     "metric": "verdicts_first_terminal.24h",
-    "value": 223,
+    "value": 572,
     "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 41 min old; floor 100k/day +25%/wk from 11-26"
+    "why": "JUDGING_THROUGHPUT.json 0 min old; floor 100k/day +25%/wk from 11-26"
    },
    {
     "metric": "judge.first_verdicts_24h",
-    "value": 223,
+    "value": 572,
     "status": "BELOW",
     "why": "100k floor (zuck 2026-12-04)"
    },
    {
     "metric": "judge.first_verdicts_per_day_vs_100k",
     "value": {
-     "24h": 223,
-     "1h_x24": 0,
+     "24h": 572,
+     "1h_x24": 8376,
      "before_24h": 473,
      "before_at": "2026-12-04T22:40Z",
-     "pct_of_target": 0.22,
+     "pct_of_target": 0.57,
      "ladder": [
       100000,
       200000,
@@ -51,25 +45,31 @@
      "next_rung": 100000
     },
     "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 41 min old; flat 100k target (zuck 2026-12-04)"
+    "why": "JUDGING_THROUGHPUT.json 0 min old; flat 100k target (zuck 2026-12-04)"
+   },
+   {
+    "metric": "verdicts_first_terminal.1h",
+    "value": 349,
+    "status": "BELOW",
+    "why": "JUDGING_THROUGHPUT.json 0 min old; floor 100k/day +25%/wk from 11-26"
    },
    {
     "metric": "candidates_created.24h",
-    "value": 6093,
+    "value": 9002,
     "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 41 min old; floor 100k/day +25%/wk from 11-26"
-   },
-   {
-    "metric": "producers.producing_share",
-    "value": 0.2977,
-    "status": "BELOW",
-    "why": "576 of 1935 clocked organs produced; 893 clocked-but-silent; 246 reach the pipeline"
+    "why": "JUDGING_THROUGHPUT.json 0 min old; floor 100k/day +25%/wk from 11-26"
    },
    {
     "metric": "producers.healthy_pct",
     "value": 29.98,
     "status": "BELOW",
     "why": "310 healthy of 1034 producers; idle STALE=339, DEAD=197, TIMEOUT=88, SILENT=11, ERROR=16"
+   },
+   {
+    "metric": "producers.producing_share",
+    "value": 0.3369,
+    "status": "BELOW",
+    "why": "654 of 1941 clocked organs produced; 821 clocked-but-silent; 246 reach the pipeline"
    },
    {
     "metric": "producers.idle_count",
@@ -131,16 +131,22 @@
     "why": "(symbol, chart) shard partition + tick tape resampled once per symbol/chart + bar_clock memo; families are still scored cell by cell (no vectorised family pass)"
    },
    {
+    "metric": "edges_live.e8",
+    "value": 2,
+    "status": "BELOW",
+    "why": "book keys ['gold_asia']"
+   },
+   {
+    "metric": "disk.free_pct",
+    "value": 10.44,
+    "status": "BELOW",
+    "why": "135 GB free of 1288 GB; PERMANENT disk guard 85%"
+   },
+   {
     "metric": "producers.retired_without_successor",
     "value": 3,
     "status": "BELOW",
     "why": "10 retired; without a live successor: culture_gap, srb_uncorrelated_sweep, statarb"
-   },
-   {
-    "metric": "disk.free_pct",
-    "value": 10.75,
-    "status": "BELOW",
-    "why": "138 GB free of 1288 GB; PERMANENT disk guard 85%"
    },
    {
     "metric": "log_growth.e8.today",
@@ -155,12 +161,6 @@
     "why": "UNMEASURED: no verdict row carries a regime label -- the judge does not yet re-judge failures per decision-time regime (judge stream); until it does the evolution loop retires nothing"
    },
    {
-    "metric": "executor.fusion_gateway",
-    "value": null,
-    "status": "UNMEASURED",
-    "why": "gateway passes; trading PARKED (GATEWAY_PAUSED, money withdrawn)"
-   },
-   {
     "metric": "heat.fusion",
     "value": {
      "resolved": 0.313558,
@@ -169,7 +169,7 @@
      "n_eff": 2.722
     },
     "status": "UNMEASURED",
-    "why": "age 377 min"
+    "why": "age 395 min"
    },
    {
     "metric": "log_growth.e8.30d",
@@ -263,13 +263,13 @@
    },
    {
     "metric": "book_fresh.e8",
-    "value": 8.7,
+    "value": 0.2,
     "status": "OK",
     "why": "age in minutes"
    },
    {
     "metric": "book_fresh.ftmo",
-    "value": 3.4,
+    "value": 3.1,
     "status": "OK",
     "why": "age in minutes"
    },
@@ -277,25 +277,25 @@
     "metric": "executor.e8",
     "value": "OK",
     "status": "OK",
-    "why": " (report 1 min old)"
+    "why": " (report 11 min old)"
    },
    {
     "metric": "executor.ftmo",
     "value": "MARKET_CLOSED",
     "status": "OK",
-    "why": "FX weekend close; the FTMO server clock is unreadable: a tick -11.76h off the box clock is not the server clock (not within 300s of a whole-hour offset) (report 3 min old)"
+    "why": "FX weekend close; the FTMO server clock is unreadable: a tick -12.09h off the box clock is not the server clock (not within 300s of a whole-hour offset) (report 1 min old)"
    },
    {
     "metric": "executor.ftmo_gold",
     "value": "MARKET_CLOSED",
     "status": "OK",
-    "why": "FX weekend close; the FTMO server clock is unreadable: a tick -11.77h off the box clock is not the server clock (not within 300s of a whole-hour offset) (report 3 min old)"
+    "why": "FX weekend close; the FTMO server clock is unreadable: a tick -12.10h off the box clock is not the server clock (not within 300s of a whole-hour offset) (report 1 min old)"
    },
    {
-    "metric": "edges_live.e8",
-    "value": 119,
+    "metric": "executor.fusion_gateway",
+    "value": 1.0,
     "status": "OK",
-    "why": "book keys ['gold_asia']"
+    "why": "gateway passes; trading PARKED (GATEWAY_PAUSED, money withdrawn)"
    },
    {
     "metric": "edges_live.ftmo",
@@ -313,12 +313,12 @@
     "metric": "judge.alarms",
     "value": [],
     "status": "OK",
-    "why": "JUDGING_THROUGHPUT.json 41 min old"
+    "why": "JUDGING_THROUGHPUT.json 0 min old"
    },
    {
     "metric": "judge.gate_verdict_digest_fresh_h",
     "value": {
-     "age_h": 4.06,
+     "age_h": 4.36,
      "ledger_newer_than_digest": true,
      "ledger_rows": 1900259
     },
@@ -448,17 +448,17 @@
  },
  "producers": {
   "swarm_this_pass": {
-   "calls_ok": 11,
+   "calls_ok": 9,
    "calls_failed": 5,
-   "ideas_written": 12,
+   "ideas_written": 18,
    "refusals": 0,
    "cooldowns": 5,
    "tuples_disabled": 5,
    "tuples_dark": 30,
-   "tuples_cooling": 43,
-   "tuples_lit": 143
+   "tuples_lit": 146,
+   "tuples_cooling": 40
   },
-  "swarm_calls_today": 674,
+  "swarm_calls_today": 682,
   "providers": {
    "openrouter": {
     "state": "LIT",
@@ -529,7 +529,7 @@
     "repair": "kept disabled on terms"
    }
   },
-  "producing_share": 0.2977
+  "producing_share": 0.3369
  },
  "live_fills_tail": [
   {
@@ -677,20 +677,8 @@
   {
    "key": "row:book_fresh.fusion",
    "component": "execution",
-   "what": "book_fresh.fusion = 377.1 (target <= 120 min)",
+   "what": "book_fresh.fusion = 395.1 (target <= 120 min)",
    "elog_bp_day": 29.82
-  },
-  {
-   "key": "row:box.disk_queue",
-   "component": "risk",
-   "what": "box.disk_queue = {\"now\": 36.9095, \"mean_5m\": 72.609, \"p95_5m\": 143.6509, \"max_1h\": 819.703, \"sec_per_xfer_5m\": 0.056, \"xfers_per_s_5m\": 1 (target <= 4.0 (5-min ",
-   "elog_bp_day": 24.85
-  },
-  {
-   "key": "row:allocator.evolution",
-   "component": "judge",
-   "what": "allocator.evolution = {\"variants_tested_24h\": 953, \"adopted_columns\": 71, \"last_adoption\": \"2026-12-05T10:47:50+00:00\", \"live_columns\": 136} (target >= 1 varian",
-   "elog_bp_day": 14.91
   },
   {
    "key": "row:brain.ideas_survived_judge",
@@ -701,7 +689,13 @@
   {
    "key": "row:component.ftmo-executor",
    "component": "execution",
-   "what": "component.ftmo-executor = {\"state\": \"failing\", \"last_output\": \"2026-12-05T11:45:32+00:00\"} (target producing)",
+   "what": "component.ftmo-executor = {\"state\": \"failing\", \"last_output\": \"2026-12-05T12:00:32+00:00\"} (target producing)",
+   "elog_bp_day": 14.91
+  },
+  {
+   "key": "row:convert.untestable_in",
+   "component": "judge",
+   "what": "convert.untestable_in = {\"cells\": 51042, \"by_reason\": {\"no_economic_prior\": 70, \"untradeable_symbol\": 21199, \"no_signals\": 15583, \"short_history (target 0)",
    "elog_bp_day": 14.91
   },
   {
@@ -719,7 +713,7 @@
   {
    "key": "disk:free",
    "component": "risk",
-   "what": "disk free 10.75% < 15%",
+   "what": "disk free 10.44% < 15%",
    "elog_bp_day": 14.88
   },
   {
@@ -731,38 +725,32 @@
   {
    "key": "row:judge.first_verdicts_24h",
    "component": "judge",
-   "what": "judge.first_verdicts_24h = 223 (target 100000)",
-   "elog_bp_day": 14.88
+   "what": "judge.first_verdicts_24h = 572 (target 100000)",
+   "elog_bp_day": 14.83
   },
   {
    "key": "row:judge.first_verdicts_per_day_vs_100k",
    "component": "judge",
-   "what": "judge.first_verdicts_per_day_vs_100k = {\"24h\": 223, \"1h_x24\": 0, \"before_24h\": 473, \"before_at\": \"2026-12-04T22:40Z\", \"pct_of_target\": 0.22, \"ladder\": [100000, ",
-   "elog_bp_day": 14.88
+   "what": "judge.first_verdicts_per_day_vs_100k = {\"24h\": 572, \"1h_x24\": 8376, \"before_24h\": 473, \"before_at\": \"2026-12-04T22:40Z\", \"pct_of_target\": 0.57, \"ladder\": [1000 ",
+   "elog_bp_day": 14.83
   },
   {
    "key": "task:MT5-MoatRecorder-Watchdog",
    "component": "risk",
    "what": "MT5-MoatRecorder-Watchdog last result 1",
-   "elog_bp_day": 14.76
+   "elog_bp_day": 14.78
   },
   {
    "key": "row:candidates_created.24h",
    "component": "judge",
-   "what": "candidates_created.24h = 6093 (target 125000)",
-   "elog_bp_day": 14.18
-  },
-  {
-   "key": "row:box.reserved_cores_busy_pct",
-   "component": "allocator",
-   "what": "box.reserved_cores_busy_pct = {\"reserved\": [0, 1], \"busy_pct_5m\": 91.7, \"allocator_cores_busy_pct_5m\": 99.4, \"enabled\": true} (target < 80.0% (5-min mean))",
-   "elog_bp_day": 11.63
+   "what": "candidates_created.24h = 9002 (target 125000)",
+   "elog_bp_day": 13.84
   },
   {
    "key": "logsig:MT5-Gateway:e51794a3b6",
    "component": "execution",
    "what": "MT5-Gateway.log: FileNotFoundError: [WinError N] The system cannot find the file specified: S\r",
-   "elog_bp_day": 10.39
+   "elog_bp_day": 10.41
   },
   {
    "key": "row:component.fusion-allocator",
@@ -771,21 +759,27 @@
    "elog_bp_day": 9.94
   },
   {
-   "key": "row:regime.conditional_live",
-   "component": "allocator",
-   "what": "regime.conditional_live = {\"model_live\": false, \"on_now\": 83, \"idle_now\": 14} (target the ex-ante regime-conditional model live (beats the allocator OOS))",
+   "key": "row:edges_live.e8",
+   "component": "execution",
+   "what": "edges_live.e8 = 2 (target >= 3 independent mechanisms)",
    "elog_bp_day": 9.94
   },
   {
-   "key": "row:decay.columns_covered",
-   "component": "execution",
-   "what": "decay.columns_covered = {\"prop\": 97, \"prop_live\": 139, \"fusion_decay_monitor\": 87} (target every live prop column)",
-   "elog_bp_day": 9.01
+   "key": "row:regime.conditional_live",
+   "component": "allocator",
+   "what": "regime.conditional_live = {\"model_live\": false, \"on_now\": 83, \"idle_now\": 16} (target the ex-ante regime-conditional model live (beats the allocator OOS))",
+   "elog_bp_day": 9.94
   },
   {
    "key": "judge:no_regime_rejudge",
    "component": "judge",
    "what": "failures are not re-judged per regime (vol, trend/range, risk-on/off, rates, session, macro state)",
+   "elog_bp_day": 8.97
+  },
+  {
+   "key": "row:box.disk_queue",
+   "component": "risk",
+   "what": "box.disk_queue = {\"now\": 22.7627, \"mean_5m\": 9.774, \"p95_5m\": 19.729, \"max_1h\": 22.763, \"sec_per_xfer_5m\": 0.006, \"xfers_per_s_5m\": 2267. (target <= 4.0 (5-min ",
    "elog_bp_day": 8.97
   },
   {
@@ -801,10 +795,16 @@
    "elog_bp_day": 8.96
   },
   {
-   "key": "task:MT5-MergeDocket",
-   "component": "judge",
-   "what": "MT5-MergeDocket last result 75",
-   "elog_bp_day": 8.86
+   "key": "row:decay.columns_covered",
+   "component": "execution",
+   "what": "decay.columns_covered = {\"prop\": 99, \"prop_live\": 139, \"fusion_decay_monitor\": 87} (target every live prop column)",
+   "elog_bp_day": 8.58
+  },
+  {
+   "key": "row:box.reserved_cores_busy_pct",
+   "component": "allocator",
+   "what": "box.reserved_cores_busy_pct = {\"reserved\": [0, 1], \"busy_pct_5m\": 88.2, \"allocator_cores_busy_pct_5m\": 99.8, \"enabled\": true} (target < 80.0% (5-min mean))",
+   "elog_bp_day": 8.15
   },
   {
    "key": "plan:a149895b69",
