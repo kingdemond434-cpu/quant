@@ -5,16 +5,19 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 301.35,
- "generated_utc": "2026-12-05T10:30:40+00:00",
+ "elapsed_s": 2546.85,
+ "generated_utc": "2026-12-05T11:50:06+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
    "added_by": "claude:conversion-lanes",
    "kind": "alt_generation",
    "name": "alt_generation",
+   "parked_at": null,
    "refine": true,
+   "refine_retest_at": null,
    "refine_verdict": "UNMEASURED",
+   "retest_at": null,
    "status": "ACTIVE",
    "template": "alt_catalog_v1",
    "weight": 1.0,
@@ -25,7 +28,10 @@
    "added_by": "claude:conversion-lanes",
    "kind": "data_discovery",
    "name": "data_discovery",
+   "parked_at": null,
    "refine": true,
+   "refine_retest_at": null,
+   "retest_at": null,
    "status": "PLACEHOLDER",
    "template": "data_discovery_v1",
    "weight": 1.0
@@ -35,8 +41,11 @@
    "added_by": "claude:conversion-lanes",
    "kind": "translate",
    "name": "translator",
+   "parked_at": null,
    "refine": false,
+   "refine_retest_at": null,
    "refine_verdict": "UNMEASURED",
+   "retest_at": null,
    "status": "ACTIVE",
    "template": "translate_v1",
    "weight": 1.0,
@@ -47,7 +56,10 @@
    "added_by": "claude:conversion-lanes",
    "kind": "feedback",
    "name": "judge_feedback",
+   "parked_at": null,
    "refine": false,
+   "refine_retest_at": null,
+   "retest_at": null,
    "status": "ACTIVE",
    "template": "feedback_v1",
    "weight": 1.0
@@ -57,8 +69,11 @@
    "added_by": "claude:conversion-lanes",
    "kind": "near_miss",
    "name": "near_miss",
+   "parked_at": null,
    "refine": false,
+   "refine_retest_at": null,
    "refine_verdict": "UNMEASURED",
+   "retest_at": null,
    "status": "ACTIVE",
    "template": "near_miss_v1",
    "weight": 1.0,
@@ -69,7 +84,10 @@
    "added_by": "claude:conversion-lanes",
    "kind": "critic",
    "name": "redundancy_critic",
+   "parked_at": null,
    "refine": false,
+   "refine_retest_at": null,
+   "retest_at": null,
    "status": "ACTIVE",
    "template": "critic_v1",
    "weight": 1.0
@@ -79,8 +97,11 @@
    "added_by": "claude:mathlab-llm-proposer",
    "kind": "math_proposer",
    "name": "math_proposer",
+   "parked_at": null,
    "refine": false,
+   "refine_retest_at": null,
    "refine_verdict": "UNMEASURED",
+   "retest_at": null,
    "status": "ACTIVE",
    "template": "math_proposer_v1",
    "weight": 1.0,
@@ -89,26 +110,29 @@
  ],
  "lanes": {
   "judge_feedback": {
-   "blocks_written": 0,
+   "blocks_written": 2,
    "seats": {
     "deepseek": {
-     "compiled_rows": 0,
+     "compiled_rows": 60,
      "died_of": "UNMEASURED",
-     "judged": "UNMEASURED",
-     "not_testable": {},
+     "judged": 148,
+     "not_testable": {
+      "DEFAULTS_ONLY": 10,
+      "PROSE_ONLY": 2
+     },
      "producer_keys": [
       "deepseek",
       "deepseek_cycle",
       "deepseek_lab"
      ],
      "reach": "REACHING",
-     "survived": "UNMEASURED",
-     "testable_rows": 0
+     "survived": 0,
+     "testable_rows": 48
     },
     "kimi_hunt": {
      "compiled_rows": 0,
      "died_of": "UNMEASURED",
-     "judged": "UNMEASURED",
+     "judged": 1,
      "not_testable": {},
      "producer_keys": [
       "kimi",
@@ -117,7 +141,7 @@
       "kimi_k3_deep_forest"
      ],
      "reach": "REACHING",
-     "survived": "UNMEASURED",
+     "survived": 0,
      "testable_rows": 0
     }
    }
@@ -158,11 +182,9 @@
   "near_miss": {
    "calls": 0,
    "exotic_untradable_set_aside": 0,
-   "parents": 2,
+   "parents": 0,
    "roster": "READ",
-   "skipped": {
-    "budget": 2
-   }
+   "skipped": {}
   },
   "redundancy_critic": {
    "model": "none (deterministic by design)",
@@ -177,31 +199,25 @@
   },
   "translator": {
    "by_input": {
-    "compiler_prose": 3762,
+    "compiler_prose": 2779,
     "registry_sandbox": 1869
    },
-   "calls": 2,
-   "dropped": {
-    "model_skipped": 20,
-    "not_testable:DEFAULTS_ONLY": 20,
-    "unread_keys": 12
-   },
+   "calls": 0,
+   "dropped": {},
    "errors": [],
    "exotic_untradable_set_aside": 1222,
-   "inputs": 5631,
+   "inputs": 4648,
    "lake": "READ",
-   "llm_queue": 5631,
-   "models": {
-    "hcnsec/glm-5.3": 2
-   },
-   "pending": 5631,
+   "llm_queue": 4616,
+   "models": {},
+   "pending": 4616,
    "registry": "READ"
   }
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 2,
-   "outputs": 0
+   "inputs": 4,
+   "outputs": 2
   },
   "math_proposer": {
    "dropped": 0,
@@ -220,7 +236,7 @@
   },
   "translator": {
    "dropped": 52,
-   "inputs": 5631,
+   "inputs": 10247,
    "outputs": 0,
    "proposals": 0
   }

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05T12:11:26+00:00",
-  "configured_sleeves": 1437,
-  "represented_sleeves": 1437,
+  "updated_at": "2026-12-05T12:31:19+00:00",
+  "configured_sleeves": 1440,
+  "represented_sleeves": 1440,
   "certified_sleeves_total": 6135,
   "certified_canon_total": 13460,
   "certified_excluded": {
@@ -12,17 +12,17 @@
   },
   "certified_non_exotic_total": 6135,
   "clock_rotation": {
-    "at": "2026-12-05T12:09:57+00:00",
+    "at": "2026-12-05T12:28:05+00:00",
     "n_clocks": 5935,
-    "reached_this_pass": 54,
-    "rows_reached": 54,
+    "reached_this_pass": 61,
+    "rows_reached": 61,
     "pass_complete": false,
-    "never_evaluated": 4209,
+    "never_evaluated": 4176,
     "budget_s": 600.0,
-    "elapsed_s": 601.9,
-    "est_passes_per_full_rotation": 110,
-    "oldest_age_h": 430.135,
-    "median_age_h": 62.868,
+    "elapsed_s": 621.4,
+    "est_passes_per_full_rotation": 98,
+    "oldest_age_h": 430.438,
+    "median_age_h": 63.134,
     "next_cursor_symbol": "GBPCAD",
     "priority_source": "FORWARD_SLOT_RANKER.json at 2026-12-02T17:29:18.532602+00:00 (12360 ranked clocks)",
     "excluded": {
@@ -42,13 +42,13 @@
     "n_missing": 0,
     "missing_by_reason": {}
   },
-  "forward_clocks_total": 1437,
+  "forward_clocks_total": 1440,
   "certificate_basis": "reports/UNIVERSAL_SURVIVORS.json exact ten-gate policy",
-  "n_distinct_param_hashes": 760,
+  "n_distinct_param_hashes": 762,
   "n_mechanisms": 18,
   "retired_shadow_sleeves": 167,
   "quarantined_uncertified_candidates": 0,
-  "sleeves_with_forward_trades": 328,
+  "sleeves_with_forward_trades": 331,
   "zero_trade_clocks": {
     "count": 1109,
     "by_status": {
@@ -60,7 +60,7 @@
       "PROMOTION CANDIDATE": 588
     },
     "age_measured": 1109,
-    "median_age_days": 2.776,
+    "median_age_days": 2.79,
     "mature_14d_without_trade": 85,
     "fresh_attempts": 15,
     "naturally_inactive": 0,
@@ -111,104 +111,101 @@
   },
   "evidence_blocked_sleeves": 1109,
   "missing_sleeves": [
-    "4531 certified sleeve(s)"
+    "4528 certified sleeve(s)"
   ],
   "errors": {},
-  "seconds": 2564.009,
+  "seconds": 971.786,
   "stage_seconds": {
     "scalp_bar_refresh": 0.0,
-    "external_state_reconcile": 67.9,
-    "legacy_shadow": 2407.4,
-    "scalp_shadow": 11.0,
-    "qquant_shadow": 2.0,
-    "exotic_archive": 6.8,
-    "promoter": 0.0
+    "external_state_reconcile": 1.7,
+    "legacy_shadow": 777.0,
+    "scalp_shadow": 16.2,
+    "qquant_shadow": 2.2,
+    "exotic_archive": 4.4,
+    "promoter": 157.7
   },
   "engine_profile": {
-    "seconds": 2330.4,
-    "rows_timed": 54,
+    "seconds": 276.2,
+    "rows_timed": 26,
     "phase_seconds": {
-      "backtest": 4.7,
-      "fetch": 127.7,
+      "backtest": 1.9,
+      "fetch": 44.1,
       "resolve": 0.0,
-      "signals": 8.6
+      "signals": 2.3
     },
     "phase_calls": {
-      "backtest": 50,
-      "fetch": 2,
-      "resolve": 54,
-      "signals": 54
+      "backtest": 10,
+      "fetch": 1,
+      "resolve": 26,
+      "signals": 26
     },
     "reused": {},
     "family_seconds": {
-      "formula": 444.9,
-      "clock_transition": 105.8,
-      "turn_of_month": 3.9
+      "formula": 117.3
     },
     "chart_seconds": {
-      "M30": 436.9,
-      "M15": 117.7
+      "M30": 117.3
     },
     "slowest_rows": [
       {
-        "key": "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-        "seconds": 96.38
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 46.41
       },
       {
-        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-        "seconds": 43.77
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 10.49
       },
       {
-        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-        "seconds": 40.89
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=64_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 4.99
       },
       {
-        "key": "GBPCAD.clock_transition.asia@M30#entry_timing=delayed_execution_style=market_label=tokyo_open_session=asia_side=1_stamp_hour=0",
-        "seconds": 39.31
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 4.5
       },
       {
-        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-        "seconds": 22.96
-      },
-      {
-        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-        "seconds": 18.4
-      },
-      {
-        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-        "seconds": 17.29
-      },
-      {
-        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-        "seconds": 16.19
-      },
-      {
-        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-        "seconds": 16.03
-      },
-      {
-        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-        "seconds": 13.85
-      },
-      {
-        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-        "seconds": 11.95
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 4.0
       },
       {
         "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-        "seconds": 11.55
+        "seconds": 3.82
       },
       {
-        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-        "seconds": 11.33
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 3.79
       },
       {
-        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-        "seconds": 11.26
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 3.72
       },
       {
-        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-        "seconds": 9.56
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 3.52
+      },
+      {
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 3.26
+      },
+      {
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 3.19
+      },
+      {
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 2.99
+      },
+      {
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 2.39
+      },
+      {
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['max', 'spread', 2]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 1.89
+      },
+      {
+        "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 1.78
       }
     ]
   },
