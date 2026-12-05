@@ -27,7 +27,7 @@
   "outcome": "TOOK_TURN",
   "at_utc": "2026-12-05T04:42:52+00:00"
  },
- "heartbeat_utc": "2026-12-05T07:54:29+00:00",
+ "heartbeat_utc": "2026-12-05T08:07:02+00:00",
  "sweep_phase": {
   "pid": 35512,
   "sweep_started_utc": "2026-12-05T07:49:46+00:00",
@@ -36,60 +36,64 @@
   "phase_started_utc": "2026-12-05T07:49:46+00:00",
   "plan_steps": {
    "lane_and_docket": 69.6,
-   "docket_grouping": 103.4
+   "docket_grouping": 103.4,
+   "gate0": 111.3,
+   "preflight": 187.4,
+   "cache_prune": 360.8
   },
-  "plan_step": "gate0",
-  "plan_step_started_utc": "2026-12-05T07:52:39+00:00",
+  "plan_step": "order",
+  "plan_step_started_utc": "2026-12-05T08:03:38+00:00",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 19,
+     "samples": 91,
      "top": [
+      {
+       "stack": "__init__.py:unlink:1047 < external_gauntlet.py:_bounded_cache_prune:2241 < external_gauntlet.py:main:4075 < external_gauntlet.py:run_sharded:5765 < run_sharded_gauntlet.py:_sweep_logged:4116 < run_sharded_gauntlet.py:_sweep_once:3903",
+       "n": 34,
+       "share": 0.374
+      },
+      {
+       "stack": "__init__.py:exists:676 < external_gauntlet.py:symbol_is_tradeable:953 < external_gauntlet.py:partition_at_economic_prior:999 < external_gauntlet.py:main:4033 < external_gauntlet.py:run_sharded:5765 < run_sharded_gauntlet.py:_sweep_logged:4116",
+       "n": 7,
+       "share": 0.077
+      },
       {
        "stack": "external_gauntlet.py:refill:3848 < external_gauntlet.py:iter_json_array:3882 < external_gauntlet.py:main:3925 < external_gauntlet.py:run_sharded:5765 < run_sharded_gauntlet.py:_sweep_logged:4116 < run_sharded_gauntlet.py:_sweep_once:3903",
        "n": 5,
-       "share": 0.263
+       "share": 0.055
       },
       {
        "stack": "external_gauntlet.py:refill:3848 < external_gauntlet.py:iter_json_array:3882 < external_gauntlet.py:main:3977 < external_gauntlet.py:run_sharded:5765 < run_sharded_gauntlet.py:_sweep_logged:4116 < run_sharded_gauntlet.py:_sweep_once:3903",
        "n": 5,
-       "share": 0.263
+       "share": 0.055
       },
       {
-       "stack": "encoder.py:iterencode:261 < encoder.py:encode:200 < __init__.py:dumps:238 < external_gauntlet.py:main:3988 < external_gauntlet.py:run_sharded:5765 < run_sharded_gauntlet.py:_sweep_logged:4116",
-       "n": 2,
-       "share": 0.105
-      },
-      {
-       "stack": "job_lock.py:_median_free:571 < job_lock.py:exclusive_job:592 < contextlib.py:__enter__:141 < external_gauntlet.py:run_sharded:5754 < run_sharded_gauntlet.py:_sweep_logged:4116 < run_sharded_gauntlet.py:_sweep_once:3903",
-       "n": 2,
-       "share": 0.105
-      },
-      {
-       "stack": "__init__.py:exists:676 < external_gauntlet.py:symbol_is_tradeable:953 < external_gauntlet.py:partition_at_economic_prior:999 < external_gauntlet.py:main:4033 < external_gauntlet.py:run_sharded:5765 < run_sharded_gauntlet.py:_sweep_logged:4116",
-       "n": 1,
-       "share": 0.053
+       "stack": "__init__.py:open:776 < __init__.py:read_text:792 < family_policy.py:banned_families:86 < family_policy.py:family_banned:102 < external_gauntlet.py:main:4170 < external_gauntlet.py:run_sharded:5765",
+       "n": 3,
+       "share": 0.033
       }
      ],
      "process": {
-      "cpu_s": 153.5,
-      "page_faults": 6244250.0,
-      "read_bytes": 5112713829.0,
-      "write_bytes": 47966.0,
-      "sampled_s": 180.0,
-      "rss_mb_max": 3461.7,
-      "cpu_share_of_wall": 0.853
+      "cpu_s": 619.9,
+      "page_faults": 9677229.0,
+      "read_bytes": 7204039838.0,
+      "write_bytes": 62971807.0,
+      "sampled_s": 900.0,
+      "rss_mb_max": 6310.8,
+      "cpu_share_of_wall": 0.689
      }
     }
    }
   },
   "plan_counts": {
    "docket_rows": 1883748,
-   "unique_cells": 1883328
+   "unique_cells": 1883328,
+   "gate0_advance": 1862059
   },
-  "plan_last_marker": "Unique cells to evaluate: 1883328"
+  "plan_last_marker": "CACHE PRUNE: removed 186884 of 266819 examined in 360.8s (budget 600s, complete)"
  }
 }
