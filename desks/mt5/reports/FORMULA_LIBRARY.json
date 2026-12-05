@@ -1,6 +1,6 @@
 {
  "source": "formula_library",
- "generated_at": "2026-12-05T18:09:40+00:00",
+ "generated_at": "2026-12-05T19:22:45+00:00",
  "dry_run": false,
  "budget_s": 480.0,
  "family": "formula",
@@ -685,8 +685,8 @@
  },
  "bound": {
   "new_cells_per_pass": 500,
-  "judge_intake": 76,
-  "judge_intake_basis": "JUDGE_COVERAGE.json families.formula.quota = 76 at 2026-12-05T12:32:38+00:00",
+  "judge_intake": 77,
+  "judge_intake_basis": "JUDGE_COVERAGE.json families.formula.quota = 77 at 2026-12-05T17:51:17+00:00",
   "floor": 500,
   "rule": "max(judge's measured formula intake, floor): never below what the judge accepts"
  },
@@ -704,29 +704,33 @@
   "id_rule": "fl_ + sha256(formula_key|symbol|timeframe|horizon)[:24]"
  },
  "pass": {
-  "scanned": 231,
-  "new": 200,
+  "scanned": 303,
+  "new": 265,
   "already_charged": 0,
-  "unevaluable": 31,
+  "unevaluable": 38,
   "new_by_library": {
-   "gtja191": 85,
-   "alpha158": 88,
-   "alpha101": 27
+   "alpha158": 117,
+   "gtja191": 112,
+   "alpha101": 36
   },
   "unevaluable_by_reason": {
-   "mostly_nan": 22,
+   "mostly_nan": 29,
    "z_never_reaches_entry": 9
   },
   "symbols_with_new_cells": [
    "ADAUSD",
+   "AUDCAD",
    "AUDCHF",
    "AUDJPY",
    "AUDNZD",
    "AUDUSD",
    "AUS200",
    "AVAXUSD",
+   "BCHUSD",
+   "BNBUSD",
    "BTCUSD",
    "CA60",
+   "CADCHF",
    "CADJPY",
    "CHFJPY",
    "CHINAH",
@@ -740,18 +744,18 @@
    "EOSUSD",
    "ETHUSD",
    "EURAUD",
+   "EURCAD",
    "EURCHF",
-   "EURGBP",
    "EURJPY",
    "EURNZD",
    "EURUSD",
-   "EUSTX50",
    "FRA40",
    "GBPAUD",
    "GBPCAD",
    "GBPCHF",
    "GBPJPY",
    "GBPNZD",
+   "GBPUSD",
    "GER40",
    "HK50",
    "JPN225",
@@ -760,16 +764,16 @@
    "MATICUSD",
    "NAS100",
    "NETH25",
-   "NZDCAD",
    "NZDCHF",
+   "NZDJPY",
    "NZDUSD",
    "SOLUSD",
    "SOYBEAN",
-   "SUGAR",
    "SUGARRAW",
    "UK100",
    "UKCOCOA",
    "UKGILT",
+   "US2000",
    "US30",
    "US500",
    "USCOCOA",
@@ -783,13 +787,8 @@
    "XAGEUR",
    "XAGUSD",
    "XALUSD",
-   "XAUAUD",
-   "XAUEUR",
-   "XAUUSD",
    "XBRUSD",
    "XCUUSD",
-   "XLMUSD",
-   "XNGUSD",
    "XNIUSD",
    "XPBUSD",
    "XPDUSD",
@@ -797,40 +796,41 @@
    "XTIUSD",
    "XZNUSD"
   ],
-  "stop": "deadline_reserve",
-  "cursor_from": "fl_05729abf563d0c7e97d25d0a",
-  "cursor_to": "fl_063b7eb4b83ddeac79b04be9",
+  "stop": "budget_spent",
+  "cursor_from": "fl_063b7eb4b83ddeac79b04be9",
+  "cursor_to": "fl_077721d403ec39942cad762d",
   "donate_chunk": 100,
-  "chunk_s": 115.5,
+  "chunk_s": 42.8,
   "rule": "every donated cell is charged as a trial once, through family_donation's per-family tests_run (post chart x session expansion); a cell already in its ledger is skipped, never re-offered and never charged twice"
  },
  "donation": {
-  "offered": 200,
+  "offered": 265,
   "already_charged": 0,
   "incomplete": 0,
   "tests_run_by_family": {
-   "formula": 200
+   "formula": 265
   },
-  "tests_run_total": 200,
+  "tests_run_total": 265,
   "donated_by_family": {
-   "formula": 200
+   "formula": 265
   },
-  "donated_total": 200,
+  "donated_total": 265,
   "refused_wrong_lane": {
    "formula": 0
   },
   "files": [
-   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261205_1813_formula.json",
-   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261205_1815_formula.json"
+   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261205_1925_formula.json",
+   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261205_1928_formula.json",
+   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261205_1930_formula.json"
   ]
  },
- "trials_charged": 200,
+ "trials_charged": 265,
  "charged_by_library": {
-  "alpha101": 115,
-  "alpha158": 621,
-  "gtja191": 572
+  "alpha101": 151,
+  "alpha158": 738,
+  "gtja191": 684
  },
- "seconds": 432.2,
+ "seconds": 524.1,
  "volume_proxy": "every formula reading VOLUME/$volume reads the broker's TICK count (Fusion publishes no exchange volume); the cell's lineage carries volume_proxy='tick'",
  "live_yield": "UNMEASURED until the gauntlet judges the donated cells on the box's own bars"
 }
