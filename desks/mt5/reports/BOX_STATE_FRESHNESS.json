@@ -1,6 +1,6 @@
 {
   "schema": "box_state_freshness/1",
-  "measured_at": "2026-12-04T15:44:55+00:00",
+  "measured_at": "2026-12-04T21:13:20+00:00",
   "threshold_h": 6.0,
   "box_author": "Contabo",
   "age_h": null,
@@ -17,16 +17,16 @@
   },
   "stall_watch_alerts": {
     "status": "MEASURED",
-    "checked_at": "2026-12-04T15:33:53.2490816Z",
+    "checked_at": "2026-12-04T19:33:04.2288338Z",
     "state_flow": "STALLED",
     "state_flow_watch": "METER_SILENT",
     "alerts_armed": 0,
     "alerts_line": "ALERTS NOT ARMED: STALLED pages reach no one"
   },
-  "ref": null,
+  "ref": "refs/remotes/origin/claude/llm-auto-upgrade-verify-gcjac3",
   "published_paths": 0,
   "verdict": "UNMEASURED",
-  "why": "no git ref to read",
-  "box_state_age_reason": "UNMEASURED: no git ref to read",
+  "why": "no publisher allowlist at the ref",
+  "box_state_age_reason": "UNMEASURED: no publisher allowlist at the ref",
   "alerts_line": "ALERTS NOT ARMED: STALLED pages reach no one"
 }
