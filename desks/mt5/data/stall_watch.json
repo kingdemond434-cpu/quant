@@ -7,34 +7,46 @@
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "shadow_cycle.tree2.36072":  {
-                                                   "cpu":  1.890625,
-                                                   "at":  "2026-12-05T21:20:07.4975711+01:00"
-                                               },
                   "fail.MT5-MoatRecorder":  {
                                                 "cpu":  1,
-                                                "at":  "2026-12-05T21:20:07.4975711+01:00"
-                                            }
+                                                "at":  "2026-12-05T21:50:10.4959832+01:00"
+                                            },
+                  "shadow_cycle.tree2.31016":  {
+                                                   "cpu":  14.078125,
+                                                   "at":  "2026-12-05T21:50:10.4959832+01:00"
+                                               }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  116.8,
+    "free_gb":  117,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  46325,
+                   "free_phys_mb":  30687,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  25020,
-                                          "name":  "merge_hypotheses.py",
-                                          "commit_mb":  20094,
-                                          "rss_mb":  18800
+                                          "pid":  18332,
+                                          "name":  "python.exe",
+                                          "commit_mb":  31018,
+                                          "rss_mb":  492
                                       },
                                       {
-                                          "pid":  6136,
+                                          "pid":  25020,
+                                          "name":  "merge_hypotheses.py",
+                                          "commit_mb":  22591,
+                                          "rss_mb":  21258
+                                      },
+                                      {
+                                          "pid":  6020,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  6430,
-                                          "rss_mb":  5199
+                                          "commit_mb":  5095,
+                                          "rss_mb":  3874
+                                      },
+                                      {
+                                          "pid":  11848,
+                                          "name":  "prop_challenge_allocator.py",
+                                          "commit_mb":  4462,
+                                          "rss_mb":  3134
                                       },
                                       {
                                           "pid":  2620,
@@ -43,26 +55,14 @@
                                           "rss_mb":  2789
                                       },
                                       {
-                                          "pid":  10120,
-                                          "name":  "pf_allocator.py",
-                                          "commit_mb":  3099,
-                                          "rss_mb":  1638
-                                      },
-                                      {
-                                          "pid":  2788,
-                                          "name":  "swarm_producer.py",
-                                          "commit_mb":  2787,
-                                          "rss_mb":  1951
-                                      },
-                                      {
-                                          "pid":  8372,
-                                          "name":  "tier_s.py",
-                                          "commit_mb":  2525,
-                                          "rss_mb":  1461
+                                          "pid":  28772,
+                                          "name":  "model_zoo.py",
+                                          "commit_mb":  3308,
+                                          "rss_mb":  2237
                                       }
                                   ],
-                   "free_commit_mb":  142817
+                   "free_commit_mb":  93983
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-05T20:20:57.7686510Z"
+    "checked_at":  "2026-12-05T20:51:12.9803589Z"
 }

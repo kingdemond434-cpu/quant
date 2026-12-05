@@ -1,10 +1,10 @@
 {
  "schema": "pr_blockers/1",
- "at": "2026-12-02T19:24+00:00",
+ "at": "2026-12-05T20:41+00:00",
  "open": 619,
  "by_blocker": {
-  "UNMEASURED": 602,
-  "AUDIT_MISSING": 17
+  "UNMEASURED": 502,
+  "AUDIT_MISSING": 117
  },
  "prs": [
   {
@@ -341,1500 +341,1917 @@
    "title": "journal: Fusion USDJPY/EURUSD hand-add closed as superseded",
    "head": "2b04c10f9",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READ_FAILED"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1353,
    "title": "replay_child: replay the scenario's clock; sandbox the slip file, the loss latch and e8 ev",
    "head": "ee29c97f2",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READ_FAILED"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1352,
    "title": "Final terminal: one dashboard with Quant, Memecoin and Agents tabs (C row 14)",
    "head": "1099ceb0a",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READ_FAILED"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1351,
    "title": "Press-conference speech to text: per-minute policy tone, terms first (C row 48)",
    "head": "8fd63b213",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READ_FAILED"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1350,
    "title": "H3 causal prior: gate 1 requires the six-field EconomicPrior for new mechanisms; full_pipe",
    "head": "9a0a644b6",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "mt5-money-path",
+     "quality"
+    ]
    },
-   "gate": "READ_FAILED"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1349,
    "title": "MONEY PATH: spread-regime liquidity-stress state and a shadow-first entry-timing gate (C r",
    "head": "e839ac5ec",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1348,
    "title": "Conviction scaling: evidence strength x independent agreement, two-sided, shadow-first",
    "head": "6f31a6ef0",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1347,
    "title": "free_data: every fetch through the refused-hosts fence; BoJ RSS UNMEASURED (MONEY PATH)",
    "head": "7df41b1b2",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1346,
    "title": "Refuse SAFE, MAS, RBI, SARB and the BoJ on their own terms; fence every consumer",
    "head": "99faa60ef",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1345,
    "title": "Hurst/DFA regime-flip cells: rolling DFA state + regime_transition conditioner (money path",
    "head": "5bc2db0a2",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1344,
    "title": "Policy-document NLP (fenced on terms) and the retail-heavy cluster's exploration floor (ro",
    "head": "96bc9acb1",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "mt5-money-path",
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1343,
    "title": "Robots.txt reads fail closed through one shared reader",
    "head": "b5055987f",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1342,
    "title": "Refuse HKEX and SSE on their own terms; fence every consumer",
    "head": "cc4f3fb9e",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1341,
    "title": "China/HK structural state: CNH fix gap, band edge, Golden Week cells; Stock Connect fenced",
    "head": "049fe3024",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1340,
    "title": "CME margin events and KRX options flow fenced on terms; USDKRW KOSPI200-expiry state (rows",
    "head": "150f6ac55",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1339,
    "title": "First-print capture: primary-publisher first prints (BLS, Census), revisions kept apart",
    "head": "001ce97e4",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1338,
    "title": "Cboe put/call x VIX (build check row 72): fenced on Cboe's terms",
    "head": "e20a7545c",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1337,
    "title": "Deep forest: four statistics-office grounds with confirmed terms",
    "head": "a615b8b7b",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1336,
    "title": "Unknown-unknown lane: residual anomaly scan over the desk's own bars",
    "head": "df408bb4e",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1335,
    "title": "countries: HIBOR-SOFR carry (USDHKD), S$NEER band state (USDSGD), MAS statement event cell",
    "head": "f92fab4c9",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1334,
    "title": "organ_redteam: start the never-run NO_CLOCK organs once each, bounded, hourly",
    "head": "76e3887b6",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "mt5-money-path",
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1333,
    "title": "Docket priority: originality quota (H2), cross-source agreement (H4), information gain (H5",
    "head": "6dbd71c61",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1332,
    "title": "Hawkes tick-intensity and TDA fragility states as conditioners (build check rows 73, 119)",
    "head": "842f0b1cb",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1331,
    "title": "SEC fails-to-deliver squeeze state per US share CFD (event lane only)",
    "head": "483dbbf28",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1330,
    "title": "FRED refused on every route; USD liquidity read from its own publishers",
    "head": "000cdab3d",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1329,
    "title": "runtime_attestation self-heal: held organs stay out, bad sidecars pruned every pass",
    "head": "1671b1ad8",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1328,
    "title": "Zero-cell families: a measured cause for every never-mined live family; first cells where ",
    "head": "529a2f2f8",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1327,
    "title": "Release-calendar surprises for zero-claim regions: Eurostat, ONS, StatCan prints as point-",
    "head": "6e4c2a014",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1326,
    "title": "moat: split skew into broker zone offset, clock drift and quote staleness",
    "head": "f8c6a4fc1",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1323,
    "title": "FTMO: certified gold sleeves trade through the FTMO sleeve executor (every account fills e",
    "head": "1b52d9baf",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1322,
    "title": "Dormant clock sweep: gold london_am/afternoon re-judged at exact gateway spec, every dorma",
    "head": "dbb6f27f3",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1321,
    "title": "Dataset translator: map every dataset to the FX, index and commodity CFDs it moves, with n",
    "head": "368381c0f",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1320,
    "title": "Honest User-Agent everywhere: drop spoofed browser UAs, refuse Yahoo and the YouTube API, ",
    "head": "f064e4874",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1318,
    "title": "Macro surprise states: USDA export sales, EIA gas storage, TIC flows with a point-in-time ",
    "head": "4e50323d4",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1317,
    "title": "Spillover graph: Diebold-Yilmaz connectedness on desk bars, hourly leg (report only)",
    "head": "66f7cd658",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1316,
    "title": "Paid-data replicas: every paid dataset and terminal ranked hourly, plus job-postings and S",
    "head": "e9648128c",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1315,
    "title": "Formula library: GTJA-191 and Alpha158 as an hourly cell producer",
    "head": "2f894c3e2",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1314,
    "title": "ops: daily fills verdict per account, alarm on a market day with no entry",
    "head": "54203b9dd",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1313,
    "title": "Daily trading: USDJPY breakout opened on E8 (0.004) and FTMO (0.004 cap) in code; gold lon",
    "head": "4fd28b017",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1312,
    "title": "Daily per-account P&L explain and per-fill cost tape",
    "head": "3b01cc8f4",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "coverage-floor",
+     "mt5-money-path",
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1311,
    "title": "Supply-chain audit: daily, fail-closed, never a PR check; pin every Action to a SHA",
    "head": "1cd32c115",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1309,
    "title": "process_health: 0x800710E0 on a Running task is RESIDENT_RUNNING; past its limit is HUNG (",
    "head": "b0e2c1c9a",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1308,
    "title": "Gateway resident replaces a holder that stopped passing (Fusion silent since 10-30)",
    "head": "56d74e67a",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1307,
    "title": "Box self-repair: per-region deep forest production, a fault queue, no new log contracts",
    "head": "5b2344400",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1306,
    "title": "judge_coverage: record an unpublished intake pass; fail the box on a restamped report (re-",
    "head": "cdd52713b",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1305,
    "title": "judge_coverage: no exception text rides into the pass; the written report is tested",
    "head": "ca261a349",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1304,
    "title": "Birth fence: age a box-published report by its own stamp, not the checkout (re-cut of #500",
    "head": "73697cc7d",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1303,
    "title": "release: a GitHub 5xx is GitHub's outage, never a FAIL or a quarantine (re-cut of #498)",
    "head": "9a046f74e",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1302,
    "title": "process_health: per-task bad-read streaks; refused keep-alives read as live residents",
    "head": "1c0ecece3",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1301,
    "title": "Paperclip research company pilot, rebuilt on current LIVE (supersedes #1095)",
    "head": "b7d5e2d9b",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1300,
    "title": "source_fixer: 401/403/429/WAF is a hard stop held for a person (re-cut of #496)",
    "head": "aaa32713f",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1298,
    "title": "pr_blockers: mirror the gate's hold (fixes LIVE quality red)",
    "head": "0cd2d6e1a",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
+    "state": "green",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1297,
    "title": "release: a published state report needs no PROTECTED edit (re-cut of #492)",
    "head": "963fbcd0e",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1296,
    "title": "process_health: scheduler inventory from task XML, last-good cache with age, RED after 2 d",
    "head": "c53048b9a",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1295,
    "title": "fetch_tff: exact CFTC market names, off the money path (re-cut of #473)",
    "head": "e3542736a",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1294,
    "title": "Judge coverage: both writers stamp each attempt; a stale table names why (re-cut of #334)",
    "head": "63b952315",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1293,
    "title": "deepseek_packet: the hash ignores free RAM and free disk (flaky LIVE test)",
    "head": "e641cb501",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1292,
    "title": "Acceptance fix-forward: hop-4 gap blockers, durable owners, proof to close, complete_again",
    "head": "0bd153d82",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1291,
    "title": "judge_coverage: name lockbox_span_exceeds_history UNKNOWNs (re-cut of #293)",
    "head": "7d298ae90",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1290,
    "title": "Federal Register regulatory pressure index and effective-date clock",
    "head": "ba97c7a5d",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1289,
    "title": "Law gate: nothing outside the five core rules blocks a commit, push or CI",
    "head": "0f5f06322",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1288,
    "title": "Terms record per host, and the hourly unread-terms gap (LAWS 5e act 6, steps 1-3)",
    "head": "0105c5a8f",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "mt5-money-path",
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1287,
    "title": "adopt_guard: the box adopts what its own fast-lane classifier calls non-money",
    "head": "b67c8cc80",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1286,
    "title": "EIA hourly grid: demand surprise cells for gas and US indices, plus a live trigger",
    "head": "3015ec70e",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1285,
    "title": "send_alert: veto notices reach the box pager's existing ntfy topic",
    "head": "675d3a35c",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "coverage-floor",
+     "mt5-money-path",
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1284,
    "title": "Access router: robots and terms refuse the fetch (LAWS 5e act 6)",
    "head": "3df14856e",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1283,
    "title": "Macro-flow sources from their publishers; remaining FRED and SPDR doors fenced",
    "head": "9a4424012",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1282,
    "title": "Owner-permitted sources: seven publisher-gated feeds under the owner's attestation",
    "head": "e2d4d44d4",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1281,
    "title": "Breadth ports (non-money): reach hunt16, steer the sweep to never-mined families, factor-l",
    "head": "a5164e658",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1280,
    "title": "Onion forest: official .onion mirrors through a client-only local Tor",
    "head": "dff8c482f",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1279,
    "title": "Live wire: free real-time feeds every 2 minutes into the news stream",
    "head": "0229f81da",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1278,
    "title": "run_law_gate: the private HEAD checkout never writes the pusher's repository",
    "head": "9965f1384",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1277,
    "title": "Graveyard reflexivity: forward deaths as a crowding signal",
    "head": "208385f89",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1276,
    "title": "rebalance_interval: report-only chooser of the book's rebalance interval",
    "head": "26e8ffcf0",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1275,
    "title": "research: all 101 formulaic alphas as a causal panel, and 151 Trading Strategies as a seco",
    "head": "910a41fd0",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1274,
    "title": "CRO: publish the noon lane's state, RED on a failed launch, committee health and a daily P",
    "head": "ebfb622df",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1273,
    "title": "Never-judged families: fair_value_gap and the anti_* scalp twins become judgeable; ny_open",
    "head": "f3146dc82",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1269,
    "title": "infra fence: name live identifiers by sha256 instead of plain text",
    "head": "3a2385e27",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1267,
    "title": "audit-gate: a workflow_run run's gate job gets a group of its own",
    "head": "4ba298f24",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1265,
    "title": "ci: one LIVE run at a time, the newest next",
    "head": "2b063ee0d",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1264,
    "title": "Efficiency regime from the judge's failure map: dead zones, stand-down proposal, E[log W] ",
    "head": "47489831d",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "mt5-money-path",
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1262,
    "title": "Contract 54 box tasks that could stop unseen; read a rail-paused gateway as PAUSED",
    "head": "9d5959761",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "coverage-floor",
+     "mt5-money-path",
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1261,
    "title": "Publish sandbox evidence and organ censuses from the box, redacted at the producer",
    "head": "e5111d395",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "coverage-floor",
+     "mt5-money-path",
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1260,
    "title": "organ contract: Quant-WorkflowGate is judged on live-first's own pass",
    "head": "595091459",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "coverage-floor",
+     "mt5-money-path",
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1259,
    "title": "Translingual diffusion lag: local-language press lead over English, by lag bucket",
    "head": "4c104df52",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_PENDING"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "pending",
+    "jobs": [
+     "quality",
+     "mt5-money-path"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1258,
    "title": "Resolve generated and append-only PR conflicts mechanically",
    "head": "4ea01a793",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1257,
    "title": "install_unattended: -User for the SYSTEM adopter; owner steps split out",
    "head": "c4ed21d55",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "coverage-floor",
+     "mt5-money-path",
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1256,
    "title": "release authority: LEDGER_APPEND, Auditor ADOPT rows reach LIVE by PR (Level 2 B1)",
    "head": "82ee3e1bd",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1255,
    "title": "release authority: prove every LIVE writer converted before the ruleset applies (Level 2 B",
    "head": "038fd7c6a",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1253,
    "title": "box: the SYSTEM adopter applies merged installers itself",
    "head": "4ed990f56",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "coverage-floor",
+     "mt5-money-path",
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1252,
    "title": "desk-alerts relay: page on adoption lag and on unreadable ledger rows",
    "head": "d589535ae",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1251,
    "title": "adopt guard: skip one malformed ADOPT_CLEARS row loudly, never refuse every release",
    "head": "3f46443a7",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1250,
    "title": "Judge quota: trim the floor of families their own record shows exhausted",
    "head": "dd1029295",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1249,
    "title": "replay-shadow: judge PowerShell task installers by their own text",
    "head": "137a1d36d",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "mt5-money-path",
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1248,
    "title": "live-first rule 5: re-run cancelled runs on CLEARed heads",
    "head": "fc82823bf",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "coverage-floor"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1247,
    "title": "Judge floor reach and judging rate on LIVE (no T8)",
    "head": "43af67e90",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1246,
    "title": "Judge lockbox honesty on LIVE: no re-stamp without an independent held-out reading",
    "head": "43b8fbabc",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1245,
    "title": "Chinese-model swarm: lenses, runnable recipes, critic, near-miss mutation, scoreboard",
    "head": "a80fc80b7",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "coverage-floor",
+     "mt5-money-path",
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1243,
    "title": "memecoin_gate: mark a CLEARed, green, unfenced draft ready (never merge it)",
    "head": "3fcfabece",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "coverage-floor",
+     "mt5-money-path",
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1241,
    "title": "Geoint hazard cells + novel-style lanes N1/N2, rebuilt on LIVE with a fail-closed robots g",
    "head": "a6da1b9ef",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
+    "state": "green",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1240,
@@ -1849,7 +2266,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1238,
@@ -1864,7 +2281,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1236,
@@ -1879,7 +2296,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1235,
@@ -1894,7 +2311,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1234,
@@ -1909,7 +2326,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1231,
@@ -1924,7 +2341,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1229,
@@ -1939,7 +2356,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1225,
@@ -1954,7 +2371,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1224,
@@ -1969,7 +2386,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1222,
@@ -1984,7 +2401,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1221,
@@ -1999,7 +2416,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1219,
@@ -2014,7 +2431,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1218,
@@ -2029,7 +2446,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1217,
@@ -2044,7 +2461,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1212,
@@ -2059,7 +2476,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1211,
@@ -2074,7 +2491,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1204,
@@ -2089,7 +2506,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1202,
@@ -2104,7 +2521,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1199,
@@ -2119,7 +2536,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1197,
@@ -2134,7 +2551,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1191,
@@ -2149,7 +2566,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1187,
@@ -2164,7 +2581,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1185,
@@ -2179,7 +2596,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1182,
@@ -2194,7 +2611,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1181,
@@ -2209,7 +2626,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1179,
@@ -2224,7 +2641,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1178,
@@ -2239,7 +2656,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1176,
@@ -2254,7 +2671,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1175,
@@ -2269,7 +2686,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1174,
@@ -2284,7 +2701,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1173,
@@ -2299,7 +2716,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1171,
@@ -2314,7 +2731,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1169,
@@ -2329,7 +2746,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1168,
@@ -2344,7 +2761,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1167,
@@ -2359,7 +2776,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1165,
@@ -2374,7 +2791,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1164,
@@ -2389,7 +2806,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1163,
@@ -2404,7 +2821,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1159,
@@ -2419,7 +2836,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1151,
@@ -2434,7 +2851,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1150,
@@ -2449,7 +2866,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1149,
@@ -2464,7 +2881,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1148,
@@ -2479,7 +2896,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1147,
@@ -2494,7 +2911,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1146,
@@ -2509,7 +2926,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1143,
@@ -2524,7 +2941,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1142,
@@ -2539,7 +2956,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1140,
@@ -2554,7 +2971,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1139,
@@ -2569,7 +2986,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1137,
@@ -2584,7 +3001,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1136,
@@ -2599,7 +3016,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1135,
@@ -2614,7 +3031,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1134,
@@ -2629,7 +3046,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1131,
@@ -2644,7 +3061,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1128,
@@ -2659,7 +3076,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1127,
@@ -2674,7 +3091,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1126,
@@ -2689,7 +3106,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1125,
@@ -2704,7 +3121,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1124,
@@ -2719,7 +3136,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1123,
@@ -2734,7 +3151,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1122,
@@ -2749,7 +3166,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1121,
@@ -2764,7 +3181,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1119,
@@ -2779,7 +3196,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1118,
@@ -2794,7 +3211,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1116,
@@ -2809,7 +3226,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1115,
@@ -2824,7 +3241,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1114,
@@ -2839,7 +3256,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1112,
@@ -2854,7 +3271,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1111,
@@ -2869,7 +3286,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1108,
@@ -2884,7 +3301,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1099,
@@ -2899,7 +3316,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1097,
@@ -2914,7 +3331,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1094,
@@ -2929,7 +3346,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1093,
@@ -2944,7 +3361,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1092,
@@ -2959,7 +3376,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1086,
@@ -2974,7 +3391,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1085,
@@ -2989,7 +3406,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1083,
@@ -3004,7 +3421,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1080,
@@ -3019,7 +3436,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1079,
@@ -3034,7 +3451,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1077,
@@ -3049,7 +3466,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1076,
@@ -3064,7 +3481,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1075,
@@ -3079,7 +3496,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1074,
@@ -3094,7 +3511,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1073,
@@ -3109,7 +3526,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1072,
@@ -3124,7 +3541,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1071,
@@ -3139,7 +3556,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1070,
@@ -3154,7 +3571,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1068,
@@ -3169,7 +3586,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1067,
@@ -3184,7 +3601,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1066,
@@ -3199,7 +3616,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1064,
@@ -3214,7 +3631,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1063,
@@ -3229,7 +3646,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1062,
@@ -3244,7 +3661,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1060,
@@ -3259,7 +3676,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1058,
@@ -3274,7 +3691,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1056,
@@ -3289,7 +3706,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1055,
@@ -3304,7 +3721,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1054,
@@ -3319,7 +3736,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1053,
@@ -3334,7 +3751,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1051,
@@ -3349,7 +3766,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1050,
@@ -3364,7 +3781,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1049,
@@ -3379,7 +3796,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1048,
@@ -3394,7 +3811,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1047,
@@ -3409,7 +3826,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1046,
@@ -3424,7 +3841,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1045,
@@ -3439,7 +3856,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1044,
@@ -3454,7 +3871,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1043,
@@ -3469,7 +3886,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1042,
@@ -3484,7 +3901,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1040,
@@ -3499,7 +3916,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1039,
@@ -3514,7 +3931,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1038,
@@ -3529,7 +3946,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1037,
@@ -3544,7 +3961,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1035,
@@ -3559,7 +3976,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1034,
@@ -3574,7 +3991,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1033,
@@ -3589,7 +4006,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1031,
@@ -3604,7 +4021,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1030,
@@ -3619,7 +4036,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1029,
@@ -3634,7 +4051,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1028,
@@ -3649,7 +4066,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1027,
@@ -3664,7 +4081,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1026,
@@ -3679,7 +4096,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1025,
@@ -3694,7 +4111,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1022,
@@ -3709,7 +4126,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1021,
@@ -3724,7 +4141,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1020,
@@ -3739,7 +4156,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1019,
@@ -3754,7 +4171,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1018,
@@ -3769,7 +4186,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1017,
@@ -3784,7 +4201,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1015,
@@ -3799,7 +4216,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1014,
@@ -3814,7 +4231,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1013,
@@ -3829,7 +4246,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1012,
@@ -3844,7 +4261,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1011,
@@ -3859,7 +4276,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1010,
@@ -3874,7 +4291,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1009,
@@ -3889,7 +4306,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1008,
@@ -3904,7 +4321,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1007,
@@ -3919,7 +4336,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1004,
@@ -3934,7 +4351,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1003,
@@ -3949,7 +4366,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1002,
@@ -3964,7 +4381,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1001,
@@ -3979,7 +4396,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1000,
@@ -3994,7 +4411,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 999,
@@ -4009,7 +4426,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 998,
@@ -4024,7 +4441,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 997,
@@ -4039,7 +4456,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 996,
@@ -4054,7 +4471,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 995,
@@ -4069,7 +4486,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 994,
@@ -4084,7 +4501,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 991,
@@ -4099,7 +4516,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 990,
@@ -4114,7 +4531,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 989,
@@ -4129,7 +4546,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 987,
@@ -4144,7 +4561,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 986,
@@ -4159,7 +4576,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 985,
@@ -4174,7 +4591,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 983,
@@ -4189,7 +4606,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 981,
@@ -4204,7 +4621,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 979,
@@ -4219,7 +4636,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 978,
@@ -4234,7 +4651,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 977,
@@ -4249,7 +4666,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 973,
@@ -4264,7 +4681,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 971,
@@ -4279,7 +4696,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 969,
@@ -4294,7 +4711,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 968,
@@ -4309,7 +4726,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 967,
@@ -4324,7 +4741,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 965,
@@ -4339,7 +4756,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 964,
@@ -4354,7 +4771,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 963,
@@ -4369,7 +4786,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 962,
@@ -4384,7 +4801,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 961,
@@ -4399,7 +4816,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 959,
@@ -4414,7 +4831,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 958,
@@ -4429,7 +4846,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 957,
@@ -4444,7 +4861,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 956,
@@ -4459,7 +4876,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 955,
@@ -4474,7 +4891,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 954,
@@ -4489,7 +4906,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 952,
@@ -4504,7 +4921,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 951,
@@ -4519,7 +4936,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 950,
@@ -4534,7 +4951,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 949,
@@ -4549,7 +4966,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 948,
@@ -4564,7 +4981,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 947,
@@ -4579,7 +4996,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 946,
@@ -4594,7 +5011,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 945,
@@ -4609,7 +5026,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 943,
@@ -4624,7 +5041,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 942,
@@ -4639,7 +5056,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 941,
@@ -4654,7 +5071,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 940,
@@ -4669,7 +5086,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 939,
@@ -4684,7 +5101,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 938,
@@ -4699,7 +5116,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 936,
@@ -4714,7 +5131,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 935,
@@ -4729,7 +5146,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 934,
@@ -4744,7 +5161,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 932,
@@ -4759,7 +5176,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 931,
@@ -4774,7 +5191,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 930,
@@ -4789,7 +5206,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 928,
@@ -4804,7 +5221,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 926,
@@ -4819,7 +5236,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 925,
@@ -4834,7 +5251,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 924,
@@ -4849,7 +5266,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 923,
@@ -4864,7 +5281,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 922,
@@ -4879,7 +5296,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 921,
@@ -4894,7 +5311,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 920,
@@ -4909,7 +5326,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 919,
@@ -4924,7 +5341,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 918,
@@ -4939,7 +5356,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 917,
@@ -4954,7 +5371,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 915,
@@ -4969,7 +5386,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 914,
@@ -4984,7 +5401,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 913,
@@ -4999,7 +5416,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 912,
@@ -5014,7 +5431,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 911,
@@ -5029,7 +5446,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 909,
@@ -5044,7 +5461,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 907,
@@ -5059,7 +5476,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 904,
@@ -5074,7 +5491,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 903,
@@ -5089,7 +5506,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 900,
@@ -5104,7 +5521,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 899,
@@ -5119,7 +5536,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 896,
@@ -5134,7 +5551,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 895,
@@ -5149,7 +5566,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 894,
@@ -5164,7 +5581,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 892,
@@ -5179,7 +5596,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 890,
@@ -5194,7 +5611,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 887,
@@ -5209,7 +5626,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 886,
@@ -5224,7 +5641,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 885,
@@ -5239,7 +5656,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 884,
@@ -5254,7 +5671,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 883,
@@ -5269,7 +5686,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 882,
@@ -5284,7 +5701,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 881,
@@ -5299,7 +5716,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 880,
@@ -5314,7 +5731,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 879,
@@ -5329,7 +5746,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 878,
@@ -5344,7 +5761,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 876,
@@ -5359,7 +5776,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 875,
@@ -5374,7 +5791,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 874,
@@ -5389,7 +5806,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 873,
@@ -5404,7 +5821,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 871,
@@ -5419,7 +5836,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 870,
@@ -5434,7 +5851,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 869,
@@ -5449,7 +5866,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 868,
@@ -5464,7 +5881,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 866,
@@ -5479,7 +5896,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 860,
@@ -5494,7 +5911,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 859,
@@ -5509,7 +5926,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 858,
@@ -5524,7 +5941,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 857,
@@ -5539,7 +5956,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 854,
@@ -5554,7 +5971,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 853,
@@ -5569,7 +5986,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 852,
@@ -5584,7 +6001,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 848,
@@ -5599,7 +6016,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 847,
@@ -5614,7 +6031,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 846,
@@ -5629,7 +6046,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 845,
@@ -5644,7 +6061,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 844,
@@ -5659,7 +6076,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 843,
@@ -5674,7 +6091,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 842,
@@ -5689,7 +6106,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 840,
@@ -5704,7 +6121,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 837,
@@ -5719,7 +6136,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 835,
@@ -5734,7 +6151,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 834,
@@ -5749,7 +6166,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 833,
@@ -5764,7 +6181,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 832,
@@ -5779,7 +6196,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 830,
@@ -5794,7 +6211,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 828,
@@ -5809,7 +6226,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 827,
@@ -5824,7 +6241,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 825,
@@ -5839,7 +6256,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 824,
@@ -5854,7 +6271,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 822,
@@ -5869,7 +6286,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 821,
@@ -5884,7 +6301,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 820,
@@ -5899,7 +6316,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 819,
@@ -5914,7 +6331,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 818,
@@ -5929,7 +6346,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 817,
@@ -5944,7 +6361,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 816,
@@ -5959,7 +6376,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 815,
@@ -5974,7 +6391,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 814,
@@ -5989,7 +6406,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 813,
@@ -6004,7 +6421,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 809,
@@ -6019,7 +6436,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 807,
@@ -6034,7 +6451,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 806,
@@ -6049,7 +6466,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 805,
@@ -6064,7 +6481,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 804,
@@ -6079,7 +6496,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 803,
@@ -6094,7 +6511,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 801,
@@ -6109,7 +6526,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 800,
@@ -6124,7 +6541,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 797,
@@ -6139,7 +6556,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 793,
@@ -6154,7 +6571,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 788,
@@ -6169,7 +6586,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 785,
@@ -6184,7 +6601,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 784,
@@ -6199,7 +6616,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 782,
@@ -6214,7 +6631,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 777,
@@ -6229,7 +6646,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 774,
@@ -6244,7 +6661,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 772,
@@ -6259,7 +6676,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 766,
@@ -6274,7 +6691,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 763,
@@ -6289,7 +6706,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 760,
@@ -6304,7 +6721,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 758,
@@ -6319,7 +6736,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 756,
@@ -6334,7 +6751,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 753,
@@ -6349,7 +6766,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 751,
@@ -6364,7 +6781,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 750,
@@ -6379,7 +6796,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 744,
@@ -6394,7 +6811,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 743,
@@ -6409,7 +6826,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 742,
@@ -6424,7 +6841,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 741,
@@ -6439,7 +6856,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 739,
@@ -6454,7 +6871,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 737,
@@ -6469,7 +6886,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 736,
@@ -6484,7 +6901,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 733,
@@ -6499,7 +6916,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 731,
@@ -6514,7 +6931,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 729,
@@ -6529,7 +6946,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 728,
@@ -6544,7 +6961,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 727,
@@ -6559,7 +6976,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 724,
@@ -6574,7 +6991,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 723,
@@ -6589,7 +7006,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 722,
@@ -6604,7 +7021,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 721,
@@ -6619,7 +7036,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 720,
@@ -6634,7 +7051,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 719,
@@ -6649,7 +7066,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 717,
@@ -6664,7 +7081,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 715,
@@ -6679,7 +7096,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 714,
@@ -6694,7 +7111,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 713,
@@ -6709,7 +7126,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 712,
@@ -6724,7 +7141,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 711,
@@ -6739,7 +7156,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 710,
@@ -6754,7 +7171,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 709,
@@ -6769,7 +7186,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 707,
@@ -6784,7 +7201,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 706,
@@ -6799,7 +7216,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 704,
@@ -6814,7 +7231,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 703,
@@ -6829,7 +7246,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 702,
@@ -6844,7 +7261,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 701,
@@ -6859,7 +7276,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 700,
@@ -6874,7 +7291,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 698,
@@ -6889,7 +7306,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 694,
@@ -6904,7 +7321,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 689,
@@ -6919,7 +7336,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 687,
@@ -6934,7 +7351,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 685,
@@ -6949,7 +7366,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 684,
@@ -6964,7 +7381,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 683,
@@ -6979,7 +7396,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 681,
@@ -6994,7 +7411,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 679,
@@ -7009,7 +7426,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 678,
@@ -7024,7 +7441,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 677,
@@ -7039,7 +7456,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 676,
@@ -7054,7 +7471,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 675,
@@ -7069,7 +7486,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 672,
@@ -7084,7 +7501,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 670,
@@ -7099,7 +7516,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 668,
@@ -7114,7 +7531,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 667,
@@ -7129,7 +7546,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 666,
@@ -7144,7 +7561,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 664,
@@ -7159,7 +7576,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 663,
@@ -7174,7 +7591,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 662,
@@ -7189,7 +7606,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 661,
@@ -7204,7 +7621,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 660,
@@ -7219,7 +7636,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 659,
@@ -7234,7 +7651,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 657,
@@ -7249,7 +7666,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 656,
@@ -7264,7 +7681,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 648,
@@ -7279,7 +7696,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 647,
@@ -7294,7 +7711,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 646,
@@ -7309,7 +7726,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 645,
@@ -7324,7 +7741,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 644,
@@ -7339,7 +7756,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 642,
@@ -7354,7 +7771,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 639,
@@ -7369,7 +7786,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 638,
@@ -7384,7 +7801,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 636,
@@ -7399,7 +7816,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 635,
@@ -7414,7 +7831,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 628,
@@ -7429,7 +7846,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 627,
@@ -7444,7 +7861,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 625,
@@ -7459,7 +7876,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 621,
@@ -7474,7 +7891,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 620,
@@ -7489,7 +7906,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 619,
@@ -7504,7 +7921,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 618,
@@ -7519,7 +7936,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 616,
@@ -7534,7 +7951,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 615,
@@ -7549,7 +7966,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 614,
@@ -7564,7 +7981,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 613,
@@ -7579,7 +7996,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 611,
@@ -7594,7 +8011,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 609,
@@ -7609,7 +8026,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 608,
@@ -7624,7 +8041,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 607,
@@ -7639,7 +8056,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 604,
@@ -7654,7 +8071,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 603,
@@ -7669,7 +8086,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 602,
@@ -7684,7 +8101,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 601,
@@ -7699,7 +8116,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 590,
@@ -7714,7 +8131,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 589,
@@ -7729,7 +8146,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 587,
@@ -7744,7 +8161,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 582,
@@ -7759,7 +8176,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 558,
@@ -7774,7 +8191,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 551,
@@ -7789,7 +8206,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 550,
@@ -7804,7 +8221,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 549,
@@ -7819,7 +8236,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 548,
@@ -7834,7 +8251,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 545,
@@ -7849,7 +8266,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 544,
@@ -7864,7 +8281,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 543,
@@ -7879,7 +8296,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 540,
@@ -7894,7 +8311,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 539,
@@ -7909,7 +8326,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 536,
@@ -7924,7 +8341,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 535,
@@ -7939,7 +8356,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 534,
@@ -7954,7 +8371,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 533,
@@ -7969,7 +8386,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 530,
@@ -7984,7 +8401,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 526,
@@ -7999,7 +8416,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 524,
@@ -8014,7 +8431,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 522,
@@ -8029,7 +8446,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 520,
@@ -8044,7 +8461,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 518,
@@ -8059,7 +8476,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 517,
@@ -8074,7 +8491,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 515,
@@ -8089,7 +8506,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 513,
@@ -8104,7 +8521,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 512,
@@ -8119,7 +8536,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 511,
@@ -8134,7 +8551,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 510,
@@ -8149,7 +8566,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 509,
@@ -8164,7 +8581,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 507,
@@ -8179,7 +8596,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 506,
@@ -8194,7 +8611,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 505,
@@ -8209,7 +8626,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 501,
@@ -8224,7 +8641,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 500,
@@ -8239,7 +8656,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 498,
@@ -8254,7 +8671,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 497,
@@ -8269,7 +8686,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 496,
@@ -8284,7 +8701,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 495,
@@ -8299,7 +8716,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 492,
@@ -8314,7 +8731,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 491,
@@ -8329,7 +8746,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 488,
@@ -8344,7 +8761,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 486,
@@ -8359,7 +8776,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 477,
@@ -8374,7 +8791,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 476,
@@ -8389,7 +8806,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 475,
@@ -8404,7 +8821,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 473,
@@ -8419,7 +8836,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 462,
@@ -8434,7 +8851,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 451,
@@ -8449,7 +8866,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 438,
@@ -8464,7 +8881,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 411,
@@ -8479,7 +8896,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 397,
@@ -8494,7 +8911,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 396,
@@ -8509,7 +8926,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 395,
@@ -8524,7 +8941,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 393,
@@ -8539,7 +8956,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 392,
@@ -8554,7 +8971,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 391,
@@ -8569,7 +8986,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 389,
@@ -8584,7 +9001,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 388,
@@ -8599,7 +9016,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 387,
@@ -8614,7 +9031,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 386,
@@ -8629,7 +9046,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 385,
@@ -8644,7 +9061,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 381,
@@ -8659,7 +9076,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 371,
@@ -8674,7 +9091,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 362,
@@ -8689,7 +9106,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 351,
@@ -8704,7 +9121,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 341,
@@ -8719,7 +9136,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 334,
@@ -8734,7 +9151,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 332,
@@ -8749,7 +9166,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 331,
@@ -8764,7 +9181,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 300,
@@ -8779,7 +9196,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 293,
@@ -8794,7 +9211,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 285,
@@ -8809,7 +9226,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 278,
@@ -8824,7 +9241,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 273,
@@ -8839,7 +9256,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 270,
@@ -8854,7 +9271,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 264,
@@ -8869,7 +9286,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 263,
@@ -8884,7 +9301,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 262,
@@ -8899,7 +9316,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 260,
@@ -8914,7 +9331,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 259,
@@ -8929,7 +9346,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 258,
@@ -8944,7 +9361,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 256,
@@ -8959,7 +9376,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 250,
@@ -8974,7 +9391,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 249,
@@ -8989,7 +9406,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 247,
@@ -9004,7 +9421,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 246,
@@ -9019,7 +9436,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 245,
@@ -9034,7 +9451,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 238,
@@ -9049,7 +9466,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 236,
@@ -9064,7 +9481,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 235,
@@ -9079,7 +9496,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 233,
@@ -9094,7 +9511,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 232,
@@ -9109,7 +9526,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 230,
@@ -9124,7 +9541,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 226,
@@ -9139,7 +9556,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 222,
@@ -9154,7 +9571,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 221,
@@ -9169,7 +9586,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 220,
@@ -9184,7 +9601,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 219,
@@ -9199,7 +9616,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 211,
@@ -9214,7 +9631,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 205,
@@ -9229,7 +9646,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 204,
@@ -9244,7 +9661,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 199,
@@ -9259,7 +9676,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 195,
@@ -9274,7 +9691,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 192,
@@ -9289,7 +9706,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 172,
@@ -9304,7 +9721,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 166,
@@ -9319,7 +9736,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 159,
@@ -9334,7 +9751,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 139,
@@ -9349,7 +9766,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 133,
@@ -9364,7 +9781,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "BUDGET_SPENT"
   }
  ]
 }
