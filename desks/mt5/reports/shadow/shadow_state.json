@@ -90,7 +90,7 @@
     "certificate_at_revival": null
   },
   "last_run": "2026-12-05",
-  "updated_at": "2026-12-05T21:48:43+00:00",
+  "updated_at": "2026-12-05T21:40:45+00:00",
   "configured_sleeves": 5964,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -37182,39 +37182,32 @@
   },
   "engine_pass": {
     "started_at": "2026-12-05T21:34:58+00:00",
-    "rows_reached": 56,
+    "rows_reached": 41,
     "rows": 5964,
     "complete": false,
-    "budget_s": 600.0,
-    "budget_exhausted": true,
-    "finished_at": "2026-12-05T21:48:43+00:00",
     "profile": {
-      "seconds": 1017.9,
-      "rows_timed": 56,
+      "seconds": 539.4,
+      "rows_timed": 41,
       "phase_seconds": {
-        "backtest": 19.7,
+        "backtest": 4.0,
         "fetch": 38.9,
         "resolve": 0.0,
-        "signals": 8.6
+        "signals": 5.1
       },
       "phase_calls": {
-        "backtest": 54,
+        "backtest": 39,
         "fetch": 1,
-        "resolve": 56,
-        "signals": 56
+        "resolve": 41,
+        "signals": 41
       },
       "reused": {},
       "family_seconds": {
-        "formula": 822.9
+        "formula": 344.4
       },
       "chart_seconds": {
-        "H1": 822.9
+        "H1": 344.4
       },
       "slowest_rows": [
-        {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 372.3
-        },
         {
           "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
           "seconds": 56.44
@@ -37222,14 +37215,6 @@
         {
           "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
           "seconds": 41.39
-        },
-        {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 19.09
-        },
-        {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 17.2
         },
         {
           "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -37260,16 +37245,28 @@
           "seconds": 8.92
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 8.17
-        },
-        {
           "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', 'activity']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
           "seconds": 7.69
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 7.67
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+          "seconds": 7.64
+        },
+        {
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 7.11
+        },
+        {
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 6.7
+        },
+        {
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', 'activity']_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 6.69
+        },
+        {
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 6.5
         }
       ]
     }
@@ -45212,7 +45209,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T21:36:33+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=256_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -48160,7 +48158,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T21:36:50+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "CHFJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', 'spread', 240], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -54818,7 +54817,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T21:36:25+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 2], 3]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -62219,49 +62219,13 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "IDENTITY_BROKEN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 74 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-05T21:41:48+00:00",
-    "spread_basis": "fill_hour_01",
-    "spread_pts_charged": 3.0,
-    "runtime_windows_before": [
-      {
-        "version": "legacy-unfiltered",
-        "summary": {
-          "n": 0,
-          "cum_r": 0.0,
-          "max_dd_r": 0.0,
-          "first_entry": null,
-          "last_entry": null,
-          "forward_start": "2026-12-03T00:57:34.287894+00:00",
-          "status": "ACTIVE"
-        },
-        "legacy_ledger_may_be_shared": true,
-        "archived_ledger": null,
-        "ended_at": "2026-12-05T21:41:48+00:00"
-      }
-    ],
-    "identity": "session-6b08b9bfc3f81de2",
-    "runtime_version": "session-6b08b9bfc3f81de2",
-    "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
-    "n_historical": 74,
-    "broker_offset_h": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze",
-    "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-05T21:41:55+00:00"
-    }
+    "forward_start": "2026-12-03T00:57:34.287894+00:00"
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -68603,27 +68567,13 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "IDENTITY_BROKEN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "2 forward observation(s) since the clock froze; 72 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-03T00:57:34.288689+00:00",
-    "spread_basis": "fill_hour_01",
-    "spread_pts_charged": 3.0,
-    "n_historical": 72,
-    "broker_offset_h": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze",
-    "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-05T21:42:10+00:00"
-    }
+    "forward_start": "2026-12-03T00:57:34.288689+00:00"
   },
   "AUDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -77382,7 +77332,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T21:35:57+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "AUDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=6_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -93429,7 +93380,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T21:36:13+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -100061,7 +100013,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T21:36:45+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -106828,27 +106781,13 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "IDENTITY_BROKEN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "3 forward observation(s) since the clock froze; 83 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-03T00:57:34.293851+00:00",
-    "spread_basis": "fill_hour_05",
-    "spread_pts_charged": 2.0,
-    "n_historical": 83,
-    "broker_offset_h": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze",
-    "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-05T21:41:46+00:00"
-    }
+    "forward_start": "2026-12-03T00:57:34.293851+00:00"
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -107123,49 +107062,13 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "IDENTITY_BROKEN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 86 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-05T21:41:36+00:00",
-    "spread_basis": "fill_hour_05",
-    "spread_pts_charged": 2.0,
-    "runtime_windows_before": [
-      {
-        "version": "legacy-unfiltered",
-        "summary": {
-          "n": 0,
-          "cum_r": 0.0,
-          "max_dd_r": 0.0,
-          "first_entry": null,
-          "last_entry": null,
-          "forward_start": "2026-12-03T00:57:34.293884+00:00",
-          "status": "ACTIVE"
-        },
-        "legacy_ledger_may_be_shared": true,
-        "archived_ledger": null,
-        "ended_at": "2026-12-05T21:41:36+00:00"
-      }
-    ],
-    "identity": "session-6b08b9bfc3f81de2",
-    "runtime_version": "session-6b08b9bfc3f81de2",
-    "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
-    "n_historical": 86,
-    "broker_offset_h": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze",
-    "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-05T21:41:42+00:00"
-    }
+    "forward_start": "2026-12-03T00:57:34.293884+00:00"
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -109379,49 +109282,13 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "IDENTITY_BROKEN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 82 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-05T21:41:13+00:00",
-    "spread_basis": "fill_hour_04",
-    "spread_pts_charged": 2.0,
-    "runtime_windows_before": [
-      {
-        "version": "legacy-unfiltered",
-        "summary": {
-          "n": 0,
-          "cum_r": 0.0,
-          "max_dd_r": 0.0,
-          "first_entry": null,
-          "last_entry": null,
-          "forward_start": "2026-12-03T00:57:34.294102+00:00",
-          "status": "ACTIVE"
-        },
-        "legacy_ledger_may_be_shared": true,
-        "archived_ledger": null,
-        "ended_at": "2026-12-05T21:41:13+00:00"
-      }
-    ],
-    "identity": "session-6b08b9bfc3f81de2",
-    "runtime_version": "session-6b08b9bfc3f81de2",
-    "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
-    "n_historical": 82,
-    "broker_offset_h": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze",
-    "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-05T21:41:28+00:00"
-    }
+    "forward_start": "2026-12-03T00:57:34.294102+00:00"
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -110604,27 +110471,13 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "IDENTITY_BROKEN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "2 forward observation(s) since the clock froze; 72 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-03T00:57:34.294243+00:00",
-    "spread_basis": "fill_hour_01",
-    "spread_pts_charged": 3.0,
-    "n_historical": 72,
-    "broker_offset_h": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze",
-    "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-05T21:41:59+00:00"
-    }
+    "forward_start": "2026-12-03T00:57:34.294243+00:00"
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -120760,49 +120613,13 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "IDENTITY_BROKEN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 74 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-05T21:42:00+00:00",
-    "spread_basis": "fill_hour_01",
-    "spread_pts_charged": 3.0,
-    "runtime_windows_before": [
-      {
-        "version": "legacy-unfiltered",
-        "summary": {
-          "n": 0,
-          "cum_r": 0.0,
-          "max_dd_r": 0.0,
-          "first_entry": null,
-          "last_entry": null,
-          "forward_start": "2026-12-03T00:57:34.295384+00:00",
-          "status": "ACTIVE"
-        },
-        "legacy_ledger_may_be_shared": true,
-        "archived_ledger": null,
-        "ended_at": "2026-12-05T21:42:00+00:00"
-      }
-    ],
-    "identity": "session-6b08b9bfc3f81de2",
-    "runtime_version": "session-6b08b9bfc3f81de2",
-    "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
-    "n_historical": 74,
-    "broker_offset_h": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze",
-    "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-05T21:42:06+00:00"
-    }
+    "forward_start": "2026-12-03T00:57:34.295384+00:00"
   },
   "NZDJPY.overnight_gap_decay.asia@M30#entry_timing=delayed_execution_style=market_session=asia": {
     "n": 0,
@@ -121671,49 +121488,13 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "IDENTITY_BROKEN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 80 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-05T21:42:11+00:00",
-    "spread_basis": "fill_hour_01",
-    "spread_pts_charged": 3.0,
-    "runtime_windows_before": [
-      {
-        "version": "legacy-unfiltered",
-        "summary": {
-          "n": 0,
-          "cum_r": 0.0,
-          "max_dd_r": 0.0,
-          "first_entry": null,
-          "last_entry": null,
-          "forward_start": "2026-12-03T00:57:34.295492+00:00",
-          "status": "ACTIVE"
-        },
-        "legacy_ledger_may_be_shared": true,
-        "archived_ledger": null,
-        "ended_at": "2026-12-05T21:42:11+00:00"
-      }
-    ],
-    "identity": "session-6b08b9bfc3f81de2",
-    "runtime_version": "session-6b08b9bfc3f81de2",
-    "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
-    "n_historical": 80,
-    "broker_offset_h": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze",
-    "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-05T21:42:17+00:00"
-    }
+    "forward_start": "2026-12-03T00:57:34.295492+00:00"
   },
   "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -124274,49 +124055,13 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "IDENTITY_BROKEN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 80 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-05T21:42:22+00:00",
-    "spread_basis": "fill_hour_01",
-    "spread_pts_charged": 3.0,
-    "runtime_windows_before": [
-      {
-        "version": "legacy-unfiltered",
-        "summary": {
-          "n": 0,
-          "cum_r": 0.0,
-          "max_dd_r": 0.0,
-          "first_entry": null,
-          "last_entry": null,
-          "forward_start": "2026-12-03T00:57:34.295748+00:00",
-          "status": "ACTIVE"
-        },
-        "legacy_ledger_may_be_shared": true,
-        "archived_ledger": null,
-        "ended_at": "2026-12-05T21:42:22+00:00"
-      }
-    ],
-    "identity": "session-6b08b9bfc3f81de2",
-    "runtime_version": "session-6b08b9bfc3f81de2",
-    "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
-    "n_historical": 80,
-    "broker_offset_h": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze",
-    "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-05T21:42:27+00:00"
-    }
+    "forward_start": "2026-12-03T00:57:34.295748+00:00"
   },
   "AUDCAD.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
     "n": 0,
@@ -135928,27 +135673,13 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "IDENTITY_BROKEN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "3 forward observation(s) since the clock froze; 79 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-03T00:57:34.296842+00:00",
-    "spread_basis": "fill_hour_04",
-    "spread_pts_charged": 2.0,
-    "n_historical": 79,
-    "broker_offset_h": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze",
-    "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-05T21:41:34+00:00"
-    }
+    "forward_start": "2026-12-03T00:57:34.296842+00:00"
   },
   "NZDCHF.clock_transition.asia@M30#entry_timing=delayed_execution_style=market_label=tokyo_open_session=asia_side=1_stamp_hour=0": {
     "n": 0,
@@ -136782,49 +136513,13 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "IDENTITY_BROKEN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 80 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-05T21:42:33+00:00",
-    "spread_basis": "fill_hour_01",
-    "spread_pts_charged": 3.0,
-    "runtime_windows_before": [
-      {
-        "version": "legacy-unfiltered",
-        "summary": {
-          "n": 0,
-          "cum_r": 0.0,
-          "max_dd_r": 0.0,
-          "first_entry": null,
-          "last_entry": null,
-          "forward_start": "2026-12-03T00:57:34.296961+00:00",
-          "status": "ACTIVE"
-        },
-        "legacy_ledger_may_be_shared": true,
-        "archived_ledger": null,
-        "ended_at": "2026-12-05T21:42:33+00:00"
-      }
-    ],
-    "identity": "session-6b08b9bfc3f81de2",
-    "runtime_version": "session-6b08b9bfc3f81de2",
-    "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
-    "n_historical": 80,
-    "broker_offset_h": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze",
-    "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-05T21:48:43+00:00"
-    }
+    "forward_start": "2026-12-03T00:57:34.296961+00:00"
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -141957,7 +141652,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T21:36:40+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 5]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -198562,27 +198258,13 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "IDENTITY_BROKEN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "2 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-03T00:57:34.309004+00:00",
-    "spread_basis": "fill_hour_01",
-    "spread_pts_charged": 3.0,
-    "n_historical": 78,
-    "broker_offset_h": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze",
-    "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-05T21:42:31+00:00"
-    }
+    "forward_start": "2026-12-03T00:57:34.309004+00:00"
   },
   "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -206505,27 +206187,13 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "IDENTITY_BROKEN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "2 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-03T00:57:34.310079+00:00",
-    "spread_basis": "fill_hour_01",
-    "spread_pts_charged": 3.0,
-    "n_historical": 78,
-    "broker_offset_h": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze",
-    "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-05T21:42:20+00:00"
-    }
+    "forward_start": "2026-12-03T00:57:34.310079+00:00"
   },
   "GBPJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -213415,49 +213083,13 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "IDENTITY_BROKEN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 148 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-05T21:40:55+00:00",
-    "spread_basis": "fill_hour_03",
-    "spread_pts_charged": 2.0,
-    "runtime_windows_before": [
-      {
-        "version": "legacy-unfiltered",
-        "summary": {
-          "n": 0,
-          "cum_r": 0.0,
-          "max_dd_r": 0.0,
-          "first_entry": null,
-          "last_entry": null,
-          "forward_start": "2026-12-03T00:57:34.311011+00:00",
-          "status": "ACTIVE"
-        },
-        "legacy_ledger_may_be_shared": true,
-        "archived_ledger": null,
-        "ended_at": "2026-12-05T21:40:55+00:00"
-      }
-    ],
-    "identity": "session-6b08b9bfc3f81de2",
-    "runtime_version": "session-6b08b9bfc3f81de2",
-    "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
-    "n_historical": 148,
-    "broker_offset_h": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze",
-    "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-05T21:41:04+00:00"
-    }
+    "forward_start": "2026-12-03T00:57:34.311011+00:00"
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -223281,27 +222913,13 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "IDENTITY_BROKEN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "4 forward observation(s) since the clock froze; 144 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-03T00:57:34.312164+00:00",
-    "spread_basis": "fill_hour_03",
-    "spread_pts_charged": 2.0,
-    "n_historical": 144,
-    "broker_offset_h": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze",
-    "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-05T21:41:10+00:00"
-    }
+    "forward_start": "2026-12-03T00:57:34.312164+00:00"
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,

@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T21:03:43.811644+00:00",
+ "generated_utc": "2026-12-05T21:56:18.492755+00:00",
  "rows": {
   "external.AUDCHF.overnight_gap_decay.p=44136fa355b3678a": {
    "verdict": "CHALLENGED",
@@ -148435,6 +148435,182 @@
     "confidence": 0.7416,
     "sd": 0.0357,
     "status": "SUPPORTED"
+   }
+  },
+  "external.AUDCHF@M15.entry_conditioned.p=7c21989e32075da9": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 11,
+    "confidence": 0.1143,
+    "sd": 0.053,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCAD@M15.entry_conditioned.p=7c21989e32075da9": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 11,
+    "confidence": 0.1143,
+    "sd": 0.053,
+    "status": "REFUTED"
+   }
+  },
+  "external.NZDCAD@M15.entry_conditioned.p=7c21989e32075da9": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 11,
+    "confidence": 0.1143,
+    "sd": 0.053,
+    "status": "REFUTED"
+   }
+  },
+  "external.AUDJPY@M15.entry_conditioned.p=7c21989e32075da9": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 11,
+    "confidence": 0.1143,
+    "sd": 0.053,
+    "status": "REFUTED"
+   }
+  },
+  "external.AUDUSD@M15.overnight_gap_decay.p=0679174d8a50aa6a": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "overnight_gap_decay",
+   "theory": {
+    "n_oos": 11,
+    "confidence": 0.1143,
+    "sd": 0.053,
+    "status": "REFUTED"
+   }
+  },
+  "external.CADCHF@M15.entry_conditioned.p=7c21989e32075da9": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 11,
+    "confidence": 0.1143,
+    "sd": 0.053,
+    "status": "REFUTED"
+   }
+  },
+  "external.CADCHF@M15.formula.p=23c60396fd661104": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 85,
+    "confidence": 0.7416,
+    "sd": 0.0357,
+    "status": "SUPPORTED"
+   }
+  },
+  "external.EURCHF@M15.entry_conditioned.p=7c21989e32075da9": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 11,
+    "confidence": 0.1143,
+    "sd": 0.053,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCHF@M15.formula.p=b8fe67ed0f602d74": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 85,
+    "confidence": 0.7416,
+    "sd": 0.0357,
+    "status": "SUPPORTED"
+   }
+  },
+  "external.EURCHF@M15.formula.p=690b21fe919510f1": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 85,
+    "confidence": 0.7416,
+    "sd": 0.0357,
+    "status": "SUPPORTED"
+   }
+  },
+  "external.GBPAUD@M15.entry_conditioned.p=7c21989e32075da9": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 11,
+    "confidence": 0.1143,
+    "sd": 0.053,
+    "status": "REFUTED"
+   }
+  },
+  "external.GBPCAD@M15.entry_conditioned.p=7c21989e32075da9": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 11,
+    "confidence": 0.1143,
+    "sd": 0.053,
+    "status": "REFUTED"
+   }
+  },
+  "external.GBPJPY@M15.entry_conditioned.p=7c21989e32075da9": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 11,
+    "confidence": 0.1143,
+    "sd": 0.053,
+    "status": "REFUTED"
+   }
+  },
+  "external.GBPJPY@M15.entry_conditioned.p=59d9de2e85b99693": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 11,
+    "confidence": 0.1143,
+    "sd": 0.053,
+    "status": "REFUTED"
+   }
+  },
+  "external.GBPJPY@M15.entry_conditioned.p=360f8227329dc80e": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 11,
+    "confidence": 0.1143,
+    "sd": 0.053,
+    "status": "REFUTED"
+   }
+  },
+  "external.NZDCHF@M15.entry_conditioned.p=7c21989e32075da9": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 11,
+    "confidence": 0.1143,
+    "sd": 0.053,
+    "status": "REFUTED"
    }
   }
  },

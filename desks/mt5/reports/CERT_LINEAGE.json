@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T16:53:44+00:00",
+ "generated_utc": "2026-12-05T21:57:54+00:00",
  "canon_readable": true,
  "sleeves_readable": true,
  "rows": [
@@ -18,11 +18,11 @@
     "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
     "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
+    "external.XAUUSD.session_range_breakout.p=c206ad3376e95da1",
+    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
     "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
-    "external.XAUUSD.session_range_breakout.rr=1.5_wb=12",
-    "external.XAUUSD.session_range_breakout.rr=1.5_wb=8",
-    "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
-    "external.XAUUSD.session_range_breakout.rr=2.5_wb=12"
+    "external.XAUUSD.session_range_breakout.p=f048e1c2a57e6cc0",
+    "external.XAUUSD@M15.session_range_breakout.p=8d8778d4e25e97bd"
    ],
    "traded_params": {
     "rr": 2.0,
@@ -40,7 +40,7 @@
    },
    "traded_match": [
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
-    "external.XAUUSD.session_range_breakout.rr=2.0_wb=12"
+    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1"
    ],
    "why": "8 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 2 carry the traded ['rr']; a lineage is one certificate, never a pick"
   },
@@ -59,11 +59,11 @@
     "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
     "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
+    "external.XAUUSD.session_range_breakout.p=c206ad3376e95da1",
+    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
     "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
-    "external.XAUUSD.session_range_breakout.rr=1.5_wb=12",
-    "external.XAUUSD.session_range_breakout.rr=1.5_wb=8",
-    "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
-    "external.XAUUSD.session_range_breakout.rr=2.5_wb=12"
+    "external.XAUUSD.session_range_breakout.p=f048e1c2a57e6cc0",
+    "external.XAUUSD@M15.session_range_breakout.p=8d8778d4e25e97bd"
    ],
    "traded_params": {
     "rr": 2.0,
@@ -81,7 +81,7 @@
    },
    "traded_match": [
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
-    "external.XAUUSD.session_range_breakout.rr=2.0_wb=12"
+    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1"
    ],
    "why": "8 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 2 carry the traded ['rr']; a lineage is one certificate, never a pick"
   },
@@ -100,11 +100,11 @@
     "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
     "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
+    "external.XAUUSD.session_range_breakout.p=c206ad3376e95da1",
+    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
     "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
-    "external.XAUUSD.session_range_breakout.rr=1.5_wb=12",
-    "external.XAUUSD.session_range_breakout.rr=1.5_wb=8",
-    "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
-    "external.XAUUSD.session_range_breakout.rr=2.5_wb=12"
+    "external.XAUUSD.session_range_breakout.p=f048e1c2a57e6cc0",
+    "external.XAUUSD@M15.session_range_breakout.p=8d8778d4e25e97bd"
    ],
    "traded_params": {
     "rr": 2.0,
@@ -122,7 +122,7 @@
    },
    "traded_match": [
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
-    "external.XAUUSD.session_range_breakout.rr=2.0_wb=12"
+    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1"
    ],
    "why": "8 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 2 carry the traded ['rr']; a lineage is one certificate, never a pick"
   },
@@ -376,95 +376,28 @@
    "name": "xauusd_session_range_breakout_asia_5_wb_12",
    "status": "STANDBY",
    "risk_frac": 0.0,
-   "lineage": "EXPLICIT_MISMATCH",
-   "cert_id": null,
-   "named_cert": "external.XAUUSD.session_range_breakout.rr=1.5_wb=12",
+   "cert_id": "external.XAUUSD.session_range_breakout.rr=1.5_wb=12",
    "basis": "row field `certificate`",
-   "mismatch": {
-    "traded.rr": {
-     "traded": 2.0,
-     "cert": 1.5
-    }
-   },
-   "why": "row field `certificate` names external.XAUUSD.session_range_breakout.rr=1.5_wb=12, whose shadow_spec contradicts the row on ['traded.rr']"
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
   },
   {
    "name": "xauusd_session_range_breakout_asia_5_wb_8",
    "status": "STANDBY",
    "risk_frac": 0.0,
-   "lineage": "EXPLICIT_MISMATCH",
-   "cert_id": null,
-   "named_cert": "external.XAUUSD.session_range_breakout.rr=1.5_wb=8",
+   "cert_id": "external.XAUUSD.session_range_breakout.rr=1.5_wb=8",
    "basis": "row field `certificate`",
-   "mismatch": {
-    "traded.rr": {
-     "traded": 2.0,
-     "cert": 1.5
-    }
-   },
-   "why": "row field `certificate` names external.XAUUSD.session_range_breakout.rr=1.5_wb=8, whose shadow_spec contradicts the row on ['traded.rr']"
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
   },
   {
    "name": "xauusd_session_range_breakout_asia_0_wb_12",
    "status": "LIVE",
    "risk_frac": 0.018359,
-   "lineage": "NEAREST_CERT",
-   "cert_id": null,
-   "nearest_cert": "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
-   "nearest_cert_state": "RESOLVED",
+   "cert_id": "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
    "basis": "row field `certificate`",
-   "traded_params": {
-    "rr": 2.0,
-    "atr_n": 20,
-    "sig_hour": 7,
-    "rng": null,
-    "window_end": 13.0,
-    "close_hour": 19.5,
-    "trigger_life_h1_bars": 6.0,
-    "atr_floor": 5.0,
-    "min_tick": 0.01,
-    "stops_level_default": 20,
-    "gateway_h1_bars": 400,
-    "atr_mult": 1.2
-   },
-   "differing_fields": {
-    "entry_window": {
-     "cert": {
-      "wait_bars": 12
-     },
-     "traded": {
-      "h1_bars": 6.0,
-      "trigger_dies_at_server_hour": 13.0
-     }
-    },
-    "exit": {
-     "cert": {
-      "ttl_bars": 12
-     },
-     "traded": {
-      "force_close_server_hour": 19.5
-     }
-    },
-    "stop": {
-     "cert": {
-      "atr": "rolling-mean ATR(20)",
-      "dist": "max(1.2*atr, span)",
-      "atr_floor": null,
-      "stops_level_pad": null
-     },
-     "traded": {
-      "atr": "EWM ATR(20) over 400 H1 bars incl. the forming bar",
-      "dist": "max(1.2*atr, span)",
-      "atr_floor": 5.0,
-      "stops_level_pad": "trade_stops_level or 20 points"
-     }
-    },
-    "management": {
-     "cert": "fixed stop and target",
-     "traded": "position_manager.ratchet (trail, breakeven) + OCO cancel"
-    }
-   },
-   "why": "the certified cell is not the bracket the gateway trades (entry_window, exit, management, stop); lineage is identity, so this is the nearest certificate, not the window's lineage"
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
   },
   {
    "name": "audchf_overnight_gap_decay_asia_p_4e3e7963cfc9ce12",
@@ -8637,15 +8570,6 @@
    "why": "not a canon survivor"
   },
   {
-   "name": "XAUUSD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_side_mode=revert_ttl_bars=8",
-   "status": "LIVE",
-   "risk_frac": 0.0,
-   "cert_id": "XAUUSD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_side_mode=revert_ttl_bars=8",
-   "basis": "row field `certificate`",
-   "lineage": "NOT_IN_CANON",
-   "why": "not a canon survivor"
-  },
-  {
    "name": "XAUUSD.london_am@M15#atr_n=20_rr=3.0_session=london",
    "status": "LIVE",
    "risk_frac": 0.0,
@@ -8710,8 +8634,8 @@
   },
   {
    "name": "XAUUSD.asia#rr=2.5",
-   "status": "LIVE",
-   "risk_frac": 0.014694,
+   "status": "STANDBY",
+   "risk_frac": 0.0,
    "cert_id": "XAUUSD.asia#rr=2.5",
    "basis": "row field `certificate`",
    "lineage": "NOT_IN_CANON",
@@ -10555,7 +10479,7 @@
   },
   {
    "name": "GBPCAD.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-   "status": "STANDBY",
+   "status": "LIVE",
    "risk_frac": 0.0,
    "cert_id": "GBPCAD.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
    "basis": "row field `certificate`",
@@ -10741,6 +10665,1338 @@
    "basis": "row field `certificate`",
    "lineage": "NOT_IN_CANON",
    "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPJPY.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 5], 3]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPJPY.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 5], 3]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.clock_transition.asia@M30#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_side=1_stamp_hour=0",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.clock_transition.asia@M30#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_side=1_stamp_hour=0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.clock_transition.asia@M30#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_session=asia_stamp_hour=0",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.clock_transition.asia@M30#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_session=asia_stamp_hour=0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.clock_transition.asia@M30#hold_bars=2_label=tokyo_open_lead_bars=2_mode=out_of_session=asia_stamp_hour=0",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.clock_transition.asia@M30#hold_bars=2_label=tokyo_open_lead_bars=2_mode=out_of_session=asia_stamp_hour=0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPJPY.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPJPY.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPJPY.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['mean', 'spread', 3], 3]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPJPY.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['mean', 'spread', 3], 3]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.clock_transition.asia@M30#hold_bars=2_label=tokyo_open_lead_bars=2_mode=out_of_stamp_hour=0",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.clock_transition.asia@M30#hold_bars=2_label=tokyo_open_lead_bars=2_mode=out_of_stamp_hour=0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPUSD.clock_transition.asia#label=broker_rollover_representation=event_stamp_hour=23",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPUSD.clock_transition.asia#label=broker_rollover_representation=event_stamp_hour=23",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPUSD.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_side=1_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPUSD.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_side=1_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPUSD.clock_transition.asia#hold_bars=2_label=cash_equity_close_lead_bars=2_mode=out_of_side=1_stamp_hour=23",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPUSD.clock_transition.asia#hold_bars=2_label=cash_equity_close_lead_bars=2_mode=out_of_side=1_stamp_hour=23",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPUSD.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_side=1_stamp_hour=23",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPUSD.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_side=1_stamp_hour=23",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.spread_state.asia@M30#session=asia",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.spread_state.asia@M30#session=asia",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.clock_transition.asia#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.clock_transition.asia#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPUSD.clock_transition.asia#hold_bars=4_label=tokyo_open_lead_bars=4_mode=into_side=1_stamp_hour=3",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPUSD.clock_transition.asia#hold_bars=4_label=tokyo_open_lead_bars=4_mode=into_side=1_stamp_hour=3",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=USDSEK",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=USDSEK",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPNOK",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPNOK",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPNOK",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPNOK",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_base_params={}_dows=[0]_symbol=CADCHF",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_base_params={}_dows=[0]_symbol=CADCHF",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPSEK",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPSEK",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPMXN",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPMXN",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.clock_transition.asia#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.clock_transition.asia#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=CADCHF",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=CADCHF",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPMXN",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPMXN",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPSEK",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPSEK",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=USDSEK",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=USDSEK",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.clock_transition.asia#label=tokyo_open_session=asia_stamp_hour=0",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.clock_transition.asia#label=tokyo_open_session=asia_stamp_hour=0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=CHFDKK",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=CHFDKK",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=GBPZAR",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=GBPZAR",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=CADCHF",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=CADCHF",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=asia_symbol=CHFDKK",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=asia_symbol=CHFDKK",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.clock_transition.asia#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.clock_transition.asia#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=asia_symbol=GBPZAR",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=asia_symbol=GBPZAR",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'activity']_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'activity']_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'activity']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'activity']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=3_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=3_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=6_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=6_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCHF.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_label=tokyo_open_regime=high_vol_session=asia_side=1_stamp_hour=0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCHF.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_label=tokyo_open_regime=high_vol_session=asia_side=1_stamp_hour=0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=16",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=16",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCHF.carry.asia@M15#input_symbol=CHFNOK_require_quiet=True_session=asia",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCHF.carry.asia@M15#input_symbol=CHFNOK_require_quiet=True_session=asia",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_side=1_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_side=1_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCHF.cross_asset_residual.asia@M15#factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_session=asia",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCHF.cross_asset_residual.asia@M15#factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_session=asia",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCHF.cross_asset_residual.asia@M15#factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_session=asia_ttl_bars=6",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCHF.cross_asset_residual.asia@M15#factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_session=asia_ttl_bars=6",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=8",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=8",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=72",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=72",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['std', 'spread', 12], 3], 120]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['std', 'spread', 12], 3], 120]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=4",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=4",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCHF.clock_transition.asia@M5#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCHF.clock_transition.asia@M5#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_side=1_stamp_hour=0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_side=1_stamp_hour=0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_session=asia_side=1_stamp_hour=0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_session=asia_side=1_stamp_hour=0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#hold_bars=1_label=broker_rollover_lead_bars=2_mode=out_of_session=asia_stamp_hour=0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=1_label=broker_rollover_lead_bars=2_mode=out_of_session=asia_stamp_hour=0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCAD.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCAD.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCAD.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCAD.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=asia_symbol=CHFDKK",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=asia_symbol=CHFDKK",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=CADCHF",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=CADCHF",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=2_mode=out_of_stamp_hour=0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=2_mode=out_of_stamp_hour=0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#label=tokyo_open_stamp_hour=0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#label=tokyo_open_stamp_hour=0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#label=tokyo_open_regime=high_vol_representation=price_only_side=1_stamp_hour=0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#label=tokyo_open_regime=high_vol_representation=price_only_side=1_stamp_hour=0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=CHFDKK",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=CHFDKK",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPMXN",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPMXN",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=asia_symbol=GBPZAR",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=asia_symbol=GBPZAR",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPSEK",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPSEK",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPSEK",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPSEK",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPMXN",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPMXN",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=CADCHF",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=CADCHF",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPNOK",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPNOK",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPNOK",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPNOK",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=2_mode=out_of_session=asia_stamp_hour=0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=2_mode=out_of_session=asia_stamp_hour=0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=2_mode=out_of_session=asia_stamp_hour=0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=2_mode=out_of_session=asia_stamp_hour=0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_base_params={}_dows=[0]_symbol=CADCHF",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_base_params={}_dows=[0]_symbol=CADCHF",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=GBPZAR",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=GBPZAR",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
   }
  ],
  "windows": [
@@ -10759,11 +12015,11 @@
     "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
     "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
+    "external.XAUUSD.session_range_breakout.p=c206ad3376e95da1",
+    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
     "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
-    "external.XAUUSD.session_range_breakout.rr=1.5_wb=12",
-    "external.XAUUSD.session_range_breakout.rr=1.5_wb=8",
-    "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
-    "external.XAUUSD.session_range_breakout.rr=2.5_wb=12"
+    "external.XAUUSD.session_range_breakout.p=f048e1c2a57e6cc0",
+    "external.XAUUSD@M15.session_range_breakout.p=8d8778d4e25e97bd"
    ],
    "traded_params": {
     "rr": 2.0,
@@ -10781,7 +12037,7 @@
    },
    "traded_match": [
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
-    "external.XAUUSD.session_range_breakout.rr=2.0_wb=12"
+    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1"
    ],
    "why": "8 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 2 carry the traded ['rr']; a lineage is one certificate, never a pick"
   }
@@ -10801,11 +12057,11 @@
     "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
     "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
+    "external.XAUUSD.session_range_breakout.p=c206ad3376e95da1",
+    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
     "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
-    "external.XAUUSD.session_range_breakout.rr=1.5_wb=12",
-    "external.XAUUSD.session_range_breakout.rr=1.5_wb=8",
-    "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
-    "external.XAUUSD.session_range_breakout.rr=2.5_wb=12"
+    "external.XAUUSD.session_range_breakout.p=f048e1c2a57e6cc0",
+    "external.XAUUSD@M15.session_range_breakout.p=8d8778d4e25e97bd"
    ],
    "traded_params": {
     "rr": 2.0,
@@ -10823,7 +12079,7 @@
    },
    "traded_match": [
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
-    "external.XAUUSD.session_range_breakout.rr=2.0_wb=12"
+    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1"
    ],
    "why": "8 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 2 carry the traded ['rr']; a lineage is one certificate, never a pick"
   },
@@ -10903,10 +12159,10 @@
   {
    "kind": "live_row",
    "name": "xauusd_session_range_breakout_asia_0_wb_12",
-   "lineage": "NEAREST_CERT",
-   "cert_id": null,
-   "nearest_cert": "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
-   "why": "the certified cell is not the bracket the gateway trades (entry_window, exit, management, stop); lineage is identity, so this is the nearest certificate, not the window's lineage"
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
   },
   {
    "kind": "live_row",
@@ -10998,14 +12254,6 @@
   },
   {
    "kind": "live_row",
-   "name": "XAUUSD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_side_mode=revert_ttl_bars=8",
-   "lineage": "NOT_IN_CANON",
-   "cert_id": "XAUUSD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_side_mode=revert_ttl_bars=8",
-   "nearest_cert": null,
-   "why": "not a canon survivor"
-  },
-  {
-   "kind": "live_row",
    "name": "XAUUSD.london_am@M15#atr_n=20_rr=3.0_session=london",
    "lineage": "NOT_IN_CANON",
    "cert_id": "XAUUSD.london_am@M15#atr_n=20_rr=3.0_session=london",
@@ -11017,14 +12265,6 @@
    "name": "EURCHF.clock_transition.asia#atr_n=177_label=tokyo_open_session=asia_side=1_stamp_hour=0",
    "lineage": "NOT_IN_CANON",
    "cert_id": "EURCHF.clock_transition.asia#atr_n=177_label=tokyo_open_session=asia_side=1_stamp_hour=0",
-   "nearest_cert": null,
-   "why": "not a canon survivor"
-  },
-  {
-   "kind": "live_row",
-   "name": "XAUUSD.asia#rr=2.5",
-   "lineage": "NOT_IN_CANON",
-   "cert_id": "XAUUSD.asia#rr=2.5",
    "nearest_cert": null,
    "why": "not a canon survivor"
   },
@@ -12141,6 +13381,750 @@
    "why": "not a canon survivor"
   },
   {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'activity']_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'activity']_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'activity']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'activity']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=3_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=3_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=6_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=6_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCHF.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_label=tokyo_open_regime=high_vol_session=asia_side=1_stamp_hour=0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCHF.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_label=tokyo_open_regime=high_vol_session=asia_side=1_stamp_hour=0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=16",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=16",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCHF.carry.asia@M15#input_symbol=CHFNOK_require_quiet=True_session=asia",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCHF.carry.asia@M15#input_symbol=CHFNOK_require_quiet=True_session=asia",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_side=1_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_side=1_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCHF.cross_asset_residual.asia@M15#factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_session=asia",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCHF.cross_asset_residual.asia@M15#factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_session=asia",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCHF.cross_asset_residual.asia@M15#factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_session=asia_ttl_bars=6",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCHF.cross_asset_residual.asia@M15#factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_session=asia_ttl_bars=6",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=8",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=8",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=72",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=72",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['std', 'spread', 12], 3], 120]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['std', 'spread', 12], 3], 120]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=4",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=4",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCHF.clock_transition.asia@M5#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCHF.clock_transition.asia@M5#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_side=1_stamp_hour=0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_side=1_stamp_hour=0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_session=asia_side=1_stamp_hour=0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_session=asia_side=1_stamp_hour=0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#hold_bars=1_label=broker_rollover_lead_bars=2_mode=out_of_session=asia_stamp_hour=0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=1_label=broker_rollover_lead_bars=2_mode=out_of_session=asia_stamp_hour=0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCAD.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCAD.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCAD.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCAD.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=asia_symbol=CHFDKK",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=asia_symbol=CHFDKK",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=CADCHF",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=CADCHF",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=2_mode=out_of_stamp_hour=0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=2_mode=out_of_stamp_hour=0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#label=tokyo_open_stamp_hour=0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#label=tokyo_open_stamp_hour=0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#label=tokyo_open_regime=high_vol_representation=price_only_side=1_stamp_hour=0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#label=tokyo_open_regime=high_vol_representation=price_only_side=1_stamp_hour=0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=CHFDKK",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=CHFDKK",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPMXN",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPMXN",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=asia_symbol=GBPZAR",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=asia_symbol=GBPZAR",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPSEK",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPSEK",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPSEK",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPSEK",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPMXN",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPMXN",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=CADCHF",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=CADCHF",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPNOK",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPNOK",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPNOK",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPNOK",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=2_mode=out_of_session=asia_stamp_hour=0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=2_mode=out_of_session=asia_stamp_hour=0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=2_mode=out_of_session=asia_stamp_hour=0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=2_mode=out_of_session=asia_stamp_hour=0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_base_params={}_dows=[0]_symbol=CADCHF",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_base_params={}_dows=[0]_symbol=CADCHF",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=GBPZAR",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=GBPZAR",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
    "kind": "roster_window",
    "key": "gold_asia",
    "lineage": "AMBIGUOUS",
@@ -12150,11 +14134,11 @@
     "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
     "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
+    "external.XAUUSD.session_range_breakout.p=c206ad3376e95da1",
+    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
     "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
-    "external.XAUUSD.session_range_breakout.rr=1.5_wb=12",
-    "external.XAUUSD.session_range_breakout.rr=1.5_wb=8",
-    "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
-    "external.XAUUSD.session_range_breakout.rr=2.5_wb=12"
+    "external.XAUUSD.session_range_breakout.p=f048e1c2a57e6cc0",
+    "external.XAUUSD@M15.session_range_breakout.p=8d8778d4e25e97bd"
    ],
    "why": "8 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 2 carry the traded ['rr']; a lineage is one certificate, never a pick"
   },
@@ -12196,20 +14180,20 @@
     "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
     "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
+    "external.XAUUSD.session_range_breakout.p=c206ad3376e95da1",
+    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
     "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
-    "external.XAUUSD.session_range_breakout.rr=1.5_wb=12",
-    "external.XAUUSD.session_range_breakout.rr=1.5_wb=8",
-    "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
-    "external.XAUUSD.session_range_breakout.rr=2.5_wb=12"
+    "external.XAUUSD.session_range_breakout.p=f048e1c2a57e6cc0",
+    "external.XAUUSD@M15.session_range_breakout.p=8d8778d4e25e97bd"
    ],
    "why": "8 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 2 carry the traded ['rr']; a lineage is one certificate, never a pick"
   }
  ],
- "n_violations": 159,
+ "n_violations": 250,
  "rule": "every LIVE sleeve row, every gold window decision_core.roster emits and every positively sized CERT_BOOK_LIVE window names exactly one canon survivor that IS the traded cell (cert_id, spec hash, gated_at); NEAREST_CERT, AMBIGUOUS, UNRESOLVED, EXPLICIT_MISMATCH, SPEC_DRIFT, PENDING_REJUDGE, NOT_IN_CANON and UNMEASURED are not lineage",
  "fence": {
   "rc": 0,
-  "why": "REPORT: 159 live window(s) without certificate lineage: xauusd_session_range_breakout_asia_0_wb_12 (NEAREST_CERT), AUDCAD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23 (NOT_IN_CANON), AUDCAD.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23 (NOT_IN_CANON), AUDCHF.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1 (NOT_IN_CANON), AUDCHF.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1 (NOT_IN_CANON), AUDCAD.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23 (NOT_IN_CANON), AUDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1 (NOT_IN_CANON), AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1 (NOT_IN_CANON)",
+  "why": "REPORT: 250 live window(s) without certificate lineage: xauusd_session_range_breakout_asia_0_wb_12 (NOT_IN_CANON), AUDCAD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23 (NOT_IN_CANON), AUDCAD.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23 (NOT_IN_CANON), AUDCHF.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1 (NOT_IN_CANON), AUDCHF.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1 (NOT_IN_CANON), AUDCAD.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23 (NOT_IN_CANON), AUDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1 (NOT_IN_CANON), AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1 (NOT_IN_CANON)",
   "enforced": false,
   "owed": {
    "action": "register check_cert_lineage.py with --require-state in scripts/run_law_gate.py _STATE_FENCES",
