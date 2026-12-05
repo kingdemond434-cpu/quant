@@ -1,28 +1,67 @@
 {
- "at": "2026-12-05T04:49:27+00:00",
+ "at": "2026-12-05T05:04:32+00:00",
  "schema": 1,
  "scoreboard": {
-  "at": "2026-12-05T04:47:55+00:00",
+  "at": "2026-12-05T05:03:56+00:00",
   "counts": {
-   "BELOW": 961,
-   "UNMEASURED": 405,
+   "BELOW": 1002,
+   "UNMEASURED": 409,
    "PARKED": 1,
-   "OK": 441
+   "OK": 422
   },
   "money_and_judge": [
-   {
-    "metric": "disk.free_pct",
-    "value": 7.2,
-    "status": "BELOW",
-    "why": "93 GB free of 1288 GB; PERMANENT disk guard 85%"
-   },
    {
     "metric": "judge.alarms",
     "value": [
      "BACKPRESSURE_STALE"
     ],
     "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 435 min old"
+    "why": "JUDGING_THROUGHPUT.json 451 min old"
+   },
+   {
+    "metric": "judge.fix1_never_judged_first_cache_continuous",
+    "value": {
+     "status": "LIVE",
+     "meets_target": false,
+     "plan_s": {
+      "before": 3421.6,
+      "after": 1341.7
+     },
+     "cells_per_sweep": {
+      "before": 257619,
+      "after": 30000
+     },
+     "never_judged_share_of_sweep": {
+      "before": 0.409,
+      "after": 1.0
+     },
+     "first_verdicts_since_21_02Z": 0,
+     "note": "no sweep has completed since the fix: the 00:36Z sweep died with the box at 03:58Z (3/18 shards built); lane then held by QQuant"
+    },
+    "status": "BELOW",
+    "why": "never-judged first (allocate_by_yield's family regrouping undone), cache lookback 7 bar days, 30k-cell continuous sweeps, incremental judged_index, _is_new memo"
+   },
+   {
+    "metric": "judge.fix2_batch_vectorised",
+    "value": {
+     "status": "PARTIAL",
+     "meets_target": false,
+     "event_reaction_s_per_cell": {
+      "before": "3-16 s (600 s+ x227 timeouts in the old pool)",
+      "after": "0.3-0.5 s after a 15.3 s first cell"
+     },
+     "build_shard_s_per_cell_before_tape_memo": 5.7,
+     "tape_series_share_of_shard_samples_before": 0.8,
+     "build_shard_s_per_cell_after_tape_memo": "UNMEASURED: needs the next sweep"
+    },
+    "status": "BELOW",
+    "why": "(symbol, chart) shard partition + tick tape resampled once per symbol/chart + bar_clock memo; families are still scored cell by cell (no vectorised family pass)"
+   },
+   {
+    "metric": "disk.free_pct",
+    "value": 7.52,
+    "status": "BELOW",
+    "why": "97 GB free of 1288 GB; PERMANENT disk guard 85%"
    },
    {
     "metric": "log_growth.e8.today",
@@ -94,31 +133,49 @@
     "metric": "candidates_created.24h",
     "value": null,
     "status": "UNMEASURED",
-    "why": "JUDGING_THROUGHPUT.json 435 min old"
+    "why": "JUDGING_THROUGHPUT.json 451 min old"
+   },
+   {
+    "metric": "judge.first_verdicts_24h",
+    "value": null,
+    "status": "UNMEASURED",
+    "why": "JUDGING_THROUGHPUT.json 451 min old or value absent"
    },
    {
     "metric": "judge.first_verdicts_per_day_vs_100k",
     "value": null,
     "status": "UNMEASURED",
-    "why": "JUDGING_THROUGHPUT.json 435 min old"
+    "why": "JUDGING_THROUGHPUT.json 451 min old"
+   },
+   {
+    "metric": "judge.fix3_cheap_first_cascade",
+    "value": null,
+    "status": "UNMEASURED",
+    "why": "NOT_BUILT: effect not yet measured; a slice screen judges a different series than the gauntlet, so it would change verdicts; the verdict-neutral form (order by measured build cost) is not built yet. Measured: 2,335 of 4,491 built cells (52%) produce no series at all -- the cheap-first target."
+   },
+   {
+    "metric": "judge.fix4_signal_hash_dedupe",
+    "value": null,
+    "status": "UNMEASURED",
+    "why": "NOT_BUILT: effect not yet measured; measured 287 of 2,156 series (13%) exact duplicates on the same symbol; the build that produces them is already paid and gates cost ~0.01 s/cell, so dedupe saves seconds per sweep"
    },
    {
     "metric": "producers.producing_share",
     "value": null,
     "status": "UNMEASURED",
-    "why": "census 9.2 h old"
+    "why": "census 9.5 h old"
    },
    {
     "metric": "verdicts_first_terminal.1h",
     "value": null,
     "status": "UNMEASURED",
-    "why": "JUDGING_THROUGHPUT.json 435 min old"
+    "why": "JUDGING_THROUGHPUT.json 451 min old"
    },
    {
     "metric": "verdicts_first_terminal.24h",
     "value": null,
     "status": "UNMEASURED",
-    "why": "JUDGING_THROUGHPUT.json 435 min old"
+    "why": "JUDGING_THROUGHPUT.json 451 min old"
    },
    {
     "metric": "edges_live.fusion",
@@ -128,19 +185,19 @@
    },
    {
     "metric": "book_fresh.e8",
-    "value": 0.4,
+    "value": 0.0,
     "status": "OK",
     "why": "age in minutes"
    },
    {
     "metric": "book_fresh.ftmo",
-    "value": 0.3,
+    "value": 1.5,
     "status": "OK",
     "why": "age in minutes"
    },
    {
     "metric": "book_fresh.fusion",
-    "value": 101.8,
+    "value": 117.8,
     "status": "OK",
     "why": "age in minutes"
    },
@@ -154,13 +211,13 @@
     "metric": "executor.ftmo",
     "value": "MARKET_CLOSED",
     "status": "OK",
-    "why": "FX weekend close; the FTMO server clock is unreadable: a tick -4.84h off the box clock is not the server clock (not within 300s of a whole-hour offset) (report 2 min old)"
+    "why": "FX weekend close; the FTMO server clock is unreadable: a tick -5.09h off the box clock is not the server clock (not within 300s of a whole-hour offset) (report 3 min old)"
    },
    {
     "metric": "executor.ftmo_gold",
     "value": "MARKET_CLOSED",
     "status": "OK",
-    "why": "FX weekend close; the FTMO server clock is unreadable: a tick -4.85h off the box clock is not the server clock (not within 300s of a whole-hour offset) (report 2 min old)"
+    "why": "FX weekend close; the FTMO server clock is unreadable: a tick -5.10h off the box clock is not the server clock (not within 300s of a whole-hour offset) (report 3 min old)"
    },
    {
     "metric": "edges_live.e8",
@@ -183,7 +240,7 @@
      "n_eff": 2.272
     },
     "status": "OK",
-    "why": "age 102 min"
+    "why": "age 118 min"
    },
    {
     "metric": "log_growth.ftmo.today",
@@ -557,20 +614,20 @@
   {
    "key": "row:box.disk_queue",
    "component": "risk",
-   "what": "box.disk_queue = {\"now\": 18.8619, \"mean_5m\": 49.082, \"p95_5m\": 163.4566, \"max_1h\": 379.427, \"sec_per_xfer_5m\": 0.017, \"xfers_per_s_5m\": 3 (target <= 4.0 (5-min ",
+   "what": "box.disk_queue = {\"now\": 63.0049, \"mean_5m\": 72.928, \"p95_5m\": 161.4509, \"max_1h\": 379.427, \"sec_per_xfer_5m\": 0.039, \"xfers_per_s_5m\": 2 (target <= 4.0 (5-min ",
    "elog_bp_day": 24.77
+  },
+  {
+   "key": "judge:compiler_docket_stale",
+   "component": "judge",
+   "what": "candidate compiler output absent",
+   "elog_bp_day": 14.88
   },
   {
    "key": "judge:ledger_stalled",
    "component": "judge",
    "what": "no verdict written for 30.4 h",
    "elog_bp_day": 14.88
-  },
-  {
-   "key": "judge:compiler_docket_stale",
-   "component": "judge",
-   "what": "candidate compiler output absent",
-   "elog_bp_day": 14.87
   },
   {
    "key": "row:allocator.evolution",
@@ -581,7 +638,7 @@
   {
    "key": "row:component.ftmo-executor",
    "component": "execution",
-   "what": "component.ftmo-executor = {\"state\": \"failing\", \"last_output\": \"2026-12-05T04:45:38+00:00\"} (target producing)",
+   "what": "component.ftmo-executor = {\"state\": \"failing\", \"last_output\": \"2026-12-05T05:00:35+00:00\"} (target producing)",
    "elog_bp_day": 14.87
   },
   {
@@ -599,14 +656,8 @@
   {
    "key": "disk:free",
    "component": "risk",
-   "what": "disk free 7.2% < 15%",
-   "elog_bp_day": 14.74
-  },
-  {
-   "key": "task:MT5-PlumbingWatchdog",
-   "component": "risk",
-   "what": "MT5-PlumbingWatchdog last result 15",
-   "elog_bp_day": 14.61
+   "what": "disk free 7.49% < 15%",
+   "elog_bp_day": 14.76
   },
   {
    "key": "row:regime.verdicts_24h",
@@ -618,49 +669,43 @@
    "key": "pass_job:J01",
    "component": "risk",
    "what": "retired-pass job J01 board, invariants I1-I16, fault diff FAILING",
-   "elog_bp_day": 11.13
+   "elog_bp_day": 11.14
   },
   {
    "key": "pass_job:J02",
    "component": "risk",
    "what": "retired-pass job J02 rule enforcement E01-E51 FAILING",
-   "elog_bp_day": 11.13
+   "elog_bp_day": 11.14
   },
   {
    "key": "pass_job:J03",
    "component": "risk",
    "what": "retired-pass job J03 component freshness on in-content stamps FAILING",
-   "elog_bp_day": 11.13
+   "elog_bp_day": 11.14
   },
   {
    "key": "pass_job:J05",
    "component": "risk",
    "what": "retired-pass job J05 number verification (figures quoted to zuck) MISSING_SCRIPT",
-   "elog_bp_day": 11.13
+   "elog_bp_day": 11.14
   },
   {
    "key": "pass_job:J09",
    "component": "risk",
    "what": "retired-pass job J09 stamp lint + dashboard check FAILING",
-   "elog_bp_day": 11.13
+   "elog_bp_day": 11.14
   },
   {
    "key": "pass_job:J13",
    "component": "risk",
    "what": "retired-pass job J13 runner twins, loss-brain freshness FAILING",
-   "elog_bp_day": 11.13
-  },
-  {
-   "key": "component:MT5-Gateway",
-   "component": "execution",
-   "what": "MT5-Gateway idle: runs, but its log MT5-Gateway.log last moved 0.6 h ago",
-   "elog_bp_day": 10.28
+   "elog_bp_day": 11.14
   },
   {
    "key": "cadence:ALLOCATOR_EVOLUTION.json",
    "component": "allocator",
    "what": "ALLOCATOR_EVOLUTION.json 2.9 h old against a learned 53-min rhythm",
-   "elog_bp_day": 9.68
+   "elog_bp_day": 9.74
   },
   {
    "key": "plan:c6bfb1c121",
@@ -697,6 +742,18 @@
    "component": "risk",
    "what": "plan floor missed: - v4 box switches: commit the wanted file to desks/mt5/data/box_state_desired/<NAME> and get an auditor CLEAR;",
    "elog_bp_day": 7.45
+  },
+  {
+   "key": "plan:ff500b5391",
+   "component": "risk",
+   "what": "plan floor missed: **11-25 additions:** PREVENTION.tsv means every fault carries a box-native prevention and closes only at BOX (",
+   "elog_bp_day": 7.45
+  },
+  {
+   "key": "row:component.judge-throughput-report",
+   "component": "judge",
+   "what": "component.judge-throughput-report = {\"state\": \"idle\", \"last_output\": \"2026-12-04T21:33:16+00:00\"} (target producing)",
+   "elog_bp_day": 7.43
   }
  ],
  "evolution": {
