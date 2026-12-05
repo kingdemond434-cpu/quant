@@ -1,8 +1,8 @@
 {
- "at": "2026-12-05T03:05:49+00:00",
+ "at": "2026-12-05T03:17:11+00:00",
  "schema": 1,
  "scoreboard": {
-  "at": "2026-12-05T02:57:29+00:00",
+  "at": "2026-12-05T03:11:02+00:00",
   "counts": {
    "BELOW": 930,
    "UNMEASURED": 409,
@@ -14,13 +14,13 @@
     "metric": "executor.ftmo",
     "value": "EMERGENCY_UNMEASURED",
     "status": "BELOW",
-    "why": "the emergency rules could not read equity or today's start balance this pass; no new risk until they can (fail closed, repair F10) (report 2 min old)"
+    "why": "the emergency rules could not read equity or today's start balance this pass; no new risk until they can (fail closed, repair F10) (report 6 min old)"
    },
    {
     "metric": "executor.ftmo_gold",
     "value": "CLOCK_MISMATCH",
     "status": "BELOW",
-    "why": "the FTMO server clock is unreadable: a tick -3.02h off the box clock is not the server clock (not within 300s of a whole-hour offset) (report 1 min old)"
+    "why": "the FTMO server clock is unreadable: a tick -3.19h off the box clock is not the server clock (not within 300s of a whole-hour offset) (report 5 min old)"
    },
    {
     "metric": "judge.alarms",
@@ -28,13 +28,13 @@
      "BACKPRESSURE_STALE"
     ],
     "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 324 min old"
+    "why": "JUDGING_THROUGHPUT.json 338 min old"
    },
    {
     "metric": "disk.free_pct",
-    "value": 10.96,
+    "value": 10.71,
     "status": "BELOW",
-    "why": "141 GB free of 1288 GB; PERMANENT disk guard 85%"
+    "why": "138 GB free of 1288 GB; PERMANENT disk guard 85%"
    },
    {
     "metric": "log_growth.e8.today",
@@ -106,31 +106,31 @@
     "metric": "candidates_created.24h",
     "value": null,
     "status": "UNMEASURED",
-    "why": "JUDGING_THROUGHPUT.json 324 min old"
+    "why": "JUDGING_THROUGHPUT.json 338 min old"
    },
    {
     "metric": "judge.first_verdicts_per_day_vs_100k",
     "value": null,
     "status": "UNMEASURED",
-    "why": "JUDGING_THROUGHPUT.json 324 min old"
+    "why": "JUDGING_THROUGHPUT.json 338 min old"
    },
    {
     "metric": "producers.producing_share",
     "value": null,
     "status": "UNMEASURED",
-    "why": "census 7.3 h old"
+    "why": "census 7.6 h old"
    },
    {
     "metric": "verdicts_first_terminal.1h",
     "value": null,
     "status": "UNMEASURED",
-    "why": "JUDGING_THROUGHPUT.json 324 min old"
+    "why": "JUDGING_THROUGHPUT.json 338 min old"
    },
    {
     "metric": "verdicts_first_terminal.24h",
     "value": null,
     "status": "UNMEASURED",
-    "why": "JUDGING_THROUGHPUT.json 324 min old"
+    "why": "JUDGING_THROUGHPUT.json 338 min old"
    },
    {
     "metric": "edges_live.fusion",
@@ -140,19 +140,19 @@
    },
    {
     "metric": "book_fresh.e8",
-    "value": 1.6,
+    "value": 0.9,
     "status": "OK",
     "why": "age in minutes"
    },
    {
     "metric": "book_fresh.ftmo",
-    "value": 0.6,
+    "value": 0.9,
     "status": "OK",
     "why": "age in minutes"
    },
    {
     "metric": "book_fresh.fusion",
-    "value": 71.2,
+    "value": 5.0,
     "status": "OK",
     "why": "age in minutes"
    },
@@ -160,11 +160,11 @@
     "metric": "executor.e8",
     "value": "OK",
     "status": "OK",
-    "why": " (report 0 min old)"
+    "why": " (report 3 min old)"
    },
    {
     "metric": "executor.fusion_gateway",
-    "value": 0.2,
+    "value": 0.9,
     "status": "OK",
     "why": "gateway passes; trading PARKED (GATEWAY_PAUSED, money withdrawn)"
    },
@@ -183,13 +183,13 @@
    {
     "metric": "heat.fusion",
     "value": {
-     "resolved": 0.416544,
-     "free_optimum": 0.893619,
+     "resolved": 0.318365,
+     "free_optimum": 0.511485,
      "hard_ceiling": 0.425,
-     "n_eff": 2.205
+     "n_eff": 2.272
     },
     "status": "OK",
-    "why": "age 71 min"
+    "why": "age 5 min"
    }
   ]
  },
@@ -558,14 +558,20 @@
   {
    "key": "row:box.disk_queue",
    "component": "risk",
-   "what": "box.disk_queue = {\"now\": 2.1706, \"mean_5m\": 25.951, \"p95_5m\": 11.6109, \"max_1h\": 1346.918, \"sec_per_xfer_5m\": 0.017, \"xfers_per_s_5m\": 11 (target <= 4.0 (5-min ",
-   "elog_bp_day": 24.7
+   "what": "box.disk_queue = {\"now\": 49.5304, \"mean_5m\": 14.327, \"p95_5m\": 34.1243, \"max_1h\": 1346.918, \"sec_per_xfer_5m\": 0.007, \"xfers_per_s_5m\": 1 (target <= 4.0 (5-min ",
+   "elog_bp_day": 15.94
   },
   {
    "key": "judge:ledger_stalled",
    "component": "judge",
    "what": "no verdict written for 28.4 h",
-   "elog_bp_day": 14.83
+   "elog_bp_day": 14.85
+  },
+  {
+   "key": "judge:compiler_docket_stale",
+   "component": "judge",
+   "what": "candidate compiler output absent",
+   "elog_bp_day": 14.82
   },
   {
    "key": "row:allocator.evolution",
@@ -576,7 +582,7 @@
   {
    "key": "row:component.ftmo-executor",
    "component": "execution",
-   "what": "component.ftmo-executor = {\"state\": \"failing\", \"last_output\": \"2026-12-05T03:00:34+00:00\"} (target producing)",
+   "what": "component.ftmo-executor = {\"state\": \"failing\", \"last_output\": \"2026-12-05T03:13:42+00:00\"} (target producing)",
    "elog_bp_day": 14.82
   },
   {
@@ -592,15 +598,9 @@
    "elog_bp_day": 14.82
   },
   {
-   "key": "judge:compiler_docket_stale",
-   "component": "judge",
-   "what": "candidate compiler output absent",
-   "elog_bp_day": 14.8
-  },
-  {
    "key": "disk:free",
    "component": "risk",
-   "what": "disk free 10.96% < 15%",
+   "what": "disk free 10.71% < 15%",
    "elog_bp_day": 14.67
   },
   {
@@ -613,37 +613,37 @@
    "key": "pass_job:J01",
    "component": "risk",
    "what": "retired-pass job J01 board, invariants I1-I16, fault diff FAILING",
-   "elog_bp_day": 11.01
+   "elog_bp_day": 11.04
   },
   {
    "key": "pass_job:J02",
    "component": "risk",
    "what": "retired-pass job J02 rule enforcement E01-E51 FAILING",
-   "elog_bp_day": 11.01
+   "elog_bp_day": 11.04
   },
   {
    "key": "pass_job:J03",
    "component": "risk",
    "what": "retired-pass job J03 component freshness on in-content stamps FAILING",
-   "elog_bp_day": 11.01
+   "elog_bp_day": 11.04
   },
   {
    "key": "pass_job:J05",
    "component": "risk",
    "what": "retired-pass job J05 number verification (figures quoted to zuck) MISSING_SCRIPT",
-   "elog_bp_day": 11.01
+   "elog_bp_day": 11.04
   },
   {
    "key": "pass_job:J09",
    "component": "risk",
    "what": "retired-pass job J09 stamp lint + dashboard check FAILING",
-   "elog_bp_day": 11.01
+   "elog_bp_day": 11.04
   },
   {
    "key": "cadence:FTMO_ALLOCATOR.last_good.json",
    "component": "allocator",
    "what": "FTMO_ALLOCATOR.last_good.json 2.4 h old against a learned 30-min rhythm",
-   "elog_bp_day": 9.49
+   "elog_bp_day": 9.55
   },
   {
    "key": "plan:c6bfb1c121",
@@ -673,7 +673,7 @@
    "key": "task:MT5-QQuantGatesCertify",
    "component": "judge",
    "what": "MT5-QQuantGatesCertify last result 75",
-   "elog_bp_day": 8.78
+   "elog_bp_day": 8.79
   },
   {
    "key": "plan:a149895b69",
