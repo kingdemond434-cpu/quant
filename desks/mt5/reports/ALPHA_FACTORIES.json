@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:42:34+00:00",
+ "generated_at": "2026-12-05T14:53:51+00:00",
  "window_h": 24.0,
  "stale_after_h": 26.0,
  "generators": {
@@ -68,26 +68,26 @@
    "name": "gplearn genetic factor mining",
    "carrier": "research/alpha_factories.py",
    "status": "LIVE",
-   "cells_24h": 34,
+   "cells_24h": 43,
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-05T13:37:50+00:00",
+   "last_run": "2026-12-05T14:50:15+00:00",
    "last_status": "RAN",
-   "last_cells": 4,
+   "last_cells": 9,
    "pass_status": "RAN",
-   "trials_charged": 4,
-   "symbols_this_pass": 1
+   "trials_charged": 9,
+   "symbols_this_pass": 2
   },
   "alphagen": {
    "name": "AlphaGen RL formula generator",
    "carrier": "research/alpha_factories.py",
    "status": "LIVE",
-   "cells_24h": 126,
+   "cells_24h": 166,
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-05T13:40:47+00:00",
+   "last_run": "2026-12-05T14:53:51+00:00",
    "last_status": "RAN",
    "last_cells": 40,
    "pass_status": "RAN",
@@ -102,15 +102,15 @@
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-05T13:40:47+00:00",
+   "last_run": "2026-12-05T14:53:51+00:00",
    "last_status": "RAN",
    "last_cells": 0,
    "pass_status": "RAN",
    "trials_charged": null,
    "symbols_this_pass": 0,
    "not_a_generator": true,
-   "tearsheets": 44,
-   "median_abs_ic_h8": 0.04082,
+   "tearsheets": 49,
+   "median_abs_ic_h8": 0.024,
    "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen",
    "why_native": "alphalens-reloaded 0.5.1 not installed: its dry run adds 28 packages incl. a wrapt 2.6.0 pre-release to the trading box's interpreter"
   },
@@ -130,11 +130,11 @@
  },
  "verdict_scan": {
   "status": "OK",
-  "bytes_read": 1086064,
-  "offset": 593140073,
-  "size": 593140073,
+  "bytes_read": 583152,
+  "offset": 593723532,
+  "size": 593723532,
   "caught_up": true,
-  "ledger_last_verdict_at": "2026-12-05T14:42:24+00:00"
+  "ledger_last_verdict_at": "2026-12-05T14:49:19+00:00"
  },
  "rule": "written by the generator legs themselves at the end of each pass; survivors credited only through the exact graph_id of a donated cell"
 }

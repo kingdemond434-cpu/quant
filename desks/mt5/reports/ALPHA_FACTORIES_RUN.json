@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:33:42+00:00",
+ "generated_at": "2026-12-05T14:46:44+00:00",
  "budget_s": 420.0,
  "dry_run": false,
  "family": "formula",
@@ -9,7 +9,15 @@
    "seat": "gplearn_factory",
    "symbols": [
     {
-     "symbol": "AUDNZD",
+     "symbol": "AUDUSD",
+     "found": 5,
+     "donated": 5,
+     "programs_evaluated": 1500,
+     "episodes": null,
+     "rows": 2000
+    },
+    {
+     "symbol": "AUS200",
      "found": 4,
      "donated": 4,
      "programs_evaluated": 600,
@@ -17,43 +25,43 @@
      "rows": 2000
     }
    ],
-   "cells": 4,
-   "trials": 4,
+   "cells": 9,
+   "trials": 9,
    "status": "RAN"
   },
   "alphagen": {
    "seat": "alphagen_factory",
    "symbols": [
     {
-     "symbol": "BNBUSD",
+     "symbol": "CADJPY",
      "found": 10,
      "donated": 10,
      "programs_evaluated": null,
-     "episodes": 69,
+     "episodes": 61,
      "rows": null
     },
     {
-     "symbol": "BTCUSD",
+     "symbol": "CHFJPY",
      "found": 10,
      "donated": 10,
      "programs_evaluated": null,
-     "episodes": 64,
+     "episodes": 74,
      "rows": null
     },
     {
-     "symbol": "CA60",
+     "symbol": "CHINAH",
      "found": 10,
      "donated": 10,
      "programs_evaluated": null,
-     "episodes": 39,
+     "episodes": 67,
      "rows": null
     },
     {
-     "symbol": "CADCHF",
+     "symbol": "COFARA",
      "found": 10,
      "donated": 10,
      "programs_evaluated": null,
-     "episodes": 16,
+     "episodes": 57,
      "rows": null
     }
    ],
@@ -110,66 +118,66 @@
   "alpha101_alpha054",
   "alpha101_alpha101"
  ],
- "horizon": 24,
+ "horizon": 8,
  "alphagen_policy": {
-  "baseline": -0.023946,
-  "episodes": 13635,
+  "baseline": -1.5e-05,
+  "episodes": 20298,
   "top_tokens": [
    [
-    "op:sub",
-    7.808327318505923
-   ],
-   [
-    "leaf:activity",
-    7.727642136810618
-   ],
-   [
     "op:LEAF",
-    7.701145109584537
+    8.0
+   ],
+   [
+    "op:sub",
+    8.0
    ],
    [
     "leaf:flow",
-    7.333763185035623
+    8.0
+   ],
+   [
+    "leaf:activity",
+    8.0
    ],
    [
     "leaf:high",
-    2.667538987417055
-   ],
-   [
-    "leaf:lib:alpha101_alpha006",
-    1.3273140042824905
+    6.9954537307417795
    ],
    [
     "op:div",
-    1.1808590313171972
-   ],
-   [
-    "leaf:lib:alpha158_CORR20",
-    1.1058035041173868
-   ],
-   [
-    "leaf:low",
-    1.0860908948474184
+    1.6495147778246604
    ],
    [
     "op:corr",
-    1.045324918030196
+    1.4257457537477534
+   ],
+   [
+    "leaf:lib:alpha101_alpha006",
+    1.2653983312789825
+   ],
+   [
+    "leaf:lib:alpha158_CORR20",
+    1.1927642083744143
    ],
    [
     "leaf:lib:alpha101_alpha012",
-    0.9090422308409194
+    1.1420476234071022
    ],
    [
-    "leaf:lib:alpha101_alpha053",
-    0.8710483444725556
+    "leaf:low",
+    1.023328560148818
+   ],
+   [
+    "leaf:lib:alpha101_alpha023",
+    0.8767973531321058
    ]
   ]
  },
  "alphalens": {
-  "tearsheets": 44,
-  "median_abs_ic_h8": 0.04082,
+  "tearsheets": 49,
+  "median_abs_ic_h8": 0.024,
   "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen"
  },
- "cells_total": 44,
- "seconds": 424.6
+ "cells_total": 49,
+ "seconds": 426.7
 }
