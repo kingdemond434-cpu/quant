@@ -7,66 +7,62 @@
                 ],
     "low_mem_strikes":  0,
     "procs":  {
+                  "shadow_cycle.tree2.36072":  {
+                                                   "cpu":  1.890625,
+                                                   "at":  "2026-12-05T21:20:07.4975711+01:00"
+                                               },
                   "fail.MT5-MoatRecorder":  {
                                                 "cpu":  1,
-                                                "at":  "2026-12-05T20:50:05.3142094+01:00"
-                                            },
-                  "orthogonal_sweep.tree2.34420":  {
-                                                       "cpu":  23.703125,
-                                                       "at":  "2026-12-05T20:50:05.3142094+01:00"
-                                                   },
-                  "shadow_cycle.tree2.32244":  {
-                                                   "cpu":  23,
-                                                   "at":  "2026-12-05T20:50:05.3142094+01:00"
-                                               }
+                                                "at":  "2026-12-05T21:20:07.4975711+01:00"
+                                            }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  121.1,
+    "free_gb":  116.8,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  44169,
+                   "free_phys_mb":  46325,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
                                           "pid":  25020,
                                           "name":  "merge_hypotheses.py",
-                                          "commit_mb":  20886,
-                                          "rss_mb":  19592
-                                      },
-                                      {
-                                          "pid":  35408,
-                                          "name":  "frontier_map.py",
-                                          "commit_mb":  4801,
-                                          "rss_mb":  198
+                                          "commit_mb":  20094,
+                                          "rss_mb":  18800
                                       },
                                       {
                                           "pid":  6136,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  4171,
-                                          "rss_mb":  2969
+                                          "commit_mb":  6430,
+                                          "rss_mb":  5199
                                       },
                                       {
-                                          "pid":  19612,
+                                          "pid":  2620,
                                           "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  4009,
-                                          "rss_mb":  2780
+                                          "commit_mb":  3961,
+                                          "rss_mb":  2789
                                       },
                                       {
-                                          "pid":  32804,
+                                          "pid":  10120,
                                           "name":  "pf_allocator.py",
-                                          "commit_mb":  3237,
-                                          "rss_mb":  1788
+                                          "commit_mb":  3099,
+                                          "rss_mb":  1638
                                       },
                                       {
-                                          "pid":  39868,
-                                          "name":  "judge_testability_repair.py",
-                                          "commit_mb":  2969,
-                                          "rss_mb":  1226
+                                          "pid":  2788,
+                                          "name":  "swarm_producer.py",
+                                          "commit_mb":  2787,
+                                          "rss_mb":  1951
+                                      },
+                                      {
+                                          "pid":  8372,
+                                          "name":  "tier_s.py",
+                                          "commit_mb":  2525,
+                                          "rss_mb":  1461
                                       }
                                   ],
-                   "free_commit_mb":  133295
+                   "free_commit_mb":  142817
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-05T19:50:57.3647740Z"
+    "checked_at":  "2026-12-05T20:20:57.7686510Z"
 }
