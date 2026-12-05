@@ -1,57 +1,57 @@
 {
  "schema": 1,
- "started_at": "2026-12-05T07:14:18+00:00",
- "pid": 36304,
+ "started_at": "2026-12-05T07:43:53+00:00",
+ "pid": 10964,
  "phase": "applied",
- "phase_at": "2026-12-05T07:26:00+00:00",
+ "phase_at": "2026-12-05T07:48:29+00:00",
  "done": true,
  "phases": [
   {
    "phase": "started",
-   "at": "2026-12-05T07:14:18+00:00",
+   "at": "2026-12-05T07:43:53+00:00",
    "elapsed_s": 0.0
   },
   {
    "phase": "measure_box",
-   "at": "2026-12-05T07:14:18+00:00",
+   "at": "2026-12-05T07:43:53+00:00",
    "elapsed_s": 0.0
   },
   {
    "phase": "queue",
-   "at": "2026-12-05T07:19:47+00:00",
-   "elapsed_s": 328.5
+   "at": "2026-12-05T07:45:27+00:00",
+   "elapsed_s": 94.1
   },
   {
    "phase": "plan",
-   "at": "2026-12-05T07:20:05+00:00",
-   "elapsed_s": 346.3
+   "at": "2026-12-05T07:45:27+00:00",
+   "elapsed_s": 94.3
   },
   {
    "phase": "rate",
-   "at": "2026-12-05T07:21:37+00:00",
-   "elapsed_s": 439.1
+   "at": "2026-12-05T07:45:28+00:00",
+   "elapsed_s": 95.0
   },
   {
    "phase": "rate_written",
-   "at": "2026-12-05T07:22:52+00:00",
-   "elapsed_s": 514.1
+   "at": "2026-12-05T07:46:04+00:00",
+   "elapsed_s": 130.9
   },
   {
    "phase": "task_limit",
-   "at": "2026-12-05T07:23:21+00:00",
-   "elapsed_s": 542.7
+   "at": "2026-12-05T07:46:42+00:00",
+   "elapsed_s": 169.3
   },
   {
    "phase": "written",
-   "at": "2026-12-05T07:23:25+00:00",
-   "elapsed_s": 546.7
+   "at": "2026-12-05T07:46:43+00:00",
+   "elapsed_s": 170.2
   },
   {
    "phase": "applied",
-   "at": "2026-12-05T07:26:00+00:00",
-   "elapsed_s": 701.3
+   "at": "2026-12-05T07:48:29+00:00",
+   "elapsed_s": 276.3
   }
  ],
  "rule": "the phase named here is the one this pass ENTERED last; a marker newer than JUDGING_RATE.json's `at` past the leg budget is a pass that died there, and JUDGING_RATE.json reads STALE with that reason",
- "seconds": 700.9
+ "seconds": 263.1
 }
