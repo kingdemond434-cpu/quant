@@ -1,0 +1,289 @@
+{
+ "schema": "pass_findings/1",
+ "at": "2026-12-05T17:32:35+00:00",
+ "measured": true,
+ "board": {
+  "counts": {
+   "NOT_LIVE": 15,
+   "BROKEN": 77,
+   "OFF_BY_DESIGN": 3,
+   "UNCONTRACTED": 96,
+   "LIVE": 85
+  },
+  "new": [
+   "MT5-CertHygiene",
+   "Claude-Bridge-Watchdog",
+   "E8-Executor",
+   "MT5-ContractTerms",
+   "MT5-Fences",
+   "MT5-GateAttest",
+   "MT5-LawGate",
+   "MT5-MoatFence",
+   "MT5-MoatRecorder",
+   "MT5-MoatRecorder-Watchdog",
+   "MT5-PushBacklog",
+   "MT5-Replication",
+   "MT5-TapeRecord",
+   "MemecoinPhantomCompact",
+   "Quant-SignTrain",
+   "Quant-Tier1GapMap",
+   "Quant-WorkflowGate",
+   "MT5-Dept-Macro (signal combiner)",
+   "MT5-Dept-Mathlab (expression factory)",
+   "MT5-FrontierAudit (causal discovery)",
+   "MT5-Hourly (asia bracket refill)",
+   "MT5-Hourly (entry timing probe)",
+   "MT5-Hourly (tick features)",
+   "MT5-AllocatorFast",
+   "MT5-Dept-Macro (world lab)",
+   "MT5-FrontierAudit (adversary evolution)",
+   "MT5-FrontierAudit (budget market)",
+   "MT5-FrontierAudit (capacity frontier)",
+   "MT5-FrontierAudit (credit assignment)",
+   "MT5-FrontierAudit (evidence vault)",
+   "MT5-FrontierAudit (formal invariants)",
+   "MT5-FrontierAudit (independent verifier)",
+   "MT5-FrontierAudit (information value)",
+   "MT5-FrontierAudit (meta R&D)",
+   "MT5-FrontierAudit (missed growth)",
+   "MT5-FrontierAudit (modifier counterfactuals)",
+   "MT5-FrontierAudit (sub-hour replay)",
+   "MT5-GatewayResident",
+   "MT5-HourlyCore (effective breadth)",
+   "MT5-HourlyCore (forward session mix)",
+   "MT5-HourlyCore (free model routes)",
+   "MT5-HourlyCore (funnel)",
+   "MT5-HourlyCore (judge calibration)",
+   "MT5-HourlyCore (judge reach)",
+   "MT5-HourlyCore (missed moves)",
+   "MT5-HourlyCore (non-exotic supply)",
+   "MT5-HourlyCore (pr blockers)",
+   "MT5-HourlyCore (producer loop)",
+   "MT5-HourlyCore (registry cost fill)",
+   "MT5-LocalConvert",
+   "MT5-TickRecorder",
+   "MT5-AdoptRelease",
+   "MT5-DeepenUniverse",
+   "MT5-SealIfClean",
+   "MemecoinCpuVerification",
+   "Quant-ClaudeFix",
+   "Quant-DailyBrain",
+   "Quant-FTMOSundayOpen",
+   "Quant-FTMOSundayOpen2",
+   "Quant-MorningUpdate",
+   "Quant-ReleaseAuthority",
+   "Quant-SixHourBuilder",
+   "QuantGuard-GuardRefresh",
+   "QuantGuard-ProbeSwitch",
+   "QuantGuard-RunAs",
+   "Claude-RemoteControl-Admin",
+   "MT5-AllocatorEvolution",
+   "MT5-AsiaMarkets",
+   "MT5-Convert",
+   "MT5-Dept-Data",
+   "MT5-Dept-Execution",
+   "MT5-Dept-Forward",
+   "MT5-Dept-Intel",
+   "MT5-Dept-Japan",
+   "MT5-Dept-Macro",
+   "MT5-Dept-Meta",
+   "MT5-Dept-Regions",
+   "MT5-Dept-Rest",
+   "MT5-Dept-Validate",
+   "MT5-Generators",
+   "MT5-LocalDashboard",
+   "MT5-MergeDocket",
+   "MT5-Moat-Exploit",
+   "MT5-Moat-Explore",
+   "MT5-Moat-Resurrect",
+   "MT5-PromoterFast",
+   "MT5-StateVector",
+   "Quant-IoPriority",
+   "Quant-RiskEngine",
+   "Quant-SwarmSupervisor",
+   "QuantForge-Loop",
+   "QuantForge-Pin"
+  ],
+  "changed": [],
+  "fixed": [],
+  "escalate": []
+ },
+ "invariants": {
+  "I1": {
+   "ok": false,
+   "unmeasured": true,
+   "verdict": "UNMEASURED: every certified survivor is on a fresh forward clock -- Research's organ has not written desks/mt5/reports/INVARIANT_I1.json on this box"
+  },
+  "I2": {
+   "ok": false,
+   "unmeasured": true,
+   "verdict": "UNMEASURED: every fill-proven candidate is live on E8, FTMO and Fusion -- One pipe's organ has not written desks/mt5/reports/INVARIANT_I2.json on this box"
+  },
+  "I3": {
+   "ok": true,
+   "unmeasured": false,
+   "verdict": "no task reports OK while its output is stale: holds"
+  },
+  "I4": {
+   "ok": true,
+   "unmeasured": false,
+   "verdict": "cleared code reaches the box within 6h: running ffc04b694, seal 1.198h old, ok=True (running ffc04b694bff is the sealed code 1505f5fd3ee5 plus seal/state commits only (1 path(s)))"
+  },
+  "I5": {
+   "ok": false,
+   "unmeasured": false,
+   "verdict": "every box alert reaches Claude: VIOLATED -- desks/mt5/reports/ALERT_ROUTING.json absent, so no box artifact proves an alert reached Claude"
+  },
+  "I6": {
+   "ok": false,
+   "unmeasured": false,
+   "verdict": "the disk stays under its 75% line with 14+ days to the recorder pause: disk: 89.7% used (line 75%), days to the 80% recorder pause: 0.0"
+  },
+  "I7": {
+   "ok": false,
+   "unmeasured": false,
+   "verdict": "RAM, CPU, MT5 terminals and LLM relay quotas stay inside their lines: quotas: a relay is past its daily cap (ban risk)"
+  },
+  "I8": {
+   "ok": false,
+   "unmeasured": false,
+   "verdict": "every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: run_desk_self_heal.py pid 20684 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: python.exe pid 2144 NORMAL_PRIO"
+  }
+ },
+ "prevention": {
+  "BOX": 0,
+  "BUILT": 59,
+  "SPECCED": 33,
+  "MISSING": 0,
+  "UNCLASSIFIED": []
+ },
+ "lens": {
+  "Q1_live_share": 0.48,
+  "Q2_stale_ok": 1,
+  "Q3_prevention_box_share": 0.0,
+  "Q4_headroom": {
+   "disk": "89.7% used (line 75%), days to the 80% recorder pause: 0.0",
+   "ram": "holds",
+   "cpu": "holds",
+   "terminals": "holds",
+   "quotas": "a relay is past its daily cap (ban risk)"
+  },
+  "Q5_invariants_holding": 2,
+  "Q6_uncontracted": 96,
+  "Q9_release": {
+   "verdict": "OK",
+   "running": "ffc04b694",
+   "allows_new_risk": true
+  },
+  "Q11_live_sleeves_by_account": {
+   "unknown": 164
+  }
+ },
+ "lens_at": "2026-12-05T17:32:35+00:00",
+ "redteam": [
+  {
+   "component": "Quant-SixHourBuilder",
+   "probes": {
+    "has_contract": false,
+    "artifact_fresh": false,
+    "result_ok": false,
+    "verdict_ok": false,
+    "verdict_agrees": true
+   },
+   "verdict": "FAIL",
+   "finding": "has_contract, artifact_fresh, result_ok, verdict_ok",
+   "owner": "Autonomy"
+  },
+  {
+   "component": "MT5-LocalConvert",
+   "probes": {
+    "has_contract": true,
+    "artifact_fresh": false,
+    "result_ok": false,
+    "verdict_ok": false,
+    "verdict_agrees": true
+   },
+   "verdict": "FAIL",
+   "finding": "artifact_fresh, result_ok, verdict_ok",
+   "owner": "Autonomy"
+  },
+  {
+   "component": "MT5-StateVector",
+   "probes": {
+    "has_contract": false,
+    "artifact_fresh": false,
+    "result_ok": false,
+    "verdict_ok": false,
+    "verdict_agrees": true
+   },
+   "verdict": "FAIL",
+   "finding": "has_contract, artifact_fresh, result_ok, verdict_ok",
+   "owner": "Autonomy"
+  }
+ ],
+ "ledger": {
+  "state": "OFF_BOX",
+  "why": "the ask ledger's sources (ZUCK_LEDGER, ASKS_SINCE_1118) live in the project files, not on the box"
+ },
+ "autofixed": [
+  {
+   "action": "run MT5-Hourly",
+   "ok": true
+  },
+  {
+   "action": "run MT5-Gauntlet",
+   "ok": true
+  },
+  {
+   "action": "run MT5-MergeDocket",
+   "ok": true
+  },
+  {
+   "action": "run MT5-ContractTerms",
+   "ok": true
+  },
+  {
+   "action": "run MT5-Fences",
+   "ok": true
+  },
+  {
+   "action": "run MT5-GateAttest",
+   "ok": true
+  },
+  {
+   "action": "run MT5-LawGate",
+   "ok": true
+  },
+  {
+   "action": "run MT5-MoatFence",
+   "ok": true
+  },
+  {
+   "action": "run MT5-PushBacklog",
+   "ok": true
+  },
+  {
+   "action": "run MT5-Replication",
+   "ok": true
+  },
+  {
+   "action": "run MT5-TapeRecord",
+   "ok": true
+  },
+  {
+   "action": "run MT5-LocalConvert",
+   "ok": true
+  }
+ ],
+ "needs_claude": [
+  "redteam Quant-SixHourBuilder: has_contract, artifact_fresh, result_ok, verdict_ok",
+  "redteam MT5-LocalConvert: artifact_fresh, result_ok, verdict_ok",
+  "redteam MT5-StateVector: has_contract, artifact_fresh, result_ok, verdict_ok",
+  "invariant I1: UNMEASURED: every certified survivor is on a fresh forward clock -- Research's organ has not written desks/mt5/reports/INVARIANT_I1.json on this box",
+  "invariant I2: UNMEASURED: every fill-proven candidate is live on E8, FTMO and Fusion -- One pipe's organ has not written desks/mt5/reports/INVARIANT_I2.json on this box",
+  "invariant I5: every box alert reaches Claude: VIOLATED -- desks/mt5/reports/ALERT_ROUTING.json absent, so no box artifact proves an alert reached Claude",
+  "invariant I6: the disk stays under its 75% line with 14+ days to the recorder pause: disk: 89.7% used (line 75%), days to the 80% recorder pause: 0.0",
+  "invariant I7: RAM, CPU, MT5 terminals and LLM relay quotas stay inside their lines: quotas: a relay is past its daily cap (ban risk)",
+  "invariant I8: every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: run_desk_self_heal.py pid 20684 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: python.exe pid 2144 NORMAL_PRIO"
+ ]
+}

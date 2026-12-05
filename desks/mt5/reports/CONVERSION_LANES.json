@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 1881.7,
- "generated_utc": "2026-12-05T16:58:30+00:00",
+ "elapsed_s": 1422.35,
+ "generated_utc": "2026-12-05T17:22:52+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -113,13 +113,10 @@
    "blocks_written": 2,
    "seats": {
     "deepseek": {
-     "compiled_rows": 273,
+     "compiled_rows": 0,
      "died_of": "UNMEASURED",
      "judged": 148,
-     "not_testable": {
-      "DEFAULTS_ONLY": 65,
-      "PROSE_ONLY": 13
-     },
+     "not_testable": {},
      "producer_keys": [
       "deepseek",
       "deepseek_cycle",
@@ -127,7 +124,7 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 195
+     "testable_rows": 0
     },
     "kimi_hunt": {
      "compiled_rows": 0,
@@ -201,7 +198,7 @@
   },
   "translator": {
    "by_input": {
-    "compiler_prose": 5693,
+    "compiler_prose": 287,
     "registry_sandbox": 1869,
     "sandbox_queue": 108
    },
@@ -209,11 +206,11 @@
    "dropped": {},
    "errors": [],
    "exotic_untradable_set_aside": 1222,
-   "inputs": 7670,
+   "inputs": 2264,
    "lake": "READ",
-   "llm_queue": 7638,
+   "llm_queue": 2232,
    "models": {},
-   "pending": 7638,
+   "pending": 2232,
    "registry": "READ"
   }
  },
@@ -239,7 +236,7 @@
   },
   "translator": {
    "dropped": 52,
-   "inputs": 56996,
+   "inputs": 51590,
    "outputs": 0,
    "proposals": 0
   }
