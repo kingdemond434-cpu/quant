@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 276.76,
- "generated_utc": "2026-12-05T13:53:06+00:00",
+ "elapsed_s": 970.9,
+ "generated_utc": "2026-12-05T15:16:15+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -113,13 +113,10 @@
    "blocks_written": 2,
    "seats": {
     "deepseek": {
-     "compiled_rows": 210,
+     "compiled_rows": 0,
      "died_of": "UNMEASURED",
      "judged": 148,
-     "not_testable": {
-      "DEFAULTS_ONLY": 50,
-      "PROSE_ONLY": 10
-     },
+     "not_testable": {},
      "producer_keys": [
       "deepseek",
       "deepseek_cycle",
@@ -127,7 +124,7 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 150
+     "testable_rows": 0
     },
     "kimi_hunt": {
      "compiled_rows": 0,
@@ -150,11 +147,11 @@
    "accepted": 0,
    "calls": 0,
    "context": {
-    "canonicals": 12,
-    "columns": 28,
+    "canonicals": 0,
+    "columns": 0,
     "status": "READ",
-    "targets": 4,
-    "yields": 53
+    "targets": 0,
+    "yields": 0
    },
    "dropped": {
     "alt_not_offered": 0,
@@ -182,9 +179,11 @@
   "near_miss": {
    "calls": 0,
    "exotic_untradable_set_aside": 0,
-   "parents": 0,
+   "parents": 8,
    "roster": "READ",
-   "skipped": {}
+   "skipped": {
+    "budget": 8
+   }
   },
   "redundancy_critic": {
    "model": "none (deterministic by design)",
@@ -199,25 +198,26 @@
   },
   "translator": {
    "by_input": {
-    "compiler_prose": 4230,
-    "registry_sandbox": 1869
+    "compiler_prose": 12786,
+    "registry_sandbox": 1869,
+    "sandbox_queue": 108
    },
    "calls": 0,
    "dropped": {},
    "errors": [],
    "exotic_untradable_set_aside": 1222,
-   "inputs": 6099,
+   "inputs": 14763,
    "lake": "READ",
-   "llm_queue": 6067,
+   "llm_queue": 14731,
    "models": {},
-   "pending": 6067,
+   "pending": 14731,
    "registry": "READ"
   }
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 8,
-   "outputs": 6
+   "inputs": 10,
+   "outputs": 8
   },
   "math_proposer": {
    "dropped": 0,
@@ -226,7 +226,7 @@
    "proposals": 0
   },
   "near_miss": {
-   "inputs": 2,
+   "inputs": 10,
    "outputs": 0,
    "proposals": 0
   },
@@ -236,7 +236,7 @@
   },
   "translator": {
    "dropped": 52,
-   "inputs": 19896,
+   "inputs": 34627,
    "outputs": 0,
    "proposals": 0
   }
