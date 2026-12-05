@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 1422.35,
- "generated_utc": "2026-12-05T17:22:52+00:00",
+ "elapsed_s": 373.11,
+ "generated_utc": "2026-12-05T17:47:29+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -147,11 +147,11 @@
    "accepted": 0,
    "calls": 0,
    "context": {
-    "canonicals": 12,
-    "columns": 28,
+    "canonicals": 0,
+    "columns": 0,
     "status": "READ",
-    "targets": 4,
-    "yields": 53
+    "targets": 0,
+    "yields": 0
    },
    "dropped": {
     "alt_not_offered": 0,
@@ -179,10 +179,10 @@
   "near_miss": {
    "calls": 0,
    "exotic_untradable_set_aside": 0,
-   "parents": 17,
+   "parents": 11,
    "roster": "READ",
    "skipped": {
-    "budget": 17
+    "budget": 11
    }
   },
   "redundancy_critic": {
@@ -198,7 +198,7 @@
   },
   "translator": {
    "by_input": {
-    "compiler_prose": 287,
+    "compiler_prose": 16857,
     "registry_sandbox": 1869,
     "sandbox_queue": 108
    },
@@ -206,18 +206,18 @@
    "dropped": {},
    "errors": [],
    "exotic_untradable_set_aside": 1222,
-   "inputs": 2264,
+   "inputs": 18834,
    "lake": "READ",
-   "llm_queue": 2232,
+   "llm_queue": 18802,
    "models": {},
-   "pending": 2232,
+   "pending": 18802,
    "registry": "READ"
   }
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 14,
-   "outputs": 12
+   "inputs": 16,
+   "outputs": 14
   },
   "math_proposer": {
    "dropped": 8,
@@ -226,7 +226,7 @@
    "proposals": 10
   },
   "near_miss": {
-   "inputs": 35,
+   "inputs": 46,
    "outputs": 26,
    "proposals": 26
   },
@@ -236,7 +236,7 @@
   },
   "translator": {
    "dropped": 52,
-   "inputs": 51590,
+   "inputs": 70392,
    "outputs": 0,
    "proposals": 0
   }
