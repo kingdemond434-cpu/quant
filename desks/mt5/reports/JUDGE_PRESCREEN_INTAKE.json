@@ -1,16 +1,16 @@
 {
  "schema": "judge_prescreen/1.3",
- "generated_at": "2026-12-05T18:25:46+00:00",
+ "generated_at": "2026-12-05T21:17:54+00:00",
  "mode": "SHADOW",
- "rows": 1321305,
- "rows_already_ruled_not_screened": 535469,
+ "rows": 1431849,
+ "rows_already_ruled_not_screened": 549890,
  "would_kill": {
-  "needs_data": 566,
+  "needs_data": 418,
   "chart_short": 0,
-  "sibling_dead": 218980
+  "sibling_dead": 246958
  },
- "would_kill_total": 219546,
- "would_kill_share": 0.166158,
+ "would_kill_total": 247376,
+ "would_kill_share": 0.172767,
  "removed_from_docket": 0,
  "holdout_sent_to_judge": 0,
  "rule_acts": {
@@ -21,246 +21,169 @@
  "sibling_k": 5,
  "sibling_canon_k": null,
  "sibling_would_kill_by_k": {
-  "5": 218980,
-  "10": 177816,
-  "20": 115803,
-  "40": 58523,
-  "80": 29186
+  "5": 246958,
+  "10": 197984,
+  "20": 126515,
+  "40": 63708,
+  "80": 33284
  },
- "ms_per_row": 0.49731,
- "seconds": 657.094,
+ "ms_per_row": 0.43147,
+ "seconds": 617.796,
  "samples": {
   "needs_data": [
    {
-    "cell": "ADAUSD@H4.cot_positioning.p=109e57df4ea5a5e1",
-    "missing_input": "cot_series:ADAUSD",
-    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "UK100.cot_positioning.p=0d8318b9505543ec",
+    "missing_input": "cot_series:UK100",
+    "why": "orthogonal_sweep._cot_frame('UK100') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "ADAUSD@H4.cot_positioning.p=1ef96c9ab4f4863a",
-    "missing_input": "cot_series:ADAUSD",
-    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "XALUSD@M5.cot_positioning.p=ff65eb66d44b6829",
+    "missing_input": "cot_series:XALUSD",
+    "why": "orthogonal_sweep._cot_frame('XALUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "ADAUSD@H4.cot_positioning.p=8c3f49227f5af4a8",
-    "missing_input": "cot_series:ADAUSD",
-    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "SOLUSD@M5.cot_positioning.p=ff65eb66d44b6829",
+    "missing_input": "cot_series:SOLUSD",
+    "why": "orthogonal_sweep._cot_frame('SOLUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "ADAUSD@H4.cot_positioning.p=f990b8f808d98be6",
-    "missing_input": "cot_series:ADAUSD",
-    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "HK50.cot_positioning.p=0d8318b9505543ec",
+    "missing_input": "cot_series:HK50",
+    "why": "orthogonal_sweep._cot_frame('HK50') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "ADAUSD@D1.cot_positioning.p=e1208d6a79339d00",
-    "missing_input": "cot_series:ADAUSD",
-    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "COFROB.cot_positioning.p=0d8318b9505543ec",
+    "missing_input": "cot_series:COFROB",
+    "why": "orthogonal_sweep._cot_frame('COFROB') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "ADAUSD@M15.cot_positioning.p=60bc6ee14b46f34e",
-    "missing_input": "cot_series:ADAUSD",
-    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "E35.cot_positioning.p=0d8318b9505543ec",
+    "missing_input": "cot_series:E35",
+    "why": "orthogonal_sweep._cot_frame('E35') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "ADAUSD@M15.cot_positioning.p=1b578483881f4734",
-    "missing_input": "cot_series:ADAUSD",
-    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "EUSTX50.cot_positioning.p=0d8318b9505543ec",
+    "missing_input": "cot_series:EUSTX50",
+    "why": "orthogonal_sweep._cot_frame('EUSTX50') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "ADAUSD@M15.cot_positioning.p=55c0d23ed923d62a",
-    "missing_input": "cot_series:ADAUSD",
-    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "GER40.cot_positioning.p=0d8318b9505543ec",
+    "missing_input": "cot_series:GER40",
+    "why": "orthogonal_sweep._cot_frame('GER40') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "ADAUSD@M15.cot_positioning.p=b95e2f6735ac52d4",
-    "missing_input": "cot_series:ADAUSD",
-    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "MATICUSD.cot_positioning.p=0d8318b9505543ec",
+    "missing_input": "cot_series:MATICUSD",
+    "why": "orthogonal_sweep._cot_frame('MATICUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "ADAUSD@M5.cot_positioning.p=bcea4c0ff457992b",
-    "missing_input": "cot_series:ADAUSD",
-    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "XLMUSD.cot_positioning.p=0d8318b9505543ec",
+    "missing_input": "cot_series:XLMUSD",
+    "why": "orthogonal_sweep._cot_frame('XLMUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "ADAUSD@M5.cot_positioning.p=e49afafd32808c70",
-    "missing_input": "cot_series:ADAUSD",
-    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "XPBUSD.cot_positioning.p=0d8318b9505543ec",
+    "missing_input": "cot_series:XPBUSD",
+    "why": "orthogonal_sweep._cot_frame('XPBUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "ADAUSD@M5.cot_positioning.p=78fcdb0c8c82b5e3",
-    "missing_input": "cot_series:ADAUSD",
-    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "XZNUSD.cot_positioning.p=0d8318b9505543ec",
+    "missing_input": "cot_series:XZNUSD",
+    "why": "orthogonal_sweep._cot_frame('XZNUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "ADAUSD@M5.cot_positioning.p=239f8c0729571226",
-    "missing_input": "cot_series:ADAUSD",
-    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "SOLUSD.cot_positioning.p=af2630cc374bc191",
+    "missing_input": "cot_series:SOLUSD",
+    "why": "orthogonal_sweep._cot_frame('SOLUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "ADAUSD@M30.cot_positioning.p=d893012de051394c",
-    "missing_input": "cot_series:ADAUSD",
-    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "FRA40.cot_positioning.p=af2630cc374bc191",
+    "missing_input": "cot_series:FRA40",
+    "why": "orthogonal_sweep._cot_frame('FRA40') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "ADAUSD@M30.cot_positioning.p=358246cdbfc2f4a2",
-    "missing_input": "cot_series:ADAUSD",
-    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "EUSTX50.cot_positioning.p=af2630cc374bc191",
+    "missing_input": "cot_series:EUSTX50",
+    "why": "orthogonal_sweep._cot_frame('EUSTX50') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "ADAUSD@M30.cot_positioning.p=094509435ca121c3",
-    "missing_input": "cot_series:ADAUSD",
-    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "NETH25.cot_positioning.p=af2630cc374bc191",
+    "missing_input": "cot_series:NETH25",
+    "why": "orthogonal_sweep._cot_frame('NETH25') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "ADAUSD@M30.cot_positioning.p=4c2081cda2dd54f6",
-    "missing_input": "cot_series:ADAUSD",
-    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "COFROB.cot_positioning.p=af2630cc374bc191",
+    "missing_input": "cot_series:COFROB",
+    "why": "orthogonal_sweep._cot_frame('COFROB') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "ADAUSD.cot_positioning.p=c9c5e7428f709c87",
-    "missing_input": "cot_series:ADAUSD",
-    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "CA60@M5.cot_positioning.p=ff65eb66d44b6829",
+    "missing_input": "cot_series:CA60",
+    "why": "orthogonal_sweep._cot_frame('CA60') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "ADAUSD.cot_positioning.p=30ab3dd5ee95b097",
-    "missing_input": "cot_series:ADAUSD",
-    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "CA60.cot_positioning.p=af2630cc374bc191",
+    "missing_input": "cot_series:CA60",
+    "why": "orthogonal_sweep._cot_frame('CA60') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "ADAUSD.cot_positioning.p=259711b1e3a33e9c",
-    "missing_input": "cot_series:ADAUSD",
-    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "XZNUSD.cot_positioning.p=d9ed8dda14761fe4",
+    "missing_input": "cot_series:XZNUSD",
+    "why": "orthogonal_sweep._cot_frame('XZNUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "ADAUSD.cot_positioning.p=e2343202d154a4f1",
-    "missing_input": "cot_series:ADAUSD",
-    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "XLMUSD.cot_positioning.p=d9ed8dda14761fe4",
+    "missing_input": "cot_series:XLMUSD",
+    "why": "orthogonal_sweep._cot_frame('XLMUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "AUS200@H4.cot_positioning.p=fd100ef2b316f7f9",
-    "missing_input": "cot_series:AUS200",
-    "why": "orthogonal_sweep._cot_frame('AUS200') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "GER40.cot_positioning.p=af2630cc374bc191",
+    "missing_input": "cot_series:GER40",
+    "why": "orthogonal_sweep._cot_frame('GER40') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "AUS200@H4.cot_positioning.p=6586fec3a02dd2f0",
-    "missing_input": "cot_series:AUS200",
-    "why": "orthogonal_sweep._cot_frame('AUS200') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "HK50.cot_positioning.p=af2630cc374bc191",
+    "missing_input": "cot_series:HK50",
+    "why": "orthogonal_sweep._cot_frame('HK50') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "AUS200@H4.cot_positioning.p=d5024cd39e6ddd81",
-    "missing_input": "cot_series:AUS200",
-    "why": "orthogonal_sweep._cot_frame('AUS200') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "LNKUSD.cot_positioning.p=af2630cc374bc191",
+    "missing_input": "cot_series:LNKUSD",
+    "why": "orthogonal_sweep._cot_frame('LNKUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "AUS200@H4.cot_positioning.p=916e4575bccd8db2",
-    "missing_input": "cot_series:AUS200",
-    "why": "orthogonal_sweep._cot_frame('AUS200') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "LTCUSD.cot_positioning.p=af2630cc374bc191",
+    "missing_input": "cot_series:LTCUSD",
+    "why": "orthogonal_sweep._cot_frame('LTCUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    }
   ],
   "chart_short": [],
   "sibling_dead": [
    {
-    "cell": "EURCHF@M1.formula.p=421d69f031087d5f",
-    "bucket": "EURCHF|M1|formula",
-    "named_cells": 253,
+    "cell": "ADAUSD@M15.cross_asset_residual.p=707267cce10e2cc0",
+    "bucket": "ADAUSD|M15|cross_asset_residual",
+    "named_cells": 148,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "EURCHF@M1.formula.p=4259056440774c23",
-    "bucket": "EURCHF|M1|formula",
-    "named_cells": 253,
+    "cell": "ADAUSD@M15.cross_asset_residual.p=075302f9e146436a",
+    "bucket": "ADAUSD|M15|cross_asset_residual",
+    "named_cells": 148,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "COFARA@M5.formula.p=cd2cef8e3bc75a4d",
-    "bucket": "COFARA|M5|formula",
-    "named_cells": 17,
+    "cell": "ADAUSD@M15.cross_asset_residual.p=06f23669b9c05851",
+    "bucket": "ADAUSD|M15|cross_asset_residual",
+    "named_cells": 148,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "XALUSD@M5.formula.p=4e0ee42bcd0bf855",
-    "bucket": "XALUSD|M5|formula",
-    "named_cells": 374,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "COFARA@M5.formula.p=b77ebe5d80465f7d",
-    "bucket": "COFARA|M5|formula",
-    "named_cells": 17,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "COFARA@M5.formula.p=d5f0c8ddfec5369b",
-    "bucket": "COFARA|M5|formula",
-    "named_cells": 17,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "WHEAT@M30.formula.p=c3b1c69c23d5ee7b",
-    "bucket": "WHEAT|M30|formula",
-    "named_cells": 1027,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "COFARA@M30.formula.p=8134c8d03de6b600",
-    "bucket": "COFARA|M30|formula",
-    "named_cells": 42,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "CORN@M5.formula.p=cadfe1ca9d928135",
-    "bucket": "CORN|M5|formula",
-    "named_cells": 13,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "SOYBEAN@M5.formula.p=6f7e4af10faad59e",
-    "bucket": "SOYBEAN|M5|formula",
-    "named_cells": 369,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "COFROB@M5.formula.p=e9b2be4889fd6a5b",
-    "bucket": "COFROB|M5|formula",
-    "named_cells": 16,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "COFROB@M5.formula.p=ce634fb71d585c80",
-    "bucket": "COFROB|M5|formula",
-    "named_cells": 16,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "CORN@M15.formula.p=34e2ba68a32aefd1",
-    "bucket": "CORN|M15|formula",
-    "named_cells": 46,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "CORN@M15.formula.p=c3e96ca3a0a3dd25",
-    "bucket": "CORN|M15|formula",
-    "named_cells": 46,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "COFROB@M15.formula.p=9cf1dde9bcaaca60",
-    "bucket": "COFROB|M15|formula",
-    "named_cells": 53,
+    "cell": "ADAUSD@M15.cross_asset_residual.p=64c40d29595933ca",
+    "bucket": "ADAUSD|M15|cross_asset_residual",
+    "named_cells": 148,
     "cleared_cells": 0,
     "k": 5
    },
@@ -272,65 +195,142 @@
     "k": 5
    },
    {
-    "cell": "EURCHF@M1.formula.p=84be14fac78bf345",
-    "bucket": "EURCHF|M1|formula",
-    "named_cells": 253,
+    "cell": "JPN225@M15.formula.p=c4b7f3f98dc0aee7",
+    "bucket": "JPN225|M15|formula",
+    "named_cells": 300,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "EURCHF@H4.formula.p=416d1a5f42fc752d",
+    "cell": "USCOCOA@M15.formula.p=126957d52dc27c3e",
+    "bucket": "USCOCOA|M15|formula",
+    "named_cells": 63,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "EURCHF@H4.formula.p=8d049ab1ddb5077e",
     "bucket": "EURCHF|H4|formula",
     "named_cells": 20,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "COFARA@M5.formula.p=52a340cc0d04ef51",
+    "cell": "EURCHF@H4.formula.p=9329c0f78dd5897e",
+    "bucket": "EURCHF|H4|formula",
+    "named_cells": 20,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "EURCHF@H4.formula.p=16249e272276dd96",
+    "bucket": "EURCHF|H4|formula",
+    "named_cells": 20,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "EURCHF@D1.formula.p=eb469f4373cab47c",
+    "bucket": "EURCHF|D1|formula",
+    "named_cells": 15,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "COFARA@M5.formula.p=64e784d819483888",
     "bucket": "COFARA|M5|formula",
-    "named_cells": 17,
+    "named_cells": 21,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "COFARA@M5.formula.p=1997ad116e152b26",
-    "bucket": "COFARA|M5|formula",
-    "named_cells": 17,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "CA60@M5.formula.p=7a600a478ac96214",
-    "bucket": "CA60|M5|formula",
-    "named_cells": 24,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "CA60@M5.formula.p=c35d26566e1d7f89",
-    "bucket": "CA60|M5|formula",
-    "named_cells": 24,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "CORN@M15.formula.p=a4d2df553aa69ad1",
+    "cell": "CORN@M15.formula.p=87792ef3aac175c5",
     "bucket": "CORN|M15|formula",
-    "named_cells": 46,
+    "named_cells": 48,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "CORN@M15.formula.p=991826aea55e56d5",
-    "bucket": "CORN|M15|formula",
-    "named_cells": 46,
+    "cell": "SUGARRAW@M30.formula.p=c0a59e5ba03bec30",
+    "bucket": "SUGARRAW|M30|formula",
+    "named_cells": 526,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "COFROB@M15.formula.p=4560136069ae2933",
+    "cell": "EURCHF@M1.formula.p=45db688debb9714d",
+    "bucket": "EURCHF|M1|formula",
+    "named_cells": 253,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "COFROB@M15.formula.p=1aaa43732d949b33",
     "bucket": "COFROB|M15|formula",
-    "named_cells": 53,
+    "named_cells": 57,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "CHINAH@H4.formula.p=7ff8db4e36e6f9fe",
+    "bucket": "CHINAH|H4|formula",
+    "named_cells": 20,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "AUDCHF@H4.formula.p=606d4e6c15277bb3",
+    "bucket": "AUDCHF|H4|formula",
+    "named_cells": 117,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "AUDCHF@H4.formula.p=e69aec489f5c4138",
+    "bucket": "AUDCHF|H4|formula",
+    "named_cells": 117,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "COFARA@M5.formula.p=ee304ae8f18662ad",
+    "bucket": "COFARA|M5|formula",
+    "named_cells": 21,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "CORN@M15.formula.p=9066b368e5a61a50",
+    "bucket": "CORN|M15|formula",
+    "named_cells": 48,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "COTTON@M30.formula.p=fae0eeb3c472a668",
+    "bucket": "COTTON|M30|formula",
+    "named_cells": 85,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "AUDCHF@H4.formula.p=564664a705fe521e",
+    "bucket": "AUDCHF|H4|formula",
+    "named_cells": 117,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "AUDCHF@H4.formula.p=f541dc1b8105949d",
+    "bucket": "AUDCHF|H4|formula",
+    "named_cells": 117,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "AUDCHF@H4.formula.p=541726501aa47888",
+    "bucket": "AUDCHF|H4|formula",
+    "named_cells": 117,
     "cleared_cells": 0,
     "k": 5
    }
@@ -339,7 +339,7 @@
  "missed_growth": [
   {
    "day": "2026-12-05",
-   "at": "2026-12-05T18:25:46+00:00",
+   "at": "2026-12-05T21:17:55+00:00",
    "rail": "judge_prescreen",
    "side": "cost",
    "kind": "opportunity_cost",
@@ -354,13 +354,13 @@
    "would_act_sibling_dead": {
     "k": 5,
     "true_survivors_killed": 33,
-    "cleared_in_sample_killed": 2435,
+    "cleared_in_sample_killed": 2481,
     "basis": "MEASURED by the look-ahead-free ledger replay"
    }
   },
   {
    "day": "2026-12-05",
-   "at": "2026-12-05T18:25:46+00:00",
+   "at": "2026-12-05T21:17:55+00:00",
    "rail": "judge_prescreen",
    "side": "gain",
    "kind": "compute_freed",
@@ -368,8 +368,8 @@
    "verdict": "MEASURED",
    "units": "judge build seconds freed (rows removed x measured judge seconds per cell)",
    "rows_removed": 0,
-   "seconds_per_cell": 0.08911111661179733,
-   "would_free_seconds_if_all_rules_acted": 19564.0
+   "seconds_per_cell": 0.0881359251823924,
+   "would_free_seconds_if_all_rules_acted": 21802.7
   }
  ],
  "note": "SHADOW records what each rule WOULD remove and removes nothing; every row still reaches the sealed judge. CANON (a code constant) removes only rules marked rule_acts, minus a 1-in-20 holdout, and only after a durable KILL."

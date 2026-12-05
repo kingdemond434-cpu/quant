@@ -2,31 +2,31 @@
  "schema": "dsr_inputs/v1",
  "status": "MEASURED",
  "unmeasured_reason": null,
- "measured_at": "2026-12-05T10:49:46+00:00",
+ "measured_at": "2026-12-05T21:19:27+00:00",
  "max_age_s": 14400,
  "variance": {
   "units": "per-period (daily) Sharpe, not annualised: the units of libs.validation.dsr.expected_max_sharpe",
   "method": "sample variance (ddof=1) of the latest per-period Sharpe (libs.validation.dsr.sharpe_ratio on the development-window daily series, the units expected_max_sharpe takes; not annualised) of every distinct cell judged in the window; no winsorising, floor or shrinkage",
   "window": {
    "days": 30,
-   "start": "2026-11-05T10:49:46+00:00",
-   "end": "2026-12-05T10:49:46+00:00"
+   "start": "2026-11-05T21:19:27+00:00",
+   "end": "2026-12-05T21:19:27+00:00"
   },
   "min_family_n": 30,
   "min_pooled_n": 100,
   "pooled": {
-   "n": 286054,
-   "variance": 0.2441848986,
+   "n": 294095,
+   "variance": 0.2505085769,
    "status": "MEASURED"
   },
   "lifetime_pooled": {
-   "n": 373954,
-   "variance": 0.2364036286
+   "n": 381808,
+   "variance": 0.2416759086
   },
   "by_family": {
    "adx_channel_hybrid": {
-    "n": 2373,
-    "variance": 0.0975389586,
+    "n": 2400,
+    "variance": 0.0971346044,
     "status": "MEASURED"
    },
    "alt_series_momentum": {
@@ -36,66 +36,185 @@
     "why": "14 distinct cells in the window, 30 required"
    },
    "asia_momentum": {
-    "n": 1872,
-    "variance": 0.0460144922,
+    "n": 1877,
+    "variance": 0.0465113338,
     "status": "MEASURED"
    },
    "carry": {
-    "n": 11138,
-    "variance": 0.2147608753,
+    "n": 11145,
+    "variance": 0.2147894715,
     "status": "MEASURED"
    },
+   "carry_risk_off": {
+    "n": 4,
+    "variance": 0.0212569158,
+    "status": "UNMEASURED",
+    "why": "4 distinct cells in the window, 30 required"
+   },
    "clock_transition": {
-    "n": 7737,
-    "variance": 0.3205262341,
+    "n": 7806,
+    "variance": 0.3456491139,
     "status": "MEASURED"
    },
    "comex_settlement": {
-    "n": 1491,
-    "variance": 0.0650810243,
+    "n": 1519,
+    "variance": 0.0651261308,
     "status": "MEASURED"
    },
    "correlation_regime": {
-    "n": 2894,
-    "variance": 0.1423693241,
+    "n": 3022,
+    "variance": 0.1473438207,
     "status": "MEASURED"
    },
-   "cot_positioning": {
-    "n": 6,
-    "variance": 0.005418344,
+   "cot_change_fade": {
+    "n": 2,
+    "variance": 0.00356168,
     "status": "UNMEASURED",
-    "why": "6 distinct cells in the window, 30 required"
+    "why": "2 distinct cells in the window, 30 required"
+   },
+   "cot_change_momentum": {
+    "n": 12,
+    "variance": 0.0161336145,
+    "status": "UNMEASURED",
+    "why": "12 distinct cells in the window, 30 required"
+   },
+   "cot_net_fade": {
+    "n": 12,
+    "variance": 0.0317064972,
+    "status": "UNMEASURED",
+    "why": "12 distinct cells in the window, 30 required"
+   },
+   "cot_positioning": {
+    "n": 8,
+    "variance": 0.0041878707,
+    "status": "UNMEASURED",
+    "why": "8 distinct cells in the window, 30 required"
    },
    "cross_asset_residual": {
-    "n": 21211,
-    "variance": 0.0452292869,
+    "n": 21803,
+    "variance": 0.0505617042,
+    "status": "MEASURED"
+   },
+   "dav_abc_structure": {
+    "n": 105,
+    "variance": 0.29818465,
+    "status": "MEASURED"
+   },
+   "dav_bb_meanrev": {
+    "n": 104,
+    "variance": 0.1851970372,
+    "status": "MEASURED"
+   },
+   "dav_breakout_fakeout": {
+    "n": 99,
+    "variance": 0.2323222782,
+    "status": "MEASURED"
+   },
+   "dav_fakeout_reverse": {
+    "n": 11,
+    "variance": 0.1858429136,
+    "status": "UNMEASURED",
+    "why": "11 distinct cells in the window, 30 required"
+   },
+   "dav_hull_trend": {
+    "n": 105,
+    "variance": 0.513215576,
+    "status": "MEASURED"
+   },
+   "dav_keltner_break": {
+    "n": 105,
+    "variance": 0.2841048405,
+    "status": "MEASURED"
+   },
+   "dav_macd_qqe": {
+    "n": 180,
+    "variance": 0.3376845997,
+    "status": "MEASURED"
+   },
+   "dav_momentum_cont": {
+    "n": 105,
+    "variance": 0.4793864512,
     "status": "MEASURED"
    },
    "dav_range_filter_adx": {
-    "n": 1728,
-    "variance": 0.061484797,
+    "n": 1813,
+    "variance": 0.0791838991,
+    "status": "MEASURED"
+   },
+   "dav_rsi_div_rev": {
+    "n": 105,
+    "variance": 0.1869844383,
+    "status": "MEASURED"
+   },
+   "dav_squeeze_expansion": {
+    "n": 103,
+    "variance": 0.2979013372,
+    "status": "MEASURED"
+   },
+   "dav_supertrend_trail": {
+    "n": 177,
+    "variance": 0.2931263466,
+    "status": "MEASURED"
+   },
+   "dav_t3_trend": {
+    "n": 105,
+    "variance": 0.2817154229,
     "status": "MEASURED"
    },
    "dow_effect": {
     "n": 1284,
-    "variance": 0.0505837985,
+    "variance": 0.0510558266,
     "status": "MEASURED"
+   },
+   "drawdown_conditional": {
+    "n": 3,
+    "variance": 0.00036963,
+    "status": "UNMEASURED",
+    "why": "3 distinct cells in the window, 30 required"
+   },
+   "engulfing_reversal": {
+    "n": 88,
+    "variance": 0.2066224524,
+    "status": "MEASURED"
+   },
+   "ensemble": {
+    "n": 9,
+    "variance": 0.392373795,
+    "status": "UNMEASURED",
+    "why": "9 distinct cells in the window, 30 required"
+   },
+   "entry_conditioned": {
+    "n": 60,
+    "variance": 0.88500268,
+    "status": "MEASURED"
+   },
+   "event_reaction": {
+    "n": 21,
+    "variance": 0.2030068383,
+    "status": "UNMEASURED",
+    "why": "21 distinct cells in the window, 30 required"
    },
    "execution_state": {
-    "n": 1053,
-    "variance": 0.0884722729,
+    "n": 1057,
+    "variance": 0.0884581831,
     "status": "MEASURED"
    },
+   "exit_operated": {
+    "n": 17,
+    "variance": 3.8725820761,
+    "status": "UNMEASURED",
+    "why": "17 distinct cells in the window, 30 required"
+   },
    "exogenous_conditioner": {
-    "n": 1235,
-    "variance": 0.0667073479,
+    "n": 2041,
+    "variance": 0.3073414511,
     "status": "MEASURED"
    },
    "failed_breakout": {
-    "n": 1,
-    "variance": null,
+    "n": 24,
+    "variance": 0.0488047806,
     "status": "UNMEASURED",
-    "why": "1 distinct cells in the window, 30 required"
+    "why": "24 distinct cells in the window, 30 required"
    },
    "forced_flow": {
     "n": 141,
@@ -103,176 +222,247 @@
     "status": "MEASURED"
    },
    "formula": {
-    "n": 148922,
-    "variance": 0.2924700363,
+    "n": 149822,
+    "variance": 0.2942092192,
     "status": "MEASURED"
    },
    "fx_fixing_reversal": {
-    "n": 3263,
-    "variance": 0.3512348605,
+    "n": 3276,
+    "variance": 0.350458347,
     "status": "MEASURED"
    },
    "generic": {
-    "n": 1691,
-    "variance": 0.2895949858,
+    "n": 1702,
+    "variance": 0.2872000293,
     "status": "MEASURED"
    },
    "hedging_demand_close": {
     "n": 844,
-    "variance": 0.2853074323,
+    "variance": 0.2836777404,
+    "status": "MEASURED"
+   },
+   "htf_anchor_trend": {
+    "n": 65,
+    "variance": 0.8829181284,
+    "status": "MEASURED"
+   },
+   "ict_fvg": {
+    "n": 209,
+    "variance": 0.8026934547,
+    "status": "MEASURED"
+   },
+   "joint_genome": {
+    "n": 60,
+    "variance": 0.1183621591,
     "status": "MEASURED"
    },
    "jump": {
-    "n": 5,
-    "variance": 0.132536403,
-    "status": "UNMEASURED",
-    "why": "5 distinct cells in the window, 30 required"
-   },
-   "level_breakout": {
-    "n": 3093,
-    "variance": 0.1065331363,
+    "n": 53,
+    "variance": 0.2161670746,
     "status": "MEASURED"
    },
-   "liquidity_regime": {
-    "n": 22,
-    "variance": 0.2755241091,
+   "lead_lag": {
+    "n": 304,
+    "variance": 0.3529455226,
+    "status": "MEASURED"
+   },
+   "level_breakout": {
+    "n": 3100,
+    "variance": 0.1076367788,
+    "status": "MEASURED"
+   },
+   "liquidity_gamma_reversal": {
+    "n": 4,
+    "variance": 0.3192844625,
     "status": "UNMEASURED",
-    "why": "22 distinct cells in the window, 30 required"
+    "why": "4 distinct cells in the window, 30 required"
+   },
+   "liquidity_regime": {
+    "n": 24,
+    "variance": 0.2531178999,
+    "status": "UNMEASURED",
+    "why": "24 distinct cells in the window, 30 required"
    },
    "london_close_momentum": {
-    "n": 2868,
-    "variance": 0.1371664472,
+    "n": 2939,
+    "variance": 0.1473102927,
     "status": "MEASURED"
    },
    "macro_conditional": {
-    "n": 4882,
-    "variance": 0.357453624,
+    "n": 4923,
+    "variance": 0.3565670729,
+    "status": "MEASURED"
+   },
+   "mass_screen_cond": {
+    "n": 46,
+    "variance": 0.4937469616,
     "status": "MEASURED"
    },
    "mean_reversion_bollinger": {
-    "n": 3584,
-    "variance": 0.0658466297,
+    "n": 3750,
+    "variance": 0.0662794473,
     "status": "MEASURED"
    },
    "mean_reversion_rsi": {
-    "n": 2851,
-    "variance": 0.2903334733,
+    "n": 2972,
+    "variance": 0.2891494526,
     "status": "MEASURED"
    },
    "momentum_volgate": {
-    "n": 2938,
-    "variance": 0.084627502,
+    "n": 3194,
+    "variance": 0.083825145,
     "status": "MEASURED"
    },
    "monday_gap": {
     "n": 1975,
-    "variance": 0.0465156789,
+    "variance": 0.0464191048,
     "status": "MEASURED"
    },
    "multi_speed_trend": {
     "n": 2418,
-    "variance": 0.0798044463,
+    "variance": 0.080197767,
     "status": "MEASURED"
    },
    "opening_range": {
-    "n": 2201,
-    "variance": 0.2664425402,
+    "n": 2205,
+    "variance": 0.2663549913,
     "status": "MEASURED"
    },
    "orderflow_imbalance": {
-    "n": 32,
-    "variance": 0.1737098085,
+    "n": 39,
+    "variance": 0.1526759178,
     "status": "MEASURED"
    },
    "overnight_drift": {
-    "n": 3994,
-    "variance": 0.0321786528,
+    "n": 4022,
+    "variance": 0.0330258859,
     "status": "MEASURED"
    },
    "overnight_gap_decay": {
-    "n": 2085,
-    "variance": 0.1340620025,
+    "n": 2097,
+    "variance": 0.1335330016,
     "status": "MEASURED"
    },
    "pca_residual": {
-    "n": 837,
-    "variance": 0.1353288218,
+    "n": 881,
+    "variance": 0.1351768952,
+    "status": "MEASURED"
+   },
+   "pin_bar_reversal": {
+    "n": 36,
+    "variance": 0.2512367014,
+    "status": "MEASURED"
+   },
+   "pullback_entry": {
+    "n": 95,
+    "variance": 0.0700872731,
     "status": "MEASURED"
    },
    "range_reversion": {
-    "n": 4696,
-    "variance": 0.0247954562,
+    "n": 4718,
+    "variance": 0.0250928512,
     "status": "MEASURED"
    },
    "regime_transition": {
     "n": 15,
-    "variance": 0.0110689214,
+    "variance": 0.0094662841,
     "status": "UNMEASURED",
     "why": "15 distinct cells in the window, 30 required"
    },
    "relative_value": {
-    "n": 4892,
-    "variance": 0.135477331,
+    "n": 5121,
+    "variance": 0.1362427276,
     "status": "MEASURED"
    },
    "retail_overlap_reversal": {
-    "n": 2794,
-    "variance": 0.3791262939,
+    "n": 2897,
+    "variance": 0.3795451335,
+    "status": "MEASURED"
+   },
+   "rule_builder": {
+    "n": 431,
+    "variance": 0.1723762725,
     "status": "MEASURED"
    },
    "session_handoff": {
-    "n": 792,
-    "variance": 0.1631274844,
+    "n": 1024,
+    "variance": 0.2684150077,
     "status": "MEASURED"
    },
    "session_range_breakout": {
-    "n": 10110,
-    "variance": 0.221443732,
+    "n": 10255,
+    "variance": 0.2197789513,
     "status": "MEASURED"
    },
    "spread_state": {
-    "n": 8280,
-    "variance": 0.2791331564,
+    "n": 8300,
+    "variance": 0.2789189071,
     "status": "MEASURED"
    },
+   "stop_cluster_cascade": {
+    "n": 114,
+    "variance": 0.3046624757,
+    "status": "MEASURED"
+   },
+   "stop_cluster_revert": {
+    "n": 68,
+    "variance": 0.3148687311,
+    "status": "MEASURED"
+   },
+   "style_premia": {
+    "n": 13,
+    "variance": 0.1120270891,
+    "status": "UNMEASURED",
+    "why": "13 distinct cells in the window, 30 required"
+   },
    "trend_ma_cross": {
-    "n": 2366,
-    "variance": 0.1209612517,
+    "n": 2383,
+    "variance": 0.1209378228,
     "status": "MEASURED"
    },
    "turn_of_month": {
-    "n": 1016,
-    "variance": 0.0728363133,
+    "n": 1076,
+    "variance": 0.0844371331,
+    "status": "MEASURED"
+   },
+   "vol_mean_reversion": {
+    "n": 122,
+    "variance": 1.4656043934,
     "status": "MEASURED"
    },
    "vol_transition": {
-    "n": 4760,
-    "variance": 0.2682954398,
+    "n": 5080,
+    "variance": 0.27735954,
+    "status": "MEASURED"
+   },
+   "volatility_squeeze": {
+    "n": 156,
+    "variance": 0.0619948092,
     "status": "MEASURED"
    },
    "volume_spike": {
-    "n": 3650,
-    "variance": 0.0684723169,
+    "n": 3781,
+    "variance": 0.0689178437,
     "status": "MEASURED"
    }
   },
   "by_campaign": {
    "external_discoveries": {
-    "n": 286054,
-    "variance": 0.2441848986,
+    "n": 294095,
+    "variance": 0.2505085769,
     "status": "MEASURED"
    }
   }
  },
  "effective_trials": {
-  "nominal": 373954,
-  "effective": 369897,
+  "nominal": 381808,
+  "effective": 377451,
   "by_family": {
    "adx_channel_hybrid": {
-    "nominal": 2813,
-    "effective": 2782,
+    "nominal": 2830,
+    "effective": 2798,
     "distinct_symbols": 134,
-    "rho_sum": 2781.6428
+    "rho_sum": 2797.9804
    },
    "alt_series_momentum": {
     "nominal": 14,
@@ -281,34 +471,40 @@
     "rho_sum": 13.8596
    },
    "asia_momentum": {
-    "nominal": 1910,
-    "effective": 1880,
+    "nominal": 1914,
+    "effective": 1884,
     "distinct_symbols": 132,
-    "rho_sum": 1879.3786
+    "rho_sum": 1883.2228
    },
    "carry": {
-    "nominal": 12153,
-    "effective": 11936,
-    "distinct_symbols": 101,
-    "rho_sum": 11935.2087
+    "nominal": 12160,
+    "effective": 11942,
+    "distinct_symbols": 102,
+    "rho_sum": 11941.936
+   },
+   "carry_risk_off": {
+    "nominal": 4,
+    "effective": 4,
+    "distinct_symbols": 4,
+    "rho_sum": 3.8441
    },
    "clock_transition": {
-    "nominal": 9433,
-    "effective": 9342,
+    "nominal": 9502,
+    "effective": 9409,
     "distinct_symbols": 133,
-    "rho_sum": 9341.7164
+    "rho_sum": 9408.0278
    },
    "comex_settlement": {
-    "nominal": 1872,
-    "effective": 1855,
+    "nominal": 1897,
+    "effective": 1879,
     "distinct_symbols": 133,
-    "rho_sum": 1854.2606
+    "rho_sum": 1878.2864
    },
    "correlation_regime": {
-    "nominal": 4818,
-    "effective": 4763,
-    "distinct_symbols": 133,
-    "rho_sum": 4762.3558
+    "nominal": 4946,
+    "effective": 4886,
+    "distinct_symbols": 134,
+    "rho_sum": 4885.3682
    },
    "cot_change_fade": {
     "nominal": 33,
@@ -317,10 +513,10 @@
     "rho_sum": 32.7632
    },
    "cot_change_momentum": {
-    "nominal": 109,
-    "effective": 109,
-    "distinct_symbols": 14,
-    "rho_sum": 108.2178
+    "nominal": 110,
+    "effective": 110,
+    "distinct_symbols": 15,
+    "rho_sum": 109.1788
    },
    "cot_comm_follow": {
     "nominal": 96,
@@ -335,22 +531,94 @@
     "rho_sum": 17.8708
    },
    "cot_positioning": {
-    "nominal": 299,
-    "effective": 295,
-    "distinct_symbols": 11,
-    "rho_sum": 294.5082
+    "nominal": 301,
+    "effective": 297,
+    "distinct_symbols": 12,
+    "rho_sum": 296.4303
    },
    "cross_asset_residual": {
-    "nominal": 48018,
-    "effective": 47558,
+    "nominal": 48610,
+    "effective": 48127,
     "distinct_symbols": 134,
-    "rho_sum": 47557.8754
+    "rho_sum": 48126.8075
+   },
+   "dav_abc_structure": {
+    "nominal": 105,
+    "effective": 101,
+    "distinct_symbols": 79,
+    "rho_sum": 100.9086
+   },
+   "dav_bb_meanrev": {
+    "nominal": 104,
+    "effective": 100,
+    "distinct_symbols": 79,
+    "rho_sum": 99.9475
+   },
+   "dav_breakout_fakeout": {
+    "nominal": 99,
+    "effective": 96,
+    "distinct_symbols": 78,
+    "rho_sum": 95.1424
+   },
+   "dav_fakeout_reverse": {
+    "nominal": 11,
+    "effective": 11,
+    "distinct_symbols": 11,
+    "rho_sum": 10.5714
+   },
+   "dav_hull_trend": {
+    "nominal": 105,
+    "effective": 101,
+    "distinct_symbols": 79,
+    "rho_sum": 100.9086
+   },
+   "dav_keltner_break": {
+    "nominal": 105,
+    "effective": 101,
+    "distinct_symbols": 79,
+    "rho_sum": 100.9086
+   },
+   "dav_macd_qqe": {
+    "nominal": 180,
+    "effective": 173,
+    "distinct_symbols": 80,
+    "rho_sum": 172.9861
+   },
+   "dav_momentum_cont": {
+    "nominal": 105,
+    "effective": 101,
+    "distinct_symbols": 79,
+    "rho_sum": 100.9086
    },
    "dav_range_filter_adx": {
-    "nominal": 1728,
-    "effective": 1710,
+    "nominal": 1813,
+    "effective": 1792,
     "distinct_symbols": 133,
-    "rho_sum": 1709.4223
+    "rho_sum": 1791.1102
+   },
+   "dav_rsi_div_rev": {
+    "nominal": 105,
+    "effective": 101,
+    "distinct_symbols": 79,
+    "rho_sum": 100.9086
+   },
+   "dav_squeeze_expansion": {
+    "nominal": 103,
+    "effective": 99,
+    "distinct_symbols": 78,
+    "rho_sum": 98.9865
+   },
+   "dav_supertrend_trail": {
+    "nominal": 177,
+    "effective": 171,
+    "distinct_symbols": 80,
+    "rho_sum": 170.103
+   },
+   "dav_t3_trend": {
+    "nominal": 105,
+    "effective": 101,
+    "distinct_symbols": 79,
+    "rho_sum": 100.9086
    },
    "dow_effect": {
     "nominal": 1349,
@@ -359,40 +627,58 @@
     "rho_sum": 1325.6143
    },
    "drawdown_conditional": {
-    "nominal": 64,
-    "effective": 63,
+    "nominal": 67,
+    "effective": 66,
     "distinct_symbols": 18,
-    "rho_sum": 62.8813
+    "rho_sum": 65.7644
    },
    "engulfing_reversal": {
-    "nominal": 540,
-    "effective": 533,
-    "distinct_symbols": 117,
-    "rho_sum": 532.2048
+    "nominal": 623,
+    "effective": 612,
+    "distinct_symbols": 128,
+    "rho_sum": 611.9706
+   },
+   "ensemble": {
+    "nominal": 9,
+    "effective": 9,
+    "distinct_symbols": 9,
+    "rho_sum": 8.6493
+   },
+   "entry_conditioned": {
+    "nominal": 60,
+    "effective": 58,
+    "distinct_symbols": 55,
+    "rho_sum": 57.662
+   },
+   "event_reaction": {
+    "nominal": 21,
+    "effective": 21,
+    "distinct_symbols": 9,
+    "rho_sum": 20.1817
    },
    "execution_state": {
-    "nominal": 1157,
-    "effective": 1145,
+    "nominal": 1160,
+    "effective": 1148,
     "distinct_symbols": 42,
-    "rho_sum": 1144.8379
+    "rho_sum": 1147.721
    },
    "exit_operated": {
-    "nominal": 124,
-    "effective": 122,
-    "distinct_symbols": 55,
-    "rho_sum": 121.7013
+    "nominal": 141,
+    "effective": 139,
+    "distinct_symbols": 59,
+    "rho_sum": 138.0389
    },
    "exogenous_conditioner": {
-    "nominal": 1235,
-    "effective": 1223,
-    "distinct_symbols": 47,
-    "rho_sum": 1222.6117
+    "nominal": 2041,
+    "effective": 1998,
+    "distinct_symbols": 94,
+    "rho_sum": 1997.2051
    },
    "failed_breakout": {
-    "nominal": 1461,
-    "effective": 1447,
-    "distinct_symbols": 124,
-    "rho_sum": 1446.7101
+    "nominal": 1484,
+    "effective": 1469,
+    "distinct_symbols": 126,
+    "rho_sum": 1468.8139
    },
    "forced_flow": {
     "nominal": 141,
@@ -401,22 +687,22 @@
     "rho_sum": 139.5715
    },
    "formula": {
-    "nominal": 149001,
-    "effective": 147459,
+    "nominal": 149901,
+    "effective": 148324,
     "distinct_symbols": 133,
-    "rho_sum": 147458.099
+    "rho_sum": 148323.0296
    },
    "fx_fixing_reversal": {
-    "nominal": 3349,
-    "effective": 3309,
+    "nominal": 3354,
+    "effective": 3314,
     "distinct_symbols": 133,
-    "rho_sum": 3308.8683
+    "rho_sum": 3313.6735
    },
    "generic": {
-    "nominal": 1691,
-    "effective": 1673,
-    "distinct_symbols": 112,
-    "rho_sum": 1672.7744
+    "nominal": 1702,
+    "effective": 1684,
+    "distinct_symbols": 123,
+    "rho_sum": 1683.3458
    },
    "hedging_demand_close": {
     "nominal": 858,
@@ -425,40 +711,40 @@
     "rho_sum": 846.7008
    },
    "htf_anchor_trend": {
-    "nominal": 1872,
-    "effective": 1860,
+    "nominal": 1912,
+    "effective": 1898,
     "distinct_symbols": 133,
-    "rho_sum": 1859.0468
+    "rho_sum": 1897.4882
    },
    "ict_fvg": {
-    "nominal": 3673,
-    "effective": 3609,
+    "nominal": 3855,
+    "effective": 3784,
     "distinct_symbols": 133,
-    "rho_sum": 3608.2157
+    "rho_sum": 3783.1239
    },
    "joint_genome": {
-    "nominal": 867,
-    "effective": 857,
+    "nominal": 927,
+    "effective": 914,
     "distinct_symbols": 131,
-    "rho_sum": 856.3052
+    "rho_sum": 913.9673
    },
    "jump": {
-    "nominal": 4112,
-    "effective": 4049,
+    "nominal": 4142,
+    "effective": 4078,
     "distinct_symbols": 134,
-    "rho_sum": 4048.8477
+    "rho_sum": 4077.6787
    },
    "lead_lag": {
-    "nominal": 10051,
-    "effective": 9932,
+    "nominal": 10355,
+    "effective": 10224,
     "distinct_symbols": 133,
-    "rho_sum": 9931.4804
+    "rho_sum": 10223.6348
    },
    "level_breakout": {
-    "nominal": 3328,
-    "effective": 3283,
+    "nominal": 3335,
+    "effective": 3289,
     "distinct_symbols": 133,
-    "rho_sum": 3282.0376
+    "rho_sum": 3288.7649
    },
    "liquidity_gamma_reversal": {
     "nominal": 977,
@@ -467,40 +753,46 @@
     "rho_sum": 969.989
    },
    "liquidity_regime": {
-    "nominal": 22,
-    "effective": 17,
-    "distinct_symbols": 8,
-    "rho_sum": 16.1577
+    "nominal": 24,
+    "effective": 19,
+    "distinct_symbols": 9,
+    "rho_sum": 18.0797
    },
    "london_close_momentum": {
-    "nominal": 2936,
-    "effective": 2897,
+    "nominal": 3007,
+    "effective": 2965,
     "distinct_symbols": 134,
-    "rho_sum": 2896.518
+    "rho_sum": 2964.7514
    },
    "macro_conditional": {
-    "nominal": 4882,
-    "effective": 4831,
+    "nominal": 4923,
+    "effective": 4870,
     "distinct_symbols": 137,
-    "rho_sum": 4830.455
+    "rho_sum": 4869.8574
+   },
+   "mass_screen_cond": {
+    "nominal": 46,
+    "effective": 45,
+    "distinct_symbols": 39,
+    "rho_sum": 44.2076
    },
    "mean_reversion_bollinger": {
-    "nominal": 4492,
-    "effective": 4449,
+    "nominal": 4656,
+    "effective": 4607,
     "distinct_symbols": 133,
-    "rho_sum": 4448.7574
+    "rho_sum": 4606.367
    },
    "mean_reversion_rsi": {
-    "nominal": 2909,
-    "effective": 2881,
+    "nominal": 3030,
+    "effective": 2998,
     "distinct_symbols": 133,
-    "rho_sum": 2880.8302
+    "rho_sum": 2997.1153
    },
    "momentum_volgate": {
-    "nominal": 3035,
-    "effective": 3000,
+    "nominal": 3291,
+    "effective": 3246,
     "distinct_symbols": 132,
-    "rho_sum": 2999.9182
+    "rho_sum": 3245.9429
    },
    "monday_gap": {
     "nominal": 1975,
@@ -515,52 +807,52 @@
     "rho_sum": 2593.0666
    },
    "opening_range": {
-    "nominal": 2306,
-    "effective": 2288,
+    "nominal": 2309,
+    "effective": 2291,
     "distinct_symbols": 131,
-    "rho_sum": 2287.4839
+    "rho_sum": 2290.367
    },
    "orderflow_imbalance": {
-    "nominal": 32,
-    "effective": 24,
-    "distinct_symbols": 1,
-    "rho_sum": 23.502
+    "nominal": 39,
+    "effective": 31,
+    "distinct_symbols": 4,
+    "rho_sum": 30.2293
    },
    "overnight_drift": {
-    "nominal": 5794,
-    "effective": 5739,
+    "nominal": 5822,
+    "effective": 5766,
     "distinct_symbols": 133,
-    "rho_sum": 5738.7575
+    "rho_sum": 5765.6665
    },
    "overnight_gap_decay": {
-    "nominal": 3913,
-    "effective": 3876,
+    "nominal": 3924,
+    "effective": 3887,
     "distinct_symbols": 134,
-    "rho_sum": 3875.92
+    "rho_sum": 3886.4913
    },
    "pca_residual": {
-    "nominal": 7870,
-    "effective": 7802,
+    "nominal": 7914,
+    "effective": 7844,
     "distinct_symbols": 133,
-    "rho_sum": 7801.1362
+    "rho_sum": 7843.4217
    },
    "pin_bar_reversal": {
-    "nominal": 863,
-    "effective": 851,
-    "distinct_symbols": 98,
-    "rho_sum": 850.2926
+    "nominal": 898,
+    "effective": 884,
+    "distinct_symbols": 102,
+    "rho_sum": 883.9288
    },
    "pullback_entry": {
-    "nominal": 2892,
-    "effective": 2869,
+    "nominal": 2964,
+    "effective": 2938,
     "distinct_symbols": 133,
-    "rho_sum": 2868.0004
+    "rho_sum": 2937.1948
    },
    "range_reversion": {
-    "nominal": 4715,
-    "effective": 4660,
+    "nominal": 4737,
+    "effective": 4681,
     "distinct_symbols": 131,
-    "rho_sum": 4659.7824
+    "rho_sum": 4680.9251
    },
    "regime_transition": {
     "nominal": 16,
@@ -569,119 +861,137 @@
     "rho_sum": 15.828
    },
    "relative_value": {
-    "nominal": 7995,
-    "effective": 7909,
+    "nominal": 8224,
+    "effective": 8129,
     "distinct_symbols": 134,
-    "rho_sum": 7908.5209
+    "rho_sum": 8128.5976
    },
    "retail_overlap_reversal": {
-    "nominal": 4082,
-    "effective": 4029,
+    "nominal": 4185,
+    "effective": 4128,
     "distinct_symbols": 134,
-    "rho_sum": 4028.7997
+    "rho_sum": 4127.7862
+   },
+   "rule_builder": {
+    "nominal": 431,
+    "effective": 415,
+    "distinct_symbols": 10,
+    "rho_sum": 414.2057
    },
    "session_handoff": {
-    "nominal": 798,
-    "effective": 789,
-    "distinct_symbols": 125,
-    "rho_sum": 788.3181
+    "nominal": 1030,
+    "effective": 1012,
+    "distinct_symbols": 127,
+    "rho_sum": 1011.278
    },
    "session_range_breakout": {
-    "nominal": 10225,
-    "effective": 10118,
+    "nominal": 10370,
+    "effective": 10257,
     "distinct_symbols": 133,
-    "rho_sum": 10117.6037
+    "rho_sum": 10256.9536
    },
    "spread_state": {
-    "nominal": 8344,
-    "effective": 8248,
+    "nominal": 8364,
+    "effective": 8267,
     "distinct_symbols": 132,
-    "rho_sum": 8247.5479
+    "rho_sum": 8266.7686
+   },
+   "stop_cluster_cascade": {
+    "nominal": 114,
+    "effective": 110,
+    "distinct_symbols": 32,
+    "rho_sum": 109.5579
+   },
+   "stop_cluster_revert": {
+    "nominal": 68,
+    "effective": 66,
+    "distinct_symbols": 38,
+    "rho_sum": 65.3503
    },
    "style_premia": {
-    "nominal": 1440,
-    "effective": 1430,
+    "nominal": 1441,
+    "effective": 1431,
     "distinct_symbols": 124,
-    "rho_sum": 1429.6255
+    "rho_sum": 1430.5866
    },
    "trend_ma_cross": {
-    "nominal": 2981,
-    "effective": 2955,
+    "nominal": 2998,
+    "effective": 2971,
     "distinct_symbols": 133,
-    "rho_sum": 2954.445
+    "rho_sum": 2970.7826
    },
    "turn_of_month": {
-    "nominal": 2215,
-    "effective": 2193,
+    "nominal": 2262,
+    "effective": 2238,
     "distinct_symbols": 133,
-    "rho_sum": 2192.3783
+    "rho_sum": 2237.5469
    },
    "vol_mean_reversion": {
-    "nominal": 2805,
-    "effective": 2785,
+    "nominal": 2927,
+    "effective": 2903,
     "distinct_symbols": 134,
-    "rho_sum": 2784.8713
+    "rho_sum": 2902.1175
    },
    "vol_transition": {
-    "nominal": 7242,
-    "effective": 7122,
+    "nominal": 7562,
+    "effective": 7429,
     "distinct_symbols": 134,
-    "rho_sum": 7121.0373
+    "rho_sum": 7428.5682
    },
    "volatility_squeeze": {
-    "nominal": 1062,
-    "effective": 1051,
-    "distinct_symbols": 119,
-    "rho_sum": 1050.654
+    "nominal": 1211,
+    "effective": 1194,
+    "distinct_symbols": 131,
+    "rho_sum": 1193.8481
    },
    "volume_spike": {
-    "nominal": 4320,
-    "effective": 4280,
+    "nominal": 4451,
+    "effective": 4406,
     "distinct_symbols": 132,
-    "rho_sum": 4279.6748
+    "rho_sum": 4405.5703
    }
   },
   "method": "lifetime per family: sum over distinct judged cells of rho = n_effective / n_raw of the judge's own correlation census (null-calibrated participation ratio of the eigenvalues of the sweep's daily-return correlation matrix) for the sweep that first judged the cell, 1.0 when that census was unmeasurable; ceil, floored at the family's distinct symbols, capped at its distinct cells"
  },
- "sr0_pooled_at_lifetime_effective": 2.306378,
+ "sr0_pooled_at_lifetime_effective": 2.338131,
  "provenance": {
   "sources": [
    {
     "path": "desks/mt5/data/dsr_trial_sharpes.jsonl",
     "role": "append-only ledger of judged trial Sharpes",
-    "sha256": "78f1eb0ea470bff67441b4f0ec874b56893a6c4ec69077f222190de996abef64",
-    "rows": 623972,
-    "distinct_cells": 373954
+    "sha256": "574d7d4ea7868a10ee6c564ef8b1cd8e923df89f8b534bf0f1fff1893243652a",
+    "rows": 632502,
+    "distinct_cells": 381808
    },
    {
     "path": "desks/mt5/reports/universal_gates_external.json",
     "role": "latest sweep report harvested into the ledger",
-    "sha256": "1083deb37fbc2a114fb67feb72e6b67f526276da7e3cfac16fa1fc345b80babb"
+    "sha256": "43193892c1f72cfc1c582a564e9435523411f6d579ce17ad7e67e4582640bc6f"
    }
   ],
   "harvest": {
    "status": "MEASURED",
-   "appended": 223,
-   "sweep_id": "1083deb37fbc2a11",
-   "sha256": "1083deb37fbc2a114fb67feb72e6b67f526276da7e3cfac16fa1fc345b80babb",
-   "swept_at": "2026-12-05T07:43:22+00:00",
+   "appended": 8530,
+   "sweep_id": "43193892c1f72cfc",
+   "sha256": "43193892c1f72cfc1c582a564e9435523411f6d579ce17ad7e67e4582640bc6f",
+   "swept_at": "2026-12-05T20:17:07+00:00",
    "campaign": "external_discoveries"
   },
   "code": {
    "path": "libs/research/dsr_inputs.py",
    "sha256": "a6b6de272c5e1344d3d4f9b164287794c507c03b90bc20ffe68844ab1212a696"
   },
-  "n": 286054,
+  "n": 294095,
   "window": {
    "days": 30,
-   "start": "2026-11-05T10:49:46+00:00",
-   "end": "2026-12-05T10:49:46+00:00"
+   "start": "2026-11-05T21:19:27+00:00",
+   "end": "2026-12-05T21:19:27+00:00"
   },
   "method": {
    "variance": "sample variance (ddof=1) of the latest per-period Sharpe (libs.validation.dsr.sharpe_ratio on the development-window daily series, the units expected_max_sharpe takes; not annualised) of every distinct cell judged in the window; no winsorising, floor or shrinkage",
    "effective_trials": "lifetime per family: sum over distinct judged cells of rho = n_effective / n_raw of the judge's own correlation census (null-calibrated participation ratio of the eigenvalues of the sweep's daily-return correlation matrix) for the sweep that first judged the cell, 1.0 when that census was unmeasurable; ceil, floored at the family's distinct symbols, capped at its distinct cells"
   },
-  "timestamp": "2026-12-05T10:49:46+00:00"
+  "timestamp": "2026-12-05T21:19:27+00:00"
  },
- "content_sha256": "2988b80e388f321825e0ac2128aa9a57090a0eb6e9ec24bdf9cccdb73b800456"
+ "content_sha256": "93792daa6863596767c5e50c4babdce31bcaf2c4b813a4f910c502963c37d6f5"
 }
