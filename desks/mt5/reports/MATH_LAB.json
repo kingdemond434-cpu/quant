@@ -1,73 +1,62 @@
 {
- "at": "2026-12-05T10:27:58.018141+00:00",
+ "at": "2026-12-05T11:49:37.002346+00:00",
  "partial": true,
  "phase": "donated",
  "dry_run": false,
- "elapsed_s": 667.92,
+ "elapsed_s": 543.02,
  "objects": {
-  "admitted": 154
+  "admitted": 38
  },
  "donation": {
-  "donated": 50,
-  "path": "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\mathlab\\discoveries_20261205_1025.json",
-  "refused_untradeable": 76,
+  "donated": 0,
+  "path": null,
+  "refused_untradeable": 22,
   "refusal_classes": {
-   "NON_BAR_SERIES": 59,
-   "NO_TRADE_OPERATOR": 7,
-   "UNIT_ALGEBRA_OR_DEPTH": 4,
-   "CONSTANT_LEAF": 6
+   "NON_BAR_SERIES": 19,
+   "UNIT_ALGEBRA_OR_DEPTH": 3
   },
-  "offered_rows": 50,
-  "refusals": [],
-  "already_donated_in_a_previous_pass": 28,
+  "offered_rows": 6,
+  "refusals": [
+   {
+    "why": "libs.data.pit unimportable (KeyError: 'libs.data'); every candidate refused rather than donated unstamped",
+    "title": "mathlab/information_theory: z(activity, 240)"
+   },
+   {
+    "why": "libs.data.pit unimportable (KeyError: 'libs.data'); every candidate refused rather than donated unstamped",
+    "title": "mathlab/causal: (sign(diff(close, 48)) * z(range, 240))"
+   },
+   {
+    "why": "libs.data.pit unimportable (KeyError: 'libs.data'); every candidate refused rather than donated unstamped",
+    "title": "mathlab/control_theory: (sign(lag(ret, 2)) * z(ret, 48))"
+   },
+   {
+    "why": "libs.data.pit unimportable (KeyError: 'libs.data'); every candidate refused rather than donated unstamped",
+    "title": "mathlab/control_theory: curv(ret, 48)"
+   },
+   {
+    "why": "libs.data.pit unimportable (KeyError: 'libs.data'); every candidate refused rather than donated unstamped",
+    "title": "mathlab/control_theory: (sign(diff(close, 2)) * z(range, 48))"
+   },
+   {
+    "why": "libs.data.pit unimportable (KeyError: 'libs.data'); every candidate refused rather than donated unstamped",
+    "title": "mathlab/wavelet_scattering: rmean(abs((rmean(ret, 2) - lag(rmean(ret, 2), 2))), 120)"
+   }
+  ],
+  "already_donated_in_a_previous_pass": 10,
   "ledger": {
-   "ledger": "v1 rebuilt from writes",
-   "files_read": 56,
-   "offered_v1": 610,
-   "written": 610,
-   "reoffered": 0
+   "ledger": "v2"
   },
   "source": "mathlab",
-  "refused_unstamped": 0,
+  "refused_unstamped": 6,
   "refused_wrong_lane": 0,
   "lane_refusals": [],
   "blinded": {
-   "rows": 50,
-   "violations": 50,
-   "fields_stripped": 120
+   "rows": 6,
+   "violations": 6,
+   "fields_stripped": 13
   },
-  "prereg": {
-   "preregistered": 50,
-   "failed": 0,
-   "already": 0,
-   "reasons": {},
-   "failures": []
-  },
-  "registry_seconds": 142.062,
-  "registry_rows_per_s": 0.4,
-  "by_tradition": {
-   "meta_mathematics": 2,
-   "dynamical_systems": 3,
-   "spectral": 7,
-   "stochastic_processes": 3,
-   "causal": 3,
-   "information_theory": 2,
-   "transfer_entropy": 2,
-   "kernel_regression": 1,
-   "microstructure": 1,
-   "nonequilibrium": 2,
-   "anomalous_diffusion": 2,
-   "renormalisation": 3,
-   "chaos_tests": 2,
-   "field_continuum": 2,
-   "turbulence": 2,
-   "information_physics": 2,
-   "dimensional_analysis": 2,
-   "symmetry_invariance": 1,
-   "monte_carlo_abm": 6,
-   "inverse_problems": 2
-  },
-  "status": "DONATED"
+  "by_tradition": {},
+  "status": "REFUSED_AT_THE_DOOR"
  },
  "completed_at": "2026-12-05T07:03:06.192111+00:00"
 }
