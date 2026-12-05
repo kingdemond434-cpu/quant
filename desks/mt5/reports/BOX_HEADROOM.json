@@ -1,0 +1,160 @@
+{
+ "schema": "box_headroom/1",
+ "at": "2026-12-05T17:32:35+00:00",
+ "disk": {
+  "total_gb": 1199.66,
+  "free_gb": 123.49,
+  "used_frac": 0.8971,
+  "warn_frac": 0.75,
+  "pause_frac": 0.8,
+  "growth_gb_per_day": null,
+  "days_to_pause": 0.0,
+  "ok": false,
+  "used": 1155536379904,
+  "why": "89.7% used (line 75%), days to the 80% recorder pause: 0.0"
+ },
+ "ram": {
+  "total_gb": 95.99,
+  "available_gb": 37.16,
+  "used_frac": 0.613,
+  "warn_frac": 0.9,
+  "ok": true,
+  "why": "holds"
+ },
+ "cpu": {
+  "cores": 18,
+  "pct": 94.9,
+  "warn_pct": 95.0,
+  "ok": true,
+  "why": "holds"
+ },
+ "terminals": {
+  "count": 3,
+  "cap": 8,
+  "below_priority": [],
+  "recorders_below_priority": [],
+  "live_rss_gb": 0.22,
+  "research_share_line": 0.75,
+  "ok": true,
+  "why": "holds"
+ },
+ "quotas": {
+  "providers": {
+   "hcnsec": {
+    "calls_today": 9,
+    "cap": 240,
+    "frac": 0.037
+   },
+   "agentrouter": {
+    "calls_today": 0,
+    "cap": 240,
+    "frac": 0.0
+   },
+   "yjs": {
+    "calls_today": 0,
+    "cap": 240,
+    "frac": 0.0
+   },
+   "groq": {
+    "calls_today": 91,
+    "cap": 90,
+    "frac": 1.011
+   },
+   "cloudflare": {
+    "calls_today": 24,
+    "cap": 20,
+    "frac": 1.2
+   },
+   "siliconflow": {
+    "calls_today": 242,
+    "cap": 240,
+    "frac": 1.008
+   }
+  },
+  "worst_frac": 1.2,
+  "warn_frac": 0.9,
+  "ok": false,
+  "near": [
+   "groq",
+   "cloudflare",
+   "siliconflow"
+  ],
+  "why": "a relay is past its daily cap (ban risk)"
+ },
+ "priority": {
+  "live": 6,
+  "research": 140,
+  "live_below": [
+   "run_desk_self_heal.py pid 20684 NORMAL_PRIORITY_CLASS"
+  ],
+  "research_at_or_above_live": [
+   "python.exe pid 2144 NORMAL_PRIORITY_CLASS",
+   "prop_challenge_allocator.py pid 2596 NORMAL_PRIORITY_CLASS",
+   "run_sharded_gauntlet.py pid 4564 NORMAL_PRIORITY_CLASS",
+   "component_sweeper.py pid 7216 NORMAL_PRIORITY_CLASS",
+   "src.research.neural_sentiment pid 8164 NORMAL_PRIORITY_CLASS",
+   "risk_engine.py pid 8228 ABOVE_NORMAL_PRIORITY_CLASS",
+   "src.runtime.program_capture pid 8388 NORMAL_PRIORITY_CLASS",
+   "python.exe pid 8620 NORMAL_PRIORITY_CLASS",
+   "src.main pid 8752 NORMAL_PRIORITY_CLASS",
+   "src.terminal.server pid 10284 NORMAL_PRIORITY_CLASS",
+   "pin_writer.py pid 10492 NORMAL_PRIORITY_CLASS",
+   "src.runtime.market_gateway pid 10744 NORMAL_PRIORITY_CLASS",
+   "src.runtime.program_capture pid 11276 NORMAL_PRIORITY_CLASS",
+   "vault_mcp_server.py pid 11520 NORMAL_PRIORITY_CLASS",
+   "src.terminal.server pid 11732 NORMAL_PRIORITY_CLASS",
+   "src.runtime.market_gateway pid 11804 NORMAL_PRIORITY_CLASS",
+   "python.exe pid 12136 NORMAL_PRIORITY_CLASS",
+   "src.research.neural_sentiment pid 12908 NORMAL_PRIORITY_CLASS",
+   "run_sharded_gauntlet.py pid 13056 NORMAL_PRIORITY_CLASS",
+   "run_sharded_gauntlet.py pid 13124 NORMAL_PRIORITY_CLASS",
+   "warm_gauntlet_cache.py pid 13800 NORMAL_PRIORITY_CLASS",
+   "python.exe pid 14512 NORMAL_PRIORITY_CLASS",
+   "vault_mcp_server.py pid 15240 NORMAL_PRIORITY_CLASS",
+   "pf_allocator.py pid 15536 NORMAL_PRIORITY_CLASS",
+   "signal_gate.py pid 17300 ABOVE_NORMAL_PRIORITY_CLASS",
+   "python.exe pid 18064 NORMAL_PRIORITY_CLASS",
+   "python.exe pid 19288 NORMAL_PRIORITY_CLASS",
+   "python.exe pid 20016 NORMAL_PRIORITY_CLASS",
+   "miner_candidate_compiler.py pid 22404 NORMAL_PRIORITY_CLASS",
+   "python.exe pid 24180 NORMAL_PRIORITY_CLASS",
+   "python.exe pid 24272 NORMAL_PRIORITY_CLASS",
+   "src.research.shadow_trainer pid 25624 NORMAL_PRIORITY_CLASS",
+   "python.exe pid 27572 NORMAL_PRIORITY_CLASS",
+   "box_loop.py pid 27672 NORMAL_PRIORITY_CLASS",
+   "box_io_priority.py pid 27712 NORMAL_PRIORITY_CLASS",
+   "python.exe pid 29084 NORMAL_PRIORITY_CLASS",
+   "run_sharded_gauntlet.py pid 29692 NORMAL_PRIORITY_CLASS",
+   "pf_allocator.py pid 29884 NORMAL_PRIORITY_CLASS",
+   "hourly_cycle.py pid 30100 NORMAL_PRIORITY_CLASS",
+   "allocator_evolution.py pid 31260 NORMAL_PRIORITY_CLASS",
+   "certifier_launcher.py pid 31588 NORMAL_PRIORITY_CLASS",
+   "python.exe pid 32748 NORMAL_PRIORITY_CLASS",
+   "src.main pid 32788 NORMAL_PRIORITY_CLASS",
+   "merge_hypotheses.py pid 32792 NORMAL_PRIORITY_CLASS",
+   "hourly_cycle.py pid 36456 NORMAL_PRIORITY_CLASS",
+   "python.exe pid 36760 NORMAL_PRIORITY_CLASS",
+   "qquant_gates.py pid 38072 NORMAL_PRIORITY_CLASS",
+   "src.research.shadow_trainer pid 38724 NORMAL_PRIORITY_CLASS",
+   "python.exe pid 38728 NORMAL_PRIORITY_CLASS",
+   "box_loop.py pid 38832 NORMAL_PRIORITY_CLASS",
+   "certifier_launcher.py pid 38940 NORMAL_PRIORITY_CLASS"
+  ],
+  "research_share": 0.6438,
+  "research_share_line": 0.75,
+  "ok": false,
+  "why": "PRIORITY_INVERSION: live below ABOVE_NORMAL: run_desk_self_heal.py pid 20684 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: python.exe pid 2144 NORMAL_PRIORITY_CLASS, prop_challenge_allocator.py pid 2596 NORMAL_PRIORITY_CLASS, run_sharded_gauntlet.py pid 4564 NORMAL_PRIORITY_CLASS, component_sweeper.py pid 7216 NORMAL_PRIORITY_CLASS"
+ },
+ "reclaim": {
+  "applied": true,
+  "freed_gb": 0.14,
+  "done": {
+   "derived_cache": 183
+  },
+  "not_done": {},
+  "rule": "derived caches removed past the line; logs rolled/compressed, never deleted; tape, data, ledgers and reports never touched"
+ },
+ "never": "research, healing and live trading are never shed; evidence is never deleted (compressed only); the tick tape is never touched",
+ "if_still_growing": "more storage (Contabo disk upgrade) or cold evidence to a second volume: an ops action, named here with the days left",
+ "holds": false
+}
