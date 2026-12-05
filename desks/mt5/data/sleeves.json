@@ -112683,6 +112683,40 @@
         "stop_atr": 2.0
       },
       "exec": "family_market"
+    },
+    {
+      "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=USDSEK",
+      "symbol": "NZDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 17.0h old and its admission scan 30.1h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-05T22:24:30+00:00",
+      "shadow_exp": 0.0,
+      "family": "entry_conditioned",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=USDSEK",
+      "sleeve_id": "a40e6075836852201804",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "base_family": "overnight_gap_decay",
+        "dows": [
+          0
+        ],
+        "symbol": "USDSEK"
+      },
+      "exec": "family_market"
     }
   ]
 }
