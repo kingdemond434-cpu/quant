@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-04T21:12:53+00:00",
+ "generated_utc": "2026-12-05T10:53:47+00:00",
  "trees": [
   "desks/mt5/research",
   "desks/mt5/mt5desk",
@@ -30,7 +30,7 @@
   "wgc_goldhub",
   "xauusd_scalp_bars"
  ],
- "readers": 77,
+ "readers": 79,
  "routed": {
   "desks/mt5/research/alt_proxies.py": [
    "gdelt",
@@ -66,6 +66,9 @@
    "sge_benchmark",
    "shfe_gold",
    "swiss_customs_gold"
+  ],
+  "desks/mt5/research/options_flow.py": [
+   "cot_fx"
   ],
   "desks/mt5/research/orthogonal_sweep.py": [
    "cot",
@@ -118,6 +121,9 @@
  "offenders": {},
  "no_join": {
   "routed_in_code": {
+   "desks/mt5/research/asia_markets.py": [
+    "shfe_gold"
+   ],
    "desks/mt5/research/asia_parser.py": [
     "sge_benchmark"
    ],
@@ -387,14 +393,14 @@
   ]
  },
  "accounting": {
-  "readers": 77,
-  "joining": 20,
-  "joining_routed": 20,
-  "no_join_routed_in_code": 40,
+  "readers": 79,
+  "joining": 21,
+  "joining_routed": 21,
+  "no_join_routed_in_code": 41,
   "no_join_declared": 15,
   "undeclared": 2,
   "offenders": 0,
-  "routed_or_declared": 75
+  "routed_or_declared": 77
  },
  "floor": [],
  "arrived": [],
