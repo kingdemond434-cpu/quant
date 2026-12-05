@@ -1,26 +1,26 @@
 {
- "at": "2026-12-05T01:47:42+00:00",
+ "at": "2026-12-05T02:02:38+00:00",
  "schema": 1,
  "scoreboard": {
-  "at": "2026-12-05T01:46:28+00:00",
+  "at": "2026-12-05T01:57:54+00:00",
   "counts": {
-   "BELOW": 975,
+   "BELOW": 981,
    "UNMEASURED": 401,
    "PARKED": 2,
-   "OK": 420
+   "OK": 414
   },
   "money_and_judge": [
    {
     "metric": "executor.ftmo",
     "value": "EMERGENCY_UNMEASURED",
     "status": "BELOW",
-    "why": "the emergency rules could not read equity or today's start balance this pass; no new risk until they can (fail closed, repair F10) (report 1 min old)"
+    "why": "the emergency rules could not read equity or today's start balance this pass; no new risk until they can (fail closed, repair F10) (report 2 min old)"
    },
    {
     "metric": "executor.ftmo_gold",
     "value": "CLOCK_MISMATCH",
     "status": "BELOW",
-    "why": "the FTMO server clock is unreadable: a tick -1.85h off the box clock is not the server clock (not within 300s of a whole-hour offset) (report 0 min old)"
+    "why": "the FTMO server clock is unreadable: a tick -2.02h off the box clock is not the server clock (not within 300s of a whole-hour offset) (report 2 min old)"
    },
    {
     "metric": "judge.alarms",
@@ -28,11 +28,11 @@
      "BACKPRESSURE_STALE"
     ],
     "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 253 min old"
+    "why": "JUDGING_THROUGHPUT.json 265 min old"
    },
    {
     "metric": "disk.free_pct",
-    "value": 11.31,
+    "value": 11.3,
     "status": "BELOW",
     "why": "146 GB free of 1288 GB; PERMANENT disk guard 85%"
    },
@@ -100,31 +100,31 @@
     "metric": "candidates_created.24h",
     "value": null,
     "status": "UNMEASURED",
-    "why": "JUDGING_THROUGHPUT.json 253 min old"
+    "why": "JUDGING_THROUGHPUT.json 265 min old"
    },
    {
     "metric": "judge.first_verdicts_per_day_vs_100k",
     "value": null,
     "status": "UNMEASURED",
-    "why": "JUDGING_THROUGHPUT.json 253 min old"
+    "why": "JUDGING_THROUGHPUT.json 265 min old"
    },
    {
     "metric": "producers.producing_share",
     "value": null,
     "status": "UNMEASURED",
-    "why": "census 6.2 h old"
+    "why": "census 6.4 h old"
    },
    {
     "metric": "verdicts_first_terminal.1h",
     "value": null,
     "status": "UNMEASURED",
-    "why": "JUDGING_THROUGHPUT.json 253 min old"
+    "why": "JUDGING_THROUGHPUT.json 265 min old"
    },
    {
     "metric": "verdicts_first_terminal.24h",
     "value": null,
     "status": "UNMEASURED",
-    "why": "JUDGING_THROUGHPUT.json 253 min old"
+    "why": "JUDGING_THROUGHPUT.json 265 min old"
    },
    {
     "metric": "edges_live.fusion",
@@ -140,19 +140,19 @@
    },
    {
     "metric": "book_fresh.e8",
-    "value": 0.5,
+    "value": 0.1,
     "status": "OK",
     "why": "age in minutes"
    },
    {
     "metric": "book_fresh.ftmo",
-    "value": 0.7,
+    "value": 0.5,
     "status": "OK",
     "why": "age in minutes"
    },
    {
     "metric": "book_fresh.fusion",
-    "value": 0.2,
+    "value": 11.6,
     "status": "OK",
     "why": "age in minutes"
    },
@@ -160,11 +160,11 @@
     "metric": "executor.e8",
     "value": "OK",
     "status": "OK",
-    "why": " (report 4 min old)"
+    "why": " (report 6 min old)"
    },
    {
     "metric": "executor.fusion_gateway",
-    "value": 0.3,
+    "value": 0.1,
     "status": "OK",
     "why": "gateway passes; trading PARKED (GATEWAY_PAUSED, money withdrawn)"
    },
@@ -189,7 +189,7 @@
      "n_eff": 2.205
     },
     "status": "OK",
-    "why": "age 0 min"
+    "why": "age 12 min"
    }
   ]
  },
@@ -548,151 +548,151 @@
    "key": "row:executor.ftmo",
    "component": "execution",
    "what": "executor.ftmo = EMERGENCY_UNMEASURED",
-   "elog_bp_day": 29.37
+   "elog_bp_day": 29.46
   },
   {
    "key": "row:executor.ftmo_gold",
    "component": "execution",
    "what": "executor.ftmo_gold = \"CLOCK_MISMATCH\" (target OK (not NO_BOOK))",
-   "elog_bp_day": 29.37
+   "elog_bp_day": 29.46
   },
   {
    "key": "row:decay.columns_covered",
    "component": "execution",
    "what": "decay.columns_covered = {\"prop\": 3, \"prop_live\": 119, \"fusion_decay_monitor\": 17} (target every live prop column)",
-   "elog_bp_day": 28.63
+   "elog_bp_day": 28.72
   },
   {
    "key": "task:MT5-TerminalBoot",
    "component": "execution",
    "what": "MT5-TerminalBoot last result 267014",
-   "elog_bp_day": 17.53
+   "elog_bp_day": 17.48
   },
   {
    "key": "judge:ledger_stalled",
    "component": "judge",
    "what": "no verdict written for 27.4 h",
-   "elog_bp_day": 14.74
+   "elog_bp_day": 14.78
   },
   {
    "key": "row:component.ftmo-executor",
    "component": "execution",
-   "what": "component.ftmo-executor = {\"state\": \"failing\", \"last_output\": \"2026-12-05T01:45:33+00:00\"} (target producing)",
-   "elog_bp_day": 14.69
+   "what": "component.ftmo-executor = {\"state\": \"failing\", \"last_output\": \"2026-12-05T01:55:34+00:00\"} (target producing)",
+   "elog_bp_day": 14.73
   },
   {
    "key": "row:factory.cells_judged_24h",
    "component": "judge",
    "what": "factory.cells_judged_24h = 0 (target >= 100000)",
-   "elog_bp_day": 14.69
+   "elog_bp_day": 14.73
   },
   {
    "key": "row:moat.judged_24h",
    "component": "judge",
    "what": "moat.judged_24h = 0 (target > 0 of the 24h donations)",
-   "elog_bp_day": 14.69
+   "elog_bp_day": 14.73
   },
   {
    "key": "judge:compiler_docket_stale",
    "component": "judge",
    "what": "candidate compiler output absent",
-   "elog_bp_day": 14.65
+   "elog_bp_day": 14.71
   },
   {
    "key": "disk:free",
    "component": "risk",
-   "what": "disk free 11.31% < 15%",
-   "elog_bp_day": 14.59
+   "what": "disk free 11.3% < 15%",
+   "elog_bp_day": 14.65
   },
   {
    "key": "row:regime.verdicts_24h",
    "component": "judge",
    "what": "regime.verdicts_24h = {\"rounds\": 2, \"model_changes\": 1} (target >= 24 arena rounds/day)",
-   "elog_bp_day": 13.46
+   "elog_bp_day": 13.5
   },
   {
    "key": "pass_job:J05",
    "component": "risk",
    "what": "retired-pass job J05 number verification (figures quoted to zuck) MISSING_SCRIPT",
-   "elog_bp_day": 10.99
+   "elog_bp_day": 11.04
+  },
+  {
+   "key": "component:MT5-FTMO-Follower",
+   "component": "execution",
+   "what": "MT5-FTMO-Follower idle: last ran 0.2 h ago against a 1 min cadence",
+   "elog_bp_day": 10.26
   },
   {
    "key": "component:MT5-Gateway",
    "component": "execution",
    "what": "MT5-Gateway idle: last ran 0.2 h ago against a 1 min cadence",
-   "elog_bp_day": 10.0
+   "elog_bp_day": 10.26
   },
   {
    "key": "plan:c6bfb1c121",
    "component": "execution",
    "what": "plan floor missed: **FTMO copy OFF on the box, 23:00:30Z.** Autonomy set GOLD_OCO_MODE.json lanes to [e8,fusion], keeping a .bak.",
-   "elog_bp_day": 8.88
+   "elog_bp_day": 8.89
   },
   {
    "key": "plan:ec3498205a",
    "component": "execution",
    "what": "plan floor missed: - After #959 (FTMO mirror mode) lands: verify new task MT5-E8-OcoWatch (1-min, cancel/flatten only) registered",
-   "elog_bp_day": 8.88
+   "elog_bp_day": 8.89
   },
   {
    "key": "judge:no_regime_rejudge",
    "component": "judge",
    "what": "failures are not re-judged per regime (vol, trend/range, risk-on/off, rates, session, macro state)",
-   "elog_bp_day": 8.83
+   "elog_bp_day": 8.86
+  },
+  {
+   "key": "task:MT5-GateAttest",
+   "component": "judge",
+   "what": "MT5-GateAttest last result 1",
+   "elog_bp_day": 8.74
+  },
+  {
+   "key": "task:MT5-QQuantGatesCertify",
+   "component": "judge",
+   "what": "MT5-QQuantGatesCertify last result 75",
+   "elog_bp_day": 8.74
   },
   {
    "key": "component:Quant-Watchdog",
    "component": "risk",
    "what": "Quant-Watchdog idle: last ran 0.2 h ago against a 1 min cadence",
-   "elog_bp_day": 8.33
+   "elog_bp_day": 8.55
   },
   {
    "key": "plan:a149895b69",
    "component": "risk",
    "what": "plan floor missed: - v4 box switches: commit the wanted file to desks/mt5/data/box_state_desired/<NAME> and get an auditor CLEAR;",
-   "elog_bp_day": 7.4
+   "elog_bp_day": 7.41
   },
   {
    "key": "plan:ff500b5391",
    "component": "risk",
    "what": "plan floor missed: **11-25 additions:** PREVENTION.tsv means every fault carries a box-native prevention and closes only at BOX (",
-   "elog_bp_day": 7.4
+   "elog_bp_day": 7.41
   },
   {
    "key": "row:component.judge-throughput-report",
    "component": "judge",
    "what": "component.judge-throughput-report = {\"state\": \"idle\", \"last_output\": \"2026-12-04T21:33:16+00:00\"} (target producing)",
-   "elog_bp_day": 7.34
+   "elog_bp_day": 7.37
   },
   {
    "key": "row:swarm.ideas_built",
    "component": "swarm",
    "what": "swarm.ideas_built = 0 (target >= 1 per day)",
-   "elog_bp_day": 5.87
+   "elog_bp_day": 5.89
   },
   {
    "key": "row:swarm.ideas_survived",
    "component": "swarm",
    "what": "swarm.ideas_survived = 0 (target >= 1 per week)",
-   "elog_bp_day": 5.87
-  },
-  {
-   "key": "row:swarm.topics_covered_today",
-   "component": "swarm",
-   "what": "swarm.topics_covered_today = \"4/60\" (target 60/60)",
-   "elog_bp_day": 5.48
-  },
-  {
-   "key": "ask:ASK-8576e72bd3",
-   "component": "judge",
-   "what": "ask MISSING: re-sign rails/promoter; gauntlet reads constitution thresholds; runtime firewall checks inside the gate files;",
-   "elog_bp_day": 5.19
-  },
-  {
-   "key": "component:Quant-JudgeCoreTrial",
-   "component": "judge",
-   "what": "Quant-JudgeCoreTrial idle: last ran 0.2 h ago against a 2 min cadence",
-   "elog_bp_day": 5.0
+   "elog_bp_day": 5.89
   }
  ],
  "evolution": {
