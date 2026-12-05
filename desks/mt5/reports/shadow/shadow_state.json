@@ -1404,7 +1404,7 @@
     "missed_growth_risk_frac": 0.0
   },
   "last_run": "2026-12-05",
-  "updated_at": "2026-12-05T13:04:37+00:00",
+  "updated_at": "2026-12-05T13:19:49+00:00",
   "configured_sleeves": 5935,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -38098,92 +38098,36 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze"
   },
   "engine_pass": {
-    "started_at": "2026-12-05T12:56:46+00:00",
-    "rows_reached": 30,
+    "started_at": "2026-12-05T13:18:43+00:00",
+    "rows_reached": 1,
     "rows": 5935,
     "complete": false,
     "profile": {
-      "seconds": 1615.1,
-      "rows_timed": 30,
+      "seconds": 243.7,
+      "rows_timed": 1,
       "phase_seconds": {
-        "backtest": 2.8,
-        "fetch": 47.7,
+        "backtest": 0.2,
+        "fetch": 58.9,
         "resolve": 0.0,
-        "signals": 15.7
+        "signals": 0.2
       },
       "phase_calls": {
-        "backtest": 14,
+        "backtest": 1,
         "fetch": 1,
-        "resolve": 30,
-        "signals": 30
+        "resolve": 1,
+        "signals": 1
       },
       "reused": {},
       "family_seconds": {
-        "formula": 467.8
+        "formula": 65.2
       },
       "chart_seconds": {
-        "M30": 467.8
+        "M30": 65.2
       },
       "slowest_rows": [
         {
-          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-          "seconds": 90.21
-        },
-        {
-          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 54.43
-        },
-        {
-          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-          "seconds": 30.67
-        },
-        {
-          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-          "seconds": 25.12
-        },
-        {
-          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-          "seconds": 23.98
-        },
-        {
-          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-          "seconds": 21.12
-        },
-        {
-          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-          "seconds": 20.46
-        },
-        {
-          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 19.81
-        },
-        {
-          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['delta', 'spread', 5], 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 18.9
-        },
-        {
-          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 18.9
-        },
-        {
-          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 15.2
-        },
-        {
-          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 14.41
-        },
-        {
-          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-          "seconds": 12.2
-        },
-        {
-          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 11.25
-        },
-        {
-          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-          "seconds": 9.54
+          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['delta', 'spread', 5], 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+          "seconds": 65.21
         }
       ]
     }
@@ -57002,7 +56946,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T13:02:26+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "AUDCAD.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1": {
     "n": 0,
@@ -60387,7 +60332,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T12:58:31+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -66676,7 +66622,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T12:59:14+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -70436,7 +70383,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T13:03:34+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -73042,7 +72990,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T13:03:46+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=8_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -89762,7 +89711,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T12:57:49+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -92949,7 +92899,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T12:59:50+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -93965,7 +93916,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T12:57:56+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "NZDJPY.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
     "n": 0,
@@ -105465,7 +105417,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T13:02:50+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=48_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -123585,7 +123538,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T13:04:18+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -134674,7 +134628,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T13:00:37+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['max', 'spread', 2]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -137188,7 +137143,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T12:58:08+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "AUDNZD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=2": {
     "n": 0,
@@ -172810,7 +172766,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T12:57:44+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -183267,7 +183224,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-05T12:58:42+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -191222,18 +191180,68 @@
     "forward_start": "2026-12-03T00:57:34.309667+00:00"
   },
   "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['delta', 'spread', 5], 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
-    "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
-    "status": "ACTIVE",
+    "n": 4,
+    "cum_r": 0.7243836470400309,
+    "max_dd_r": -0.12864681598592698,
+    "first_entry": "2026-12-03 01:00:00+00:00",
+    "last_entry": "2026-12-04 03:30:00+00:00",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-03T00:57:34.309670+00:00"
+    "evidence_note": "4 forward observation(s) since the clock froze; 156 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "forward_start": "2026-12-03T00:57:34.309670+00:00",
+    "spread_basis": "fill_hour_01",
+    "spread_pts_charged": 7.0,
+    "n_historical": 156,
+    "broker_offset_h": 0.0,
+    "sleeve_id": "3a37d36d7e12074945ae",
+    "last_attempt_at": "2026-12-05T13:19:49+00:00",
+    "bar_source": "CACHE:GBPCAD_M30.parquet",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "exp_r": 0.18109591176000772,
+    "sum_r2": 0.7539436019841846,
+    "r_tail": [
+      [
+        "2026-12-03 01:00",
+        -0.2885
+      ],
+      [
+        "2026-12-03 03:30",
+        0.6064
+      ],
+      [
+        "2026-12-04 01:00",
+        -0.1286
+      ],
+      [
+        "2026-12-04 03:30",
+        0.5352
+      ]
+    ],
+    "entry_hours": {
+      "1": 2,
+      "3": 2
+    },
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "days_active": 2,
+    "forward_t": 0.795,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 4,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 4/20 trades",
+    "promoted_instant": true,
+    "forward_evidence": {
+      "status": "MEASURED",
+      "at": "2026-12-05T13:19:49+00:00"
+    }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
