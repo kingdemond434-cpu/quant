@@ -264471,7 +264471,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-05T17:02:02+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -264483,7 +264483,9 @@
     "revived_at": "2026-12-05T18:48:04+00:00",
     "revived_by": "heal_orphaned_clocks",
     "certificate_at_revival": null,
-    "forward_start": "2026-12-05T19:03:43.514726+00:00"
+    "forward_start": "2026-12-05T19:03:43.514726+00:00",
+    "retired_at": "2026-12-05T19:00:42+00:00",
+    "retire_reason": "ALIAS of `AUDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock."
   },
   "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
