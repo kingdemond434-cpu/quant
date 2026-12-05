@@ -1,66 +1,72 @@
 {
- "at": "2026-12-05T07:45:28+00:00",
+ "at": "2026-12-05T08:47:20+00:00",
  "status": "MEASURED",
  "verdicts": {
   "status": "MEASURED",
-  "rows_total": 1900282,
+  "rows_total": 1900297,
   "rows_unstamped": 0,
-  "last_verdict_at": "2026-12-05T07:41:06+00:00",
+  "last_verdict_at": "2026-12-05T07:47:01+00:00",
   "counts": {
-   "1h": 210,
-   "24h": 210,
-   "7d": 13243
+   "1h": 0,
+   "24h": 225,
+   "7d": 13258
   },
   "count_basis": "changed verdict events; unchanged retests do not append",
   "first_terminal_counts": {
-   "1h": 208,
-   "24h": 208,
-   "7d": 3488
+   "1h": 0,
+   "24h": 223,
+   "7d": 3503
   },
-  "first_terminal_cells": 873039,
+  "first_terminal_cells": 873054,
   "first_terminal_per_hour": {
-   "1h": 208.0,
-   "24h": 8.667,
-   "7d": 20.762
+   "1h": 0.0,
+   "24h": 9.292,
+   "7d": 20.851
   },
   "per_hour": {
-   "1h": 210.0,
-   "24h": 8.75,
-   "7d": 78.827
+   "1h": 0.0,
+   "24h": 9.375,
+   "7d": 78.917
   },
-  "resumed_from_row": 1900072,
+  "resumed_from_row": 1900282,
   "checkpoint": "saved"
  },
  "created": {
-  "status": "UNMEASURED",
-  "why": "alpha_registry.sqlite creation count overran its 30 s deadline (31 s): creation rate is UNMEASURED this pass, never a partial count"
+  "status": "MEASURED",
+  "counts": {
+   "24h": 26,
+   "7d": 48118
+  },
+  "per_hour": {
+   "24h": 1.083,
+   "7d": 286.417
+  }
  },
- "verdicts_per_hour": 8.75,
- "verdicts_per_day": 210.0,
+ "verdicts_per_hour": 9.375,
+ "verdicts_per_day": 225.0,
  "verdict_rate_basis": "changed verdict events, not total completed tests",
- "first_judged_per_day": 208.0,
+ "first_judged_per_day": 223.0,
  "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
  "coverage_backlog_fresh": false,
- "created_per_day": "UNMEASURED",
+ "created_per_day": 26.0,
  "backlog": "UNMEASURED",
  "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
  "eta_to_drain": {
   "status": "UNMEASURED",
-  "why": "JUDGE_COVERAGE.json: stale: 279.0h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity; alpha_registry.sqlite: alpha_registry.sqlite creation count overran its 30 s deadline (31 s): creation rate is UNMEASURED this pass, never a partial count",
+  "why": "JUDGE_COVERAGE.json: stale: 280.0h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
   "missing_inputs": [
    "JUDGE_COVERAGE.json",
-   "GAUNTLET_BACKPRESSURE.json",
-   "alpha_registry.sqlite"
+   "GAUNTLET_BACKPRESSURE.json"
   ],
-  "unmeasured_readings": 15,
+  "unmeasured_readings": 16,
   "unmeasured_since": "2026-12-02T16:06:29+00:00"
  },
  "workers_planned": 18,
- "workers_last_sweep": "UNMEASURED",
+ "workers_last_sweep": 1,
  "cores_basis": "fixed_reservation",
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-05T07:43:53+00:00",
-  "pid": 10964
+  "started_at": "2026-12-05T08:45:38+00:00",
+  "pid": 30588
  }
 }
