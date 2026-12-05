@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05T07:03:19+00:00",
-  "configured_sleeves": 1424,
-  "represented_sleeves": 1424,
+  "updated_at": "2026-12-05T08:14:12+00:00",
+  "configured_sleeves": 1429,
+  "represented_sleeves": 1429,
   "certified_sleeves_total": 6135,
   "certified_canon_total": 13460,
   "certified_excluded": {
@@ -12,17 +12,17 @@
   },
   "certified_non_exotic_total": 6135,
   "clock_rotation": {
-    "at": "2026-12-05T05:09:35+00:00",
+    "at": "2026-12-05T08:10:43+00:00",
     "n_clocks": 5935,
-    "reached_this_pass": 3,
-    "rows_reached": 3,
+    "reached_this_pass": 15,
+    "rows_reached": 15,
     "pass_complete": false,
-    "never_evaluated": 4283,
+    "never_evaluated": 4278,
     "budget_s": 600.0,
-    "elapsed_s": 1627.5,
-    "est_passes_per_full_rotation": 1979,
-    "oldest_age_h": 423.129,
-    "median_age_h": 55.975,
+    "elapsed_s": 748.5,
+    "est_passes_per_full_rotation": 396,
+    "oldest_age_h": 426.148,
+    "median_age_h": 58.985,
     "next_cursor_symbol": "GBPCAD",
     "priority_source": "FORWARD_SLOT_RANKER.json at 2026-12-02T17:29:18.532602+00:00 (12360 ranked clocks)",
     "excluded": {
@@ -34,29 +34,29 @@
     "rule": "stalest symbol first, never-evaluated first of all, ties by forward_slot_ranker rank; `last_attempt_at` is the cursor, so successive budgeted passes cover every clock; a clock deploys no capital and no gate is touched"
   },
   "clock_coverage": null,
-  "forward_clocks_total": 1424,
+  "forward_clocks_total": 1429,
   "certificate_basis": "reports/UNIVERSAL_SURVIVORS.json exact ten-gate policy",
   "n_distinct_param_hashes": 767,
   "n_mechanisms": 17,
   "retired_shadow_sleeves": 132,
   "quarantined_uncertified_candidates": 0,
-  "sleeves_with_forward_trades": 328,
+  "sleeves_with_forward_trades": 329,
   "zero_trade_clocks": {
-    "count": 1096,
+    "count": 1100,
     "by_status": {
       "ACTIVE": 43,
       "BLOCKED_NO_BARS": 1,
       "HELD_REVIVED_UNCERTIFIED": 2,
       "HELD_SPREAD_UNMEASURED": 17,
       "IDENTITY_BROKEN": 468,
-      "PROMOTION CANDIDATE": 565
+      "PROMOTION CANDIDATE": 569
     },
-    "age_measured": 1096,
-    "median_age_days": 2.563,
+    "age_measured": 1100,
+    "median_age_days": 2.612,
     "mature_14d_without_trade": 90,
-    "fresh_attempts": 0,
+    "fresh_attempts": 4,
     "naturally_inactive": 0,
-    "suppressed_or_unproven": 1096,
+    "suppressed_or_unproven": 1100,
     "suppressed_examples": [
       "UNKNOWN",
       "UNKNOWN",
@@ -101,55 +101,106 @@
     ],
     "rule": "zero trades is not automatically a plumbing failure: blocked statuses name a repair; only ACTIVE + fresh attempt + valid bar source + no current error is natural inactivity. An ACTIVE clock older than 14 days is a low-frequency/selection finding routed to forward exploitation; no synthetic or backdated trade is ever created"
   },
-  "evidence_blocked_sleeves": 1096,
+  "evidence_blocked_sleeves": 1100,
   "missing_sleeves": [
-    "4579 certified sleeve(s)"
+    "4574 certified sleeve(s)"
   ],
   "errors": {},
-  "seconds": 10115.438,
+  "seconds": 3672.599,
   "stage_seconds": {
     "scalp_bar_refresh": 0.0,
-    "external_state_reconcile": 2.0,
-    "legacy_shadow": 3382.7,
-    "scalp_shadow": 115.6,
-    "qquant_shadow": 9.3,
-    "exotic_archive": 110.2,
-    "promoter": 6063.4
+    "external_state_reconcile": 87.6,
+    "legacy_shadow": 3383.1,
+    "scalp_shadow": 100.0,
+    "qquant_shadow": 37.8,
+    "exotic_archive": 31.4,
+    "promoter": 0.0
   },
   "engine_profile": {
-    "seconds": 3163.7,
-    "rows_timed": 3,
+    "seconds": 3355.5,
+    "rows_timed": 15,
     "phase_seconds": {
-      "backtest": 19.9,
-      "fetch": 128.9,
-      "resolve": 0.1,
-      "signals": 16.0
+      "backtest": 5.6,
+      "fetch": 172.3,
+      "resolve": 0.0,
+      "signals": 24.0
     },
     "phase_calls": {
-      "backtest": 3,
-      "fetch": 1,
-      "resolve": 3,
-      "signals": 3
+      "backtest": 15,
+      "fetch": 2,
+      "resolve": 15,
+      "signals": 15
     },
     "reused": {},
     "family_seconds": {
-      "formula": 1504.2
+      "formula": 362.4,
+      "clock_transition": 198.9,
+      "mass_screen_clock": 179.8
     },
     "chart_seconds": {
-      "H1": 1504.2
+      "H1": 542.2,
+      "M15": 198.9
     },
     "slowest_rows": [
       {
-        "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_representation=price_only_rr=1.5_side_mode=follow_stop_atr=2.0",
-        "seconds": 1040.79
+        "key": "GBPCAD.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_label=tokyo_open_session=asia_side=1_stamp_hour=0",
+        "seconds": 198.85
       },
       {
-        "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-        "seconds": 315.79
+        "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['ts_rank', 'spread', 240], 240], 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 173.74
       },
       {
-        "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-        "seconds": 147.65
+        "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 98.85
+      },
+      {
+        "key": "GBPCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0",
+        "seconds": 87.7
+      },
+      {
+        "key": "GBPCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=1",
+        "seconds": 53.01
+      },
+      {
+        "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', 'spread', 240], 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 25.33
+      },
+      {
+        "key": "GBPCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=1",
+        "seconds": 19.86
+      },
+      {
+        "key": "GBPCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
+        "seconds": 19.23
+      },
+      {
+        "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 14.34
+      },
+      {
+        "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 11.15
+      },
+      {
+        "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 10.37
+      },
+      {
+        "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 10.06
+      },
+      {
+        "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 8.35
+      },
+      {
+        "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', 'spread', 240], 48]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 5.72
+      },
+      {
+        "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 4.5
       }
     ]
   },
