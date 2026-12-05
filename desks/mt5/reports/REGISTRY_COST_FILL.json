@@ -1,0 +1,1396 @@
+{
+ "generated_at": "2026-12-05T09:32:23+00:00",
+ "dry_run": false,
+ "registry": "data/universe/universe.json",
+ "writer": "mt5desk.universe_registry.merge",
+ "status": "OK",
+ "write_error": null,
+ "predicate": "promoter.cost_basis_of",
+ "terms": "14 of 14 contract-terms file(s) read",
+ "sources": {
+  "median_spread_pts": [
+   "fusion_tick_tape",
+   "contract_terms_spread"
+  ],
+  "tick_size": [
+   "contract_terms_snapshot"
+  ],
+  "contract_size": [
+   "contract_terms_snapshot"
+  ],
+  "swap_long": [
+   "contract_terms_snapshot"
+  ],
+  "swap_short": [
+   "contract_terms_snapshot"
+  ],
+  "tick_value": [
+   "contract_terms_snapshot",
+   "derived_from_contract_terms"
+  ]
+ },
+ "totals": {
+  "registry_symbols": 251,
+  "failing_before": 119,
+  "failing_after": 105,
+  "fixed": 14,
+  "fields_by_status": {
+   "FILLED": 14,
+   "UNMEASURED": 9,
+   "REFUSED_BY_RANKING": 2,
+   "MEASURED_ZERO": 5
+  },
+  "registry_written": true
+ },
+ "still_failing": [
+  "Accenture",
+  "Adobe",
+  "Airbnb",
+  "AlibabaGroup",
+  "Alphabet-A",
+  "Alphabet-C",
+  "Amazon",
+  "AmericanExpress",
+  "Amgen",
+  "Apple",
+  "AppliedMaterials",
+  "Atlassian",
+  "Baidu",
+  "BankofAmericaCorp",
+  "Berkshire",
+  "BeyondMeat",
+  "BlackRock",
+  "BlockInc",
+  "Boeing",
+  "Booking",
+  "Broadcom",
+  "CADCHF",
+  "CVSHealth",
+  "Caterpillar",
+  "CharlesSchwab",
+  "Charter",
+  "Chevron",
+  "Cisco",
+  "Citigroup",
+  "Coca-Cola",
+  "Coinbase",
+  "Comcast",
+  "CostcoWholesale",
+  "DocuSign",
+  "Doordash",
+  "Dow",
+  "EURRUB",
+  "EURUSD",
+  "ElectronicArts",
+  "ExxonMobil",
+  "Ford",
+  "GBPUSD",
+  "GeneralElectric",
+  "GeneralMotors",
+  "GileadSciences",
+  "GoldmanSachs",
+  "HomeDepot",
+  "Honeywell",
+  "Intel",
+  "Intuit",
+  "IntuitiveSurgical",
+  "JPMorganChase",
+  "Johnson&Johnson",
+  "LucidGroup",
+  "Lyft",
+  "Mastercard",
+  "McDonalds",
+  "Medtronic",
+  "Merck",
+  "Meta",
+  "MicronTechnology",
+  "Microsoft",
+  "MorganStanley",
+  "NZDUSD",
+  "Netflix",
+  "Nike",
+  "Oracle",
+  "PayPal",
+  "Pepsi",
+  "Pfizer",
+  "PhilipMorrisInternational",
+  "Pinterest",
+  "Procter&Gamble",
+  "Qualcomm",
+  "RobinhoodMarkets",
+  "Roku",
+  "S&PGlobal",
+  "Salesforce",
+  "ServiceNow",
+  "Shopify",
+  "Snapchat",
+  "Snowflake",
+  "Spotify",
+  "Starbucks",
+  "TMEGroup",
+  "Target",
+  "Tesla",
+  "TexasInstruments",
+  "ThermoFisherScientific",
+  "Toyota",
+  "Travelers",
+  "Twilio",
+  "USDCAD",
+  "USDJPY",
+  "Uber",
+  "UnionPacific",
+  "UnitedHealth",
+  "UnitedParcelService",
+  "Verizon",
+  "Visa",
+  "Walgreens",
+  "Walmart",
+  "WaltDisney",
+  "WellsFargo",
+  "eBay"
+ ],
+ "blocked_sleeves": [
+  {
+   "name": "gold_london_am_v2",
+   "symbol": "XAUUSD",
+   "demote_reason": "UNMEASURED cost basis (XAUUSD registry cost fields incomplete): unknown cost is unknown edge, so it holds no capital"
+  },
+  {
+   "name": "gold_london_am_v3",
+   "symbol": "XAUUSD",
+   "demote_reason": "UNMEASURED cost basis (XAUUSD registry cost fields incomplete): unknown cost is unknown edge, so it holds no capital"
+  },
+  {
+   "name": "gold_london_am_v4",
+   "symbol": "XAUUSD",
+   "demote_reason": "UNMEASURED cost basis (XAUUSD registry cost fields incomplete): unknown cost is unknown edge, so it holds no capital"
+  },
+  {
+   "name": "gold_afternoon_v2",
+   "symbol": "XAUUSD",
+   "demote_reason": "UNMEASURED cost basis (XAUUSD registry cost fields incomplete): unknown cost is unknown edge, so it holds no capital"
+  },
+  {
+   "name": "gold_afternoon_v3",
+   "symbol": "XAUUSD",
+   "demote_reason": "UNMEASURED cost basis (XAUUSD registry cost fields incomplete): unknown cost is unknown edge, so it holds no capital"
+  },
+  {
+   "name": "gold_afternoon_v4",
+   "symbol": "XAUUSD",
+   "demote_reason": "UNMEASURED cost basis (XAUUSD registry cost fields incomplete): unknown cost is unknown edge, so it holds no capital"
+  },
+  {
+   "name": "xauusd_session_range_breakout_asia_5_wb_12",
+   "symbol": "XAUUSD",
+   "demote_reason": "UNMEASURED cost basis (XAUUSD registry cost fields incomplete): unknown cost is unknown edge, so it holds no capital"
+  },
+  {
+   "name": "xauusd_session_range_breakout_asia_5_wb_8",
+   "symbol": "XAUUSD",
+   "demote_reason": "UNMEASURED cost basis (XAUUSD registry cost fields incomplete): unknown cost is unknown edge, so it holds no capital"
+  }
+ ],
+ "symbols": {
+  "AUDCAD": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "FILLED",
+     "after": 1.0,
+     "source": "fusion_tick_tape",
+     "evidence": {
+      "value": 1.0,
+      "n": 1414390,
+      "days": [
+       "2026-11-30",
+       "2026-12-01",
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04"
+      ],
+      "files_read": 10,
+      "point": 1e-05,
+      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
+     }
+    }
+   },
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
+  },
+  "AUDCHF": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "FILLED",
+     "after": 2.0,
+     "source": "fusion_tick_tape",
+     "evidence": {
+      "value": 2.0,
+      "n": 1092612,
+      "days": [
+       "2026-11-30",
+       "2026-12-01",
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04"
+      ],
+      "files_read": 10,
+      "point": 1e-05,
+      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
+     }
+    }
+   },
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
+  },
+  "AUDJPY": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "FILLED",
+     "after": 1.0,
+     "source": "fusion_tick_tape",
+     "evidence": {
+      "value": 1.0,
+      "n": 1482648,
+      "days": [
+       "2026-11-30",
+       "2026-12-01",
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04"
+      ],
+      "files_read": 10,
+      "point": 0.001,
+      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
+     }
+    }
+   },
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
+  },
+  "Accenture": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Adobe": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Airbnb": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "AlibabaGroup": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Alphabet-A": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Alphabet-C": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Amazon": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "AmericanExpress": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Amgen": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Apple": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "AppliedMaterials": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Atlassian": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Baidu": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "BankofAmericaCorp": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Berkshire": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "BeyondMeat": {
+   "failing_before": [
+    "tick_value",
+    "swap_long",
+    "swap_short"
+   ],
+   "fields": {
+    "tick_value": {
+     "before": null,
+     "status": "UNMEASURED",
+     "why": "no positive tick_value in the contract terms; derivation needs a known quote currency and its bridge closes (held: ['EURUSD'])"
+    },
+    "swap_long": {
+     "before": null,
+     "status": "UNMEASURED",
+     "why": "no valid swap_long for BeyondMeat in the contract-terms snapshots read"
+    },
+    "swap_short": {
+     "before": null,
+     "status": "UNMEASURED",
+     "why": "no valid swap_short for BeyondMeat in the contract-terms snapshots read"
+    }
+   },
+   "failing_after": [
+    "tick_value",
+    "swap_long",
+    "swap_short"
+   ],
+   "promoter_predicate_passes_after": false
+  },
+  "BlackRock": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "BlockInc": {
+   "failing_before": [
+    "tick_value",
+    "swap_long",
+    "swap_short"
+   ],
+   "fields": {
+    "tick_value": {
+     "before": null,
+     "status": "UNMEASURED",
+     "why": "no positive tick_value in the contract terms; derivation needs a known quote currency and its bridge closes (held: ['EURUSD'])"
+    },
+    "swap_long": {
+     "before": null,
+     "status": "UNMEASURED",
+     "why": "no valid swap_long for BlockInc in the contract-terms snapshots read"
+    },
+    "swap_short": {
+     "before": null,
+     "status": "UNMEASURED",
+     "why": "no valid swap_short for BlockInc in the contract-terms snapshots read"
+    }
+   },
+   "failing_after": [
+    "tick_value",
+    "swap_long",
+    "swap_short"
+   ],
+   "promoter_predicate_passes_after": false
+  },
+  "Boeing": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Booking": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Broadcom": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "CADCHF": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "REFUSED_BY_RANKING",
+     "source": "contract_terms_spread",
+     "evidence": {
+      "value": 1.0,
+      "n": 569,
+      "first": "2026-11-22T00:00:03+00:00",
+      "last": "2026-12-05T00:21:16+00:00"
+     },
+     "not_used": [
+      "tick tape: median 0 points over 843618 ticks (MEASURED_ZERO)"
+     ],
+     "why": "'h1_spread_median' owns this field and ranks above 'contract_terms_spread'; overwriting it would replace a measurement with a weaker one and leave the stamp lying about which is which",
+     "measured": 1.0
+    }
+   },
+   "failing_after": [
+    "median_spread_pts"
+   ],
+   "promoter_predicate_passes_after": false
+  },
+  "CADJPY": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "FILLED",
+     "after": 1.0,
+     "source": "fusion_tick_tape",
+     "evidence": {
+      "value": 1.0,
+      "n": 1458998,
+      "days": [
+       "2026-11-30",
+       "2026-12-01",
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04"
+      ],
+      "files_read": 10,
+      "point": 0.001,
+      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
+     }
+    }
+   },
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
+  },
+  "CVSHealth": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Caterpillar": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "CharlesSchwab": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Charter": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Chevron": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Cisco": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Citigroup": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Coca-Cola": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Coinbase": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Comcast": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "CostcoWholesale": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "DocuSign": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Doordash": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Dow": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "EURCAD": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "FILLED",
+     "after": 1.0,
+     "source": "fusion_tick_tape",
+     "evidence": {
+      "value": 1.0,
+      "n": 1513195,
+      "days": [
+       "2026-11-30",
+       "2026-12-01",
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04"
+      ],
+      "files_read": 10,
+      "point": 1e-05,
+      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
+     }
+    }
+   },
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
+  },
+  "EURCHF": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "FILLED",
+     "after": 1.0,
+     "source": "fusion_tick_tape",
+     "evidence": {
+      "value": 1.0,
+      "n": 814482,
+      "days": [
+       "2026-11-30",
+       "2026-12-01",
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04"
+      ],
+      "files_read": 10,
+      "point": 1e-05,
+      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
+     }
+    }
+   },
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
+  },
+  "EURJPY": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "FILLED",
+     "after": 1.0,
+     "source": "fusion_tick_tape",
+     "evidence": {
+      "value": 1.0,
+      "n": 1242695,
+      "days": [
+       "2026-11-30",
+       "2026-12-01",
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04"
+      ],
+      "files_read": 10,
+      "point": 0.001,
+      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
+     }
+    }
+   },
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
+  },
+  "EURRUB": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "REFUSED_BY_RANKING",
+     "source": "contract_terms_spread",
+     "evidence": {
+      "value": 1397460.0,
+      "n": 569,
+      "first": "2026-11-22T00:00:03+00:00",
+      "last": "2026-12-05T00:21:16+00:00"
+     },
+     "not_used": [
+      "tick tape: no tick tape for EURRUB on this host"
+     ],
+     "why": "'h1_spread_median' owns this field and ranks above 'contract_terms_spread'; overwriting it would replace a measurement with a weaker one and leave the stamp lying about which is which",
+     "measured": 1397460.0
+    }
+   },
+   "failing_after": [
+    "median_spread_pts"
+   ],
+   "promoter_predicate_passes_after": false
+  },
+  "EURUSD": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "MEASURED_ZERO",
+     "why": "tick tape: median 0 points over 564434 ticks (MEASURED_ZERO); contract-terms spread: median 0 over 569 snapshots (MEASURED_ZERO); a zero central spread is never written (it prices the instrument as free and still fails the > 0 test)"
+    }
+   },
+   "failing_after": [
+    "median_spread_pts"
+   ],
+   "promoter_predicate_passes_after": false
+  },
+  "ElectronicArts": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "ExxonMobil": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Ford": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "GBPAUD": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "FILLED",
+     "after": 4.0,
+     "source": "fusion_tick_tape",
+     "evidence": {
+      "value": 4.0,
+      "n": 1860467,
+      "days": [
+       "2026-11-30",
+       "2026-12-01",
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04"
+      ],
+      "files_read": 10,
+      "point": 1e-05,
+      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
+     }
+    }
+   },
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
+  },
+  "GBPCHF": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "FILLED",
+     "after": 1.0,
+     "source": "fusion_tick_tape",
+     "evidence": {
+      "value": 1.0,
+      "n": 1550988,
+      "days": [
+       "2026-11-30",
+       "2026-12-01",
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04"
+      ],
+      "files_read": 10,
+      "point": 1e-05,
+      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
+     }
+    }
+   },
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
+  },
+  "GBPUSD": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "MEASURED_ZERO",
+     "why": "tick tape: median 0 points over 685339 ticks (MEASURED_ZERO); contract-terms spread: median 0 over 569 snapshots (MEASURED_ZERO); a zero central spread is never written (it prices the instrument as free and still fails the > 0 test)"
+    }
+   },
+   "failing_after": [
+    "median_spread_pts"
+   ],
+   "promoter_predicate_passes_after": false
+  },
+  "GeneralElectric": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "GeneralMotors": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "GileadSciences": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "GoldmanSachs": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "HKDJPY": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "FILLED",
+     "after": 1.0,
+     "source": "fusion_tick_tape",
+     "evidence": {
+      "value": 1.0,
+      "n": 311116,
+      "days": [
+       "2026-11-30",
+       "2026-12-01",
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04"
+      ],
+      "files_read": 10,
+      "point": 0.001,
+      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
+     }
+    }
+   },
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
+  },
+  "HomeDepot": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Honeywell": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Intel": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Intuit": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "IntuitiveSurgical": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "JPMorganChase": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Johnson&Johnson": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "LucidGroup": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Lyft": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Mastercard": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "McDonalds": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Medtronic": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Merck": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Meta": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "MicronTechnology": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Microsoft": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "MorganStanley": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "NZDCAD": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "FILLED",
+     "after": 2.0,
+     "source": "fusion_tick_tape",
+     "evidence": {
+      "value": 2.0,
+      "n": 1272828,
+      "days": [
+       "2026-11-30",
+       "2026-12-01",
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04"
+      ],
+      "files_read": 10,
+      "point": 1e-05,
+      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
+     }
+    }
+   },
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
+  },
+  "NZDCHF": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "FILLED",
+     "after": 2.0,
+     "source": "fusion_tick_tape",
+     "evidence": {
+      "value": 2.0,
+      "n": 1100645,
+      "days": [
+       "2026-11-30",
+       "2026-12-01",
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04"
+      ],
+      "files_read": 10,
+      "point": 1e-05,
+      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
+     }
+    }
+   },
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
+  },
+  "NZDUSD": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "MEASURED_ZERO",
+     "why": "tick tape: median 0 points over 494168 ticks (MEASURED_ZERO); contract-terms spread: median 0 over 569 snapshots (MEASURED_ZERO); a zero central spread is never written (it prices the instrument as free and still fails the > 0 test)"
+    }
+   },
+   "failing_after": [
+    "median_spread_pts"
+   ],
+   "promoter_predicate_passes_after": false
+  },
+  "Netflix": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Nike": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Oracle": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "PayPal": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Pepsi": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Pfizer": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "PhilipMorrisInternational": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Pinterest": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Procter&Gamble": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Qualcomm": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "RobinhoodMarkets": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Roku": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "S&PGlobal": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Salesforce": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "ServiceNow": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Shopify": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Snapchat": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Snowflake": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Spotify": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Starbucks": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "TMEGroup": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Target": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Tesla": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "TexasInstruments": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "ThermoFisherScientific": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Toyota": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Travelers": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Twilio": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "USDCAD": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "MEASURED_ZERO",
+     "why": "tick tape: median 0 points over 797492 ticks (MEASURED_ZERO); contract-terms spread: median 0 over 569 snapshots (MEASURED_ZERO); a zero central spread is never written (it prices the instrument as free and still fails the > 0 test)"
+    }
+   },
+   "failing_after": [
+    "median_spread_pts"
+   ],
+   "promoter_predicate_passes_after": false
+  },
+  "USDHKD": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "FILLED",
+     "after": 9.0,
+     "source": "fusion_tick_tape",
+     "evidence": {
+      "value": 9.0,
+      "n": 204366,
+      "days": [
+       "2026-11-30",
+       "2026-12-01",
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04"
+      ],
+      "files_read": 10,
+      "point": 1e-05,
+      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
+     }
+    }
+   },
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
+  },
+  "USDJPY": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "MEASURED_ZERO",
+     "why": "tick tape: median 0 points over 775086 ticks (MEASURED_ZERO); contract-terms spread: median 0 over 569 snapshots (MEASURED_ZERO); a zero central spread is never written (it prices the instrument as free and still fails the > 0 test)"
+    }
+   },
+   "failing_after": [
+    "median_spread_pts"
+   ],
+   "promoter_predicate_passes_after": false
+  },
+  "Uber": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "UnionPacific": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "UnitedHealth": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "UnitedParcelService": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Verizon": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Visa": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "Walgreens": {
+   "failing_before": [
+    "tick_value",
+    "swap_long",
+    "swap_short"
+   ],
+   "fields": {
+    "tick_value": {
+     "before": null,
+     "status": "UNMEASURED",
+     "why": "no positive tick_value in the contract terms; derivation needs a known quote currency and its bridge closes (held: ['EURUSD'])"
+    },
+    "swap_long": {
+     "before": null,
+     "status": "UNMEASURED",
+     "why": "no valid swap_long for Walgreens in the contract-terms snapshots read"
+    },
+    "swap_short": {
+     "before": null,
+     "status": "UNMEASURED",
+     "why": "no valid swap_short for Walgreens in the contract-terms snapshots read"
+    }
+   },
+   "failing_after": [
+    "tick_value",
+    "swap_long",
+    "swap_short"
+   ],
+   "promoter_predicate_passes_after": false
+  },
+  "Walmart": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "WaltDisney": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "WellsFargo": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  },
+  "XAUUSD": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "FILLED",
+     "after": 7.0,
+     "source": "fusion_tick_tape",
+     "evidence": {
+      "value": 7.0,
+      "n": 3427760,
+      "days": [
+       "2026-11-30",
+       "2026-12-01",
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04"
+      ],
+      "files_read": 10,
+      "point": 0.01,
+      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
+     }
+    }
+   },
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
+  },
+  "eBay": {
+   "failing_before": [],
+   "fields": {},
+   "failing_after": [],
+   "promoter_predicate_passes_after": false
+  }
+ }
+}

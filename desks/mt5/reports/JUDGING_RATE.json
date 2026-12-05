@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T08:47:20+00:00",
+ "at": "2026-12-05T09:28:18+00:00",
  "status": "MEASURED",
  "verdicts": {
   "status": "MEASURED",
@@ -9,13 +9,17 @@
   "counts": {
    "1h": 0,
    "24h": 225,
-   "7d": 13258
+   "7d": 13258,
+   "build_step_lo": 0,
+   "build_step_hi": 0
   },
   "count_basis": "changed verdict events; unchanged retests do not append",
   "first_terminal_counts": {
    "1h": 0,
    "24h": 223,
-   "7d": 3503
+   "7d": 3503,
+   "build_step_lo": 0,
+   "build_step_hi": 0
   },
   "first_terminal_cells": 873054,
   "first_terminal_per_hour": {
@@ -28,18 +32,18 @@
    "24h": 9.375,
    "7d": 78.917
   },
-  "resumed_from_row": 1900282,
+  "resumed_from_row": 1900297,
   "checkpoint": "saved"
  },
  "created": {
   "status": "MEASURED",
   "counts": {
-   "24h": 26,
-   "7d": 48118
+   "24h": 1151,
+   "7d": 49233
   },
   "per_hour": {
-   "24h": 1.083,
-   "7d": 286.417
+   "24h": 47.958,
+   "7d": 293.054
   }
  },
  "verdicts_per_hour": 9.375,
@@ -48,17 +52,17 @@
  "first_judged_per_day": 223.0,
  "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
  "coverage_backlog_fresh": false,
- "created_per_day": 26.0,
+ "created_per_day": 1151.0,
  "backlog": "UNMEASURED",
  "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
  "eta_to_drain": {
   "status": "UNMEASURED",
-  "why": "JUDGE_COVERAGE.json: stale: 280.0h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
+  "why": "JUDGE_COVERAGE.json: stale: 280.7h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
   "missing_inputs": [
    "JUDGE_COVERAGE.json",
    "GAUNTLET_BACKPRESSURE.json"
   ],
-  "unmeasured_readings": 16,
+  "unmeasured_readings": 17,
   "unmeasured_since": "2026-12-02T16:06:29+00:00"
  },
  "workers_planned": 18,
@@ -66,7 +70,7 @@
  "cores_basis": "fixed_reservation",
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-05T08:45:38+00:00",
-  "pid": 30588
+  "started_at": "2026-12-05T09:24:58+00:00",
+  "pid": 22168
  }
 }
