@@ -2,21 +2,21 @@
  "pid": 13124,
  "started_utc": "2026-12-05T04:11:12+00:00",
  "task_limit_s": 0.0,
- "sweeps": 15,
- "failures": 5,
+ "sweeps": 16,
+ "failures": 6,
  "lane_held": 7,
  "hung_kills": 10,
- "busy_seconds": 36674.0,
+ "busy_seconds": 42268.3,
  "status": "SWEEPING",
  "longest_sweep_s": 305023.5,
  "consecutive_hangs": 0,
- "sweep_started_utc": "2026-12-05T14:50:17+00:00",
+ "sweep_started_utc": "2026-12-05T16:23:46+00:00",
  "hang_limit_s": 64800.0,
- "last_rc": 0,
- "last_sweep_s": 2057.5,
- "uptime_s": 38344.5,
- "last_sweep_ended_utc": "2026-12-05T14:50:17+00:00",
- "backoff_s": 30,
+ "last_rc": 1,
+ "last_sweep_s": 5594.3,
+ "uptime_s": 43938.8,
+ "last_sweep_ended_utc": "2026-12-05T16:23:31+00:00",
+ "backoff_s": 15,
  "yielding_since_utc": "2026-12-05T04:34:23+00:00",
  "certifier_turns": 2,
  "certifier_yield_s": 1412.3,
@@ -27,119 +27,73 @@
   "outcome": "TOOK_TURN",
   "at_utc": "2026-12-05T04:42:52+00:00"
  },
- "heartbeat_utc": "2026-12-05T16:20:04+00:00",
+ "heartbeat_utc": "2026-12-05T16:35:36+00:00",
  "sweep_phase": {
-  "pid": 6660,
-  "sweep_started_utc": "2026-12-05T14:50:42+00:00",
-  "phases": {
-   "plan": 627.8,
-   "prewarm": 0.5
-  },
-  "phase": "build_shards",
-  "phase_started_utc": "2026-12-05T15:01:11+00:00",
+  "pid": 37980,
+  "sweep_started_utc": "2026-12-05T16:24:10+00:00",
+  "phases": {},
+  "phase": "plan",
+  "phase_started_utc": "2026-12-05T16:24:10+00:00",
   "plan_steps": {
-   "lane_and_docket": 50.6,
-   "docket_grouping": 55.1,
-   "gate0": 60.8,
-   "preflight": 104.6,
-   "cache_prune": 9.0,
-   "order": 298.9,
-   "yield_allocation": 48.8,
-   "prewarm": 0.5
+   "lane_and_docket": 56.6,
+   "docket_grouping": 56.8,
+   "gate0": 62.0,
+   "preflight": 162.8,
+   "cache_prune": 5.5
   },
-  "plan_step": "dispatch",
-  "plan_step_started_utc": "2026-12-05T15:01:11+00:00",
+  "plan_step": "order",
+  "plan_step_started_utc": "2026-12-05T16:29:54+00:00",
   "plan_counts": {
    "docket_rows": 1271146,
    "unique_cells": 1270867,
-   "gate0_advance": 1270867,
-   "planned_cells": 30000
+   "gate0_advance": 1270867
   },
-  "plan_last_marker": "SHARDED SWEEP: 30000 planned cell(s) across 17 shard(s)",
+  "plan_last_marker": "  re-mint: 7 of 7 certificate cell(s) under re-judgement first (priority_remint.json)",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 61,
+     "samples": 59,
      "top": [
       {
        "stack": "__init__.py:open:776 < __init__.py:read_text:792 < family_policy.py:banned_families:86 < family_policy.py:family_banned:102 < external_gauntlet.py:main:4244 < external_gauntlet.py:run_sharded:5859",
-       "n": 6,
-       "share": 0.098
+       "n": 8,
+       "share": 0.136
       },
       {
        "stack": "__init__.py:exists:676 < external_gauntlet.py:symbol_is_tradeable:953 < external_gauntlet.py:partition_at_economic_prior:999 < external_gauntlet.py:main:4107 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269",
-       "n": 5,
-       "share": 0.082
-      },
-      {
-       "stack": "glob.py:scandir:529 < glob.py:select_wildcard:427 < forward_ledger.py:iter_ledgers:286 < novelty_gate.py:_series_for:392 < novelty_gate.py:returns_similarity:421 < novelty_gate.py:admit:637",
-       "n": 5,
-       "share": 0.082
+       "n": 6,
+       "share": 0.102
       },
       {
        "stack": "external_gauntlet.py:refill:3922 < external_gauntlet.py:iter_json_array:3956 < external_gauntlet.py:main:4051 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269 < run_sharded_gauntlet.py:_sweep_once:4048",
        "n": 4,
-       "share": 0.066
+       "share": 0.068
       },
       {
-       "stack": "external_gauntlet.py:refill:3922 < external_gauntlet.py:iter_json_array:3956 < external_gauntlet.py:main:3999 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269 < run_sharded_gauntlet.py:_sweep_once:4048",
+       "stack": "inspect.py:<genexpr>:3017 < inspect.py:__init__:3017 < inspect.py:_signature_from_function:2389 < inspect.py:_signature_from_callable:2502 < inspect.py:from_callable:3027 < inspect.py:signature:3312",
+       "n": 4,
+       "share": 0.068
+      },
+      {
+       "stack": "__init__.py:read_text:793 < family_policy.py:banned_families:86 < family_policy.py:family_banned:102 < external_gauntlet.py:main:4244 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269",
        "n": 3,
-       "share": 0.049
+       "share": 0.051
       }
      ],
      "process": {
-      "cpu_s": 573.1,
-      "page_faults": 9076471.0,
-      "read_bytes": 6860514355.0,
-      "write_bytes": 63280537.0,
-      "sampled_s": 600.0,
-      "rss_mb_max": 6767.7,
-      "cpu_share_of_wall": 0.955
-     }
-    },
-    "build_shards": {
-     "samples": 465,
-     "top": [
-      {
-       "stack": "threading.py:wait:373 < threading.py:wait:669 < _base.py:wait:299 < run_sharded_gauntlet.py:_admitted_wave:282 < run_sharded_gauntlet.py:dispatch:1468 < run_sharded_gauntlet.py:_timed_dispatch:4254",
-       "n": 305,
-       "share": 0.656
-      },
-      {
-       "stack": "threading.py:wait:369 < _base.py:result:445 < run_sharded_gauntlet.py:_admitted_wave:283 < run_sharded_gauntlet.py:dispatch:1468 < run_sharded_gauntlet.py:_timed_dispatch:4254 < external_gauntlet.py:_run_shards:5788",
-       "n": 160,
-       "share": 0.344
-      }
-     ],
-     "process": {
-      "cpu_s": 167.8,
-      "page_faults": 8056406.0,
-      "read_bytes": 61515.0,
-      "write_bytes": 470935.0,
-      "sampled_s": 4640.0,
-      "rss_mb_max": 3665.2,
-      "cpu_share_of_wall": 0.036
+      "cpu_s": 461.6,
+      "page_faults": 7310169.0,
+      "read_bytes": 5713455499.0,
+      "write_bytes": 63108734.0,
+      "sampled_s": 580.0,
+      "rss_mb_max": 5337.1,
+      "cpu_share_of_wall": 0.796
      }
     }
    }
-  },
-  "shards": {
-   "phase": "build",
-   "total": 17,
-   "started": 17,
-   "done_ok": 15,
-   "failed": 0,
-   "retries": 0,
-   "running": 2,
-   "last_finish_epoch": 1796487120.8820972,
-   "last_finish_utc": "2026-12-05T16:12:00+00:00",
-   "longest_shard_s": 3517.2,
-   "seconds_since_last_finish": 483.8,
-   "stalled_hint": false,
-   "stalled_hint_authority": "report_only"
   }
  }
 }
