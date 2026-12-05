@@ -2,75 +2,71 @@
     "state_flow":  "STALLED",
     "actions":  [
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 134.4h old -- delivery is broken, the desk is not idle | unpushed local commits: 1652 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-11-24T20:30:48.6470691+01:00 ABORT: BLOCKED_AUTH -- box state did not reach origin/claude/llm-auto-upgrade-verify-gcjac3 (no usable git credential)",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 50.4h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 379.2h old -- delivery is broken, the desk is not idle",
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 50.9h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is 0.0h old but origin\u0027s newest box-published state is 379.7h old -- delivery is broken, the desk is not idle",
                     "ALERTS NOT ARMED: STALLED pages reach no one"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "external_gauntlet.tree2.11240":  {
-                                                        "cpu":  14.90625,
-                                                        "at":  "2026-12-05T01:19:57.5945719+01:00"
-                                                    },
-                  "shadow_cycle.tree2.25356":  {
-                                                   "cpu":  285.3125,
-                                                   "at":  "2026-12-05T01:19:57.5945719+01:00"
+                  "fail.MT5-QQuantGatesCertify":  {
+                                                      "cpu":  1,
+                                                      "at":  "2026-12-05T01:50:04.5284480+01:00"
+                                                  },
+                  "shadow_cycle.tree2.21484":  {
+                                                   "cpu":  37.484375,
+                                                   "at":  "2026-12-05T01:50:04.5284480+01:00"
                                                },
-                  "qquant_gates.tree2.25332":  {
-                                                   "cpu":  255.015625,
-                                                   "at":  "2026-12-05T01:19:57.5945719+01:00"
-                                               },
-                  "moat_silver.tree2.15496":  {
-                                                  "cpu":  353.53125,
-                                                  "at":  "2026-12-05T01:19:57.5945719+01:00"
-                                              }
+                  "fail.MT5-MoatSilver":  {
+                                              "cpu":  1,
+                                              "at":  "2026-12-05T01:50:04.5284480+01:00"
+                                          }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  25.2,
+    "free_gb":  131.5,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  37143,
+                   "free_phys_mb":  42986,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  33832,
+                                          "pid":  1992,
                                           "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  9567,
-                                          "rss_mb":  13302
+                                          "commit_mb":  9590,
+                                          "rss_mb":  13306
                                       },
                                       {
-                                          "pid":  16128,
+                                          "pid":  7660,
                                           "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  9059,
-                                          "rss_mb":  12337
+                                          "commit_mb":  9072,
+                                          "rss_mb":  12340
                                       },
                                       {
-                                          "pid":  7876,
+                                          "pid":  1812,
+                                          "name":  "run_sharded_gauntlet.py",
+                                          "commit_mb":  5521,
+                                          "rss_mb":  4326
+                                      },
+                                      {
+                                          "pid":  8104,
+                                          "name":  "pf_allocator.py",
+                                          "commit_mb":  4009,
+                                          "rss_mb":  2584
+                                      },
+                                      {
+                                          "pid":  19048,
+                                          "name":  "prop_challenge_allocator.py",
+                                          "commit_mb":  3835,
+                                          "rss_mb":  2491
+                                      },
+                                      {
+                                          "pid":  2384,
                                           "name":  "merge_hypotheses.py",
-                                          "commit_mb":  8911,
-                                          "rss_mb":  102
-                                      },
-                                      {
-                                          "pid":  37512,
-                                          "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  8225,
-                                          "rss_mb":  6762
-                                      },
-                                      {
-                                          "pid":  20140,
-                                          "name":  "negative_knowledge.py",
-                                          "commit_mb":  7755,
-                                          "rss_mb":  98
-                                      },
-                                      {
-                                          "pid":  5036,
-                                          "name":  "research_tree.py",
-                                          "commit_mb":  6589,
-                                          "rss_mb":  538
+                                          "commit_mb":  2726,
+                                          "rss_mb":  641
                                       }
                                   ],
-                   "free_commit_mb":  104043
+                   "free_commit_mb":  141689
                },
     "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-05T00:21:04.7450255Z"
+    "checked_at":  "2026-12-05T00:50:37.2391877Z"
 }
