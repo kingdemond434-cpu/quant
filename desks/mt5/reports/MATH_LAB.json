@@ -1,62 +1,14 @@
 {
- "at": "2026-12-05T11:49:37.002346+00:00",
+ "at": "2026-12-05T13:01:49.100266+00:00",
  "partial": true,
- "phase": "donated",
+ "phase": "panels",
  "dry_run": false,
- "elapsed_s": 543.02,
+ "elapsed_s": 102.33,
  "objects": {
-  "admitted": 38
+  "admitted": 0
  },
  "donation": {
-  "donated": 0,
-  "path": null,
-  "refused_untradeable": 22,
-  "refusal_classes": {
-   "NON_BAR_SERIES": 19,
-   "UNIT_ALGEBRA_OR_DEPTH": 3
-  },
-  "offered_rows": 6,
-  "refusals": [
-   {
-    "why": "libs.data.pit unimportable (KeyError: 'libs.data'); every candidate refused rather than donated unstamped",
-    "title": "mathlab/information_theory: z(activity, 240)"
-   },
-   {
-    "why": "libs.data.pit unimportable (KeyError: 'libs.data'); every candidate refused rather than donated unstamped",
-    "title": "mathlab/causal: (sign(diff(close, 48)) * z(range, 240))"
-   },
-   {
-    "why": "libs.data.pit unimportable (KeyError: 'libs.data'); every candidate refused rather than donated unstamped",
-    "title": "mathlab/control_theory: (sign(lag(ret, 2)) * z(ret, 48))"
-   },
-   {
-    "why": "libs.data.pit unimportable (KeyError: 'libs.data'); every candidate refused rather than donated unstamped",
-    "title": "mathlab/control_theory: curv(ret, 48)"
-   },
-   {
-    "why": "libs.data.pit unimportable (KeyError: 'libs.data'); every candidate refused rather than donated unstamped",
-    "title": "mathlab/control_theory: (sign(diff(close, 2)) * z(range, 48))"
-   },
-   {
-    "why": "libs.data.pit unimportable (KeyError: 'libs.data'); every candidate refused rather than donated unstamped",
-    "title": "mathlab/wavelet_scattering: rmean(abs((rmean(ret, 2) - lag(rmean(ret, 2), 2))), 120)"
-   }
-  ],
-  "already_donated_in_a_previous_pass": 10,
-  "ledger": {
-   "ledger": "v2"
-  },
-  "source": "mathlab",
-  "refused_unstamped": 6,
-  "refused_wrong_lane": 0,
-  "lane_refusals": [],
-  "blinded": {
-   "rows": 6,
-   "violations": 6,
-   "fields_stripped": 13
-  },
-  "by_tradition": {},
-  "status": "REFUSED_AT_THE_DOOR"
+  "status": "NOT_YET: the pass is past its panels"
  },
  "completed_at": "2026-12-05T07:03:06.192111+00:00"
 }

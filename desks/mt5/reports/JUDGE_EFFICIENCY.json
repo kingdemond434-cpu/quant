@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T12:19:43+00:00",
+ "at": "2026-12-05T13:02:26+00:00",
  "ladder": {
   "counts": "first terminal verdicts (JUDGING_RATE verdicts.first_terminal_counts.24h)",
   "floor_now": 100000,
@@ -19,8 +19,8 @@
   "first_verdicts_24h": 580.0,
   "first_verdicts_per_day_7d": 551.4,
   "changed_verdicts_24h": 582.0,
-  "created_24h": 11694.0,
-  "created_per_day_7d": 8455.6,
+  "created_24h": 13442.0,
+  "created_per_day_7d": 8706.4,
   "judged_cells_last_sweep": 357.0,
   "last_sweep_s": 5143.2,
   "judged_cells_per_day": 5997.2,
@@ -30,17 +30,17 @@
   "cores": {
    "n_cpus": 18.0,
    "reserved": 6,
-   "judge_busy_sampled": 0.96,
-   "others_busy_sampled": 13.89,
-   "idle_sampled": 3.15,
-   "judge_tree_avg_this_sweep": 0.9,
+   "judge_busy_sampled": 3.82,
+   "others_busy_sampled": 11.56,
+   "idle_sampled": 2.62,
+   "judge_tree_avg_this_sweep": 0.74,
    "samples": "JUDGING_THROUGHPUT.box and JUDGE_STALL.cores_idle: two 1-s instants; judge_tree_avg = GAUNTLET_HEARTBEAT tree.cpu_s / run wall"
   },
-  "reservation_utilisation": 0.16,
+  "reservation_utilisation": 0.636,
   "time_split": {
-   "plan_s": null,
+   "plan_s": 1007.9,
    "cache_prune_s": 2.1,
-   "cache_prune_share_of_plan": null,
+   "cache_prune_share_of_plan": 0.002,
    "plan_stat_share": 0,
    "plan_unlink_share": 0,
    "plan_steps": {
@@ -48,10 +48,13 @@
     "docket_grouping": 86.1,
     "gate0": 89.1,
     "preflight": 169.6,
-    "cache_prune": 2.1
+    "cache_prune": 2.1,
+    "order": 539.1,
+    "yield_allocation": 59.2,
+    "prewarm": 0.3
    },
-   "phase_now": "plan",
-   "phase_now_elapsed_s": 840.3,
+   "phase_now": "build_shards",
+   "phase_now_elapsed_s": 2399.4,
    "prewarm_main_thread_waiting_share": null,
    "prewarm_write_bytes": null,
    "build_vs_evaluate": "UNMEASURED",
@@ -60,24 +63,30 @@
   "cache_hit_rate": "UNMEASURED",
   "cache_hit_rate_why": "the pre-warm summary (warmed / hit / unreached) is printed to the sweep log only; no report carries it. Structural bound: the cache key holds the last complete data-day AND the replay-code digest (external_gauntlet._cache_key), so a sweep longer than a day reads ~0 hits from the previous one",
   "backlog": {
-   "unjudged_total": 952280,
-   "capacity_measured": 58248,
-   "capacity_sustained_per_hour": 249.167,
+   "unjudged_total": 797911,
+   "capacity_measured": 39977,
+   "capacity_sustained_per_hour": 24.25,
    "source": "JUDGE_COVERAGE.json totals"
   },
   "never_judged_in_sweep_docket": null,
   "per_core": {
    "first_verdicts_per_day_per_reserved_core": 96.7,
-   "first_verdicts_per_day_per_busy_core": 604.2,
+   "first_verdicts_per_day_per_busy_core": 152.0,
    "judged_cells_per_day_per_reserved_core": 999.5,
-   "judged_cells_per_day_per_busy_core": 6247.1
+   "judged_cells_per_day_per_busy_core": 1572.0
   },
   "elastic": "UNMEASURED"
  },
  "after_estimate": {
+  "prune_scandir": {
+   "saved_s_per_sweep": 0.0,
+   "sweep_speedup": 1.0,
+   "method": "plan_s x the plan's wall-profile share in external_gauntlet main's stat() (the per-file stat DirEntry.stat removes; unlink stays)",
+   "where": "SEAL_CLEAR patch (external_gauntlet.py is sealed)"
+  },
   "elastic_cores": {
    "granted_cores_at_sample": 6,
-   "usable_cores": 0.96,
+   "usable_cores": 3.82,
    "speedup": 1.0,
    "method": "granted = clamp(n - 2 live reserve - others busy, 6, floor(0.75 n)); usable = granted x measured reservation fill (judge busy / 6); speedup = usable / judge busy, on the two sampled instants",
    "full_borrow_speedup_bound": 2.167
@@ -86,8 +95,8 @@
   "combined_speedup": 1.0,
   "first_verdicts_per_day_after": {
    "compute_bound": 5997.0,
-   "supply_bound_steady_state": 11694.0,
-   "backlog_unjudged": 952280,
+   "supply_bound_steady_state": 13442.0,
+   "backlog_unjudged": 797911,
    "estimate": 580.0,
    "method": "without the reorder and with today's docket: measured first verdicts x the combined speedup. With the reorder applied and a docket whose never-judged tier is as deep as the sweep's reach, first verdicts approach the compute bound until the coverage backlog drains, then the creation rate"
   }
