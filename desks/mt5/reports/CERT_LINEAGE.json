@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T10:53:54+00:00",
+ "generated_utc": "2026-12-05T16:53:44+00:00",
  "canon_readable": true,
  "sleeves_readable": true,
  "rows": [
@@ -18,10 +18,7 @@
     "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
     "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
-    "external.XAUUSD.session_range_breakout.p=c206ad3376e95da1",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
     "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
-    "external.XAUUSD.session_range_breakout.p=f048e1c2a57e6cc0",
     "external.XAUUSD.session_range_breakout.rr=1.5_wb=12",
     "external.XAUUSD.session_range_breakout.rr=1.5_wb=8",
     "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
@@ -43,10 +40,9 @@
    },
    "traded_match": [
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
     "external.XAUUSD.session_range_breakout.rr=2.0_wb=12"
    ],
-   "why": "11 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 3 carry the traded ['rr']; a lineage is one certificate, never a pick"
+   "why": "8 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 2 carry the traded ['rr']; a lineage is one certificate, never a pick"
   },
   {
    "name": "gold_asia_v3",
@@ -63,10 +59,7 @@
     "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
     "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
-    "external.XAUUSD.session_range_breakout.p=c206ad3376e95da1",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
     "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
-    "external.XAUUSD.session_range_breakout.p=f048e1c2a57e6cc0",
     "external.XAUUSD.session_range_breakout.rr=1.5_wb=12",
     "external.XAUUSD.session_range_breakout.rr=1.5_wb=8",
     "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
@@ -88,10 +81,9 @@
    },
    "traded_match": [
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
     "external.XAUUSD.session_range_breakout.rr=2.0_wb=12"
    ],
-   "why": "11 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 3 carry the traded ['rr']; a lineage is one certificate, never a pick"
+   "why": "8 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 2 carry the traded ['rr']; a lineage is one certificate, never a pick"
   },
   {
    "name": "gold_asia_v4",
@@ -108,10 +100,7 @@
     "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
     "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
-    "external.XAUUSD.session_range_breakout.p=c206ad3376e95da1",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
     "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
-    "external.XAUUSD.session_range_breakout.p=f048e1c2a57e6cc0",
     "external.XAUUSD.session_range_breakout.rr=1.5_wb=12",
     "external.XAUUSD.session_range_breakout.rr=1.5_wb=8",
     "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
@@ -133,10 +122,9 @@
    },
    "traded_match": [
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
     "external.XAUUSD.session_range_breakout.rr=2.0_wb=12"
    ],
-   "why": "11 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 3 carry the traded ['rr']; a lineage is one certificate, never a pick"
+   "why": "8 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 2 carry the traded ['rr']; a lineage is one certificate, never a pick"
   },
   {
    "name": "gold_london_am_v2",
@@ -10024,6 +10012,735 @@
    "basis": "row field `certificate`",
    "lineage": "NOT_IN_CANON",
    "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.turn_of_month.asia@M15#session=asia",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.turn_of_month.asia@M15#session=asia",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.clock_transition.asia@M30#entry_timing=delayed_execution_style=market_label=tokyo_open_session=asia_side=1_stamp_hour=0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.clock_transition.asia@M30#entry_timing=delayed_execution_style=market_label=tokyo_open_session=asia_side=1_stamp_hour=0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['delta', 'spread', 5], 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['delta', 'spread', 5], 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 5], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 5], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['max', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['max', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.overnight_gap_decay.asia@M30#entry_timing=delayed_execution_style=market",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.overnight_gap_decay.asia@M30#entry_timing=delayed_execution_style=market",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPJPY.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_label=broker_rollover_representation=event_stamp_hour=0",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPJPY.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_label=broker_rollover_representation=event_stamp_hour=0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPJPY.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPJPY.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPJPY.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPJPY.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPJPY.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPJPY.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPJPY.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPJPY.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPJPY.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPJPY.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPJPY.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPJPY.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPJPY.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPJPY.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.cross_asset_residual.asia#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_regime=low_vol_session=asia_side_mode=revert_ttl_bars=8",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.cross_asset_residual.asia#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_regime=low_vol_session=asia_side_mode=revert_ttl_bars=8",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['min', 'vol', 8]_hold_bars=24_norm=240_rr=1.5_session=ny_side_mode=fade_stop_atr=2.0",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['min', 'vol', 8]_hold_bars=24_norm=240_rr=1.5_session=ny_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPNZD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "GBPNZD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
   }
  ],
  "windows": [
@@ -10042,10 +10759,7 @@
     "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
     "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
-    "external.XAUUSD.session_range_breakout.p=c206ad3376e95da1",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
     "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
-    "external.XAUUSD.session_range_breakout.p=f048e1c2a57e6cc0",
     "external.XAUUSD.session_range_breakout.rr=1.5_wb=12",
     "external.XAUUSD.session_range_breakout.rr=1.5_wb=8",
     "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
@@ -10067,10 +10781,9 @@
    },
    "traded_match": [
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
     "external.XAUUSD.session_range_breakout.rr=2.0_wb=12"
    ],
-   "why": "11 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 3 carry the traded ['rr']; a lineage is one certificate, never a pick"
+   "why": "8 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 2 carry the traded ['rr']; a lineage is one certificate, never a pick"
   }
  ],
  "roster_windows": [
@@ -10088,10 +10801,7 @@
     "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
     "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
-    "external.XAUUSD.session_range_breakout.p=c206ad3376e95da1",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
     "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
-    "external.XAUUSD.session_range_breakout.p=f048e1c2a57e6cc0",
     "external.XAUUSD.session_range_breakout.rr=1.5_wb=12",
     "external.XAUUSD.session_range_breakout.rr=1.5_wb=8",
     "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
@@ -10113,10 +10823,9 @@
    },
    "traded_match": [
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
     "external.XAUUSD.session_range_breakout.rr=2.0_wb=12"
    ],
-   "why": "11 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 3 carry the traded ['rr']; a lineage is one certificate, never a pick"
+   "why": "8 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 2 carry the traded ['rr']; a lineage is one certificate, never a pick"
   },
   {
    "key": "gold_london_am",
@@ -11000,6 +11709,438 @@
    "why": "not a canon survivor"
   },
   {
+   "kind": "live_row",
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.clock_transition.asia@M30#entry_timing=delayed_execution_style=market_label=tokyo_open_session=asia_side=1_stamp_hour=0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.clock_transition.asia@M30#entry_timing=delayed_execution_style=market_label=tokyo_open_session=asia_side=1_stamp_hour=0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['delta', 'spread', 5], 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['delta', 'spread', 5], 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 5], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 5], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['max', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['max', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
    "kind": "roster_window",
    "key": "gold_asia",
    "lineage": "AMBIGUOUS",
@@ -11009,16 +12150,13 @@
     "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
     "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
-    "external.XAUUSD.session_range_breakout.p=c206ad3376e95da1",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
     "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
-    "external.XAUUSD.session_range_breakout.p=f048e1c2a57e6cc0",
     "external.XAUUSD.session_range_breakout.rr=1.5_wb=12",
     "external.XAUUSD.session_range_breakout.rr=1.5_wb=8",
     "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
     "external.XAUUSD.session_range_breakout.rr=2.5_wb=12"
    ],
-   "why": "11 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 3 carry the traded ['rr']; a lineage is one certificate, never a pick"
+   "why": "8 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 2 carry the traded ['rr']; a lineage is one certificate, never a pick"
   },
   {
    "kind": "roster_window",
@@ -11058,23 +12196,20 @@
     "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
     "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
-    "external.XAUUSD.session_range_breakout.p=c206ad3376e95da1",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
     "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
-    "external.XAUUSD.session_range_breakout.p=f048e1c2a57e6cc0",
     "external.XAUUSD.session_range_breakout.rr=1.5_wb=12",
     "external.XAUUSD.session_range_breakout.rr=1.5_wb=8",
     "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
     "external.XAUUSD.session_range_breakout.rr=2.5_wb=12"
    ],
-   "why": "11 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 3 carry the traded ['rr']; a lineage is one certificate, never a pick"
+   "why": "8 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 2 carry the traded ['rr']; a lineage is one certificate, never a pick"
   }
  ],
- "n_violations": 105,
+ "n_violations": 159,
  "rule": "every LIVE sleeve row, every gold window decision_core.roster emits and every positively sized CERT_BOOK_LIVE window names exactly one canon survivor that IS the traded cell (cert_id, spec hash, gated_at); NEAREST_CERT, AMBIGUOUS, UNRESOLVED, EXPLICIT_MISMATCH, SPEC_DRIFT, PENDING_REJUDGE, NOT_IN_CANON and UNMEASURED are not lineage",
  "fence": {
   "rc": 0,
-  "why": "REPORT: 105 live window(s) without certificate lineage: xauusd_session_range_breakout_asia_0_wb_12 (NEAREST_CERT), AUDCAD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23 (NOT_IN_CANON), AUDCAD.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23 (NOT_IN_CANON), AUDCHF.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1 (NOT_IN_CANON), AUDCHF.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1 (NOT_IN_CANON), AUDCAD.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23 (NOT_IN_CANON), AUDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1 (NOT_IN_CANON), AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1 (NOT_IN_CANON)",
+  "why": "REPORT: 159 live window(s) without certificate lineage: xauusd_session_range_breakout_asia_0_wb_12 (NEAREST_CERT), AUDCAD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23 (NOT_IN_CANON), AUDCAD.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23 (NOT_IN_CANON), AUDCHF.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1 (NOT_IN_CANON), AUDCHF.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1 (NOT_IN_CANON), AUDCAD.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23 (NOT_IN_CANON), AUDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1 (NOT_IN_CANON), AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1 (NOT_IN_CANON)",
   "enforced": false,
   "owed": {
    "action": "register check_cert_lineage.py with --require-state in scripts/run_law_gate.py _STATE_FENCES",
