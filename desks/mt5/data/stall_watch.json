@@ -3,45 +3,51 @@
     "actions":  [
                     "FAILING MT5-MoatRecorder: last result 1 twice in a row -- re-run",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 391.3h old -- delivery is broken, the desk is not idle | unpushed local commits: 1995 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-05T13:23:26.0856274+01:00 SKIP: another state-sync pass held Global\\MT5-StateSync-v1 for the full 2 min; this pass yields",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 5.9h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 397.2h old -- delivery is broken, the desk is not idle",
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 6.4h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is 0.0h old but origin\u0027s newest box-published state is 397.7h old -- delivery is broken, the desk is not idle",
                     "ALERTS NOT ARMED: STALLED pages reach no one"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
                   "fail.MT5-MoatRecorder":  {
                                                 "cpu":  1,
-                                                "at":  "2026-12-05T19:20:07.0176684+01:00"
+                                                "at":  "2026-12-05T19:50:09.7029205+01:00"
                                             },
-                  "shadow_cycle.tree2.6756":  {
-                                                  "cpu":  212.65625,
-                                                  "at":  "2026-12-05T19:20:07.0176684+01:00"
-                                              }
+                  "shadow_cycle.tree2.19176":  {
+                                                   "cpu":  45.078125,
+                                                   "at":  "2026-12-05T19:50:09.7029205+01:00"
+                                               }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  117.8,
+    "free_gb":  118.6,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  35656,
+                   "free_phys_mb":  56443,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  32792,
-                                          "name":  "merge_hypotheses.py",
-                                          "commit_mb":  29492,
-                                          "rss_mb":  28214
-                                      },
-                                      {
-                                          "pid":  10496,
-                                          "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  7823,
-                                          "rss_mb":  6577
+                                          "pid":  37064,
+                                          "name":  "world_model.py",
+                                          "commit_mb":  5444,
+                                          "rss_mb":  4278
                                       },
                                       {
                                           "pid":  35408,
                                           "name":  "frontier_map.py",
-                                          "commit_mb":  4788,
-                                          "rss_mb":  1465
+                                          "commit_mb":  4795,
+                                          "rss_mb":  234
+                                      },
+                                      {
+                                          "pid":  8988,
+                                          "name":  "run_sharded_gauntlet.py",
+                                          "commit_mb":  4662,
+                                          "rss_mb":  3471
+                                      },
+                                      {
+                                          "pid":  2788,
+                                          "name":  "swarm_producer.py",
+                                          "commit_mb":  4210,
+                                          "rss_mb":  2845
                                       },
                                       {
                                           "pid":  39668,
@@ -50,20 +56,14 @@
                                           "rss_mb":  2611
                                       },
                                       {
-                                          "pid":  2788,
-                                          "name":  "swarm_producer.py",
-                                          "commit_mb":  2604,
-                                          "rss_mb":  200
-                                      },
-                                      {
-                                          "pid":  31260,
-                                          "name":  "allocator_evolution.py",
-                                          "commit_mb":  2439,
-                                          "rss_mb":  270
+                                          "pid":  25020,
+                                          "name":  "merge_hypotheses.py",
+                                          "commit_mb":  3025,
+                                          "rss_mb":  1969
                                       }
                                   ],
-                   "free_commit_mb":  130924
+                   "free_commit_mb":  149681
                },
     "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-05T18:20:45.9035029Z"
+    "checked_at":  "2026-12-05T18:50:57.0763337Z"
 }
