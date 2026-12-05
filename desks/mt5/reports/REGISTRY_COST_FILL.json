@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T09:32:23+00:00",
+ "generated_at": "2026-12-05T20:17:27+00:00",
  "dry_run": false,
  "registry": "data/universe/universe.json",
  "writer": "mt5desk.universe_registry.merge",
@@ -31,14 +31,12 @@
  },
  "totals": {
   "registry_symbols": 251,
-  "failing_before": 119,
-  "failing_after": 105,
-  "fixed": 14,
+  "failing_before": 105,
+  "failing_after": 98,
+  "fixed": 7,
   "fields_by_status": {
-   "FILLED": 14,
    "UNMEASURED": 9,
-   "REFUSED_BY_RANKING": 2,
-   "MEASURED_ZERO": 5
+   "FILLED": 7
   },
   "registry_written": true
  },
@@ -64,7 +62,6 @@
   "Boeing",
   "Booking",
   "Broadcom",
-  "CADCHF",
   "CVSHealth",
   "Caterpillar",
   "CharlesSchwab",
@@ -79,12 +76,9 @@
   "DocuSign",
   "Doordash",
   "Dow",
-  "EURRUB",
-  "EURUSD",
   "ElectronicArts",
   "ExxonMobil",
   "Ford",
-  "GBPUSD",
   "GeneralElectric",
   "GeneralMotors",
   "GileadSciences",
@@ -106,7 +100,6 @@
   "MicronTechnology",
   "Microsoft",
   "MorganStanley",
-  "NZDUSD",
   "Netflix",
   "Nike",
   "Oracle",
@@ -135,8 +128,6 @@
   "Toyota",
   "Travelers",
   "Twilio",
-  "USDCAD",
-  "USDJPY",
   "Uber",
   "UnionPacific",
   "UnitedHealth",
@@ -192,93 +183,6 @@
   }
  ],
  "symbols": {
-  "AUDCAD": {
-   "failing_before": [
-    "median_spread_pts"
-   ],
-   "fields": {
-    "median_spread_pts": {
-     "before": 0.0,
-     "status": "FILLED",
-     "after": 1.0,
-     "source": "fusion_tick_tape",
-     "evidence": {
-      "value": 1.0,
-      "n": 1414390,
-      "days": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04"
-      ],
-      "files_read": 10,
-      "point": 1e-05,
-      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
-     }
-    }
-   },
-   "failing_after": [],
-   "promoter_predicate_passes_after": true
-  },
-  "AUDCHF": {
-   "failing_before": [
-    "median_spread_pts"
-   ],
-   "fields": {
-    "median_spread_pts": {
-     "before": 0.0,
-     "status": "FILLED",
-     "after": 2.0,
-     "source": "fusion_tick_tape",
-     "evidence": {
-      "value": 2.0,
-      "n": 1092612,
-      "days": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04"
-      ],
-      "files_read": 10,
-      "point": 1e-05,
-      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
-     }
-    }
-   },
-   "failing_after": [],
-   "promoter_predicate_passes_after": true
-  },
-  "AUDJPY": {
-   "failing_before": [
-    "median_spread_pts"
-   ],
-   "fields": {
-    "median_spread_pts": {
-     "before": 0.0,
-     "status": "FILLED",
-     "after": 1.0,
-     "source": "fusion_tick_tape",
-     "evidence": {
-      "value": 1.0,
-      "n": 1482648,
-      "days": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04"
-      ],
-      "files_read": 10,
-      "point": 0.001,
-      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
-     }
-    }
-   },
-   "failing_after": [],
-   "promoter_predicate_passes_after": true
-  },
   "Accenture": {
    "failing_before": [],
    "fields": {},
@@ -460,39 +364,13 @@
    "fields": {
     "median_spread_pts": {
      "before": 0.0,
-     "status": "REFUSED_BY_RANKING",
-     "source": "contract_terms_spread",
-     "evidence": {
-      "value": 1.0,
-      "n": 569,
-      "first": "2026-11-22T00:00:03+00:00",
-      "last": "2026-12-05T00:21:16+00:00"
-     },
-     "not_used": [
-      "tick tape: median 0 points over 843618 ticks (MEASURED_ZERO)"
-     ],
-     "why": "'h1_spread_median' owns this field and ranks above 'contract_terms_spread'; overwriting it would replace a measurement with a weaker one and leave the stamp lying about which is which",
-     "measured": 1.0
-    }
-   },
-   "failing_after": [
-    "median_spread_pts"
-   ],
-   "promoter_predicate_passes_after": false
-  },
-  "CADJPY": {
-   "failing_before": [
-    "median_spread_pts"
-   ],
-   "fields": {
-    "median_spread_pts": {
-     "before": 0.0,
      "status": "FILLED",
-     "after": 1.0,
-     "source": "fusion_tick_tape",
+     "after": 2.4983,
+     "source": "fusion_tick_tape_mean",
      "evidence": {
-      "value": 1.0,
-      "n": 1458998,
+      "value": 0.0,
+      "mean": 2.4983,
+      "n": 909260,
       "days": [
        "2026-11-30",
        "2026-12-01",
@@ -501,8 +379,9 @@
        "2026-12-04"
       ],
       "files_read": 10,
-      "point": 0.001,
-      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
+      "point": 1e-05,
+      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)",
+      "why": "tape median 0; mean of the same ticks written"
      }
     }
    },
@@ -593,93 +472,6 @@
    "failing_after": [],
    "promoter_predicate_passes_after": false
   },
-  "EURCAD": {
-   "failing_before": [
-    "median_spread_pts"
-   ],
-   "fields": {
-    "median_spread_pts": {
-     "before": 0.0,
-     "status": "FILLED",
-     "after": 1.0,
-     "source": "fusion_tick_tape",
-     "evidence": {
-      "value": 1.0,
-      "n": 1513195,
-      "days": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04"
-      ],
-      "files_read": 10,
-      "point": 1e-05,
-      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
-     }
-    }
-   },
-   "failing_after": [],
-   "promoter_predicate_passes_after": true
-  },
-  "EURCHF": {
-   "failing_before": [
-    "median_spread_pts"
-   ],
-   "fields": {
-    "median_spread_pts": {
-     "before": 0.0,
-     "status": "FILLED",
-     "after": 1.0,
-     "source": "fusion_tick_tape",
-     "evidence": {
-      "value": 1.0,
-      "n": 814482,
-      "days": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04"
-      ],
-      "files_read": 10,
-      "point": 1e-05,
-      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
-     }
-    }
-   },
-   "failing_after": [],
-   "promoter_predicate_passes_after": true
-  },
-  "EURJPY": {
-   "failing_before": [
-    "median_spread_pts"
-   ],
-   "fields": {
-    "median_spread_pts": {
-     "before": 0.0,
-     "status": "FILLED",
-     "after": 1.0,
-     "source": "fusion_tick_tape",
-     "evidence": {
-      "value": 1.0,
-      "n": 1242695,
-      "days": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04"
-      ],
-      "files_read": 10,
-      "point": 0.001,
-      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
-     }
-    }
-   },
-   "failing_after": [],
-   "promoter_predicate_passes_after": true
-  },
   "EURRUB": {
    "failing_before": [
     "median_spread_pts"
@@ -687,7 +479,8 @@
    "fields": {
     "median_spread_pts": {
      "before": 0.0,
-     "status": "REFUSED_BY_RANKING",
+     "status": "FILLED",
+     "after": 1397460.0,
      "source": "contract_terms_spread",
      "evidence": {
       "value": 1397460.0,
@@ -697,15 +490,11 @@
      },
      "not_used": [
       "tick tape: no tick tape for EURRUB on this host"
-     ],
-     "why": "'h1_spread_median' owns this field and ranks above 'contract_terms_spread'; overwriting it would replace a measurement with a weaker one and leave the stamp lying about which is which",
-     "measured": 1397460.0
+     ]
     }
    },
-   "failing_after": [
-    "median_spread_pts"
-   ],
-   "promoter_predicate_passes_after": false
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
   },
   "EURUSD": {
    "failing_before": [
@@ -714,14 +503,29 @@
    "fields": {
     "median_spread_pts": {
      "before": 0.0,
-     "status": "MEASURED_ZERO",
-     "why": "tick tape: median 0 points over 564434 ticks (MEASURED_ZERO); contract-terms spread: median 0 over 569 snapshots (MEASURED_ZERO); a zero central spread is never written (it prices the instrument as free and still fails the > 0 test)"
+     "status": "FILLED",
+     "after": 0.0936,
+     "source": "fusion_tick_tape_mean",
+     "evidence": {
+      "value": 0.0,
+      "mean": 0.0936,
+      "n": 564434,
+      "days": [
+       "2026-11-30",
+       "2026-12-01",
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04"
+      ],
+      "files_read": 10,
+      "point": 1e-05,
+      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)",
+      "why": "tape median 0; mean of the same ticks written"
+     }
     }
    },
-   "failing_after": [
-    "median_spread_pts"
-   ],
-   "promoter_predicate_passes_after": false
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
   },
   "ElectronicArts": {
    "failing_before": [],
@@ -741,64 +545,6 @@
    "failing_after": [],
    "promoter_predicate_passes_after": false
   },
-  "GBPAUD": {
-   "failing_before": [
-    "median_spread_pts"
-   ],
-   "fields": {
-    "median_spread_pts": {
-     "before": 0.0,
-     "status": "FILLED",
-     "after": 4.0,
-     "source": "fusion_tick_tape",
-     "evidence": {
-      "value": 4.0,
-      "n": 1860467,
-      "days": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04"
-      ],
-      "files_read": 10,
-      "point": 1e-05,
-      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
-     }
-    }
-   },
-   "failing_after": [],
-   "promoter_predicate_passes_after": true
-  },
-  "GBPCHF": {
-   "failing_before": [
-    "median_spread_pts"
-   ],
-   "fields": {
-    "median_spread_pts": {
-     "before": 0.0,
-     "status": "FILLED",
-     "after": 1.0,
-     "source": "fusion_tick_tape",
-     "evidence": {
-      "value": 1.0,
-      "n": 1550988,
-      "days": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04"
-      ],
-      "files_read": 10,
-      "point": 1e-05,
-      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
-     }
-    }
-   },
-   "failing_after": [],
-   "promoter_predicate_passes_after": true
-  },
   "GBPUSD": {
    "failing_before": [
     "median_spread_pts"
@@ -806,14 +552,29 @@
    "fields": {
     "median_spread_pts": {
      "before": 0.0,
-     "status": "MEASURED_ZERO",
-     "why": "tick tape: median 0 points over 685339 ticks (MEASURED_ZERO); contract-terms spread: median 0 over 569 snapshots (MEASURED_ZERO); a zero central spread is never written (it prices the instrument as free and still fails the > 0 test)"
+     "status": "FILLED",
+     "after": 0.2379,
+     "source": "fusion_tick_tape_mean",
+     "evidence": {
+      "value": 0.0,
+      "mean": 0.2379,
+      "n": 750878,
+      "days": [
+       "2026-11-30",
+       "2026-12-01",
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04"
+      ],
+      "files_read": 10,
+      "point": 1e-05,
+      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)",
+      "why": "tape median 0; mean of the same ticks written"
+     }
     }
    },
-   "failing_after": [
-    "median_spread_pts"
-   ],
-   "promoter_predicate_passes_after": false
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
   },
   "GeneralElectric": {
    "failing_before": [],
@@ -838,35 +599,6 @@
    "fields": {},
    "failing_after": [],
    "promoter_predicate_passes_after": false
-  },
-  "HKDJPY": {
-   "failing_before": [
-    "median_spread_pts"
-   ],
-   "fields": {
-    "median_spread_pts": {
-     "before": 0.0,
-     "status": "FILLED",
-     "after": 1.0,
-     "source": "fusion_tick_tape",
-     "evidence": {
-      "value": 1.0,
-      "n": 311116,
-      "days": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04"
-      ],
-      "files_read": 10,
-      "point": 0.001,
-      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
-     }
-    }
-   },
-   "failing_after": [],
-   "promoter_predicate_passes_after": true
   },
   "HomeDepot": {
    "failing_before": [],
@@ -970,64 +702,6 @@
    "failing_after": [],
    "promoter_predicate_passes_after": false
   },
-  "NZDCAD": {
-   "failing_before": [
-    "median_spread_pts"
-   ],
-   "fields": {
-    "median_spread_pts": {
-     "before": 0.0,
-     "status": "FILLED",
-     "after": 2.0,
-     "source": "fusion_tick_tape",
-     "evidence": {
-      "value": 2.0,
-      "n": 1272828,
-      "days": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04"
-      ],
-      "files_read": 10,
-      "point": 1e-05,
-      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
-     }
-    }
-   },
-   "failing_after": [],
-   "promoter_predicate_passes_after": true
-  },
-  "NZDCHF": {
-   "failing_before": [
-    "median_spread_pts"
-   ],
-   "fields": {
-    "median_spread_pts": {
-     "before": 0.0,
-     "status": "FILLED",
-     "after": 2.0,
-     "source": "fusion_tick_tape",
-     "evidence": {
-      "value": 2.0,
-      "n": 1100645,
-      "days": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04"
-      ],
-      "files_read": 10,
-      "point": 1e-05,
-      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
-     }
-    }
-   },
-   "failing_after": [],
-   "promoter_predicate_passes_after": true
-  },
   "NZDUSD": {
    "failing_before": [
     "median_spread_pts"
@@ -1035,14 +709,29 @@
    "fields": {
     "median_spread_pts": {
      "before": 0.0,
-     "status": "MEASURED_ZERO",
-     "why": "tick tape: median 0 points over 494168 ticks (MEASURED_ZERO); contract-terms spread: median 0 over 569 snapshots (MEASURED_ZERO); a zero central spread is never written (it prices the instrument as free and still fails the > 0 test)"
+     "status": "FILLED",
+     "after": 0.453,
+     "source": "fusion_tick_tape_mean",
+     "evidence": {
+      "value": 0.0,
+      "mean": 0.453,
+      "n": 523893,
+      "days": [
+       "2026-11-30",
+       "2026-12-01",
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04"
+      ],
+      "files_read": 10,
+      "point": 1e-05,
+      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)",
+      "why": "tape median 0; mean of the same ticks written"
+     }
     }
    },
-   "failing_after": [
-    "median_spread_pts"
-   ],
-   "promoter_predicate_passes_after": false
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
   },
   "Netflix": {
    "failing_before": [],
@@ -1219,28 +908,13 @@
    "fields": {
     "median_spread_pts": {
      "before": 0.0,
-     "status": "MEASURED_ZERO",
-     "why": "tick tape: median 0 points over 797492 ticks (MEASURED_ZERO); contract-terms spread: median 0 over 569 snapshots (MEASURED_ZERO); a zero central spread is never written (it prices the instrument as free and still fails the > 0 test)"
-    }
-   },
-   "failing_after": [
-    "median_spread_pts"
-   ],
-   "promoter_predicate_passes_after": false
-  },
-  "USDHKD": {
-   "failing_before": [
-    "median_spread_pts"
-   ],
-   "fields": {
-    "median_spread_pts": {
-     "before": 0.0,
      "status": "FILLED",
-     "after": 9.0,
-     "source": "fusion_tick_tape",
+     "after": 0.379,
+     "source": "fusion_tick_tape_mean",
      "evidence": {
-      "value": 9.0,
-      "n": 204366,
+      "value": 0.0,
+      "mean": 0.379,
+      "n": 797492,
       "days": [
        "2026-11-30",
        "2026-12-01",
@@ -1250,7 +924,8 @@
       ],
       "files_read": 10,
       "point": 1e-05,
-      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
+      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)",
+      "why": "tape median 0; mean of the same ticks written"
      }
     }
    },
@@ -1264,14 +939,29 @@
    "fields": {
     "median_spread_pts": {
      "before": 0.0,
-     "status": "MEASURED_ZERO",
-     "why": "tick tape: median 0 points over 775086 ticks (MEASURED_ZERO); contract-terms spread: median 0 over 569 snapshots (MEASURED_ZERO); a zero central spread is never written (it prices the instrument as free and still fails the > 0 test)"
+     "status": "FILLED",
+     "after": 0.3727,
+     "source": "fusion_tick_tape_mean",
+     "evidence": {
+      "value": 0.0,
+      "mean": 0.3727,
+      "n": 863205,
+      "days": [
+       "2026-11-30",
+       "2026-12-01",
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04"
+      ],
+      "files_read": 10,
+      "point": 0.001,
+      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)",
+      "why": "tape median 0; mean of the same ticks written"
+     }
     }
    },
-   "failing_after": [
-    "median_spread_pts"
-   ],
-   "promoter_predicate_passes_after": false
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
   },
   "Uber": {
    "failing_before": [],
@@ -1356,35 +1046,6 @@
    "fields": {},
    "failing_after": [],
    "promoter_predicate_passes_after": false
-  },
-  "XAUUSD": {
-   "failing_before": [
-    "median_spread_pts"
-   ],
-   "fields": {
-    "median_spread_pts": {
-     "before": 0.0,
-     "status": "FILLED",
-     "after": 7.0,
-     "source": "fusion_tick_tape",
-     "evidence": {
-      "value": 7.0,
-      "n": 3427760,
-      "days": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04"
-      ],
-      "files_read": 10,
-      "point": 0.01,
-      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)"
-     }
-    }
-   },
-   "failing_after": [],
-   "promoter_predicate_passes_after": true
   },
   "eBay": {
    "failing_before": [],

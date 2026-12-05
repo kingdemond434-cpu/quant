@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-29T09:55:10+00:00",
+ "generated_utc": "2026-12-05T20:15:46+00:00",
  "attestation_in_force": "mt5-original-universal-10-v3-reserved-lockbox",
  "canon_attestation": "mt5-original-universal-10-v3-reserved-lockbox",
  "report_attestation": "mt5-original-universal-10-v3-reserved-lockbox",
@@ -11,17 +11,17 @@
  "n_certificates": 52,
  "counts": {
   "REMINTED": 13,
-  "RETIRED": 32,
+  "RETIRED": 39,
   "PENDING": 0,
-  "RESTAMPED": 7,
+  "RESTAMPED": 0,
   "ABSENT": 0
  },
  "before_lockbox_equals_wf": 52,
  "after_lockbox_equals_wf": 4,
- "restamped": 7,
+ "restamped": 0,
  "done": false,
  "done_rule": "every certificate REMINTED or RETIRED under the attestation in force, none RESTAMPED, and 0 REMINTED rows with lockbox Sharpe == WF Sharpe",
- "status": "BREACH: re-stamped without a re-judge",
+ "status": "IN_PROGRESS",
  "certificates": {
   "external.AUDCAD.discovered.p=7c996ac8456c8919": {
    "before": {
@@ -1629,15 +1629,16 @@
     "source": "baseline"
    },
    "after": {
-    "state": "RESTAMPED",
-    "store": "canon",
+    "state": "RETIRED",
+    "store": "report",
     "key": "external.USDJPY.session_range_breakout.rr=1.5_wb=12",
-    "lockbox_sharpe": 0.1669,
-    "wf_sharpe": 0.1669,
-    "lockbox_passed": true,
-    "lockbox_equals_wf": true,
-    "gated_at": "2026-08-26T01:44:33.109378+00:00",
-    "why": "under the attestation in force with the baseline's own gated_at: re-stamped, never re-judged"
+    "lockbox_sharpe": 0.0347,
+    "wf_sharpe": -0.0997,
+    "lockbox_passed": false,
+    "lockbox_equals_wf": false,
+    "retired_at": "2026-12-05T14:49:59.422523+00:00",
+    "retired_reason": "RE-JUDGED under attestation mt5-original-universal-10-v3-reserved-lockbox: failed cpcv, deflated_sharpe, expected_value, in_sample_screen, lockbox, swap_cost, walk_forward",
+    "rejudged_under_v4": true
    }
   },
   "external.USDJPY.session_range_breakout.rr=2.0_wb=12": {
@@ -1663,15 +1664,16 @@
     "source": "baseline"
    },
    "after": {
-    "state": "RESTAMPED",
-    "store": "canon",
+    "state": "RETIRED",
+    "store": "report",
     "key": "external.USDJPY.session_range_breakout.rr=2.0_wb=12",
-    "lockbox_sharpe": 0.1755,
-    "wf_sharpe": 0.1755,
-    "lockbox_passed": true,
-    "lockbox_equals_wf": true,
-    "gated_at": "2026-08-26T01:44:33.109383+00:00",
-    "why": "under the attestation in force with the baseline's own gated_at: re-stamped, never re-judged"
+    "lockbox_sharpe": 0.046,
+    "wf_sharpe": -0.0713,
+    "lockbox_passed": false,
+    "lockbox_equals_wf": false,
+    "retired_at": "2026-12-05T14:49:59.422523+00:00",
+    "retired_reason": "RE-JUDGED under attestation mt5-original-universal-10-v3-reserved-lockbox: failed cpcv, deflated_sharpe, expected_value, in_sample_screen, lockbox, swap_cost, walk_forward",
+    "rejudged_under_v4": true
    }
   },
   "external.USDJPY.session_range_breakout.rr=2.5_wb=12": {
@@ -1697,15 +1699,16 @@
     "source": "baseline"
    },
    "after": {
-    "state": "RESTAMPED",
-    "store": "canon",
+    "state": "RETIRED",
+    "store": "report",
     "key": "external.USDJPY.session_range_breakout.rr=2.5_wb=12",
-    "lockbox_sharpe": 0.1729,
-    "wf_sharpe": 0.1729,
-    "lockbox_passed": true,
-    "lockbox_equals_wf": true,
-    "gated_at": "2026-08-26T01:44:33.109388+00:00",
-    "why": "under the attestation in force with the baseline's own gated_at: re-stamped, never re-judged"
+    "lockbox_sharpe": 0.0534,
+    "wf_sharpe": -0.0595,
+    "lockbox_passed": false,
+    "lockbox_equals_wf": false,
+    "retired_at": "2026-12-05T14:49:59.422523+00:00",
+    "retired_reason": "RE-JUDGED under attestation mt5-original-universal-10-v3-reserved-lockbox: failed cpcv, deflated_sharpe, expected_value, in_sample_screen, lockbox, swap_cost, walk_forward",
+    "rejudged_under_v4": true
    }
   },
   "external.USDMXN.overnight_gap_decay.p=44136fa355b3678a": {
@@ -1793,15 +1796,16 @@
     "source": "baseline"
    },
    "after": {
-    "state": "RESTAMPED",
-    "store": "canon",
+    "state": "RETIRED",
+    "store": "report",
     "key": "external.XAUUSD.session_range_breakout.rr=1.5_wb=12",
-    "lockbox_sharpe": 0.1921,
-    "wf_sharpe": 0.1921,
+    "lockbox_sharpe": 0.2019,
+    "wf_sharpe": 0.1087,
     "lockbox_passed": true,
-    "lockbox_equals_wf": true,
-    "gated_at": "2026-08-26T01:44:33.109357+00:00",
-    "why": "under the attestation in force with the baseline's own gated_at: re-stamped, never re-judged"
+    "lockbox_equals_wf": false,
+    "retired_at": "2026-12-05T14:49:59.422523+00:00",
+    "retired_reason": "RE-JUDGED under attestation mt5-original-universal-10-v3-reserved-lockbox: failed deflated_sharpe",
+    "rejudged_under_v4": true
    }
   },
   "external.XAUUSD.session_range_breakout.rr=1.5_wb=8": {
@@ -1827,15 +1831,16 @@
     "source": "baseline"
    },
    "after": {
-    "state": "RESTAMPED",
-    "store": "canon",
+    "state": "RETIRED",
+    "store": "report",
     "key": "external.XAUUSD.session_range_breakout.rr=1.5_wb=8",
-    "lockbox_sharpe": 0.1519,
-    "wf_sharpe": 0.1519,
+    "lockbox_sharpe": 0.1673,
+    "wf_sharpe": 0.0831,
     "lockbox_passed": true,
-    "lockbox_equals_wf": true,
-    "gated_at": "2026-08-26T01:44:33.109329+00:00",
-    "why": "under the attestation in force with the baseline's own gated_at: re-stamped, never re-judged"
+    "lockbox_equals_wf": false,
+    "retired_at": "2026-12-05T14:49:59.422523+00:00",
+    "retired_reason": "RE-JUDGED under attestation mt5-original-universal-10-v3-reserved-lockbox: failed deflated_sharpe",
+    "rejudged_under_v4": true
    }
   },
   "external.XAUUSD.session_range_breakout.rr=2.0_wb=12": {
@@ -1861,15 +1866,16 @@
     "source": "baseline"
    },
    "after": {
-    "state": "RESTAMPED",
-    "store": "canon",
+    "state": "RETIRED",
+    "store": "report",
     "key": "external.XAUUSD.session_range_breakout.rr=2.0_wb=12",
-    "lockbox_sharpe": 0.1929,
-    "wf_sharpe": 0.1929,
+    "lockbox_sharpe": 0.1909,
+    "wf_sharpe": 0.1233,
     "lockbox_passed": true,
-    "lockbox_equals_wf": true,
-    "gated_at": "2026-08-26T01:44:33.109366+00:00",
-    "why": "under the attestation in force with the baseline's own gated_at: re-stamped, never re-judged"
+    "lockbox_equals_wf": false,
+    "retired_at": "2026-12-05T14:49:59.422523+00:00",
+    "retired_reason": "RE-JUDGED under attestation mt5-original-universal-10-v3-reserved-lockbox: failed deflated_sharpe",
+    "rejudged_under_v4": true
    }
   },
   "external.XAUUSD.session_range_breakout.rr=2.5_wb=12": {
@@ -1895,15 +1901,16 @@
     "source": "baseline"
    },
    "after": {
-    "state": "RESTAMPED",
-    "store": "canon",
+    "state": "RETIRED",
+    "store": "report",
     "key": "external.XAUUSD.session_range_breakout.rr=2.5_wb=12",
-    "lockbox_sharpe": 0.2013,
-    "wf_sharpe": 0.2013,
+    "lockbox_sharpe": 0.1984,
+    "wf_sharpe": 0.1234,
     "lockbox_passed": true,
-    "lockbox_equals_wf": true,
-    "gated_at": "2026-08-26T01:44:33.109372+00:00",
-    "why": "under the attestation in force with the baseline's own gated_at: re-stamped, never re-judged"
+    "lockbox_equals_wf": false,
+    "retired_at": "2026-12-05T14:49:59.422523+00:00",
+    "retired_reason": "RE-JUDGED under attestation mt5-original-universal-10-v3-reserved-lockbox: failed deflated_sharpe",
+    "rejudged_under_v4": true
    }
   }
  }
