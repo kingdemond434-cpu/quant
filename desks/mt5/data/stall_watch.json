@@ -2,73 +2,72 @@
     "state_flow":  "STALLED",
     "actions":  [
                     "FAILING MT5-MoatRecorder: last result 1 twice in a row -- re-run",
-                    "TASK CENSUS UNMEASURED: MT5-Gauntlet could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 398.5h old -- delivery is broken, the desk is not idle | unpushed local commits: 2004 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-05T20:37:08.6982603+01:00 SKIP: another state-sync pass held Global\\MT5-StateSync-v1 for the full 2 min; this pass yields",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 6.3h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 404.8h old -- delivery is broken, the desk is not idle",
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 6.8h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is 0.0h old but origin\u0027s newest box-published state is 405.3h old -- delivery is broken, the desk is not idle",
                     "ALERTS NOT ARMED: STALLED pages reach no one"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "external_gauntlet.tree2.20384":  {
-                                                        "cpu":  524.921875,
-                                                        "at":  "2026-12-06T02:50:16.0124620+01:00"
-                                                    },
-                  "shadow_cycle.tree2.19188":  {
-                                                   "cpu":  51.140625,
-                                                   "at":  "2026-12-06T02:50:16.0124620+01:00"
-                                               },
                   "fail.MT5-MoatRecorder":  {
                                                 "cpu":  1,
-                                                "at":  "2026-12-06T02:50:16.0124620+01:00"
-                                            }
+                                                "at":  "2026-12-06T03:20:13.8129674+01:00"
+                                            },
+                  "external_gauntlet.tree2.37808":  {
+                                                        "cpu":  337.171875,
+                                                        "at":  "2026-12-06T03:20:13.8129674+01:00"
+                                                    },
+                  "shadow_cycle.tree2.3040":  {
+                                                  "cpu":  91.765625,
+                                                  "at":  "2026-12-06T03:20:13.8129674+01:00"
+                                              }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  116.2,
+    "free_gb":  116.6,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  51475,
+                   "free_phys_mb":  32257,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
+                                          "pid":  33520,
+                                          "name":  "merge_hypotheses.py",
+                                          "commit_mb":  22217,
+                                          "rss_mb":  20952
+                                      },
+                                      {
                                           "pid":  14500,
                                           "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  7243,
-                                          "rss_mb":  8212
+                                          "commit_mb":  7477,
+                                          "rss_mb":  8783
                                       },
                                       {
                                           "pid":  33664,
                                           "name":  "alpha_breadth.py",
-                                          "commit_mb":  6640,
-                                          "rss_mb":  395
+                                          "commit_mb":  6641,
+                                          "rss_mb":  181
                                       },
                                       {
-                                          "pid":  7692,
-                                          "name":  "frontier_map.py",
-                                          "commit_mb":  5487,
-                                          "rss_mb":  111
-                                      },
-                                      {
-                                          "pid":  17616,
+                                          "pid":  21956,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  5460,
-                                          "rss_mb":  4247
+                                          "commit_mb":  5514,
+                                          "rss_mb":  4310
                                       },
                                       {
-                                          "pid":  8348,
-                                          "name":  "python.exe",
-                                          "commit_mb":  3680,
-                                          "rss_mb":  2448
+                                          "pid":  20408,
+                                          "name":  "warm_gauntlet_cache.py",
+                                          "commit_mb":  4432,
+                                          "rss_mb":  3236
                                       },
                                       {
-                                          "pid":  19804,
-                                          "name":  "python.exe",
-                                          "commit_mb":  3286,
-                                          "rss_mb":  1830
+                                          "pid":  832,
+                                          "name":  "unknown_share_census.py",
+                                          "commit_mb":  2892,
+                                          "rss_mb":  538
                                       }
                                   ],
-                   "free_commit_mb":  130344
+                   "free_commit_mb":  109679
                },
     "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-06T01:56:43.1793347Z"
+    "checked_at":  "2026-12-06T02:26:35.4050987Z"
 }
