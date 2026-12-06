@@ -1,6 +1,6 @@
 {
  "schema": "tape_freshness/2",
- "generated_at": "2026-12-06T16:04:51+00:00",
+ "generated_at": "2026-12-06T23:22:28+00:00",
  "max_age_h": 2.0,
  "status": "RED",
  "red": [
@@ -12,8 +12,8 @@
  "cause": "the bronze recorder is PAUSED: source not connected",
  "terminal_link": {
   "status": "UP",
-  "last_ok": "2026-12-06T16:01:46.268302+00:00",
-  "age_h": 0.05,
+  "last_ok": "2026-12-06T23:22:17.699242+00:00",
+  "age_h": 0.0,
   "why": ""
  },
  "tapes": [
@@ -31,9 +31,10 @@
     "Walgreens"
    ],
    "counts": {
-    "CLOSED": 232,
+    "CLOSED": 132,
+    "FRESH": 97,
     "STALE": 13,
-    "UNMEASURED": 4
+    "UNMEASURED": 7
    },
    "newest_tick_venue": "2026-12-05T02:32:08.956000",
    "stale": [
@@ -54,66 +55,171 @@
    "unmeasured": [
     "Anthropic",
     "EOSUSD",
+    "EURRUB",
     "Palantir",
-    "SpaceX"
+    "SpaceX",
+    "UST05Y",
+    "UST10Y"
    ],
    "symbols": {
     "ADAUSD": {
      "last_tick_ms": 1796437928029,
-     "age_h": 39.55,
-     "open_age_h": 39.55,
+     "age_h": 46.84,
+     "open_age_h": 46.84,
      "status": "STALE",
-     "why": "no tick for 39.55 h of its own open session"
+     "why": "no tick for 46.84 h of its own open session"
+    },
+    "AUDCAD": {
+     "last_tick_ms": 1796428739939,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "AUDCHF": {
+     "last_tick_ms": 1796428738953,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "AUDHUF": {
+     "last_tick_ms": 1796428739813,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "AUDJPY": {
+     "last_tick_ms": 1796428739939,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "AUDNZD": {
+     "last_tick_ms": 1796428739436,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "AUDSGD": {
+     "last_tick_ms": 1796428739813,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "AUDUSD": {
+     "last_tick_ms": 1796428739992,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "AUS200": {
+     "last_tick_ms": 1796425184856,
+     "age_h": 50.38,
+     "open_age_h": 1.37,
+     "status": "FRESH"
     },
     "AVAXUSD": {
      "last_tick_ms": 1796437928530,
-     "age_h": 39.55,
-     "open_age_h": 39.55,
+     "age_h": 46.84,
+     "open_age_h": 46.84,
      "status": "STALE",
-     "why": "no tick for 39.55 h of its own open session"
+     "why": "no tick for 46.84 h of its own open session"
     },
     "Anthropic": {
      "last_tick_ms": 1796425199874,
-     "age_h": 43.08,
-     "open_age_h": 43.08,
+     "age_h": 50.37,
+     "open_age_h": 50.37,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "BCHUSD": {
      "last_tick_ms": 1796437926550,
-     "age_h": 39.55,
-     "open_age_h": 39.55,
+     "age_h": 46.84,
+     "open_age_h": 46.84,
      "status": "STALE",
-     "why": "no tick for 39.55 h of its own open session"
+     "why": "no tick for 46.84 h of its own open session"
     },
     "BNBUSD": {
      "last_tick_ms": 1796437927673,
-     "age_h": 39.55,
-     "open_age_h": 39.55,
+     "age_h": 46.84,
+     "open_age_h": 46.84,
      "status": "STALE",
-     "why": "no tick for 39.55 h of its own open session"
+     "why": "no tick for 46.84 h of its own open session"
     },
     "BTCUSD": {
      "last_tick_ms": 1796437928880,
-     "age_h": 39.55,
-     "open_age_h": 39.55,
+     "age_h": 46.84,
+     "open_age_h": 46.84,
      "status": "STALE",
-     "why": "no tick for 39.55 h of its own open session"
+     "why": "no tick for 46.84 h of its own open session"
+    },
+    "CADCHF": {
+     "last_tick_ms": 1796428737987,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "CADJPY": {
+     "last_tick_ms": 1796428737549,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "CHFDKK": {
+     "last_tick_ms": 1796428739813,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "CHFHUF": {
+     "last_tick_ms": 1796428739813,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "CHFJPY": {
+     "last_tick_ms": 1796428739813,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "CHFNOK": {
+     "last_tick_ms": 1796428729981,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "CHFPLN": {
+     "last_tick_ms": 1796428739813,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "CHFSEK": {
+     "last_tick_ms": 1796428739813,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "CHFSGD": {
+     "last_tick_ms": 1796428543509,
+     "age_h": 49.45,
+     "open_age_h": 0.37,
+     "status": "FRESH"
     },
     "DOGEUSD": {
      "last_tick_ms": 1796437928604,
-     "age_h": 39.55,
-     "open_age_h": 39.55,
+     "age_h": 46.84,
+     "open_age_h": 46.84,
      "status": "STALE",
-     "why": "no tick for 39.55 h of its own open session"
+     "why": "no tick for 46.84 h of its own open session"
     },
     "DOTUSD": {
      "last_tick_ms": 1796437928431,
-     "age_h": 39.55,
-     "open_age_h": 39.55,
+     "age_h": 46.84,
+     "open_age_h": 46.84,
      "status": "STALE",
-     "why": "no tick for 39.55 h of its own open session"
+     "why": "no tick for 46.84 h of its own open session"
     },
     "EOSUSD": {
      "status": "UNMEASURED",
@@ -121,65 +227,557 @@
     },
     "ETHUSD": {
      "last_tick_ms": 1796437928906,
-     "age_h": 39.55,
-     "open_age_h": 39.55,
+     "age_h": 46.84,
+     "open_age_h": 46.84,
      "status": "STALE",
-     "why": "no tick for 39.55 h of its own open session"
+     "why": "no tick for 46.84 h of its own open session"
+    },
+    "EURAUD": {
+     "last_tick_ms": 1796428739939,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURCAD": {
+     "last_tick_ms": 1796428738807,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURCHF": {
+     "last_tick_ms": 1796428739815,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURCZK": {
+     "last_tick_ms": 1796428737549,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURDKK": {
+     "last_tick_ms": 1796428721940,
+     "age_h": 49.4,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURGBP": {
+     "last_tick_ms": 1796428738557,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURHKD": {
+     "last_tick_ms": 1796428737526,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURHUF": {
+     "last_tick_ms": 1796428733145,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURILS": {
+     "last_tick_ms": 1796428739565,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURJPY": {
+     "last_tick_ms": 1796428738809,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURMXN": {
+     "last_tick_ms": 1796428738948,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURNOK": {
+     "last_tick_ms": 1796428722836,
+     "age_h": 49.4,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURNZD": {
+     "last_tick_ms": 1796428739342,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURPLN": {
+     "last_tick_ms": 1796428733156,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURRUB": {
+     "status": "UNMEASURED",
+     "why": "no tick stamp for this symbol"
+    },
+    "EURSEK": {
+     "last_tick_ms": 1796428739344,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURSGD": {
+     "last_tick_ms": 1796428541851,
+     "age_h": 49.45,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "EURTRY": {
+     "last_tick_ms": 1796428724501,
+     "age_h": 49.4,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURUSD": {
+     "last_tick_ms": 1796428730235,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURZAR": {
+     "last_tick_ms": 1796428739960,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPAUD": {
+     "last_tick_ms": 1796428738953,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPCAD": {
+     "last_tick_ms": 1796428739313,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPCHF": {
+     "last_tick_ms": 1796428739813,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPDKK": {
+     "last_tick_ms": 1796428738557,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPHUF": {
+     "last_tick_ms": 1796428738559,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPJPY": {
+     "last_tick_ms": 1796428739311,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPMXN": {
+     "last_tick_ms": 1796428739257,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPNOK": {
+     "last_tick_ms": 1796428738783,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPNZD": {
+     "last_tick_ms": 1796428739996,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPPLN": {
+     "last_tick_ms": 1796428738559,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPSEK": {
+     "last_tick_ms": 1796428738783,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPSGD": {
+     "last_tick_ms": 1796428543477,
+     "age_h": 49.45,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "GBPTRY": {
+     "last_tick_ms": 1796428737609,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPUSD": {
+     "last_tick_ms": 1796428738275,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPZAR": {
+     "last_tick_ms": 1796428738664,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "HKDJPY": {
+     "last_tick_ms": 1796428737141,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "JPN225": {
+     "last_tick_ms": 1796428738908,
+     "age_h": 49.39,
+     "open_age_h": 0.37,
+     "status": "FRESH"
     },
     "LNKUSD": {
      "last_tick_ms": 1796437928431,
-     "age_h": 39.55,
-     "open_age_h": 39.55,
+     "age_h": 46.84,
+     "open_age_h": 46.84,
      "status": "STALE",
-     "why": "no tick for 39.55 h of its own open session"
+     "why": "no tick for 46.84 h of its own open session"
     },
     "LTCUSD": {
      "last_tick_ms": 1796437928379,
-     "age_h": 39.55,
-     "open_age_h": 39.55,
+     "age_h": 46.84,
+     "open_age_h": 46.84,
      "status": "STALE",
-     "why": "no tick for 39.55 h of its own open session"
+     "why": "no tick for 46.84 h of its own open session"
     },
     "MATICUSD": {
      "last_tick_ms": 1796437924996,
-     "age_h": 39.55,
-     "open_age_h": 39.55,
+     "age_h": 46.84,
+     "open_age_h": 46.84,
      "status": "STALE",
-     "why": "no tick for 39.55 h of its own open session"
+     "why": "no tick for 46.84 h of its own open session"
+    },
+    "MXNJPY": {
+     "last_tick_ms": 1796428738809,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "NAS100": {
+     "last_tick_ms": 1796428739371,
+     "age_h": 49.39,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "NOKJPY": {
+     "last_tick_ms": 1796428729529,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "NOKSEK": {
+     "last_tick_ms": 1796428731840,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "NZDCAD": {
+     "last_tick_ms": 1796428739813,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "NZDCHF": {
+     "last_tick_ms": 1796428739813,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "NZDHUF": {
+     "last_tick_ms": 1796428739813,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "NZDJPY": {
+     "last_tick_ms": 1796428739813,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "NZDSGD": {
+     "last_tick_ms": 1796428739813,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "NZDUSD": {
+     "last_tick_ms": 1796428739867,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
     },
     "Palantir": {
      "last_tick_ms": 1796425199899,
-     "age_h": 43.08,
-     "open_age_h": 43.08,
+     "age_h": 50.37,
+     "open_age_h": 50.37,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
+    },
+    "S&PGlobal": {
+     "last_tick_ms": 1796425199935,
+     "age_h": 50.37,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "SEKJPY": {
+     "last_tick_ms": 1796428739344,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "SGDJPY": {
+     "last_tick_ms": 1796428600851,
+     "age_h": 49.43,
+     "open_age_h": 1.37,
+     "status": "FRESH"
     },
     "SOLUSD": {
      "last_tick_ms": 1796437928956,
-     "age_h": 39.55,
-     "open_age_h": 39.55,
+     "age_h": 46.84,
+     "open_age_h": 46.84,
      "status": "STALE",
-     "why": "no tick for 39.55 h of its own open session"
+     "why": "no tick for 46.84 h of its own open session"
     },
     "SpaceX": {
      "last_tick_ms": 1796425199779,
-     "age_h": 43.08,
-     "open_age_h": 43.08,
+     "age_h": 50.37,
+     "open_age_h": 50.37,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
+    "US2000": {
+     "last_tick_ms": 1796428739998,
+     "age_h": 49.39,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "US30": {
+     "last_tick_ms": 1796428739996,
+     "age_h": 49.39,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "US500": {
+     "last_tick_ms": 1796428739194,
+     "age_h": 49.39,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "USDCAD": {
+     "last_tick_ms": 1796428731882,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDCHF": {
+     "last_tick_ms": 1796428739815,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDCNH": {
+     "last_tick_ms": 1796428680128,
+     "age_h": 49.41,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDCZK": {
+     "last_tick_ms": 1796428738809,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDDKK": {
+     "last_tick_ms": 1796428738809,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDHKD": {
+     "last_tick_ms": 1796428737049,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDHUF": {
+     "last_tick_ms": 1796428738807,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDILS": {
+     "last_tick_ms": 1796428733148,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDJPY": {
+     "last_tick_ms": 1796428737238,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDMXN": {
+     "last_tick_ms": 1796428738948,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDNOK": {
+     "last_tick_ms": 1796428728732,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDPLN": {
+     "last_tick_ms": 1796428730108,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDSEK": {
+     "last_tick_ms": 1796428711686,
+     "age_h": 49.4,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDSGD": {
+     "last_tick_ms": 1796428502824,
+     "age_h": 49.46,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDTHB": {
+     "last_tick_ms": 1796428495974,
+     "age_h": 49.46,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDTRY": {
+     "last_tick_ms": 1796428731834,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDX": {
+     "last_tick_ms": 1796428721372,
+     "age_h": 49.4,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDZAR": {
+     "last_tick_ms": 1796428739881,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "UST05Y": {
+     "status": "UNMEASURED",
+     "why": "no tick stamp for this symbol"
+    },
+    "UST10Y": {
+     "status": "UNMEASURED",
+     "why": "no tick stamp for this symbol"
+    },
+    "XAGEUR": {
+     "last_tick_ms": 1796428738683,
+     "age_h": 49.39,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "XAGUSD": {
+     "last_tick_ms": 1796428738321,
+     "age_h": 49.39,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "XAUAUD": {
+     "last_tick_ms": 1796428738213,
+     "age_h": 49.39,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "XAUEUR": {
+     "last_tick_ms": 1796428739563,
+     "age_h": 49.39,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "XAUUSD": {
+     "last_tick_ms": 1796428738681,
+     "age_h": 49.39,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
     "XLMUSD": {
      "last_tick_ms": 1796437928629,
-     "age_h": 39.55,
-     "open_age_h": 39.55,
+     "age_h": 46.84,
+     "open_age_h": 46.84,
      "status": "STALE",
-     "why": "no tick for 39.55 h of its own open session"
+     "why": "no tick for 46.84 h of its own open session"
+    },
+    "XNGUSD": {
+     "last_tick_ms": 1796428738990,
+     "age_h": 49.39,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "XPDUSD": {
+     "last_tick_ms": 1796428495659,
+     "age_h": 49.46,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "XPTUSD": {
+     "last_tick_ms": 1796428495409,
+     "age_h": 49.46,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "XTIUSD": {
+     "last_tick_ms": 1796428739724,
+     "age_h": 49.39,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "ZARJPY": {
+     "last_tick_ms": 1796428738704,
+     "age_h": 49.39,
+     "open_age_h": 1.37,
+     "status": "FRESH"
     }
    },
    "status": "STALE",
-   "why": "17 of 17 open symbol(s) have no tick within 2 h of their own session"
+   "why": "20 of 117 open symbol(s) have no tick within 2 h of their own session"
   },
   {
    "tape": "silver",
@@ -198,7 +796,8 @@
     "Walgreens"
    ],
    "counts": {
-    "CLOSED": 230,
+    "CLOSED": 133,
+    "FRESH": 97,
     "STALE": 13
    },
    "newest_tick_venue": "2026-12-04T21:25:39.974000",
@@ -221,98 +820,680 @@
    "symbols": {
     "ADAUSD": {
      "last_tick_ms": 1796419537738,
-     "age_h": 44.65,
-     "open_age_h": 44.65,
+     "age_h": 51.95,
+     "open_age_h": 51.95,
      "status": "STALE",
-     "why": "no tick for 44.65 h of its own open session"
+     "why": "no tick for 51.95 h of its own open session"
+    },
+    "AUDCAD": {
+     "last_tick_ms": 1796419539972,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "AUDCHF": {
+     "last_tick_ms": 1796419539750,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "AUDHUF": {
+     "last_tick_ms": 1796419539722,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "AUDJPY": {
+     "last_tick_ms": 1796419539972,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "AUDNZD": {
+     "last_tick_ms": 1796419539972,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "AUDSGD": {
+     "last_tick_ms": 1796419539972,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "AUDUSD": {
+     "last_tick_ms": 1796419535449,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "AUS200": {
+     "last_tick_ms": 1796419539853,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
     },
     "AVAXUSD": {
      "last_tick_ms": 1796419539241,
-     "age_h": 44.65,
-     "open_age_h": 44.65,
+     "age_h": 51.95,
+     "open_age_h": 51.95,
      "status": "STALE",
-     "why": "no tick for 44.65 h of its own open session"
+     "why": "no tick for 51.95 h of its own open session"
     },
     "BCHUSD": {
      "last_tick_ms": 1796419539896,
-     "age_h": 44.65,
-     "open_age_h": 44.65,
+     "age_h": 51.95,
+     "open_age_h": 51.95,
      "status": "STALE",
-     "why": "no tick for 44.65 h of its own open session"
+     "why": "no tick for 51.95 h of its own open session"
     },
     "BNBUSD": {
      "last_tick_ms": 1796419510948,
-     "age_h": 44.66,
-     "open_age_h": 44.66,
+     "age_h": 51.95,
+     "open_age_h": 51.95,
      "status": "STALE",
-     "why": "no tick for 44.66 h of its own open session"
+     "why": "no tick for 51.95 h of its own open session"
     },
     "BTCUSD": {
      "last_tick_ms": 1796419539970,
-     "age_h": 44.65,
-     "open_age_h": 44.65,
+     "age_h": 51.95,
+     "open_age_h": 51.95,
      "status": "STALE",
-     "why": "no tick for 44.65 h of its own open session"
+     "why": "no tick for 51.95 h of its own open session"
+    },
+    "CADCHF": {
+     "last_tick_ms": 1796419538063,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "CADJPY": {
+     "last_tick_ms": 1796419536828,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "CHFDKK": {
+     "last_tick_ms": 1796419539095,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "CHFHUF": {
+     "last_tick_ms": 1796419539472,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "CHFJPY": {
+     "last_tick_ms": 1796419538970,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "CHFNOK": {
+     "last_tick_ms": 1796419539359,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "CHFPLN": {
+     "last_tick_ms": 1796419539095,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "CHFSEK": {
+     "last_tick_ms": 1796419539848,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "CHFSGD": {
+     "last_tick_ms": 1796419537834,
+     "age_h": 51.95,
+     "open_age_h": 0.37,
+     "status": "FRESH"
     },
     "DOGEUSD": {
      "last_tick_ms": 1796419539668,
-     "age_h": 44.65,
-     "open_age_h": 44.65,
+     "age_h": 51.95,
+     "open_age_h": 51.95,
      "status": "STALE",
-     "why": "no tick for 44.65 h of its own open session"
+     "why": "no tick for 51.95 h of its own open session"
     },
     "DOTUSD": {
      "last_tick_ms": 1796419534329,
-     "age_h": 44.65,
-     "open_age_h": 44.65,
+     "age_h": 51.95,
+     "open_age_h": 51.95,
      "status": "STALE",
-     "why": "no tick for 44.65 h of its own open session"
+     "why": "no tick for 51.95 h of its own open session"
     },
     "ETHUSD": {
      "last_tick_ms": 1796419539974,
-     "age_h": 44.65,
-     "open_age_h": 44.65,
+     "age_h": 51.95,
+     "open_age_h": 51.95,
      "status": "STALE",
-     "why": "no tick for 44.65 h of its own open session"
+     "why": "no tick for 51.95 h of its own open session"
+    },
+    "EURAUD": {
+     "last_tick_ms": 1796419539972,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURCAD": {
+     "last_tick_ms": 1796419537834,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURCHF": {
+     "last_tick_ms": 1796419539095,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURCZK": {
+     "last_tick_ms": 1796419538465,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURDKK": {
+     "last_tick_ms": 1796419380122,
+     "age_h": 51.99,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURGBP": {
+     "last_tick_ms": 1796419536326,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURHKD": {
+     "last_tick_ms": 1796419537146,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURHUF": {
+     "last_tick_ms": 1796419536701,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURILS": {
+     "last_tick_ms": 1796419537962,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURJPY": {
+     "last_tick_ms": 1796419533931,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURMXN": {
+     "last_tick_ms": 1796419537933,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURNOK": {
+     "last_tick_ms": 1796419539607,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURNZD": {
+     "last_tick_ms": 1796419537962,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURPLN": {
+     "last_tick_ms": 1796419539482,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURSEK": {
+     "last_tick_ms": 1796419539095,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURSGD": {
+     "last_tick_ms": 1796419537964,
+     "age_h": 51.95,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "EURTRY": {
+     "last_tick_ms": 1796419521955,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURUSD": {
+     "last_tick_ms": 1796419536687,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "EURZAR": {
+     "last_tick_ms": 1796419538441,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPAUD": {
+     "last_tick_ms": 1796419539722,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPCAD": {
+     "last_tick_ms": 1796419538211,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPCHF": {
+     "last_tick_ms": 1796419538211,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPDKK": {
+     "last_tick_ms": 1796419536326,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPHUF": {
+     "last_tick_ms": 1796419539472,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPJPY": {
+     "last_tick_ms": 1796419538970,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPMXN": {
+     "last_tick_ms": 1796419529620,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPNOK": {
+     "last_tick_ms": 1796419537876,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPNZD": {
+     "last_tick_ms": 1796419538211,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPPLN": {
+     "last_tick_ms": 1796419539472,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPSEK": {
+     "last_tick_ms": 1796419537845,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPSGD": {
+     "last_tick_ms": 1796419538213,
+     "age_h": 51.95,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "GBPTRY": {
+     "last_tick_ms": 1796419526994,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPUSD": {
+     "last_tick_ms": 1796419530379,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "GBPZAR": {
+     "last_tick_ms": 1796419529881,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "HKDJPY": {
+     "last_tick_ms": 1796419479441,
+     "age_h": 51.96,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "JPN225": {
+     "last_tick_ms": 1796419539790,
+     "age_h": 51.95,
+     "open_age_h": 0.37,
+     "status": "FRESH"
     },
     "LNKUSD": {
      "last_tick_ms": 1796419536936,
-     "age_h": 44.65,
-     "open_age_h": 44.65,
+     "age_h": 51.95,
+     "open_age_h": 51.95,
      "status": "STALE",
-     "why": "no tick for 44.65 h of its own open session"
+     "why": "no tick for 51.95 h of its own open session"
     },
     "LTCUSD": {
      "last_tick_ms": 1796419539848,
-     "age_h": 44.65,
-     "open_age_h": 44.65,
+     "age_h": 51.95,
+     "open_age_h": 51.95,
      "status": "STALE",
-     "why": "no tick for 44.65 h of its own open session"
+     "why": "no tick for 51.95 h of its own open session"
     },
     "MATICUSD": {
      "last_tick_ms": 1796419520693,
-     "age_h": 44.66,
-     "open_age_h": 44.66,
+     "age_h": 51.95,
+     "open_age_h": 51.95,
      "status": "STALE",
-     "why": "no tick for 44.66 h of its own open session"
+     "why": "no tick for 51.95 h of its own open session"
+    },
+    "MXNJPY": {
+     "last_tick_ms": 1796419536702,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "NAS100": {
+     "last_tick_ms": 1796419539848,
+     "age_h": 51.95,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "NOKJPY": {
+     "last_tick_ms": 1796419538012,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "NOKSEK": {
+     "last_tick_ms": 1796419539099,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "NZDCAD": {
+     "last_tick_ms": 1796419537834,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "NZDCHF": {
+     "last_tick_ms": 1796419532301,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "NZDHUF": {
+     "last_tick_ms": 1796419537834,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "NZDJPY": {
+     "last_tick_ms": 1796419538969,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "NZDSGD": {
+     "last_tick_ms": 1796419537834,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "NZDUSD": {
+     "last_tick_ms": 1796419537752,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "S&PGlobal": {
+     "last_tick_ms": 1796419538213,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "SEKJPY": {
+     "last_tick_ms": 1796419531862,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "SGDJPY": {
+     "last_tick_ms": 1796419538970,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
     },
     "SOLUSD": {
      "last_tick_ms": 1796419539869,
-     "age_h": 44.65,
-     "open_age_h": 44.65,
+     "age_h": 51.95,
+     "open_age_h": 51.95,
      "status": "STALE",
-     "why": "no tick for 44.65 h of its own open session"
+     "why": "no tick for 51.95 h of its own open session"
+    },
+    "US2000": {
+     "last_tick_ms": 1796419539896,
+     "age_h": 51.95,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "US30": {
+     "last_tick_ms": 1796419539829,
+     "age_h": 51.95,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "US500": {
+     "last_tick_ms": 1796419539720,
+     "age_h": 51.95,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "USDCAD": {
+     "last_tick_ms": 1796419537711,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDCHF": {
+     "last_tick_ms": 1796419537834,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDCNH": {
+     "last_tick_ms": 1796419538756,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDCZK": {
+     "last_tick_ms": 1796419538465,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDDKK": {
+     "last_tick_ms": 1796419537962,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDHKD": {
+     "last_tick_ms": 1796419522836,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDHUF": {
+     "last_tick_ms": 1796419537961,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDILS": {
+     "last_tick_ms": 1796419501383,
+     "age_h": 51.96,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDJPY": {
+     "last_tick_ms": 1796419537947,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDMXN": {
+     "last_tick_ms": 1796419536748,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDNOK": {
+     "last_tick_ms": 1796419512632,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDPLN": {
+     "last_tick_ms": 1796419539482,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDSEK": {
+     "last_tick_ms": 1796419539454,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDSGD": {
+     "last_tick_ms": 1796419536450,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDTHB": {
+     "last_tick_ms": 1796419443664,
+     "age_h": 51.97,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDTRY": {
+     "last_tick_ms": 1796419531564,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDX": {
+     "last_tick_ms": 1796419529904,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "USDZAR": {
+     "last_tick_ms": 1796419537267,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
+    },
+    "XAGEUR": {
+     "last_tick_ms": 1796419539753,
+     "age_h": 51.95,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "XAGUSD": {
+     "last_tick_ms": 1796419539967,
+     "age_h": 51.95,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "XAUAUD": {
+     "last_tick_ms": 1796419539970,
+     "age_h": 51.95,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "XAUEUR": {
+     "last_tick_ms": 1796419539970,
+     "age_h": 51.95,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "XAUUSD": {
+     "last_tick_ms": 1796419539970,
+     "age_h": 51.95,
+     "open_age_h": 0.37,
+     "status": "FRESH"
     },
     "XLMUSD": {
      "last_tick_ms": 1796419539598,
-     "age_h": 44.65,
-     "open_age_h": 44.65,
+     "age_h": 51.95,
+     "open_age_h": 51.95,
      "status": "STALE",
-     "why": "no tick for 44.65 h of its own open session"
+     "why": "no tick for 51.95 h of its own open session"
+    },
+    "XNGUSD": {
+     "last_tick_ms": 1796419532926,
+     "age_h": 51.95,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "XPDUSD": {
+     "last_tick_ms": 1796419539974,
+     "age_h": 51.95,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "XPTUSD": {
+     "last_tick_ms": 1796419539974,
+     "age_h": 51.95,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "XTIUSD": {
+     "last_tick_ms": 1796419538891,
+     "age_h": 51.95,
+     "open_age_h": 0.37,
+     "status": "FRESH"
+    },
+    "ZARJPY": {
+     "last_tick_ms": 1796419521349,
+     "age_h": 51.95,
+     "open_age_h": 1.37,
+     "status": "FRESH"
     }
    },
    "status": "STALE",
-   "why": "13 of 13 open symbol(s) have no tick within 2 h of their own session"
+   "why": "13 of 110 open symbol(s) have no tick within 2 h of their own session"
   }
  ]
 }

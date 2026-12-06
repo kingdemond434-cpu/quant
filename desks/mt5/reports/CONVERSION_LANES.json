@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 393.03,
- "generated_utc": "2026-12-06T23:07:42+00:00",
+ "elapsed_s": 343.37,
+ "generated_utc": "2026-12-06T23:28:07+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -209,26 +209,22 @@
     "registry_sandbox": 1869,
     "sandbox_queue": 135
    },
-   "calls": 1,
-   "dropped": {
-    "model_skipped": 10
-   },
+   "calls": 0,
+   "dropped": {},
    "errors": [],
    "exotic_untradable_set_aside": 1222,
    "inputs": 2707,
    "lake": "READ",
-   "llm_queue": 2675,
-   "models": {
-    "hcnsec/MiniMax-M3.1-Flash": 1
-   },
-   "pending": 2675,
+   "llm_queue": 2665,
+   "models": {},
+   "pending": 2665,
    "registry": "READ"
   }
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 84,
-   "outputs": 82
+   "inputs": 86,
+   "outputs": 84
   },
   "math_proposer": {
    "dropped": 8,
@@ -237,7 +233,7 @@
    "proposals": 10
   },
   "near_miss": {
-   "inputs": 393,
+   "inputs": 421,
    "outputs": 26,
    "proposals": 26
   },
@@ -247,7 +243,7 @@
   },
   "translator": {
    "dropped": 80,
-   "inputs": 277462,
+   "inputs": 280127,
    "outputs": 1,
    "proposals": 2
   }

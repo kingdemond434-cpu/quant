@@ -1,6 +1,6 @@
 {
  "source": "formula_library",
- "generated_at": "2026-12-06T22:07:40+00:00",
+ "generated_at": "2026-12-06T23:19:04+00:00",
  "dry_run": false,
  "budget_s": 480.0,
  "family": "formula",
@@ -704,21 +704,21 @@
   "id_rule": "fl_ + sha256(formula_key|symbol|timeframe|horizon)[:24]"
  },
  "pass": {
-  "scanned": 236,
+  "scanned": 237,
   "new": 200,
   "already_charged": 0,
-  "unevaluable": 36,
+  "unevaluable": 37,
   "new_by_library": {
-   "alpha158": 98,
-   "alpha101": 23,
-   "gtja191": 79
+   "alpha101": 35,
+   "gtja191": 68,
+   "alpha158": 97
   },
   "unevaluable_by_reason": {
-   "mostly_nan": 24,
-   "z_never_reaches_entry": 12
+   "constant": 1,
+   "mostly_nan": 31,
+   "z_never_reaches_entry": 5
   },
   "symbols_with_new_cells": [
-   "ADAUSD",
    "AUDCAD",
    "AUDCHF",
    "AUDJPY",
@@ -731,16 +731,13 @@
    "BTCUSD",
    "CA60",
    "CADCHF",
-   "CADJPY",
    "CHFJPY",
-   "CHINAH",
    "COFARA",
    "COFROB",
    "CORN",
    "COTTON",
    "DOGEUSD",
    "DOTUSD",
-   "E35",
    "EOSUSD",
    "ETHUSD",
    "EURAUD",
@@ -752,16 +749,13 @@
    "EURUSD",
    "EUSTX50",
    "FRA40",
-   "GBPAUD",
    "GBPCAD",
    "GBPCHF",
    "GBPJPY",
    "GBPNZD",
    "GBPUSD",
    "GER40",
-   "HK50",
    "JPN225",
-   "LNKUSD",
    "LTCUSD",
    "MATICUSD",
    "NAS100",
@@ -772,11 +766,9 @@
    "NZDUSD",
    "SOLUSD",
    "SOYBEAN",
-   "SUGAR",
    "SUGARRAW",
    "UK100",
    "UKCOCOA",
-   "UKGILT",
    "US2000",
    "US30",
    "US500",
@@ -790,21 +782,21 @@
    "XAGEUR",
    "XAGUSD",
    "XALUSD",
-   "XAUAUD",
+   "XAUEUR",
+   "XAUUSD",
    "XBRUSD",
+   "XCUUSD",
    "XLMUSD",
-   "XNIUSD",
+   "XNGUSD",
    "XPBUSD",
    "XPDUSD",
-   "XPTUSD",
-   "XTIUSD",
-   "XZNUSD"
+   "XPTUSD"
   ],
-  "stop": "budget_spent",
-  "cursor_from": "fl_21164b5e76e661c3cd09c63b",
-  "cursor_to": "fl_21fb7297d9427c2255ba2efb",
+  "stop": "deadline_reserve",
+  "cursor_from": "fl_21fb7297d9427c2255ba2efb",
+  "cursor_to": "fl_22ff67bfaa3fba0fe9b67f08",
   "donate_chunk": 100,
-  "chunk_s": 247.4,
+  "chunk_s": 171.4,
   "rule": "every donated cell is charged as a trial once, through family_donation's per-family tests_run (post chart x session expansion); a cell already in its ledger is skipped, never re-offered and never charged twice"
  },
  "donation": {
@@ -823,17 +815,17 @@
    "formula": 0
   },
   "files": [
-   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261206_2210_formula.json",
-   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261206_2213_formula.json"
+   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261206_2321_formula.json",
+   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261206_2323_formula.json"
   ]
  },
  "trials_charged": 200,
  "charged_by_library": {
-  "alpha101": 918,
-  "alpha158": 3252,
-  "gtja191": 3043
+  "alpha101": 953,
+  "alpha158": 3349,
+  "gtja191": 3111
  },
- "seconds": 483.6,
+ "seconds": 430.4,
  "volume_proxy": "every formula reading VOLUME/$volume reads the broker's TICK count (Fusion publishes no exchange volume); the cell's lineage carries volume_proxy='tick'",
  "live_yield": "UNMEASURED until the gauntlet judges the donated cells on the box's own bars"
 }
