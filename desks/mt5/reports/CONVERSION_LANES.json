@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 1532.45,
- "generated_utc": "2026-12-06T08:42:55+00:00",
+ "elapsed_s": 2189.94,
+ "generated_utc": "2026-12-06T09:09:22+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -113,17 +113,14 @@
    "blocks_written": 2,
    "seats": {
     "deepseek": {
-     "compiled_rows": 63,
+     "compiled_rows": 0,
      "died_of": {
       "DEAD_DATA": 19,
       "DUPLICATE": 3,
       "EXOTIC_UNIVERSE": 21
      },
      "judged": 148,
-     "not_testable": {
-      "DEFAULTS_ONLY": 15,
-      "PROSE_ONLY": 3
-     },
+     "not_testable": {},
      "producer_keys": [
       "deepseek",
       "deepseek_cycle",
@@ -131,15 +128,15 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 45
+     "testable_rows": 0
     },
     "kimi_hunt": {
-     "compiled_rows": 166,
+     "compiled_rows": 231,
      "died_of": "UNMEASURED",
      "judged": 1,
      "not_testable": {
-      "DEFAULTS_ONLY": 39,
-      "PROSE_ONLY": 8
+      "DEFAULTS_ONLY": 55,
+      "PROSE_ONLY": 11
      },
      "producer_keys": [
       "kimi",
@@ -149,7 +146,7 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 119
+     "testable_rows": 165
     }
    }
   },
@@ -158,10 +155,10 @@
    "calls": 0,
    "context": {
     "canonicals": 0,
-    "columns": 28,
+    "columns": 0,
     "status": "READ",
-    "targets": 4,
-    "yields": 53
+    "targets": 0,
+    "yields": 0
    },
    "dropped": {
     "alt_not_offered": 0,
@@ -189,11 +186,9 @@
   "near_miss": {
    "calls": 0,
    "exotic_untradable_set_aside": 0,
-   "parents": 17,
+   "parents": 0,
    "roster": "READ",
-   "skipped": {
-    "budget": 17
-   }
+   "skipped": {}
   },
   "redundancy_critic": {
    "model": "none (deterministic by design)",
@@ -208,7 +203,7 @@
   },
   "translator": {
    "by_input": {
-    "compiler_prose": 3893,
+    "compiler_prose": 4063,
     "registry_sandbox": 1869,
     "sandbox_queue": 108
    },
@@ -216,18 +211,18 @@
    "dropped": {},
    "errors": [],
    "exotic_untradable_set_aside": 1222,
-   "inputs": 5870,
+   "inputs": 6040,
    "lake": "READ",
-   "llm_queue": 5838,
+   "llm_queue": 6008,
    "models": {},
-   "pending": 5838,
+   "pending": 6008,
    "registry": "READ"
   }
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 50,
-   "outputs": 48
+   "inputs": 52,
+   "outputs": 50
   },
   "math_proposer": {
    "dropped": 8,
@@ -246,7 +241,7 @@
   },
   "translator": {
    "dropped": 62,
-   "inputs": 168548,
+   "inputs": 174556,
    "outputs": 0,
    "proposals": 0
   }
