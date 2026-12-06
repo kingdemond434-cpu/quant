@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 5018.4,
- "generated_utc": "2026-12-05T22:14:55+00:00",
+ "elapsed_s": 5257.82,
+ "generated_utc": "2026-12-05T23:18:03+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -114,7 +114,11 @@
    "seats": {
     "deepseek": {
      "compiled_rows": 0,
-     "died_of": "UNMEASURED",
+     "died_of": {
+      "DEAD_DATA": 19,
+      "DUPLICATE": 3,
+      "EXOTIC_UNIVERSE": 21
+     },
      "judged": 148,
      "not_testable": {},
      "producer_keys": [
@@ -127,13 +131,10 @@
      "testable_rows": 0
     },
     "kimi_hunt": {
-     "compiled_rows": 21,
+     "compiled_rows": 0,
      "died_of": "UNMEASURED",
      "judged": 1,
-     "not_testable": {
-      "DEFAULTS_ONLY": 5,
-      "PROSE_ONLY": 1
-     },
+     "not_testable": {},
      "producer_keys": [
       "kimi",
       "kimi_hunt",
@@ -142,7 +143,7 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 15
+     "testable_rows": 0
     }
    }
   },
@@ -182,10 +183,10 @@
   "near_miss": {
    "calls": 0,
    "exotic_untradable_set_aside": 0,
-   "parents": 14,
+   "parents": 81,
    "roster": "READ",
    "skipped": {
-    "budget": 14
+    "budget": 25
    }
   },
   "redundancy_critic": {
@@ -201,7 +202,6 @@
   },
   "translator": {
    "by_input": {
-    "compiler_prose": 704,
     "registry_sandbox": 1869,
     "sandbox_queue": 108
    },
@@ -209,11 +209,11 @@
    "dropped": {},
    "errors": [],
    "exotic_untradable_set_aside": 1222,
-   "inputs": 2681,
+   "inputs": 1977,
    "lake": "READ",
-   "llm_queue": 2641,
+   "llm_queue": 1945,
    "models": {},
-   "pending": 2641,
+   "pending": 1945,
    "registry": "READ"
   }
  },
@@ -229,7 +229,7 @@
    "proposals": 10
   },
   "near_miss": {
-   "inputs": 173,
+   "inputs": 240,
    "outputs": 26,
    "proposals": 26
   },
@@ -239,7 +239,7 @@
   },
   "translator": {
    "dropped": 62,
-   "inputs": 126106,
+   "inputs": 125410,
    "outputs": 0,
    "proposals": 0
   }
