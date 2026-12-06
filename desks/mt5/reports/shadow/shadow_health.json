@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T12:49:55+00:00",
-  "configured_sleeves": 1772,
-  "represented_sleeves": 1772,
+  "updated_at": "2026-12-06T13:12:50+00:00",
+  "configured_sleeves": 1770,
+  "represented_sleeves": 1770,
   "certified_sleeves_total": 6337,
   "certified_canon_total": 13662,
   "certified_excluded": {
@@ -12,18 +12,18 @@
   },
   "certified_non_exotic_total": 6337,
   "clock_rotation": {
-    "at": "2026-12-06T12:37:15+00:00",
-    "n_clocks": 6075,
-    "reached_this_pass": 12,
-    "rows_reached": 12,
+    "at": "2026-12-06T13:08:48+00:00",
+    "n_clocks": 6072,
+    "reached_this_pass": 345,
+    "rows_reached": 345,
     "pass_complete": false,
-    "never_evaluated": 3539,
+    "never_evaluated": 3191,
     "budget_s": 600.0,
-    "elapsed_s": 792.7,
-    "est_passes_per_full_rotation": 507,
-    "oldest_age_h": 454.59,
-    "median_age_h": 75.483,
-    "next_cursor_symbol": "NZDCAD",
+    "elapsed_s": 605.7,
+    "est_passes_per_full_rotation": 18,
+    "oldest_age_h": 455.116,
+    "median_age_h": 38.51,
+    "next_cursor_symbol": "NZDJPY",
     "priority_source": "FORWARD_SLOT_RANKER.json at 2026-12-06T08:53:06.075832+00:00 (1612 ranked clocks)",
     "excluded": {
       "exotic": {
@@ -42,30 +42,30 @@
     "n_missing": 0,
     "missing_by_reason": {}
   },
-  "forward_clocks_total": 1772,
+  "forward_clocks_total": 1770,
   "certificate_basis": "reports/UNIVERSAL_SURVIVORS.json exact ten-gate policy",
-  "n_distinct_param_hashes": 853,
+  "n_distinct_param_hashes": 844,
   "n_mechanisms": 18,
-  "retired_shadow_sleeves": 132,
+  "retired_shadow_sleeves": 148,
   "quarantined_uncertified_candidates": 0,
-  "sleeves_with_forward_trades": 493,
+  "sleeves_with_forward_trades": 490,
   "zero_trade_clocks": {
-    "count": 1279,
+    "count": 1280,
     "by_status": {
-      "ACTIVE": 31,
+      "ACTIVE": 24,
       "BLOCKED_NO_BARS": 1,
       "BLOCKED_SLEEVE_ERROR": 1,
       "HELD_REVIVED_UNCERTIFIED": 2,
       "HELD_SPREAD_UNMEASURED": 17,
       "IDENTITY_BROKEN": 473,
-      "PROMOTION CANDIDATE": 754
+      "PROMOTION CANDIDATE": 762
     },
-    "age_measured": 1279,
-    "median_age_days": 3.796,
+    "age_measured": 1280,
+    "median_age_days": 3.812,
     "mature_14d_without_trade": 85,
-    "fresh_attempts": 62,
-    "naturally_inactive": 7,
-    "suppressed_or_unproven": 1272,
+    "fresh_attempts": 49,
+    "naturally_inactive": 0,
+    "suppressed_or_unproven": 1280,
     "suppressed_examples": [
       "UNKNOWN",
       "UNKNOWN",
@@ -110,93 +110,107 @@
     ],
     "rule": "zero trades is not automatically a plumbing failure: blocked statuses name a repair; only ACTIVE + fresh attempt + valid bar source + no current error is natural inactivity. An ACTIVE clock older than 14 days is a low-frequency/selection finding routed to forward exploitation; no synthetic or backdated trade is ever created"
   },
-  "evidence_blocked_sleeves": 1272,
+  "evidence_blocked_sleeves": 1280,
   "missing_sleeves": [
-    "4433 certified sleeve(s)"
+    "4419 certified sleeve(s)"
   ],
   "errors": {},
-  "seconds": 1779.369,
+  "seconds": 1058.083,
   "stage_seconds": {
     "scalp_bar_refresh": 0.0,
-    "external_state_reconcile": 3.3,
-    "legacy_shadow": 1038.3,
-    "scalp_shadow": 254.5,
-    "qquant_shadow": 119.7,
-    "exotic_archive": 270.9,
-    "promoter": 0.0
+    "external_state_reconcile": 2.6,
+    "legacy_shadow": 813.9,
+    "scalp_shadow": 6.1,
+    "qquant_shadow": 1.7,
+    "exotic_archive": 46.4,
+    "promoter": 180.4
   },
   "engine_profile": {
-    "seconds": 1009.3,
-    "rows_timed": 12,
+    "seconds": 799.5,
+    "rows_timed": 345,
     "phase_seconds": {
-      "backtest": 7.5,
-      "fetch": 192.7,
-      "resolve": 4.8,
-      "signals": 6.6
+      "backtest": 5.8,
+      "fetch": 92.3,
+      "resolve": 0.0,
+      "signals": 10.5
     },
     "phase_calls": {
-      "backtest": 12,
+      "backtest": 16,
       "fetch": 2,
-      "resolve": 12,
-      "signals": 12
+      "resolve": 16,
+      "signals": 16
     },
     "reused": {},
     "family_seconds": {
-      "clock_transition": 442.2,
-      "overnight_gap_decay": 335.5
+      "clock_transition": 600.9,
+      "formula": 1.7,
+      "mass_screen_clock": 0.0,
+      "overnight_gap_decay": 0.0
     },
     "chart_seconds": {
-      "M15": 442.2,
-      "H1": 335.5
+      "M15": 561.5,
+      "H1": 41.1
     },
     "slowest_rows": [
       {
-        "key": "NZDCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-        "seconds": 294.94
+        "key": "NZDJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+        "seconds": 86.65
       },
       {
-        "key": "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=1",
-        "seconds": 180.3
+        "key": "NZDJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+        "seconds": 48.87
       },
       {
-        "key": "NZDCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-        "seconds": 82.64
+        "key": "NZDJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+        "seconds": 46.92
       },
       {
-        "key": "NZDCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-        "seconds": 64.62
+        "key": "NZDJPY.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
+        "seconds": 43.61
       },
       {
-        "key": "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=4",
-        "seconds": 52.76
+        "key": "NZDJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+        "seconds": 41.51
       },
       {
-        "key": "NZDCAD.overnight_gap_decay.asia#regime=low_vol_representation=cross_asset_session=asia",
-        "seconds": 43.89
+        "key": "NZDJPY.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+        "seconds": 40.09
       },
       {
-        "key": "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=2",
-        "seconds": 35.11
+        "key": "NZDJPY.clock_transition.asia#hold_bars=1_label=broker_rollover_lead_bars=2_mode=out_of_session=asia_stamp_hour=0",
+        "seconds": 39.2
       },
       {
-        "key": "NZDCAD.overnight_gap_decay.asia#regime=high_vol_selector=asia",
-        "seconds": 5.79
+        "key": "NZDJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+        "seconds": 36.73
       },
       {
-        "key": "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=64",
-        "seconds": 5.78
+        "key": "NZDJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+        "seconds": 36.3
       },
       {
-        "key": "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=32",
-        "seconds": 5.46
+        "key": "NZDJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
+        "seconds": 32.74
       },
       {
-        "key": "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=8",
-        "seconds": 4.08
+        "key": "NZDJPY.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+        "seconds": 32.7
       },
       {
-        "key": "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=16",
-        "seconds": 2.37
+        "key": "NZDJPY.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+        "seconds": 29.32
+      },
+      {
+        "key": "NZDJPY.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+        "seconds": 29.25
+      },
+      {
+        "key": "NZDJPY.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+        "seconds": 15.42
+      },
+      {
+        "key": "NZDJPY.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+        "seconds": 15.3
       }
     ]
   },
@@ -207,8 +221,6 @@
     "AUDCAD.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
     "AUDCAD.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1",
     "AUDCAD.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-    "AUDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
-    "AUDCHF.carry.asia@M15#input_symbol=AUDCHF_session=asia",
     "AUDCHF.carry.asia@M15#input_symbol=CHFNOK_require_quiet=True_session=asia",
     "AUDCHF.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
     "AUDCHF.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -435,23 +447,6 @@
     "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
     "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
     "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
-    "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0",
-    "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=1",
-    "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=0",
-    "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=4_hour=19_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
-    "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_regime=low_vol_stop_atr=2.5_thr=0.0_weekday=4",
-    "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_session=asia_stop_atr=2.5_thr=0.0_weekday=4",
-    "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_stop_atr=1.0_thr=0.0_weekday=4",
-    "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=4",
-    "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=1",
-    "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=128",
-    "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=16",
-    "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=2",
-    "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=32",
-    "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=4",
-    "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=64",
-    "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=8",
     "NZDCHF.clock_transition.asia#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
     "NZDCHF.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
     "NZDCHF.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -478,30 +473,10 @@
     "NZDCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
     "NZDCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
     "NZDCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
     "NZDCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
     "NZDCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
     "NZDCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
     "NZDCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
     "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_base_params={}_dows=[0]_symbol=CADCHF",
     "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=asia_symbol=CHFDKK",
     "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=asia_symbol=GBPZAR",
@@ -531,7 +506,6 @@
     "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
     "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
     "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
     "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
     "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0",
     "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=1",
@@ -553,8 +527,6 @@
     "NZDCHF.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=64",
     "NZDCHF.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=8",
     "NZDCHF.overnight_gap_decay.asia#regime=low_vol_representation=macro",
-    "NZDCHF.overnight_gap_decay.asia#representation=price_only_session=overlap",
-    "NZDCHF.overnight_gap_decay.asia#session=asia",
     "XAGEUR.pca_residual.asia@M5#factor_symbols=['ETHUSD', 'BTCUSD', 'EURCHF', 'EURJPY', 'GBPUSD', 'USDCAD', 'EURUSD', 'GBPAUD']_session=ny",
     "XAUUSD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
     "XAUUSD.london_am@M15#atr_n=20_rr=3.0_session=london",
@@ -895,49 +867,7 @@
     "NZDCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
     "NZDCHF.overnight_gap_decay.asia#regime=low_vol_representation=macro",
     "NZDCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-    "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=4_hour=19_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
-    "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_session=asia_stop_atr=2.5_thr=0.0_weekday=4",
-    "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=4",
-    "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_stop_atr=1.0_thr=0.0_weekday=4",
-    "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=16",
-    "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_regime=low_vol_stop_atr=2.5_thr=0.0_weekday=4",
-    "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=64",
-    "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=1",
-    "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=8",
-    "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=4",
-    "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=32",
-    "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
-    "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=1",
-    "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=0",
-    "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=128",
-    "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=2",
-    "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0",
-    "AUDCHF.carry.asia@M15#input_symbol=AUDCHF_session=asia",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
-    "AUDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
-    "NZDCHF.overnight_gap_decay.asia#session=asia",
-    "NZDCHF.overnight_gap_decay.asia#representation=price_only_session=overlap",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-    "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "NZDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1"
+    "NZDCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1"
   ],
   "live_exposure_aliases": {},
   "status": "ENROLMENT_GAP"
