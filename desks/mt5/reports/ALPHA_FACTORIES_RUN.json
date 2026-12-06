@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T07:32:44+00:00",
+ "generated_at": "2026-12-06T08:37:21+00:00",
  "budget_s": 420.0,
  "dry_run": false,
  "family": "formula",
@@ -9,23 +9,31 @@
    "seat": "gplearn_factory",
    "symbols": [
     {
-     "symbol": "FRA40",
-     "found": 8,
-     "donated": 8,
+     "symbol": "GBPCHF",
+     "found": 7,
+     "donated": 7,
      "programs_evaluated": 900,
      "episodes": null,
      "rows": 2000
     },
     {
-     "symbol": "GBPAUD",
-     "found": 5,
-     "donated": 5,
-     "programs_evaluated": 600,
+     "symbol": "GBPJPY",
+     "found": 4,
+     "donated": 4,
+     "programs_evaluated": 1500,
      "episodes": null,
      "rows": 2000
     },
     {
-     "symbol": "GBPCAD",
+     "symbol": "GBPNZD",
+     "found": 8,
+     "donated": 8,
+     "programs_evaluated": 300,
+     "episodes": null,
+     "rows": 2000
+    },
+    {
+     "symbol": "GBPUSD",
      "found": 8,
      "donated": 8,
      "programs_evaluated": 300,
@@ -33,59 +41,67 @@
      "rows": 2000
     }
    ],
-   "cells": 21,
-   "trials": 21,
+   "cells": 27,
+   "trials": 27,
    "status": "RAN"
   },
   "alphagen": {
    "seat": "alphagen_factory",
    "symbols": [
     {
-     "symbol": "UKGILT",
+     "symbol": "USDCHF",
      "found": 10,
      "donated": 10,
      "programs_evaluated": null,
-     "episodes": 63,
+     "episodes": 62,
      "rows": null
     },
     {
-     "symbol": "US2000",
+     "symbol": "USDJPY",
      "found": 10,
      "donated": 10,
      "programs_evaluated": null,
-     "episodes": 70,
+     "episodes": 49,
      "rows": null
     },
     {
-     "symbol": "US30",
-     "found": 10,
-     "donated": 10,
+     "symbol": "USDX",
+     "found": 7,
+     "donated": 7,
      "programs_evaluated": null,
-     "episodes": 61,
+     "episodes": 46,
      "rows": null
     },
     {
-     "symbol": "US500",
+     "symbol": "UST05Y",
      "found": 10,
      "donated": 10,
      "programs_evaluated": null,
-     "episodes": 61,
+     "episodes": 72,
      "rows": null
     },
     {
-     "symbol": "USCOCOA",
+     "symbol": "UST10Y",
      "found": 10,
      "donated": 10,
      "programs_evaluated": null,
-     "episodes": 67,
+     "episodes": 72,
      "rows": null
     },
     {
-     "symbol": "USDCAD",
+     "symbol": "WHEAT",
      "found": 10,
      "donated": 10,
      "programs_evaluated": null,
-     "episodes": 54,
+     "episodes": 58,
+     "rows": null
+    },
+    {
+     "symbol": "XAGEUR",
+     "found": 10,
+     "donated": 3,
+     "programs_evaluated": null,
+     "episodes": 78,
      "rows": null
     }
    ],
@@ -142,66 +158,66 @@
   "alpha101_alpha054",
   "alpha101_alpha101"
  ],
- "horizon": 8,
+ "horizon": 24,
  "alphagen_policy": {
-  "baseline": -0.0,
-  "episodes": 89363,
+  "baseline": -0.014879,
+  "episodes": 100744,
   "top_tokens": [
    [
+    "leaf:activity",
+    7.754808915965026
+   ],
+   [
     "op:LEAF",
-    8.0
-   ],
-   [
-    "op:sub",
-    8.0
-   ],
-   [
-    "leaf:flow",
-    8.0
+    7.736171776641127
    ],
    [
     "leaf:high",
-    8.0
+    7.69300171599363
    ],
    [
-    "leaf:activity",
-    8.0
+    "op:sub",
+    7.26866527857776
    ],
    [
     "op:div",
-    7.249349172383866
+    6.792530593130952
+   ],
+   [
+    "leaf:flow",
+    6.092844812529976
    ],
    [
     "leaf:lib:alpha101_alpha006",
-    1.334777072567732
-   ],
-   [
-    "leaf:lib:alpha158_WVMA20",
-    1.110165033018919
+    1.6367280709107732
    ],
    [
     "leaf:lib:alpha101_alpha012",
-    1.0017499474343492
+    1.1349826493082746
    ],
    [
     "op:corr",
-    0.9502935961189388
+    1.0036275094075426
+   ],
+   [
+    "leaf:lib:alpha158_WVMA20",
+    0.8610797006051122
    ],
    [
     "leaf:lib:alpha101_alpha023",
-    0.6873774897534273
+    0.7105909696846258
    ],
    [
     "leaf:lib:alpha158_CORR20",
-    0.678655476093973
+    0.566266891520977
    ]
   ]
  },
  "alphalens": {
-  "tearsheets": 81,
-  "median_abs_ic_h8": 0.03666,
+  "tearsheets": 94,
+  "median_abs_ic_h8": 0.03075,
   "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen"
  },
- "cells_total": 81,
- "seconds": 373.2
+ "cells_total": 87,
+ "seconds": 393.3
 }

@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-06T07:35:34.725720+00:00",
- "n_live": 286,
+ "generated_utc": "2026-12-06T08:37:11.512855+00:00",
+ "n_live": 288,
  "rows": {
   "AUDCAD.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
   "AUDCAD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
@@ -273,6 +273,8 @@
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=48_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
+  "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
+  "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
   "XAGEUR.pca_residual.asia@M5#factor_symbols=['ETHUSD', 'BTCUSD', 'EURCHF', 'EURJPY', 'GBPUSD', 'USDCAD', 'EURUSD', 'GBPAUD']_session=ny": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
   "XAUUSD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
