@@ -1,26 +1,26 @@
 {
- "at": "2026-12-06T09:57:15+00:00",
+ "at": "2026-12-06T10:27:14+00:00",
  "ladder": {
   "counts": "first terminal verdicts (JUDGING_RATE verdicts.first_terminal_counts.24h)",
   "floor_now": 100000,
   "next_floor": 200000,
-  "measured_rate_24h": 53279.0,
-  "per_core": 8879.8,
+  "measured_rate_24h": 55826.0,
+  "per_core": 9304.3,
   "per_core_basis": "first verdicts / day / reserved judge core",
   "met": false,
   "raised_this_pass": false,
-  "gap_per_day": 46721.0,
+  "gap_per_day": 44174.0,
   "judged_cells_per_day": null,
   "required_per_hour": 4166.7,
   "required_per_hour_per_core_at_ceiling": 320.5,
   "rule": "floor_now rises to next_floor when measured_rate_24h >= floor_now; 100k -> 200k -> 300k -> +100k; floors never fall"
  },
  "before": {
-  "first_verdicts_24h": 53279.0,
-  "first_verdicts_per_day_7d": 8089.1,
-  "changed_verdicts_24h": 169219.0,
-  "created_24h": 193775.0,
-  "created_per_day_7d": 33443.7,
+  "first_verdicts_24h": 55826.0,
+  "first_verdicts_per_day_7d": 8453.0,
+  "changed_verdicts_24h": 176873.0,
+  "created_24h": 196550.0,
+  "created_per_day_7d": 33941.3,
   "judged_cells_last_sweep": null,
   "last_sweep_s": 2118.6,
   "judged_cells_per_day": null,
@@ -30,17 +30,17 @@
   "cores": {
    "n_cpus": 18.0,
    "reserved": 6,
-   "judge_busy_sampled": 0.98,
-   "others_busy_sampled": 15.38,
-   "idle_sampled": 1.64,
-   "judge_tree_avg_this_sweep": 0.94,
+   "judge_busy_sampled": 0.91,
+   "others_busy_sampled": 13.27,
+   "idle_sampled": 3.82,
+   "judge_tree_avg_this_sweep": 0.93,
    "samples": "JUDGING_THROUGHPUT.box and JUDGE_STALL.cores_idle: two 1-s instants; judge_tree_avg = GAUNTLET_HEARTBEAT tree.cpu_s / run wall"
   },
-  "reservation_utilisation": 0.164,
+  "reservation_utilisation": 0.151,
   "time_split": {
-   "plan_s": null,
+   "plan_s": 779.5,
    "cache_prune_s": 14.2,
-   "cache_prune_share_of_plan": null,
+   "cache_prune_share_of_plan": 0.018,
    "plan_stat_share": 0,
    "plan_unlink_share": 0,
    "plan_steps": {
@@ -48,10 +48,13 @@
     "docket_grouping": 79.1,
     "gate0": 88.5,
     "preflight": 140.2,
-    "cache_prune": 14.2
+    "cache_prune": 14.2,
+    "order": 362.7,
+    "yield_allocation": 35.5,
+    "prewarm": 0.5
    },
-   "phase_now": "plan",
-   "phase_now_elapsed_s": 601.0,
+   "phase_now": "merge_and_publish",
+   "phase_now_elapsed_s": 1464.4,
    "prewarm_main_thread_waiting_share": null,
    "prewarm_write_bytes": null,
    "build_vs_evaluate": "UNMEASURED",
@@ -67,17 +70,23 @@
   },
   "never_judged_in_sweep_docket": null,
   "per_core": {
-   "first_verdicts_per_day_per_reserved_core": 8879.8,
-   "first_verdicts_per_day_per_busy_core": 54090.4,
+   "first_verdicts_per_day_per_reserved_core": 9304.3,
+   "first_verdicts_per_day_per_busy_core": 61686.2,
    "judged_cells_per_day_per_reserved_core": null,
    "judged_cells_per_day_per_busy_core": null
   },
   "elastic": "UNMEASURED"
  },
  "after_estimate": {
+  "prune_scandir": {
+   "saved_s_per_sweep": 0.0,
+   "sweep_speedup": 1.0,
+   "method": "plan_s x the plan's wall-profile share in external_gauntlet main's stat() (the per-file stat DirEntry.stat removes; unlink stays)",
+   "where": "SEAL_CLEAR patch (external_gauntlet.py is sealed)"
+  },
   "elastic_cores": {
    "granted_cores_at_sample": 6,
-   "usable_cores": 0.98,
+   "usable_cores": 0.91,
    "speedup": 1.0,
    "method": "granted = clamp(n - 2 live reserve - others busy, 6, floor(0.75 n)); usable = granted x measured reservation fill (judge busy / 6); speedup = usable / judge busy, on the two sampled instants",
    "full_borrow_speedup_bound": 2.167
@@ -86,7 +95,7 @@
   "combined_speedup": 1.0,
   "first_verdicts_per_day_after": {
    "compute_bound": null,
-   "supply_bound_steady_state": 193775.0,
+   "supply_bound_steady_state": 196550.0,
    "backlog_unjudged": 1168662,
    "estimate": null,
    "method": "without the reorder and with today's docket: measured first verdicts x the combined speedup. With the reorder applied and a docket whose never-judged tier is as deep as the sweep's reach, first verdicts approach the compute bound until the coverage backlog drains, then the creation rate"

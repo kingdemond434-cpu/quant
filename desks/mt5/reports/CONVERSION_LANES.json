@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 2189.94,
- "generated_utc": "2026-12-06T09:09:22+00:00",
+ "elapsed_s": 531.93,
+ "generated_utc": "2026-12-06T10:18:20+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -131,12 +131,12 @@
      "testable_rows": 0
     },
     "kimi_hunt": {
-     "compiled_rows": 231,
+     "compiled_rows": 126,
      "died_of": "UNMEASURED",
      "judged": 1,
      "not_testable": {
-      "DEFAULTS_ONLY": 55,
-      "PROSE_ONLY": 11
+      "DEFAULTS_ONLY": 30,
+      "PROSE_ONLY": 6
      },
      "producer_keys": [
       "kimi",
@@ -146,7 +146,7 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 165
+     "testable_rows": 90
     }
    }
   },
@@ -154,11 +154,11 @@
    "accepted": 0,
    "calls": 0,
    "context": {
-    "canonicals": 0,
-    "columns": 0,
+    "canonicals": 12,
+    "columns": 28,
     "status": "READ",
-    "targets": 0,
-    "yields": 0
+    "targets": 4,
+    "yields": 53
    },
    "dropped": {
     "alt_not_offered": 0,
@@ -203,7 +203,7 @@
   },
   "translator": {
    "by_input": {
-    "compiler_prose": 4063,
+    "compiler_prose": 14360,
     "registry_sandbox": 1869,
     "sandbox_queue": 108
    },
@@ -211,18 +211,18 @@
    "dropped": {},
    "errors": [],
    "exotic_untradable_set_aside": 1222,
-   "inputs": 6040,
+   "inputs": 16337,
    "lake": "READ",
-   "llm_queue": 6008,
+   "llm_queue": 16305,
    "models": {},
-   "pending": 6008,
+   "pending": 16305,
    "registry": "READ"
   }
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 52,
-   "outputs": 50
+   "inputs": 54,
+   "outputs": 52
   },
   "math_proposer": {
    "dropped": 8,
@@ -241,7 +241,7 @@
   },
   "translator": {
    "dropped": 62,
-   "inputs": 174556,
+   "inputs": 190861,
    "outputs": 0,
    "proposals": 0
   }
