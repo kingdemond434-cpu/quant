@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 932.31,
- "generated_utc": "2026-12-06T18:37:51+00:00",
+ "elapsed_s": 1138.27,
+ "generated_utc": "2026-12-06T18:57:54+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -207,11 +207,9 @@
     "registry_sandbox": 1869,
     "sandbox_queue": 108
    },
-   "calls": 1,
+   "calls": 0,
    "dropped": {},
-   "errors": [
-    "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m88846k0ebj8cv2krsrpxj41` service tier `on_demand` on to"
-   ],
+   "errors": [],
    "exotic_untradable_set_aside": 1222,
    "inputs": 2317,
    "lake": "READ",
@@ -223,8 +221,8 @@
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 72,
-   "outputs": 70
+   "inputs": 74,
+   "outputs": 72
   },
   "math_proposer": {
    "dropped": 8,
@@ -243,7 +241,7 @@
   },
   "translator": {
    "dropped": 70,
-   "inputs": 258967,
+   "inputs": 261252,
    "outputs": 1,
    "proposals": 2
   }
