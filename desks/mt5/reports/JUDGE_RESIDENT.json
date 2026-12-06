@@ -27,7 +27,7 @@
   "outcome": "TOOK_TURN",
   "at_utc": "2026-12-05T04:42:52+00:00"
  },
- "heartbeat_utc": "2026-12-06T20:19:58+00:00",
+ "heartbeat_utc": "2026-12-06T20:35:00+00:00",
  "sweep_phase": {
   "pid": 9852,
   "sweep_started_utc": "2026-12-06T19:39:41+00:00",
@@ -101,22 +101,27 @@
      }
     },
     "build_shards": {
-     "samples": 139,
+     "samples": 223,
      "top": [
       {
        "stack": "threading.py:wait:373 < threading.py:wait:669 < _base.py:wait:299 < run_sharded_gauntlet.py:_admitted_wave:282 < run_sharded_gauntlet.py:dispatch:1468 < run_sharded_gauntlet.py:_timed_dispatch:4254",
-       "n": 139,
-       "share": 1.0
+       "n": 152,
+       "share": 0.682
+      },
+      {
+       "stack": "threading.py:wait:369 < _base.py:result:445 < run_sharded_gauntlet.py:_admitted_wave:283 < run_sharded_gauntlet.py:dispatch:1468 < run_sharded_gauntlet.py:_timed_dispatch:4254 < external_gauntlet.py:_run_shards:5788",
+       "n": 71,
+       "share": 0.318
       }
      ],
      "process": {
-      "cpu_s": 62.9,
-      "page_faults": 2875488.0,
-      "read_bytes": 18062.0,
-      "write_bytes": 173237.0,
-      "sampled_s": 1380.0,
+      "cpu_s": 86.7,
+      "page_faults": 3954566.0,
+      "read_bytes": 29305.0,
+      "write_bytes": 269465.0,
+      "sampled_s": 2220.0,
       "rss_mb_max": 4966.9,
-      "cpu_share_of_wall": 0.046
+      "cpu_share_of_wall": 0.039
      }
     }
    }
@@ -124,15 +129,15 @@
   "shards": {
    "phase": "build",
    "total": 18,
-   "started": 17,
-   "done_ok": 9,
+   "started": 18,
+   "done_ok": 15,
    "failed": 0,
    "retries": 0,
-   "running": 8,
-   "last_finish_epoch": 1796588356.996129,
-   "last_finish_utc": "2026-12-06T20:19:16+00:00",
-   "longest_shard_s": 1115.1,
-   "seconds_since_last_finish": 41.7,
+   "running": 3,
+   "last_finish_epoch": 1796588784.011046,
+   "last_finish_utc": "2026-12-06T20:26:24+00:00",
+   "longest_shard_s": 1527.5,
+   "seconds_since_last_finish": 516.3,
    "stalled_hint": false,
    "stalled_hint_authority": "report_only"
   }
