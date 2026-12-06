@@ -9,22 +9,18 @@
     "procs":  {
                   "fail.MT5-MoatRecorder":  {
                                                 "cpu":  1,
-                                                "at":  "2026-12-06T19:20:12.4070421+01:00"
+                                                "at":  "2026-12-06T19:50:11.0830879+01:00"
                                             },
                   "shadow_cycle.tree2.18312":  {
-                                                   "cpu":  4.625,
-                                                   "at":  "2026-12-06T19:20:12.4070421+01:00"
-                                               },
-                  "external_gauntlet.tree2.32564":  {
-                                                        "cpu":  150.609375,
-                                                        "at":  "2026-12-06T19:20:12.4070421+01:00"
-                                                    }
+                                                   "cpu":  95.703125,
+                                                   "at":  "2026-12-06T19:50:11.0830879+01:00"
+                                               }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  112.2,
+    "free_gb":  111.9,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  30296,
+                   "free_phys_mb":  32823,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
@@ -32,41 +28,41 @@
                                           "pid":  37140,
                                           "name":  "python.exe",
                                           "commit_mb":  35897,
-                                          "rss_mb":  207
+                                          "rss_mb":  226
                                       },
                                       {
                                           "pid":  25876,
                                           "name":  "merge_hypotheses.py",
-                                          "commit_mb":  23987,
-                                          "rss_mb":  22811
+                                          "commit_mb":  24096,
+                                          "rss_mb":  22920
+                                      },
+                                      {
+                                          "pid":  6496,
+                                          "name":  "failure_prior.py",
+                                          "commit_mb":  10940,
+                                          "rss_mb":  10924
                                       },
                                       {
                                           "pid":  33664,
                                           "name":  "alpha_breadth.py",
-                                          "commit_mb":  7346,
-                                          "rss_mb":  5979
-                                      },
-                                      {
-                                          "pid":  30220,
-                                          "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  6196,
-                                          "rss_mb":  4965
+                                          "commit_mb":  7348,
+                                          "rss_mb":  316
                                       },
                                       {
                                           "pid":  36004,
                                           "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  4899,
-                                          "rss_mb":  3719
+                                          "commit_mb":  5094,
+                                          "rss_mb":  3908
                                       },
                                       {
-                                          "pid":  13360,
-                                          "name":  "science_controller.py",
-                                          "commit_mb":  4767,
-                                          "rss_mb":  4220
+                                          "pid":  14816,
+                                          "name":  "forest_runner.py",
+                                          "commit_mb":  3651,
+                                          "rss_mb":  2138
                                       }
                                   ],
-                   "free_commit_mb":  80765
+                   "free_commit_mb":  81505
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-06T18:23:59.1027717Z"
+    "checked_at":  "2026-12-06T18:51:00.7131700Z"
 }

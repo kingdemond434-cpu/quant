@@ -27,15 +27,74 @@
   "outcome": "TOOK_TURN",
   "at_utc": "2026-12-05T04:42:52+00:00"
  },
- "heartbeat_utc": "2026-12-06T18:49:51+00:00",
+ "heartbeat_utc": "2026-12-06T19:04:52+00:00",
  "sweep_phase": {
   "pid": 12324,
   "sweep_started_utc": "2026-12-06T18:48:50+00:00",
   "phases": {},
   "phase": "plan",
   "phase_started_utc": "2026-12-06T18:48:50+00:00",
-  "plan_steps": {},
-  "plan_step": "lane_and_docket",
-  "plan_step_started_utc": "2026-12-06T18:48:50+00:00"
+  "plan_steps": {
+   "lane_and_docket": 74.1,
+   "docket_grouping": 94.6,
+   "gate0": 110.3,
+   "preflight": 174.2,
+   "cache_prune": 7.8,
+   "order": 462.0
+  },
+  "plan_step": "yield_allocation",
+  "plan_step_started_utc": "2026-12-06T19:04:13+00:00",
+  "plan_counts": {
+   "docket_rows": 1856098,
+   "unique_cells": 1855266,
+   "gate0_advance": 1855266
+  },
+  "plan_last_marker": "  novelty: 1500 of 1500 screened cell(s) set aside as REDUNDANT (twins named) -> NOVELTY_SET_ASIDE.json",
+  "wall_profile": {
+   "every_s": 10.0,
+   "depth": 6,
+   "authority": "report_only",
+   "phases": {
+    "plan": {
+     "samples": 93,
+     "top": [
+      {
+       "stack": "__init__.py:open:776 < __init__.py:read_text:792 < family_policy.py:banned_families:86 < family_policy.py:family_banned:102 < external_gauntlet.py:main:4244 < external_gauntlet.py:run_sharded:5859",
+       "n": 13,
+       "share": 0.14
+      },
+      {
+       "stack": "__init__.py:exists:676 < external_gauntlet.py:symbol_is_tradeable:953 < external_gauntlet.py:partition_at_economic_prior:999 < external_gauntlet.py:main:4107 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269",
+       "n": 8,
+       "share": 0.086
+      },
+      {
+       "stack": "glob.py:scandir:529 < glob.py:select_wildcard:427 < forward_ledger.py:iter_ledgers:286 < novelty_gate.py:_series_for:392 < novelty_gate.py:returns_similarity:421 < novelty_gate.py:admit:637",
+       "n": 6,
+       "share": 0.065
+      },
+      {
+       "stack": "novelty_gate.py:<genexpr>:294 < novelty_gate.py:_member:294 < novelty_gate.py:load:533 < novelty_gate.py:screen:718 < external_gauntlet.py:main:4378 < external_gauntlet.py:run_sharded:5859",
+       "n": 6,
+       "share": 0.065
+      },
+      {
+       "stack": "external_gauntlet.py:refill:3922 < external_gauntlet.py:iter_json_array:3956 < external_gauntlet.py:main:3999 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269 < run_sharded_gauntlet.py:_sweep_once:4048",
+       "n": 4,
+       "share": 0.043
+      }
+     ],
+     "process": {
+      "cpu_s": 877.3,
+      "page_faults": 11824094.0,
+      "read_bytes": 9216177969.0,
+      "write_bytes": 68353038.0,
+      "sampled_s": 920.0,
+      "rss_mb_max": 8454.7,
+      "cpu_share_of_wall": 0.954
+     }
+    }
+   }
+  }
  }
 }

@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 3931.02,
- "generated_utc": "2026-12-06T17:40:25+00:00",
+ "elapsed_s": 932.31,
+ "generated_utc": "2026-12-06T18:37:51+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -131,12 +131,12 @@
      "testable_rows": 0
     },
     "kimi_hunt": {
-     "compiled_rows": 42,
+     "compiled_rows": 105,
      "died_of": "UNMEASURED",
      "judged": 1,
      "not_testable": {
-      "DEFAULTS_ONLY": 10,
-      "PROSE_ONLY": 2
+      "DEFAULTS_ONLY": 25,
+      "PROSE_ONLY": 5
      },
      "producer_keys": [
       "kimi",
@@ -146,7 +146,7 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 30
+     "testable_rows": 75
     }
    }
   },
@@ -203,21 +203,21 @@
   },
   "translator": {
    "by_input": {
-    "compiler_prose": 128,
+    "compiler_prose": 340,
     "registry_sandbox": 1869,
     "sandbox_queue": 108
    },
    "calls": 1,
    "dropped": {},
    "errors": [
-    "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m88846k0ebj8cv2krsrpxj41` service tier `on_demand` on t"
+    "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m88846k0ebj8cv2krsrpxj41` service tier `on_demand` on to"
    ],
    "exotic_untradable_set_aside": 1222,
-   "inputs": 2105,
+   "inputs": 2317,
    "lake": "READ",
-   "llm_queue": 2073,
+   "llm_queue": 2285,
    "models": {},
-   "pending": 2073,
+   "pending": 2285,
    "registry": "READ"
   }
  },
@@ -243,7 +243,7 @@
   },
   "translator": {
    "dropped": 70,
-   "inputs": 258755,
+   "inputs": 258967,
    "outputs": 1,
    "proposals": 2
   }
