@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-06T17:49:44+00:00",
+ "generated_utc": "2026-12-06T22:21:52+00:00",
  "canon_readable": true,
  "sleeves_readable": true,
  "rows": [
@@ -7,25 +7,11 @@
    "name": "gold_asia_v2",
    "status": "STANDBY",
    "risk_frac": 0.0,
-   "lineage": "AMBIGUOUS",
+   "lineage": "NEAREST_CERT",
    "cert_id": null,
-   "join": [
-    "XAUUSD",
-    "session_range_breakout",
-    "asia"
-   ],
-   "candidates": [
-    "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
-    "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
-    "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
-    "external.XAUUSD.session_range_breakout.p=c206ad3376e95da1",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
-    "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
-    "external.XAUUSD.session_range_breakout.p=f048e1c2a57e6cc0",
-    "external.XAUUSD@M15.session_range_breakout.p=34c3c48ea0a583ce",
-    "external.XAUUSD@M15.session_range_breakout.p=8d8778d4e25e97bd",
-    "external.XAUUSD@M15.session_range_breakout.p=c03e23041dcec78a"
-   ],
+   "nearest_cert": "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
+   "nearest_cert_state": "RESOLVED",
+   "basis": "canon shadow_spec join on ('XAUUSD', 'session_range_breakout', 'asia'): 8 candidate(s), one carries the traded ['rr']",
    "traded_params": {
     "rr": 2.0,
     "atr_n": 20,
@@ -40,35 +26,77 @@
     "gateway_h1_bars": 400,
     "atr_mult": 1.2
    },
-   "traded_match": [
+   "differing_fields": {
+    "entry_window": {
+     "cert": {
+      "wait_bars": 12
+     },
+     "traded": {
+      "h1_bars": 6.0,
+      "trigger_dies_at_server_hour": 13.0
+     }
+    },
+    "exit": {
+     "cert": {
+      "ttl_bars": 12
+     },
+     "traded": {
+      "force_close_server_hour": 19.5
+     }
+    },
+    "stop": {
+     "cert": {
+      "atr": "rolling-mean ATR(20)",
+      "dist": "max(1.2*atr, span)",
+      "atr_floor": null,
+      "stops_level_pad": null
+     },
+     "traded": {
+      "atr": "EWM ATR(20) over 400 H1 bars incl. the forming bar",
+      "dist": "max(1.2*atr, span)",
+      "atr_floor": 5.0,
+      "stops_level_pad": "trade_stops_level or 20 points"
+     }
+    },
+    "management": {
+     "cert": "fixed stop and target",
+     "traded": "position_manager.ratchet (trail, breakeven) + OCO cancel"
+    },
+    "filters": {
+     "cert": {
+      "spread_gate": false,
+      "trend_filter": "none",
+      "range_filter": "all",
+      "vol_filter": "high",
+      "midpoint_filter": "off"
+     },
+     "traded": "none"
+    }
+   },
+   "why": "the certified cell is not the bracket the gateway trades (entry_window, exit, filters, management, stop); lineage is identity, so this is the nearest certificate, not the window's lineage",
+   "candidates": [
+    "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1"
+    "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
+    "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
+    "external.XAUUSD@M15.session_range_breakout.p=34c3c48ea0a583ce",
+    "external.XAUUSD@M15.session_range_breakout.p=4904aa75cb0b8cf9",
+    "external.XAUUSD@M15.session_range_breakout.p=8d8778d4e25e97bd",
+    "external.XAUUSD@M15.session_range_breakout.p=c03e23041dcec78a"
    ],
-   "why": "10 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 2 carry the traded ['rr']; a lineage is one certificate, never a pick"
+   "traded_match": [
+    "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8"
+   ]
   },
   {
    "name": "gold_asia_v3",
    "status": "STANDBY",
    "risk_frac": 0.0,
-   "lineage": "AMBIGUOUS",
+   "lineage": "NEAREST_CERT",
    "cert_id": null,
-   "join": [
-    "XAUUSD",
-    "session_range_breakout",
-    "asia"
-   ],
-   "candidates": [
-    "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
-    "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
-    "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
-    "external.XAUUSD.session_range_breakout.p=c206ad3376e95da1",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
-    "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
-    "external.XAUUSD.session_range_breakout.p=f048e1c2a57e6cc0",
-    "external.XAUUSD@M15.session_range_breakout.p=34c3c48ea0a583ce",
-    "external.XAUUSD@M15.session_range_breakout.p=8d8778d4e25e97bd",
-    "external.XAUUSD@M15.session_range_breakout.p=c03e23041dcec78a"
-   ],
+   "nearest_cert": "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
+   "nearest_cert_state": "RESOLVED",
+   "basis": "canon shadow_spec join on ('XAUUSD', 'session_range_breakout', 'asia'): 8 candidate(s), one carries the traded ['rr']",
    "traded_params": {
     "rr": 2.0,
     "atr_n": 20,
@@ -83,35 +111,77 @@
     "gateway_h1_bars": 400,
     "atr_mult": 1.2
    },
-   "traded_match": [
+   "differing_fields": {
+    "entry_window": {
+     "cert": {
+      "wait_bars": 12
+     },
+     "traded": {
+      "h1_bars": 6.0,
+      "trigger_dies_at_server_hour": 13.0
+     }
+    },
+    "exit": {
+     "cert": {
+      "ttl_bars": 12
+     },
+     "traded": {
+      "force_close_server_hour": 19.5
+     }
+    },
+    "stop": {
+     "cert": {
+      "atr": "rolling-mean ATR(20)",
+      "dist": "max(1.2*atr, span)",
+      "atr_floor": null,
+      "stops_level_pad": null
+     },
+     "traded": {
+      "atr": "EWM ATR(20) over 400 H1 bars incl. the forming bar",
+      "dist": "max(1.2*atr, span)",
+      "atr_floor": 5.0,
+      "stops_level_pad": "trade_stops_level or 20 points"
+     }
+    },
+    "management": {
+     "cert": "fixed stop and target",
+     "traded": "position_manager.ratchet (trail, breakeven) + OCO cancel"
+    },
+    "filters": {
+     "cert": {
+      "spread_gate": false,
+      "trend_filter": "none",
+      "range_filter": "all",
+      "vol_filter": "high",
+      "midpoint_filter": "off"
+     },
+     "traded": "none"
+    }
+   },
+   "why": "the certified cell is not the bracket the gateway trades (entry_window, exit, filters, management, stop); lineage is identity, so this is the nearest certificate, not the window's lineage",
+   "candidates": [
+    "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1"
+    "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
+    "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
+    "external.XAUUSD@M15.session_range_breakout.p=34c3c48ea0a583ce",
+    "external.XAUUSD@M15.session_range_breakout.p=4904aa75cb0b8cf9",
+    "external.XAUUSD@M15.session_range_breakout.p=8d8778d4e25e97bd",
+    "external.XAUUSD@M15.session_range_breakout.p=c03e23041dcec78a"
    ],
-   "why": "10 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 2 carry the traded ['rr']; a lineage is one certificate, never a pick"
+   "traded_match": [
+    "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8"
+   ]
   },
   {
    "name": "gold_asia_v4",
    "status": "STANDBY",
    "risk_frac": 0.0,
-   "lineage": "AMBIGUOUS",
+   "lineage": "NEAREST_CERT",
    "cert_id": null,
-   "join": [
-    "XAUUSD",
-    "session_range_breakout",
-    "asia"
-   ],
-   "candidates": [
-    "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
-    "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
-    "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
-    "external.XAUUSD.session_range_breakout.p=c206ad3376e95da1",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
-    "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
-    "external.XAUUSD.session_range_breakout.p=f048e1c2a57e6cc0",
-    "external.XAUUSD@M15.session_range_breakout.p=34c3c48ea0a583ce",
-    "external.XAUUSD@M15.session_range_breakout.p=8d8778d4e25e97bd",
-    "external.XAUUSD@M15.session_range_breakout.p=c03e23041dcec78a"
-   ],
+   "nearest_cert": "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
+   "nearest_cert_state": "RESOLVED",
+   "basis": "canon shadow_spec join on ('XAUUSD', 'session_range_breakout', 'asia'): 8 candidate(s), one carries the traded ['rr']",
    "traded_params": {
     "rr": 2.0,
     "atr_n": 20,
@@ -126,11 +196,67 @@
     "gateway_h1_bars": 400,
     "atr_mult": 1.2
    },
-   "traded_match": [
+   "differing_fields": {
+    "entry_window": {
+     "cert": {
+      "wait_bars": 12
+     },
+     "traded": {
+      "h1_bars": 6.0,
+      "trigger_dies_at_server_hour": 13.0
+     }
+    },
+    "exit": {
+     "cert": {
+      "ttl_bars": 12
+     },
+     "traded": {
+      "force_close_server_hour": 19.5
+     }
+    },
+    "stop": {
+     "cert": {
+      "atr": "rolling-mean ATR(20)",
+      "dist": "max(1.2*atr, span)",
+      "atr_floor": null,
+      "stops_level_pad": null
+     },
+     "traded": {
+      "atr": "EWM ATR(20) over 400 H1 bars incl. the forming bar",
+      "dist": "max(1.2*atr, span)",
+      "atr_floor": 5.0,
+      "stops_level_pad": "trade_stops_level or 20 points"
+     }
+    },
+    "management": {
+     "cert": "fixed stop and target",
+     "traded": "position_manager.ratchet (trail, breakeven) + OCO cancel"
+    },
+    "filters": {
+     "cert": {
+      "spread_gate": false,
+      "trend_filter": "none",
+      "range_filter": "all",
+      "vol_filter": "high",
+      "midpoint_filter": "off"
+     },
+     "traded": "none"
+    }
+   },
+   "why": "the certified cell is not the bracket the gateway trades (entry_window, exit, filters, management, stop); lineage is identity, so this is the nearest certificate, not the window's lineage",
+   "candidates": [
+    "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1"
+    "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
+    "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
+    "external.XAUUSD@M15.session_range_breakout.p=34c3c48ea0a583ce",
+    "external.XAUUSD@M15.session_range_breakout.p=4904aa75cb0b8cf9",
+    "external.XAUUSD@M15.session_range_breakout.p=8d8778d4e25e97bd",
+    "external.XAUUSD@M15.session_range_breakout.p=c03e23041dcec78a"
    ],
-   "why": "10 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 2 carry the traded ['rr']; a lineage is one certificate, never a pick"
+   "traded_match": [
+    "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8"
+   ]
   },
   {
    "name": "gold_london_am_v2",
@@ -14847,6 +14973,294 @@
    "basis": "row field `certificate`",
    "lineage": "NOT_IN_CANON",
    "why": "not a canon survivor"
+  },
+  {
+   "name": "XAUUSD.formula.asia@M15#expr=ts_backfill(delay(close, 2), 12)_population=program_synthesis_session=ny",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "XAUUSD.formula.asia@M15#expr=ts_backfill(delay(close, 2), 12)_population=program_synthesis_session=ny",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "GBPCAD.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "GBPCAD.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=afternoon_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=afternoon_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "AUDJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "AUDJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=ny_open_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=ny_open_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "EURCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "EURCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "EURCHF.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=london_am_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "EURCHF.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=london_am_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "EURCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=12_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "EURCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=12_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "EURCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "EURCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "CADJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "CADJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "EURCHF.clock_transition.asia@M5#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "EURCHF.clock_transition.asia@M5#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "CADJPY.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "CADJPY.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "CADJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "CADJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "EURCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "EURCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=london_am_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=london_am_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_regime=low_vol_session=afternoon_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_regime=low_vol_session=afternoon_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=afternoon_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=afternoon_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "NZDCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=afternoon_stamp_hour=1",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "NZDCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=afternoon_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "EURNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21",
+   "status": "LIVE",
+   "risk_frac": 0.0,
+   "cert_id": "EURNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "EURCHF.spread_state.asia#hold_bars=8_min_move_atr=0.5_mode=spike_reversion_session=asia_spike_pct=0.95",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "EURCHF.spread_state.asia#hold_bars=8_min_move_atr=0.5_mode=spike_reversion_session=asia_spike_pct=0.95",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "EURCHF.spread_state.asia#hold_bars=4_min_move_atr=0.5_mode=spike_reversion_session=asia_spike_pct=0.95",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "EURCHF.spread_state.asia#hold_bars=4_min_move_atr=0.5_mode=spike_reversion_session=asia_spike_pct=0.95",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "EURCHF.spread_state.asia#regime=high_vol_session=asia",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "EURCHF.spread_state.asia#regime=high_vol_session=asia",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "EURCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_session=asia_stop_atr=2.5_thr=0.0_weekday=4",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "EURCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_session=asia_stop_atr=2.5_thr=0.0_weekday=4",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "EURCHF.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "EURCHF.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "EURCHF.entry_conditioned.asia@M30#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=US500_session=asia_symbol=GBPNOK",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "EURCHF.entry_conditioned.asia@M30#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=US500_session=asia_symbol=GBPNOK",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "EURCHF.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "EURCHF.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "EURCHF.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "EURCHF.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "EURCHF.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "EURCHF.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
+  },
+  {
+   "name": "EURCHF.mass_screen_cond.asia@M30#atr_n=20_cond_feat=hour_cond_hi=8.0_cond_lo=0.0_direction=1_feat=ret_2_gv=1_hold=8_hour=-1_leader=_op=lt_session=asia_stop_atr=2.5_thr=-1.56257_weekday=-1",
+   "status": "STANDBY",
+   "risk_frac": 0.0,
+   "cert_id": "EURCHF.mass_screen_cond.asia@M30#atr_n=20_cond_feat=hour_cond_hi=8.0_cond_lo=0.0_direction=1_feat=ret_2_gv=1_hold=8_hour=-1_leader=_op=lt_session=asia_stop_atr=2.5_thr=-1.56257_weekday=-1",
+   "basis": "row field `certificate`",
+   "lineage": "NOT_IN_CANON",
+   "why": "not a canon survivor"
   }
  ],
  "windows": [
@@ -14854,25 +15268,11 @@
    "venue": "e8",
    "key": "gold_asia",
    "risk": 0.006,
-   "lineage": "AMBIGUOUS",
+   "lineage": "NEAREST_CERT",
    "cert_id": null,
-   "join": [
-    "XAUUSD",
-    "session_range_breakout",
-    "asia"
-   ],
-   "candidates": [
-    "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
-    "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
-    "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
-    "external.XAUUSD.session_range_breakout.p=c206ad3376e95da1",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
-    "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
-    "external.XAUUSD.session_range_breakout.p=f048e1c2a57e6cc0",
-    "external.XAUUSD@M15.session_range_breakout.p=34c3c48ea0a583ce",
-    "external.XAUUSD@M15.session_range_breakout.p=8d8778d4e25e97bd",
-    "external.XAUUSD@M15.session_range_breakout.p=c03e23041dcec78a"
-   ],
+   "nearest_cert": "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
+   "nearest_cert_state": "RESOLVED",
+   "basis": "canon shadow_spec join on ('XAUUSD', 'session_range_breakout', 'asia'): 8 candidate(s), one carries the traded ['rr']",
    "traded_params": {
     "rr": 2.0,
     "atr_n": 20,
@@ -14887,36 +15287,78 @@
     "gateway_h1_bars": 400,
     "atr_mult": 1.2
    },
-   "traded_match": [
+   "differing_fields": {
+    "entry_window": {
+     "cert": {
+      "wait_bars": 12
+     },
+     "traded": {
+      "h1_bars": 6.0,
+      "trigger_dies_at_server_hour": 13.0
+     }
+    },
+    "exit": {
+     "cert": {
+      "ttl_bars": 12
+     },
+     "traded": {
+      "force_close_server_hour": 19.5
+     }
+    },
+    "stop": {
+     "cert": {
+      "atr": "rolling-mean ATR(20)",
+      "dist": "max(1.2*atr, span)",
+      "atr_floor": null,
+      "stops_level_pad": null
+     },
+     "traded": {
+      "atr": "EWM ATR(20) over 400 H1 bars incl. the forming bar",
+      "dist": "max(1.2*atr, span)",
+      "atr_floor": 5.0,
+      "stops_level_pad": "trade_stops_level or 20 points"
+     }
+    },
+    "management": {
+     "cert": "fixed stop and target",
+     "traded": "position_manager.ratchet (trail, breakeven) + OCO cancel"
+    },
+    "filters": {
+     "cert": {
+      "spread_gate": false,
+      "trend_filter": "none",
+      "range_filter": "all",
+      "vol_filter": "high",
+      "midpoint_filter": "off"
+     },
+     "traded": "none"
+    }
+   },
+   "why": "the certified cell is not the bracket the gateway trades (entry_window, exit, filters, management, stop); lineage is identity, so this is the nearest certificate, not the window's lineage",
+   "candidates": [
+    "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1"
+    "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
+    "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
+    "external.XAUUSD@M15.session_range_breakout.p=34c3c48ea0a583ce",
+    "external.XAUUSD@M15.session_range_breakout.p=4904aa75cb0b8cf9",
+    "external.XAUUSD@M15.session_range_breakout.p=8d8778d4e25e97bd",
+    "external.XAUUSD@M15.session_range_breakout.p=c03e23041dcec78a"
    ],
-   "why": "10 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 2 carry the traded ['rr']; a lineage is one certificate, never a pick"
+   "traded_match": [
+    "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8"
+   ]
   }
  ],
  "roster_windows": [
   {
    "key": "gold_asia",
    "window": "asia",
-   "lineage": "AMBIGUOUS",
+   "lineage": "NEAREST_CERT",
    "cert_id": null,
-   "join": [
-    "XAUUSD",
-    "session_range_breakout",
-    "asia"
-   ],
-   "candidates": [
-    "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
-    "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
-    "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
-    "external.XAUUSD.session_range_breakout.p=c206ad3376e95da1",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
-    "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
-    "external.XAUUSD.session_range_breakout.p=f048e1c2a57e6cc0",
-    "external.XAUUSD@M15.session_range_breakout.p=34c3c48ea0a583ce",
-    "external.XAUUSD@M15.session_range_breakout.p=8d8778d4e25e97bd",
-    "external.XAUUSD@M15.session_range_breakout.p=c03e23041dcec78a"
-   ],
+   "nearest_cert": "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
+   "nearest_cert_state": "RESOLVED",
+   "basis": "canon shadow_spec join on ('XAUUSD', 'session_range_breakout', 'asia'): 8 candidate(s), one carries the traded ['rr']",
    "traded_params": {
     "rr": 2.0,
     "atr_n": 20,
@@ -14931,11 +15373,67 @@
     "gateway_h1_bars": 400,
     "atr_mult": 1.2
    },
-   "traded_match": [
+   "differing_fields": {
+    "entry_window": {
+     "cert": {
+      "wait_bars": 12
+     },
+     "traded": {
+      "h1_bars": 6.0,
+      "trigger_dies_at_server_hour": 13.0
+     }
+    },
+    "exit": {
+     "cert": {
+      "ttl_bars": 12
+     },
+     "traded": {
+      "force_close_server_hour": 19.5
+     }
+    },
+    "stop": {
+     "cert": {
+      "atr": "rolling-mean ATR(20)",
+      "dist": "max(1.2*atr, span)",
+      "atr_floor": null,
+      "stops_level_pad": null
+     },
+     "traded": {
+      "atr": "EWM ATR(20) over 400 H1 bars incl. the forming bar",
+      "dist": "max(1.2*atr, span)",
+      "atr_floor": 5.0,
+      "stops_level_pad": "trade_stops_level or 20 points"
+     }
+    },
+    "management": {
+     "cert": "fixed stop and target",
+     "traded": "position_manager.ratchet (trail, breakeven) + OCO cancel"
+    },
+    "filters": {
+     "cert": {
+      "spread_gate": false,
+      "trend_filter": "none",
+      "range_filter": "all",
+      "vol_filter": "high",
+      "midpoint_filter": "off"
+     },
+     "traded": "none"
+    }
+   },
+   "why": "the certified cell is not the bracket the gateway trades (entry_window, exit, filters, management, stop); lineage is identity, so this is the nearest certificate, not the window's lineage",
+   "candidates": [
+    "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1"
+    "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
+    "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
+    "external.XAUUSD@M15.session_range_breakout.p=34c3c48ea0a583ce",
+    "external.XAUUSD@M15.session_range_breakout.p=4904aa75cb0b8cf9",
+    "external.XAUUSD@M15.session_range_breakout.p=8d8778d4e25e97bd",
+    "external.XAUUSD@M15.session_range_breakout.p=c03e23041dcec78a"
    ],
-   "why": "10 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 2 carry the traded ['rr']; a lineage is one certificate, never a pick"
+   "traded_match": [
+    "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8"
+   ]
   },
   {
    "key": "gold_london_am",
@@ -19507,24 +20005,198 @@
    "why": "not a canon survivor"
   },
   {
+   "kind": "live_row",
+   "name": "XAUUSD.formula.asia@M15#expr=ts_backfill(delay(close, 2), 12)_population=program_synthesis_session=ny",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "XAUUSD.formula.asia@M15#expr=ts_backfill(delay(close, 2), 12)_population=program_synthesis_session=ny",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "GBPCAD.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "GBPCAD.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=afternoon_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=afternoon_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "AUDJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "AUDJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=ny_open_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=ny_open_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "EURCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "EURCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "EURCHF.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=london_am_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "EURCHF.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=london_am_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "EURCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=12_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "EURCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=12_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "EURCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "EURCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "CADJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "CADJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "EURCHF.clock_transition.asia@M5#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "EURCHF.clock_transition.asia@M5#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "CADJPY.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "CADJPY.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "CADJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "CADJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "EURCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "EURCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=london_am_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=london_am_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_regime=low_vol_session=afternoon_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_regime=low_vol_session=afternoon_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=afternoon_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=afternoon_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "NZDCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=afternoon_stamp_hour=1",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "NZDCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=afternoon_stamp_hour=1",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
+   "kind": "live_row",
+   "name": "EURNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21",
+   "lineage": "NOT_IN_CANON",
+   "cert_id": "EURNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21",
+   "nearest_cert": null,
+   "why": "not a canon survivor"
+  },
+  {
    "kind": "roster_window",
    "key": "gold_asia",
-   "lineage": "AMBIGUOUS",
+   "lineage": "NEAREST_CERT",
    "cert_id": null,
-   "nearest_cert": null,
+   "nearest_cert": "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
    "candidates": [
     "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
     "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
-    "external.XAUUSD.session_range_breakout.p=c206ad3376e95da1",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
     "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
-    "external.XAUUSD.session_range_breakout.p=f048e1c2a57e6cc0",
     "external.XAUUSD@M15.session_range_breakout.p=34c3c48ea0a583ce",
+    "external.XAUUSD@M15.session_range_breakout.p=4904aa75cb0b8cf9",
     "external.XAUUSD@M15.session_range_breakout.p=8d8778d4e25e97bd",
     "external.XAUUSD@M15.session_range_breakout.p=c03e23041dcec78a"
    ],
-   "why": "10 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 2 carry the traded ['rr']; a lineage is one certificate, never a pick"
+   "why": "the certified cell is not the bracket the gateway trades (entry_window, exit, filters, management, stop); lineage is identity, so this is the nearest certificate, not the window's lineage"
   },
   {
    "kind": "roster_window",
@@ -19557,29 +20229,27 @@
    "venue": "e8",
    "key": "gold_asia",
    "risk": 0.006,
-   "lineage": "AMBIGUOUS",
+   "lineage": "NEAREST_CERT",
    "cert_id": null,
-   "nearest_cert": null,
+   "nearest_cert": "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
    "candidates": [
     "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
     "external.XAUUSD.session_range_breakout.p=0688fe5008f1eee8",
     "external.XAUUSD.session_range_breakout.p=aee46edf6e21b7c0",
-    "external.XAUUSD.session_range_breakout.p=c206ad3376e95da1",
-    "external.XAUUSD.session_range_breakout.p=da4f0d84a1acf8d1",
     "external.XAUUSD.session_range_breakout.p=dc21bb20d07c626c",
-    "external.XAUUSD.session_range_breakout.p=f048e1c2a57e6cc0",
     "external.XAUUSD@M15.session_range_breakout.p=34c3c48ea0a583ce",
+    "external.XAUUSD@M15.session_range_breakout.p=4904aa75cb0b8cf9",
     "external.XAUUSD@M15.session_range_breakout.p=8d8778d4e25e97bd",
     "external.XAUUSD@M15.session_range_breakout.p=c03e23041dcec78a"
    ],
-   "why": "10 canon certificate(s) on ('XAUUSD', 'session_range_breakout', 'asia'), none is the traded cell, and 2 carry the traded ['rr']; a lineage is one certificate, never a pick"
+   "why": "the certified cell is not the bracket the gateway trades (entry_window, exit, filters, management, stop); lineage is identity, so this is the nearest certificate, not the window's lineage"
   }
  ],
- "n_violations": 566,
+ "n_violations": 588,
  "rule": "every LIVE sleeve row, every gold window decision_core.roster emits and every positively sized CERT_BOOK_LIVE window names exactly one canon survivor that IS the traded cell (cert_id, spec hash, gated_at); NEAREST_CERT, AMBIGUOUS, UNRESOLVED, EXPLICIT_MISMATCH, SPEC_DRIFT, PENDING_REJUDGE, NOT_IN_CANON and UNMEASURED are not lineage",
  "fence": {
   "rc": 0,
-  "why": "REPORT: 566 live window(s) without certificate lineage: xauusd_session_range_breakout_asia_0_wb_12 (NOT_IN_CANON), AUDCAD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23 (NOT_IN_CANON), AUDCAD.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23 (NOT_IN_CANON), AUDCHF.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1 (NOT_IN_CANON), AUDCHF.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1 (NOT_IN_CANON), AUDCAD.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23 (NOT_IN_CANON), AUDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1 (NOT_IN_CANON), AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1 (NOT_IN_CANON)",
+  "why": "REPORT: 588 live window(s) without certificate lineage: xauusd_session_range_breakout_asia_0_wb_12 (NOT_IN_CANON), AUDCAD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23 (NOT_IN_CANON), AUDCAD.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23 (NOT_IN_CANON), AUDCHF.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1 (NOT_IN_CANON), AUDCHF.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1 (NOT_IN_CANON), AUDCAD.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23 (NOT_IN_CANON), AUDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1 (NOT_IN_CANON), AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1 (NOT_IN_CANON)",
   "enforced": false,
   "owed": {
    "action": "register check_cert_lineage.py with --require-state in scripts/run_law_gate.py _STATE_FENCES",

@@ -27,7 +27,7 @@
   "outcome": "TOOK_TURN",
   "at_utc": "2026-12-05T04:42:52+00:00"
  },
- "heartbeat_utc": "2026-12-06T22:19:42+00:00",
+ "heartbeat_utc": "2026-12-06T22:34:43+00:00",
  "sweep_phase": {
   "pid": 20640,
   "sweep_started_utc": "2026-12-06T21:49:54+00:00",
@@ -191,22 +191,42 @@
      }
     },
     "merge_and_publish": {
-     "samples": 46,
+     "samples": 124,
      "top": [
       {
        "stack": "threading.py:join:1132 < external_gauntlet.py:drain:5670 < external_gauntlet.py:_run_shards:5815 < external_gauntlet.py:main:4488 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269",
-       "n": 46,
-       "share": 1.0
+       "n": 105,
+       "share": 0.847
+      },
+      {
+       "stack": "<frozen abc>:__instancecheck__:117 < datetimes.py:_new_DatetimeIndex:78 < external_gauntlet.py:_unpickle:5308 < external_gauntlet.py:_shard_collect:5475 < external_gauntlet.py:_run_shards:5821 < external_gauntlet.py:main:4488",
+       "n": 2,
+       "share": 0.016
+      },
+      {
+       "stack": "_linalg.py:eigvalsh:1359 < trial_ledger.py:participation_ratio:239 < trial_ledger.py:family_census:260 < trial_ledger.py:census:275 < external_gauntlet.py:structural_trial_census:2770 < external_gauntlet.py:<lambda>:3876",
+       "n": 2,
+       "share": 0.016
+      },
+      {
+       "stack": "encoder.py:iterencode:261 < encoder.py:encode:200 < __init__.py:dumps:238 < frontier_identity.py:cell_id:63 < external_gauntlet.py:main:4546 < external_gauntlet.py:run_sharded:5859",
+       "n": 2,
+       "share": 0.016
+      },
+      {
+       "stack": "__init__.py:dumps:183 < frontier_identity.py:cell_id:63 < external_gauntlet.py:<lambda>:4594 < external_gauntlet.py:_safe:2714 < external_gauntlet.py:main:4591 < external_gauntlet.py:run_sharded:5859",
+       "n": 1,
+       "share": 0.008
       }
      ],
      "process": {
-      "cpu_s": 497.0,
-      "page_faults": 7656258.0,
-      "read_bytes": 2345009225.0,
-      "write_bytes": 1855696298.0,
-      "sampled_s": 450.0,
-      "rss_mb_max": 7150.9,
-      "cpu_share_of_wall": 1.105
+      "cpu_s": 1334.5,
+      "page_faults": 20397758.0,
+      "read_bytes": 4463201090.0,
+      "write_bytes": 4355805225.0,
+      "sampled_s": 1230.0,
+      "rss_mb_max": 7160.5,
+      "cpu_share_of_wall": 1.085
      }
     }
    }
