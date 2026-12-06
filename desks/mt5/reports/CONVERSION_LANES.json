@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 3923.09,
- "generated_utc": "2026-12-06T15:01:45+00:00",
+ "elapsed_s": 5368.6,
+ "generated_utc": "2026-12-06T16:04:15+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -113,14 +113,17 @@
    "blocks_written": 2,
    "seats": {
     "deepseek": {
-     "compiled_rows": 0,
+     "compiled_rows": 105,
      "died_of": {
       "DEAD_DATA": 19,
       "DUPLICATE": 3,
       "EXOTIC_UNIVERSE": 21
      },
      "judged": 148,
-     "not_testable": {},
+     "not_testable": {
+      "DEFAULTS_ONLY": 25,
+      "PROSE_ONLY": 5
+     },
      "producer_keys": [
       "deepseek",
       "deepseek_cycle",
@@ -128,15 +131,15 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 0
+     "testable_rows": 75
     },
     "kimi_hunt": {
-     "compiled_rows": 230,
+     "compiled_rows": 188,
      "died_of": "UNMEASURED",
      "judged": 1,
      "not_testable": {
-      "DEFAULTS_ONLY": 49,
-      "PROSE_ONLY": 10
+      "DEFAULTS_ONLY": 40,
+      "PROSE_ONLY": 8
      },
      "producer_keys": [
       "kimi",
@@ -146,7 +149,7 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 171
+     "testable_rows": 140
     }
    }
   },
@@ -154,11 +157,11 @@
    "accepted": 0,
    "calls": 0,
    "context": {
-    "canonicals": 12,
-    "columns": 28,
+    "canonicals": 0,
+    "columns": 0,
     "status": "READ",
-    "targets": 4,
-    "yields": 53
+    "targets": 0,
+    "yields": 0
    },
    "dropped": {
     "alt_not_offered": 0,
@@ -203,7 +206,7 @@
   },
   "translator": {
    "by_input": {
-    "compiler_prose": 16485,
+    "compiler_prose": 2057,
     "registry_sandbox": 1869,
     "sandbox_queue": 108
    },
@@ -211,11 +214,11 @@
    "dropped": {},
    "errors": [],
    "exotic_untradable_set_aside": 1222,
-   "inputs": 18462,
+   "inputs": 4034,
    "lake": "READ",
-   "llm_queue": 18430,
+   "llm_queue": 4002,
    "models": {},
-   "pending": 18430,
+   "pending": 4002,
    "registry": "READ"
   }
  },
@@ -241,7 +244,7 @@
   },
   "translator": {
    "dropped": 70,
-   "inputs": 254695,
+   "inputs": 240267,
    "outputs": 1,
    "proposals": 2
   }
