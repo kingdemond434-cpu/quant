@@ -1,25 +1,25 @@
 {
   "schema": "box_state_freshness/1",
-  "measured_at": "2026-12-06T17:17:28+00:00",
+  "measured_at": "2026-12-06T18:01:54+00:00",
   "threshold_h": 6.0,
   "box_author": "Contabo",
-  "age_h": 423.49,
-  "box_state_age_hours": 423.49,
+  "age_h": 424.23,
+  "box_state_age_hours": 424.23,
   "box_state_flow": null,
   "alerts": null,
   "box_state_flow_local": {
     "verdict": "STALLED",
-    "why": "local state is -0.0h old but origin's newest box-published state is 413.2h old -- delivery is broken, the desk is not idle",
-    "measured_at": "2026-12-06T10:20:27+00:00",
-    "published_age_h": 413.2,
+    "why": "local state is 0.0h old but origin's newest box-published state is 420.4h old -- delivery is broken, the desk is not idle",
+    "measured_at": "2026-12-06T17:31:40+00:00",
+    "published_age_h": 420.39,
     "alerts_armed": 0,
     "alerts_line": "ALERTS NOT ARMED: STALLED pages reach no one"
   },
   "stall_watch_alerts": {
     "status": "MEASURED",
-    "checked_at": "2026-12-06T16:51:18.9954985Z",
+    "checked_at": "2026-12-06T17:51:00.6051938Z",
     "state_flow": "STALLED",
-    "state_flow_watch": "METER_SILENT",
+    "state_flow_watch": "STALLED",
     "alerts_armed": 0,
     "alerts_line": "ALERTS NOT ARMED: STALLED pages reach no one"
   },
@@ -104,6 +104,6 @@
   "newest_stamp_inside_state": "2026-11-19T01:47:53+00:00",
   "basis": "stamp_inside_state",
   "verdict": "STALE",
-  "why": "the box's newest state on refs/remotes/origin/claude/llm-auto-upgrade-verify-gcjac3 is 423.5h old (threshold 6h): every reader off the box is measuring a frozen copy. On the box: BOX_STATE_FLOW.json and desks\\mt5\\logs\\sync_shadow_to_git.log name why.",
+  "why": "the box's newest state on refs/remotes/origin/claude/llm-auto-upgrade-verify-gcjac3 is 424.2h old (threshold 6h): every reader off the box is measuring a frozen copy. On the box: BOX_STATE_FLOW.json and desks\\mt5\\logs\\sync_shadow_to_git.log name why.",
   "alerts_line": "ALERTS NOT ARMED: STALLED pages reach no one"
 }

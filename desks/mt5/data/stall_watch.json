@@ -2,26 +2,25 @@
     "state_flow":  "STALLED",
     "actions":  [
                     "FAILING MT5-MoatRecorder: last result 1 twice in a row -- re-run",
-                    "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 413.2h old -- delivery is broken, the desk is not idle | unpushed local commits: 2005 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-06T11:20:27.1734530+01:00 SKIP report desks/mt5/reports/CERTIFICATE_CLOCK_LAW.json: 14,610,263 bytes exceeds the 4,194,304-byte cap for this wire",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 7.0h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is 0.0h old but origin\u0027s newest box-published state is 420.2h old -- delivery is broken, the desk is not idle",
+                    "STATE FLOW STALLED: local state is 0.0h old but origin\u0027s newest box-published state is 420.4h old -- delivery is broken, the desk is not idle | unpushed local commits: 2005 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-06T18:26:06.6887871+01:00 SKIP report desks/mt5/reports/CERTIFICATE_CLOCK_LAW.json: 14,985,365 bytes exceeds the 4,194,304-byte cap for this wire",
                     "ALERTS NOT ARMED: STALLED pages reach no one"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
                   "fail.MT5-MoatRecorder":  {
                                                 "cpu":  1,
-                                                "at":  "2026-12-06T18:20:07.6844376+01:00"
+                                                "at":  "2026-12-06T18:50:11.0746643+01:00"
                                             },
-                  "shadow_cycle.tree2.23040":  {
-                                                   "cpu":  183.6875,
-                                                   "at":  "2026-12-06T18:20:07.6844376+01:00"
+                  "shadow_cycle.tree2.24064":  {
+                                                   "cpu":  30.015625,
+                                                   "at":  "2026-12-06T18:50:11.0746643+01:00"
                                                }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  109.4,
+    "free_gb":  106.5,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  32897,
+                   "free_phys_mb":  43822,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
@@ -29,41 +28,41 @@
                                           "pid":  37140,
                                           "name":  "python.exe",
                                           "commit_mb":  35897,
-                                          "rss_mb":  321
+                                          "rss_mb":  1435
                                       },
                                       {
-                                          "pid":  37796,
+                                          "pid":  25876,
                                           "name":  "merge_hypotheses.py",
-                                          "commit_mb":  25078,
-                                          "rss_mb":  23506
+                                          "commit_mb":  8682,
+                                          "rss_mb":  8237
                                       },
                                       {
-                                          "pid":  32268,
-                                          "name":  "check_miner_conversion.py",
-                                          "commit_mb":  17315,
-                                          "rss_mb":  17284
-                                      },
-                                      {
-                                          "pid":  35728,
+                                          "pid":  23908,
                                           "name":  "research_tree.py",
-                                          "commit_mb":  9270,
-                                          "rss_mb":  175
-                                      },
-                                      {
-                                          "pid":  33664,
-                                          "name":  "alpha_breadth.py",
-                                          "commit_mb":  7260,
-                                          "rss_mb":  447
+                                          "commit_mb":  8067,
+                                          "rss_mb":  6728
                                       },
                                       {
                                           "pid":  15100,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  6204,
-                                          "rss_mb":  4976
+                                          "commit_mb":  7457,
+                                          "rss_mb":  6228
+                                      },
+                                      {
+                                          "pid":  33664,
+                                          "name":  "alpha_breadth.py",
+                                          "commit_mb":  7279,
+                                          "rss_mb":  5894
+                                      },
+                                      {
+                                          "pid":  35728,
+                                          "name":  "research_tree.py",
+                                          "commit_mb":  6794,
+                                          "rss_mb":  1338
                                       }
                                   ],
-                   "free_commit_mb":  77664
+                   "free_commit_mb":  98219
                },
-    "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-06T17:20:39.1907997Z"
+    "state_flow_watch":  "STALLED",
+    "checked_at":  "2026-12-06T17:51:00.6051938Z"
 }
