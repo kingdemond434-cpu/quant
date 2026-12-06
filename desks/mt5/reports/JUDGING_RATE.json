@@ -1,68 +1,68 @@
 {
- "at": "2026-12-06T10:25:39+00:00",
+ "at": "2026-12-06T10:55:24+00:00",
  "status": "MEASURED",
  "verdicts": {
   "status": "MEASURED",
-  "rows_total": 2077170,
+  "rows_total": 2077237,
   "rows_unstamped": 0,
-  "last_verdict_at": "2026-12-06T10:21:28+00:00",
+  "last_verdict_at": "2026-12-06T10:26:40+00:00",
   "counts": {
-   "1h": 7654,
-   "24h": 176873,
-   "7d": 186696,
-   "build_step_lo": 7654,
-   "build_step_hi": 7654
+   "1h": 7721,
+   "24h": 176940,
+   "7d": 186763,
+   "build_step_lo": 7721,
+   "build_step_hi": 0
   },
   "count_basis": "changed verdict events; unchanged retests do not append",
   "first_terminal_counts": {
-   "1h": 2547,
-   "24h": 55826,
-   "7d": 59171,
-   "build_step_lo": 2547,
-   "build_step_hi": 2547
+   "1h": 2614,
+   "24h": 55893,
+   "7d": 59238,
+   "build_step_lo": 2614,
+   "build_step_hi": 0
   },
-  "first_terminal_cells": 928880,
+  "first_terminal_cells": 928947,
   "first_terminal_per_hour": {
-   "1h": 2547.0,
-   "24h": 2326.083,
-   "7d": 352.208
+   "1h": 2614.0,
+   "24h": 2328.875,
+   "7d": 352.607
   },
   "per_hour": {
-   "1h": 7654.0,
-   "24h": 7369.708,
-   "7d": 1111.286
+   "1h": 7721.0,
+   "24h": 7372.5,
+   "7d": 1111.685
   },
-  "resumed_from_row": 2069516,
+  "resumed_from_row": 2077170,
   "checkpoint": "saved"
  },
  "created": {
   "status": "MEASURED",
   "counts": {
-   "24h": 196550,
-   "7d": 237589
+   "24h": 197702,
+   "7d": 240205
   },
   "per_hour": {
-   "24h": 8189.583,
-   "7d": 1414.22
+   "24h": 8237.583,
+   "7d": 1429.792
   }
  },
- "verdicts_per_hour": 7369.708,
- "verdicts_per_day": 176873.0,
+ "verdicts_per_hour": 7372.5,
+ "verdicts_per_day": 176940.0,
  "verdict_rate_basis": "changed verdict events, not total completed tests",
- "first_judged_per_day": 55826.0,
+ "first_judged_per_day": 55893.0,
  "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
  "coverage_backlog_fresh": false,
- "created_per_day": 196550.0,
+ "created_per_day": 197702.0,
  "backlog": "UNMEASURED",
  "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
  "eta_to_drain": {
   "status": "UNMEASURED",
-  "why": "JUDGE_COVERAGE.json: stale: 6.5h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
+  "why": "JUDGE_COVERAGE.json: stale: 7.0h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
   "missing_inputs": [
    "JUDGE_COVERAGE.json",
    "GAUNTLET_BACKPRESSURE.json"
   ],
-  "unmeasured_readings": 8,
+  "unmeasured_readings": 9,
   "unmeasured_since": "2026-12-06T05:58:27+00:00"
  },
  "workers_planned": 18,
@@ -70,7 +70,7 @@
  "cores_basis": "fixed_reservation",
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-06T10:25:11+00:00",
-  "pid": 23760
+  "started_at": "2026-12-06T10:54:09+00:00",
+  "pid": 9108
  }
 }

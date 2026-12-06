@@ -7,20 +7,24 @@
                 ],
     "low_mem_strikes":  0,
     "procs":  {
+                  "external_gauntlet.tree2.39268":  {
+                                                        "cpu":  235.40625,
+                                                        "at":  "2026-12-06T11:50:13.2946594+01:00"
+                                                    },
                   "fail.MT5-MoatRecorder":  {
                                                 "cpu":  1,
-                                                "at":  "2026-12-06T11:20:08.2250816+01:00"
+                                                "at":  "2026-12-06T11:50:13.2946594+01:00"
                                             },
-                  "shadow_cycle.tree2.18812":  {
-                                                   "cpu":  3.796875,
-                                                   "at":  "2026-12-06T11:20:08.2250816+01:00"
-                                               }
+                  "shadow_cycle.tree2.9472":  {
+                                                  "cpu":  128.09375,
+                                                  "at":  "2026-12-06T11:50:13.2946594+01:00"
+                                              }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  106.6,
+    "free_gb":  110.3,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  48489,
+                   "free_phys_mb":  24579,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
@@ -28,25 +32,25 @@
                                           "pid":  37140,
                                           "name":  "python.exe",
                                           "commit_mb":  35688,
-                                          "rss_mb":  2039
+                                          "rss_mb":  109
                                       },
                                       {
-                                          "pid":  23348,
-                                          "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  7222,
-                                          "rss_mb":  5996
+                                          "pid":  8956,
+                                          "name":  "merge_hypotheses.py",
+                                          "commit_mb":  22968,
+                                          "rss_mb":  21801
                                       },
                                       {
                                           "pid":  33664,
                                           "name":  "alpha_breadth.py",
-                                          "commit_mb":  6785,
-                                          "rss_mb":  5446
+                                          "commit_mb":  6869,
+                                          "rss_mb":  5550
                                       },
                                       {
-                                          "pid":  29196,
-                                          "name":  "research_tree.py",
-                                          "commit_mb":  4688,
-                                          "rss_mb":  4662
+                                          "pid":  22428,
+                                          "name":  "run_sharded_gauntlet.py",
+                                          "commit_mb":  5790,
+                                          "rss_mb":  4573
                                       },
                                       {
                                           "pid":  26696,
@@ -55,14 +59,14 @@
                                           "rss_mb":  3436
                                       },
                                       {
-                                          "pid":  8956,
-                                          "name":  "merge_hypotheses.py",
-                                          "commit_mb":  3293,
-                                          "rss_mb":  2236
+                                          "pid":  19668,
+                                          "name":  "miner_candidate_compiler.py",
+                                          "commit_mb":  4340,
+                                          "rss_mb":  3280
                                       }
                                   ],
-                   "free_commit_mb":  108598
+                   "free_commit_mb":  64533
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-06T10:20:42.7210782Z"
+    "checked_at":  "2026-12-06T10:51:49.5119816Z"
 }
