@@ -4,9 +4,9 @@
   "near_miss": 4,
   "translator": 4
  },
- "donated": 0,
- "elapsed_s": 997.42,
- "generated_utc": "2026-12-06T10:58:11+00:00",
+ "donated": 1,
+ "elapsed_s": 351.51,
+ "generated_utc": "2026-12-06T11:40:00+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -131,12 +131,12 @@
      "testable_rows": 0
     },
     "kimi_hunt": {
-     "compiled_rows": 167,
+     "compiled_rows": 272,
      "died_of": "UNMEASURED",
      "judged": 1,
      "not_testable": {
-      "DEFAULTS_ONLY": 39,
-      "PROSE_ONLY": 8
+      "DEFAULTS_ONLY": 64,
+      "PROSE_ONLY": 13
      },
      "producer_keys": [
       "kimi",
@@ -146,7 +146,7 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 120
+     "testable_rows": 195
     }
    }
   },
@@ -197,32 +197,38 @@
     "kept": 0
    },
    "translator": {
-    "in": 0,
-    "kept": 0
+    "SAME_FAMILY_CLUSTER": 1,
+    "in": 2,
+    "kept": 1
    }
   },
   "translator": {
    "by_input": {
-    "compiler_prose": 4834,
+    "compiler_prose": 6924,
     "registry_sandbox": 1869,
     "sandbox_queue": 108
    },
-   "calls": 0,
-   "dropped": {},
+   "calls": 1,
+   "donated_to": "C:\\opt\\quant\\data\\intelligence\\conversion_translator\\discoveries_20261206_114000.json",
+   "dropped": {
+    "model_skipped": 8
+   },
    "errors": [],
    "exotic_untradable_set_aside": 1222,
-   "inputs": 6811,
+   "inputs": 8901,
    "lake": "READ",
-   "llm_queue": 6779,
-   "models": {},
-   "pending": 6779,
+   "llm_queue": 8869,
+   "models": {
+    "hcnsec/MiniMax-M3.1-Flash": 1
+   },
+   "pending": 8869,
    "registry": "READ"
   }
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 56,
-   "outputs": 54
+   "inputs": 58,
+   "outputs": 56
   },
   "math_proposer": {
    "dropped": 8,
@@ -236,22 +242,22 @@
    "proposals": 26
   },
   "redundancy_critic": {
-   "inputs": 26,
-   "outputs": 26
+   "inputs": 28,
+   "outputs": 27
   },
   "translator": {
-   "dropped": 62,
-   "inputs": 197640,
-   "outputs": 0,
-   "proposals": 0
+   "dropped": 70,
+   "inputs": 206509,
+   "outputs": 1,
+   "proposals": 2
   }
  },
  "organ": "conversion_lanes",
  "refused_jobs": [],
  "summary": {
-  "donated": 0,
+  "donated": 1,
   "near_miss_mutants": 0,
   "refused_jobs": 0,
-  "translated": 0
+  "translated": 1
  }
 }
