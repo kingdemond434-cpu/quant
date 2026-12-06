@@ -1,10 +1,10 @@
 {
   "schema": "box_state_freshness/1",
-  "measured_at": "2026-12-06T19:00:51+00:00",
+  "measured_at": "2026-12-06T19:56:54+00:00",
   "threshold_h": 6.0,
   "box_author": "Contabo",
-  "age_h": 425.22,
-  "box_state_age_hours": 425.22,
+  "age_h": 426.15,
+  "box_state_age_hours": 426.15,
   "box_state_flow": null,
   "alerts": null,
   "box_state_flow_local": {
@@ -17,9 +17,9 @@
   },
   "stall_watch_alerts": {
     "status": "MEASURED",
-    "checked_at": "2026-12-06T18:51:00.7131700Z",
+    "checked_at": "2026-12-06T19:50:54.1819907Z",
     "state_flow": "STALLED",
-    "state_flow_watch": "STALLED",
+    "state_flow_watch": "METER_SILENT",
     "alerts_armed": 0,
     "alerts_line": "ALERTS NOT ARMED: STALLED pages reach no one"
   },
@@ -104,6 +104,6 @@
   "newest_stamp_inside_state": "2026-11-19T01:47:53+00:00",
   "basis": "stamp_inside_state",
   "verdict": "STALE",
-  "why": "the box's newest state on refs/remotes/origin/claude/llm-auto-upgrade-verify-gcjac3 is 425.2h old (threshold 6h): every reader off the box is measuring a frozen copy. On the box: BOX_STATE_FLOW.json and desks\\mt5\\logs\\sync_shadow_to_git.log name why.",
+  "why": "the box's newest state on refs/remotes/origin/claude/llm-auto-upgrade-verify-gcjac3 is 426.2h old (threshold 6h): every reader off the box is measuring a frozen copy. On the box: BOX_STATE_FLOW.json and desks\\mt5\\logs\\sync_shadow_to_git.log name why.",
   "alerts_line": "ALERTS NOT ARMED: STALLED pages reach no one"
 }

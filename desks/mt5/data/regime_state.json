@@ -1,5 +1,5 @@
 {
-  "swept_at": "2026-12-06T19:45:11.870583+00:00",
+  "swept_at": "2026-12-06T20:00:25.707594+00:00",
   "sleeves": {
     "AUDCAD|clock_transition_asia#entry_timing=delayed_execution_style=market_label=broker_rollover_representation=event_stamp_hour=23": {
       "n": 0,
@@ -408,7 +408,40 @@
       "shadow_exp_r": -0.0821,
       "woke_on_shadow": false
     },
+    "AUDCAD|clock_transition_asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=afternoon_stamp_hour=1": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 56,
+      "shadow_exp_r": 0.0329,
+      "woke_on_shadow": false
+    },
     "AUDCAD|clock_transition_asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 56,
+      "shadow_exp_r": 0.0329,
+      "woke_on_shadow": false
+    },
+    "AUDCAD|clock_transition_asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=london_am_stamp_hour=1": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 56,
+      "shadow_exp_r": 0.0329,
+      "woke_on_shadow": false
+    },
+    "AUDCAD|clock_transition_asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=ny_open_stamp_hour=1": {
       "n": 0,
       "exp_r": 0.0,
       "avg_win_r": 0.0,
@@ -12143,6 +12176,17 @@
       "flag": "ok",
       "shadow_n": 90,
       "shadow_exp_r": -0.0606,
+      "woke_on_shadow": false
+    },
+    "AUDJPY|clock_transition_asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0616,
       "woke_on_shadow": false
     },
     "AUDJPY|clock_transition_asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
@@ -64227,7 +64271,29 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 59,
-      "shadow_exp_r": -0.0141,
+      "shadow_exp_r": -0.0187,
+      "woke_on_shadow": false
+    },
+    "USCOCOA|cross_asset_residual_asia@M15#beta_win=240_entry_z=2_5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=ny_side_mode=revert_ttl_bars=8": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 19,
+      "shadow_exp_r": -0.0786,
+      "woke_on_shadow": false
+    },
+    "USCOCOA|cross_asset_residual_asia@M15#beta_win=240_entry_z=2_5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_side_mode=revert_ttl_bars=8": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 25,
+      "shadow_exp_r": -0.1056,
       "woke_on_shadow": false
     },
     "USCOCOA|cross_asset_residual_asia@M5#beta_win=240_entry_z=2_5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=london_side_mode=revert_ttl_bars=8": {
