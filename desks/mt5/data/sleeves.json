@@ -121749,6 +121749,200 @@
         "timeframe": "M15"
       },
       "exec": "family_market"
+    },
+    {
+      "name": "CADJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
+      "symbol": "CADJPY",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 32.9h old and its admission scan 46.0h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-06T14:19:38+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "CADJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
+      "sleeve_id": "0904bf868e70e5dca20c",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 16,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "stamp_hour": 1,
+        "session": "london_am",
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "CADJPY.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
+      "symbol": "CADJPY",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 32.9h old and its admission scan 46.0h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-06T14:19:43+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "CADJPY.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
+      "sleeve_id": "bf96e18dc9ecfeb5b785",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 32,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "session": "london_am",
+        "stamp_hour": 1,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['std', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "symbol": "EURCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 32.9h old and its admission scan 46.0h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-06T14:19:51+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['std', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "6392ed4549d50d47057e",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "std",
+          "spread",
+          24
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "GBPAUD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+      "symbol": "GBPAUD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 32.9h old and its admission scan 46.0h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-06T14:20:03+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPAUD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+      "sleeve_id": "9126f39d3a292dde6df9",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 16,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "session": "asia",
+        "stamp_hour": 1,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "symbol": "EURCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 32.9h old and its admission scan 46.0h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-06T14:20:39+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "0e0ee8a4f3585103db80",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          "spread",
+          48
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "M15",
+        "session": "asia"
+      },
+      "exec": "family_market"
     }
   ]
 }

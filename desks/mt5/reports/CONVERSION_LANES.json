@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 322.12,
- "generated_utc": "2026-12-06T13:23:06+00:00",
+ "elapsed_s": 2423.39,
+ "generated_utc": "2026-12-06T13:45:10+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -131,10 +131,13 @@
      "testable_rows": 0
     },
     "kimi_hunt": {
-     "compiled_rows": 0,
+     "compiled_rows": 247,
      "died_of": "UNMEASURED",
      "judged": 1,
-     "not_testable": {},
+     "not_testable": {
+      "DEFAULTS_ONLY": 57,
+      "PROSE_ONLY": 12
+     },
      "producer_keys": [
       "kimi",
       "kimi_hunt",
@@ -143,7 +146,7 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 0
+     "testable_rows": 178
     }
    }
   },
@@ -151,7 +154,7 @@
    "accepted": 0,
    "calls": 0,
    "context": {
-    "canonicals": 12,
+    "canonicals": 0,
     "columns": 28,
     "status": "READ",
     "targets": 4,
@@ -177,17 +180,15 @@
    "models": {},
    "proposed": 0,
    "queue": "C:\\opt\\quant\\desks\\mt5\\data\\conversion_lanes\\math_proposals.jsonl",
-   "registry": "UNMEASURED: no registry on host",
+   "registry": "READ",
    "status": "OK"
   },
   "near_miss": {
    "calls": 0,
    "exotic_untradable_set_aside": 0,
-   "parents": 57,
+   "parents": 0,
    "roster": "READ",
-   "skipped": {
-    "budget": 25
-   }
+   "skipped": {}
   },
   "redundancy_critic": {
    "model": "none (deterministic by design)",
@@ -202,25 +203,26 @@
   },
   "translator": {
    "by_input": {
-    "compiler_prose": 33,
+    "compiler_prose": 11483,
+    "registry_sandbox": 1869,
     "sandbox_queue": 108
    },
    "calls": 0,
    "dropped": {},
    "errors": [],
-   "exotic_untradable_set_aside": 0,
-   "inputs": 141,
+   "exotic_untradable_set_aside": 1222,
+   "inputs": 13460,
    "lake": "READ",
-   "llm_queue": 141,
+   "llm_queue": 13428,
    "models": {},
-   "pending": 141,
-   "registry": "UNMEASURED: no registry on host"
+   "pending": 13428,
+   "registry": "READ"
   }
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 62,
-   "outputs": 60
+   "inputs": 64,
+   "outputs": 62
   },
   "math_proposer": {
    "dropped": 8,
@@ -239,7 +241,7 @@
   },
   "translator": {
    "dropped": 70,
-   "inputs": 209537,
+   "inputs": 222965,
    "outputs": 1,
    "proposals": 2
   }
