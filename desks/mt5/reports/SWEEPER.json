@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T05:04:22+00:00",
+ "at": "2026-12-06T05:19:23+00:00",
  "heavy": false,
  "components": {
   "miners": {
@@ -46,8 +46,8 @@
   },
   "ops": {
    "total": 650,
-   "ok": 242,
-   "below": 108,
+   "ok": 243,
+   "below": 107,
    "unmeasured": 300
   }
  },
@@ -212,7 +212,7 @@
   "components": 59,
   "firing": [
    "alloc.fusion",
-   "alloc.overlaps",
+   "brain.daily",
    "builder.six_hour",
    "code.cim",
    "data.feeds",
@@ -235,7 +235,7 @@
   {
    "key": "row:book_fresh.fusion",
    "component": "execution",
-   "what": "book_fresh.fusion = 1413.1 (target <= 120 min)",
+   "what": "book_fresh.fusion = 1427.1 (target <= 120 min)",
    "why": "age in minutes",
    "repair": "Claude fix runs: 3",
    "elog_bp_day": 29.91,
@@ -245,8 +245,8 @@
   {
    "key": "row:box.disk_queue",
    "component": "risk",
-   "what": "box.disk_queue = {\"now\": 37.2798, \"mean_5m\": 49.566, \"p95_5m\": 48.2567, \"max_1h\": 18942.866, \"sec_per_xfer_5m\": 0.016, \"xfers_per_s_5m\":  (target <= 4.0 (5-min ",
-   "why": "ALARM: queue 49.566 > 4.0",
+   "what": "box.disk_queue = {\"now\": 15445.737, \"mean_5m\": 798.214, \"p95_5m\": 10565.9363, \"max_1h\": 15445.737, \"sec_per_xfer_5m\": 0.367, \"xfers_per_s (target <= 4.0 (5-min ",
+   "why": "ALARM: queue 798.214 > 4.0",
    "repair": "Claude fix runs: 2",
    "elog_bp_day": 24.93,
    "detector": "watchdog:row",
@@ -266,7 +266,7 @@
    "key": "row:component.deploy-live",
    "component": "execution",
    "what": "component.deploy-live = {\"state\": \"idle\", \"last_output\": \"2026-12-05T19:14:09+00:00\"} (target producing)",
-   "why": "589 min old; resealed on every landing; the QuantDeploy-Live task row covers the 5-min cadence",
+   "why": "603 min old; resealed on every landing; the QuantDeploy-Live task row covers the 5-min cadence",
    "repair": "watchdog restarts exhausted or not applicable",
    "elog_bp_day": 14.96,
    "detector": "watchdog:row",
@@ -275,8 +275,8 @@
   {
    "key": "row:component.ftmo-executor",
    "component": "execution",
-   "what": "component.ftmo-executor = {\"state\": \"failing\", \"last_output\": \"2026-12-06T05:00:33+00:00\"} (target producing)",
-   "why": "status MARKET_CLOSED; 2 min old",
+   "what": "component.ftmo-executor = {\"state\": \"failing\", \"last_output\": \"2026-12-06T05:15:33+00:00\"} (target producing)",
+   "why": "status MARKET_CLOSED; 1 min old",
    "repair": "watchdog restarts exhausted or not applicable",
    "elog_bp_day": 14.96,
    "detector": "watchdog:row",
@@ -296,7 +296,7 @@
    "key": "row:moat.judged_24h",
    "component": "judge",
    "what": "moat.judged_24h = 0 (target > 0 of the 24h donations)",
-   "why": "0 moat verdicts among 115829 verdicts in 24h; newest verdict 2026-12-06T00:38:47+00:00 (4.4 h ago)",
+   "why": "0 moat verdicts among 115829 verdicts in 24h; newest verdict 2026-12-06T00:38:47+00:00 (4.6 h ago)",
    "repair": "Claude fix runs: 3",
    "elog_bp_day": 14.96,
    "detector": "watchdog:row",
@@ -315,7 +315,7 @@
   {
    "key": "disk:free",
    "component": "risk",
-   "what": "disk free 9.62% < 15%",
+   "what": "disk free 9.48% < 15%",
    "why": "safe cleanup ran 3+ times and the disk is still below the guard: find what is growing (never evidence)",
    "repair": "watchdog restarts exhausted or not applicable",
    "elog_bp_day": 14.93,
@@ -336,63 +336,63 @@
  "detectors": {
   "provider": {
    "found": 27,
-   "confirmed": 16686,
+   "confirmed": 16868,
    "cleared": 14,
    "precision": 0.998,
    "stick_rate": 0.519
   },
   "judge_ledger": {
    "found": 4,
-   "confirmed": 649,
+   "confirmed": 663,
    "cleared": 3,
    "precision": 0.993,
    "stick_rate": 0.75
   },
   "coverage": {
    "found": 2,
-   "confirmed": 3127,
+   "confirmed": 3155,
    "cleared": 0,
    "precision": 0.999,
    "stick_rate": 0.0
   },
   "plan": {
    "found": 48,
-   "confirmed": 23427,
+   "confirmed": 23637,
    "cleared": 33,
    "precision": 0.998,
    "stick_rate": 0.688
   },
   "watchdog:row": {
-   "found": 3326,
-   "confirmed": 1154200,
-   "cleared": 2773,
+   "found": 3328,
+   "confirmed": 1161920,
+   "cleared": 2776,
    "precision": 0.997,
    "stick_rate": 0.834
   },
   "watchdog:task": {
    "found": 167,
-   "confirmed": 17788,
+   "confirmed": 17970,
    "cleared": 154,
    "precision": 0.991,
    "stick_rate": 0.922
   },
   "watchdog:disk": {
    "found": 7,
-   "confirmed": 1552,
+   "confirmed": 1566,
    "cleared": 6,
    "precision": 0.995,
    "stick_rate": 0.857
   },
   "logsig": {
    "found": 44,
-   "confirmed": 7445,
+   "confirmed": 7543,
    "cleared": 37,
    "precision": 0.994,
    "stick_rate": 0.841
   },
   "asks": {
    "found": 5,
-   "confirmed": 7810,
+   "confirmed": 7880,
    "cleared": 0,
    "precision": 0.999,
    "stick_rate": 0.0
@@ -420,14 +420,14 @@
   },
   "regime": {
    "found": 1,
-   "confirmed": 1553,
+   "confirmed": 1567,
    "cleared": 0,
    "precision": 0.999,
    "stick_rate": 0.0
   },
   "tier1": {
    "found": 3,
-   "confirmed": 4659,
+   "confirmed": 4701,
    "cleared": 0,
    "precision": 0.999,
    "stick_rate": 0.0
@@ -455,21 +455,21 @@
   },
   "asia": {
    "found": 152,
-   "confirmed": 52831,
+   "confirmed": 53181,
    "cleared": 127,
    "precision": 0.997,
    "stick_rate": 0.836
   },
   "cadence": {
    "found": 33,
-   "confirmed": 8059,
+   "confirmed": 8143,
    "cleared": 27,
    "precision": 0.996,
    "stick_rate": 0.818
   },
   "producer": {
    "found": 6,
-   "confirmed": 2832,
+   "confirmed": 2846,
    "cleared": 5,
    "precision": 0.998,
    "stick_rate": 0.833
@@ -483,9 +483,9 @@
   },
   "paperclip": {
    "found": 1,
-   "confirmed": 135,
+   "confirmed": 149,
    "cleared": 0,
-   "precision": 0.987,
+   "precision": 0.988,
    "stick_rate": 0.0
   }
  },
@@ -23210,7 +23210,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 20.3,
+   "value": 35.3,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -23257,5 +23257,5 @@
    "gap": null
   }
  ],
- "elapsed_s": 26.42
+ "elapsed_s": 9.3
 }
