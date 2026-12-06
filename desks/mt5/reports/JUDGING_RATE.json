@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T12:18:55+00:00",
+ "at": "2026-12-06T12:59:44+00:00",
  "status": "MEASURED",
  "verdicts": {
   "status": "MEASURED",
@@ -7,43 +7,43 @@
   "rows_unstamped": 0,
   "last_verdict_at": "2026-12-06T12:06:15+00:00",
   "counts": {
-   "1h": 12349,
+   "1h": 1296,
    "24h": 188932,
-   "7d": 199112,
+   "7d": 197288,
    "build_step_lo": 20070,
    "build_step_hi": 0
   },
   "count_basis": "changed verdict events; unchanged retests do not append",
   "first_terminal_counts": {
-   "1h": 3899,
+   "1h": 727,
    "24h": 59435,
-   "7d": 63137,
+   "7d": 63053,
    "build_step_lo": 6513,
    "build_step_hi": 0
   },
   "first_terminal_cells": 932846,
   "first_terminal_per_hour": {
-   "1h": 3899.0,
+   "1h": 727.0,
    "24h": 2476.458,
-   "7d": 375.815
+   "7d": 375.315
   },
   "per_hour": {
-   "1h": 12349.0,
+   "1h": 1296.0,
    "24h": 7872.167,
-   "7d": 1185.19
+   "7d": 1174.333
   },
-  "resumed_from_row": 2084158,
+  "resumed_from_row": 2089586,
   "checkpoint": "saved"
  },
  "created": {
   "status": "MEASURED",
   "counts": {
-   "24h": 206365,
-   "7d": 254316
+   "24h": 209084,
+   "7d": 258791
   },
   "per_hour": {
-   "24h": 8598.542,
-   "7d": 1513.786
+   "24h": 8711.833,
+   "7d": 1540.423
   }
  },
  "verdicts_per_hour": 7872.167,
@@ -52,17 +52,17 @@
  "first_judged_per_day": 59435.0,
  "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
  "coverage_backlog_fresh": false,
- "created_per_day": 206365.0,
+ "created_per_day": 209084.0,
  "backlog": "UNMEASURED",
  "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
  "eta_to_drain": {
   "status": "UNMEASURED",
-  "why": "JUDGE_COVERAGE.json: stale: 8.4h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
+  "why": "JUDGE_COVERAGE.json: stale: 9.1h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
   "missing_inputs": [
    "JUDGE_COVERAGE.json",
    "GAUNTLET_BACKPRESSURE.json"
   ],
-  "unmeasured_readings": 11,
+  "unmeasured_readings": 12,
   "unmeasured_since": "2026-12-06T05:58:27+00:00"
  },
  "workers_planned": 18,
@@ -70,7 +70,7 @@
  "cores_basis": "fixed_reservation",
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-06T12:18:44+00:00",
-  "pid": 17820
+  "started_at": "2026-12-06T12:59:29+00:00",
+  "pid": 12304
  }
 }
