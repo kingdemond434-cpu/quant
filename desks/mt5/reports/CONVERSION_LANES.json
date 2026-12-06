@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 476.7,
- "generated_utc": "2026-12-06T05:42:29+00:00",
+ "elapsed_s": 335.96,
+ "generated_utc": "2026-12-06T06:06:17+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -113,14 +113,17 @@
    "blocks_written": 2,
    "seats": {
     "deepseek": {
-     "compiled_rows": 0,
+     "compiled_rows": 62,
      "died_of": {
       "DEAD_DATA": 19,
       "DUPLICATE": 3,
       "EXOTIC_UNIVERSE": 21
      },
      "judged": 148,
-     "not_testable": {},
+     "not_testable": {
+      "DEFAULTS_ONLY": 5,
+      "PROSE_ONLY": 1
+     },
      "producer_keys": [
       "deepseek",
       "deepseek_cycle",
@@ -128,13 +131,16 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 0
+     "testable_rows": 56
     },
     "kimi_hunt": {
-     "compiled_rows": 0,
+     "compiled_rows": 42,
      "died_of": "UNMEASURED",
      "judged": 1,
-     "not_testable": {},
+     "not_testable": {
+      "DEFAULTS_ONLY": 10,
+      "PROSE_ONLY": 2
+     },
      "producer_keys": [
       "kimi",
       "kimi_hunt",
@@ -143,7 +149,7 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 0
+     "testable_rows": 30
     }
    }
   },
@@ -151,11 +157,11 @@
    "accepted": 0,
    "calls": 0,
    "context": {
-    "canonicals": 0,
-    "columns": 0,
+    "canonicals": 12,
+    "columns": 28,
     "status": "READ",
-    "targets": 0,
-    "yields": 0
+    "targets": 4,
+    "yields": 53
    },
    "dropped": {
     "alt_not_offered": 0,
@@ -200,7 +206,7 @@
   },
   "translator": {
    "by_input": {
-    "compiler_prose": 193,
+    "compiler_prose": 2620,
     "registry_sandbox": 1869,
     "sandbox_queue": 108
    },
@@ -208,18 +214,18 @@
    "dropped": {},
    "errors": [],
    "exotic_untradable_set_aside": 1222,
-   "inputs": 2170,
+   "inputs": 4597,
    "lake": "READ",
-   "llm_queue": 2138,
+   "llm_queue": 4565,
    "models": {},
-   "pending": 2138,
+   "pending": 4565,
    "registry": "READ"
   }
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 40,
-   "outputs": 38
+   "inputs": 42,
+   "outputs": 40
   },
   "math_proposer": {
    "dropped": 8,
@@ -238,7 +244,7 @@
   },
   "translator": {
    "dropped": 62,
-   "inputs": 147069,
+   "inputs": 151634,
    "outputs": 0,
    "proposals": 0
   }
