@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T10:53:47+00:00",
+ "generated_at": "2026-12-06T12:03:19+00:00",
  "budget_s": 420.0,
  "dry_run": false,
  "family": "formula",
@@ -9,80 +9,120 @@
    "seat": "gplearn_factory",
    "symbols": [
     {
-     "symbol": "LTCUSD",
-     "found": 3,
-     "donated": 3,
-     "programs_evaluated": 1200,
+     "symbol": "NAS100",
+     "found": 4,
+     "donated": 4,
+     "programs_evaluated": 1500,
      "episodes": null,
      "rows": 2000
     },
     {
-     "symbol": "MATICUSD",
+     "symbol": "NETH25",
      "found": 4,
      "donated": 4,
+     "programs_evaluated": 1500,
+     "episodes": null,
+     "rows": 2000
+    },
+    {
+     "symbol": "NZDCAD",
+     "found": 3,
+     "donated": 3,
+     "programs_evaluated": 1500,
+     "episodes": null,
+     "rows": 2000
+    },
+    {
+     "symbol": "NZDCHF",
+     "found": 3,
+     "donated": 3,
+     "programs_evaluated": 1500,
+     "episodes": null,
+     "rows": 2000
+    },
+    {
+     "symbol": "NZDJPY",
+     "found": 3,
+     "donated": 3,
+     "programs_evaluated": 1500,
+     "episodes": null,
+     "rows": 2000
+    },
+    {
+     "symbol": "NZDUSD",
+     "found": 5,
+     "donated": 5,
      "programs_evaluated": 900,
+     "episodes": null,
+     "rows": 2000
+    },
+    {
+     "symbol": "SOLUSD",
+     "found": 8,
+     "donated": 8,
+     "programs_evaluated": 300,
      "episodes": null,
      "rows": 2000
     }
    ],
-   "cells": 7,
-   "trials": 7,
+   "cells": 30,
+   "trials": 30,
    "status": "RAN"
   },
   "alphagen": {
    "seat": "alphagen_factory",
    "symbols": [
     {
-     "symbol": "XAUUSD",
+     "symbol": "XPBUSD",
      "found": 10,
      "donated": 10,
      "programs_evaluated": null,
-     "episodes": 72,
+     "episodes": 56,
      "rows": null
     },
     {
-     "symbol": "XBRUSD",
+     "symbol": "XPDUSD",
      "found": 10,
      "donated": 10,
      "programs_evaluated": null,
-     "episodes": 62,
+     "episodes": 53,
      "rows": null
     },
     {
-     "symbol": "XCUUSD",
+     "symbol": "XPTUSD",
      "found": 10,
      "donated": 10,
      "programs_evaluated": null,
-     "episodes": 52,
+     "episodes": 53,
      "rows": null
     },
     {
-     "symbol": "XLMUSD",
+     "symbol": "XTIUSD",
      "found": 10,
      "donated": 10,
      "programs_evaluated": null,
-     "episodes": 54,
+     "episodes": 61,
      "rows": null
     },
     {
-     "symbol": "XNGUSD",
-     "found": 7,
-     "donated": 7,
+     "symbol": "XZNUSD",
+     "found": 10,
+     "donated": 10,
      "programs_evaluated": null,
-     "episodes": 27,
+     "episodes": 70,
      "rows": null
     },
     {
-     "symbol": "XNIUSD",
-     "found": 6,
-     "donated": 6,
+     "symbol": "ADAUSD",
+     "found": 10,
+     "donated": 10,
      "programs_evaluated": null,
-     "episodes": 11,
+     "episodes": 65,
      "rows": null
     }
    ],
-   "cells": 53,
-   "trials": 53,
+   "cells": 60,
+   "trials": 60,
    "status": "RAN"
   }
  },
@@ -134,11 +174,15 @@
   "alpha101_alpha054",
   "alpha101_alpha101"
  ],
- "horizon": 24,
+ "horizon": 8,
  "alphagen_policy": {
-  "baseline": -9e-05,
-  "episodes": 113586,
+  "baseline": -1e-06,
+  "episodes": 123550,
   "top_tokens": [
+   [
+    "op:div",
+    8.0
+   ],
    [
     "op:LEAF",
     8.0
@@ -149,51 +193,47 @@
    ],
    [
     "leaf:high",
-    8.0
-   ],
-   [
-    "op:div",
-    7.878010588566217
-   ],
-   [
-    "leaf:flow",
-    7.652267261288496
+    7.9911341766850414
    ],
    [
     "leaf:activity",
-    7.109427640192007
+    7.8481158691765165
+   ],
+   [
+    "leaf:flow",
+    7.786592493215688
    ],
    [
     "leaf:lib:alpha101_alpha006",
-    1.3020205196079675
+    1.4775371785329248
    ],
    [
     "leaf:lib:alpha158_WVMA20",
-    1.024389310647783
+    1.0517279981501646
    ],
    [
     "op:corr",
-    0.9735177339063846
+    1.0440965741124741
    ],
    [
     "leaf:lib:alpha101_alpha012",
-    0.9528555538332605
-   ],
-   [
-    "leaf:lib:alpha101_alpha023",
-    0.6761600498489849
+    0.6591337023352949
    ],
    [
     "op:mul",
-    0.5716731215476135
+    0.6422190477159935
+   ],
+   [
+    "leaf:lib:alpha101_alpha023",
+    0.6409752932761339
    ]
   ]
  },
  "alphalens": {
-  "tearsheets": 60,
-  "median_abs_ic_h8": 0.04597,
+  "tearsheets": 90,
+  "median_abs_ic_h8": 0.03769,
   "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen"
  },
- "cells_total": 60,
- "seconds": 454.1
+ "cells_total": 90,
+ "seconds": 367.1
 }
