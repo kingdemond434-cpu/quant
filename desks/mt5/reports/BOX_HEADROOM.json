@@ -1,39 +1,39 @@
 {
  "schema": "box_headroom/1",
- "at": "2026-12-06T10:20:11+00:00",
+ "at": "2026-12-06T19:46:21+00:00",
  "disk": {
   "total_gb": 1199.66,
-  "free_gb": 106.62,
-  "used_frac": 0.9111,
+  "free_gb": 110.81,
+  "used_frac": 0.9076,
   "warn_frac": 0.75,
   "pause_frac": 0.8,
-  "growth_gb_per_day": null,
+  "growth_gb_per_day": 11.6,
   "days_to_pause": 0.0,
   "ok": false,
-  "used": 1173648670720,
-  "why": "91.1% used (line 75%), days to the 80% recorder pause: 0.0"
+  "used": 1169146867712,
+  "why": "90.8% used (line 75%), days to the 80% recorder pause: 0.0"
  },
  "ram": {
   "total_gb": 95.99,
-  "available_gb": 53.54,
-  "used_frac": 0.442,
+  "available_gb": 32.66,
+  "used_frac": 0.66,
   "warn_frac": 0.9,
   "ok": true,
   "why": "holds"
  },
  "cpu": {
   "cores": 18,
-  "pct": 99.5,
+  "pct": 95.9,
   "warn_pct": 95.0,
   "ok": false,
-  "why": "CPU 100% busy"
+  "why": "CPU 96% busy"
  },
  "terminals": {
   "count": 3,
   "cap": 8,
   "below_priority": [],
   "recorders_below_priority": [],
-  "live_rss_gb": 0.12,
+  "live_rss_gb": 0.06,
   "research_share_line": 0.75,
   "ok": true,
   "why": "holds"
@@ -41,9 +41,9 @@
  "quotas": {
   "providers": {
    "hcnsec": {
-    "calls_today": 6,
+    "calls_today": 17,
     "cap": 240,
-    "frac": 0.025
+    "frac": 0.071
    },
    "agentrouter": {
     "calls_today": 0,
@@ -51,9 +51,9 @@
     "frac": 0.0
    },
    "yjs": {
-    "calls_today": 2,
+    "calls_today": 4,
     "cap": 240,
-    "frac": 0.008
+    "frac": 0.017
    },
    "groq": {
     "calls_today": 90,
@@ -82,53 +82,45 @@
   "why": "holds"
  },
  "priority": {
-  "live": 8,
-  "research": 122,
+  "live": 7,
+  "research": 124,
   "live_below": [
-   "run_desk_self_heal.py pid 15740 NORMAL_PRIORITY_CLASS"
+   "run_desk_self_heal.py pid 39176 NORMAL_PRIORITY_CLASS"
   ],
   "research_at_or_above_live": [
-   "audit_gate.py pid 2780 NORMAL_PRIORITY_CLASS",
-   "login_fence.py pid 4772 NORMAL_PRIORITY_CLASS",
-   "box_loop.py pid 8156 NORMAL_PRIORITY_CLASS",
+   "python.exe pid 2004 NORMAL_PRIORITY_CLASS",
    "risk_engine.py pid 8228 ABOVE_NORMAL_PRIORITY_CLASS",
    "src.runtime.program_capture pid 8388 NORMAL_PRIORITY_CLASS",
-   "merge_hypotheses.py pid 8956 NORMAL_PRIORITY_CLASS",
+   "run_sharded_gauntlet.py pid 9852 NORMAL_PRIORITY_CLASS",
    "src.terminal.server pid 10284 NORMAL_PRIORITY_CLASS",
+   "miner_candidate_compiler.py pid 10624 NORMAL_PRIORITY_CLASS",
    "src.runtime.market_gateway pid 10744 NORMAL_PRIORITY_CLASS",
    "src.runtime.program_capture pid 11276 NORMAL_PRIORITY_CLASS",
    "vault_mcp_server.py pid 11520 NORMAL_PRIORITY_CLASS",
    "src.terminal.server pid 11732 NORMAL_PRIORITY_CLASS",
    "src.runtime.market_gateway pid 11804 NORMAL_PRIORITY_CLASS",
-   "src.main pid 12772 NORMAL_PRIORITY_CLASS",
    "run_sharded_gauntlet.py pid 13056 NORMAL_PRIORITY_CLASS",
    "run_sharded_gauntlet.py pid 13124 NORMAL_PRIORITY_CLASS",
-   "box_loop.py pid 14008 NORMAL_PRIORITY_CLASS",
    "vault_mcp_server.py pid 15240 NORMAL_PRIORITY_CLASS",
    "signal_gate.py pid 17300 ABOVE_NORMAL_PRIORITY_CLASS",
-   "login_fence.py pid 18888 NORMAL_PRIORITY_CLASS",
-   "hourly_cycle.py pid 19480 NORMAL_PRIORITY_CLASS",
-   "miner_candidate_compiler.py pid 19668 NORMAL_PRIORITY_CLASS",
-   "hourly_cycle.py pid 20792 NORMAL_PRIORITY_CLASS",
-   "python.exe pid 22828 NORMAL_PRIORITY_CLASS",
-   "python.exe pid 22844 NORMAL_PRIORITY_CLASS",
-   "run_sharded_gauntlet.py pid 23348 NORMAL_PRIORITY_CLASS",
-   "pf_allocator.py pid 25144 NORMAL_PRIORITY_CLASS",
-   "src.research.hazard_trainer pid 26012 NORMAL_PRIORITY_CLASS",
-   "warm_gauntlet_cache.py pid 26696 NORMAL_PRIORITY_CLASS",
-   "python.exe pid 26876 NORMAL_PRIORITY_CLASS",
-   "pf_allocator.py pid 27152 NORMAL_PRIORITY_CLASS",
+   "run_sharded_gauntlet.py pid 17944 NORMAL_PRIORITY_CLASS",
+   "pin_writer.py pid 20464 NORMAL_PRIORITY_CLASS",
+   "src.main pid 22708 NORMAL_PRIORITY_CLASS",
+   "box_loop.py pid 23932 NORMAL_PRIORITY_CLASS",
+   "hourly_cycle.py pid 24716 NORMAL_PRIORITY_CLASS",
+   "allocator_evolution.py pid 25312 NORMAL_PRIORITY_CLASS",
+   "merge_hypotheses.py pid 25876 NORMAL_PRIORITY_CLASS",
+   "src.main pid 25880 NORMAL_PRIORITY_CLASS",
    "box_io_priority.py pid 27712 NORMAL_PRIORITY_CLASS",
-   "prop_challenge_allocator.py pid 29320 NORMAL_PRIORITY_CLASS",
-   "run_sharded_gauntlet.py pid 30588 NORMAL_PRIORITY_CLASS",
-   "src.main pid 33780 NORMAL_PRIORITY_CLASS",
-   "src.research.hazard_trainer pid 35928 NORMAL_PRIORITY_CLASS",
-   "allocator_evolution.py pid 38864 NORMAL_PRIORITY_CLASS"
+   "python.exe pid 30336 NORMAL_PRIORITY_CLASS",
+   "box_loop.py pid 32012 NORMAL_PRIORITY_CLASS",
+   "warm_gauntlet_cache.py pid 32528 NORMAL_PRIORITY_CLASS",
+   "hourly_cycle.py pid 32608 NORMAL_PRIORITY_CLASS"
   ],
-  "research_share": 0.7272,
+  "research_share": 0.6511,
   "research_share_line": 0.75,
   "ok": false,
-  "why": "PRIORITY_INVERSION: live below ABOVE_NORMAL: run_desk_self_heal.py pid 15740 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: audit_gate.py pid 2780 NORMAL_PRIORITY_CLASS, login_fence.py pid 4772 NORMAL_PRIORITY_CLASS, box_loop.py pid 8156 NORMAL_PRIORITY_CLASS, risk_engine.py pid 8228 ABOVE_NORMAL_PRIORITY_CLASS"
+  "why": "PRIORITY_INVERSION: live below ABOVE_NORMAL: run_desk_self_heal.py pid 39176 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: python.exe pid 2004 NORMAL_PRIORITY_CLASS, risk_engine.py pid 8228 ABOVE_NORMAL_PRIORITY_CLASS, src.runtime.program_capture pid 8388 NORMAL_PRIORITY_CLASS, run_sharded_gauntlet.py pid 9852 NORMAL_PRIORITY_CLASS"
  },
  "reclaim": {
   "applied": false,
