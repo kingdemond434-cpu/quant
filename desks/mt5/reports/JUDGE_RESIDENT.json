@@ -27,7 +27,7 @@
   "outcome": "TOOK_TURN",
   "at_utc": "2026-12-05T04:42:52+00:00"
  },
- "heartbeat_utc": "2026-12-06T17:19:43+00:00",
+ "heartbeat_utc": "2026-12-06T17:26:13+00:00",
  "sweep_phase": {
   "pid": 15100,
   "sweep_started_utc": "2026-12-06T17:13:54+00:00",
@@ -37,58 +37,60 @@
   "plan_steps": {
    "lane_and_docket": 55.4,
    "docket_grouping": 73.6,
-   "gate0": 80.1
+   "gate0": 80.1,
+   "preflight": 149.5,
+   "cache_prune": 13.0
   },
-  "plan_step": "preflight",
-  "plan_step_started_utc": "2026-12-06T17:17:23+00:00",
+  "plan_step": "order",
+  "plan_step_started_utc": "2026-12-06T17:20:06+00:00",
   "plan_counts": {
    "docket_rows": 1761953,
    "unique_cells": 1761119,
    "gate0_advance": 1761119
   },
-  "plan_last_marker": "Gate 0: 1761119 advance; 0 terminal reject (0 untradeable symbol, 0 no economic prior)",
+  "plan_last_marker": "  breadth: 50 chart x session bucket(s) judged so far; least covered ('H1', 'afternoon') (1), most ('H1', 'all') (109055)",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 24,
+     "samples": 71,
      "top": [
+      {
+       "stack": "__init__.py:open:776 < __init__.py:read_text:792 < family_policy.py:banned_families:86 < family_policy.py:family_banned:102 < external_gauntlet.py:main:4244 < external_gauntlet.py:run_sharded:5859",
+       "n": 7,
+       "share": 0.099
+      },
       {
        "stack": "external_gauntlet.py:refill:3922 < external_gauntlet.py:iter_json_array:3956 < external_gauntlet.py:main:4051 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269 < run_sharded_gauntlet.py:_sweep_once:4048",
        "n": 7,
-       "share": 0.292
+       "share": 0.099
       },
       {
        "stack": "__init__.py:exists:676 < external_gauntlet.py:symbol_is_tradeable:953 < external_gauntlet.py:partition_at_economic_prior:999 < external_gauntlet.py:main:4107 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269",
        "n": 6,
-       "share": 0.25
+       "share": 0.085
       },
       {
-       "stack": "external_gauntlet.py:refill:3922 < external_gauntlet.py:iter_json_array:3956 < external_gauntlet.py:main:3999 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269 < run_sharded_gauntlet.py:_sweep_once:4048",
-       "n": 3,
-       "share": 0.125
+       "stack": "__init__.py:read_text:792 < family_policy.py:banned_families:86 < family_policy.py:family_banned:102 < external_gauntlet.py:main:4244 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269",
+       "n": 5,
+       "share": 0.07
       },
       {
-       "stack": "job_lock.py:_median_free:571 < job_lock.py:exclusive_job:592 < contextlib.py:__enter__:141 < external_gauntlet.py:run_sharded:5848 < run_sharded_gauntlet.py:_sweep_logged:4269 < run_sharded_gauntlet.py:_sweep_once:4048",
-       "n": 2,
-       "share": 0.083
-      },
-      {
-       "stack": "<frozen importlib._bootstrap_external>:_path_join:109 < <frozen importlib._bootstrap_external>:cache_from_source:310 < <frozen importlib._bootstrap_external>:get_code:843 < <frozen importlib._bootstrap_external>:exec_module:758 < <frozen importlib._bootstrap>:_load_unlocked:938 < <frozen importlib._",
-       "n": 1,
-       "share": 0.042
+       "stack": "<string>:__init__:3 < novelty_gate.py:_member:303 < novelty_gate.py:load:533 < novelty_gate.py:screen:718 < external_gauntlet.py:main:4378 < external_gauntlet.py:run_sharded:5859",
+       "n": 4,
+       "share": 0.056
       }
      ],
      "process": {
-      "cpu_s": 208.2,
-      "page_faults": 8018744.0,
-      "read_bytes": 6240630913.0,
-      "write_bytes": 53924.0,
-      "sampled_s": 230.0,
-      "rss_mb_max": 3568.1,
-      "cpu_share_of_wall": 0.905
+      "cpu_s": 681.4,
+      "page_faults": 10473340.0,
+      "read_bytes": 8269637036.0,
+      "write_bytes": 68136787.0,
+      "sampled_s": 700.0,
+      "rss_mb_max": 8295.6,
+      "cpu_share_of_wall": 0.973
      }
     }
    }
