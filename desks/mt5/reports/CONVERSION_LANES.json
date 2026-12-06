@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 3964.93,
- "generated_utc": "2026-12-06T12:01:55+00:00",
+ "elapsed_s": 322.12,
+ "generated_utc": "2026-12-06T13:23:06+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -113,17 +113,14 @@
    "blocks_written": 2,
    "seats": {
     "deepseek": {
-     "compiled_rows": 62,
+     "compiled_rows": 0,
      "died_of": {
       "DEAD_DATA": 19,
       "DUPLICATE": 3,
       "EXOTIC_UNIVERSE": 21
      },
      "judged": 148,
-     "not_testable": {
-      "DEFAULTS_ONLY": 4,
-      "PROSE_ONLY": 1
-     },
+     "not_testable": {},
      "producer_keys": [
       "deepseek",
       "deepseek_cycle",
@@ -131,7 +128,7 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 57
+     "testable_rows": 0
     },
     "kimi_hunt": {
      "compiled_rows": 0,
@@ -180,7 +177,7 @@
    "models": {},
    "proposed": 0,
    "queue": "C:\\opt\\quant\\desks\\mt5\\data\\conversion_lanes\\math_proposals.jsonl",
-   "registry": "READ",
+   "registry": "UNMEASURED: no registry on host",
    "status": "OK"
   },
   "near_miss": {
@@ -205,26 +202,25 @@
   },
   "translator": {
    "by_input": {
-    "compiler_prose": 942,
-    "registry_sandbox": 1869,
+    "compiler_prose": 33,
     "sandbox_queue": 108
    },
    "calls": 0,
    "dropped": {},
    "errors": [],
-   "exotic_untradable_set_aside": 1222,
-   "inputs": 2919,
+   "exotic_untradable_set_aside": 0,
+   "inputs": 141,
    "lake": "READ",
-   "llm_queue": 2887,
+   "llm_queue": 141,
    "models": {},
-   "pending": 2887,
-   "registry": "READ"
+   "pending": 141,
+   "registry": "UNMEASURED: no registry on host"
   }
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 60,
-   "outputs": 58
+   "inputs": 62,
+   "outputs": 60
   },
   "math_proposer": {
    "dropped": 8,
@@ -233,7 +229,7 @@
    "proposals": 10
   },
   "near_miss": {
-   "inputs": 264,
+   "inputs": 321,
    "outputs": 26,
    "proposals": 26
   },
@@ -243,7 +239,7 @@
   },
   "translator": {
    "dropped": 70,
-   "inputs": 209396,
+   "inputs": 209537,
    "outputs": 1,
    "proposals": 2
   }
