@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-06T19:35:45.799216+00:00",
- "n_live": 576,
+ "generated_utc": "2026-12-06T20:37:06.723012+00:00",
+ "n_live": 577,
  "rows": {
   "AUDCAD.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
   "AUDCAD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
@@ -48,6 +48,7 @@
   "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
   "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
   "AUDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
+  "AUDJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
   "AUDJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
   "AUDJPY.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",
   "AUDJPY.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1": "DOOR_ERROR: the fdr check raised DoorReadError: ONLINE_FDR_ROWS.json stale or undated (> 6h): its hourly verifier has stopped reporting; withheld until it runs clean",

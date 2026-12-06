@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-06T19:35:45.799216+00:00",
+ "generated_utc": "2026-12-06T20:37:06.723012+00:00",
  "rows": {
   "external.AUDCHF.overnight_gap_decay.p=44136fa355b3678a": {
    "verdict": "CHALLENGED",
@@ -150227,6 +150227,477 @@
     "confidence": 0.9091,
     "sd": 0.083,
     "status": "UNMEASURED"
+   }
+  },
+  "external.NZDCHF@M30.clock_transition.p=8b0b5ae4db2aae0a": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.NZDCHF@M30.clock_transition.p=4172a8e5ffa4b56c": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.AUDJPY@M15.clock_transition.p=1b170cff9feceac8": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.AUDCAD@M15.clock_transition.p=5772db40bdd3a1a1": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.CADJPY@M15.clock_transition.p=1b170cff9feceac8": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.CADJPY@M15.clock_transition.p=a08b0f6a14f12ed9": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCHF@M15.clock_transition.p=1b170cff9feceac8": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCHF@M15.clock_transition.p=a08b0f6a14f12ed9": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.NZDCAD@M15.clock_transition.p=1b170cff9feceac8": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.NZDCAD@M15.clock_transition.p=c05f45997b031039": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.NZDCAD@M15.clock_transition.p=38e91dc55c2f06f8": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.NZDCHF@M15.clock_transition.p=5cbdc75aa159b22e": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.NZDCHF@M15.clock_transition.p=6a81f6fdc364a0a7": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.NZDCHF@M15.formula.p=560fa8983ffe824b": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 85,
+    "confidence": 0.651,
+    "sd": 0.0389,
+    "status": "SUPPORTED"
+   }
+  },
+  "external.AUDJPY@M15.clock_transition.p=b323986ab84de55c": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.AUDCAD@M15.clock_transition.p=74bcbd6dbab8c039": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.CADJPY@M15.clock_transition.p=b323986ab84de55c": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.CADJPY@M15.clock_transition.p=e64988af2b612b47": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.CADJPY@M15.clock_transition.p=7d360a5e1def0678": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCHF@M15.clock_transition.p=b323986ab84de55c": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCHF@M15.clock_transition.p=e64988af2b612b47": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCHF@M15.clock_transition.p=7d360a5e1def0678": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.NZDCAD@M15.clock_transition.p=b323986ab84de55c": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.NZDCAD@M15.clock_transition.p=3c14356fc951cb04": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.NZDCAD@M15.clock_transition.p=f9172a7dc03f258f": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.NZDCHF@M15.formula.p=003843b0db63118c": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 85,
+    "confidence": 0.651,
+    "sd": 0.0389,
+    "status": "SUPPORTED"
+   }
+  },
+  "external.AUDJPY@M15.clock_transition.p=f153f46cc4a1b254": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.AUDCAD@M15.clock_transition.p=51305f1130f60ea4": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.CADJPY@M15.clock_transition.p=f153f46cc4a1b254": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.CADJPY@M15.clock_transition.p=13edee337f02692d": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.CADJPY@M15.clock_transition.p=d19708f1c851419e": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCHF@M15.clock_transition.p=f153f46cc4a1b254": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCHF@M15.clock_transition.p=13edee337f02692d": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCHF@M15.clock_transition.p=d19708f1c851419e": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.NZDCAD@M15.clock_transition.p=f153f46cc4a1b254": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.NZDCAD@M15.clock_transition.p=d73a1c2a01d9963a": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.NZDCAD@M15.clock_transition.p=9b732eb8639de67c": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.NZDCHF@M15.clock_transition.p=74b2e4d3004787f1": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.NZDCHF@M15.formula.p=cf324ff2e6a61a6e": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 85,
+    "confidence": 0.651,
+    "sd": 0.0389,
+    "status": "SUPPORTED"
+   }
+  },
+  "external.CADCHF@M5.joint_genome.p=405e74c3c1858e6b": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "joint_genome",
+   "theory": {
+    "status": "UNMEASURED",
+    "n_oos": 0
+   }
+  },
+  "external.EURCHF@M5.clock_transition.p=e116cf8000053c52": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCHF@M5.formula.p=6cb886183b904107": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 85,
+    "confidence": 0.651,
+    "sd": 0.0389,
+    "status": "SUPPORTED"
+   }
+  },
+  "external.EURCHF@M5.formula.p=36f8db342a967b47": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 85,
+    "confidence": 0.651,
+    "sd": 0.0389,
+    "status": "SUPPORTED"
    }
   }
  },
