@@ -1,14 +1,51 @@
 {
- "at": "2026-12-06T18:14:27.285017+00:00",
+ "at": "2026-12-06T18:21:48.770727+00:00",
  "partial": true,
- "phase": "panels",
+ "phase": "donated",
  "dry_run": false,
- "elapsed_s": 185.91,
+ "elapsed_s": 627.4,
  "objects": {
-  "admitted": 0
+  "admitted": 98
  },
  "donation": {
-  "status": "NOT_YET: the pass is past its panels"
+  "donated": 4,
+  "path": "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\mathlab\\discoveries_20261206_1819.json",
+  "refused_untradeable": 46,
+  "refusal_classes": {
+   "NON_BAR_SERIES": 33,
+   "UNIT_ALGEBRA_OR_DEPTH": 4,
+   "NO_TRADE_OPERATOR": 5,
+   "CONSTANT_LEAF": 4
+  },
+  "offered_rows": 4,
+  "refusals": [],
+  "already_donated_in_a_previous_pass": 48,
+  "ledger": {
+   "ledger": "v2"
+  },
+  "source": "mathlab",
+  "refused_unstamped": 0,
+  "refused_wrong_lane": 0,
+  "lane_refusals": [],
+  "blinded": {
+   "rows": 4,
+   "violations": 4,
+   "fields_stripped": 9
+  },
+  "prereg": {
+   "preregistered": 4,
+   "failed": 0,
+   "already": 0,
+   "reasons": {},
+   "failures": []
+  },
+  "registry_error": "OperationalError: database is locked",
+  "by_tradition": {
+   "causal": 1,
+   "anomalous_diffusion": 1,
+   "renormalisation": 2
+  },
+  "status": "DONATED"
  },
  "completed_at": "2026-12-06T15:06:13.699400+00:00"
 }
