@@ -1,16 +1,16 @@
 {
  "schema": "judge_prescreen/1.3",
- "generated_at": "2026-12-05T21:17:54+00:00",
+ "generated_at": "2026-12-06T00:28:52+00:00",
  "mode": "SHADOW",
- "rows": 1431849,
- "rows_already_ruled_not_screened": 549890,
+ "rows": 1497875,
+ "rows_already_ruled_not_screened": 566352,
  "would_kill": {
-  "needs_data": 418,
+  "needs_data": 421,
   "chart_short": 0,
-  "sibling_dead": 246958
+  "sibling_dead": 256580
  },
- "would_kill_total": 247376,
- "would_kill_share": 0.172767,
+ "would_kill_total": 257001,
+ "would_kill_share": 0.171577,
  "removed_from_docket": 0,
  "holdout_sent_to_judge": 0,
  "rule_acts": {
@@ -21,14 +21,14 @@
  "sibling_k": 5,
  "sibling_canon_k": null,
  "sibling_would_kill_by_k": {
-  "5": 246958,
-  "10": 197984,
-  "20": 126515,
-  "40": 63708,
-  "80": 33284
+  "5": 256580,
+  "10": 206193,
+  "20": 132769,
+  "40": 69218,
+  "80": 37779
  },
- "ms_per_row": 0.43147,
- "seconds": 617.796,
+ "ms_per_row": 0.46752,
+ "seconds": 700.293,
  "samples": {
   "needs_data": [
    {
@@ -160,177 +160,177 @@
   "chart_short": [],
   "sibling_dead": [
    {
-    "cell": "ADAUSD@M15.cross_asset_residual.p=707267cce10e2cc0",
-    "bucket": "ADAUSD|M15|cross_asset_residual",
-    "named_cells": 148,
+    "cell": "AUDNZD@H4.macro_conditional.p=533edc30978dd5dc",
+    "bucket": "AUDNZD|H4|macro_conditional",
+    "named_cells": 7,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "ADAUSD@M15.cross_asset_residual.p=075302f9e146436a",
-    "bucket": "ADAUSD|M15|cross_asset_residual",
-    "named_cells": 148,
+    "cell": "AUDCHF@H4.clock_transition.p=66b740d2fb5a5d53",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "ADAUSD@M15.cross_asset_residual.p=06f23669b9c05851",
-    "bucket": "ADAUSD|M15|cross_asset_residual",
-    "named_cells": 148,
+    "cell": "AUDCHF@H4.clock_transition.p=9a5ceefb25471f8f",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "ADAUSD@M15.cross_asset_residual.p=64c40d29595933ca",
-    "bucket": "ADAUSD|M15|cross_asset_residual",
-    "named_cells": 148,
+    "cell": "AUDCHF@H4.clock_transition.p=1f68f6ae934ae9db",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "COFARA@M30.formula.p=d365937f8daaeaf1",
-    "bucket": "COFARA|M30|formula",
-    "named_cells": 42,
+    "cell": "AUDCHF@H4.clock_transition.p=5fa3d3e77b5fa132",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "JPN225@M15.formula.p=c4b7f3f98dc0aee7",
-    "bucket": "JPN225|M15|formula",
-    "named_cells": 300,
+    "cell": "AUDCHF@H4.clock_transition.p=109e57df4ea5a5e1",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "USCOCOA@M15.formula.p=126957d52dc27c3e",
-    "bucket": "USCOCOA|M15|formula",
-    "named_cells": 63,
+    "cell": "AUDCHF@H4.clock_transition.p=1ef96c9ab4f4863a",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "EURCHF@H4.formula.p=8d049ab1ddb5077e",
-    "bucket": "EURCHF|H4|formula",
-    "named_cells": 20,
+    "cell": "AUDCHF@H4.clock_transition.p=8c3f49227f5af4a8",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "EURCHF@H4.formula.p=9329c0f78dd5897e",
-    "bucket": "EURCHF|H4|formula",
-    "named_cells": 20,
+    "cell": "AUDCHF@H4.clock_transition.p=f990b8f808d98be6",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "EURCHF@H4.formula.p=16249e272276dd96",
-    "bucket": "EURCHF|H4|formula",
-    "named_cells": 20,
+    "cell": "AUDCHF@H4.clock_transition.p=3d87fec6ccd2d08e",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "EURCHF@D1.formula.p=eb469f4373cab47c",
-    "bucket": "EURCHF|D1|formula",
-    "named_cells": 15,
+    "cell": "AUDCHF@H4.clock_transition.p=54bd8ffd2ef6a43c",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "COFARA@M5.formula.p=64e784d819483888",
-    "bucket": "COFARA|M5|formula",
-    "named_cells": 21,
+    "cell": "AUDCHF@H4.clock_transition.p=5108f34ba2156f03",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "CORN@M15.formula.p=87792ef3aac175c5",
-    "bucket": "CORN|M15|formula",
-    "named_cells": 48,
+    "cell": "AUDCHF@H4.clock_transition.p=3af1a69ceff81003",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "SUGARRAW@M30.formula.p=c0a59e5ba03bec30",
-    "bucket": "SUGARRAW|M30|formula",
-    "named_cells": 526,
+    "cell": "AUDCHF@H4.clock_transition.p=2f6235192db95614",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "EURCHF@M1.formula.p=45db688debb9714d",
-    "bucket": "EURCHF|M1|formula",
-    "named_cells": 253,
+    "cell": "JPN225@M15.clock_transition.p=9e8d2041de9b95e4",
+    "bucket": "JPN225|M15|clock_transition",
+    "named_cells": 19,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "COFROB@M15.formula.p=1aaa43732d949b33",
-    "bucket": "COFROB|M15|formula",
-    "named_cells": 57,
+    "cell": "AUDCHF@H4.clock_transition.p=252a077047902161",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "CHINAH@H4.formula.p=7ff8db4e36e6f9fe",
-    "bucket": "CHINAH|H4|formula",
-    "named_cells": 20,
+    "cell": "AUDCHF@H4.clock_transition.p=6e3fb4c477842837",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDCHF@H4.formula.p=606d4e6c15277bb3",
-    "bucket": "AUDCHF|H4|formula",
-    "named_cells": 117,
+    "cell": "AUDCHF@H4.clock_transition.p=3e4940aa8179a292",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDCHF@H4.formula.p=e69aec489f5c4138",
-    "bucket": "AUDCHF|H4|formula",
-    "named_cells": 117,
+    "cell": "AUDCHF@H4.clock_transition.p=3dd9c7aa334082c5",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "COFARA@M5.formula.p=ee304ae8f18662ad",
-    "bucket": "COFARA|M5|formula",
-    "named_cells": 21,
+    "cell": "AUDCHF@H4.clock_transition.p=aa57b304798e8535",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "CORN@M15.formula.p=9066b368e5a61a50",
-    "bucket": "CORN|M15|formula",
-    "named_cells": 48,
+    "cell": "AUDCHF@H4.clock_transition.p=c0e5338976560310",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "COTTON@M30.formula.p=fae0eeb3c472a668",
-    "bucket": "COTTON|M30|formula",
-    "named_cells": 85,
+    "cell": "AUDCHF@H4.clock_transition.p=2166ab02d76b9516",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDCHF@H4.formula.p=564664a705fe521e",
-    "bucket": "AUDCHF|H4|formula",
-    "named_cells": 117,
+    "cell": "AUDCHF@H4.clock_transition.p=305527f14a30db87",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDCHF@H4.formula.p=f541dc1b8105949d",
-    "bucket": "AUDCHF|H4|formula",
-    "named_cells": 117,
+    "cell": "AUDCHF@H4.clock_transition.p=b9c828ee00eee74b",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDCHF@H4.formula.p=541726501aa47888",
-    "bucket": "AUDCHF|H4|formula",
-    "named_cells": 117,
+    "cell": "AUDCHF@H4.clock_transition.p=18f1c64fc8ffe3a6",
+    "bucket": "AUDCHF|H4|clock_transition",
+    "named_cells": 123,
     "cleared_cells": 0,
     "k": 5
    }
@@ -338,8 +338,8 @@
  },
  "missed_growth": [
   {
-   "day": "2026-12-05",
-   "at": "2026-12-05T21:17:55+00:00",
+   "day": "2026-12-06",
+   "at": "2026-12-06T00:28:52+00:00",
    "rail": "judge_prescreen",
    "side": "cost",
    "kind": "opportunity_cost",
@@ -359,8 +359,8 @@
    }
   },
   {
-   "day": "2026-12-05",
-   "at": "2026-12-05T21:17:55+00:00",
+   "day": "2026-12-06",
+   "at": "2026-12-06T00:28:52+00:00",
    "rail": "judge_prescreen",
    "side": "gain",
    "kind": "compute_freed",
@@ -368,8 +368,8 @@
    "verdict": "MEASURED",
    "units": "judge build seconds freed (rows removed x measured judge seconds per cell)",
    "rows_removed": 0,
-   "seconds_per_cell": 0.0881359251823924,
-   "would_free_seconds_if_all_rules_acted": 21802.7
+   "seconds_per_cell": 0.0870869417968939,
+   "would_free_seconds_if_all_rules_acted": 22381.4
   }
  ],
  "note": "SHADOW records what each rule WOULD remove and removes nothing; every row still reaches the sealed judge. CANON (a code constant) removes only rules marked rule_acts, minus a 1-in-20 holdout, and only after a durable KILL."

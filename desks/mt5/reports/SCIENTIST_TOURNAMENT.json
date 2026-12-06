@@ -1,11 +1,11 @@
 {
- "at": "2026-12-05T04:17:31+00:00",
+ "at": "2026-12-06T00:30:05+00:00",
  "status": "OK",
  "n_critics_answered": 8,
  "n_subjects_with_a_panel": 1,
  "n_subjects": 1,
  "calls_made": 14,
- "free_budget_left_after": 824,
+ "free_budget_left_after": 855,
  "roles": [
   "causal_critic",
   "statistician",
@@ -84,48 +84,38 @@
  "results": [
   {
    "subject": {
-    "key": "external.USDMXN.mass_screen_cond.p=9c9895b4651feea8",
-    "symbol": "USDMXN",
-    "family": "mass_screen_cond",
+    "key": "external.XAUUSD@M15.formula.p=cd7434ad91a8aa5e",
+    "symbol": "XAUUSD",
+    "family": "formula",
     "params": {
-     "atr_n": 20,
-     "cond_feat": "hour",
-     "cond_hi": 8.0,
-     "cond_lo": 0.0,
-     "direction": 1,
-     "feat": "ret_1",
-     "gv": 1,
-     "hold": 2,
-     "hour": -1,
-     "leader": "",
-     "op": "lt",
-     "stop_atr": 2.5,
-     "thr": -1.53191,
-     "weekday": -1
+     "expr": "ts_backfill(delay(close, 2), 12)",
+     "population": "program_synthesis",
+     "timeframe": "M15",
+     "session": "ny"
     },
     "selector": "asia",
-    "gated_at": "2026-12-01T13:42:42.021332+00:00",
-    "days": 106,
+    "gated_at": "2026-12-05T23:42:06.473046+00:00",
+    "days": 94,
     "gates": {
      "economic_prior": {
       "passed": true,
-      "message": "named registered family",
+      "message": "search population program_synthesis over the desk's own grammar",
       "mechanism_status": "NAMED"
      },
      "in_sample_screen": {
       "passed": true,
-      "sharpe": 0.2649
+      "sharpe": 0.2525
      },
      "deflated_sharpe": {
       "passed": true,
-      "dsr": 0.988,
+      "dsr": 0.9521,
       "sr0": 0.0873,
       "n_trials": 1670983236,
       "campaign_trials": 109,
-      "lifetime_basis": "lifetime union trials 1670983236 (family mass_screen_cond: 386595337; campaign 109)",
+      "lifetime_basis": "lifetime union trials 1670983236 (family formula: 980259; campaign 109)",
       "variance_of_sharpes": 0.0002,
       "variance_basis": "fixed_variance_of_sharpes(0.0002)",
-      "variance_measured_this_sweep": 0.544889
+      "variance_measured_this_sweep": 2.322639
      },
      "pbo": {
       "passed": true,
@@ -137,32 +127,32 @@
      },
      "cpcv": {
       "passed": true,
-      "mean_oos_sharpe": 0.2935,
+      "mean_oos_sharpe": 0.2477,
       "folds": 15
      },
      "walk_forward": {
       "passed": true,
-      "oos_sharpe": 0.2908,
+      "oos_sharpe": 0.257,
       "stability": 1.0
      },
      "stress_costs": {
       "passed": true,
-      "exp_x3": 0.0638
+      "exp_x3": 0.3009
      },
      "lockbox": {
       "passed": true,
-      "lockbox_sharpe": 0.7634,
-      "n_days": 156,
+      "lockbox_sharpe": 0.2008,
+      "n_days": 40,
       "hurdle_sr0": 0.0873,
-      "tail_sharpe": 0.8154,
-      "half_degradation_z": -3.0393,
+      "tail_sharpe": 0.1657,
+      "half_degradation_z": 0.4542,
       "basis": "reserved_final_calendar_fraction_carved_before_program_matrix; held, recent-tail and half-split reads all clear the cell's deflated hurdle sr0 (v4)",
-      "cut": "2021-08-02 00:00:00",
-      "cut_basis": "campaign"
+      "cut": "2026-09-07 00:00:00",
+      "cut_basis": "cell_own_tail (history begins after the campaign cut)"
      },
      "expected_value": {
       "passed": true,
-      "ev": 0.1098
+      "ev": 0.3116
      },
      "swap_cost": {
       "passed": true,
@@ -188,8 +178,8 @@
      "saw": [
       "mechanism"
      ],
-     "verdict": "CANNOT_JUDGE",
-     "text": "**(1) Payer:** none nameable. USDMXN spot carries no expiry, no delivery obligation, no margin call forcing one side. Exporters, importers, USD-debt corporates and carry accounts all transact \u2014 but each is price-elastic, can defer, hedge elsewhere, or substitute. Nothing in this spec compels a counterparty to trade at any price. Without that, there is no mispricing for anything to harvest.\n\n**(2) Structure required for persistence:** a rigid, price-insensitive flow \u2014 Banxico rule-based intervention, an oil/current-account transfer, mandated repatriation, a managed band \u2014 plus microstructure that stays open: no arbitrage crowding, no dealer widening absorbing the effect. What the spec actually gestures at is hourly MT5/Fusion bars filtered to the asia session: thin, indicative, widest-spread hours. The likelier generator of an \"edge\" there is spread and gap noise, not flow.\n\n**(3) Direction:** none was stated, so there is nothing to sign. `mass_screen_cond` is a cross-sectional screen across many instruments; `external_discoveries` says it was not produced by an internal hunt. Construction, costs and horizon are withheld, so I cannot ask whether the sign survives friction.\n\nAbsent a payer, this is not yet a mechanism \u2014 it is a screen over thin-session quotes. I cannot judge from what I was given.\n\nVERDICT: CANNOT_JUDGE",
+     "verdict": "UNPARSED",
+     "text": "",
      "intake": {
       "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
@@ -227,7 +217,7 @@
       "pit"
      ],
      "verdict": "SUPPORTS",
-     "text": "The missing time fact that most endangers a live decision is **live_ledger.as_of** \u2014 the certification timestamp on the live ledger path.\n\nA wrong answer here means you do not know whether the positions, cash balances, and margin state you are reading are current or stale by minutes, hours, or days. Every downstream decision \u2014 sizing, hedging, risk checks, funding \u2014 compounds that ignorance. The cost of a wrong answer is **unbounded**: phantom positions trigger double buys or missed margin calls; stale cash balances cause oversizing or failed settlements; stale margin state permits lethal leverage drift. In a live book, ledger staleness is the single point of failure that turns every other signal into noise.\n\nVERDICT: SUPPORTS",
+     "text": "The **live_ledger** path carries zero certification. Its missing **valuation_time** (or **event_time**) field is the single fact that most endangers a live decision. Without a certified, point-in-time timestamp on every ledger row, you cannot know whether a position, cash balance, or margin figure is current, stale, or from a future that hasn't happened. A wrong answer here means you trade, risk-manage, or report on phantom state \u2014 the cost is **unbounded financial loss** (margin breach, unreconciled P&L, regulatory breach, or forced liquidation at worst prices).\n\nVERDICT: SUPPORTS",
      "intake": {
       "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
@@ -236,19 +226,12 @@
     },
     {
      "role": "execution_critic",
-     "status": "OK",
-     "model": "particle-ai/particle-1:free",
+     "status": "ERROR",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"particle-ai/particle-1:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Particle ",
      "saw": [
       "construction",
       "costs"
-     ],
-     "verdict": "CANNOT_JUDGE",
-     "text": "The construction implies a market entry at the next hourly open after a closed-bar signal, with a 2-bar hold and ATR stop/target. Entry is mechanically reachable, but real-fill viability cannot be established: the cost audit gives only one spread scalar per symbol, not the hour-specific spread for the hours this condition selects (0\u20138), and slippage for the implied next-open market order is unspecified. The 2-bar hold may cross session/overnight boundaries, yet financing is not charged, so round-trip costs are understated. The claimed edge magnitude is not provided, so I cannot compute what fraction the round trip consumes. I also cannot verify whether the threshold/ATR levels are realistic without price data. On the evidence given, the cost model is too coarse for an hour-conditioned strategy and omits a potentially relevant cost.\n\nVERDICT: CANNOT_JUDGE",
-     "intake": {
-      "verdict": "NOT_A_RECOMMENDATION",
-      "matched": null,
-      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
-     }
+     ]
     },
     {
      "role": "portfolio_critic",
@@ -257,8 +240,8 @@
      "saw": [
       "portfolio"
      ],
-     "verdict": "UNPARSED",
-     "text": "",
+     "verdict": "CANNOT_JUDGE",
+     "text": "The given evidence only reports n_eff_linear = 2.37, n_eff_tail = null, and hidden_dependence = null. It does not specify whether the withheld addition is independent of the existing book, whether it is positive-expectancy within the same heat, or whether it duplicates an existing exposure. Effective breadth alone does not determine duplication versus new independent bets, especially with tail dependence unknown. I cannot classify the addition from what was provided.\n\nVERDICT: CANNOT_JUDGE",
      "intake": {
       "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
@@ -316,12 +299,19 @@
     },
     {
      "role": "generation",
-     "status": "ERROR",
-     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"liquid/lfm-3-1.7b:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Liquid\",\"is_by",
+     "status": "OK",
+     "model": "liquid/lfm-3-1.7b:free",
      "saw": [
       "mechanism",
       "frontier"
-     ]
+     ],
+     "verdict": "UNPARSED",
+     "text": "",
+     "intake": {
+      "verdict": "NOT_A_RECOMMENDATION",
+      "matched": null,
+      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
+     }
     },
     {
      "role": "simulation",
@@ -331,41 +321,46 @@
       "construction",
       "worlds"
      ],
-     "verdict": "UNPARSED",
-     "text": "The construction breaks first in the **Timezone/Session Ambiguity World**.\n\n**Failure mode**: The condition `cond_feat: \"hour\", cond_lo: 0.0, cond_hi: 8.0` treats \"hour\" as a raw integer without session anchoring. In any world where bar timestamps shift by \u22651 hour (broker vs exchange time, DST transitions, UTC vs local), the 0\u20138 window captures a different market regime\u2014Asian range (mean-reverting) vs London open (trend-initiating). The threshold `thr: -1.53191` on `ret_1` was implicitly calibrated on one regime but applied to both. In the \"wrong\" regime, 1.5% hourly drops are trend starts, not mean-reversion entries; the 2.5 ATR stop is",
+     "verdict": "UNDERMINES",
+     "text": "The construction specifies M15 timeframe but the signal generation regime explicitly uses CLOSED hourly bars. The formula `ts_backfill(delay(close, 2), 12)` operates on 15-minute bars (delay 2 = 30 minutes, backfill 12 = 3 hours), yet entries fill on the next hourly bar's open. This creates a frequency mismatch: the indicator computes on a 15-minute grid while trading logic assumes an hourly grid. In the synthetic world where bar frequency and signal generation frequency must align, this breaks first. The failure appears as either lookahead bias (using future M15 data to form an hourly signal) or stale data (the hourly \"close\" used for entry is actually 45 minutes old relative to the latest M15 bar). The single regime that settles it: enforce identical bar frequency for formula evaluation and signal generation \u2014 either promote the formula to H1 or demote signal generation to M15.\n\nVERDICT: UNDERMINES",
      "intake": {
-      "verdict": "NOT_A_RECOMMENDATION",
+      "verdict": "UNCLASSIFIED",
       "matched": null,
-      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
+      "why": "neither additive nor reductive on its face. Ranked, not auto-accepted: it reaches the CEO docket for a human-grade read."
      }
     }
    ],
    "tally": {
     "supports": 1,
-    "undermines": 0,
-    "cannot_judge": 2,
+    "undermines": 1,
+    "cannot_judge": 1,
     "errors": 4
    },
-   "dissent_pairs": [],
-   "n_dissent_pairs": 0,
+   "dissent_pairs": [
+    {
+     "supports": "data_pit_critic",
+     "undermines": "simulation"
+    }
+   ],
+   "n_dissent_pairs": 1,
    "review": {
     "status": "OK",
-    "text": "AGREEMENTS: None \u2014 no substantive point was addressed by more than one critic with parsed text. The four critics who produced text (causal_critic, data_pit_critic, execution_critic, simulation) each examined disjoint evidence slices (mechanism, pit, construction+costs, construction+worlds respectively).\n\nDISSENTS: None \u2014 no point was addressed by two critics with inconsistent parsed verdicts. Execution_critic and simulation both saw construction but raised different, non-contradictory failure modes (cost-model coarseness vs. timezone/session ambiguity). Critics viewing mechanism (alternative_explanation, red_team) and construction (leakage_hunter) returned UNPARSED, yielding no conflict.\n\nVERDICT: CANNOT_JUDGE"
+    "text": "AGREEMENTS: No point was addressed by multiple critics with substantive content. Each critic examined distinct evidence (mechanism, construction, pit, portfolio, numbers, frontier, worlds) and only three produced parsed verdicts \u2014 each on a separate topic.\n\nDISSENTS: No point received conflicting substantive assessments. The three parsed verdicts (data_pit_critic: SUPPORTS on pit; portfolio_critic: CANNOT_JUDGE on portfolio; simulation: UNDERMINES on construction/worlds) concern non-overlapping evidence. Critics sharing evidence (e.g., construction: leakage_hunter, red_team, simulation) did not all produce parsed positions \u2014 two returned UNPARSED with no text.\n\nVERDICT: CANNOT_JUDGE"
    },
    "meta_review": {
     "status": "OK",
-    "text": "The review accurately characterizes the verdicts: four critics produced text addressing disjoint aspects (mechanism, data pit, execution costs, timezone ambiguity), zero agreements on any shared point, zero contradictory verdicts on any shared point, and an overall CANNOT_JUDGE consistent with the fragmented evidence.\n\nVERDICT: SUPPORTS"
+    "text": "The review makes claims about evidence assignments and critic overlaps that are absent from the verdicts. The verdicts contain only role, verdict, and text \u2014 no metadata linking critics to topics like \"mechanism,\" \"construction,\" \"numbers,\" \"frontier,\" or \"worlds.\" The review asserts \"Each critic examined distinct evidence (mechanism, construction, pit, portfolio, numbers, frontier, worlds)\" and \"Critics sharing evidence (e.g., construction: leakage_hunter, red_team, simulation)\" \u2014 none of this appears in the provided verdicts. The simulation text mentions \"construction\" and \"worlds,\" data_pit_critic mentions \"pit,\" portfolio_critic mentions \"portfolio,\" but the review's full topic map is unsourced.\n\nThe review also concludes \"VERDICT: CANNOT_JUDGE\" without explaining how a SUPPORTS (data_pit_critic) and an UNDERMINES (simulation) on different topics aggregate to CANNOT_JUDGE. The verdicts do not jointly support that meta-verdict; they simply coexist.\n\nVERDICT: UNDERMINES"
    },
    "refused_by_standing_order": []
   }
  ],
- "n_dissent_pairs": 0,
+ "n_dissent_pairs": 1,
  "ledger": {
   "appended": 1,
   "path": "C:\\opt\\quant\\desks\\mt5\\data\\scientist_tournament_ledger.jsonl"
  },
  "ledger_note": "tournament verdicts are recorded in data/scientist_tournament_ledger.jsonl and are deliberately NOT written to blind_review_ledger.jsonl: that ledger vetoes live promotion and adding a veto is refused under the never-reduce-aggressiveness standing order",
- "headline": "8 critic(s) answered and none contradicted another. Read that carefully: consensus among critics is nearly free to manufacture and carries little information, especially where the free catalogue seats them on one vendor.",
+ "headline": "1 dissent pair(s) across 1 seated panel(s) -- each a place where two critics reading DIFFERENT evidence reached opposite verdicts, which is the only place a new experiment is worth running.",
  "boundary": "NOTHING HERE CERTIFIES, SIZES OR PROMOTES. Verdicts are opinions with an audit trail. Every recommendation passes audit_intake first: anything touching the 20% heat floor and anything proposing a smaller book is REFUSED on sight and the refusal kept on the record. A critic may be timid; the desk may not act on it.",
  "why": "consensus among critics is nearly free to manufacture -- a shared brief and a shared model produce it by construction -- and carries almost no information. Two independent readers of different evidence reaching OPPOSITE verdicts have located the exact place where the desk's belief is unsupported."
 }

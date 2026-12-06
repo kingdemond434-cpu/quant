@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T00:19:22+00:00",
+ "at": "2026-12-06T00:34:25+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
@@ -30,7 +30,7 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.modelscope; swarm.provider.nvidia; swarm.provider.zhipu; swarm.ideas_built",
+   "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.hcnsec; swarm.provider.huggingface; swarm.provider.mistral; swarm.provider.modelscope",
    "gap": 0.5806
   },
   {
@@ -95,11 +95,11 @@
   },
   {
    "metric": "sweeper.swarm.providers_live",
-   "value": "3/14",
+   "value": "2/14",
    "target": "14/14",
    "status": "BELOW",
-   "why": "live: cerebras, cloudflare, groq | dark: agentrouter: needs the principal's key on the box (setx /M by name); cohere: kept disabled on terms; gemini: needs the principal's key on the box (setx /M by name); github_models: kept disabled on terms; groq: quota: successor slots carry its calls until the window reopens; hcnsec: needs the principal's key on the box (setx /M by name); huggingface: unknown; mistral: needs the principal's key on the box (setx /M by name); modelscope: needs the principal's key on the box (setx /M by name); nvidia: needs the principal's key on the box (setx /M by name); openrouter: needs the principal's key on t",
-   "gap": 0.7857
+   "why": "live: cloudflare, groq | dark: agentrouter: needs the principal's key on the box (setx /M by name); cerebras: quota: successor slots carry its calls until the window reopens; cohere: kept disabled on terms; gemini: needs the principal's key on the box (setx /M by name); github_models: kept disabled on terms; groq: quota: successor slots carry its calls until the window reopens; hcnsec: needs the principal's key on the box (setx /M by name); huggingface: unknown; mistral: needs the principal's key on the box (setx /M by name); modelscope: needs the principal's key on the box (setx /M by name); nvidia: needs the principal's k",
+   "gap": 0.8571
   },
   {
    "metric": "sweeper.judge.tests_24h",
@@ -22645,7 +22645,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 41.1,
+   "value": 56.1,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",

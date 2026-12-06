@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T00:19:22+00:00",
+ "at": "2026-12-06T00:34:25+00:00",
  "heavy": false,
  "components": {
   "miners": {
@@ -46,8 +46,8 @@
   },
   "ops": {
    "total": 657,
-   "ok": 250,
-   "below": 105,
+   "ok": 249,
+   "below": 106,
    "unmeasured": 302
   }
  },
@@ -66,7 +66,7 @@
    "lit": 0,
    "cooling": 0,
    "ok_calls": 0,
-   "day_calls": 4,
+   "day_calls": 0,
    "reason": "DARK: key not set (HCNSEC)",
    "repair": "needs the principal's key on the box (setx /M by name)"
   },
@@ -84,7 +84,7 @@
    "lit": 0,
    "cooling": 0,
    "ok_calls": 0,
-   "day_calls": 8,
+   "day_calls": 0,
    "reason": "DARK: key not set (YJS/YJSS)",
    "repair": "needs the principal's key on the box (setx /M by name)"
   },
@@ -92,8 +92,8 @@
    "state": "COOLING",
    "lit": 0,
    "cooling": 4,
-   "ok_calls": 470,
-   "day_calls": 393,
+   "ok_calls": 623,
+   "day_calls": 12,
    "reason": "DARK: model no longer listed by the provider (stale pin)",
    "repair": "quota: successor slots carry its calls until the window reopens"
   },
@@ -101,8 +101,8 @@
    "state": "LIT",
    "lit": 19,
    "cooling": 1,
-   "ok_calls": 21,
-   "day_calls": 11,
+   "ok_calls": 34,
+   "day_calls": 13,
    "reason": "",
    "repair": "none needed"
   },
@@ -111,7 +111,7 @@
    "lit": 0,
    "cooling": 3,
    "ok_calls": 0,
-   "day_calls": 17,
+   "day_calls": 0,
    "reason": "DARK: model no longer listed by the provider (stale pin)",
    "repair": "quota: successor slots carry its calls until the window reopens"
   },
@@ -129,7 +129,7 @@
    "lit": 0,
    "cooling": 0,
    "ok_calls": 0,
-   "day_calls": 6,
+   "day_calls": 0,
    "reason": "DARK: key not set (SAMBANOVA_API_KEY)",
    "repair": "needs the principal's key on the box (setx /M by name)"
   },
@@ -138,7 +138,7 @@
    "lit": 0,
    "cooling": 0,
    "ok_calls": 0,
-   "day_calls": 6,
+   "day_calls": 0,
    "reason": "DARK: key not set (MISTRAL_API_KEY)",
    "repair": "needs the principal's key on the box (setx /M by name)"
   },
@@ -152,13 +152,13 @@
    "repair": "needs the principal's key on the box (setx /M by name)"
   },
   "cerebras": {
-   "state": "LIT",
-   "lit": 1,
-   "cooling": 1,
-   "ok_calls": 439,
-   "day_calls": 488,
-   "reason": "",
-   "repair": "none needed"
+   "state": "COOLING",
+   "lit": 0,
+   "cooling": 2,
+   "ok_calls": 668,
+   "day_calls": 0,
+   "reason": "no tuple in the producer report",
+   "repair": "quota: successor slots carry its calls until the window reopens"
   },
   "modelscope": {
    "state": "DARK",
@@ -201,7 +201,7 @@
    "lit": 0,
    "cooling": 0,
    "ok_calls": 0,
-   "day_calls": 36,
+   "day_calls": 0,
    "reason": "DISABLED: enabled=false in the roster (terms)",
    "repair": "kept disabled on terms"
   }
@@ -230,13 +230,13 @@
    "tasks.failing",
    "tasks.hung"
   ],
-  "unknown_failures_24h": 501
+  "unknown_failures_24h": 500
  },
  "digest_top": [
   {
    "key": "row:book_fresh.fusion",
    "component": "execution",
-   "what": "book_fresh.fusion = 1127.1 (target <= 120 min)",
+   "what": "book_fresh.fusion = 1141.3 (target <= 120 min)",
    "why": "age in minutes",
    "repair": "Claude fix runs: 3",
    "elog_bp_day": 29.91,
@@ -246,10 +246,10 @@
   {
    "key": "row:box.disk_queue",
    "component": "risk",
-   "what": "box.disk_queue = {\"now\": 13.9889, \"mean_5m\": 18.582, \"p95_5m\": 32.5207, \"max_1h\": 589.138, \"sec_per_xfer_5m\": 0.011, \"xfers_per_s_5m\": 17 (target <= 4.0 (5-min ",
-   "why": "ALARM: queue 18.582 > 4.0",
+   "what": "box.disk_queue = {\"now\": 18.1568, \"mean_5m\": 42.904, \"p95_5m\": 194.7341, \"max_1h\": 589.138, \"sec_per_xfer_5m\": 0.031, \"xfers_per_s_5m\": 1 (target <= 4.0 (5-min ",
+   "why": "ALARM: queue 42.904 > 4.0",
    "repair": "Claude fix runs: 2",
-   "elog_bp_day": 22.72,
+   "elog_bp_day": 24.93,
    "detector": "watchdog:row",
    "first_seen": "2026-12-05T19:21:52+00:00"
   },
@@ -259,7 +259,7 @@
    "what": "E8-Executor last result 1",
    "why": "restarted 3 times and still failing: needs a root-cause fix (read its log)",
    "repair": "watchdog restarts exhausted or not applicable",
-   "elog_bp_day": 17.8,
+   "elog_bp_day": 17.82,
    "detector": "watchdog:task",
    "first_seen": "2026-12-06T00:05:52+00:00"
   },
@@ -276,8 +276,8 @@
   {
    "key": "row:component.ftmo-executor",
    "component": "execution",
-   "what": "component.ftmo-executor = {\"state\": \"failing\", \"last_output\": \"2026-12-06T00:10:33+00:00\"} (target producing)",
-   "why": "status MARKET_CLOSED; 3 min old",
+   "what": "component.ftmo-executor = {\"state\": \"failing\", \"last_output\": \"2026-12-06T00:30:33+00:00\"} (target producing)",
+   "why": "status MARKET_CLOSED; 1 min old",
    "repair": "watchdog restarts exhausted or not applicable",
    "elog_bp_day": 14.96,
    "detector": "watchdog:row",
@@ -297,7 +297,7 @@
    "key": "row:moat.judged_24h",
    "component": "judge",
    "what": "moat.judged_24h = 0 (target > 0 of the 24h donations)",
-   "why": "0 moat verdicts among 103902 verdicts in 24h; newest verdict 2026-12-05T23:37:41+00:00 (0.6 h ago)",
+   "why": "0 moat verdicts among 110763 verdicts in 24h; newest verdict 2026-12-06T00:30:40+00:00 (-0.0 h ago)",
    "repair": "Claude fix runs: 3",
    "elog_bp_day": 14.96,
    "detector": "watchdog:row",
@@ -316,7 +316,7 @@
   {
    "key": "disk:free",
    "component": "risk",
-   "what": "disk free 9.64% < 15%",
+   "what": "disk free 9.73% < 15%",
    "why": "safe cleanup ran 3+ times and the disk is still below the guard: find what is growing (never evidence)",
    "repair": "watchdog restarts exhausted or not applicable",
    "elog_bp_day": 14.93,
@@ -329,7 +329,7 @@
    "what": "MT5-MoatRecorder-Watchdog last result 1",
    "why": "restarted 3 times and still failing: needs a root-cause fix (read its log)",
    "repair": "watchdog restarts exhausted or not applicable",
-   "elog_bp_day": 14.83,
+   "elog_bp_day": 14.85,
    "detector": "watchdog:task",
    "first_seen": "2026-12-05T14:42:55+00:00"
   }
@@ -337,7 +337,7 @@
  "detectors": {
   "provider": {
    "found": 27,
-   "confirmed": 13241,
+   "confirmed": 13436,
    "cleared": 14,
    "precision": 0.998,
    "stick_rate": 0.519
@@ -351,49 +351,49 @@
   },
   "coverage": {
    "found": 2,
-   "confirmed": 2597,
+   "confirmed": 2627,
    "cleared": 0,
    "precision": 0.999,
    "stick_rate": 0.0
   },
   "plan": {
    "found": 44,
-   "confirmed": 19456,
+   "confirmed": 19681,
    "cleared": 29,
    "precision": 0.998,
    "stick_rate": 0.659
   },
   "watchdog:row": {
-   "found": 3199,
-   "confirmed": 1000869,
-   "cleared": 2613,
+   "found": 3204,
+   "confirmed": 1009672,
+   "cleared": 2616,
    "precision": 0.997,
-   "stick_rate": 0.817
+   "stick_rate": 0.816
   },
   "watchdog:task": {
    "found": 154,
-   "confirmed": 14497,
+   "confirmed": 14707,
    "cleared": 140,
-   "precision": 0.989,
+   "precision": 0.99,
    "stick_rate": 0.909
   },
   "watchdog:disk": {
    "found": 6,
-   "confirmed": 1289,
+   "confirmed": 1304,
    "cleared": 5,
    "precision": 0.995,
    "stick_rate": 0.833
   },
   "logsig": {
    "found": 34,
-   "confirmed": 5969,
+   "confirmed": 6044,
    "cleared": 29,
    "precision": 0.994,
    "stick_rate": 0.853
   },
   "asks": {
    "found": 5,
-   "confirmed": 6485,
+   "confirmed": 6560,
    "cleared": 0,
    "precision": 0.999,
    "stick_rate": 0.0
@@ -421,14 +421,14 @@
   },
   "regime": {
    "found": 1,
-   "confirmed": 1288,
+   "confirmed": 1303,
    "cleared": 0,
    "precision": 0.999,
    "stick_rate": 0.0
   },
   "tier1": {
    "found": 3,
-   "confirmed": 3864,
+   "confirmed": 3909,
    "cleared": 0,
    "precision": 0.999,
    "stick_rate": 0.0
@@ -436,9 +436,9 @@
   "watchdog:component": {
    "found": 574,
    "confirmed": 3821,
-   "cleared": 563,
+   "cleared": 574,
    "precision": 0.869,
-   "stick_rate": 0.981
+   "stick_rate": 1.0
   },
   "docket": {
    "found": 1,
@@ -456,21 +456,21 @@
   },
   "asia": {
    "found": 103,
-   "confirmed": 41243,
+   "confirmed": 41573,
    "cleared": 81,
-   "precision": 0.997,
+   "precision": 0.998,
    "stick_rate": 0.786
   },
   "cadence": {
    "found": 20,
-   "confirmed": 4563,
+   "confirmed": 4713,
    "cleared": 10,
-   "precision": 0.995,
+   "precision": 0.996,
    "stick_rate": 0.5
   },
   "producer": {
    "found": 6,
-   "confirmed": 2567,
+   "confirmed": 2582,
    "cleared": 5,
    "precision": 0.997,
    "stick_rate": 0.833
@@ -513,7 +513,7 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.modelscope; swarm.provider.nvidia; swarm.provider.zhipu; swarm.ideas_built",
+   "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.hcnsec; swarm.provider.huggingface; swarm.provider.mistral; swarm.provider.modelscope",
    "gap": 0.5806
   },
   {
@@ -578,11 +578,11 @@
   },
   {
    "metric": "sweeper.swarm.providers_live",
-   "value": "3/14",
+   "value": "2/14",
    "target": "14/14",
    "status": "BELOW",
-   "why": "live: cerebras, cloudflare, groq | dark: agentrouter: needs the principal's key on the box (setx /M by name); cohere: kept disabled on terms; gemini: needs the principal's key on the box (setx /M by name); github_models: kept disabled on terms; groq: quota: successor slots carry its calls until the window reopens; hcnsec: needs the principal's key on the box (setx /M by name); huggingface: unknown; mistral: needs the principal's key on the box (setx /M by name); modelscope: needs the principal's key on the box (setx /M by name); nvidia: needs the principal's key on the box (setx /M by name); openrouter: needs the principal's key on t",
-   "gap": 0.7857
+   "why": "live: cloudflare, groq | dark: agentrouter: needs the principal's key on the box (setx /M by name); cerebras: quota: successor slots carry its calls until the window reopens; cohere: kept disabled on terms; gemini: needs the principal's key on the box (setx /M by name); github_models: kept disabled on terms; groq: quota: successor slots carry its calls until the window reopens; hcnsec: needs the principal's key on the box (setx /M by name); huggingface: unknown; mistral: needs the principal's key on the box (setx /M by name); modelscope: needs the principal's key on the box (setx /M by name); nvidia: needs the principal's k",
+   "gap": 0.8571
   },
   {
    "metric": "sweeper.judge.tests_24h",
@@ -23128,7 +23128,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 41.1,
+   "value": 56.1,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -23175,5 +23175,5 @@
    "gap": null
   }
  ],
- "elapsed_s": 15.41
+ "elapsed_s": 19.7
 }
