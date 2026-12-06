@@ -1,25 +1,25 @@
 {
   "schema": "box_state_freshness/1",
-  "measured_at": "2026-12-06T03:08:37+00:00",
+  "measured_at": "2026-12-06T04:01:08+00:00",
   "threshold_h": 6.0,
   "box_author": "Contabo",
-  "age_h": 409.35,
-  "box_state_age_hours": 409.35,
+  "age_h": 410.22,
+  "box_state_age_hours": 410.22,
   "box_state_flow": null,
   "alerts": null,
   "box_state_flow_local": {
     "verdict": "STALLED",
-    "why": "local state is -0.0h old but origin's newest box-published state is 398.5h old -- delivery is broken, the desk is not idle",
-    "measured_at": "2026-12-05T19:37:23+00:00",
-    "published_age_h": 398.49,
+    "why": "local state is -0.0h old but origin's newest box-published state is 406.0h old -- delivery is broken, the desk is not idle",
+    "measured_at": "2026-12-06T03:08:49+00:00",
+    "published_age_h": 406.01,
     "alerts_armed": 0,
     "alerts_line": "ALERTS NOT ARMED: STALLED pages reach no one"
   },
   "stall_watch_alerts": {
     "status": "MEASURED",
-    "checked_at": "2026-12-06T02:56:12.8734132Z",
+    "checked_at": "2026-12-06T03:50:41.5932154Z",
     "state_flow": "STALLED",
-    "state_flow_watch": "METER_SILENT",
+    "state_flow_watch": "STALLED",
     "alerts_armed": 0,
     "alerts_line": "ALERTS NOT ARMED: STALLED pages reach no one"
   },
@@ -104,6 +104,6 @@
   "newest_stamp_inside_state": "2026-11-19T01:47:53+00:00",
   "basis": "stamp_inside_state",
   "verdict": "STALE",
-  "why": "the box's newest state on refs/remotes/origin/claude/llm-auto-upgrade-verify-gcjac3 is 409.3h old (threshold 6h): every reader off the box is measuring a frozen copy. On the box: BOX_STATE_FLOW.json and desks\\mt5\\logs\\sync_shadow_to_git.log name why.",
+  "why": "the box's newest state on refs/remotes/origin/claude/llm-auto-upgrade-verify-gcjac3 is 410.2h old (threshold 6h): every reader off the box is measuring a frozen copy. On the box: BOX_STATE_FLOW.json and desks\\mt5\\logs\\sync_shadow_to_git.log name why.",
   "alerts_line": "ALERTS NOT ARMED: STALLED pages reach no one"
 }
