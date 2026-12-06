@@ -90,7 +90,7 @@
     "certificate_at_revival": null
   },
   "last_run": "2026-12-06",
-  "updated_at": "2026-12-06T21:11:44+00:00",
+  "updated_at": "2026-12-06T21:32:22+00:00",
   "configured_sleeves": 6088,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -53323,52 +53323,23 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "IDENTITY_BROKEN",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 80 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-06T21:05:23+00:00",
-    "spread_basis": "fill_hour_01",
-    "spread_pts_charged": 3.0,
+    "forward_start": "2026-12-03T00:57:34.286672+00:00",
+    "spread_basis": "pooled_median",
+    "spread_pts_charged": null,
     "last_error": "RegistryUnreadable: C:\\opt\\quant\\desks\\mt5\\data\\sleeve_registry.json exists but could not be read (PermissionError: [Errno 13] Permission denied: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\data\\\\sleeve_registry.json'); refusing to treat an unreadable registry as an empty one -- that re-bases every forward clock",
     "last_error_at": "2026-12-04T22:38:12+00:00",
     "last_attempt_at": "2026-12-04T22:38:12+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T21:05:28+00:00"
-    },
-    "runtime_windows_before": [
-      {
-        "version": "legacy-unfiltered",
-        "summary": {
-          "n": 0,
-          "cum_r": 0.0,
-          "max_dd_r": 0.0,
-          "first_entry": null,
-          "last_entry": null,
-          "forward_start": "2026-12-03T00:57:34.286672+00:00",
-          "status": "BLOCKED_SLEEVE_ERROR"
-        },
-        "legacy_ledger_may_be_shared": true,
-        "archived_ledger": null,
-        "ended_at": "2026-12-06T21:05:23+00:00"
-      }
-    ],
-    "identity": "session-6b08b9bfc3f81de2",
-    "runtime_version": "session-6b08b9bfc3f81de2",
-    "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
-    "n_historical": 80,
-    "broker_offset_h": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze"
+      "why": "RegistryUnreadable: C:\\opt\\quant\\desks\\mt5\\data\\sleeve_registry.json exists but could not be read (PermissionError: [Errno 13] Permission denied: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\data\\\\sleeve_registry.json'); refusing to treat an unreadable registry as an empty one -- that re-bases every forward clock",
+      "at": "2026-12-04T22:38:12+00:00"
+    }
   },
   "GBPNZD.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
     "n": 0,
@@ -89146,51 +89117,23 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "IDENTITY_BROKEN",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 80 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
-    "forward_start": "2026-12-06T21:05:36+00:00",
-    "spread_basis": "fill_hour_01",
-    "spread_pts_charged": 3.0,
+    "evidence_note": "clock enrolled; forward replay pending",
+    "integrity_hold": "HELD_UNREPLICATED (UNMEASURED): no independent replication under this spec yet -- no written specification in the spec book for family 'formula'",
+    "forward_start": "2026-12-03T00:57:34.289563+00:00",
+    "spread_basis": "pooled_median",
+    "spread_pts_charged": null,
     "last_error": "RegistryUnreadable: C:\\opt\\quant\\desks\\mt5\\data\\sleeve_registry.json exists but could not be read (PermissionError: [Errno 13] Permission denied: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\data\\\\sleeve_registry.json'); refusing to treat an unreadable registry as an empty one -- that re-bases every forward clock",
     "last_error_at": "2026-12-04T22:38:13+00:00",
     "last_attempt_at": "2026-12-04T22:38:13+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T21:05:48+00:00"
-    },
-    "runtime_windows_before": [
-      {
-        "version": "legacy-unfiltered",
-        "summary": {
-          "n": 0,
-          "cum_r": 0.0,
-          "max_dd_r": 0.0,
-          "first_entry": null,
-          "last_entry": null,
-          "forward_start": "2026-12-03T00:57:34.289563+00:00",
-          "status": "BLOCKED_SLEEVE_ERROR"
-        },
-        "legacy_ledger_may_be_shared": true,
-        "archived_ledger": null,
-        "ended_at": "2026-12-06T21:05:36+00:00"
-      }
-    ],
-    "identity": "session-6b08b9bfc3f81de2",
-    "runtime_version": "session-6b08b9bfc3f81de2",
-    "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
-    "n_historical": 80,
-    "broker_offset_h": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze"
+      "why": "RegistryUnreadable: C:\\opt\\quant\\desks\\mt5\\data\\sleeve_registry.json exists but could not be read (PermissionError: [Errno 13] Permission denied: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\data\\\\sleeve_registry.json'); refusing to treat an unreadable registry as an empty one -- that re-bases every forward clock",
+      "at": "2026-12-04T22:38:13+00:00"
+    }
   },
   "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -134467,14 +134410,14 @@
     "max_dd_r": -0.2772240549828099,
     "first_entry": "2026-12-03 01:00:00+00:00",
     "last_entry": "2026-12-04 01:00:00+00:00",
-    "status": "IDENTITY_BROKEN",
+    "status": "HELD_SPREAD_UNMEASURED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "2 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-03T00:57:34.294391+00:00",
-    "spread_basis": "fill_hour_01",
-    "spread_pts_charged": 3.0,
+    "spread_basis": "pooled_median",
+    "spread_pts_charged": null,
     "n_historical": 78,
     "broker_offset_h": 0.0,
     "last_attempt_at": "2026-12-04T22:38:14+00:00",
@@ -134511,18 +134454,12 @@
     "e_status": "UNMEASURED: 2/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T21:06:22+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-04T22:38:14+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
-    "missed_growth_risk_frac": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze"
+    "missed_growth_risk_frac": 0.0
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -161388,7 +161325,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -182533,14 +182471,14 @@
     "max_dd_r": -0.07676586483389136,
     "first_entry": "2026-12-03 01:00:00+00:00",
     "last_entry": "2026-12-04 01:00:00+00:00",
-    "status": "IDENTITY_BROKEN",
+    "status": "HELD_SPREAD_UNMEASURED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "2 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-03T00:57:34.299599+00:00",
-    "spread_basis": "fill_hour_01",
-    "spread_pts_charged": 3.0,
+    "spread_basis": "pooled_median",
+    "spread_pts_charged": null,
     "n_historical": 78,
     "broker_offset_h": 0.0,
     "last_attempt_at": "2026-12-04T22:38:12+00:00",
@@ -182577,18 +182515,12 @@
     "e_status": "UNMEASURED: 2/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T21:05:34+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-04T22:38:13+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
-    "missed_growth_risk_frac": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze"
+    "missed_growth_risk_frac": 0.0
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delay', 'spread', 120]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -266161,51 +266093,23 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "IDENTITY_BROKEN",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 80 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
-    "forward_start": "2026-12-06T21:06:27+00:00",
-    "spread_basis": "fill_hour_01",
-    "spread_pts_charged": 3.0,
+    "evidence_note": "clock enrolled; forward replay pending",
+    "integrity_hold": "HELD_UNREPLICATED (UNMEASURED): no independent replication under this spec yet -- no written specification in the spec book for family 'formula'",
+    "forward_start": "2026-12-03T00:57:34.311261+00:00",
+    "spread_basis": "pooled_median",
+    "spread_pts_charged": null,
     "last_error": "RegistryUnreadable: C:\\opt\\quant\\desks\\mt5\\data\\sleeve_registry.json exists but could not be read (PermissionError: [Errno 13] Permission denied: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\data\\\\sleeve_registry.json'); refusing to treat an unreadable registry as an empty one -- that re-bases every forward clock",
     "last_error_at": "2026-12-04T22:38:15+00:00",
     "last_attempt_at": "2026-12-04T22:38:15+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T21:11:44+00:00"
-    },
-    "runtime_windows_before": [
-      {
-        "version": "legacy-unfiltered",
-        "summary": {
-          "n": 0,
-          "cum_r": 0.0,
-          "max_dd_r": 0.0,
-          "first_entry": null,
-          "last_entry": null,
-          "forward_start": "2026-12-03T00:57:34.311261+00:00",
-          "status": "BLOCKED_SLEEVE_ERROR"
-        },
-        "legacy_ledger_may_be_shared": true,
-        "archived_ledger": null,
-        "ended_at": "2026-12-06T21:06:27+00:00"
-      }
-    ],
-    "identity": "session-6b08b9bfc3f81de2",
-    "runtime_version": "session-6b08b9bfc3f81de2",
-    "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
-    "n_historical": 80,
-    "broker_offset_h": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze"
+      "why": "RegistryUnreadable: C:\\opt\\quant\\desks\\mt5\\data\\sleeve_registry.json exists but could not be read (PermissionError: [Errno 13] Permission denied: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\data\\\\sleeve_registry.json'); refusing to treat an unreadable registry as an empty one -- that re-bases every forward clock",
+      "at": "2026-12-04T22:38:15+00:00"
+    }
   },
   "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,

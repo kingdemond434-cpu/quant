@@ -1,13 +1,10 @@
 {
  "schema": "pr_blockers/1",
- "at": "2026-12-06T09:34+00:00",
+ "at": "2026-12-06T21:11+00:00",
  "open": 619,
  "by_blocker": {
-  "UNMEASURED": 403,
-  "AUDIT_MISSING": 209,
-  "AUDIT_STALE": 4,
-  "CI_FAILED": 2,
-  "READY": 1
+  "UNMEASURED": 562,
+  "AUDIT_MISSING": 57
  },
  "prs": [
   {
@@ -1109,3029 +1106,2385 @@
    "title": "Supply-chain audit: daily, fail-closed, never a PR check; pin every Action to a SHA",
    "head": "1cd32c115",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1309,
    "title": "process_health: 0x800710E0 on a Running task is RESIDENT_RUNNING; past its limit is HUNG (",
    "head": "b0e2c1c9a",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1308,
    "title": "Gateway resident replaces a holder that stopped passing (Fusion silent since 10-30)",
    "head": "56d74e67a",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1307,
    "title": "Box self-repair: per-region deep forest production, a fault queue, no new log contracts",
    "head": "5b2344400",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1306,
    "title": "judge_coverage: record an unpublished intake pass; fail the box on a restamped report (re-",
    "head": "cdd52713b",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1305,
    "title": "judge_coverage: no exception text rides into the pass; the written report is tested",
    "head": "ca261a349",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1304,
    "title": "Birth fence: age a box-published report by its own stamp, not the checkout (re-cut of #500",
    "head": "73697cc7d",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1303,
    "title": "release: a GitHub 5xx is GitHub's outage, never a FAIL or a quarantine (re-cut of #498)",
    "head": "9a046f74e",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1302,
    "title": "process_health: per-task bad-read streaks; refused keep-alives read as live residents",
    "head": "1c0ecece3",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1301,
    "title": "Paperclip research company pilot, rebuilt on current LIVE (supersedes #1095)",
    "head": "b7d5e2d9b",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1300,
    "title": "source_fixer: 401/403/429/WAF is a hard stop held for a person (re-cut of #496)",
    "head": "aaa32713f",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1298,
    "title": "pr_blockers: mirror the gate's hold (fixes LIVE quality red)",
    "head": "0cd2d6e1a",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1297,
    "title": "release: a published state report needs no PROTECTED edit (re-cut of #492)",
    "head": "963fbcd0e",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1296,
    "title": "process_health: scheduler inventory from task XML, last-good cache with age, RED after 2 d",
    "head": "c53048b9a",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1295,
    "title": "fetch_tff: exact CFTC market names, off the money path (re-cut of #473)",
    "head": "e3542736a",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1294,
    "title": "Judge coverage: both writers stamp each attempt; a stale table names why (re-cut of #334)",
    "head": "63b952315",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1293,
    "title": "deepseek_packet: the hash ignores free RAM and free disk (flaky LIVE test)",
    "head": "e641cb501",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1292,
    "title": "Acceptance fix-forward: hop-4 gap blockers, durable owners, proof to close, complete_again",
    "head": "0bd153d82",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1291,
    "title": "judge_coverage: name lockbox_span_exceeds_history UNKNOWNs (re-cut of #293)",
    "head": "7d298ae90",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1290,
    "title": "Federal Register regulatory pressure index and effective-date clock",
    "head": "ba97c7a5d",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1289,
    "title": "Law gate: nothing outside the five core rules blocks a commit, push or CI",
    "head": "0f5f06322",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1288,
    "title": "Terms record per host, and the hourly unread-terms gap (LAWS 5e act 6, steps 1-3)",
    "head": "0105c5a8f",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1287,
    "title": "adopt_guard: the box adopts what its own fast-lane classifier calls non-money",
    "head": "b67c8cc80",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1286,
    "title": "EIA hourly grid: demand surprise cells for gas and US indices, plus a live trigger",
    "head": "3015ec70e",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1285,
    "title": "send_alert: veto notices reach the box pager's existing ntfy topic",
    "head": "675d3a35c",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1284,
    "title": "Access router: robots and terms refuse the fetch (LAWS 5e act 6)",
    "head": "3df14856e",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1283,
    "title": "Macro-flow sources from their publishers; remaining FRED and SPDR doors fenced",
    "head": "9a4424012",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1282,
    "title": "Owner-permitted sources: seven publisher-gated feeds under the owner's attestation",
    "head": "e2d4d44d4",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1281,
    "title": "Breadth ports (non-money): reach hunt16, steer the sweep to never-mined families, factor-l",
    "head": "a5164e658",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1280,
    "title": "Onion forest: official .onion mirrors through a client-only local Tor",
    "head": "dff8c482f",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1279,
    "title": "Live wire: free real-time feeds every 2 minutes into the news stream",
    "head": "0229f81da",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1278,
    "title": "run_law_gate: the private HEAD checkout never writes the pusher's repository",
    "head": "9965f1384",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1277,
    "title": "Graveyard reflexivity: forward deaths as a crowding signal",
    "head": "208385f89",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1276,
    "title": "rebalance_interval: report-only chooser of the book's rebalance interval",
    "head": "26e8ffcf0",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1275,
    "title": "research: all 101 formulaic alphas as a causal panel, and 151 Trading Strategies as a seco",
    "head": "910a41fd0",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1274,
    "title": "CRO: publish the noon lane's state, RED on a failed launch, committee health and a daily P",
    "head": "ebfb622df",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1273,
    "title": "Never-judged families: fair_value_gap and the anti_* scalp twins become judgeable; ny_open",
    "head": "f3146dc82",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1269,
    "title": "infra fence: name live identifiers by sha256 instead of plain text",
    "head": "3a2385e27",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1267,
    "title": "audit-gate: a workflow_run run's gate job gets a group of its own",
    "head": "4ba298f24",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1265,
    "title": "ci: one LIVE run at a time, the newest next",
    "head": "2b063ee0d",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1264,
    "title": "Efficiency regime from the judge's failure map: dead zones, stand-down proposal, E[log W] ",
    "head": "47489831d",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1262,
    "title": "Contract 54 box tasks that could stop unseen; read a rail-paused gateway as PAUSED",
    "head": "9d5959761",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1261,
    "title": "Publish sandbox evidence and organ censuses from the box, redacted at the producer",
    "head": "e5111d395",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1260,
    "title": "organ contract: Quant-WorkflowGate is judged on live-first's own pass",
    "head": "595091459",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1259,
    "title": "Translingual diffusion lag: local-language press lead over English, by lag bucket",
    "head": "4c104df52",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_PENDING"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "pending",
-    "jobs": [
-     "quality",
-     "mt5-money-path"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1258,
    "title": "Resolve generated and append-only PR conflicts mechanically",
    "head": "4ea01a793",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1257,
    "title": "install_unattended: -User for the SYSTEM adopter; owner steps split out",
    "head": "c4ed21d55",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1256,
    "title": "release authority: LEDGER_APPEND, Auditor ADOPT rows reach LIVE by PR (Level 2 B1)",
    "head": "82ee3e1bd",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1255,
    "title": "release authority: prove every LIVE writer converted before the ruleset applies (Level 2 B",
    "head": "038fd7c6a",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1253,
    "title": "box: the SYSTEM adopter applies merged installers itself",
    "head": "4ed990f56",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1252,
    "title": "desk-alerts relay: page on adoption lag and on unreadable ledger rows",
    "head": "d589535ae",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1251,
    "title": "adopt guard: skip one malformed ADOPT_CLEARS row loudly, never refuse every release",
    "head": "3f46443a7",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1250,
    "title": "Judge quota: trim the floor of families their own record shows exhausted",
    "head": "dd1029295",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1249,
    "title": "replay-shadow: judge PowerShell task installers by their own text",
    "head": "137a1d36d",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1248,
    "title": "live-first rule 5: re-run cancelled runs on CLEARed heads",
    "head": "fc82823bf",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1247,
    "title": "Judge floor reach and judging rate on LIVE (no T8)",
    "head": "43af67e90",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1246,
    "title": "Judge lockbox honesty on LIVE: no re-stamp without an independent held-out reading",
    "head": "43b8fbabc",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1245,
    "title": "Chinese-model swarm: lenses, runnable recipes, critic, near-miss mutation, scoreboard",
    "head": "a80fc80b7",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1243,
    "title": "memecoin_gate: mark a CLEARed, green, unfenced draft ready (never merge it)",
    "head": "3fcfabece",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1241,
    "title": "Geoint hazard cells + novel-style lanes N1/N2, rebuilt on LIVE with a fail-closed robots g",
    "head": "a6da1b9ef",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1240,
    "title": "Fast lane: a PR that touches no live money merges on one smoke check",
    "head": "416c7eca3",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1238,
    "title": "experiment_ledger: lifetime trials read disk_guard rollups, charged once",
    "head": "e01264a66",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1236,
    "title": "Tier S ledger: S01 and S12 are built; measure the firewall's runtime sites",
    "head": "c0f8c3628",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_PENDING"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "pending",
-    "jobs": [
-     "quality",
-     "mt5-money-path"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1235,
    "title": "box self-heal: a closed SYSTEM rule table for the hung intake task and the wedged or dead ",
    "head": "d188ed910",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1234,
    "title": "K3: keep the account's leverage from pass to pass and name every change",
    "head": "b39ec50e0",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1231,
    "title": "Desk health: watch the MT5 rail, MT5 link, forward clocks and alert arming; re-page while ",
    "head": "f9c15907a",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1229,
    "title": "mt5: BARS_STATE v2.3 -- whole-run digit fence that spares ISO microseconds, a path regex t",
    "head": "6240d3b7f",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1225,
    "title": "Seal carrier: promoter guarded attach (head 818695ca55f5) \u2014 DO NOT MERGE",
    "head": "f7c837add",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1224,
    "title": "TerminalBoot closes a headless Session 0 Fusion terminal after a reboot",
    "head": "40cf71d3b",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1222,
    "title": "test_audit_gate: a skipped gating job is never a pass (step 1 of 2 for #1173)",
    "head": "ea3c15768",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1221,
    "title": "Hourly core: money and safety legs always reached (must-reach reserve)",
    "head": "1206d361f",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1219,
    "title": "Box state reaches LIVE by App-authored PR (stands aside until #1218 is adopted)",
    "head": "92b39ada9",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1218,
    "title": "audit_gate: the box's state reaches LIVE through the gate (box-state/ PRs from the box's a",
    "head": "1ffca52be",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1217,
    "title": "CRO cycle: a pass pushes only its cro/ branch and opens a draft PR; never code to a shared",
    "head": "7a7adddab",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1212,
    "title": "runtime_state --only-missing: rows only for organs this tree's own code changed",
    "head": "1ee749ce5",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1211,
    "title": "Prop allocators: event-triggered re-solve, and only verified real edges on FTMO/E8",
    "head": "2f27aaa47",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1204,
    "title": "K4: daily P&L explain per account (signal, entry slippage, commission, swap, fees, FX) (re",
    "head": "1b265f58e",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1202,
    "title": "GAP_MAP 31: China knowledge graph, contagion study and GNN hook (re-cut of #1155)",
    "head": "d57b67a10",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1199,
    "title": "Seal carrier: external_gauntlet.py at f32af7c5 (prewarm family args)",
    "head": "72c1e023b",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1197,
    "title": "H6 candidate half: crowding mark + own measured decay on every docket row (re-cut of #1152",
    "head": "0019ef448",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1191,
    "title": "Limit optimality per prop account: current vs growth-optimal risk, delta, P(breach) (idea ",
    "head": "e545afd17",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1187,
    "title": "Zero spread: the tape stamps an observed zero; a cost-basis change re-judges its cells",
    "head": "04e0acf05",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1185,
    "title": "judge_coverage: the hourly leg computes the table itself once the merge's is 90 min stale",
    "head": "7b1db170d",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1182,
    "title": "Restore door v2: a STANDBY row goes back LIVE only through the promotion doors (sealed, au",
    "head": "9fdf39c2b",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1181,
    "title": "Claim reader: the last 20 gap languages",
    "head": "40035cdcc",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1179,
    "title": "Seal carrier: judge sealed batch v2 f3c0bfb0 (v1's four changes + zero-spread commission-o",
    "head": "27ec3a787",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1178,
    "title": "Certificate lineage for every live window",
    "head": "68351ab28",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1176,
    "title": "Causal lab tests the global public streams at their own known-by stamps",
    "head": "41e9183ac",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1175,
    "title": "Free terminal feeds: CFTC options positioning, FFAJ crowding, event calendar, Norway AIS",
    "head": "39dee44cb",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1174,
    "title": "Weekly CFTC COT refresher with VIX futures positioning",
    "head": "92167dda8",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1173,
    "title": "ci: drafts run lint only; full CI when ready; no gate re-fire on cancelled runs",
    "head": "7fd827d09",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1171,
    "title": "replay-shadow: a free task row's installer is judged by the reviewed exemption",
    "head": "68c9e13f3",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1169,
    "title": "IMF PortWatch and the Korean press route fail closed on terms",
    "head": "895862f2d",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1168,
    "title": "Lawful discovery backends and region breadth (bundle 1a0719ded rebuilt on LIVE)",
    "head": "7851cf8f8",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "mt5-money-path"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1167,
    "title": "adoption: every five minutes, skip cheaply when origin has not moved",
    "head": "433396f1b",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1165,
    "title": "FRED and Yahoo Finance are terms-refused: primary publishers, held copies labelled",
    "head": "3343aef41",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1164,
    "title": "Side-channel miners: one terms-and-robots network door, and the seven allowed miners produ",
    "head": "289a6f56e",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1163,
    "title": "Dead bar feeds raise an alarm and block their clocks instead of being rewritten",
    "head": "b07afefdd",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1159,
    "title": "Scalp bars: the 15-minute refresh never cuts the head off the file",
    "head": "3ed92aa3d",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1151,
    "title": "Clock law: judge quiet clocks by their own data's observation rate",
    "head": "162e5e0bd",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1150,
    "title": "Decay re-search for hand-specified families (cross_asset_residual, macro_conditional, carr",
    "head": "ae88b0eb9",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1149,
    "title": "Decay-aware online refit of the learned models, with regime-break refits",
    "head": "7be65a17d",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1148,
    "title": "Judge core share: 6-core floor for the judge, borrowing idle cores up to 12",
    "head": "564a3252a",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1147,
    "title": "Judge floor attestation: 150k/day pace, idle gap against one sweep, core floor",
    "head": "3f6d3713f",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1146,
    "title": "Discovery organs on a clock with a Judge feed: leadership atlas + component harvest",
    "head": "3d14bc749",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1143,
    "title": "replay-shadow measures pf_allocator: base vs PR book on frozen evidence",
    "head": "6a03f36c3",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1142,
    "title": "Survival inputs lab: Hill/POT tail index, tail-aware growth-optimal size, microstructure n",
    "head": "346fa7e8e",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1140,
    "title": "Autonomy evidence: open-PR backlog through the release authority; 10-point spec scored",
    "head": "24d02ef68",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1139,
    "title": "Judge publish step: re-read only appended ledger rows, verified by prefix hash and code fi",
    "head": "1606f6650",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1137,
    "title": "Allocator structure lab: RMT cleaning, factor risk + neutralisation, diversification multi",
    "head": "f604d3605",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1136,
    "title": "Official-data surprises as cells: Fed net liquidity, USD funding + CIP basis, EIA storage,",
    "head": "1e3fe7411",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1135,
    "title": "Retire 124 one-shot scripts nothing references (Phase 3)",
    "head": "6204a0f3c",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1134,
    "title": "Release pipeline proof: merged -> verified -> sealed -> adopted, and autonomy item 10",
    "head": "2325da663",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1131,
    "title": "GARCH vs EWMA (wins 27/31) + Rule-1 sizing proof + HMM/GARCH/Bayes conditioner study, as d",
    "head": "8ce26ec6b",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1128,
    "title": "pf_allocator: heavy-pass wall clock and BLAS thread sizing (#529 leftovers rebuilt on LIVE",
    "head": "25535c92a",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1127,
    "title": "pf_allocator: admission scan replays re-solves whose inputs are unchanged (#443 rebuilt on",
    "head": "78cf33209",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1126,
    "title": "gateway: off-roster time exit keeps its deadline until the position is gone (#384 rebuilt ",
    "head": "5197782ca",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1125,
    "title": "Execution timing: cheapest fill minute in each live sleeve's window, net of edge decay (re",
    "head": "c1b24e705",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1124,
    "title": "pf_allocator: never fund a RETIRED sleeve; refill its heat (#444 rebuilt on LIVE)",
    "head": "73cb7382e",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1123,
    "title": "Identity healer: hold code-hash-only clock breaks for re-attach, 72h expiry, priced lost w",
    "head": "69830f80b",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1122,
    "title": "Replay-shadow: measure a box-task installer by the one module it schedules",
    "head": "644c32f77",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1121,
    "title": "Audit backlog: what the Auditor owes, ranked, with SLA and alarm",
    "head": "23642825b",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1119,
    "title": "LAWS 5e: the desk's own fetches obey robots.txt",
    "head": "45b8ea19b",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1118,
    "title": "VITALS: the desk's live state in one file, every 5 s",
    "head": "7ce57b902",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1116,
    "title": "live_first_ci: LIVE-first cancels first and in parallel; re-queue cancelled gate runs",
    "head": "e6ee2d21f",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1115,
    "title": "Fincept analytics: flow toxicity from the MT5 tape, DataHub coverage and tool registry, fu",
    "head": "fb045ea02",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1114,
    "title": "Conversion handoff consumer plus MNPI quarantine, DATA-47 admission and PIT silver share (",
    "head": "5585b1c14",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1112,
    "title": "docs: there is no 20% heat floor; sizing is growth-optimal",
    "head": "14eeeea3e",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1111,
    "title": "CRO cycle: retire the Codex midnight lane, keep only MT5-CycleNoon",
    "head": "4dbb22b39",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1108,
    "title": "Noon CRO lane: a resumed pass reclaims its own dead lease instead of exiting 5",
    "head": "8265c03f3",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1099,
    "title": "Gateway: a paused pass reads equity so the Fusion halt can lift by itself",
    "head": "5565fd3db",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1097,
    "title": "Replay-shadow: measure changed lines on real family and Fusion gateway order paths",
    "head": "5228102b6",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1094,
    "title": "Moat recorder runs in the interactive session (follow-up to #1089)",
    "head": "e90200d52",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1093,
    "title": "Seal carrier: #264 v2 rebuild (22eeb967d), never merges",
    "head": "5ea53c25c",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1092,
    "title": "Publish decay_live.json off the box; decay_monitor statuses carry exception type only",
    "head": "ecd8b1b67",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1086,
    "title": "Forward shadow: replay fast-tracked too-good certificates first",
    "head": "468192b22",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1085,
    "title": "audit_gate: a reviewer FAIL the Auditor ruled false at the CLEARed head does not quarantin",
    "head": "4614e9baa",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1083,
    "title": "audit-gate: skip the after-checks look on a cancelled run",
    "head": "537ebd8bd",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1080,
    "title": "Sleeve cost in R: entry-hour round-trip cost vs certificate charge (idea 656, report only)",
    "head": "4edd90e0d",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1079,
    "title": "Tests: close leaked sqlite connections behind order-dependent failures; effective_trials t",
    "head": "77d55f9b3",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1077,
    "title": "Cost surface: charge a fill its minute's real tick spread; blind reviewer vetoes spike-min",
    "head": "f6b5bdb08",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1076,
    "title": "Law gate: index the producer_yield window and read the registry without the write path",
    "head": "27c13bf68",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1075,
    "title": "Publish account_state.json as percentages, with no currency amounts",
    "head": "6060afc34",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1074,
    "title": "Scalp forward clock appends closed trades and never rewrites its ledgers",
    "head": "83eec1e1e",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1073,
    "title": "Publish gateway_state.json without account amounts",
    "head": "bdfa449b3",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1072,
    "title": "Publish the weak-signal combiner's report and its eligible-vs-ingested coverage",
    "head": "e45eaa57c",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1071,
    "title": "Gateway: refuse new risk on an unread book, disconnected terminal or stale quote; keep par",
    "head": "aa764539e",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
    "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1070,
    "title": "Fix forward the noon push: no account figure in a docstring, no FTMO-Allocator attestation",
    "head": "aadf97bdc",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1068,
    "title": "Docket rows of a pinned-chart family name the judge's cell",
    "head": "547ac74e3",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor",
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1067,
    "title": "Blind reviewer re-tests a session cell inside its session; hourly certificate-duplicate re",
    "head": "ba2fe52ee",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1066,
    "title": "Cost surface: a null time_msc no longer makes every symbol's tick hours unreadable",
    "head": "f818148a9",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1064,
    "title": "Allocator publishes the heat the book earned inside the band (re-opens #751 off LIVE)",
    "head": "f46598a46",
    "draft": true,
-   "blocker": "AUDIT_STALE",
-   "words": "Auditor verdict is for an older head",
-   "also": [
-    "CI_FAILED"
-   ],
-   "audit": {
-    "verdict": "CLEAR",
-    "sha": "f263b6720",
-    "at": "2026-11-11T15:16:10+00:00"
-   },
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
+   "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1063,
    "title": "Box heartbeat: off-box reader, atomic write, publish nine box reports (adopts #375, #361)",
    "head": "69f15d825",
    "draft": true,
-   "blocker": "CI_FAILED",
-   "words": "a gating CI job failed",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
-   "audit": {
-    "verdict": "CLEAR",
-    "sha": "69f15d825",
-    "at": "2026-11-11T15:18:05+00:00"
-   },
+   "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1062,
    "title": "Fill surface: learn slippage from the desk's own fills",
    "head": "a59b056d0",
    "draft": true,
-   "blocker": "AUDIT_STALE",
-   "words": "Auditor verdict is for an older head",
-   "also": [
-    "CI_FAILED"
-   ],
-   "audit": {
-    "verdict": "CLEAR",
-    "sha": "b95903ecc",
-    "at": "2026-11-11T15:04:09+00:00"
-   },
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
+   "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1060,
    "title": "K2: daily diff of broker contract specs against the registry, with the broker's fix and a ",
    "head": "db114a2ce",
    "draft": false,
-   "blocker": "AUDIT_STALE",
-   "words": "Auditor verdict is for an older head",
-   "also": [
-    "CI_FAILED"
-   ],
-   "audit": {
-    "verdict": "CLEAR",
-    "sha": "31ecc0fd8",
-    "at": "2026-11-11T14:59:47+00:00"
-   },
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
+   "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1058,
    "title": "Publish the CRO ledger hourly and forbid --no-verify in the noon agent",
    "head": "7a3924bfc",
    "draft": true,
-   "blocker": "AUDIT_STALE",
-   "words": "Auditor verdict is for an older head",
-   "also": [
-    "CI_FAILED"
-   ],
-   "audit": {
-    "verdict": "CLEAR",
-    "sha": "17b278d12",
-    "at": "2026-11-11T14:56:05+00:00"
-   },
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
+   "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1056,
    "title": "tests: close three leaked sqlite3 connections that failed whichever test the GC landed in",
    "head": "59f596a7d",
    "draft": true,
-   "blocker": "CI_FAILED",
-   "words": "a gating CI job failed",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
-   "audit": {
-    "verdict": "CLEAR",
-    "sha": "59f596a7d",
-    "at": "2026-11-11T14:50:43+00:00"
-   },
+   "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1055,
    "title": "Cell-conversion audit: every producer, idea and data source measured against the gauntlet,",
    "head": "df9a026e7",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "coverage-floor"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1054,
    "title": "paid-substitute tests: close the in-memory registry the test opens",
    "head": "ba35f095d",
    "draft": true,
-   "blocker": "READY",
-   "words": "waiting only for the box sweep",
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
    "also": [],
-   "audit": {
-    "verdict": "CLEAR",
-    "sha": "ba35f095d",
-    "at": "2026-11-11T14:50:59+00:00"
-   },
+   "audit": null,
    "ci": {
-    "state": "green",
+    "state": "unmeasured",
     "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "BUDGET_SPENT"
   },
   {
    "pr": 1053,
