@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T09:42:42+00:00",
+ "at": "2026-12-06T09:55:44+00:00",
  "status": "MEASURED",
  "verdicts": {
   "status": "MEASURED",
@@ -7,39 +7,43 @@
   "rows_unstamped": 0,
   "last_verdict_at": "2026-12-06T09:09:58+00:00",
   "counts": {
-   "1h": 24893,
+   "1h": 14858,
    "24h": 169219,
-   "7d": 179042
+   "7d": 179042,
+   "build_step_lo": 0,
+   "build_step_hi": 0
   },
   "count_basis": "changed verdict events; unchanged retests do not append",
   "first_terminal_counts": {
-   "1h": 8753,
+   "1h": 5275,
    "24h": 53279,
-   "7d": 56624
+   "7d": 56624,
+   "build_step_lo": 0,
+   "build_step_hi": 0
   },
   "first_terminal_cells": 926333,
   "first_terminal_per_hour": {
-   "1h": 8753.0,
+   "1h": 5275.0,
    "24h": 2219.958,
    "7d": 337.048
   },
   "per_hour": {
-   "1h": 24893.0,
+   "1h": 14858.0,
    "24h": 7050.792,
    "7d": 1065.726
   },
-  "resumed_from_row": 2054658,
+  "resumed_from_row": 2069516,
   "checkpoint": "saved"
  },
  "created": {
   "status": "MEASURED",
   "counts": {
-   "24h": 193567,
-   "7d": 233856
+   "24h": 193775,
+   "7d": 234106
   },
   "per_hour": {
-   "24h": 8065.292,
-   "7d": 1392.0
+   "24h": 8073.958,
+   "7d": 1393.488
   }
  },
  "verdicts_per_hour": 7050.792,
@@ -48,17 +52,17 @@
  "first_judged_per_day": 53279.0,
  "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
  "coverage_backlog_fresh": false,
- "created_per_day": 193567.0,
+ "created_per_day": 193775.0,
  "backlog": "UNMEASURED",
  "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
  "eta_to_drain": {
   "status": "UNMEASURED",
-  "why": "JUDGE_COVERAGE.json: stale: 5.8h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
+  "why": "JUDGE_COVERAGE.json: stale: 6.0h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
   "missing_inputs": [
    "JUDGE_COVERAGE.json",
    "GAUNTLET_BACKPRESSURE.json"
   ],
-  "unmeasured_readings": 6,
+  "unmeasured_readings": 7,
   "unmeasured_since": "2026-12-06T05:58:27+00:00"
  },
  "workers_planned": 18,
@@ -66,7 +70,7 @@
  "cores_basis": "fixed_reservation",
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-06T09:42:33+00:00",
-  "pid": 3700
+  "started_at": "2026-12-06T09:55:30+00:00",
+  "pid": 35184
  }
 }
