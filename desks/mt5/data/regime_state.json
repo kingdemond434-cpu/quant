@@ -1,5 +1,5 @@
 {
-  "swept_at": "2026-12-06T17:30:12.720832+00:00",
+  "swept_at": "2026-12-06T17:45:21.599358+00:00",
   "sleeves": {
     "AUDCAD|clock_transition_asia#entry_timing=delayed_execution_style=market_label=broker_rollover_representation=event_stamp_hour=23": {
       "n": 0,
@@ -3222,6 +3222,17 @@
       "flag": "ok",
       "shadow_n": 90,
       "shadow_exp_r": -0.1683,
+      "woke_on_shadow": false
+    },
+    "AUDCAD|formula_asia@M15#atr_n=20_entry_z=1_5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 80,
+      "shadow_exp_r": 0.1138,
       "woke_on_shadow": false
     },
     "AUDCAD|formula_asia@M15#atr_n=20_entry_z=1_5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=128_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": {
@@ -42945,6 +42956,17 @@
       "shadow_exp_r": 0.0028,
       "woke_on_shadow": false
     },
+    "GBPNZD|overnight_gap_decay_asia@M15#entry_timing=delayed_execution_style=market_gap_atr=1_0_session=asia_ttl_bars=64": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 28,
+      "shadow_exp_r": 0.3433,
+      "woke_on_shadow": false
+    },
     "GBPNZD|spread_state_asia@M30#session=asia": {
       "n": 0,
       "exp_r": 0.0,
@@ -43084,8 +43106,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 45,
-      "shadow_exp_r": -0.06,
+      "shadow_n": 44,
+      "shadow_exp_r": -0.1526,
       "woke_on_shadow": false
     },
     "NZDCAD|clock_transition_asia#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
@@ -64043,6 +64065,17 @@
       "shadow_exp_r": 0.2562,
       "woke_on_shadow": false
     },
+    "XAUEUR|asia@M15#atr_n=20_midpoint_filter=off_range_filter=all_session=asia_spread_gate=False_trend_filter=none_ttl_bars=96_vol_filter=all_wait_bars=16": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 47,
+      "shadow_exp_r": 0.3225,
+      "woke_on_shadow": false
+    },
     "XAUEUR|cross_asset_residual_asia#beta_win=240_entry_z=2_5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_side_mode=revert_ttl_bars=8": {
       "n": 0,
       "exp_r": 0.0,
@@ -64305,6 +64338,50 @@
       "flag": "ok",
       "shadow_n": 33,
       "shadow_exp_r": 0.2301,
+      "woke_on_shadow": false
+    },
+    "XAUUSD|asia@M15#atr_n=20_entry_timing=delayed_execution_style=market_midpoint_filter=off_range_filter=all_session=asia_spread_gate=False_trend_filter=none_ttl_bars=24_vol#h886ecf50d5f41435": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 64,
+      "shadow_exp_r": 0.18,
+      "woke_on_shadow": false
+    },
+    "XAUUSD|asia@M15#atr_n=20_entry_timing=delayed_execution_style=market_midpoint_filter=off_range_filter=all_session=asia_spread_gate=False_trend_filter=none_ttl_bars=48_vol#hc41661b74933a7c9": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 64,
+      "shadow_exp_r": 0.2759,
+      "woke_on_shadow": false
+    },
+    "XAUUSD|asia@M15#atr_n=20_midpoint_filter=off_range_filter=all_rr=1_5_session=asia_spread_gate=False_trend_filter=none_ttl_bars=48_vol_filter=all_wait_bars=16": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 63,
+      "shadow_exp_r": 0.2547,
+      "woke_on_shadow": false
+    },
+    "XAUUSD|asia@M15#atr_n=20_midpoint_filter=off_range_filter=all_session=asia_spread_gate=False_trend_filter=none_ttl_bars=48_vol_filter=all_wait_bars=16": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 63,
+      "shadow_exp_r": 0.2879,
       "woke_on_shadow": false
     },
     "XAUUSD|clock_transition_asia#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_stamp_hour=23": {

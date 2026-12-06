@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 5368.6,
- "generated_utc": "2026-12-06T16:04:15+00:00",
+ "elapsed_s": 1056.11,
+ "generated_utc": "2026-12-06T17:19:49+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -113,17 +113,14 @@
    "blocks_written": 2,
    "seats": {
     "deepseek": {
-     "compiled_rows": 105,
+     "compiled_rows": 0,
      "died_of": {
       "DEAD_DATA": 19,
       "DUPLICATE": 3,
       "EXOTIC_UNIVERSE": 21
      },
      "judged": 148,
-     "not_testable": {
-      "DEFAULTS_ONLY": 25,
-      "PROSE_ONLY": 5
-     },
+     "not_testable": {},
      "producer_keys": [
       "deepseek",
       "deepseek_cycle",
@@ -131,16 +128,13 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 75
+     "testable_rows": 0
     },
     "kimi_hunt": {
-     "compiled_rows": 188,
+     "compiled_rows": 0,
      "died_of": "UNMEASURED",
      "judged": 1,
-     "not_testable": {
-      "DEFAULTS_ONLY": 40,
-      "PROSE_ONLY": 8
-     },
+     "not_testable": {},
      "producer_keys": [
       "kimi",
       "kimi_hunt",
@@ -149,7 +143,7 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 140
+     "testable_rows": 0
     }
    }
   },
@@ -206,7 +200,7 @@
   },
   "translator": {
    "by_input": {
-    "compiler_prose": 2057,
+    "compiler_prose": 42,
     "registry_sandbox": 1869,
     "sandbox_queue": 108
    },
@@ -214,18 +208,18 @@
    "dropped": {},
    "errors": [],
    "exotic_untradable_set_aside": 1222,
-   "inputs": 4034,
+   "inputs": 2019,
    "lake": "READ",
-   "llm_queue": 4002,
+   "llm_queue": 1987,
    "models": {},
-   "pending": 4002,
+   "pending": 1987,
    "registry": "READ"
   }
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 68,
-   "outputs": 66
+   "inputs": 70,
+   "outputs": 68
   },
   "math_proposer": {
    "dropped": 8,
@@ -244,7 +238,7 @@
   },
   "translator": {
    "dropped": 70,
-   "inputs": 240267,
+   "inputs": 256682,
    "outputs": 1,
    "proposals": 2
   }
