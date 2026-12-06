@@ -1,19 +1,19 @@
 {
- "generated_utc": "2026-12-06T06:56:10+00:00",
+ "generated_utc": "2026-12-06T07:48:01+00:00",
  "fence": "judge_alive",
  "verdict": "PASS",
  "state": "PASS",
- "why": "heartbeat FAILED (phase collect_and_cut, last beat 2026-12-06T06:54:27+00:00); stall record CLEAR",
+ "why": "heartbeat RUNNING (phase plan, last beat 2026-12-06T07:47:57+00:00); stall record CLEAR",
  "checks": [
   {
    "metric": "judge_alive",
    "state": "PASS",
-   "why": "heartbeat FAILED (phase collect_and_cut, last beat 2026-12-06T06:54:27+00:00); stall record CLEAR"
+   "why": "heartbeat RUNNING (phase plan, last beat 2026-12-06T07:47:57+00:00); stall record CLEAR"
   },
   {
    "metric": "judge_stop",
    "state": "PASS",
-   "why": "resident BACKOFF: no operator hold"
+   "why": "resident SWEEPING: no operator hold"
   }
  ]
 }

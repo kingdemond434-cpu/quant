@@ -1,29 +1,29 @@
 {
  "schema": "gate_verdict_digest/1",
- "generated_at": "2026-12-06T03:06:28+00:00",
+ "generated_at": "2026-12-06T07:45:39+00:00",
  "status": "MEASURED",
  "producer": "desks/mt5/research/gate_verdict_digest.py (hourly, publish_state leg)",
  "ledger": {
   "source": {
    "path": "desks/mt5/data/hypotheses/gate_verdict_ledger.jsonl",
    "status": "READ",
-   "bytes": 635235918,
-   "modified_at": "2026-12-06T00:38:47+00:00"
+   "bytes": 646035992,
+   "modified_at": "2026-12-06T07:43:44+00:00"
   },
-  "rows": 2015901,
+  "rows": 2044623,
   "malformed_rows": 0,
-  "passed_rows": 14480,
-  "rejected_rows": 2001421,
+  "passed_rows": 14481,
+  "rejected_rows": 2030142,
   "first_at": "2026-09-12T17:06:46+00:00",
-  "last_at": "2026-12-06T00:38:47+00:00",
+  "last_at": "2026-12-06T07:43:44+00:00",
   "note": "the ledger appends a row only when a cell's verdict CHANGES, so these count changes of mind, not judgements",
   "rejections_by_terminal_gate": {
-   "UNKNOWN": 1017764,
-   "in_sample_screen": 851716,
-   "deflated_sharpe": 115711,
+   "UNKNOWN": 1039066,
+   "in_sample_screen": 858943,
+   "deflated_sharpe": 115899,
    "stress_costs": 6327,
-   "lockbox": 4945,
-   "cpcv": 2140,
+   "lockbox": 4948,
+   "cpcv": 2141,
    "economic_prior": 1213,
    "symbol_eligibility": 591,
    "swap_cost": 473,
@@ -32,28 +32,28 @@
   },
   "rejections_by_family": {
    "formula": {
-    "in_sample_screen": 305542,
-    "UNKNOWN": 162634,
-    "deflated_sharpe": 42907,
-    "lockbox": 3439,
+    "in_sample_screen": 307357,
+    "UNKNOWN": 165051,
+    "deflated_sharpe": 42960,
+    "lockbox": 3441,
     "stress_costs": 2604,
     "cpcv": 1462,
     "swap_cost": 195,
     "walk_forward": 11
    },
    "session_range_breakout": {
-    "UNKNOWN": 77946,
-    "in_sample_screen": 22215,
-    "deflated_sharpe": 7324,
+    "UNKNOWN": 78360,
+    "in_sample_screen": 22282,
+    "deflated_sharpe": 7331,
     "lockbox": 170,
     "stress_costs": 72,
     "cpcv": 37,
     "swap_cost": 2
    },
    "cross_asset_residual": {
-    "in_sample_screen": 59562,
-    "UNKNOWN": 29787,
-    "deflated_sharpe": 12346,
+    "in_sample_screen": 59700,
+    "UNKNOWN": 29904,
+    "deflated_sharpe": 12354,
     "lockbox": 198,
     "cpcv": 142,
     "stress_costs": 69,
@@ -62,9 +62,9 @@
     "swap_cost": 17
    },
    "clock_transition": {
-    "UNKNOWN": 40270,
-    "in_sample_screen": 31919,
-    "deflated_sharpe": 2979,
+    "UNKNOWN": 40469,
+    "in_sample_screen": 31961,
+    "deflated_sharpe": 2985,
     "stress_costs": 1477,
     "lockbox": 313,
     "swap_cost": 112,
@@ -72,17 +72,17 @@
     "cpcv": 3
    },
    "exogenous_conditioner": {
-    "UNKNOWN": 47318,
-    "in_sample_screen": 23590,
-    "deflated_sharpe": 1172,
+    "UNKNOWN": 49615,
+    "in_sample_screen": 24641,
+    "deflated_sharpe": 1190,
     "cpcv": 5,
     "lockbox": 3,
     "reality_check_spa": 1
    },
    "vol_transition": {
-    "UNKNOWN": 25193,
-    "in_sample_screen": 18937,
-    "deflated_sharpe": 1453,
+    "UNKNOWN": 25768,
+    "in_sample_screen": 19287,
+    "deflated_sharpe": 1461,
     "lockbox": 13,
     "cpcv": 11,
     "symbol_eligibility": 4,
@@ -98,17 +98,17 @@
     "swap_cost": 2
    },
    "lead_lag": {
-    "in_sample_screen": 32493,
-    "UNKNOWN": 8031,
-    "deflated_sharpe": 1142,
+    "in_sample_screen": 32550,
+    "UNKNOWN": 8110,
+    "deflated_sharpe": 1143,
     "symbol_eligibility": 30,
     "lockbox": 3,
     "cpcv": 3,
     "stress_costs": 1
    },
    "macro_conditional": {
-    "UNKNOWN": 23089,
-    "in_sample_screen": 11948,
+    "UNKNOWN": 23124,
+    "in_sample_screen": 11994,
     "deflated_sharpe": 4468,
     "stress_costs": 142,
     "cpcv": 31,
@@ -116,29 +116,29 @@
     "symbol_eligibility": 2
    },
    "orderflow_imbalance": {
-    "UNKNOWN": 38542,
-    "in_sample_screen": 192
+    "UNKNOWN": 38597,
+    "in_sample_screen": 201
+   },
+   "liquidity_regime": {
+    "UNKNOWN": 36667,
+    "in_sample_screen": 60
    },
    "overnight_drift": {
-    "UNKNOWN": 21398,
-    "in_sample_screen": 13752,
+    "UNKNOWN": 21670,
+    "in_sample_screen": 13802,
     "deflated_sharpe": 964,
     "stress_costs": 2,
     "cpcv": 2,
     "swap_cost": 1
    },
-   "liquidity_regime": {
-    "UNKNOWN": 35558,
-    "in_sample_screen": 48
-   },
    "event_reaction": {
-    "UNKNOWN": 34259,
-    "in_sample_screen": 68,
+    "UNKNOWN": 34999,
+    "in_sample_screen": 78,
     "symbol_eligibility": 6,
     "deflated_sharpe": 5
    },
    "carry": {
-    "in_sample_screen": 14643,
+    "in_sample_screen": 14647,
     "UNKNOWN": 9869,
     "deflated_sharpe": 3981,
     "stress_costs": 425,
@@ -148,27 +148,27 @@
     "cpcv": 2
    },
    "exit_operated": {
-    "in_sample_screen": 15399,
-    "UNKNOWN": 10747,
+    "in_sample_screen": 15474,
+    "UNKNOWN": 11274,
     "deflated_sharpe": 1263,
     "lockbox": 18,
     "cpcv": 10,
     "walk_forward": 3
    },
    "relative_value": {
-    "in_sample_screen": 19567,
-    "UNKNOWN": 4516,
-    "deflated_sharpe": 2935,
+    "in_sample_screen": 19899,
+    "UNKNOWN": 4584,
+    "deflated_sharpe": 2945,
     "stress_costs": 67,
-    "lockbox": 35,
+    "lockbox": 36,
     "reality_check_spa": 24,
     "cpcv": 19,
     "symbol_eligibility": 15,
     "swap_cost": 1
    },
    "pca_residual": {
-    "in_sample_screen": 15205,
-    "UNKNOWN": 9080,
+    "in_sample_screen": 15210,
+    "UNKNOWN": 9098,
     "deflated_sharpe": 2397,
     "reality_check_spa": 26,
     "stress_costs": 15,
@@ -177,16 +177,16 @@
     "lockbox": 3
    },
    "multi_speed_trend": {
-    "UNKNOWN": 16845,
+    "UNKNOWN": 17071,
     "in_sample_screen": 4722,
     "deflated_sharpe": 690,
     "symbol_eligibility": 1,
     "cpcv": 1
    },
    "correlation_regime": {
-    "in_sample_screen": 12591,
-    "UNKNOWN": 6464,
-    "deflated_sharpe": 1183,
+    "in_sample_screen": 12721,
+    "UNKNOWN": 6537,
+    "deflated_sharpe": 1194,
     "symbol_eligibility": 12,
     "lockbox": 4,
     "reality_check_spa": 3,
@@ -195,8 +195,8 @@
     "stress_costs": 1
    },
    "overnight_gap_decay": {
-    "UNKNOWN": 11437,
-    "in_sample_screen": 6197,
+    "UNKNOWN": 11545,
+    "in_sample_screen": 6205,
     "deflated_sharpe": 1632,
     "stress_costs": 279,
     "lockbox": 220,
@@ -207,20 +207,20 @@
     "symbol_eligibility": 7
    },
    "htf_anchor_trend": {
-    "in_sample_screen": 11515,
+    "in_sample_screen": 11517,
     "UNKNOWN": 7089,
-    "deflated_sharpe": 951
+    "deflated_sharpe": 952
    },
    "joint_genome": {
-    "UNKNOWN": 13510,
-    "in_sample_screen": 5189,
+    "UNKNOWN": 13568,
+    "in_sample_screen": 5201,
     "deflated_sharpe": 646,
     "lockbox": 2,
     "stress_costs": 1
    },
    "vol_mean_reversion": {
-    "in_sample_screen": 9725,
-    "UNKNOWN": 6985,
+    "in_sample_screen": 9800,
+    "UNKNOWN": 7216,
     "deflated_sharpe": 933,
     "symbol_eligibility": 6,
     "lockbox": 3,
@@ -228,8 +228,8 @@
     "swap_cost": 1
    },
    "ict_fvg": {
-    "in_sample_screen": 15071,
-    "UNKNOWN": 1915,
+    "in_sample_screen": 15140,
+    "UNKNOWN": 1976,
     "deflated_sharpe": 394,
     "stress_costs": 1
    },
@@ -238,34 +238,34 @@
     "in_sample_screen": 2
    },
    "mean_reversion_rsi": {
-    "in_sample_screen": 11806,
-    "UNKNOWN": 4312,
-    "deflated_sharpe": 829,
+    "in_sample_screen": 11881,
+    "UNKNOWN": 4371,
+    "deflated_sharpe": 830,
     "cpcv": 2,
     "lockbox": 1
    },
    "volume_spike": {
-    "in_sample_screen": 11114,
-    "UNKNOWN": 4920,
-    "deflated_sharpe": 655,
+    "in_sample_screen": 11204,
+    "UNKNOWN": 4974,
+    "deflated_sharpe": 656,
     "cpcv": 3,
     "stress_costs": 1
    },
-   "forced_flow": {
-    "UNKNOWN": 16493,
-    "in_sample_screen": 138,
-    "deflated_sharpe": 18
-   },
    "mean_reversion_bollinger": {
-    "in_sample_screen": 10571,
-    "UNKNOWN": 5170,
+    "in_sample_screen": 10652,
+    "UNKNOWN": 5321,
     "deflated_sharpe": 691,
     "cpcv": 5,
     "lockbox": 1
    },
+   "forced_flow": {
+    "UNKNOWN": 16511,
+    "in_sample_screen": 138,
+    "deflated_sharpe": 18
+   },
    "spread_state": {
-    "in_sample_screen": 10802,
-    "UNKNOWN": 3386,
+    "in_sample_screen": 10846,
+    "UNKNOWN": 3512,
     "deflated_sharpe": 1495,
     "stress_costs": 15,
     "swap_cost": 13,
@@ -273,141 +273,146 @@
     "cpcv": 1
    },
    "regime_transition": {
-    "UNKNOWN": 14869,
+    "UNKNOWN": 15000,
     "in_sample_screen": 486,
     "deflated_sharpe": 100
    },
    "fx_fixing_reversal": {
-    "UNKNOWN": 8130,
+    "UNKNOWN": 8159,
     "in_sample_screen": 6398,
     "deflated_sharpe": 276,
     "symbol_eligibility": 1
    },
+   "volatility_squeeze": {
+    "UNKNOWN": 8607,
+    "in_sample_screen": 5569,
+    "deflated_sharpe": 592,
+    "cpcv": 3,
+    "lockbox": 1
+   },
    "jump": {
-    "in_sample_screen": 9358,
-    "UNKNOWN": 4162,
-    "deflated_sharpe": 959,
+    "in_sample_screen": 9373,
+    "UNKNOWN": 4172,
+    "deflated_sharpe": 961,
     "stress_costs": 17,
     "lockbox": 16,
     "cpcv": 10,
     "swap_cost": 1
    },
-   "volatility_squeeze": {
-    "UNKNOWN": 8363,
-    "in_sample_screen": 5501,
-    "deflated_sharpe": 590,
-    "cpcv": 3,
-    "lockbox": 1
-   },
    "ensemble": {
-    "UNKNOWN": 14349,
-    "in_sample_screen": 46,
+    "UNKNOWN": 14426,
+    "in_sample_screen": 65,
     "deflated_sharpe": 1
    },
    "alt_series_momentum": {
-    "UNKNOWN": 14261,
+    "UNKNOWN": 14270,
     "in_sample_screen": 11,
     "deflated_sharpe": 4
    },
    "level_breakout": {
-    "UNKNOWN": 8706,
-    "in_sample_screen": 3858,
+    "UNKNOWN": 8788,
+    "in_sample_screen": 3863,
     "deflated_sharpe": 1414,
     "lockbox": 6,
     "stress_costs": 2,
     "cpcv": 2
    },
+   "entry_conditioned": {
+    "UNKNOWN": 9209,
+    "in_sample_screen": 3337,
+    "deflated_sharpe": 656,
+    "stress_costs": 475,
+    "lockbox": 143,
+    "cpcv": 100
+   },
    "style_premia": {
-    "UNKNOWN": 11648,
+    "UNKNOWN": 11754,
     "in_sample_screen": 1750,
     "deflated_sharpe": 320,
     "lockbox": 3,
     "stress_costs": 1
    },
    "momentum_volgate": {
-    "in_sample_screen": 8049,
-    "UNKNOWN": 4626,
-    "deflated_sharpe": 615,
+    "in_sample_screen": 8075,
+    "UNKNOWN": 4762,
+    "deflated_sharpe": 617,
     "lockbox": 4,
     "stress_costs": 2
    },
-   "entry_conditioned": {
-    "UNKNOWN": 8435,
-    "in_sample_screen": 3314,
-    "deflated_sharpe": 656,
-    "stress_costs": 475,
-    "lockbox": 143,
-    "cpcv": 100
-   },
    "trend_ma_cross": {
-    "in_sample_screen": 6664,
-    "UNKNOWN": 5247,
+    "in_sample_screen": 6718,
+    "UNKNOWN": 5361,
     "deflated_sharpe": 1167,
     "cpcv": 4,
     "lockbox": 1
    },
    "execution_state": {
-    "UNKNOWN": 11075,
-    "in_sample_screen": 1342,
+    "UNKNOWN": 11144,
+    "in_sample_screen": 1343,
     "deflated_sharpe": 371
    },
    "retail_overlap_reversal": {
-    "in_sample_screen": 7507,
-    "UNKNOWN": 4214,
+    "in_sample_screen": 7514,
+    "UNKNOWN": 4225,
     "deflated_sharpe": 983,
     "stress_costs": 7,
     "reality_check_spa": 2
    },
    "engulfing_reversal": {
-    "in_sample_screen": 6987,
-    "UNKNOWN": 4796,
+    "in_sample_screen": 7018,
+    "UNKNOWN": 4820,
     "deflated_sharpe": 806,
     "cpcv": 6,
     "lockbox": 3,
     "stress_costs": 1
    },
    "pullback_entry": {
-    "UNKNOWN": 5881,
-    "in_sample_screen": 5524,
+    "UNKNOWN": 5924,
+    "in_sample_screen": 5586,
     "deflated_sharpe": 650
    },
    "failed_breakout": {
-    "UNKNOWN": 6286,
-    "in_sample_screen": 4615,
+    "UNKNOWN": 6338,
+    "in_sample_screen": 4626,
     "deflated_sharpe": 733,
     "cpcv": 6,
     "lockbox": 1
    },
    "adx_channel_hybrid": {
-    "in_sample_screen": 7049,
-    "UNKNOWN": 3549,
+    "in_sample_screen": 7072,
+    "UNKNOWN": 3554,
     "deflated_sharpe": 1019,
     "lockbox": 6,
     "cpcv": 2
    },
    "range_reversion": {
-    "in_sample_screen": 5140,
-    "UNKNOWN": 4823,
-    "deflated_sharpe": 1477,
+    "in_sample_screen": 5141,
+    "UNKNOWN": 4948,
+    "deflated_sharpe": 1478,
     "stress_costs": 15,
     "cpcv": 9,
     "swap_cost": 5,
     "lockbox": 4
    },
    "monday_gap": {
-    "UNKNOWN": 7356,
+    "UNKNOWN": 7468,
     "in_sample_screen": 3095,
     "deflated_sharpe": 401
    },
+   "london_close_momentum": {
+    "UNKNOWN": 5542,
+    "in_sample_screen": 4797,
+    "deflated_sharpe": 494
+   },
    "opening_range": {
-    "UNKNOWN": 5820,
+    "UNKNOWN": 5822,
     "in_sample_screen": 4449,
     "deflated_sharpe": 556,
     "symbol_eligibility": 1
    },
    "turn_of_month": {
-    "UNKNOWN": 4703,
-    "in_sample_screen": 4592,
+    "UNKNOWN": 4774,
+    "in_sample_screen": 4608,
     "deflated_sharpe": 1386,
     "lockbox": 10,
     "symbol_eligibility": 8,
@@ -416,109 +421,104 @@
     "swap_cost": 1
    },
    "liquidity_gamma_reversal": {
-    "UNKNOWN": 8644,
-    "in_sample_screen": 1979,
+    "UNKNOWN": 8652,
+    "in_sample_screen": 1981,
     "deflated_sharpe": 26,
     "cpcv": 2,
     "symbol_eligibility": 1
    },
-   "london_close_momentum": {
-    "UNKNOWN": 5339,
-    "in_sample_screen": 4756,
-    "deflated_sharpe": 493
-   },
    "asia_momentum": {
-    "UNKNOWN": 5574,
-    "in_sample_screen": 4026,
+    "UNKNOWN": 5728,
+    "in_sample_screen": 4051,
     "deflated_sharpe": 492
+   },
+   "session_handoff": {
+    "UNKNOWN": 7108,
+    "in_sample_screen": 2570,
+    "deflated_sharpe": 288,
+    "symbol_eligibility": 1
    },
    "triangle": {
     "UNKNOWN": 9597
    },
-   "session_handoff": {
-    "UNKNOWN": 6717,
-    "in_sample_screen": 2564,
-    "deflated_sharpe": 288,
-    "symbol_eligibility": 1
-   },
    "comex_settlement": {
-    "UNKNOWN": 6013,
-    "in_sample_screen": 2983,
+    "UNKNOWN": 6119,
+    "in_sample_screen": 2987,
     "deflated_sharpe": 122
    },
    "pin_bar_reversal": {
-    "UNKNOWN": 6907,
-    "in_sample_screen": 1493,
+    "UNKNOWN": 7018,
+    "in_sample_screen": 1504,
     "deflated_sharpe": 46
    },
    "cot_positioning": {
-    "UNKNOWN": 7220,
+    "UNKNOWN": 7244,
     "in_sample_screen": 442,
     "deflated_sharpe": 82
    },
    "drawdown_conditional": {
-    "UNKNOWN": 7431,
+    "UNKNOWN": 7490,
     "in_sample_screen": 164,
     "deflated_sharpe": 29,
     "symbol_eligibility": 1
    }
   },
-  "families_omitted": 57,
+  "families_omitted": 64,
   "rejections_by_symbol_top": {
    "USDSGD": 38639,
-   "XAUUSD": 35081,
+   "XAUUSD": 35603,
    "AUDSGD": 28582,
-   "AUDCAD": 28082,
-   "AUDNZD": 22862,
-   "NZDJPY": 22751,
-   "AUDCHF": 21894,
+   "AUDCAD": 28508,
+   "AUDNZD": 23130,
+   "NZDJPY": 23113,
+   "AUDCHF": 22230,
    "NZDSGD": 21795,
-   "AUDUSD": 21350,
-   "NZDCAD": 21306,
-   "AUDJPY": 20707,
-   "XAUAUD": 20650,
-   "GBPJPY": 20501,
-   "XAUEUR": 20463,
-   "NAS100": 20131,
-   "XNGUSD": 19938,
-   "WHEAT": 19590,
+   "AUDUSD": 21718,
+   "NZDCAD": 21678,
+   "AUDJPY": 21031,
+   "XAUAUD": 20941,
+   "GBPJPY": 20928,
+   "XAUEUR": 20812,
+   "NAS100": 20477,
+   "XNGUSD": 20251,
+   "WHEAT": 19946,
+   "NZDCHF": 18680,
+   "XAGEUR": 18671,
    "USDTHB": 18649,
+   "USDJPY": 18602,
    "USDZAR": 18596,
    "GBPSGD": 18471,
-   "XAGEUR": 18357,
-   "NZDCHF": 18281,
-   "USDJPY": 18194,
-   "XTIUSD": 17902,
-   "EURUSD": 17631,
-   "XCUUSD": 17621,
-   "XBRUSD": 17355,
-   "ADAUSD": 17355,
-   "BTCUSD": 17340,
-   "GBPUSD": 17232,
-   "US500": 17213,
-   "BCHUSD": 16818,
-   "XNIUSD": 16693,
-   "XAGUSD": 16510,
-   "BNBUSD": 16401,
-   "GBPCAD": 16395,
-   "AUS200": 16283,
+   "XTIUSD": 18221,
+   "EURUSD": 18113,
+   "XCUUSD": 17923,
+   "US500": 17693,
+   "BTCUSD": 17660,
+   "ADAUSD": 17655,
+   "XBRUSD": 17643,
+   "GBPUSD": 17554,
+   "BCHUSD": 17091,
+   "XNIUSD": 16935,
+   "GBPCAD": 16865,
+   "XAGUSD": 16830,
+   "BNBUSD": 16683,
+   "AUS200": 16514,
+   "XLMUSD": 16240,
    "GBPMXN": 16229,
-   "XLMUSD": 15905,
-   "XPTUSD": 15897
+   "XPTUSD": 16209
   },
   "by_terminal_kind": {
-   "RULED": 983657,
-   "UNMEASURED": 646878,
+   "RULED": 991076,
+   "UNMEASURED": 668180,
    "DEFECT": 370886,
-   "PASSED": 14480
+   "PASSED": 14481
   },
   "rows_carrying_the_stamp": 0,
   "rejections_by_terminal_gate_id": {
-   "in_sample_screen": 851716,
-   "deflated_sharpe": 115711,
+   "in_sample_screen": 858943,
+   "deflated_sharpe": 115899,
    "stress_costs": 6327,
-   "lockbox": 4945,
-   "cpcv": 2140,
+   "lockbox": 4948,
+   "cpcv": 2141,
    "economic_prior": 1213,
    "symbol_eligibility": 591,
    "swap_cost": 473,
@@ -526,10 +526,10 @@
    "reality_check_spa": 104
   },
   "unmeasured_by_reason": {
-   "no_trades": 450766,
-   "short_history_after_cut": 77022,
-   "lockbox_consumed_history": 66464,
-   "too_rare": 52626
+   "no_trades": 461140,
+   "short_history_after_cut": 83247,
+   "lockbox_consumed_history": 71073,
+   "too_rare": 52720
   },
   "not_run_by_status": {},
   "terminal_defects": {
@@ -702,196 +702,20 @@
   },
   "latest": [
    {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XNIUSD@M30.dav_t3_trend.p=ab776a25542d91cb",
-    "family": "dav_t3_trend",
-    "sym": "XNIUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XNIUSD@M30.dav_supertrend_trail.p=ab776a25542d91cb",
-    "family": "dav_supertrend_trail",
-    "sym": "XNIUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XNIUSD@M30.dav_hull_trend.p=ab776a25542d91cb",
-    "family": "dav_hull_trend",
-    "sym": "XNIUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XNIUSD@M30.dav_breakout_fakeout.p=ab776a25542d91cb",
-    "family": "dav_breakout_fakeout",
-    "sym": "XNIUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XNIUSD@M30.dav_abc_structure.p=ab776a25542d91cb",
-    "family": "dav_abc_structure",
-    "sym": "XNIUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XNIUSD@M30.adx_channel_hybrid.p=25d7846228c39d8f",
-    "family": "adx_channel_hybrid",
-    "sym": "XNIUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XNGUSD@M30.jump.p=02aaa573356ca678",
-    "family": "jump",
-    "sym": "XNGUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XCUUSD@M30.spread_state.p=dad2544168e22d7d",
-    "family": "spread_state",
-    "sym": "XCUUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XCUUSD@M30.jump.p=02aaa573356ca678",
-    "family": "jump",
-    "sym": "XCUUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XCUUSD@M30.formula.p=e6babcaf8e959443",
-    "family": "formula",
-    "sym": "XCUUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XCUUSD@M30.exogenous_conditioner.p=f14325f0b3557dd8",
-    "family": "exogenous_conditioner",
-    "sym": "XCUUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XCUUSD@M30.exogenous_conditioner.p=87d06280fc654cb0",
-    "family": "exogenous_conditioner",
-    "sym": "XCUUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XCUUSD@M30.exogenous_conditioner.p=102595250f0fecf5",
-    "family": "exogenous_conditioner",
-    "sym": "XCUUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XCUUSD@M30.exogenous_conditioner.p=9e18e3f92efd387b",
-    "family": "exogenous_conditioner",
-    "sym": "XCUUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XCUUSD@M30.exogenous_conditioner.p=e0329f56dbf28c3d",
-    "family": "exogenous_conditioner",
-    "sym": "XCUUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XCUUSD@M30.exogenous_conditioner.p=20c601c00c1fa623",
-    "family": "exogenous_conditioner",
-    "sym": "XCUUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XCUUSD@M30.dav_fakeout_reverse.p=ab776a25542d91cb",
-    "family": "dav_fakeout_reverse",
-    "sym": "XCUUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XCUUSD@M30.cross_asset_residual.p=da4bcffbd700fec3",
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XPTUSD@M5.cross_asset_residual.p=82a69b9037977421",
     "family": "cross_asset_residual",
+    "sym": "XPTUSD",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XCUUSD@M5.correlation_regime.p=e9ef4c7872d8be1c",
+    "family": "correlation_regime",
     "sym": "XCUUSD",
     "terminal_gate": "deflated_sharpe",
     "passed": false,
@@ -900,21 +724,10 @@
     "terminal_gate_id": null
    },
    {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XCUUSD@M30.cross_asset_residual.p=826796b0d1e2bd79",
-    "family": "cross_asset_residual",
-    "sym": "XCUUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XBRUSD@M30.rule_builder.p=b8fc028d3031f3f2",
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAUEUR@M5.rule_builder.p=1a2582a9e148f1ac",
     "family": "rule_builder",
-    "sym": "XBRUSD",
+    "sym": "XAUEUR",
     "terminal_gate": "deflated_sharpe",
     "passed": false,
     "downstream_status": null,
@@ -922,153 +735,10 @@
     "terminal_gate_id": null
    },
    {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XBRUSD@M30.exogenous_conditioner.p=ad30e96e664a960e",
-    "family": "exogenous_conditioner",
-    "sym": "XBRUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XBRUSD@M30.exogenous_conditioner.p=936cad806028519d",
-    "family": "exogenous_conditioner",
-    "sym": "XBRUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XBRUSD@M30.exogenous_conditioner.p=4bf0cc8f2b6d3d90",
-    "family": "exogenous_conditioner",
-    "sym": "XBRUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XBRUSD@M30.exogenous_conditioner.p=29ea926ca403f66f",
-    "family": "exogenous_conditioner",
-    "sym": "XBRUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XBRUSD@M30.exogenous_conditioner.p=3babca655f56d37c",
-    "family": "exogenous_conditioner",
-    "sym": "XBRUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XBRUSD@M30.exogenous_conditioner.p=4d0113ba2b84ba28",
-    "family": "exogenous_conditioner",
-    "sym": "XBRUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XBRUSD@M30.exogenous_conditioner.p=fa1fd4db3ce632dd",
-    "family": "exogenous_conditioner",
-    "sym": "XBRUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XBRUSD@M30.dav_bb_meanrev.p=ab776a25542d91cb",
-    "family": "dav_bb_meanrev",
-    "sym": "XBRUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XBRUSD@M30.cross_asset_residual.p=ebbc3495d2b74fb5",
-    "family": "cross_asset_residual",
-    "sym": "XBRUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XBRUSD@M30.cross_asset_residual.p=da4bcffbd700fec3",
-    "family": "cross_asset_residual",
-    "sym": "XBRUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XBRUSD@M30.cross_asset_residual.p=826796b0d1e2bd79",
-    "family": "cross_asset_residual",
-    "sym": "XBRUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XAUUSD@M30.stop_cluster_revert.p=9b9308772fc2520f",
-    "family": "stop_cluster_revert",
-    "sym": "XAUUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XAUUSD@M30.session_handoff.p=885789db916fb268",
-    "family": "session_handoff",
-    "sym": "XAUUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XAUUSD@M30.rule_builder.p=6eeb502a9ed0a2ba",
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAUEUR@M5.rule_builder.p=31dbce1af83f783d",
     "family": "rule_builder",
-    "sym": "XAUUSD",
+    "sym": "XAUEUR",
     "terminal_gate": "deflated_sharpe",
     "passed": false,
     "downstream_status": null,
@@ -1076,87 +746,10 @@
     "terminal_gate_id": null
    },
    {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XAUUSD@M30.rule_builder.p=25001942734cee82",
-    "family": "rule_builder",
-    "sym": "XAUUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XAUUSD@M30.rule_builder.p=2c23d3442485b513",
-    "family": "rule_builder",
-    "sym": "XAUUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XAUUSD@M30.rule_builder.p=e5862e0f26df333e",
-    "family": "rule_builder",
-    "sym": "XAUUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XAUUSD@M30.rule_builder.p=4bcd3049c908bebf",
-    "family": "rule_builder",
-    "sym": "XAUUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XAUUSD@M30.rule_builder.p=807debdff84ffce8",
-    "family": "rule_builder",
-    "sym": "XAUUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XAUUSD@M30.rule_builder.p=4902d0967c12ddec",
-    "family": "rule_builder",
-    "sym": "XAUUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XAUUSD@M30.rule_builder.p=25e00d878f696d1e",
-    "family": "rule_builder",
-    "sym": "XAUUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XAUUSD@M30.relative_value.p=3c48ab47a0d9d2de",
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAUEUR@M5.relative_value.p=3d58804f001c32c3",
     "family": "relative_value",
-    "sym": "XAUUSD",
+    "sym": "XAUEUR",
     "terminal_gate": "deflated_sharpe",
     "passed": false,
     "downstream_status": null,
@@ -1164,21 +757,10 @@
     "terminal_gate_id": null
    },
    {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XAUUSD@M30.momentum_volgate.p=40ce190358964f5b",
-    "family": "momentum_volgate",
-    "sym": "XAUUSD",
-    "terminal_gate": "deflated_sharpe",
-    "passed": false,
-    "downstream_status": null,
-    "terminal_kind": null,
-    "terminal_gate_id": null
-   },
-   {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XAUUSD@M30.mean_reversion_rsi.p=34fc027d698c71a6",
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAUEUR@M5.mean_reversion_rsi.p=00d21d0f41df6950",
     "family": "mean_reversion_rsi",
-    "sym": "XAUUSD",
+    "sym": "XAUEUR",
     "terminal_gate": "deflated_sharpe",
     "passed": false,
     "downstream_status": null,
@@ -1186,10 +768,230 @@
     "terminal_gate_id": null
    },
    {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XAUUSD@M30.mass_screen_cond.p=57ddebcebbe2112b",
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAUEUR@M5.jump.p=a955339215bfc957",
+    "family": "jump",
+    "sym": "XAUEUR",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAUEUR@M5.gbm_classifier.p=ff35bb7c8427d66f",
+    "family": "gbm_classifier",
+    "sym": "XAUEUR",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAUEUR@M5.formula.p=68cb656be2cb8837",
+    "family": "formula",
+    "sym": "XAUEUR",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAUEUR@M5.formula.p=7c0e7981a961b6ab",
+    "family": "formula",
+    "sym": "XAUEUR",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAUEUR@M5.formula.p=3cb080fe42331215",
+    "family": "formula",
+    "sym": "XAUEUR",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAUEUR@M5.formula.p=057c6e2d66b91f35",
+    "family": "formula",
+    "sym": "XAUEUR",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAUEUR@M5.formula.p=7c79e07ea8a48e7c",
+    "family": "formula",
+    "sym": "XAUEUR",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAUEUR@M5.formula.p=7964fff8678fc3e1",
+    "family": "formula",
+    "sym": "XAUEUR",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAUEUR@M5.formula.p=2d3744d7ffbebe76",
+    "family": "formula",
+    "sym": "XAUEUR",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAUEUR@M5.exogenous_conditioner.p=2c195eac6fbea3d0",
+    "family": "exogenous_conditioner",
+    "sym": "XAUEUR",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAUEUR@M5.exogenous_conditioner.p=4372b60c5e6acfa2",
+    "family": "exogenous_conditioner",
+    "sym": "XAUEUR",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAUAUD@M5.exogenous_conditioner.p=4372b60c5e6acfa2",
+    "family": "exogenous_conditioner",
+    "sym": "XAUAUD",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAGUSD@M5.range_reversion.p=113a661b21d8bff0",
+    "family": "range_reversion",
+    "sym": "XAGUSD",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAGUSD@M5.london_close_momentum.p=035fafdf3480d530",
+    "family": "london_close_momentum",
+    "sym": "XAGUSD",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAGUSD@M5.exogenous_conditioner.p=c989c658baea242b",
+    "family": "exogenous_conditioner",
+    "sym": "XAGUSD",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAGUSD@M5.cross_asset_residual.p=c6ad8219da849f22",
+    "family": "cross_asset_residual",
+    "sym": "XAGUSD",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAGUSD@M5.correlation_regime.p=18b564db8151f364",
+    "family": "correlation_regime",
+    "sym": "XAGUSD",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAGEUR@M5.rule_builder.p=aa071e31a8e539e2",
+    "family": "rule_builder",
+    "sym": "XAGEUR",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAGEUR@M5.correlation_regime.p=e9ef4c7872d8be1c",
+    "family": "correlation_regime",
+    "sym": "XAGEUR",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "US30@M5.relative_value.p=ddcb8e7cf2e477fc",
+    "family": "relative_value",
+    "sym": "US30",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "US30@M5.mass_screen_cond.p=270292d464917ea6",
     "family": "mass_screen_cond",
-    "sym": "XAUUSD",
+    "sym": "US30",
     "terminal_gate": "deflated_sharpe",
     "passed": false,
     "downstream_status": null,
@@ -1197,10 +999,10 @@
     "terminal_gate_id": null
    },
    {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XAUUSD@M30.formula.p=1f2e087c0f8d8e5f",
-    "family": "formula",
-    "sym": "XAUUSD",
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "US30@M5.htf_anchor_trend.p=427dbe3439b0d257",
+    "family": "htf_anchor_trend",
+    "sym": "US30",
     "terminal_gate": "deflated_sharpe",
     "passed": false,
     "downstream_status": null,
@@ -1208,10 +1010,10 @@
     "terminal_gate_id": null
    },
    {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XAUUSD@M30.formula.p=6af53ffb29ea8f13",
-    "family": "formula",
-    "sym": "XAUUSD",
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "NZDJPY@M5.relative_value.p=18b564db8151f364",
+    "family": "relative_value",
+    "sym": "NZDJPY",
     "terminal_gate": "deflated_sharpe",
     "passed": false,
     "downstream_status": null,
@@ -1219,10 +1021,10 @@
     "terminal_gate_id": null
    },
    {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XAUUSD@M30.formula.p=a3b8a0743c718749",
-    "family": "formula",
-    "sym": "XAUUSD",
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "NZDJPY@M5.cross_asset_residual.p=0a7791f52ebbc4e3",
+    "family": "cross_asset_residual",
+    "sym": "NZDJPY",
     "terminal_gate": "deflated_sharpe",
     "passed": false,
     "downstream_status": null,
@@ -1230,10 +1032,10 @@
     "terminal_gate_id": null
    },
    {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XAUUSD@M30.formula.p=be80f94e92b775df",
-    "family": "formula",
-    "sym": "XAUUSD",
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "NZDJPY@M5.cross_asset_residual.p=ee1a4b8fe0c0e685",
+    "family": "cross_asset_residual",
+    "sym": "NZDJPY",
     "terminal_gate": "deflated_sharpe",
     "passed": false,
     "downstream_status": null,
@@ -1241,10 +1043,208 @@
     "terminal_gate_id": null
    },
    {
-    "at": "2026-12-06T00:38:47+00:00",
-    "cell": "XAUUSD@M30.formula.p=4f51a747124bf77a",
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "NAS100@M5.session_range_breakout.p=2d7b835c8ff3aca1",
+    "family": "session_range_breakout",
+    "sym": "NAS100",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "GBPAUD@M5.formula.p=676ac162a2118536",
     "family": "formula",
-    "sym": "XAUUSD",
+    "sym": "GBPAUD",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "GBPAUD@M5.formula.p=fbe5c2bb8b790fdf",
+    "family": "formula",
+    "sym": "GBPAUD",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "GBPAUD@M5.formula.p=6b8991683808f333",
+    "family": "formula",
+    "sym": "GBPAUD",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "EURNZD@M5.volatility_squeeze.p=12fc0ef1e6adbaf1",
+    "family": "volatility_squeeze",
+    "sym": "EURNZD",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "EURNZD@M5.formula.p=59ffa1d48fc60a98",
+    "family": "formula",
+    "sym": "EURNZD",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "EURNZD@M5.formula.p=af4751b222da610d",
+    "family": "formula",
+    "sym": "EURNZD",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "EURNZD@M5.correlation_regime.p=18b564db8151f364",
+    "family": "correlation_regime",
+    "sym": "EURNZD",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "COFROB@M5.mass_screen_cond.p=270292d464917ea6",
+    "family": "mass_screen_cond",
+    "sym": "COFROB",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "CHFJPY@M5.volatility_squeeze.p=120de81efe468017",
+    "family": "volatility_squeeze",
+    "sym": "CHFJPY",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "CHFJPY@M5.momentum_volgate.p=b2f735b19cdc1100",
+    "family": "momentum_volgate",
+    "sym": "CHFJPY",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "CHFJPY@M5.formula.p=3a2ca6c33811c578",
+    "family": "formula",
+    "sym": "CHFJPY",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "CHFJPY@M5.formula.p=cc10ac3ae00e122f",
+    "family": "formula",
+    "sym": "CHFJPY",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "AUDNZD@M5.correlation_regime.p=e9ef4c7872d8be1c",
+    "family": "correlation_regime",
+    "sym": "AUDNZD",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XCUUSD@M5.volatility_breakout_kr.p=6cc734caabe79947",
+    "family": "volatility_breakout_kr",
+    "sym": "XCUUSD",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XBRUSD@M5.relative_value.p=235fc0660e42932c",
+    "family": "relative_value",
+    "sym": "XBRUSD",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XBRUSD@M5.mass_screen_cond.p=5eed3c36ecc07cdc",
+    "family": "mass_screen_cond",
+    "sym": "XBRUSD",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAUEUR@M5.volatility_breakout_kr.p=6cc734caabe79947",
+    "family": "volatility_breakout_kr",
+    "sym": "XAUEUR",
+    "terminal_gate": "deflated_sharpe",
+    "passed": false,
+    "downstream_status": null,
+    "terminal_kind": null,
+    "terminal_gate_id": null
+   },
+   {
+    "at": "2026-12-06T07:43:44+00:00",
+    "cell": "XAUEUR@M5.session_exit_overlay.p=6cc734caabe79947",
+    "family": "session_exit_overlay",
+    "sym": "XAUEUR",
     "terminal_gate": "deflated_sharpe",
     "passed": false,
     "downstream_status": null,
@@ -1257,339 +1257,405 @@
   "source": {
    "path": "desks/mt5/reports/universal_gates_external.json",
    "status": "READ",
-   "bytes": 348630838,
-   "modified_at": "2026-12-06T00:38:58+00:00"
+   "bytes": 369297284,
+   "modified_at": "2026-12-06T07:43:55+00:00"
   },
-  "swept_at": "2026-12-06T00:36:46.924979+00:00",
-  "verdicts": 597692,
-  "passed": 0,
-  "rejected": 597692,
+  "swept_at": "2026-12-06T07:40:51.462868+00:00",
+  "verdicts": 624393,
+  "passed": 1,
+  "rejected": 624392,
   "terminal_gates": {
-   "UNKNOWN": 592655,
-   "in_sample_screen": 4716,
-   "deflated_sharpe": 319,
-   "reality_check_spa": 2
+   "UNKNOWN": 615905,
+   "in_sample_screen": 7980,
+   "deflated_sharpe": 230,
+   "symbol_eligibility": 203,
+   "economic_prior": 70,
+   "lockbox": 3,
+   "cpcv": 1
   },
   "any_fail_by_gate": {
-   "observations": 24524,
-   "reality_check_spa": 5037,
-   "deflated_sharpe": 5035,
-   "lockbox": 4920,
-   "cpcv": 4793,
-   "walk_forward": 4748,
-   "in_sample_screen": 4716,
-   "expected_value": 4716,
-   "stress_costs": 4651
+   "observations": 21525,
+   "deflated_sharpe": 8210,
+   "lockbox": 8132,
+   "cpcv": 8034,
+   "in_sample_screen": 7980,
+   "expected_value": 7980,
+   "walk_forward": 7968,
+   "stress_costs": 7874,
+   "symbol_eligibility": 203,
+   "economic_prior": 70
   },
   "terminal_gates_by_family": {
    "cross_asset_residual": {
-    "UNKNOWN": 75621,
-    "in_sample_screen": 200,
-    "deflated_sharpe": 25,
-    "reality_check_spa": 1
+    "UNKNOWN": 76681,
+    "in_sample_screen": 138,
+    "symbol_eligibility": 11,
+    "deflated_sharpe": 8
    },
    "execution_state": {
-    "UNKNOWN": 45447,
-    "in_sample_screen": 3
+    "UNKNOWN": 47156,
+    "in_sample_screen": 4
    },
    "overnight_drift": {
-    "UNKNOWN": 31486,
-    "in_sample_screen": 31,
-    "deflated_sharpe": 1
+    "UNKNOWN": 32711,
+    "in_sample_screen": 50,
+    "symbol_eligibility": 4
    },
    "retail_overlap_reversal": {
-    "UNKNOWN": 24843,
-    "in_sample_screen": 68,
-    "deflated_sharpe": 2
+    "UNKNOWN": 25602,
+    "in_sample_screen": 22,
+    "symbol_eligibility": 4,
+    "deflated_sharpe": 1
    },
    "lead_lag": {
-    "UNKNOWN": 17306,
-    "in_sample_screen": 111,
-    "deflated_sharpe": 2
+    "UNKNOWN": 18444,
+    "in_sample_screen": 57,
+    "symbol_eligibility": 2,
+    "deflated_sharpe": 1
    },
    "forced_flow": {
-    "UNKNOWN": 16254
-   },
-   "pca_residual": {
-    "UNKNOWN": 15129,
-    "in_sample_screen": 21
-   },
-   "orderflow_imbalance": {
-    "UNKNOWN": 14440
+    "UNKNOWN": 16793,
+    "symbol_eligibility": 1
    },
    "drawdown_conditional": {
-    "UNKNOWN": 14349
+    "UNKNOWN": 16574,
+    "symbol_eligibility": 1
+   },
+   "orderflow_imbalance": {
+    "UNKNOWN": 15990,
+    "in_sample_screen": 9,
+    "symbol_eligibility": 2
+   },
+   "pca_residual": {
+    "UNKNOWN": 14401,
+    "in_sample_screen": 5,
+    "symbol_eligibility": 2
    },
    "jump": {
-    "UNKNOWN": 13196,
-    "in_sample_screen": 29,
-    "deflated_sharpe": 5
+    "UNKNOWN": 13317,
+    "in_sample_screen": 30,
+    "deflated_sharpe": 4,
+    "symbol_eligibility": 3
    },
    "overnight_gap_decay": {
-    "UNKNOWN": 12836,
-    "in_sample_screen": 6
-   },
-   "engulfing_reversal": {
-    "UNKNOWN": 11954,
-    "in_sample_screen": 54,
-    "deflated_sharpe": 2
+    "UNKNOWN": 13045,
+    "in_sample_screen": 12,
+    "symbol_eligibility": 5
    },
    "style_premia": {
-    "UNKNOWN": 11742,
+    "UNKNOWN": 12193,
+    "in_sample_screen": 9,
+    "deflated_sharpe": 2
+   },
+   "engulfing_reversal": {
+    "UNKNOWN": 12074,
+    "in_sample_screen": 58,
+    "symbol_eligibility": 1
+   },
+   "liquidity_regime": {
+    "UNKNOWN": 11971,
+    "in_sample_screen": 12,
+    "symbol_eligibility": 1
+   },
+   "vol_transition": {
+    "UNKNOWN": 11352,
+    "in_sample_screen": 350,
+    "deflated_sharpe": 8,
+    "symbol_eligibility": 2
+   },
+   "regime_transition": {
+    "UNKNOWN": 11597,
+    "in_sample_screen": 1
+   },
+   "mean_reversion_rsi": {
+    "UNKNOWN": 11497,
+    "in_sample_screen": 75,
+    "symbol_eligibility": 4,
+    "deflated_sharpe": 1
+   },
+   "clock_transition": {
+    "UNKNOWN": 11285,
+    "in_sample_screen": 42,
+    "deflated_sharpe": 6,
+    "symbol_eligibility": 5
+   },
+   "trend_ma_cross": {
+    "UNKNOWN": 11188,
+    "in_sample_screen": 54,
+    "symbol_eligibility": 8
+   },
+   "multi_speed_trend": {
+    "UNKNOWN": 11172,
+    "in_sample_screen": 29,
+    "deflated_sharpe": 7,
+    "symbol_eligibility": 2
+   },
+   "relative_value": {
+    "UNKNOWN": 10417,
+    "in_sample_screen": 332,
+    "deflated_sharpe": 10,
+    "symbol_eligibility": 3,
+    "lockbox": 1
+   },
+   "mean_reversion_bollinger": {
+    "UNKNOWN": 10388,
+    "in_sample_screen": 107,
+    "symbol_eligibility": 2
+   },
+   "liquidity_gamma_reversal": {
+    "UNKNOWN": 10343,
+    "in_sample_screen": 6,
+    "symbol_eligibility": 2
+   },
+   "ict_fvg": {
+    "UNKNOWN": 10197,
+    "in_sample_screen": 92,
+    "symbol_eligibility": 1
+   },
+   "volume_spike": {
+    "UNKNOWN": 9785,
+    "in_sample_screen": 93,
+    "symbol_eligibility": 3,
+    "deflated_sharpe": 1
+   },
+   "vol_mean_reversion": {
+    "UNKNOWN": 9361,
+    "in_sample_screen": 75,
+    "symbol_eligibility": 3
+   },
+   "correlation_regime": {
+    "UNKNOWN": 8253,
+    "in_sample_screen": 130,
+    "deflated_sharpe": 11,
+    "symbol_eligibility": 2
+   },
+   "opening_range": {
+    "UNKNOWN": 8315,
+    "in_sample_screen": 53,
+    "deflated_sharpe": 1
+   },
+   "asia_momentum": {
+    "UNKNOWN": 7967,
+    "in_sample_screen": 46,
+    "symbol_eligibility": 2
+   },
+   "adx_channel_hybrid": {
+    "UNKNOWN": 7551,
+    "in_sample_screen": 52,
+    "deflated_sharpe": 1
+   },
+   "macro_conditional": {
+    "UNKNOWN": 7369,
+    "in_sample_screen": 46,
+    "symbol_eligibility": 12
+   },
+   "monday_gap": {
+    "UNKNOWN": 6775,
+    "in_sample_screen": 28,
+    "deflated_sharpe": 4,
+    "symbol_eligibility": 3
+   },
+   "momentum_volgate": {
+    "UNKNOWN": 6645,
+    "in_sample_screen": 26,
+    "symbol_eligibility": 7,
+    "deflated_sharpe": 2
+   },
+   "volatility_squeeze": {
+    "UNKNOWN": 6369,
+    "in_sample_screen": 73,
+    "symbol_eligibility": 5,
+    "deflated_sharpe": 3
+   },
+   "exogenous_conditioner": {
+    "UNKNOWN": 4988,
+    "in_sample_screen": 1051,
+    "deflated_sharpe": 18,
+    "symbol_eligibility": 4
+   },
+   "carry": {
+    "UNKNOWN": 5789,
+    "symbol_eligibility": 7,
+    "in_sample_screen": 4
+   },
+   "session_range_breakout": {
+    "UNKNOWN": 5706,
+    "in_sample_screen": 67,
+    "deflated_sharpe": 7,
+    "symbol_eligibility": 4
+   },
+   "hedging_demand_close": {
+    "UNKNOWN": 5583,
+    "in_sample_screen": 34,
+    "symbol_eligibility": 3
+   },
+   "formula": {
+    "UNKNOWN": 3222,
+    "in_sample_screen": 1815,
+    "deflated_sharpe": 53,
+    "symbol_eligibility": 7,
+    "lockbox": 2
+   },
+   "cot_net_fade": {
+    "UNKNOWN": 5045,
     "in_sample_screen": 8,
     "deflated_sharpe": 3
    },
-   "mean_reversion_rsi": {
-    "UNKNOWN": 11218,
-    "in_sample_screen": 35,
-    "deflated_sharpe": 2
-   },
-   "regime_transition": {
-    "UNKNOWN": 11217,
-    "in_sample_screen": 1
-   },
-   "relative_value": {
-    "UNKNOWN": 10860,
-    "in_sample_screen": 286,
-    "deflated_sharpe": 23
-   },
-   "trend_ma_cross": {
-    "UNKNOWN": 11027,
-    "in_sample_screen": 13,
-    "deflated_sharpe": 1
-   },
-   "multi_speed_trend": {
-    "UNKNOWN": 10543,
-    "in_sample_screen": 31,
-    "deflated_sharpe": 8
-   },
-   "vol_transition": {
-    "UNKNOWN": 10274
-   },
-   "mean_reversion_bollinger": {
-    "UNKNOWN": 10104,
-    "in_sample_screen": 123,
-    "deflated_sharpe": 1
-   },
-   "liquidity_regime": {
-    "UNKNOWN": 10098
-   },
-   "ict_fvg": {
-    "UNKNOWN": 9885,
-    "in_sample_screen": 113,
-    "deflated_sharpe": 6
-   },
-   "liquidity_gamma_reversal": {
-    "UNKNOWN": 9726,
-    "in_sample_screen": 4
-   },
-   "volume_spike": {
-    "UNKNOWN": 9286,
-    "in_sample_screen": 75
-   },
-   "vol_mean_reversion": {
-    "UNKNOWN": 8882,
-    "in_sample_screen": 59
-   },
-   "correlation_regime": {
-    "UNKNOWN": 8330,
-    "in_sample_screen": 104,
-    "deflated_sharpe": 7
-   },
-   "clock_transition": {
-    "UNKNOWN": 8229,
-    "in_sample_screen": 23
-   },
-   "asia_momentum": {
-    "UNKNOWN": 7971,
-    "in_sample_screen": 28
-   },
-   "exogenous_conditioner": {
-    "UNKNOWN": 7207,
-    "in_sample_screen": 515,
-    "deflated_sharpe": 64,
-    "reality_check_spa": 1
-   },
-   "opening_range": {
-    "UNKNOWN": 7727,
-    "in_sample_screen": 58,
-    "deflated_sharpe": 1
-   },
-   "adx_channel_hybrid": {
-    "UNKNOWN": 7365,
-    "in_sample_screen": 37,
-    "deflated_sharpe": 2
-   },
-   "macro_conditional": {
-    "UNKNOWN": 7157,
-    "in_sample_screen": 26
-   },
-   "momentum_volgate": {
-    "UNKNOWN": 6674,
-    "in_sample_screen": 155,
-    "deflated_sharpe": 4
-   },
-   "session_range_breakout": {
-    "UNKNOWN": 6086,
-    "in_sample_screen": 81
-   },
-   "volatility_squeeze": {
-    "UNKNOWN": 6097,
-    "in_sample_screen": 31,
-    "deflated_sharpe": 2
-   },
-   "monday_gap": {
-    "UNKNOWN": 5687,
-    "in_sample_screen": 30,
-    "deflated_sharpe": 4
-   },
-   "carry": {
-    "UNKNOWN": 5357
-   },
-   "hedging_demand_close": {
-    "UNKNOWN": 5306,
-    "in_sample_screen": 36
-   },
-   "cot_net_fade": {
-    "UNKNOWN": 5064,
-    "in_sample_screen": 8,
-    "deflated_sharpe": 4
-   },
-   "range_reversion": {
-    "UNKNOWN": 4745,
-    "in_sample_screen": 16,
-    "deflated_sharpe": 1
+   "event_reaction": {
+    "UNKNOWN": 4965,
+    "in_sample_screen": 10,
+    "symbol_eligibility": 2
    },
    "spread_state": {
-    "UNKNOWN": 4699,
-    "in_sample_screen": 10,
+    "UNKNOWN": 4786,
+    "in_sample_screen": 44,
+    "symbol_eligibility": 5
+   },
+   "range_reversion": {
+    "UNKNOWN": 4687,
+    "symbol_eligibility": 9,
+    "in_sample_screen": 1,
     "deflated_sharpe": 1
    },
    "pullback_entry": {
-    "UNKNOWN": 4456,
-    "in_sample_screen": 43,
-    "deflated_sharpe": 5
+    "UNKNOWN": 4560,
+    "in_sample_screen": 81,
+    "deflated_sharpe": 3,
+    "symbol_eligibility": 2
    },
    "pin_bar_reversal": {
-    "UNKNOWN": 3921,
-    "in_sample_screen": 14
-   },
-   "cot_change_momentum": {
-    "UNKNOWN": 3780,
-    "in_sample_screen": 11
-   },
-   "event_reaction": {
-    "UNKNOWN": 3611
-   },
-   "cot_change_fade": {
-    "UNKNOWN": 3379,
-    "in_sample_screen": 2
-   },
-   "level_breakout": {
-    "UNKNOWN": 2989,
-    "in_sample_screen": 2
-   },
-   "generic": {
-    "UNKNOWN": 2540,
-    "in_sample_screen": 55
-   },
-   "failed_breakout": {
-    "UNKNOWN": 2471,
-    "in_sample_screen": 31,
-    "deflated_sharpe": 2
-   },
-   "triangle": {
-    "UNKNOWN": 2407
-   },
-   "formula": {
-    "UNKNOWN": 2036,
-    "in_sample_screen": 295,
-    "deflated_sharpe": 33
+    "UNKNOWN": 4170,
+    "in_sample_screen": 12,
+    "symbol_eligibility": 1
    },
    "dav_range_filter_adx": {
-    "UNKNOWN": 1967,
-    "in_sample_screen": 60,
-    "deflated_sharpe": 2
+    "UNKNOWN": 3954,
+    "in_sample_screen": 154,
+    "deflated_sharpe": 1
    },
-   "session_handoff": {
-    "UNKNOWN": 1773,
-    "in_sample_screen": 209,
-    "deflated_sharpe": 9
+   "cot_change_momentum": {
+    "UNKNOWN": 3751,
+    "in_sample_screen": 10
+   },
+   "level_breakout": {
+    "UNKNOWN": 3384,
+    "in_sample_screen": 5,
+    "symbol_eligibility": 2
+   },
+   "cot_change_fade": {
+    "UNKNOWN": 3374,
+    "in_sample_screen": 2
+   },
+   "failed_breakout": {
+    "UNKNOWN": 2592,
+    "in_sample_screen": 11,
+    "symbol_eligibility": 1
+   },
+   "generic": {
+    "UNKNOWN": 2541,
+    "in_sample_screen": 53
    },
    "london_close_momentum": {
-    "UNKNOWN": 1792,
-    "in_sample_screen": 44
-   },
-   "comex_settlement": {
-    "UNKNOWN": 1569,
-    "in_sample_screen": 34
-   },
-   "turn_of_month": {
-    "UNKNOWN": 1433,
-    "in_sample_screen": 58,
-    "deflated_sharpe": 6
+    "UNKNOWN": 2189,
+    "in_sample_screen": 84,
+    "symbol_eligibility": 8,
+    "deflated_sharpe": 1
    },
    "cross_sectional_class_reversal": {
-    "UNKNOWN": 1442
+    "UNKNOWN": 1771,
+    "symbol_eligibility": 5
+   },
+   "comex_settlement": {
+    "UNKNOWN": 1616,
+    "symbol_eligibility": 9,
+    "in_sample_screen": 8
+   },
+   "turn_of_month": {
+    "UNKNOWN": 1356,
+    "in_sample_screen": 27,
+    "symbol_eligibility": 1,
+    "deflated_sharpe": 1
    },
    "cross_sectional_class_low_vol": {
-    "UNKNOWN": 1367
+    "UNKNOWN": 1291,
+    "symbol_eligibility": 2
    },
    "cross_sectional_class_value": {
-    "UNKNOWN": 1216
+    "UNKNOWN": 1244,
+    "symbol_eligibility": 1,
+    "in_sample_screen": 1
    },
-   "calendar_month": {
-    "UNKNOWN": 1171
+   "cot_positioning": {
+    "UNKNOWN": 1189
+   },
+   "session_handoff": {
+    "UNKNOWN": 1096,
+    "in_sample_screen": 48,
+    "symbol_eligibility": 2,
+    "deflated_sharpe": 2
+   },
+   "cot_comm_follow": {
+    "UNKNOWN": 1111
    }
   },
-  "families_omitted": 49,
+  "families_omitted": 50,
   "reasons_by_gate": {
-   "deflated_sharpe": [],
-   "reality_check_spa": [
-    "p_value=0.436"
+   "economic_prior": [
+    "statistical discovery has no economic prior"
    ],
+   "symbol_eligibility": [
+    "symbol 'DocuSign' is CLOSE_ONLY on this account (trade_mode 3); no new position can be opened",
+    "symbol 'EOSUSD' is CLOSE_ONLY on this account (trade_mode 0); no new position can be opened",
+    "symbol 'EURRUB' is CLOSE_ONLY on this account (trade_mode 0); no new position can be opened"
+   ],
+   "in_sample_screen": [],
+   "deflated_sharpe": [],
    "cpcv": [],
+   "walk_forward": [],
+   "stress_costs": [],
    "lockbox": [
     "held-out window is 39 days, under the 40-day floor; no lockbox evidence exists",
     "held-out window is 0 days, under the 40-day floor; no lockbox evidence exists",
     "held-out window is 25 days, under the 40-day floor; no lockbox evidence exists"
    ],
-   "in_sample_screen": [],
-   "walk_forward": [],
    "expected_value": [],
-   "stress_costs": [],
    "observations": [
     "only 0 daily observations; CPCV with purge+embargo and the walk-forward folds require 60. This is UNMEASURED, not a failure: the cell fires too rarely to be judged, which is a fact about the SEARCH th",
-    "only 22 daily observations; CPCV with purge+embargo and the walk-forward folds require 60. This is UNMEASURED, not a failure: the cell fires too rarely to be judged, which is a fact about the SEARCH t",
-    "only 3 daily observations; CPCV with purge+embargo and the walk-forward folds require 60. This is UNMEASURED, not a failure: the cell fires too rarely to be judged, which is a fact about the SEARCH th"
+    "only 3 daily observations; CPCV with purge+embargo and the walk-forward folds require 60. This is UNMEASURED, not a failure: the cell fires too rarely to be judged, which is a fact about the SEARCH th",
+    "only 1 daily observations; CPCV with purge+embargo and the walk-forward folds require 60. This is UNMEASURED, not a failure: the cell fires too rarely to be judged, which is a fact about the SEARCH th"
    ]
   },
-  "n_curable_by_forward": 0,
+  "n_curable_by_forward": 17,
   "cost_unmeasured_fails": {
    "cells": 0,
    "only_failure": 0,
    "by_symbol": {}
   },
   "by_terminal_kind": {
-   "NOT_RUN": 568131,
-   "UNMEASURED": 24524,
-   "RULED": 5037
+   "NOT_RUN": 594380,
+   "UNMEASURED": 21525,
+   "RULED": 8487,
+   "PASSED": 1
   },
   "rows_carrying_the_stamp": 0,
   "rejections_by_terminal_gate_id": {
-   "in_sample_screen": 4716,
-   "deflated_sharpe": 319,
-   "reality_check_spa": 2
+   "in_sample_screen": 7980,
+   "deflated_sharpe": 230,
+   "symbol_eligibility": 203,
+   "economic_prior": 70,
+   "lockbox": 3,
+   "cpcv": 1
   },
   "unmeasured_by_reason": {
-   "no_trades": 10702,
-   "short_history_after_cut": 7486,
-   "lockbox_consumed_history": 5997,
-   "too_rare": 339
+   "no_trades": 10542,
+   "short_history_after_cut": 6259,
+   "lockbox_consumed_history": 4627,
+   "too_rare": 97
   },
   "not_run_by_status": {
-   "NOT_RUN_MODIFIER": 560357,
-   "NOT_RUN_BUILD_FAILED": 7774
+   "NOT_RUN_MODIFIER": 585339,
+   "NOT_RUN_BUILD_FAILED": 8014,
+   "NOT_RUN_EXOTIC_BANNED": 1027
   },
   "terminal_defects": {
    "n": 0,
@@ -1612,10 +1678,10 @@
   "why": "the newest plan is merged: read the record",
   "abandoned_plans": [],
   "last_merged": {
-   "token": "893661b43b1eca9f",
-   "merged_at": "2026-12-06T00:38:52+00:00",
-   "published_rows": 29561,
-   "final_rows_agree": 29240,
+   "token": "1bff597269a81c6a",
+   "merged_at": "2026-12-06T07:43:48+00:00",
+   "published_rows": 29740,
+   "final_rows_agree": 29505,
    "final_rows_disagree": 0,
    "absent_from_merge": 0
   }
