@@ -1,6 +1,6 @@
 {
  "source": "formula_library",
- "generated_at": "2026-12-06T14:11:30+00:00",
+ "generated_at": "2026-12-06T15:19:12+00:00",
  "dry_run": false,
  "budget_s": 480.0,
  "family": "formula",
@@ -704,19 +704,19 @@
   "id_rule": "fl_ + sha256(formula_key|symbol|timeframe|horizon)[:24]"
  },
  "pass": {
-  "scanned": 569,
+  "scanned": 578,
   "new": 500,
   "already_charged": 0,
-  "unevaluable": 69,
+  "unevaluable": 78,
   "new_by_library": {
-   "gtja191": 201,
-   "alpha158": 219,
-   "alpha101": 80
+   "alpha158": 225,
+   "gtja191": 206,
+   "alpha101": 69
   },
   "unevaluable_by_reason": {
    "constant": 1,
-   "mostly_nan": 55,
-   "z_never_reaches_entry": 13
+   "mostly_nan": 61,
+   "z_never_reaches_entry": 16
   },
   "symbols_with_new_cells": [
    "ADAUSD",
@@ -807,10 +807,10 @@
    "XZNUSD"
   ],
   "stop": "bound_reached",
-  "cursor_from": "fl_19ffd2cb192b0ef5154151f1",
-  "cursor_to": "fl_1c3825a80eb90f6fc154816b",
+  "cursor_from": "fl_1c3825a80eb90f6fc154816b",
+  "cursor_to": "fl_1e816627343277d530afa071",
   "donate_chunk": 100,
-  "chunk_s": 55.4,
+  "chunk_s": 36.2,
   "rule": "every donated cell is charged as a trial once, through family_donation's per-family tests_run (post chart x session expansion); a cell already in its ledger is skipped, never re-offered and never charged twice"
  },
  "donation": {
@@ -829,20 +829,20 @@
    "formula": 0
   },
   "files": [
-   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261206_1412_formula.json",
-   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261206_1413_formula.json",
-   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261206_1414_formula.json",
-   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261206_1415_formula.json",
-   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261206_1416_formula.json"
+   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261206_1521_formula.json",
+   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261206_1522_formula.json",
+   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261206_1523_formula.json",
+   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261206_1524_formula.json",
+   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261206_1526_formula.json"
   ]
  },
  "trials_charged": 500,
  "charged_by_library": {
-  "alpha101": 761,
-  "alpha158": 2698,
-  "gtja191": 2530
+  "alpha101": 830,
+  "alpha158": 2923,
+  "gtja191": 2736
  },
- "seconds": 349.2,
+ "seconds": 479.9,
  "volume_proxy": "every formula reading VOLUME/$volume reads the broker's TICK count (Fusion publishes no exchange volume); the cell's lineage carries volume_proxy='tick'",
  "live_yield": "UNMEASURED until the gauntlet judges the donated cells on the box's own bars"
 }
