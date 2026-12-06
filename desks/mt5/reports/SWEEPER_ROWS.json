@@ -1,49 +1,49 @@
 {
- "at": "2026-12-06T05:34:23+00:00",
+ "at": "2026-12-06T05:49:22+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=573/985, swarm=15/35, judge=57/99, allocator=21/32, execution=54/72, data=45/76, risk=8/26",
+   "why": "components with at least one measured scoreboard row: miners=578/987, swarm=30/68, judge=56/99, allocator=21/32, execution=55/72, data=49/78, risk=10/26",
    "gap": null
   },
   {
    "metric": "sweeper.component.miners",
    "value": {
-    "ok": 573,
-    "below": 356,
+    "ok": 578,
+    "below": 353,
     "unmeasured": 56
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "component.task.MT5-MoatFence; component.task.MT5-MoatRecorder; producers.producing_share; producers.healthy_pct; component.task.MT5-Dept-Execution; component.task.MT5-Dept-Meta",
-   "gap": 0.3614
+   "why": "producers.producing_share; producers.healthy_pct; component.vps-research-box; generator.worldquant_alpha101_rank_alphas_as_their; producers.idle_count; producer.MT5-Dept-Mathlab (expression factory)",
+   "gap": 0.3576
   },
   {
    "metric": "sweeper.component.swarm",
    "value": {
-    "ok": 15,
-    "below": 19,
-    "unmeasured": 1
+    "ok": 30,
+    "below": 38,
+    "unmeasured": 0
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "swarm.ideas_built; swarm.ideas_survived; swarm.topics_covered_today; watcher.Quant-SwarmSupervisor; component.task.Quant-SwarmSupervisor; component.seat.-",
-   "gap": 0.5429
+   "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.modelscope; swarm.provider.nvidia; swarm.provider.zhipu; swarm.ideas_built",
+   "gap": 0.5588
   },
   {
    "metric": "sweeper.component.judge",
    "value": {
-    "ok": 57,
-    "below": 35,
+    "ok": 56,
+    "below": 36,
     "unmeasured": 7
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "moat.judged_24h; convert.cell_types_unsupported; verdicts_first_terminal.1h; paperclip.judge_survivors_7d; convert.untestable_in; judge.testable_share",
-   "gap": 0.3535
+   "gap": 0.3636
   },
   {
    "metric": "sweeper.component.allocator",
@@ -60,38 +60,38 @@
   {
    "metric": "sweeper.component.execution",
    "value": {
-    "ok": 54,
-    "below": 6,
+    "ok": 55,
+    "below": 5,
     "unmeasured": 12
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "book_fresh.fusion; component.deploy-live; component.ftmo-executor; component.task.MT5-Gateway; producer.MT5-GatewayResident; producer.release_identity",
-   "gap": 0.0833
+   "why": "book_fresh.fusion; component.deploy-live; component.ftmo-executor; producer.MT5-GatewayResident; producer.release_identity",
+   "gap": 0.0694
   },
   {
    "metric": "sweeper.component.data",
    "value": {
-    "ok": 45,
-    "below": 28,
-    "unmeasured": 3
+    "ok": 49,
+    "below": 25,
+    "unmeasured": 4
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "component.task.MT5-TapeRecord; component.task.MT5-Dept-Data; component.task.MT5-Dept-Macro; component.task.MT5-StateVector; generator.calendar_and_seasonal_anomalies_turn_of_; generator.money_flow_factors_from_signed_tick_volu",
-   "gap": 0.3684
+   "why": "generator.calendar_and_seasonal_anomalies_turn_of_; generator.money_flow_factors_from_signed_tick_volu; generator.sakata_candlestick_patterns_as_systemati; producer.MT5-Dept-Macro (signal combiner); producer.MT5-Hourly (tick features); producer.MT5-TickRecorder",
+   "gap": 0.3205
   },
   {
    "metric": "sweeper.component.risk",
    "value": {
-    "ok": 8,
-    "below": 12,
+    "ok": 10,
+    "below": 10,
     "unmeasured": 6
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "box.disk_queue; component.task.MT5-MoatRecorder-Watchdog; component.task.Quant-RiskEngine; component.task.Quant-Watchdog; disk.free_pct; optflow.fx_risk_reversal",
-   "gap": 0.4615
+   "why": "box.disk_queue; disk.free_pct; optflow.fx_risk_reversal; producer.auto_disk_census; producer.auto_drawdown_alpha; producer.drawdown_alpha_miner",
+   "gap": 0.3846
   },
   {
    "metric": "sweeper.swarm.providers_live",
@@ -103,11 +103,11 @@
   },
   {
    "metric": "sweeper.judge.tests_24h",
-   "value": 95471,
+   "value": 91142,
    "target": 100000,
    "status": "BELOW",
-   "why": "gate_verdict_ledger.jsonl; newest verdict 2026-12-06T00:38:47+00:00 (4.1 h ago)",
-   "gap": 0.0453
+   "why": "gate_verdict_ledger.jsonl; newest verdict 2026-12-06T00:38:47+00:00 (5.1 h ago)",
+   "gap": 0.0886
   },
   {
    "metric": "judge.regime_conditional_survivors",
@@ -119,7 +119,7 @@
   },
   {
    "metric": "judge.compiler_docket_fresh_h",
-   "value": 1.7,
+   "value": 0.6,
    "target": "<= 6 h",
    "status": "OK",
    "why": "miner_candidates.json: the only door from data/intelligence/** to the judge's docket",
@@ -127,10 +127,10 @@
   },
   {
    "metric": "compiler.forest_unprocessed",
-   "value": 23702,
+   "value": 22980,
    "target": "falls every 2 h while > 0",
    "status": "OK",
-   "why": "was 25633 at 2026-12-06T02:40:23+00:00: fell by 1931; discovery_compiler drains UNPROCESSED, the judge drains QUEUED",
+   "why": "was 25009 at 2026-12-06T03:41:23+00:00: fell by 2029; discovery_compiler drains UNPROCESSED, the judge drains QUEUED",
    "gap": null
   },
   {
@@ -151,26 +151,26 @@
   },
   {
    "metric": "swarm.novelty_mean",
-   "value": 0.768,
+   "value": 0.821,
    "target": ">= 0.5",
    "status": "OK",
-   "why": "per seat: {'openrouter': 0.822, 'groq': 0.714}; top ideas -> data/sweeper/SWARM_TOP_IDEAS.json for the brain",
+   "why": "per seat: {'openrouter': 0.824, 'hcnsec': 0.822, 'groq': 0.816}; top ideas -> data/sweeper/SWARM_TOP_IDEAS.json for the brain",
    "gap": null
   },
   {
    "metric": "swarm.topics_covered_today",
-   "value": "17/60",
+   "value": "21/60",
    "target": "60/60",
    "status": "BELOW",
-   "why": "458 sweep/extend ideas today from 4 seats; top seat|topic [('openrouter|', 201), ('openrouter|extend', 40), ('groq|', 35)]",
-   "gap": 0.7167
+   "why": "514 sweep/extend ideas today from 4 seats; top seat|topic [('openrouter|', 206), ('openrouter|extend', 45), ('groq|', 35)]",
+   "gap": 0.65
   },
   {
    "metric": "swarm.ideas_survived",
    "value": 0,
    "target": ">= 1 per week",
    "status": "BELOW",
-   "why": "4755 swarm hypotheses in 7 d; judge survivors by lens (symbol|family PASS after the idea)",
+   "why": "4888 swarm hypotheses in 7 d; judge survivors by lens (symbol|family PASS after the idea)",
    "gap": 1.0
   },
   {
@@ -191,18 +191,18 @@
   },
   {
    "metric": "sweeper.coverage.cells_filled",
-   "value": "34/40",
+   "value": "35/40",
    "target": "40/40",
    "status": "BELOW",
-   "why": "microstructure: sources_live; copy_trade: ideas_24h,tests_24h; onion: sources_live,ideas_24h,tests_24h",
-   "gap": 0.15
+   "why": "copy_trade: ideas_24h,tests_24h; onion: sources_live,ideas_24h,tests_24h",
+   "gap": 0.125
   },
   {
    "metric": "sweeper.coverage.stat",
    "value": {
     "sources_live": 17,
-    "ideas_24h": 813,
-    "tests_24h": 25559,
+    "ideas_24h": 875,
+    "tests_24h": 24393,
     "lenses": 3
    },
    "target": "every cell > 0",
@@ -214,8 +214,8 @@
    "metric": "sweeper.coverage.macro",
    "value": {
     "sources_live": 8,
-    "ideas_24h": 16,
-    "tests_24h": 3830,
+    "ideas_24h": 18,
+    "tests_24h": 3640,
     "lenses": 10
    },
    "target": "every cell > 0",
@@ -227,8 +227,8 @@
    "metric": "sweeper.coverage.flow",
    "value": {
     "sources_live": 4,
-    "ideas_24h": 165,
-    "tests_24h": 6077,
+    "ideas_24h": 170,
+    "tests_24h": 5800,
     "lenses": 11
    },
    "target": "every cell > 0",
@@ -240,9 +240,9 @@
    "metric": "sweeper.coverage.seasonal",
    "value": {
     "sources_live": 3,
-    "ideas_24h": 654,
-    "tests_24h": 11486,
-    "lenses": 23
+    "ideas_24h": 688,
+    "tests_24h": 10973,
+    "lenses": 24
    },
    "target": "every cell > 0",
    "status": "OK",
@@ -253,9 +253,9 @@
    "metric": "sweeper.coverage.cross_asset",
    "value": {
     "sources_live": 3,
-    "ideas_24h": 945,
-    "tests_24h": 11700,
-    "lenses": 20
+    "ideas_24h": 950,
+    "tests_24h": 11180,
+    "lenses": 21
    },
    "target": "every cell > 0",
    "status": "OK",
@@ -265,22 +265,22 @@
   {
    "metric": "sweeper.coverage.microstructure",
    "value": {
-    "sources_live": 0,
-    "ideas_24h": 74,
-    "tests_24h": 2755,
-    "lenses": 22
+    "sources_live": 1,
+    "ideas_24h": 82,
+    "tests_24h": 2630,
+    "lenses": 25
    },
    "target": "every cell > 0",
-   "status": "BELOW",
-   "why": "auto-fill: swarm focus + evolution variants",
-   "gap": 0.25
+   "status": "OK",
+   "why": "filled",
+   "gap": null
   },
   {
    "metric": "sweeper.coverage.alt_data",
    "value": {
     "sources_live": 13,
-    "ideas_24h": 100,
-    "tests_24h": 18255,
+    "ideas_24h": 102,
+    "tests_24h": 17459,
     "lenses": 14
    },
    "target": "every cell > 0",
@@ -292,8 +292,8 @@
    "metric": "sweeper.coverage.discretionary_ict",
    "value": {
     "sources_live": 7,
-    "ideas_24h": 334,
-    "tests_24h": 15805,
+    "ideas_24h": 349,
+    "tests_24h": 15064,
     "lenses": 1
    },
    "target": "every cell > 0",
@@ -329,10 +329,10 @@
   },
   {
    "metric": "transfer.variants_tested",
-   "value": 1875,
+   "value": 1884,
    "target": ">= 1 per hour while parents exist",
    "status": "OK",
-   "why": "18 queued this hour from 1277 LIVE/STANDBY parents; 7500 queued in total (sessions x adjacent timeframes x class siblings) -> data/intelligence/transfer/; judged when the judge runs",
+   "why": "9 queued this hour from 1278 LIVE/STANDBY parents; 7509 queued in total (sessions x adjacent timeframes x class siblings) -> data/intelligence/transfer/; judged when the judge runs",
    "gap": null
   },
   {
@@ -356,20 +356,20 @@
    "value": 216,
    "target": ">0 per hour",
    "status": "OK",
-   "why": "round 35: 12 families mutated; 0 retired on honest causes only",
+   "why": "round 36: 12 families mutated; 0 retired on honest causes only",
    "gap": null
   },
   {
    "metric": "sweeper.prompts.lenses_active",
-   "value": 462,
+   "value": 472,
    "target": ">= 12 and every edge type",
    "status": "OK",
-   "why": "bred [], retired ['edge_onion'], added ['ext_market_sentiment_indicators', 'ext_uncovered_interest_parity_ui', 'ext_earnings_season_trading', 'ext_intraday_momentum_trading', 'ext_geopolitical_risk_trading', 'ext_settlement_lag_return_revers']",
+   "why": "bred [], retired ['edge_onion'], added ['ext_information_decay_half_life', 'ext_cross_timeframe_resonance_on', 'ext_information_velocity_regime_', 'ext_signal_reflexivity_detection', 'ext_vol_of_vol_acceleration_gate', 'ext_settlement_anchor_pullback']",
    "gap": null
   },
   {
    "metric": "sweeper.self_extension.built",
-   "value": 447,
+   "value": 457,
    "target": ">= 1 per day",
    "status": "OK",
    "why": "10 new proposals this hour; each built as a judged lens",
@@ -385,7 +385,7 @@
   },
   {
    "metric": "sweeper.discretionary.tests_24h",
-   "value": 15805,
+   "value": 15064,
    "target": ">= 1000",
    "status": "OK",
    "why": "judge verdicts on discretionary/copy-trade families in 24 h",
@@ -394,14 +394,14 @@
   {
    "metric": "sweeper.plans.jobs",
    "value": {
-    "total": 2295,
-    "probed": 255,
-    "ok": 220
+    "total": 2294,
+    "probed": 253,
+    "ok": 216
    },
    "target": "every probed plan meets its floor",
    "status": "BELOW",
-   "why": "35 broken; 2040 name nothing checkable (UNMEASURED)",
-   "gap": 0.1373
+   "why": "37 broken; 2041 name nothing checkable (UNMEASURED)",
+   "gap": 0.1462
   },
   {
    "metric": "sweeper.master_plan",
@@ -452,7 +452,7 @@
    "metric": "plan.T1.4",
    "value": {
     "owner": "judge stream",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -562,7 +562,7 @@
    "metric": "plan.T1.14",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -650,7 +650,7 @@
    "metric": "plan.T1.22",
    "value": {
     "owner": "allocator stream",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -694,7 +694,7 @@
    "metric": "plan.T1.26",
    "value": {
     "owner": "main session",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -738,7 +738,7 @@
    "metric": "plan.T1.30",
    "value": {
     "owner": "main session",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -837,7 +837,7 @@
    "metric": "plan.T1.39",
    "value": {
     "owner": "sweeper loop",
-    "probe": "COMPONENT_GAPS.md 77.7 h old"
+    "probe": "COMPONENT_GAPS.md 78.7 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -914,7 +914,7 @@
    "metric": "plan.T2.46",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -947,7 +947,7 @@
    "metric": "plan.T2.49",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -980,7 +980,7 @@
    "metric": "plan.T2.52",
    "value": {
     "owner": "allocator stream",
-    "probe": "sleeves.json 0.2 h old"
+    "probe": "sleeves.json 0.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1046,7 +1046,7 @@
    "metric": "plan.T2.58",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1057,7 +1057,7 @@
    "metric": "plan.T2.59",
    "value": {
     "owner": "component_sweeper",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1079,7 +1079,7 @@
    "metric": "plan.T2.61",
    "value": {
     "owner": "component_sweeper",
-    "probe": "LOOP_COVERAGE.md 77.7 h old"
+    "probe": "LOOP_COVERAGE.md 78.7 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -1145,7 +1145,7 @@
    "metric": "plan.T2.67",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BLIND_SPOTS.md 77.7 h old"
+    "probe": "BLIND_SPOTS.md 78.7 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -1244,7 +1244,7 @@
    "metric": "plan.T2.76",
    "value": {
     "owner": "allocator stream",
-    "probe": "task MT5-AllocatorFast last result 0"
+    "probe": "task MT5-AllocatorFast last result -2147020576"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1255,7 +1255,7 @@
    "metric": "plan.T2.77",
    "value": {
     "owner": "allocator stream",
-    "probe": "decay_live.json 0.7 h old"
+    "probe": "decay_live.json 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1266,7 +1266,7 @@
    "metric": "plan.T3.78",
    "value": {
     "owner": "allocator stream",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1321,7 +1321,7 @@
    "metric": "plan.T3.83",
    "value": {
     "owner": "allocator stream",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1343,7 +1343,7 @@
    "metric": "plan.T3.85",
    "value": {
     "owner": "allocator stream",
-    "probe": "LOOP_COVERAGE.md 77.7 h old"
+    "probe": "LOOP_COVERAGE.md 78.7 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -1365,7 +1365,7 @@
    "metric": "plan.T3.87",
    "value": {
     "owner": "allocator stream",
-    "probe": "BLIND_SPOTS.md 77.7 h old"
+    "probe": "BLIND_SPOTS.md 78.7 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -1376,7 +1376,7 @@
    "metric": "plan.T3.88",
    "value": {
     "owner": "allocator stream",
-    "probe": "LOOP_COVERAGE.md 77.7 h old"
+    "probe": "LOOP_COVERAGE.md 78.7 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -1486,7 +1486,7 @@
    "metric": "plan.T3.98",
    "value": {
     "owner": "main session",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -1497,7 +1497,7 @@
    "metric": "plan.T3.99",
    "value": {
     "owner": "sweeper loop",
-    "probe": "COMPONENT_GAPS.md 77.7 h old"
+    "probe": "COMPONENT_GAPS.md 78.7 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -2135,7 +2135,7 @@
    "metric": "plan.T5.157",
    "value": {
     "owner": "sweeper loop",
-    "probe": "CERTIFICATE_HYGIENE.json 0.6 h old"
+    "probe": "CERTIFICATE_HYGIENE.json 1.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -2157,7 +2157,7 @@
    "metric": "plan.T5.159",
    "value": {
     "owner": "sweeper loop",
-    "probe": "DISK_HEADROOM.json 5.9 h old"
+    "probe": "DISK_HEADROOM.json 6.9 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -2234,7 +2234,7 @@
    "metric": "plan.T5.166",
    "value": {
     "owner": "main session",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -2256,7 +2256,7 @@
    "metric": "plan.T5.168",
    "value": {
     "owner": "component_sweeper",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -2322,7 +2322,7 @@
    "metric": "plan.T5.174",
    "value": {
     "owner": "main session",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -2531,7 +2531,7 @@
    "metric": "plan.T6.193",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -2542,7 +2542,7 @@
    "metric": "plan.T6.194",
    "value": {
     "owner": "main session",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -2553,7 +2553,7 @@
    "metric": "plan.T6.195",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -2564,7 +2564,7 @@
    "metric": "plan.T6.196",
    "value": {
     "owner": "component_sweeper",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -2674,7 +2674,7 @@
    "metric": "plan.T6.206",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -2685,7 +2685,7 @@
    "metric": "plan.T6.207",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -2696,7 +2696,7 @@
    "metric": "plan.T6.208",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -2707,7 +2707,7 @@
    "metric": "plan.T6.209",
    "value": {
     "owner": "allocator stream",
-    "probe": "UNIFIED_MODEL_ROADMAP.md 77.7 h old"
+    "probe": "UNIFIED_MODEL_ROADMAP.md 78.7 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -2795,7 +2795,7 @@
    "metric": "plan.T6.217",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BLIND_SPOTS.md 77.7 h old"
+    "probe": "BLIND_SPOTS.md 78.7 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -3026,7 +3026,7 @@
    "metric": "plan.T6.238",
    "value": {
     "owner": "main session",
-    "probe": "alpha_evolution.json 0.8 h old"
+    "probe": "alpha_evolution.json 0.3 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -3070,7 +3070,7 @@
    "metric": "plan.T7.242",
    "value": {
     "owner": "component_sweeper",
-    "probe": "BREADTH_CONTROLLER.json 16.4 h old"
+    "probe": "BREADTH_CONTROLLER.json 17.4 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -3180,7 +3180,7 @@
    "metric": "plan.T7.252",
    "value": {
     "owner": "component_sweeper",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -3213,7 +3213,7 @@
    "metric": "plan.T7.255",
    "value": {
     "owner": "allocator stream",
-    "probe": "COMPONENT_GAPS.md 77.7 h old"
+    "probe": "COMPONENT_GAPS.md 78.7 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -3279,7 +3279,7 @@
    "metric": "plan.T7.261",
    "value": {
     "owner": "component_sweeper",
-    "probe": "SOURCE_BREADTH_FLOOR.json 12.5 h old"
+    "probe": "SOURCE_BREADTH_FLOOR.json 13.5 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -3499,7 +3499,7 @@
    "metric": "plan.T7.281",
    "value": {
     "owner": "component_sweeper",
-    "probe": "BLIND_SPOTS.md 77.7 h old"
+    "probe": "BLIND_SPOTS.md 78.7 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -3521,7 +3521,7 @@
    "metric": "plan.T7.283",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -3763,7 +3763,7 @@
    "metric": "plan.T8.305",
    "value": {
     "owner": "sweeper loop",
-    "probe": "IDEA_CONVERSION.json 77.7 h old"
+    "probe": "IDEA_CONVERSION.json 78.7 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -3796,7 +3796,7 @@
    "metric": "plan.T8.308",
    "value": {
     "owner": "allocator stream",
-    "probe": "PREMORTEM.md 77.7 h old"
+    "probe": "PREMORTEM.md 78.7 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -3829,7 +3829,7 @@
    "metric": "plan.T8.311",
    "value": {
     "owner": "main session",
-    "probe": "DAILY_RUN.md 31.6 h old"
+    "probe": "DAILY_RUN.md 32.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -3840,7 +3840,7 @@
    "metric": "plan.T8.312",
    "value": {
     "owner": "sweeper loop",
-    "probe": "COMPONENT_GAPS.md 77.7 h old"
+    "probe": "COMPONENT_GAPS.md 78.7 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -3851,7 +3851,7 @@
    "metric": "plan.T8.313",
    "value": {
     "owner": "sweeper loop",
-    "probe": "COMPONENT_GAPS.md 77.7 h old"
+    "probe": "COMPONENT_GAPS.md 78.7 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -3917,7 +3917,7 @@
    "metric": "plan.T8.319",
    "value": {
     "owner": "component_sweeper",
-    "probe": "COMPONENT_GAPS.md 77.7 h old"
+    "probe": "COMPONENT_GAPS.md 78.7 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -3928,7 +3928,7 @@
    "metric": "plan.T8.320",
    "value": {
     "owner": "component_sweeper",
-    "probe": "LOOP_COVERAGE.md 77.7 h old"
+    "probe": "LOOP_COVERAGE.md 78.7 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -4214,7 +4214,7 @@
    "metric": "plan.T9.346",
    "value": {
     "owner": "disk stream",
-    "probe": "COMPONENT_GAPS.md 77.7 h old"
+    "probe": "COMPONENT_GAPS.md 78.7 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "BELOW",
@@ -4302,7 +4302,7 @@
    "metric": "plan.T9.354",
    "value": {
     "owner": "main session",
-    "probe": "task MT5-E8Trades last result -2147020576"
+    "probe": "task MT5-E8Trades last result 0"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -4324,7 +4324,7 @@
    "metric": "plan.T10.356",
    "value": {
     "owner": "main session",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -4412,7 +4412,7 @@
    "metric": "plan.T10.364",
    "value": {
     "owner": "sweeper loop",
-    "probe": "BRAIN_QUEUE.md 0.3 h old"
+    "probe": "BRAIN_QUEUE.md 0.6 h old"
    },
    "target": "floor: named artifact < 26 h / named task healthy",
    "status": "OK",
@@ -4503,27 +4503,27 @@
   },
   {
    "metric": "sweeper.producers.ok_share",
-   "value": 0.5548,
+   "value": 0.5557,
    "target": ">= rising floor",
    "status": "OK",
-   "why": "{'OK': 602, 'STALE': 41, 'DEAD': 173, 'ERROR': 44, 'TIMEOUT': 118, 'SILENT': 23, 'NO_INPUT': 1, 'RETIRED': 8, 'NO_CONTRACT': 75}; started 0 dead/stale producer tasks this pass; 0 intelligence folders missing from the census",
+   "why": "{'OK': 604, 'STALE': 27, 'DEAD': 188, 'ERROR': 44, 'TIMEOUT': 117, 'SILENT': 23, 'NO_INPUT': 1, 'RETIRED': 8, 'NO_CONTRACT': 75}; started 0 dead/stale producer tasks this pass; 0 intelligence folders missing from the census",
    "gap": null
   },
   {
    "metric": "producers.healthy_pct",
-   "value": 56.31,
-   "target": ">= 95 (floor 55.2, rises only)",
+   "value": 56.39,
+   "target": ">= 95 (floor 55.3, rises only)",
    "status": "BELOW",
-   "why": "611 healthy of 1085 producers; idle STALE=41, DEAD=173, TIMEOUT=118, SILENT=23, ERROR=44",
-   "gap": 0.4369
+   "why": "613 healthy of 1087 producers; idle STALE=27, DEAD=188, TIMEOUT=117, SILENT=23, ERROR=44",
+   "gap": 0.4361
   },
   {
    "metric": "producers.idle_count",
    "value": 399,
    "target": 0,
    "status": "BELOW",
-   "why": "STALE=41, DEAD=173, TIMEOUT=118, SILENT=23, ERROR=44 (STALE/DEAD/TIMEOUT/SILENT/ERROR of 1085)",
-   "gap": 0.3677
+   "why": "STALE=27, DEAD=188, TIMEOUT=117, SILENT=23, ERROR=44 (STALE/DEAD/TIMEOUT/SILENT/ERROR of 1087)",
+   "gap": 0.3671
   },
   {
    "metric": "producers.retired_without_successor",
@@ -4613,14 +4613,14 @@
    "value": {
     "kind": "leg",
     "status": "TIMEOUT",
-    "runs": 2,
+    "runs": 4,
     "ok": 0,
     "rows_out": null,
     "last_ok": "2026-12-02T14:03:10+00:00"
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'timeout': 2}",
+   "why": "no ok run in 24 h; {'timeout': 4}",
    "gap": 0.15
   },
   {
@@ -4658,14 +4658,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 4,
-    "ok": 4,
+    "runs": 6,
+    "ok": 6,
     "rows_out": null,
-    "last_ok": "2026-12-05T23:06:24+00:00"
+    "last_ok": "2026-12-06T05:10:26+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h",
+   "why": "6 ok run(s) of 6 in 24 h",
    "gap": null
   },
   {
@@ -4688,14 +4688,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 4,
-    "ok": 4,
+    "runs": 6,
+    "ok": 6,
     "rows_out": null,
-    "last_ok": "2026-12-05T23:09:50+00:00"
+    "last_ok": "2026-12-06T05:16:15+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h",
+   "why": "6 ok run(s) of 6 in 24 h",
    "gap": null
   },
   {
@@ -4733,14 +4733,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 16,
-    "ok": 8,
-    "rows_out": null,
-    "last_ok": "2026-12-06T03:56:28+00:00"
+    "runs": 17,
+    "ok": 9,
+    "rows_out": 1,
+    "last_ok": "2026-12-06T05:25:18+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "8 ok run(s) of 16 in 24 h",
+   "why": "9 ok run(s) of 17 in 24 h",
    "gap": null
   },
   {
@@ -4748,14 +4748,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 32,
-    "ok": 24,
-    "rows_out": 632,
-    "last_ok": "2026-12-06T04:12:16+00:00"
+    "runs": 34,
+    "ok": 26,
+    "rows_out": 698,
+    "last_ok": "2026-12-06T05:21:42+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "24 ok run(s) of 32 in 24 h",
+   "why": "26 ok run(s) of 34 in 24 h",
    "gap": null
   },
   {
@@ -4763,14 +4763,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 18,
-    "ok": 16,
+    "runs": 20,
+    "ok": 18,
     "rows_out": null,
-    "last_ok": "2026-12-06T02:48:54+00:00"
+    "last_ok": "2026-12-06T05:24:02+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "16 ok run(s) of 18 in 24 h",
+   "why": "18 ok run(s) of 20 in 24 h",
    "gap": null
   },
   {
@@ -4808,14 +4808,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 18,
-    "ok": 18,
+    "runs": 20,
+    "ok": 20,
     "rows_out": null,
-    "last_ok": "2026-12-06T02:53:53+00:00"
+    "last_ok": "2026-12-06T05:26:15+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "18 ok run(s) of 18 in 24 h",
+   "why": "20 ok run(s) of 20 in 24 h",
    "gap": null
   },
   {
@@ -5078,14 +5078,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 6,
-    "ok": 6,
+    "runs": 8,
+    "ok": 8,
     "rows_out": null,
-    "last_ok": "2026-12-05T22:18:19+00:00"
+    "last_ok": "2026-12-06T05:34:05+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "6 ok run(s) of 6 in 24 h",
+   "why": "8 ok run(s) of 8 in 24 h",
    "gap": null
   },
   {
@@ -5093,14 +5093,14 @@
    "value": {
     "kind": "leg",
     "status": "TIMEOUT",
-    "runs": 6,
+    "runs": 8,
     "ok": 0,
     "rows_out": null,
     "last_ok": "2026-12-02T17:43:59+00:00"
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'timeout': 6}",
+   "why": "no ok run in 24 h; {'timeout': 8}",
    "gap": 0.15
   },
   {
@@ -5108,14 +5108,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 6,
+    "runs": 8,
     "ok": 2,
     "rows_out": null,
     "last_ok": "2026-12-05T14:46:33+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "2 ok run(s) of 6 in 24 h",
+   "why": "2 ok run(s) of 8 in 24 h",
    "gap": null
   },
   {
@@ -5123,14 +5123,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 6,
-    "ok": 6,
+    "runs": 8,
+    "ok": 8,
     "rows_out": null,
-    "last_ok": "2026-12-05T22:22:28+00:00"
+    "last_ok": "2026-12-06T05:39:28+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "6 ok run(s) of 6 in 24 h",
+   "why": "8 ok run(s) of 8 in 24 h",
    "gap": null
   },
   {
@@ -5138,14 +5138,14 @@
    "value": {
     "kind": "leg",
     "status": "TIMEOUT",
-    "runs": 6,
+    "runs": 8,
     "ok": 0,
     "rows_out": null,
     "last_ok": null
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'timeout': 6}",
+   "why": "no ok run in 24 h; {'timeout': 8}",
    "gap": 0.15
   },
   {
@@ -8228,14 +8228,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 52,
-    "ok": 50,
+    "runs": 54,
+    "ok": 52,
     "rows_out": null,
-    "last_ok": "2026-12-06T04:07:01+00:00"
+    "last_ok": "2026-12-06T05:09:39+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "50 ok run(s) of 52 in 24 h",
+   "why": "52 ok run(s) of 54 in 24 h",
    "gap": null
   },
   {
@@ -8303,14 +8303,14 @@
    "value": {
     "kind": "leg",
     "status": "ERROR",
-    "runs": 54,
+    "runs": 56,
     "ok": 0,
     "rows_out": null,
     "last_ok": "2026-11-19T09:24:20+00:00"
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'timeout': 2, 'error': 52}",
+   "why": "no ok run in 24 h; {'timeout': 2, 'error': 54}",
    "gap": 0.15
   },
   {
@@ -8318,14 +8318,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 6,
-    "ok": 6,
+    "runs": 8,
+    "ok": 8,
     "rows_out": null,
-    "last_ok": "2026-12-05T22:18:15+00:00"
+    "last_ok": "2026-12-06T05:34:01+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "6 ok run(s) of 6 in 24 h",
+   "why": "8 ok run(s) of 8 in 24 h",
    "gap": null
   },
   {
@@ -8453,14 +8453,14 @@
    "value": {
     "kind": "leg",
     "status": "TIMEOUT",
-    "runs": 18,
+    "runs": 20,
     "ok": 0,
     "rows_out": null,
     "last_ok": "2026-12-02T11:43:09+00:00"
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'timeout': 18}",
+   "why": "no ok run in 24 h; {'timeout': 20}",
    "gap": 0.15
   },
   {
@@ -8513,14 +8513,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 20,
+    "runs": 22,
     "ok": 2,
     "rows_out": null,
     "last_ok": "2026-12-06T01:13:07+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "2 ok run(s) of 20 in 24 h",
+   "why": "2 ok run(s) of 22 in 24 h",
    "gap": null
   },
   {
@@ -8558,14 +8558,14 @@
    "value": {
     "kind": "leg",
     "status": "ERROR",
-    "runs": 22,
+    "runs": 24,
     "ok": 0,
     "rows_out": null,
     "last_ok": null
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'error': 22}",
+   "why": "no ok run in 24 h; {'error': 24}",
    "gap": 0.15
   },
   {
@@ -8588,14 +8588,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 22,
-    "ok": 22,
+    "runs": 24,
+    "ok": 24,
     "rows_out": null,
-    "last_ok": "2026-12-06T03:28:10+00:00"
+    "last_ok": "2026-12-06T05:40:37+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "22 ok run(s) of 22 in 24 h",
+   "why": "24 ok run(s) of 24 in 24 h",
    "gap": null
   },
   {
@@ -8663,14 +8663,14 @@
    "value": {
     "kind": "leg",
     "status": "TIMEOUT",
-    "runs": 32,
+    "runs": 34,
     "ok": 0,
     "rows_out": null,
     "last_ok": "2026-12-02T06:14:31+00:00"
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'timeout': 32}",
+   "why": "no ok run in 24 h; {'timeout': 34}",
    "gap": 0.15
   },
   {
@@ -8678,14 +8678,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 48,
-    "ok": 48,
+    "runs": 50,
+    "ok": 50,
     "rows_out": null,
-    "last_ok": "2026-12-06T04:06:00+00:00"
+    "last_ok": "2026-12-06T05:06:53+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "48 ok run(s) of 48 in 24 h",
+   "why": "50 ok run(s) of 50 in 24 h",
    "gap": null
   },
   {
@@ -8723,14 +8723,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 47,
-    "ok": 47,
+    "runs": 48,
+    "ok": 48,
     "rows_out": null,
-    "last_ok": "2026-12-06T04:08:51+00:00"
+    "last_ok": "2026-12-06T05:08:00+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "47 ok run(s) of 47 in 24 h",
+   "why": "48 ok run(s) of 48 in 24 h",
    "gap": null
   },
   {
@@ -8798,14 +8798,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 20,
-    "ok": 20,
+    "runs": 22,
+    "ok": 22,
     "rows_out": null,
-    "last_ok": "2026-12-06T02:52:11+00:00"
+    "last_ok": "2026-12-06T04:51:13+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "20 ok run(s) of 20 in 24 h",
+   "why": "22 ok run(s) of 22 in 24 h",
    "gap": null
   },
   {
@@ -8843,14 +8843,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 20,
+    "runs": 22,
     "ok": 16,
     "rows_out": null,
     "last_ok": "2026-12-06T02:45:04+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "16 ok run(s) of 20 in 24 h",
+   "why": "16 ok run(s) of 22 in 24 h",
    "gap": null
   },
   {
@@ -8858,14 +8858,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 41,
-    "ok": 41,
+    "runs": 44,
+    "ok": 44,
     "rows_out": null,
-    "last_ok": "2026-12-06T04:34:34+00:00"
+    "last_ok": "2026-12-06T05:34:18+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "41 ok run(s) of 41 in 24 h",
+   "why": "44 ok run(s) of 44 in 24 h",
    "gap": null
   },
   {
@@ -9098,14 +9098,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 6,
-    "ok": 6,
-    "rows_out": null,
-    "last_ok": "2026-12-06T01:52:18+00:00"
+    "runs": 7,
+    "ok": 7,
+    "rows_out": 0,
+    "last_ok": "2026-12-06T05:37:57+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "6 ok run(s) of 6 in 24 h",
+   "why": "7 ok run(s) of 7 in 24 h",
    "gap": null
   },
   {
@@ -9263,14 +9263,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 56,
-    "ok": 54,
+    "runs": 58,
+    "ok": 56,
     "rows_out": null,
-    "last_ok": "2026-12-06T04:01:08+00:00"
+    "last_ok": "2026-12-06T05:06:41+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "54 ok run(s) of 56 in 24 h",
+   "why": "56 ok run(s) of 58 in 24 h",
    "gap": null
   },
   {
@@ -9338,14 +9338,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 18,
-    "ok": 16,
+    "runs": 20,
+    "ok": 18,
     "rows_out": null,
-    "last_ok": "2026-12-06T03:02:30+00:00"
+    "last_ok": "2026-12-06T05:32:20+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "16 ok run(s) of 18 in 24 h",
+   "why": "18 ok run(s) of 20 in 24 h",
    "gap": null
   },
   {
@@ -9368,14 +9368,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 54,
-    "ok": 54,
+    "runs": 56,
+    "ok": 56,
     "rows_out": null,
-    "last_ok": "2026-12-06T04:05:08+00:00"
+    "last_ok": "2026-12-06T05:12:32+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "54 ok run(s) of 54 in 24 h",
+   "why": "56 ok run(s) of 56 in 24 h",
    "gap": null
   },
   {
@@ -9458,14 +9458,14 @@
    "value": {
     "kind": "leg",
     "status": "TIMEOUT",
-    "runs": 7,
+    "runs": 8,
     "ok": 0,
     "rows_out": null,
     "last_ok": "2026-12-02T07:55:42+00:00"
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'timeout': 7}",
+   "why": "no ok run in 24 h; {'timeout': 8}",
    "gap": 0.15
   },
   {
@@ -9518,14 +9518,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 48,
-    "ok": 48,
+    "runs": 50,
+    "ok": 50,
     "rows_out": null,
-    "last_ok": "2026-12-06T04:06:00+00:00"
+    "last_ok": "2026-12-06T05:06:44+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "48 ok run(s) of 48 in 24 h",
+   "why": "50 ok run(s) of 50 in 24 h",
    "gap": null
   },
   {
@@ -9623,14 +9623,14 @@
    "value": {
     "kind": "leg",
     "status": "TIMEOUT",
-    "runs": 4,
+    "runs": 6,
     "ok": 0,
     "rows_out": null,
-    "last_ok": "2026-11-13T13:28:25+00:00"
+    "last_ok": null
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'timeout': 4}",
+   "why": "no ok run in 24 h; {'timeout': 6}",
    "gap": 0.15
   },
   {
@@ -9653,14 +9653,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 8,
+    "runs": 6,
     "ok": 6,
     "rows_out": null,
     "last_ok": "2026-12-06T01:53:28+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "6 ok run(s) of 8 in 24 h",
+   "why": "6 ok run(s) of 6 in 24 h",
    "gap": null
   },
   {
@@ -9668,14 +9668,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 7,
+    "runs": 6,
     "ok": 6,
     "rows_out": null,
     "last_ok": "2026-12-06T03:26:12+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "6 ok run(s) of 7 in 24 h",
+   "why": "6 ok run(s) of 6 in 24 h",
    "gap": null
   },
   {
@@ -9848,14 +9848,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 4,
-    "ok": 4,
+    "runs": 6,
+    "ok": 6,
     "rows_out": null,
-    "last_ok": "2026-12-05T21:18:49+00:00"
+    "last_ok": "2026-12-06T05:20:04+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h",
+   "why": "6 ok run(s) of 6 in 24 h",
    "gap": null
   },
   {
@@ -10058,14 +10058,14 @@
    "value": {
     "kind": "leg",
     "status": "TIMEOUT",
-    "runs": 36,
+    "runs": 38,
     "ok": 0,
     "rows_out": null,
     "last_ok": null
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'timeout': 36}",
+   "why": "no ok run in 24 h; {'timeout': 38}",
    "gap": 0.15
   },
   {
@@ -10073,14 +10073,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 4,
-    "ok": 4,
+    "runs": 6,
+    "ok": 6,
     "rows_out": null,
-    "last_ok": "2026-12-05T21:34:34+00:00"
+    "last_ok": "2026-12-06T05:03:39+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h",
+   "why": "6 ok run(s) of 6 in 24 h",
    "gap": null
   },
   {
@@ -10118,14 +10118,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 34,
-    "ok": 34,
+    "runs": 36,
+    "ok": 36,
     "rows_out": null,
-    "last_ok": "2026-12-06T04:12:52+00:00"
+    "last_ok": "2026-12-06T05:21:52+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "34 ok run(s) of 34 in 24 h",
+   "why": "36 ok run(s) of 36 in 24 h",
    "gap": null
   },
   {
@@ -10148,14 +10148,14 @@
    "value": {
     "kind": "leg",
     "status": "TIMEOUT",
-    "runs": 3,
+    "runs": 4,
     "ok": 0,
     "rows_out": null,
     "last_ok": null
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'timeout': 3}",
+   "why": "no ok run in 24 h; {'timeout': 4}",
    "gap": 0.15
   },
   {
@@ -10193,14 +10193,14 @@
    "value": {
     "kind": "leg",
     "status": "TIMEOUT",
-    "runs": 2,
+    "runs": 4,
     "ok": 0,
     "rows_out": null,
     "last_ok": "2026-12-01T09:51:25+00:00"
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'timeout': 2}",
+   "why": "no ok run in 24 h; {'timeout': 4}",
    "gap": 0.15
   },
   {
@@ -10373,14 +10373,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 49,
-    "ok": 49,
-    "rows_out": 5,
-    "last_ok": "2026-12-06T04:04:05+00:00"
+    "runs": 51,
+    "ok": 51,
+    "rows_out": 7,
+    "last_ok": "2026-12-06T05:08:46+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "49 ok run(s) of 49 in 24 h",
+   "why": "51 ok run(s) of 51 in 24 h",
    "gap": null
   },
   {
@@ -10388,14 +10388,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 50,
-    "ok": 50,
+    "runs": 52,
+    "ok": 52,
     "rows_out": 49,
-    "last_ok": "2026-12-06T03:43:20+00:00"
+    "last_ok": "2026-12-06T04:55:21+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "50 ok run(s) of 50 in 24 h",
+   "why": "52 ok run(s) of 52 in 24 h",
    "gap": null
   },
   {
@@ -10433,14 +10433,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 46,
-    "ok": 46,
+    "runs": 48,
+    "ok": 48,
     "rows_out": 33,
-    "last_ok": "2026-12-06T04:22:13+00:00"
+    "last_ok": "2026-12-06T05:39:02+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "46 ok run(s) of 46 in 24 h",
+   "why": "48 ok run(s) of 48 in 24 h",
    "gap": null
   },
   {
@@ -10448,14 +10448,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 30,
-    "ok": 30,
+    "runs": 32,
+    "ok": 32,
     "rows_out": 14,
-    "last_ok": "2026-12-06T03:25:23+00:00"
+    "last_ok": "2026-12-06T04:56:13+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "30 ok run(s) of 30 in 24 h",
+   "why": "32 ok run(s) of 32 in 24 h",
    "gap": null
   },
   {
@@ -10463,14 +10463,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 32,
-    "ok": 32,
+    "runs": 34,
+    "ok": 34,
     "rows_out": 91,
-    "last_ok": "2026-12-06T03:45:28+00:00"
+    "last_ok": "2026-12-06T05:15:47+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "32 ok run(s) of 32 in 24 h",
+   "why": "34 ok run(s) of 34 in 24 h",
    "gap": null
   },
   {
@@ -10478,25 +10478,10 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 28,
-    "ok": 28,
-    "rows_out": 5,
-    "last_ok": "2026-12-06T03:58:41+00:00"
-   },
-   "target": "OK within its window",
-   "status": "OK",
-   "why": "28 ok run(s) of 28 in 24 h",
-   "gap": null
-  },
-  {
-   "metric": "producer.forest_global_physical_data",
-   "value": {
-    "kind": "leg",
-    "status": "OK",
     "runs": 30,
     "ok": 30,
-    "rows_out": 6,
-    "last_ok": "2026-12-06T03:40:03+00:00"
+    "rows_out": 5,
+    "last_ok": "2026-12-06T05:26:04+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
@@ -10504,18 +10489,33 @@
    "gap": null
   },
   {
-   "metric": "producer.forest_global_web",
+   "metric": "producer.forest_global_physical_data",
    "value": {
     "kind": "leg",
     "status": "OK",
     "runs": 32,
     "ok": 32,
     "rows_out": 7,
-    "last_ok": "2026-12-06T03:26:08+00:00"
+    "last_ok": "2026-12-06T05:12:35+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
    "why": "32 ok run(s) of 32 in 24 h",
+   "gap": null
+  },
+  {
+   "metric": "producer.forest_global_web",
+   "value": {
+    "kind": "leg",
+    "status": "OK",
+    "runs": 34,
+    "ok": 34,
+    "rows_out": 7,
+    "last_ok": "2026-12-06T04:55:21+00:00"
+   },
+   "target": "OK within its window",
+   "status": "OK",
+   "why": "34 ok run(s) of 34 in 24 h",
    "gap": null
   },
   {
@@ -10523,14 +10523,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 48,
-    "ok": 46,
-    "rows_out": 108,
-    "last_ok": "2026-12-06T04:13:07+00:00"
+    "runs": 50,
+    "ok": 48,
+    "rows_out": 111,
+    "last_ok": "2026-12-06T05:29:54+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "46 ok run(s) of 48 in 24 h",
+   "why": "48 ok run(s) of 50 in 24 h",
    "gap": null
   },
   {
@@ -10538,14 +10538,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 54,
-    "ok": 54,
-    "rows_out": 64,
-    "last_ok": "2026-12-06T04:17:49+00:00"
+    "runs": 56,
+    "ok": 56,
+    "rows_out": 68,
+    "last_ok": "2026-12-06T05:27:36+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "54 ok run(s) of 54 in 24 h",
+   "why": "56 ok run(s) of 56 in 24 h",
    "gap": null
   },
   {
@@ -10553,14 +10553,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 50,
-    "ok": 50,
+    "runs": 52,
+    "ok": 52,
     "rows_out": 45,
-    "last_ok": "2026-12-06T04:19:59+00:00"
+    "last_ok": "2026-12-06T05:33:58+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "50 ok run(s) of 50 in 24 h",
+   "why": "52 ok run(s) of 52 in 24 h",
    "gap": null
   },
   {
@@ -10568,14 +10568,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 50,
-    "ok": 50,
+    "runs": 52,
+    "ok": 52,
     "rows_out": 27,
-    "last_ok": "2026-12-06T04:04:20+00:00"
+    "last_ok": "2026-12-06T05:23:49+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "50 ok run(s) of 50 in 24 h",
+   "why": "52 ok run(s) of 52 in 24 h",
    "gap": null
   },
   {
@@ -10583,14 +10583,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 48,
-    "ok": 48,
+    "runs": 50,
+    "ok": 50,
     "rows_out": 23,
-    "last_ok": "2026-12-06T03:38:02+00:00"
+    "last_ok": "2026-12-06T04:55:21+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "48 ok run(s) of 48 in 24 h",
+   "why": "50 ok run(s) of 50 in 24 h",
    "gap": null
   },
   {
@@ -10598,14 +10598,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 52,
-    "ok": 52,
+    "runs": 54,
+    "ok": 54,
     "rows_out": 14,
-    "last_ok": "2026-12-06T04:06:29+00:00"
+    "last_ok": "2026-12-06T05:20:27+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "52 ok run(s) of 52 in 24 h",
+   "why": "54 ok run(s) of 54 in 24 h",
    "gap": null
   },
   {
@@ -10613,14 +10613,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 32,
-    "ok": 32,
+    "runs": 34,
+    "ok": 34,
     "rows_out": 2,
-    "last_ok": "2026-12-06T03:47:44+00:00"
+    "last_ok": "2026-12-06T05:20:05+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "32 ok run(s) of 32 in 24 h",
+   "why": "34 ok run(s) of 34 in 24 h",
    "gap": null
   },
   {
@@ -10628,14 +10628,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 52,
-    "ok": 52,
-    "rows_out": 20,
-    "last_ok": "2026-12-06T04:22:41+00:00"
+    "runs": 54,
+    "ok": 54,
+    "rows_out": 21,
+    "last_ok": "2026-12-06T05:35:21+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "52 ok run(s) of 52 in 24 h",
+   "why": "54 ok run(s) of 54 in 24 h",
    "gap": null
   },
   {
@@ -10643,14 +10643,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 48,
-    "ok": 48,
+    "runs": 50,
+    "ok": 50,
     "rows_out": 44,
-    "last_ok": "2026-12-06T03:59:02+00:00"
+    "last_ok": "2026-12-06T05:08:54+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "48 ok run(s) of 48 in 24 h",
+   "why": "50 ok run(s) of 50 in 24 h",
    "gap": null
   },
   {
@@ -10658,14 +10658,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 36,
-    "ok": 20,
-    "rows_out": 2704,
-    "last_ok": "2026-12-06T04:05:05+00:00"
+    "runs": 38,
+    "ok": 22,
+    "rows_out": 3104,
+    "last_ok": "2026-12-06T05:16:18+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "20 ok run(s) of 36 in 24 h",
+   "why": "22 ok run(s) of 38 in 24 h",
    "gap": null
   },
   {
@@ -10733,14 +10733,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 56,
-    "ok": 50,
+    "runs": 58,
+    "ok": 52,
     "rows_out": null,
-    "last_ok": "2026-12-06T03:56:16+00:00"
+    "last_ok": "2026-12-06T05:01:36+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "50 ok run(s) of 56 in 24 h",
+   "why": "52 ok run(s) of 58 in 24 h",
    "gap": null
   },
   {
@@ -10868,14 +10868,14 @@
    "value": {
     "kind": "leg",
     "status": "TIMEOUT",
-    "runs": 2,
+    "runs": 4,
     "ok": 0,
     "rows_out": null,
     "last_ok": null
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'timeout': 2}",
+   "why": "no ok run in 24 h; {'timeout': 4}",
    "gap": 0.15
   },
   {
@@ -11078,14 +11078,14 @@
    "value": {
     "kind": "leg",
     "status": "SILENT",
-    "runs": 6,
+    "runs": 8,
     "ok": 0,
     "rows_out": null,
     "last_ok": null
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'timeout': 2, 'silent_no_op': 4}",
+   "why": "no ok run in 24 h; {'timeout': 2, 'silent_no_op': 6}",
    "gap": 0.15
   },
   {
@@ -11153,14 +11153,14 @@
    "value": {
     "kind": "leg",
     "status": "TIMEOUT",
-    "runs": 18,
+    "runs": 20,
     "ok": 0,
     "rows_out": null,
     "last_ok": null
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'timeout': 18}",
+   "why": "no ok run in 24 h; {'timeout': 20}",
    "gap": 0.15
   },
   {
@@ -11213,14 +11213,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 52,
+    "runs": 54,
     "ok": 4,
     "rows_out": null,
     "last_ok": "2026-12-06T01:28:16+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "4 ok run(s) of 52 in 24 h",
+   "why": "4 ok run(s) of 54 in 24 h",
    "gap": null
   },
   {
@@ -11231,7 +11231,7 @@
     "runs": 52,
     "ok": 52,
     "rows_out": null,
-    "last_ok": "2026-12-06T04:05:58+00:00"
+    "last_ok": "2026-12-06T05:05:47+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
@@ -11273,14 +11273,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 12,
+    "runs": 14,
     "ok": 10,
     "rows_out": null,
     "last_ok": "2026-12-06T02:27:18+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "10 ok run(s) of 12 in 24 h",
+   "why": "10 ok run(s) of 14 in 24 h",
    "gap": null
   },
   {
@@ -11333,14 +11333,14 @@
    "value": {
     "kind": "leg",
     "status": "TIMEOUT",
-    "runs": 16,
+    "runs": 18,
     "ok": 0,
     "rows_out": null,
     "last_ok": null
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'timeout': 16}",
+   "why": "no ok run in 24 h; {'timeout': 18}",
    "gap": 0.15
   },
   {
@@ -11363,14 +11363,14 @@
    "value": {
     "kind": "leg",
     "status": "TIMEOUT",
-    "runs": 16,
+    "runs": 18,
     "ok": 0,
     "rows_out": null,
     "last_ok": null
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'timeout': 16}",
+   "why": "no ok run in 24 h; {'timeout': 18}",
    "gap": 0.15
   },
   {
@@ -11453,14 +11453,14 @@
    "value": {
     "kind": "leg",
     "status": "ERROR",
-    "runs": 2,
+    "runs": 4,
     "ok": 0,
     "rows_out": null,
     "last_ok": null
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'error': 2}",
+   "why": "no ok run in 24 h; {'error': 4}",
    "gap": 0.15
   },
   {
@@ -11543,14 +11543,14 @@
    "value": {
     "kind": "leg",
     "status": "ERROR",
-    "runs": 48,
+    "runs": 50,
     "ok": 0,
     "rows_out": null,
     "last_ok": null
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'error': 48}",
+   "why": "no ok run in 24 h; {'error': 50}",
    "gap": 0.15
   },
   {
@@ -11558,14 +11558,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 52,
-    "ok": 42,
+    "runs": 54,
+    "ok": 44,
     "rows_out": null,
-    "last_ok": "2026-12-06T04:10:20+00:00"
+    "last_ok": "2026-12-06T05:30:19+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "42 ok run(s) of 52 in 24 h",
+   "why": "44 ok run(s) of 54 in 24 h",
    "gap": null
   },
   {
@@ -11663,14 +11663,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 56,
-    "ok": 56,
+    "runs": 58,
+    "ok": 58,
     "rows_out": null,
-    "last_ok": "2026-12-06T03:58:59+00:00"
+    "last_ok": "2026-12-06T05:03:39+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "56 ok run(s) of 56 in 24 h",
+   "why": "58 ok run(s) of 58 in 24 h",
    "gap": null
   },
   {
@@ -11978,14 +11978,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 4,
-    "ok": 4,
+    "runs": 6,
+    "ok": 6,
     "rows_out": null,
-    "last_ok": "2026-12-05T21:19:10+00:00"
+    "last_ok": "2026-12-06T05:33:11+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h",
+   "why": "6 ok run(s) of 6 in 24 h",
    "gap": null
   },
   {
@@ -12038,14 +12038,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 35,
+    "runs": 36,
     "ok": 24,
     "rows_out": null,
     "last_ok": "2026-12-06T03:43:27+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "24 ok run(s) of 35 in 24 h",
+   "why": "24 ok run(s) of 36 in 24 h",
    "gap": null
   },
   {
@@ -12107,6 +12107,21 @@
    "status": "BELOW",
    "why": "no ok run in 24 h; {'silent_no_op': 6}",
    "gap": 0.15
+  },
+  {
+   "metric": "producer.microstructure_miner",
+   "value": {
+    "kind": "leg",
+    "status": "OK",
+    "runs": 1,
+    "ok": 1,
+    "rows_out": 1,
+    "last_ok": "2026-12-06T04:55:50+00:00"
+   },
+   "target": "OK within its window",
+   "status": "OK",
+   "why": "1 ok run(s) of 1 in 24 h",
+   "gap": null
   },
   {
    "metric": "producer.mine",
@@ -12263,14 +12278,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 6,
+    "runs": 5,
     "ok": 4,
     "rows_out": null,
     "last_ok": "2026-12-06T03:06:14+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "4 ok run(s) of 6 in 24 h",
+   "why": "4 ok run(s) of 5 in 24 h",
    "gap": null
   },
   {
@@ -12442,16 +12457,16 @@
    "metric": "producer.null_lab",
    "value": {
     "kind": "leg",
-    "status": "TIMEOUT",
-    "runs": 2,
-    "ok": 0,
+    "status": "OK",
+    "runs": 4,
+    "ok": 2,
     "rows_out": null,
-    "last_ok": "2026-12-02T14:02:33+00:00"
+    "last_ok": "2026-12-06T05:07:18+00:00"
    },
    "target": "OK within its window",
-   "status": "BELOW",
-   "why": "no ok run in 24 h; {'timeout': 2}",
-   "gap": 0.15
+   "status": "OK",
+   "why": "2 ok run(s) of 4 in 24 h",
+   "gap": null
   },
   {
    "metric": "producer.occupancy_map",
@@ -12563,14 +12578,14 @@
    "value": {
     "kind": "leg",
     "status": "SILENT",
-    "runs": 4,
+    "runs": 6,
     "ok": 0,
     "rows_out": null,
     "last_ok": null
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'silent_no_op': 4}",
+   "why": "no ok run in 24 h; {'silent_no_op': 6}",
    "gap": 0.15
   },
   {
@@ -12638,14 +12653,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 4,
-    "ok": 2,
+    "runs": 6,
+    "ok": 4,
     "rows_out": null,
-    "last_ok": "2026-12-05T16:54:24+00:00"
+    "last_ok": "2026-12-06T05:09:47+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "2 ok run(s) of 4 in 24 h",
+   "why": "4 ok run(s) of 6 in 24 h",
    "gap": null
   },
   {
@@ -12653,14 +12668,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 34,
+    "runs": 36,
     "ok": 8,
     "rows_out": null,
     "last_ok": "2026-12-06T04:21:05+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "8 ok run(s) of 34 in 24 h",
+   "why": "8 ok run(s) of 36 in 24 h",
    "gap": null
   },
   {
@@ -12698,14 +12713,14 @@
    "value": {
     "kind": "leg",
     "status": "ERROR",
-    "runs": 52,
+    "runs": 54,
     "ok": 0,
     "rows_out": null,
     "last_ok": null
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'error': 52}",
+   "why": "no ok run in 24 h; {'error': 54}",
    "gap": 0.15
   },
   {
@@ -12758,14 +12773,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 2,
-    "ok": 2,
+    "runs": 4,
+    "ok": 4,
     "rows_out": null,
-    "last_ok": "2026-12-05T20:16:55+00:00"
+    "last_ok": "2026-12-06T05:40:58+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "2 ok run(s) of 2 in 24 h",
+   "why": "4 ok run(s) of 4 in 24 h",
    "gap": null
   },
   {
@@ -12848,14 +12863,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 14,
+    "runs": 16,
     "ok": 4,
     "rows_out": null,
     "last_ok": "2026-12-06T02:16:03+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "4 ok run(s) of 14 in 24 h",
+   "why": "4 ok run(s) of 16 in 24 h",
    "gap": null
   },
   {
@@ -12923,14 +12938,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 12,
-    "ok": 12,
+    "runs": 14,
+    "ok": 14,
     "rows_out": null,
-    "last_ok": "2026-12-06T02:21:15+00:00"
+    "last_ok": "2026-12-06T04:59:48+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "12 ok run(s) of 12 in 24 h",
+   "why": "14 ok run(s) of 14 in 24 h",
    "gap": null
   },
   {
@@ -12953,14 +12968,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 48,
-    "ok": 48,
+    "runs": 50,
+    "ok": 50,
     "rows_out": null,
-    "last_ok": "2026-12-06T04:06:49+00:00"
+    "last_ok": "2026-12-06T05:08:46+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "48 ok run(s) of 48 in 24 h",
+   "why": "50 ok run(s) of 50 in 24 h",
    "gap": null
   },
   {
@@ -12968,14 +12983,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 48,
-    "ok": 48,
+    "runs": 50,
+    "ok": 50,
     "rows_out": null,
-    "last_ok": "2026-12-06T04:06:22+00:00"
+    "last_ok": "2026-12-06T05:07:39+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "48 ok run(s) of 48 in 24 h",
+   "why": "50 ok run(s) of 50 in 24 h",
    "gap": null
   },
   {
@@ -13118,14 +13133,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 2,
-    "ok": 2,
+    "runs": 4,
+    "ok": 4,
     "rows_out": null,
-    "last_ok": "2026-12-05T19:30:07+00:00"
+    "last_ok": "2026-12-06T05:30:16+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "2 ok run(s) of 2 in 24 h",
+   "why": "4 ok run(s) of 4 in 24 h",
    "gap": null
   },
   {
@@ -13208,14 +13223,14 @@
    "value": {
     "kind": "leg",
     "status": "ERROR",
-    "runs": 59,
+    "runs": 60,
     "ok": 0,
     "rows_out": null,
     "last_ok": "2026-12-04T21:25:23+00:00"
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'error': 59}",
+   "why": "no ok run in 24 h; {'error': 60}",
    "gap": 0.15
   },
   {
@@ -13403,14 +13418,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 54,
+    "runs": 57,
     "ok": 30,
     "rows_out": null,
     "last_ok": "2026-12-06T03:52:03+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "30 ok run(s) of 54 in 24 h",
+   "why": "30 ok run(s) of 57 in 24 h",
    "gap": null
   },
   {
@@ -13523,14 +13538,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 4,
-    "ok": 2,
+    "runs": 6,
+    "ok": 4,
     "rows_out": null,
-    "last_ok": "2026-12-06T01:14:49+00:00"
+    "last_ok": "2026-12-06T05:22:57+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "2 ok run(s) of 4 in 24 h",
+   "why": "4 ok run(s) of 6 in 24 h",
    "gap": null
   },
   {
@@ -13838,14 +13853,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 4,
-    "ok": 4,
+    "runs": 6,
+    "ok": 6,
     "rows_out": null,
-    "last_ok": "2026-12-05T21:34:46+00:00"
+    "last_ok": "2026-12-06T05:15:46+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h",
+   "why": "6 ok run(s) of 6 in 24 h",
    "gap": null
   },
   {
@@ -13853,14 +13868,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 4,
-    "ok": 4,
+    "runs": 6,
+    "ok": 6,
     "rows_out": null,
-    "last_ok": "2026-12-05T21:36:18+00:00"
+    "last_ok": "2026-12-06T05:31:29+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h",
+   "why": "6 ok run(s) of 6 in 24 h",
    "gap": null
   },
   {
@@ -13868,14 +13883,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 2,
-    "ok": 2,
+    "runs": 4,
+    "ok": 4,
     "rows_out": null,
-    "last_ok": "2026-12-05T15:04:56+00:00"
+    "last_ok": "2026-12-06T05:30:02+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "2 ok run(s) of 2 in 24 h",
+   "why": "4 ok run(s) of 4 in 24 h",
    "gap": null
   },
   {
@@ -13883,14 +13898,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 2,
+    "runs": 4,
     "ok": 2,
     "rows_out": null,
     "last_ok": "2026-12-05T14:09:23+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "2 ok run(s) of 2 in 24 h",
+   "why": "2 ok run(s) of 4 in 24 h",
    "gap": null
   },
   {
@@ -13898,14 +13913,14 @@
    "value": {
     "kind": "leg",
     "status": "TIMEOUT",
-    "runs": 2,
+    "runs": 4,
     "ok": 0,
     "rows_out": null,
     "last_ok": null
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'timeout': 2}",
+   "why": "no ok run in 24 h; {'timeout': 4}",
    "gap": 0.15
   },
   {
@@ -14138,14 +14153,14 @@
    "value": {
     "kind": "leg",
     "status": "TIMEOUT",
-    "runs": 2,
+    "runs": 4,
     "ok": 0,
     "rows_out": null,
     "last_ok": "2026-12-02T11:36:39+00:00"
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'timeout': 2}",
+   "why": "no ok run in 24 h; {'timeout': 4}",
    "gap": 0.15
   },
   {
@@ -14198,14 +14213,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 51,
-    "ok": 46,
+    "runs": 52,
+    "ok": 48,
     "rows_out": null,
-    "last_ok": "2026-12-06T04:04:58+00:00"
+    "last_ok": "2026-12-06T05:04:50+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "46 ok run(s) of 51 in 24 h",
+   "why": "48 ok run(s) of 52 in 24 h",
    "gap": null
   },
   {
@@ -14213,14 +14228,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 354,
-    "ok": 342,
+    "runs": 372,
+    "ok": 358,
     "rows_out": null,
-    "last_ok": "2026-12-06T04:26:49+00:00"
+    "last_ok": "2026-12-06T05:40:25+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "342 ok run(s) of 354 in 24 h",
+   "why": "358 ok run(s) of 372 in 24 h",
    "gap": null
   },
   {
@@ -14453,14 +14468,14 @@
    "value": {
     "kind": "leg",
     "status": "TIMEOUT",
-    "runs": 4,
+    "runs": 6,
     "ok": 0,
     "rows_out": null,
     "last_ok": "2026-12-02T18:51:29+00:00"
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'timeout': 4}",
+   "why": "no ok run in 24 h; {'timeout': 6}",
    "gap": 0.15
   },
   {
@@ -14513,14 +14528,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 14,
-    "ok": 14,
+    "runs": 16,
+    "ok": 16,
     "rows_out": null,
-    "last_ok": "2026-12-06T02:37:40+00:00"
+    "last_ok": "2026-12-06T05:20:05+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "14 ok run(s) of 14 in 24 h",
+   "why": "16 ok run(s) of 16 in 24 h",
    "gap": null
   },
   {
@@ -14543,14 +14558,29 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 2,
-    "ok": 2,
+    "runs": 4,
+    "ok": 4,
     "rows_out": null,
-    "last_ok": "2026-12-05T13:57:13+00:00"
+    "last_ok": "2026-12-06T04:55:20+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "2 ok run(s) of 2 in 24 h",
+   "why": "4 ok run(s) of 4 in 24 h",
+   "gap": null
+  },
+  {
+   "metric": "producer.style_premia_sweep",
+   "value": {
+    "kind": "leg",
+    "status": "OK",
+    "runs": 1,
+    "ok": 1,
+    "rows_out": 0,
+    "last_ok": "2026-12-06T05:30:31+00:00"
+   },
+   "target": "OK within its window",
+   "status": "OK",
+   "why": "1 ok run(s) of 1 in 24 h",
    "gap": null
   },
   {
@@ -14693,14 +14723,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 40,
-    "ok": 40,
+    "runs": 44,
+    "ok": 44,
     "rows_out": null,
-    "last_ok": "2026-12-06T03:34:33+00:00"
+    "last_ok": "2026-12-06T05:34:20+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "40 ok run(s) of 40 in 24 h",
+   "why": "44 ok run(s) of 44 in 24 h",
    "gap": null
   },
   {
@@ -14783,14 +14813,14 @@
    "value": {
     "kind": "leg",
     "status": "TIMEOUT",
-    "runs": 46,
+    "runs": 47,
     "ok": 0,
     "rows_out": null,
     "last_ok": null
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "no ok run in 24 h; {'timeout': 46}",
+   "why": "no ok run in 24 h; {'timeout': 47}",
    "gap": 0.15
   },
   {
@@ -14798,14 +14828,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 52,
+    "runs": 54,
     "ok": 44,
     "rows_out": null,
     "last_ok": "2026-12-06T03:14:36+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "44 ok run(s) of 52 in 24 h",
+   "why": "44 ok run(s) of 54 in 24 h",
    "gap": null
   },
   {
@@ -14858,14 +14888,14 @@
    "value": {
     "kind": "leg",
     "status": "OK",
-    "runs": 4,
-    "ok": 4,
+    "runs": 6,
+    "ok": 6,
     "rows_out": null,
-    "last_ok": "2026-12-05T22:46:41+00:00"
+    "last_ok": "2026-12-06T04:47:40+00:00"
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "4 ok run(s) of 4 in 24 h",
+   "why": "6 ok run(s) of 6 in 24 h",
    "gap": null
   },
   {
@@ -15285,7 +15315,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "21 min old against a 180 min contract",
+   "why": "24 min old against a 180 min contract",
    "gap": null
   },
   {
@@ -15300,7 +15330,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "4 min old against a 15 min contract",
+   "why": "3 min old against a 15 min contract",
    "gap": null
   },
   {
@@ -15315,7 +15345,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "1 min old against a 15 min contract",
+   "why": "5 min old against a 15 min contract",
    "gap": null
   },
   {
@@ -15330,7 +15360,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "7 min old against a 120 min contract",
+   "why": "71 min old against a 120 min contract",
    "gap": null
   },
   {
@@ -15345,7 +15375,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "8 min old against a 45 min contract",
+   "why": "11 min old against a 45 min contract",
    "gap": null
   },
   {
@@ -15360,7 +15390,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "1391 min old against a 90 min contract",
+   "why": "1455 min old against a 90 min contract",
    "gap": 0.15
   },
   {
@@ -15375,7 +15405,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "28 min old against a 180 min contract",
+   "why": "23 min old against a 180 min contract",
    "gap": null
   },
   {
@@ -15390,7 +15420,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "38 min old against a 1560 min contract",
+   "why": "48 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -15405,7 +15435,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "14 min old against a 1560 min contract",
+   "why": "22 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -15420,7 +15450,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "3 min old against a 180 min contract",
+   "why": "2 min old against a 180 min contract",
    "gap": null
   },
   {
@@ -15435,7 +15465,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "28 min old against a 1560 min contract",
+   "why": "92 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -15450,7 +15480,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "138 min old against a 360 min contract",
+   "why": "202 min old against a 360 min contract",
    "gap": null
   },
   {
@@ -15480,7 +15510,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "4 min old against a 180 min contract",
+   "why": "25 min old against a 180 min contract",
    "gap": null
   },
   {
@@ -15510,7 +15540,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "255 min old against a 360 min contract",
+   "why": "319 min old against a 360 min contract",
    "gap": null
   },
   {
@@ -15525,7 +15555,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "67 min old against a 720 min contract",
+   "why": "62 min old against a 720 min contract",
    "gap": null
   },
   {
@@ -15540,7 +15570,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "69 min old against a 360 min contract",
+   "why": "133 min old against a 360 min contract",
    "gap": null
   },
   {
@@ -15570,7 +15600,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "54 min old against a 180 min contract",
+   "why": "118 min old against a 180 min contract",
    "gap": null
   },
   {
@@ -15585,7 +15615,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "18 min old against a 180 min contract",
+   "why": "82 min old against a 180 min contract",
    "gap": null
   },
   {
@@ -15600,7 +15630,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "43 min old against a 45 min contract",
+   "why": "16 min old against a 45 min contract",
    "gap": null
   },
   {
@@ -15615,7 +15645,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "2 min old against a 15 min contract",
+   "why": "1 min old against a 15 min contract",
    "gap": null
   },
   {
@@ -15630,7 +15660,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "0 min old against a 15 min contract",
+   "why": "1 min old against a 15 min contract",
    "gap": null
   },
   {
@@ -15645,7 +15675,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "2 min old against a 15 min contract",
+   "why": "1 min old against a 15 min contract",
    "gap": null
   },
   {
@@ -15660,7 +15690,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "34 min old against a 720 min contract",
+   "why": "32 min old against a 720 min contract",
    "gap": null
   },
   {
@@ -15675,7 +15705,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "54 min old against a 720 min contract",
+   "why": "46 min old against a 720 min contract",
    "gap": null
   },
   {
@@ -15690,7 +15720,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "10 min old against a 720 min contract",
+   "why": "74 min old against a 720 min contract",
    "gap": null
   },
   {
@@ -15705,7 +15735,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "15 min old against a 720 min contract",
+   "why": "2 min old against a 720 min contract",
    "gap": null
   },
   {
@@ -15720,7 +15750,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "38 min old against a 720 min contract",
+   "why": "15 min old against a 720 min contract",
    "gap": null
   },
   {
@@ -15735,7 +15765,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "50 min old against a 720 min contract",
+   "why": "21 min old against a 720 min contract",
    "gap": null
   },
   {
@@ -15750,7 +15780,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "19 min old against a 720 min contract",
+   "why": "14 min old against a 720 min contract",
    "gap": null
   },
   {
@@ -15765,7 +15795,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "17 min old against a 720 min contract",
+   "why": "8 min old against a 720 min contract",
    "gap": null
   },
   {
@@ -15780,7 +15810,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "33 min old against a 720 min contract",
+   "why": "18 min old against a 720 min contract",
    "gap": null
   },
   {
@@ -15795,7 +15825,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "60 min old against a 720 min contract",
+   "why": "46 min old against a 720 min contract",
    "gap": null
   },
   {
@@ -15810,7 +15840,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "31 min old against a 720 min contract",
+   "why": "21 min old against a 720 min contract",
    "gap": null
   },
   {
@@ -15825,7 +15855,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "15 min old against a 720 min contract",
+   "why": "5 min old against a 720 min contract",
    "gap": null
   },
   {
@@ -15840,7 +15870,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "38 min old against a 720 min contract",
+   "why": "32 min old against a 720 min contract",
    "gap": null
   },
   {
@@ -15855,7 +15885,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "25 min old against a 1560 min contract",
+   "why": "29 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -15870,7 +15900,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "24 min old against a 180 min contract",
+   "why": "30 min old against a 180 min contract",
    "gap": null
   },
   {
@@ -15885,7 +15915,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "408 min old against a 1560 min contract",
+   "why": "472 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -15900,7 +15930,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "86 h old against a 1560 min contract",
+   "why": "87 h old against a 1560 min contract",
    "gap": 0.15
   },
   {
@@ -15915,7 +15945,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "408 min old against a 1560 min contract",
+   "why": "472 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -15930,7 +15960,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "86 h old against a 1560 min contract",
+   "why": "87 h old against a 1560 min contract",
    "gap": 0.15
   },
   {
@@ -15945,7 +15975,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "84 min old against a 1560 min contract",
+   "why": "148 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -15960,7 +15990,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "354 h old against a 1560 min contract",
+   "why": "355 h old against a 1560 min contract",
    "gap": 0.15
   },
   {
@@ -15990,7 +16020,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "338 min old against a 1560 min contract",
+   "why": "402 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -16005,7 +16035,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "544 min old against a 1560 min contract",
+   "why": "608 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -16020,7 +16050,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "86 h old against a 1560 min contract",
+   "why": "87 h old against a 1560 min contract",
    "gap": 0.15
   },
   {
@@ -16035,7 +16065,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "439 min old against a 1560 min contract",
+   "why": "22 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -16050,7 +16080,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "86 h old against a 1560 min contract",
+   "why": "87 h old against a 1560 min contract",
    "gap": 0.15
   },
   {
@@ -16065,7 +16095,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "393 min old against a 1560 min contract",
+   "why": "457 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -16080,7 +16110,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "92 min old against a 1560 min contract",
+   "why": "156 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -16095,7 +16125,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "86 h old against a 1560 min contract",
+   "why": "87 h old against a 1560 min contract",
    "gap": 0.15
   },
   {
@@ -16110,7 +16140,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "86 h old against a 1560 min contract",
+   "why": "87 h old against a 1560 min contract",
    "gap": 0.15
   },
   {
@@ -16125,7 +16155,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "331 min old against a 1560 min contract",
+   "why": "395 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -16140,7 +16170,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "439 min old against a 1560 min contract",
+   "why": "9 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -16155,7 +16185,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "340 min old against a 1560 min contract",
+   "why": "404 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -16170,7 +16200,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "491 min old against a 1560 min contract",
+   "why": "555 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -16185,7 +16215,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "219 min old against a 1560 min contract",
+   "why": "283 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -16200,7 +16230,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "86 h old against a 1560 min contract",
+   "why": "87 h old against a 1560 min contract",
    "gap": 0.15
   },
   {
@@ -16215,7 +16245,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "86 h old against a 1560 min contract",
+   "why": "87 h old against a 1560 min contract",
    "gap": 0.15
   },
   {
@@ -16230,7 +16260,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "321 min old against a 1560 min contract",
+   "why": "384 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -16245,7 +16275,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "408 min old against a 1560 min contract",
+   "why": "46 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -16260,7 +16290,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "269 min old against a 1560 min contract",
+   "why": "332 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -16275,7 +16305,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "335 min old against a 1560 min contract",
+   "why": "399 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -16290,7 +16320,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "86 h old against a 1560 min contract",
+   "why": "87 h old against a 1560 min contract",
    "gap": 0.15
   },
   {
@@ -16305,7 +16335,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "407 min old against a 1560 min contract",
+   "why": "470 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -16320,7 +16350,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "340 min old against a 1560 min contract",
+   "why": "404 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -16335,7 +16365,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "2 min old against a 90 min contract",
+   "why": "1 min old against a 90 min contract",
    "gap": null
   },
   {
@@ -16350,23 +16380,23 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "1686 min old against a 10 min contract",
+   "why": "1749 min old against a 10 min contract",
    "gap": 0.15
   },
   {
    "metric": "producer.MT5-Gauntlet",
    "value": {
     "kind": "box_task",
-    "status": "OK",
+    "status": "STALE",
     "runs": null,
     "ok": null,
     "rows_out": null,
     "last_ok": null
    },
    "target": "OK within its window",
-   "status": "OK",
-   "why": "238 min old against a 240 min contract",
-   "gap": null
+   "status": "BELOW",
+   "why": "302 min old against a 240 min contract",
+   "gap": 0.15
   },
   {
    "metric": "producer.MT5-Gauntlet (rotation)",
@@ -16380,7 +16410,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "241 min old against a 240 min contract",
+   "why": "304 min old against a 240 min contract",
    "gap": 0.15
   },
   {
@@ -16395,7 +16425,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "48 min old against a 180 min contract",
+   "why": "43 min old against a 180 min contract",
    "gap": null
   },
   {
@@ -16455,7 +16485,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "492 min old against a 1440 min contract",
+   "why": "556 min old against a 1440 min contract",
    "gap": null
   },
   {
@@ -16470,7 +16500,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "742 min old against a 360 min contract",
+   "why": "806 min old against a 360 min contract",
    "gap": 0.15
   },
   {
@@ -16485,7 +16515,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "253 min old against a 360 min contract",
+   "why": "317 min old against a 360 min contract",
    "gap": null
   },
   {
@@ -16500,7 +16530,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "618 min old against a 360 min contract",
+   "why": "682 min old against a 360 min contract",
    "gap": 0.15
   },
   {
@@ -16515,7 +16545,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "1708 min old against a 180 min contract",
+   "why": "1772 min old against a 180 min contract",
    "gap": 0.15
   },
   {
@@ -16530,7 +16560,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "7 min old against a 180 min contract",
+   "why": "9 min old against a 180 min contract",
    "gap": null
   },
   {
@@ -16545,7 +16575,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "500 min old against a 180 min contract",
+   "why": "564 min old against a 180 min contract",
    "gap": 0.15
   },
   {
@@ -16560,7 +16590,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "1082 min old against a 180 min contract",
+   "why": "1146 min old against a 180 min contract",
    "gap": 0.15
   },
   {
@@ -16575,7 +16605,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "367 min old against a 180 min contract",
+   "why": "431 min old against a 180 min contract",
    "gap": 0.15
   },
   {
@@ -16590,7 +16620,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "500 min old against a 180 min contract",
+   "why": "564 min old against a 180 min contract",
    "gap": 0.15
   },
   {
@@ -16605,7 +16635,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "417 min old against a 180 min contract",
+   "why": "481 min old against a 180 min contract",
    "gap": 0.15
   },
   {
@@ -16620,7 +16650,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "425 min old against a 180 min contract",
+   "why": "488 min old against a 180 min contract",
    "gap": 0.15
   },
   {
@@ -16635,7 +16665,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "480 min old against a 180 min contract",
+   "why": "544 min old against a 180 min contract",
    "gap": 0.15
   },
   {
@@ -16650,7 +16680,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "465 min old against a 180 min contract",
+   "why": "529 min old against a 180 min contract",
    "gap": 0.15
   },
   {
@@ -16665,7 +16695,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "372 min old against a 180 min contract",
+   "why": "436 min old against a 180 min contract",
    "gap": 0.15
   },
   {
@@ -16680,7 +16710,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "500 min old against a 180 min contract",
+   "why": "564 min old against a 180 min contract",
    "gap": 0.15
   },
   {
@@ -16695,7 +16725,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "47 min old against a 180 min contract",
+   "why": "111 min old against a 180 min contract",
    "gap": null
   },
   {
@@ -16710,7 +16740,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "6 min old against a 180 min contract",
+   "why": "11 min old against a 180 min contract",
    "gap": null
   },
   {
@@ -16725,7 +16755,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "122 min old against a 180 min contract",
+   "why": "24 min old against a 180 min contract",
    "gap": null
   },
   {
@@ -16740,7 +16770,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "32 min old against a 90 min contract",
+   "why": "6 min old against a 90 min contract",
    "gap": null
   },
   {
@@ -16770,7 +16800,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "21 min old against a 180 min contract",
+   "why": "6 min old against a 180 min contract",
    "gap": null
   },
   {
@@ -16785,7 +16815,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "14 min old against a 180 min contract",
+   "why": "18 min old against a 180 min contract",
    "gap": null
   },
   {
@@ -16800,7 +16830,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "7 min old against a 60 min contract",
+   "why": "10 min old against a 60 min contract",
    "gap": null
   },
   {
@@ -16815,7 +16845,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "262 min old against a 1440 min contract",
+   "why": "326 min old against a 1440 min contract",
    "gap": null
   },
   {
@@ -16830,7 +16860,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "7 min old against a 60 min contract",
+   "why": "10 min old against a 60 min contract",
    "gap": null
   },
   {
@@ -16845,7 +16875,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "62 min old against a 180 min contract",
+   "why": "8 min old against a 180 min contract",
    "gap": null
   },
   {
@@ -16860,7 +16890,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "3 min old against a 180 min contract",
+   "why": "1 min old against a 180 min contract",
    "gap": null
   },
   {
@@ -16875,7 +16905,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "7 min old against a 45 min contract",
+   "why": "11 min old against a 45 min contract",
    "gap": null
   },
   {
@@ -16890,7 +16920,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "159 min old against a 1560 min contract",
+   "why": "47 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -16905,7 +16935,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "55 min old against a 60 min contract",
+   "why": "21 min old against a 60 min contract",
    "gap": null
   },
   {
@@ -16920,7 +16950,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "36 min old against a 180 min contract",
+   "why": "39 min old against a 180 min contract",
    "gap": null
   },
   {
@@ -16935,7 +16965,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "243 min old against a 1560 min contract",
+   "why": "307 min old against a 1560 min contract",
    "gap": null
   },
   {
@@ -16950,7 +16980,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "5 min old against a 180 min contract",
+   "why": "9 min old against a 180 min contract",
    "gap": null
   },
   {
@@ -16965,7 +16995,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "36 min old against a 180 min contract",
+   "why": "41 min old against a 180 min contract",
    "gap": null
   },
   {
@@ -16980,7 +17010,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "14 min old against a 90 min contract",
+   "why": "20 min old against a 90 min contract",
    "gap": null
   },
   {
@@ -16995,7 +17025,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "46 min old against a 150 min contract",
+   "why": "38 min old against a 150 min contract",
    "gap": null
   },
   {
@@ -17010,7 +17040,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "6 min old against a 180 min contract",
+   "why": "10 min old against a 180 min contract",
    "gap": null
   },
   {
@@ -17025,7 +17055,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "174 min old against a 360 min contract",
+   "why": "238 min old against a 360 min contract",
    "gap": null
   },
   {
@@ -17040,7 +17070,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "1686 min old against a 120 min contract",
+   "why": "1749 min old against a 120 min contract",
    "gap": 0.15
   },
   {
@@ -17055,7 +17085,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "27 min old against a 180 min contract",
+   "why": "34 min old against a 180 min contract",
    "gap": null
   },
   {
@@ -17070,7 +17100,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "4 min old against a 1440 min contract",
+   "why": "8 min old against a 1440 min contract",
    "gap": null
   },
   {
@@ -17085,7 +17115,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "20 min old against a 300 min contract",
+   "why": "1 min old against a 300 min contract",
    "gap": null
   },
   {
@@ -17100,7 +17130,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "16 min old against a 45 min contract",
+   "why": "9 min old against a 45 min contract",
    "gap": null
   },
   {
@@ -18240,7 +18270,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "48 file(s) written in 24 h",
+   "why": "50 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -18255,7 +18285,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "49 file(s) written in 24 h",
+   "why": "51 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -18270,7 +18300,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 109 h ago",
+   "why": "last write 110 h ago",
    "gap": 0.15
   },
   {
@@ -18285,7 +18315,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "4 file(s) written in 24 h",
+   "why": "5 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -18315,7 +18345,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 464 h ago",
+   "why": "last write 465 h ago",
    "gap": 0.15
   },
   {
@@ -18330,7 +18360,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "35 file(s) written in 24 h",
+   "why": "37 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -18345,7 +18375,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 90 h ago",
+   "why": "last write 91 h ago",
    "gap": 0.15
   },
   {
@@ -18360,7 +18390,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 90 h ago",
+   "why": "last write 91 h ago",
    "gap": 0.15
   },
   {
@@ -18375,14 +18405,14 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 550 h ago",
+   "why": "last write 551 h ago",
    "gap": 0.15
   },
   {
    "metric": "producer.arxiv_qfin",
    "value": {
     "kind": "seat",
-    "status": "STALE",
+    "status": "DEAD",
     "runs": null,
     "ok": null,
     "rows_out": null,
@@ -18390,7 +18420,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 72 h ago",
+   "why": "last write 73 h ago",
    "gap": 0.15
   },
   {
@@ -18405,7 +18435,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "24 file(s) written in 24 h",
+   "why": "25 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -18435,7 +18465,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "23 file(s) written in 24 h",
+   "why": "24 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -18450,7 +18480,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 1166 h ago",
+   "why": "last write 1167 h ago",
    "gap": 0.15
   },
   {
@@ -18465,7 +18495,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 83 h ago",
+   "why": "last write 84 h ago",
    "gap": 0.15
   },
   {
@@ -18495,14 +18525,14 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 1531 h ago",
+   "why": "last write 1533 h ago",
    "gap": 0.15
   },
   {
    "metric": "producer.bis_speeches",
    "value": {
     "kind": "seat",
-    "status": "STALE",
+    "status": "DEAD",
     "runs": null,
     "ok": null,
     "rows_out": null,
@@ -18510,7 +18540,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 72 h ago",
+   "why": "last write 73 h ago",
    "gap": 0.15
   },
   {
@@ -18525,7 +18555,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 1728 h ago",
+   "why": "last write 1729 h ago",
    "gap": 0.15
   },
   {
@@ -18585,7 +18615,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 30 h ago",
+   "why": "last write 31 h ago",
    "gap": 0.15
   },
   {
@@ -18615,7 +18645,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 564 h ago",
+   "why": "last write 565 h ago",
    "gap": 0.15
   },
   {
@@ -18630,7 +18660,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "49 file(s) written in 24 h",
+   "why": "51 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -18645,7 +18675,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "48 file(s) written in 24 h",
+   "why": "51 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -18660,7 +18690,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 78 h ago",
+   "why": "last write 79 h ago",
    "gap": 0.15
   },
   {
@@ -18682,7 +18712,7 @@
    "metric": "producer.collective2",
    "value": {
     "kind": "seat",
-    "status": "STALE",
+    "status": "DEAD",
     "runs": null,
     "ok": null,
     "rows_out": null,
@@ -18690,7 +18720,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 72 h ago",
+   "why": "last write 73 h ago",
    "gap": 0.15
   },
   {
@@ -18780,7 +18810,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "48 file(s) written in 24 h",
+   "why": "50 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -18795,7 +18825,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "48 file(s) written in 24 h",
+   "why": "50 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -18810,7 +18840,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 505 h ago",
+   "why": "last write 506 h ago",
    "gap": 0.15
   },
   {
@@ -18825,7 +18855,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "3 file(s) written in 24 h",
+   "why": "4 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -18847,7 +18877,7 @@
    "metric": "producer.darwinex",
    "value": {
     "kind": "seat",
-    "status": "STALE",
+    "status": "DEAD",
     "runs": null,
     "ok": null,
     "rows_out": null,
@@ -18855,7 +18885,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 72 h ago",
+   "why": "last write 73 h ago",
    "gap": 0.15
   },
   {
@@ -18915,7 +18945,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "20 file(s) written in 24 h",
+   "why": "21 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -18945,7 +18975,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "121 file(s) written in 24 h",
+   "why": "129 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -18975,7 +19005,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 80 h ago",
+   "why": "last write 81 h ago",
    "gap": 0.15
   },
   {
@@ -18990,7 +19020,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 90 h ago",
+   "why": "last write 91 h ago",
    "gap": 0.15
   },
   {
@@ -19005,7 +19035,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "49 file(s) written in 24 h",
+   "why": "51 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -19020,7 +19050,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 1603 h ago",
+   "why": "last write 1604 h ago",
    "gap": 0.15
   },
   {
@@ -19095,7 +19125,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 564 h ago",
+   "why": "last write 565 h ago",
    "gap": 0.15
   },
   {
@@ -19125,7 +19155,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 90 h ago",
+   "why": "last write 91 h ago",
    "gap": 0.15
   },
   {
@@ -19140,7 +19170,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "49 file(s) written in 24 h",
+   "why": "51 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -19162,7 +19192,7 @@
    "metric": "producer.ff_calendar_vintage",
    "value": {
     "kind": "seat",
-    "status": "STALE",
+    "status": "DEAD",
     "runs": null,
     "ok": null,
     "rows_out": null,
@@ -19170,7 +19200,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 72 h ago",
+   "why": "last write 73 h ago",
    "gap": 0.15
   },
   {
@@ -19215,7 +19245,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 1603 h ago",
+   "why": "last write 1604 h ago",
    "gap": 0.15
   },
   {
@@ -19230,14 +19260,14 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "49 file(s) written in 24 h",
+   "why": "51 file(s) written in 24 h",
    "gap": null
   },
   {
    "metric": "producer.forexpeacearmy",
    "value": {
     "kind": "seat",
-    "status": "STALE",
+    "status": "DEAD",
     "runs": null,
     "ok": null,
     "rows_out": null,
@@ -19245,14 +19275,14 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 72 h ago",
+   "why": "last write 73 h ago",
    "gap": 0.15
   },
   {
    "metric": "producer.forextsd_cdx",
    "value": {
     "kind": "seat",
-    "status": "STALE",
+    "status": "DEAD",
     "runs": null,
     "ok": null,
     "rows_out": null,
@@ -19260,7 +19290,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 72 h ago",
+   "why": "last write 73 h ago",
    "gap": 0.15
   },
   {
@@ -19275,7 +19305,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "31 file(s) written in 24 h",
+   "why": "35 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -19305,7 +19335,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 1479 h ago",
+   "why": "last write 1480 h ago",
    "gap": 0.15
   },
   {
@@ -19342,7 +19372,7 @@
    "metric": "producer.fxblue",
    "value": {
     "kind": "seat",
-    "status": "STALE",
+    "status": "DEAD",
     "runs": null,
     "ok": null,
     "rows_out": null,
@@ -19350,7 +19380,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 72 h ago",
+   "why": "last write 73 h ago",
    "gap": 0.15
   },
   {
@@ -19365,7 +19395,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 1728 h ago",
+   "why": "last write 1729 h ago",
    "gap": 0.15
   },
   {
@@ -19380,7 +19410,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "48 file(s) written in 24 h",
+   "why": "50 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -19402,7 +19432,7 @@
    "metric": "producer.github_topics",
    "value": {
     "kind": "seat",
-    "status": "STALE",
+    "status": "DEAD",
     "runs": null,
     "ok": null,
     "rows_out": null,
@@ -19410,7 +19440,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 72 h ago",
+   "why": "last write 73 h ago",
    "gap": 0.15
   },
   {
@@ -19425,14 +19455,14 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 100 h ago",
+   "why": "last write 101 h ago",
    "gap": 0.15
   },
   {
    "metric": "producer.global_frontier",
    "value": {
     "kind": "seat",
-    "status": "STALE",
+    "status": "DEAD",
     "runs": null,
     "ok": null,
     "rows_out": null,
@@ -19440,7 +19470,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 72 h ago",
+   "why": "last write 73 h ago",
    "gap": 0.15
   },
   {
@@ -19470,7 +19500,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "49 file(s) written in 24 h",
+   "why": "51 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -19485,7 +19515,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "24 file(s) written in 24 h",
+   "why": "26 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -19500,7 +19530,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 1807 h ago",
+   "why": "last write 1808 h ago",
    "gap": 0.15
   },
   {
@@ -19515,7 +19545,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 1603 h ago",
+   "why": "last write 1604 h ago",
    "gap": 0.15
   },
   {
@@ -19560,7 +19590,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 90 h ago",
+   "why": "last write 91 h ago",
    "gap": 0.15
   },
   {
@@ -19575,7 +19605,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "49 file(s) written in 24 h",
+   "why": "51 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -19650,7 +19680,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 369 h ago",
+   "why": "last write 370 h ago",
    "gap": 0.15
   },
   {
@@ -19665,7 +19695,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "48 file(s) written in 24 h",
+   "why": "51 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -19680,7 +19710,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 100 h ago",
+   "why": "last write 101 h ago",
    "gap": 0.15
   },
   {
@@ -19695,7 +19725,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 118 h ago",
+   "why": "last write 119 h ago",
    "gap": 0.15
   },
   {
@@ -19710,7 +19740,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 110 h ago",
+   "why": "last write 111 h ago",
    "gap": 0.15
   },
   {
@@ -19725,7 +19755,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 347 h ago",
+   "why": "last write 348 h ago",
    "gap": 0.15
   },
   {
@@ -19740,7 +19770,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 90 h ago",
+   "why": "last write 91 h ago",
    "gap": 0.15
   },
   {
@@ -19755,7 +19785,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 1531 h ago",
+   "why": "last write 1532 h ago",
    "gap": 0.15
   },
   {
@@ -19770,7 +19800,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 83 h ago",
+   "why": "last write 84 h ago",
    "gap": 0.15
   },
   {
@@ -19800,7 +19830,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 81 h ago",
+   "why": "last write 82 h ago",
    "gap": 0.15
   },
   {
@@ -19837,16 +19867,16 @@
    "metric": "producer.microstructure",
    "value": {
     "kind": "seat",
-    "status": "DEAD",
+    "status": "OK",
     "runs": null,
     "ok": null,
     "rows_out": null,
     "last_ok": null
    },
    "target": "OK within its window",
-   "status": "BELOW",
-   "why": "last write 94 h ago",
-   "gap": 0.15
+   "status": "OK",
+   "why": "1 file(s) written in 24 h",
+   "gap": null
   },
   {
    "metric": "producer.minfx_jp",
@@ -19860,7 +19890,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 1603 h ago",
+   "why": "last write 1604 h ago",
    "gap": 0.15
   },
   {
@@ -19935,7 +19965,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 154 h ago",
+   "why": "last write 155 h ago",
    "gap": 0.15
   },
   {
@@ -19950,7 +19980,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 1728 h ago",
+   "why": "last write 1729 h ago",
    "gap": 0.15
   },
   {
@@ -19965,7 +19995,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 1728 h ago",
+   "why": "last write 1729 h ago",
    "gap": 0.15
   },
   {
@@ -19980,14 +20010,14 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 1728 h ago",
+   "why": "last write 1729 h ago",
    "gap": 0.15
   },
   {
    "metric": "producer.mql5_signals",
    "value": {
     "kind": "seat",
-    "status": "STALE",
+    "status": "DEAD",
     "runs": null,
     "ok": null,
     "rows_out": null,
@@ -19995,14 +20025,14 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 72 h ago",
+   "why": "last write 73 h ago",
    "gap": 0.15
   },
   {
    "metric": "producer.mql5_survivors",
    "value": {
     "kind": "seat",
-    "status": "STALE",
+    "status": "DEAD",
     "runs": null,
     "ok": null,
     "rows_out": null,
@@ -20010,7 +20040,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 72 h ago",
+   "why": "last write 73 h ago",
    "gap": 0.15
   },
   {
@@ -20025,14 +20055,14 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "48 file(s) written in 24 h",
+   "why": "50 file(s) written in 24 h",
    "gap": null
   },
   {
    "metric": "producer.myfxbook_outlook",
    "value": {
     "kind": "seat",
-    "status": "STALE",
+    "status": "DEAD",
     "runs": null,
     "ok": null,
     "rows_out": null,
@@ -20040,7 +20070,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 72 h ago",
+   "why": "last write 73 h ago",
    "gap": 0.15
   },
   {
@@ -20055,7 +20085,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 90 h ago",
+   "why": "last write 91 h ago",
    "gap": 0.15
   },
   {
@@ -20085,7 +20115,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 1603 h ago",
+   "why": "last write 1604 h ago",
    "gap": 0.15
   },
   {
@@ -20145,7 +20175,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 516 h ago",
+   "why": "last write 517 h ago",
    "gap": 0.15
   },
   {
@@ -20175,7 +20205,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "21 file(s) written in 24 h",
+   "why": "22 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -20190,14 +20220,14 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 1531 h ago",
+   "why": "last write 1532 h ago",
    "gap": 0.15
   },
   {
    "metric": "producer.quant_se",
    "value": {
     "kind": "seat",
-    "status": "STALE",
+    "status": "DEAD",
     "runs": null,
     "ok": null,
     "rows_out": null,
@@ -20205,7 +20235,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 72 h ago",
+   "why": "last write 73 h ago",
    "gap": 0.15
   },
   {
@@ -20220,23 +20250,23 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "49 file(s) written in 24 h",
+   "why": "51 file(s) written in 24 h",
    "gap": null
   },
   {
    "metric": "producer.rea_clone",
    "value": {
     "kind": "seat",
-    "status": "OK",
+    "status": "STALE",
     "runs": null,
     "ok": null,
     "rows_out": null,
     "last_ok": null
    },
    "target": "OK within its window",
-   "status": "OK",
-   "why": "1 file(s) written in 24 h",
-   "gap": null
+   "status": "BELOW",
+   "why": "last write 24 h ago",
+   "gap": 0.15
   },
   {
    "metric": "producer.readitrades_africa",
@@ -20250,7 +20280,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 90 h ago",
+   "why": "last write 91 h ago",
    "gap": 0.15
   },
   {
@@ -20280,7 +20310,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "49 file(s) written in 24 h",
+   "why": "51 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -20302,7 +20332,7 @@
    "metric": "producer.regional_survivors",
    "value": {
     "kind": "seat",
-    "status": "STALE",
+    "status": "DEAD",
     "runs": null,
     "ok": null,
     "rows_out": null,
@@ -20310,7 +20340,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 72 h ago",
+   "why": "last write 73 h ago",
    "gap": 0.15
   },
   {
@@ -20385,7 +20415,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 90 h ago",
+   "why": "last write 91 h ago",
    "gap": 0.15
   },
   {
@@ -20400,7 +20430,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 1479 h ago",
+   "why": "last write 1480 h ago",
    "gap": 0.15
   },
   {
@@ -20415,7 +20445,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 93 h ago",
+   "why": "last write 94 h ago",
    "gap": 0.15
   },
   {
@@ -20430,7 +20460,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "23 file(s) written in 24 h",
+   "why": "24 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -20445,7 +20475,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "49 file(s) written in 24 h",
+   "why": "51 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -20475,7 +20505,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 90 h ago",
+   "why": "last write 91 h ago",
    "gap": 0.15
   },
   {
@@ -20490,7 +20520,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "48 file(s) written in 24 h",
+   "why": "51 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -20565,7 +20595,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 794 h ago",
+   "why": "last write 795 h ago",
    "gap": 0.15
   },
   {
@@ -20580,7 +20610,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "557 file(s) written in 24 h",
+   "why": "581 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -20610,7 +20640,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 84 h ago",
+   "why": "last write 85 h ago",
    "gap": 0.15
   },
   {
@@ -20625,7 +20655,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 90 h ago",
+   "why": "last write 91 h ago",
    "gap": 0.15
   },
   {
@@ -20640,14 +20670,14 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "49 file(s) written in 24 h",
+   "why": "51 file(s) written in 24 h",
    "gap": null
   },
   {
    "metric": "producer.tradingview_scripts",
    "value": {
     "kind": "seat",
-    "status": "STALE",
+    "status": "DEAD",
     "runs": null,
     "ok": null,
     "rows_out": null,
@@ -20655,7 +20685,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 72 h ago",
+   "why": "last write 73 h ago",
    "gap": 0.15
   },
   {
@@ -20670,7 +20700,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 1734 h ago",
+   "why": "last write 1735 h ago",
    "gap": 0.15
   },
   {
@@ -20685,7 +20715,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "16 file(s) written in 24 h",
+   "why": "17 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -20715,7 +20745,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 107 h ago",
+   "why": "last write 108 h ago",
    "gap": 0.15
   },
   {
@@ -20745,7 +20775,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 286 h ago",
+   "why": "last write 287 h ago",
    "gap": 0.15
   },
   {
@@ -20760,7 +20790,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "47 file(s) written in 24 h",
+   "why": "50 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -20775,7 +20805,7 @@
    },
    "target": "OK within its window",
    "status": "OK",
-   "why": "350 file(s) written in 24 h",
+   "why": "365 file(s) written in 24 h",
    "gap": null
   },
   {
@@ -20790,7 +20820,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 1738 h ago",
+   "why": "last write 1739 h ago",
    "gap": 0.15
   },
   {
@@ -20805,7 +20835,7 @@
    },
    "target": "OK within its window",
    "status": "BELOW",
-   "why": "last write 838 h ago",
+   "why": "last write 839 h ago",
    "gap": 0.15
   },
   {
@@ -20821,7 +20851,7 @@
    "value": 185,
    "target": "> 0 and >= floor 181",
    "status": "OK",
-   "why": "19 pass(es) in 24 h",
+   "why": "20 pass(es) in 24 h",
    "gap": null
   },
   {
@@ -20833,11 +20863,43 @@
    "gap": 1.0
   },
   {
-   "metric": "sweeper.funnel",
+   "metric": "sweeper.funnel.judged->verdict",
+   "value": 1.0,
+   "target": ">= 0.980000",
+   "status": "OK",
+   "why": "232792 -> 232792; leaks {\"BUDGET_DEFERRED\": 933, \"BUILD_FAILED\": 1139, \"NO_STATUS\": 110413}",
+   "gap": null
+  },
+  {
+   "metric": "sweeper.funnel.verdict->pass",
+   "value": 0.003832,
+   "target": ">= 0.005662",
+   "status": "BELOW",
+   "why": "232792 -> 892; leaks {}",
+   "gap": 0.9962
+  },
+  {
+   "metric": "sweeper.funnel.pass->certificate",
+   "value": 0.881166,
+   "target": ">= 0.976969",
+   "status": "BELOW",
+   "why": "892 -> 786; leaks {\"BANNED_FAMILY\": 7, \"RETIRED_AFTER_CERTIFICATION\": 6, \"UNEXPLAINED\": 93}",
+   "gap": 0.1188
+  },
+  {
+   "metric": "sweeper.funnel.certificate->forward_clock",
+   "value": 7.991094,
+   "target": ">= 53.812500",
+   "status": "BELOW",
+   "why": "786 -> 6281; leaks {\"CLOCKLESS\": 0, \"NOT_ACCRUING\": 3168}",
+   "gap": 0.0
+  },
+  {
+   "metric": "sweeper.depth.per_ground",
    "value": null,
-   "target": "per-stage rates",
+   "target": "depth % per ground",
    "status": "UNMEASURED",
-   "why": "CONVERSION_FUNNEL.json missing",
+   "why": "UNMEASURED: no organ records archive coverage per ground yet (pages/threads mined vs available); the forests report only new vs duplicate claims",
    "gap": null
   },
   {
@@ -21032,19 +21094,19 @@
   },
   {
    "metric": "paperclip.rows_day",
-   "value": 132,
+   "value": 127,
    "target": ">= 149 (rising floor)",
    "status": "BELOW",
-   "why": "judge-bound rows minted in 24 h; status OK; runs 260; by ground {'github': 213, 'gitee': 1, 'gitlab': 9, 'huggingface': 68}",
-   "gap": 0.1139
+   "why": "judge-bound rows minted in 24 h; status OK; runs 260; by ground {'github': 187, 'gitlab': 9, 'huggingface': 62, 'gitee': 1}",
+   "gap": 0.1474
   },
   {
    "metric": "paperclip.repos_read_day",
-   "value": 291,
+   "value": 259,
    "target": ">= 414 (rising floor)",
    "status": "BELOW",
-   "why": "public repositories read in 24 h; status OK; runs 260; by ground {'github': 213, 'gitee': 1, 'gitlab': 9, 'huggingface': 68}",
-   "gap": 0.2964
+   "why": "public repositories read in 24 h; status OK; runs 260; by ground {'github': 187, 'gitlab': 9, 'huggingface': 62, 'gitee': 1}",
+   "gap": 0.3737
   },
   {
    "metric": "paperclip.evolution",
@@ -21068,7 +21130,7 @@
     },
     "arms": {
      "prompt": {
-      "best": "p_filters~2",
+      "best": "p_filters",
       "signal": "compiler",
       "active": 6,
       "retired": [],
@@ -21101,7 +21163,7 @@
    "value": 111,
    "target": ">= 109 (rising floor)",
    "status": "OK",
-   "why": "strategy code -> rule_builder recipes the compiler's own compile_row rescreened as EXACT_RECIPE and wrote to the seat in 24 h (deterministic 108, LLM 3); repos 44, files 353, recipes read deterministically 217, LLM calls 172 (57 failed), compile failures 0, paper repos 0; transfer variants 1190; novelty twins dropped 13",
+   "why": "strategy code -> rule_builder recipes the compiler's own compile_row rescreened as EXACT_RECIPE and wrote to the seat in 24 h (deterministic 108, LLM 3); repos 44, files 355, recipes read deterministically 218, LLM calls 173 (57 failed), compile failures 0, paper repos 0; transfer variants 1190; novelty twins dropped 13",
    "gap": null
   },
   {
@@ -21160,7 +21222,7 @@
   {
    "metric": "paperclip.repair",
    "value": {
-    "below_passes": 5,
+    "below_passes": 6,
     "actions": [
      "successor ground for gitee",
      "escalated to the digest for a fix run (successor producer)"
@@ -21168,12 +21230,12 @@
    },
    "target": "below floor -> repaired the same pass",
    "status": "OK",
-   "why": "pass 432.3 s > 300 s cadence (IgnoreNew drops runs); gitee dark -> reads moved to github",
+   "why": "gitee dark -> reads moved to github",
    "gap": null
   },
   {
    "metric": "source_civ.report_fresh",
-   "value": 18.6,
+   "value": 4.0,
    "target": "< 120 min (MT5-SourceCiv every minute)",
    "status": "OK",
    "why": "reports/SOURCE_CIVILIZATIONS.json age in minutes",
@@ -21184,7 +21246,7 @@
    "value": 1830,
    "target": ">= 1793 per day (ratchet)",
    "status": "OK",
-   "why": "new registry discoveries minted in 24 h; 172 passes written in 24 h; evolution judge: LIVE",
+   "why": "new registry discoveries minted in 24 h; 180 passes written in 24 h; evolution judge: LIVE",
    "gap": null
   },
   {
@@ -21192,16 +21254,16 @@
    "value": 1436,
    "target": ">= 1407 per day (ratchet)",
    "status": "OK",
-   "why": "new descendant cells donated to the discovery compiler, 24 h; 172 passes written in 24 h; evolution judge: LIVE",
+   "why": "new descendant cells donated to the discovery compiler, 24 h; 180 passes written in 24 h; evolution judge: LIVE",
    "gap": null
   },
   {
    "metric": "pass_job.J01",
    "value": {
     "status": "OK",
-    "last_ok": "2026-12-06T04:13:29+00:00",
+    "last_ok": "2026-12-06T05:13:46+00:00",
     "outputs_age_h": {
-     "board_state.json": 0.33
+     "board_state.json": 0.5
     }
    },
    "target": "OK every 1.0 h",
@@ -21213,9 +21275,9 @@
    "metric": "pass_job.J02",
    "value": {
     "status": "OK",
-    "last_ok": "2026-12-06T04:16:50+00:00",
+    "last_ok": "2026-12-06T05:23:30+00:00",
     "outputs_age_h": {
-     "RULE_ENFORCEMENT.json": 0.28
+     "RULE_ENFORCEMENT.json": 0.33
     }
    },
    "target": "OK every 1.0 h",
@@ -21227,9 +21289,9 @@
    "metric": "pass_job.J03",
    "value": {
     "status": "OK",
-    "last_ok": "2026-12-06T03:43:30+00:00",
+    "last_ok": "2026-12-06T04:43:55+00:00",
     "outputs_age_h": {
-     "COMPONENT_STATE.json": 0.33
+     "COMPONENT_STATE.json": 0.49
     }
    },
    "target": "OK every 1.0 h",
@@ -21243,7 +21305,7 @@
     "status": "OK",
     "last_ok": "2026-12-06T01:33:46+00:00",
     "outputs_age_h": {
-     "DEEP_READ_COUNTS.json": 2.99
+     "DEEP_READ_COUNTS.json": 4.16
     }
    },
    "target": "OK every 6.0 h",
@@ -21257,7 +21319,7 @@
     "status": "OK",
     "last_ok": "2026-12-06T01:34:10+00:00",
     "outputs_age_h": {
-     "NUMBER_VERIFY.json": 2.99
+     "NUMBER_VERIFY.json": 4.15
     }
    },
    "target": "OK every 6.0 h",
@@ -21271,7 +21333,7 @@
     "status": "OK",
     "last_ok": "2026-12-05T07:07:47+00:00",
     "outputs_age_h": {
-     "UNUSED_SWEEP.json": 0.28
+     "UNUSED_SWEEP.json": 0.49
     }
    },
    "target": "OK every 24.0 h",
@@ -21283,7 +21345,7 @@
    "metric": "pass_job.J07",
    "value": {
     "status": "OK",
-    "last_ok": "2026-12-06T03:43:55+00:00",
+    "last_ok": "2026-12-06T04:44:14+00:00",
     "outputs_age_h": {
      "ACCOUNT_TRADES.json": 0.03
     }
@@ -21299,8 +21361,8 @@
     "status": "OK",
     "last_ok": "2026-12-06T01:34:25+00:00",
     "outputs_age_h": {
-     "LAB_STATUS.json": 0.33,
-     "OPEN_ASKS_3D.json": 0.33
+     "LAB_STATUS.json": 0.49,
+     "OPEN_ASKS_3D.json": 0.49
     }
    },
    "target": "OK every 6.0 h",
@@ -21312,9 +21374,9 @@
    "metric": "pass_job.J09",
    "value": {
     "status": "OK",
-    "last_ok": "2026-12-06T03:43:56+00:00",
+    "last_ok": "2026-12-06T04:44:15+00:00",
     "outputs_age_h": {
-     "DASHBOARD_CHECK.json": 0.33
+     "DASHBOARD_CHECK.json": 0.49
     }
    },
    "target": "OK every 1.0 h",
@@ -21328,7 +21390,7 @@
     "status": "OK",
     "last_ok": "2026-12-06T01:35:12+00:00",
     "outputs_age_h": {
-     "LENS_RUN.json": 2.97
+     "LENS_RUN.json": 4.14
     }
    },
    "target": "OK every 6.0 h",
@@ -21342,7 +21404,7 @@
     "status": "OK",
     "last_ok": "2026-12-05T07:08:13+00:00",
     "outputs_age_h": {
-     "ASK_LEDGER.md": 0.01
+     "ASK_LEDGER.md": 0.18
     }
    },
    "target": "OK every 24.0 h",
@@ -21356,7 +21418,7 @@
     "status": "OK",
     "last_ok": "2026-12-05T07:09:05+00:00",
     "outputs_age_h": {
-     "ZUCK_CLASSES.json": 0.33
+     "ZUCK_CLASSES.json": 0.49
     }
    },
    "target": "OK every 24.0 h",
@@ -21368,14 +21430,14 @@
    "metric": "pass_job.J13",
    "value": {
     "status": "STALE_OUTPUT",
-    "last_ok": "2026-12-06T03:53:30+00:00",
+    "last_ok": "2026-12-06T04:53:31+00:00",
     "outputs_age_h": {
-     "RUNNER_TWINS.json": 4.47
+     "RUNNER_TWINS.json": 5.63
     }
    },
    "target": "OK every 1.0 h",
    "status": "BELOW",
-   "why": "runner twins, loss-brain freshness: output older than 2.5x cadence: {'RUNNER_TWINS.json': 4.47}",
+   "why": "runner twins, loss-brain freshness: output older than 2.5x cadence: {'RUNNER_TWINS.json': 5.63}",
    "gap": 0.4
   },
   {
@@ -21396,27 +21458,27 @@
   },
   {
    "metric": "rea.lanes_live",
-   "value": "7/10",
+   "value": "6/10",
    "target": "every legal lane live",
-   "status": "OK",
+   "status": "BELOW",
    "why": "REA.json (Quant-REA); decompiling and paid feeds stay CLOSED by design",
-   "gap": null
+   "gap": 0.5
   },
   {
    "metric": "rea.cloned_strategies_day",
-   "value": 3,
+   "value": 0,
    "target": ">= 1 per day",
-   "status": "OK",
+   "status": "BELOW",
    "why": "rules inferred from public trade histories, per day",
-   "gap": null
+   "gap": 1.0
   },
   {
    "metric": "factory.cells_generated_24h",
-   "value": 199012,
+   "value": 209432,
    "target": ">= 1000000",
    "status": "BELOW",
    "why": "EDGE_FACTORY.json (Quant-EdgeFactory)",
-   "gap": 0.801
+   "gap": 0.7906
   },
   {
    "metric": "factory.cells_judged_24h",
@@ -21446,7 +21508,7 @@
    "metric": "generator.genetic_programming_over_formulas_gplear",
    "value": {
     "status": "LIVE",
-    "cells_24h": 7,
+    "cells_24h": 8,
     "survivors_24h": 0,
     "unique_families": 1
    },
@@ -21550,7 +21612,7 @@
    "metric": "generator.reinforcement_learning_formula_generatio",
    "value": {
     "status": "LIVE",
-    "cells_24h": 346,
+    "cells_24h": 366,
     "survivors_24h": 2,
     "unique_families": 1
    },
@@ -21563,7 +21625,7 @@
    "metric": "generator.gplearn_symbolictransformer_over_publish",
    "value": {
     "status": "LIVE",
-    "cells_24h": 159,
+    "cells_24h": 165,
     "survivors_24h": 1,
     "unique_families": 1
    },
@@ -21602,7 +21664,7 @@
    "metric": "generator.llm_proposed_expressions_and_ideas_rd_ag",
    "value": {
     "status": "LIVE",
-    "cells_24h": 387,
+    "cells_24h": 393,
     "survivors_24h": 2,
     "unique_families": 31
    },
@@ -21615,7 +21677,7 @@
    "metric": "generator.paper_forum_video_claim_mining_every_lan",
    "value": {
     "status": "LIVE",
-    "cells_24h": 18576,
+    "cells_24h": 19350,
     "survivors_24h": 5,
     "unique_families": 13
    },
@@ -21888,8 +21950,8 @@
    "metric": "generator.broker_factor_report_replication_as_publ",
    "value": {
     "status": "LIVE",
-    "cells_24h": 3304,
-    "survivors_24h": 15,
+    "cells_24h": 3704,
+    "survivors_24h": 16,
     "unique_families": 1
    },
    "target": "LIVE and producing cells",
@@ -21914,7 +21976,7 @@
    "metric": "generator.barra_cne5_cne6_style_factor_tilts_momen",
    "value": {
     "status": "LIVE",
-    "cells_24h": 12252,
+    "cells_24h": 16336,
     "survivors_24h": 0,
     "unique_families": 7
    },
@@ -21927,7 +21989,7 @@
    "metric": "generator.short_term_reversal_and_momentum_crossov",
    "value": {
     "status": "PARTIAL",
-    "cells_24h": null,
+    "cells_24h": 0,
     "survivors_24h": null,
     "unique_families": null
    },
@@ -21992,8 +22054,8 @@
    "metric": "generator.worldquant_alpha101_as_published_cross_s",
    "value": {
     "status": "LIVE",
-    "cells_24h": 3304,
-    "survivors_24h": 15,
+    "cells_24h": 3704,
+    "survivors_24h": 16,
     "unique_families": 1
    },
    "target": "LIVE and producing cells",
@@ -22121,7 +22183,7 @@
   {
    "metric": "generator.value_carry_momentum_everywhere_time_ser",
    "value": {
-    "status": "PARTIAL",
+    "status": "LIVE",
     "cells_24h": 0,
     "survivors_24h": null,
     "unique_families": null
@@ -22200,7 +22262,7 @@
    "metric": "generator.cross_method_combiner_rule_x_volatility_",
    "value": {
     "status": "LIVE",
-    "cells_24h": 5239,
+    "cells_24h": 5248,
     "survivors_24h": 0,
     "unique_families": 1
    },
@@ -22239,7 +22301,7 @@
    "metric": "generator.llm_swarm_lens_steered_ideas_from_every_",
    "value": {
     "status": "LIVE",
-    "cells_24h": 3101,
+    "cells_24h": 3234,
     "survivors_24h": 0,
     "unique_families": 37
    },
@@ -22252,7 +22314,7 @@
    "metric": "generator.other_donating_seats_no_generator_method",
    "value": {
     "status": "LIVE",
-    "cells_24h": 144025,
+    "cells_24h": 149012,
     "survivors_24h": null,
     "unique_families": 118
    },
@@ -22264,9 +22326,9 @@
   {
    "metric": "sweeper.region.africa",
    "value": {
-    "age_h": 0.7,
+    "age_h": 0.6,
     "grounds": 250,
-    "new_claims": 0,
+    "new_claims": 2,
     "languages": [
      "en",
      "ar",
@@ -22278,15 +22340,15 @@
    },
    "target": "report < 6 h; grounds >= 257",
    "status": "BELOW",
-   "why": "MT5-Forest-Africa: 0 new claims, 287 duplicates last pass",
-   "gap": 0.028
+   "why": "MT5-Forest-Africa: 2 new claims, 286 duplicates last pass",
+   "gap": 0.0248
   },
   {
    "metric": "sweeper.region.asean",
    "value": {
-    "age_h": 1.0,
-    "grounds": 144,
-    "new_claims": 0,
+    "age_h": 0.0,
+    "grounds": 157,
+    "new_claims": 2,
     "languages": [
      "en",
      "vi",
@@ -22298,13 +22360,13 @@
    },
    "target": "report < 6 h; grounds >= 162",
    "status": "BELOW",
-   "why": "MT5-Forest-Asean: 0 new claims, 220 duplicates last pass",
-   "gap": 0.0427
+   "why": "MT5-Forest-Asean: 2 new claims, 221 duplicates last pass",
+   "gap": 0.0016
   },
   {
    "metric": "sweeper.region.china",
    "value": {
-    "age_h": 0.3,
+    "age_h": 1.3,
     "grounds": 141,
     "new_claims": 5,
     "languages": [
@@ -22322,8 +22384,8 @@
   {
    "metric": "sweeper.region.europe",
    "value": {
-    "age_h": 0.4,
-    "grounds": 166,
+    "age_h": 0.1,
+    "grounds": 178,
     "new_claims": 0,
     "languages": [
      "en",
@@ -22336,29 +22398,29 @@
    },
    "target": "report < 6 h; grounds >= 183",
    "status": "BELOW",
-   "why": "MT5-Forest-Europe: 0 new claims, 239 duplicates last pass",
-   "gap": 0.0168
+   "why": "MT5-Forest-Europe: 0 new claims, 241 duplicates last pass",
+   "gap": 0.0037
   },
   {
    "metric": "sweeper.region.global_academic_code",
    "value": {
-    "age_h": 1.3,
-    "grounds": 59,
-    "new_claims": 1,
+    "age_h": 0.8,
+    "grounds": 4,
+    "new_claims": 0,
     "languages": [
      "en"
     ]
    },
    "target": "report < 6 h; grounds >= 66",
    "status": "BELOW",
-   "why": "MT5-Forest-GlobalAcademicCode: 1 new claims, 110 duplicates last pass",
-   "gap": 0.0554
+   "why": "MT5-Forest-GlobalAcademicCode: 0 new claims, 4 duplicates last pass",
+   "gap": 0.0342
   },
   {
    "metric": "sweeper.region.global_macro",
    "value": {
-    "age_h": 1.0,
-    "grounds": 50,
+    "age_h": 0.5,
+    "grounds": 64,
     "new_claims": 0,
     "languages": [
      "en",
@@ -22371,13 +22433,13 @@
    },
    "target": "report < 6 h; grounds >= 69",
    "status": "BELOW",
-   "why": "MT5-Forest-GlobalMacro: 0 new claims, 100 duplicates last pass",
-   "gap": 0.0409
+   "why": "MT5-Forest-GlobalMacro: 0 new claims, 111 duplicates last pass",
+   "gap": 0.0203
   },
   {
    "metric": "sweeper.region.global_market_data",
    "value": {
-    "age_h": 0.8,
+    "age_h": 0.3,
     "grounds": 29,
     "new_claims": 0,
     "languages": [
@@ -22387,28 +22449,28 @@
    "target": "report < 6 h; grounds >= 36",
    "status": "BELOW",
    "why": "MT5-Forest-GlobalMarketData: 0 new claims, 82 duplicates last pass",
-   "gap": 0.0329
+   "gap": 0.0129
   },
   {
    "metric": "sweeper.region.global_physical_data",
    "value": {
-    "age_h": 1.1,
+    "age_h": 0.6,
     "grounds": 33,
-    "new_claims": 0,
+    "new_claims": 1,
     "languages": [
      "en"
     ]
    },
    "target": "report < 6 h; grounds >= 50",
    "status": "BELOW",
-   "why": "MT5-Forest-GlobalPhysicalData: 0 new claims, 86 duplicates last pass",
-   "gap": 0.0446
+   "why": "MT5-Forest-GlobalPhysicalData: 1 new claims, 85 duplicates last pass",
+   "gap": 0.023
   },
   {
    "metric": "sweeper.region.global_web",
    "value": {
-    "age_h": 1.3,
-    "grounds": 45,
+    "age_h": 0.9,
+    "grounds": 12,
     "new_claims": 0,
     "languages": [
      "en"
@@ -22416,13 +22478,13 @@
    },
    "target": "report < 6 h; grounds >= 55",
    "status": "BELOW",
-   "why": "MT5-Forest-GlobalWeb: 0 new claims, 97 duplicates last pass",
-   "gap": 0.0543
+   "why": "MT5-Forest-GlobalWeb: 0 new claims, 12 duplicates last pass",
+   "gap": 0.0359
   },
   {
    "metric": "sweeper.region.japan",
    "value": {
-    "age_h": 0.5,
+    "age_h": 0.2,
     "grounds": 39,
     "new_claims": 3,
     "languages": [
@@ -22432,27 +22494,27 @@
    "target": "report < 6 h; grounds >= 41",
    "status": "BELOW",
    "why": "MT5-Forest-Japan: 3 new claims, 85 duplicates last pass",
-   "gap": 0.0217
+   "gap": 0.01
   },
   {
    "metric": "sweeper.region.korea",
    "value": {
-    "age_h": 0.5,
-    "grounds": 35,
-    "new_claims": 0,
+    "age_h": 0.3,
+    "grounds": 47,
+    "new_claims": 4,
     "languages": [
      "ko"
     ]
    },
    "target": "report < 6 h; grounds >= 47",
    "status": "BELOW",
-   "why": "MT5-Forest-Korea: 0 new claims, 87 duplicates last pass",
-   "gap": 0.0197
+   "why": "MT5-Forest-Korea: 4 new claims, 92 duplicates last pass",
+   "gap": 0.0116
   },
   {
    "metric": "sweeper.region.latam",
    "value": {
-    "age_h": 0.4,
+    "age_h": 0.2,
     "grounds": 191,
     "new_claims": 0,
     "languages": [
@@ -22466,14 +22528,14 @@
    "target": "report < 6 h; grounds >= 192",
    "status": "BELOW",
    "why": "MT5-Forest-Latam: 0 new claims, 270 duplicates last pass",
-   "gap": 0.0181
+   "gap": 0.0072
   },
   {
    "metric": "sweeper.region.mena",
    "value": {
-    "age_h": 0.7,
-    "grounds": 213,
-    "new_claims": 1,
+    "age_h": 0.3,
+    "grounds": 212,
+    "new_claims": 0,
     "languages": [
      "ar",
      "tr",
@@ -22485,15 +22547,15 @@
    },
    "target": "report < 6 h; grounds >= 221",
    "status": "BELOW",
-   "why": "MT5-Forest-Mena: 1 new claims, 272 duplicates last pass",
-   "gap": 0.0283
+   "why": "MT5-Forest-Mena: 0 new claims, 273 duplicates last pass",
+   "gap": 0.0144
   },
   {
    "metric": "sweeper.region.north_america",
    "value": {
-    "age_h": 1.1,
-    "grounds": 80,
-    "new_claims": 4,
+    "age_h": 0.9,
+    "grounds": 29,
+    "new_claims": 0,
     "languages": [
      "en",
      "fr"
@@ -22501,15 +22563,15 @@
    },
    "target": "report < 6 h; grounds >= 89",
    "status": "BELOW",
-   "why": "MT5-Forest-NorthAmerica: 4 new claims, 134 duplicates last pass",
-   "gap": 0.046
+   "why": "MT5-Forest-NorthAmerica: 0 new claims, 34 duplicates last pass",
+   "gap": 0.0359
   },
   {
    "metric": "sweeper.region.oceania",
    "value": {
-    "age_h": 0.6,
-    "grounds": 75,
-    "new_claims": 1,
+    "age_h": 0.4,
+    "grounds": 74,
+    "new_claims": 0,
     "languages": [
      "en",
      "tpi",
@@ -22519,14 +22581,14 @@
    },
    "target": "report < 6 h; grounds >= 83",
    "status": "BELOW",
-   "why": "MT5-Forest-Oceania: 1 new claims, 136 duplicates last pass",
-   "gap": 0.0263
+   "why": "MT5-Forest-Oceania: 0 new claims, 137 duplicates last pass",
+   "gap": 0.0167
   },
   {
    "metric": "sweeper.region.onion",
    "value": {
-    "age_h": 0.9,
-    "grounds": 2,
+    "age_h": 0.4,
+    "grounds": 0,
     "new_claims": 0,
     "languages": [
      "en",
@@ -22538,14 +22600,14 @@
     ]
    },
    "target": "report < 6 h; grounds >= 2",
-   "status": "OK",
-   "why": "MT5-Forest-Onion: 0 new claims, 2 duplicates last pass",
-   "gap": null
+   "status": "BELOW",
+   "why": "MT5-Forest-Onion: 0 new claims, 0 duplicates last pass",
+   "gap": 0.0171
   },
   {
    "metric": "sweeper.region.russia_cis",
    "value": {
-    "age_h": 0.4,
+    "age_h": 0.2,
     "grounds": 111,
     "new_claims": 1,
     "languages": [
@@ -22565,8 +22627,8 @@
   {
    "metric": "sweeper.region.south_asia",
    "value": {
-    "age_h": 0.8,
-    "grounds": 105,
+    "age_h": 0.6,
+    "grounds": 106,
     "new_claims": 0,
     "languages": [
      "en",
@@ -22580,7 +22642,7 @@
    "target": "report < 6 h; grounds >= 116",
    "status": "BELOW",
    "why": "MT5-Forest-SouthAsia: 0 new claims, 188 duplicates last pass",
-   "gap": 0.0325
+   "gap": 0.0248
   },
   {
    "metric": "sweeper.regions_live",
@@ -22605,9 +22667,9 @@
    "metric": "sweeper.coverage.country.jp",
    "value": {
     "sources": "15/36",
-    "cells_24h": 1175
+    "cells_24h": 1185
    },
-   "target": "all sources live; cells >= 1152",
+   "target": "all sources live; cells >= 1161",
    "status": "BELOW",
    "why": "ASIA_COVERAGE.json (Chinese commodities, Japan FX, ...)",
    "gap": 0.5833
@@ -22617,7 +22679,7 @@
    "value": 6743,
    "target": ">= 500",
    "status": "OK",
-   "why": "23 sources, 51071 claims -> judge-bound rule variants (Quant-DiscretionaryVariants)",
+   "why": "23 sources, 46866 claims -> judge-bound rule variants (Quant-DiscretionaryVariants)",
    "gap": null
   },
   {
@@ -22647,12 +22709,12 @@
   {
    "metric": "brain.prediction_accuracy",
    "value": {
-    "sweeper": 0.945,
-    "all": 0.945
+    "sweeper": 0.939,
+    "all": 0.939
    },
    "target": ">= 0.5 on scored predictions",
    "status": "UNMEASURED",
-   "why": "329 pending; lesson candidates: 1; scored by component_sweeper",
+   "why": "327 pending; lesson candidates: 1; scored by component_sweeper",
    "gap": 0.5
   },
   {
@@ -22721,7 +22783,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 50.3,
+   "value": 5.2,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",

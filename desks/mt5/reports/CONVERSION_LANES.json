@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 2638.45,
- "generated_utc": "2026-12-06T03:27:40+00:00",
+ "elapsed_s": 476.7,
+ "generated_utc": "2026-12-06T05:42:29+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -113,7 +113,7 @@
    "blocks_written": 2,
    "seats": {
     "deepseek": {
-     "compiled_rows": 20,
+     "compiled_rows": 0,
      "died_of": {
       "DEAD_DATA": 19,
       "DUPLICATE": 3,
@@ -128,7 +128,7 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 20
+     "testable_rows": 0
     },
     "kimi_hunt": {
      "compiled_rows": 0,
@@ -151,11 +151,11 @@
    "accepted": 0,
    "calls": 0,
    "context": {
-    "canonicals": 12,
-    "columns": 28,
+    "canonicals": 0,
+    "columns": 0,
     "status": "READ",
-    "targets": 4,
-    "yields": 53
+    "targets": 0,
+    "yields": 0
    },
    "dropped": {
     "alt_not_offered": 0,
@@ -200,6 +200,7 @@
   },
   "translator": {
    "by_input": {
+    "compiler_prose": 193,
     "registry_sandbox": 1869,
     "sandbox_queue": 108
    },
@@ -207,18 +208,18 @@
    "dropped": {},
    "errors": [],
    "exotic_untradable_set_aside": 1222,
-   "inputs": 1977,
+   "inputs": 2170,
    "lake": "READ",
-   "llm_queue": 1945,
+   "llm_queue": 2138,
    "models": {},
-   "pending": 1945,
+   "pending": 2138,
    "registry": "READ"
   }
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 38,
-   "outputs": 36
+   "inputs": 40,
+   "outputs": 38
   },
   "math_proposer": {
    "dropped": 8,
@@ -237,7 +238,7 @@
   },
   "translator": {
    "dropped": 62,
-   "inputs": 144931,
+   "inputs": 147069,
    "outputs": 0,
    "proposals": 0
   }

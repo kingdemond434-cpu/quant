@@ -1,6 +1,6 @@
 {
  "schema": "backup_state/1",
- "at": "2026-12-06T05:31:10+00:00",
+ "at": "2026-12-06T05:47:44+00:00",
  "host": "vmi3571445",
  "last_backup_at": null,
  "last_restore_drill_at": null,
@@ -28,7 +28,7 @@
  },
  "ops_redundancy": {
   "state": "FAIL",
-  "at": "2026-12-05T18:39:58+00:00",
+  "at": "2026-12-06T05:44:19+00:00",
   "offbox_restore_drill": "PASS"
  },
  "reboot_drill": {
@@ -58,7 +58,7 @@
  },
  "status": "UNMEASURED",
  "page": {
-  "sent": false,
-  "reason": "deduplicated"
+  "sent": true,
+  "delivered": 1
  }
 }
