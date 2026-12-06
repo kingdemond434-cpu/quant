@@ -1,85 +1,85 @@
 {
- "at": "2026-12-06T13:34:22+00:00",
+ "at": "2026-12-06T13:48:22+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=641/991, swarm=31/68, judge=60/99, allocator=21/32, execution=52/72, data=52/78, risk=8/26",
+   "why": "components with at least one measured scoreboard row: miners=642/991, swarm=32/68, judge=63/99, allocator=23/32, execution=54/72, data=51/78, risk=8/26",
    "gap": null
   },
   {
    "metric": "sweeper.component.miners",
    "value": {
-    "ok": 641,
-    "below": 294,
+    "ok": 642,
+    "below": 293,
     "unmeasured": 56
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "component.task.MT5-MoatFence; component.task.MT5-MoatRecorder; producers.producing_share; component.task.MT5-Dept-Intel; component.task.MT5-Dept-Meta; component.task.MT5-Dept-Regions",
-   "gap": 0.2967
+   "gap": 0.2957
   },
   {
    "metric": "sweeper.component.swarm",
    "value": {
-    "ok": 31,
-    "below": 36,
+    "ok": 32,
+    "below": 35,
     "unmeasured": 1
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.modelscope; swarm.provider.nvidia; swarm.provider.zhipu; swarm.ideas_built",
-   "gap": 0.5294
+   "gap": 0.5147
   },
   {
    "metric": "sweeper.component.judge",
    "value": {
-    "ok": 60,
-    "below": 32,
+    "ok": 63,
+    "below": 29,
     "unmeasured": 7
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "convert.cell_types_unsupported; paperclip.judge_survivors_7d; convert.untestable_in; verdicts_first_terminal.1h; judge.testable_share; component.task.MT5-Convert",
-   "gap": 0.3232
+   "why": "convert.cell_types_unsupported; paperclip.judge_survivors_7d; convert.untestable_in; verdicts_first_terminal.1h; judge.testable_share; component.task.MT5-GateAttest",
+   "gap": 0.2929
   },
   {
    "metric": "sweeper.component.allocator",
    "value": {
-    "ok": 21,
-    "below": 7,
+    "ok": 23,
+    "below": 5,
     "unmeasured": 4
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "component.fusion-allocator; component.task.MT5-AllocatorFast; component.task.MT5-E8-AllocatorQuick; component.task.MT5-FTMO-AllocatorQuick; producer.MT5-AllocatorFast; producer.allocator_join",
-   "gap": 0.2188
+   "why": "component.task.MT5-AllocatorFast; component.fusion-allocator; producer.MT5-AllocatorFast; producer.allocator_join; producer.kelly_survival",
+   "gap": 0.1562
   },
   {
    "metric": "sweeper.component.execution",
    "value": {
-    "ok": 52,
-    "below": 8,
+    "ok": 54,
+    "below": 6,
     "unmeasured": 12
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "book_fresh.fusion; component.deploy-live; component.ftmo-executor; component.task.MT5-E8WindowGuard; component.task.MT5-FTMO-Follower; component.task.MT5-Gateway",
-   "gap": 0.1111
+   "why": "book_fresh.fusion; component.deploy-live; component.ftmo-executor; component.task.MT5-Gateway; producer.MT5-GatewayResident; producer.release_identity",
+   "gap": 0.0833
   },
   {
    "metric": "sweeper.component.data",
    "value": {
-    "ok": 52,
-    "below": 22,
+    "ok": 51,
+    "below": 23,
     "unmeasured": 4
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "component.task.MT5-TapeRecord; component.task.MT5-Dept-Data; generator.calendar_and_seasonal_anomalies_turn_of_; generator.money_flow_factors_from_signed_tick_volu; generator.sakata_candlestick_patterns_as_systemati; producer.MT5-Hourly (tick features)",
-   "gap": 0.2821
+   "why": "component.task.MT5-TapeRecord; component.task.MT5-Dept-Data; component.task.MT5-Dept-Macro; generator.calendar_and_seasonal_anomalies_turn_of_; generator.money_flow_factors_from_signed_tick_volu; generator.sakata_candlestick_patterns_as_systemati",
+   "gap": 0.2949
   },
   {
    "metric": "sweeper.component.risk",
@@ -90,7 +90,7 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "component.task.MT5-MoatRecorder-Watchdog; box.disk_queue; component.task.Quant-RiskEngine; component.task.Quant-Watchdog; disk.free_pct; optflow.fx_risk_reversal",
+   "why": "box.disk_queue; component.task.MT5-MoatRecorder-Watchdog; component.task.Quant-RiskEngine; component.task.Quant-Watchdog; disk.free_pct; optflow.fx_risk_reversal",
    "gap": 0.4615
   },
   {
@@ -22860,7 +22860,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 44.6,
+   "value": 58.6,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -22900,7 +22900,7 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 0.0,
+   "value": 4.0,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",

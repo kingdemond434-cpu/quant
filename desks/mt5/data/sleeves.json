@@ -120298,6 +120298,79 @@
         "timeframe": "M15"
       },
       "exec": "family_market"
+    },
+    {
+      "name": "AUDJPY.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
+      "symbol": "AUDJPY",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 32.4h old and its admission scan 45.5h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-06T13:49:07+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDJPY.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
+      "sleeve_id": "9c9e6d2a3184eec6bb33",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 8,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "regime": "low_vol",
+        "session": "asia",
+        "stamp_hour": 1,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "AUDUSD.entry_conditioned.asia@M15#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=US500_session=asia_symbol=GBPNOK",
+      "symbol": "AUDUSD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 32.4h old and its admission scan 45.5h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-06T13:49:10+00:00",
+      "shadow_exp": 0.0,
+      "family": "entry_conditioned",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDUSD.entry_conditioned.asia@M15#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=US500_session=asia_symbol=GBPNOK",
+      "sleeve_id": "4e961da70c885dc51dd4",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "base_family": "overnight_gap_decay",
+        "cond_lookback_d": 5,
+        "cond_sign": -1,
+        "cond_symbol": "US500",
+        "symbol": "GBPNOK",
+        "timeframe": "M15",
+        "session": "asia"
+      },
+      "exec": "family_market"
     }
   ]
 }
