@@ -1,14 +1,58 @@
 {
- "at": "2026-12-06T16:14:36.204462+00:00",
+ "at": "2026-12-06T16:23:04.366095+00:00",
  "partial": true,
- "phase": "panels",
+ "phase": "donated",
  "dry_run": false,
- "elapsed_s": 120.08,
+ "elapsed_s": 628.25,
  "objects": {
-  "admitted": 0
+  "admitted": 146
  },
  "donation": {
-  "status": "NOT_YET: the pass is past its panels"
+  "donated": 13,
+  "path": "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\mathlab\\discoveries_20261206_1622.json",
+  "refused_untradeable": 72,
+  "refusal_classes": {
+   "NON_BAR_SERIES": 57,
+   "NO_TRADE_OPERATOR": 6,
+   "UNIT_ALGEBRA_OR_DEPTH": 4,
+   "CONSTANT_LEAF": 5
+  },
+  "offered_rows": 13,
+  "refusals": [],
+  "already_donated_in_a_previous_pass": 61,
+  "ledger": {
+   "ledger": "v2"
+  },
+  "source": "mathlab",
+  "refused_unstamped": 0,
+  "refused_wrong_lane": 0,
+  "lane_refusals": [],
+  "blinded": {
+   "rows": 13,
+   "violations": 13,
+   "fields_stripped": 31
+  },
+  "prereg": {
+   "preregistered": 13,
+   "failed": 0,
+   "already": 0,
+   "reasons": {},
+   "failures": []
+  },
+  "registry_seconds": 5.718,
+  "registry_rows_per_s": 2.3,
+  "by_tradition": {
+   "spectral": 2,
+   "dynamical_systems": 1,
+   "stochastic_processes": 1,
+   "optimal_transport": 1,
+   "control_theory": 3,
+   "matrix_profile": 1,
+   "wavelet_scattering": 1,
+   "renormalisation": 2,
+   "symmetry_invariance": 1
+  },
+  "status": "DONATED"
  },
  "completed_at": "2026-12-06T15:06:13.699400+00:00"
 }
