@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T20:17:27+00:00",
+ "generated_at": "2026-12-06T06:23:16+00:00",
  "dry_run": false,
  "registry": "data/universe/universe.json",
  "writer": "mt5desk.universe_registry.merge",
@@ -31,14 +31,13 @@
  },
  "totals": {
   "registry_symbols": 251,
-  "failing_before": 105,
+  "failing_before": 98,
   "failing_after": 98,
-  "fixed": 7,
+  "fixed": 0,
   "fields_by_status": {
-   "UNMEASURED": 9,
-   "FILLED": 7
+   "UNMEASURED": 9
   },
-  "registry_written": true
+  "registry_written": false
  },
  "still_failing": [
   "Accenture",
@@ -357,37 +356,6 @@
    "failing_after": [],
    "promoter_predicate_passes_after": false
   },
-  "CADCHF": {
-   "failing_before": [
-    "median_spread_pts"
-   ],
-   "fields": {
-    "median_spread_pts": {
-     "before": 0.0,
-     "status": "FILLED",
-     "after": 2.4983,
-     "source": "fusion_tick_tape_mean",
-     "evidence": {
-      "value": 0.0,
-      "mean": 2.4983,
-      "n": 909260,
-      "days": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04"
-      ],
-      "files_read": 10,
-      "point": 1e-05,
-      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)",
-      "why": "tape median 0; mean of the same ticks written"
-     }
-    }
-   },
-   "failing_after": [],
-   "promoter_predicate_passes_after": true
-  },
   "CVSHealth": {
    "failing_before": [],
    "fields": {},
@@ -472,61 +440,6 @@
    "failing_after": [],
    "promoter_predicate_passes_after": false
   },
-  "EURRUB": {
-   "failing_before": [
-    "median_spread_pts"
-   ],
-   "fields": {
-    "median_spread_pts": {
-     "before": 0.0,
-     "status": "FILLED",
-     "after": 1397460.0,
-     "source": "contract_terms_spread",
-     "evidence": {
-      "value": 1397460.0,
-      "n": 569,
-      "first": "2026-11-22T00:00:03+00:00",
-      "last": "2026-12-05T00:21:16+00:00"
-     },
-     "not_used": [
-      "tick tape: no tick tape for EURRUB on this host"
-     ]
-    }
-   },
-   "failing_after": [],
-   "promoter_predicate_passes_after": true
-  },
-  "EURUSD": {
-   "failing_before": [
-    "median_spread_pts"
-   ],
-   "fields": {
-    "median_spread_pts": {
-     "before": 0.0,
-     "status": "FILLED",
-     "after": 0.0936,
-     "source": "fusion_tick_tape_mean",
-     "evidence": {
-      "value": 0.0,
-      "mean": 0.0936,
-      "n": 564434,
-      "days": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04"
-      ],
-      "files_read": 10,
-      "point": 1e-05,
-      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)",
-      "why": "tape median 0; mean of the same ticks written"
-     }
-    }
-   },
-   "failing_after": [],
-   "promoter_predicate_passes_after": true
-  },
   "ElectronicArts": {
    "failing_before": [],
    "fields": {},
@@ -544,37 +457,6 @@
    "fields": {},
    "failing_after": [],
    "promoter_predicate_passes_after": false
-  },
-  "GBPUSD": {
-   "failing_before": [
-    "median_spread_pts"
-   ],
-   "fields": {
-    "median_spread_pts": {
-     "before": 0.0,
-     "status": "FILLED",
-     "after": 0.2379,
-     "source": "fusion_tick_tape_mean",
-     "evidence": {
-      "value": 0.0,
-      "mean": 0.2379,
-      "n": 750878,
-      "days": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04"
-      ],
-      "files_read": 10,
-      "point": 1e-05,
-      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)",
-      "why": "tape median 0; mean of the same ticks written"
-     }
-    }
-   },
-   "failing_after": [],
-   "promoter_predicate_passes_after": true
   },
   "GeneralElectric": {
    "failing_before": [],
@@ -701,37 +583,6 @@
    "fields": {},
    "failing_after": [],
    "promoter_predicate_passes_after": false
-  },
-  "NZDUSD": {
-   "failing_before": [
-    "median_spread_pts"
-   ],
-   "fields": {
-    "median_spread_pts": {
-     "before": 0.0,
-     "status": "FILLED",
-     "after": 0.453,
-     "source": "fusion_tick_tape_mean",
-     "evidence": {
-      "value": 0.0,
-      "mean": 0.453,
-      "n": 523893,
-      "days": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04"
-      ],
-      "files_read": 10,
-      "point": 1e-05,
-      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)",
-      "why": "tape median 0; mean of the same ticks written"
-     }
-    }
-   },
-   "failing_after": [],
-   "promoter_predicate_passes_after": true
   },
   "Netflix": {
    "failing_before": [],
@@ -900,68 +751,6 @@
    "fields": {},
    "failing_after": [],
    "promoter_predicate_passes_after": false
-  },
-  "USDCAD": {
-   "failing_before": [
-    "median_spread_pts"
-   ],
-   "fields": {
-    "median_spread_pts": {
-     "before": 0.0,
-     "status": "FILLED",
-     "after": 0.379,
-     "source": "fusion_tick_tape_mean",
-     "evidence": {
-      "value": 0.0,
-      "mean": 0.379,
-      "n": 797492,
-      "days": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04"
-      ],
-      "files_read": 10,
-      "point": 1e-05,
-      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)",
-      "why": "tape median 0; mean of the same ticks written"
-     }
-    }
-   },
-   "failing_after": [],
-   "promoter_predicate_passes_after": true
-  },
-  "USDJPY": {
-   "failing_before": [
-    "median_spread_pts"
-   ],
-   "fields": {
-    "median_spread_pts": {
-     "before": 0.0,
-     "status": "FILLED",
-     "after": 0.3727,
-     "source": "fusion_tick_tape_mean",
-     "evidence": {
-      "value": 0.0,
-      "mean": 0.3727,
-      "n": 863205,
-      "days": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02",
-       "2026-12-03",
-       "2026-12-04"
-      ],
-      "files_read": 10,
-      "point": 0.001,
-      "point_source": "contract_terms point (2026-12-05T00:21:16+00:00)",
-      "why": "tape median 0; mean of the same ticks written"
-     }
-    }
-   },
-   "failing_after": [],
-   "promoter_predicate_passes_after": true
   },
   "Uber": {
    "failing_before": [],
