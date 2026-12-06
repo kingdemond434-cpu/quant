@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-06T13:45:03+00:00",
+ "generated_utc": "2026-12-06T21:53:41+00:00",
  "authority": "MEASUREMENT ONLY -- sizes nothing, gates nothing, certifies nothing. It reports where the fourteen Tier-1 dimensions stand, read from the artifacts that own them.",
  "n_rows": 14,
  "rows": [
@@ -20,9 +20,9 @@
    "unit": "cells",
    "first_target": 20.0,
    "max_solo_direction": "majority measured",
-   "basis": "desks/mt5/reports/TIMEFRAME_COVERAGE.json + desks/mt5/reports/SESSION_CHART_EXPANSION.json + desks/mt5/data/sleeves.json + desks/mt5/reports/UNIVERSAL_SURVIVORS.json: distinct (timeframe, session) over certified rows; charts_hunted=7, cells_without_both_axes=10254",
+   "basis": "desks/mt5/reports/TIMEFRAME_COVERAGE.json + desks/mt5/reports/SESSION_CHART_EXPANSION.json + desks/mt5/data/sleeves.json + desks/mt5/reports/UNIVERSAL_SURVIVORS.json: distinct (timeframe, session) over certified rows; charts_hunted=7, cells_without_both_axes=10434",
    "verdict": "BELOW",
-   "measured_at": "2026-12-06T13:05:50+00:00",
+   "measured_at": "2026-12-06T18:54:22+00:00",
    "lower_is_better": false
   },
   {
@@ -44,7 +44,7 @@
    "max_solo_direction": "whole executable universe",
    "basis": "desks/mt5/reports/UNIVERSAL_SURVIVORS.json survivors[*].shadow_spec.symbol -> universe_policy.asset_class_of (unclassified=0)",
    "verdict": "ABOVE",
-   "measured_at": "2026-12-06T12:08:22.324617+00:00",
+   "measured_at": "2026-12-06T19:38:54.400411+00:00",
    "lower_is_better": false
   },
   {
@@ -55,7 +55,7 @@
    "max_solo_direction": "100% and held",
    "basis": "desks/mt5/reports/PIT_CENSUS.json canaries.green=None, census.stamped/sidecars + desks/mt5/reports/LAKE_PROMOTION.json silver_share; binding=lake silver_share",
    "verdict": "BELOW",
-   "measured_at": "2026-12-06T13:26:32.321551+00:00",
+   "measured_at": "2026-12-06T20:57:06.677370+00:00",
    "lower_is_better": false
   },
   {
@@ -66,7 +66,7 @@
    "max_solo_direction": "100",
    "basis": "desks/mt5/reports/ATTRIBUTION_RECONCILE.json attributed_pct (233/283 by exact name, unique prefix or tp/sl geometry); the exact-name join alone reads 6.01%",
    "verdict": "BELOW",
-   "measured_at": "2026-12-06T07:43:06+00:00",
+   "measured_at": "2026-12-06T15:02:22+00:00",
    "lower_is_better": false
   },
   {
@@ -75,20 +75,20 @@
    "unit": "organs",
    "first_target": 0.0,
    "max_solo_direction": "0",
-   "basis": "UNMEASURED: desks/mt5/reports/SILENT_ORGANS.json n_silent, fence RED, per organ {'NOT_SCHEDULED': 1, 'FAILING': 11, 'NO_ARTIFACT': 4, 'STALE': 25, 'UNMEASURED': 172, 'EXIT_NONZERO': 22, 'TIMEOUT': 62, 'MISSING': 1} (new=7); the census is 3.9h old against 3h -- scripts/check_silent_organs.py has stopped",
+   "basis": "UNMEASURED: desks/mt5/reports/SILENT_ORGANS.json n_silent, fence RED, per organ {'NOT_SCHEDULED': 1, 'NO_ARTIFACT': 4, 'STALE': 26, 'TIMEOUT': 66, 'UNMEASURED': 182, 'EXIT_NONZERO': 24, 'MISSING': 1} (new=6); floor 304 -- process_health could not read the scheduler (existence-only: the task directory was listed, which proves a task exists and not how it ran): OK schtasks (brief: last run and last result UNMEASURED -- schtasks /query /fo csv /v TimeoutExpired: timed out at its 90 s bound on UNMEASURED (36,440 MB free ",
    "verdict": "UNMEASURED",
-   "measured_at": "2026-12-06T09:49:55+00:00",
+   "measured_at": "2026-12-06T21:44:11+00:00",
    "lower_is_better": true
   },
   {
    "dimension": "backtest_forward_lineage_pct",
-   "current": 46.38,
+   "current": 46.55,
    "unit": "pct",
    "first_target": 100.0,
    "max_solo_direction": "100",
-   "basis": "desks/mt5/reports/UNIVERSAL_SURVIVORS.json survivors x desks/mt5/reports/shadow/shadow_state.json clock keys (symbol+selector, credit_assignment join): 6337/13662",
+   "basis": "desks/mt5/reports/UNIVERSAL_SURVIVORS.json survivors x desks/mt5/reports/shadow/shadow_state.json clock keys (symbol+selector, credit_assignment join): 6380/13705",
    "verdict": "BELOW",
-   "measured_at": "2026-12-06T12:08:22.324617+00:00",
+   "measured_at": "2026-12-06T19:38:54.400411+00:00",
    "lower_is_better": false
   },
   {
@@ -110,7 +110,7 @@
    "max_solo_direction": "3",
    "basis": "desks/mt5/reports/CROSS_ASSET_GRAPH.json edges=55 -- counts only, no edge list, so no edge field can be read",
    "verdict": "BELOW",
-   "measured_at": "2026-12-06T05:37:57.885400+00:00",
+   "measured_at": "2026-12-06T14:56:09.179672+00:00",
    "lower_is_better": false
   },
   {
@@ -121,7 +121,7 @@
    "max_solo_direction": "3",
    "basis": "desks/mt5/data/macro_state.json series=21, per-country blocks=False (differentials=1), desks/mt5/data/state_vector.json sensitivities=True",
    "verdict": "BELOW",
-   "measured_at": "2026-12-06T13:12:28.411298+00:00",
+   "measured_at": "2026-12-06T21:12:42.509284+00:00",
    "lower_is_better": false
   },
   {
@@ -143,18 +143,18 @@
    "max_solo_direction": "years",
    "basis": "desks/mt5/data/tape/ticks/*/YYYY-MM-DD.parquet distinct dates over 250 symbol dir(s); desks/mt5/data/moat_coverage.json newest_tape_write=2026-12-05T19:50:41+00:00, desks/mt5/reports/TAPE_RECORDER.json state=PAUSED",
    "verdict": "BELOW",
-   "measured_at": "2026-12-06T13:36:18+00:00",
+   "measured_at": "2026-12-06T21:50:42+00:00",
    "lower_is_better": false
   },
   {
    "dimension": "research_conversion_backlog",
-   "current": 1006359.0,
+   "current": 1186801.0,
    "unit": "candidates",
    "first_target": 0.0,
    "max_solo_direction": "near-zero useful backlog",
-   "basis": "desks/mt5/reports/CANDIDATE_CONSERVATION.json n_waiting=1001812 + n_lost=4547",
+   "basis": "desks/mt5/reports/CANDIDATE_CONSERVATION.json n_waiting=1159774 + n_lost=27027",
    "verdict": "BELOW",
-   "measured_at": "2026-12-06T07:46:08+00:00",
+   "measured_at": "2026-12-06T15:15:09+00:00",
    "lower_is_better": true
   }
  ],
@@ -167,6 +167,6 @@
    "pit_compliance_pct",
    "research_conversion_backlog"
   ],
-  "why": "1 of 14 dimensions are AT or ABOVE their first target, 12 are BELOW and 1 are UNMEASURED -- each of those names the artifact path it looked for, so the work there is to schedule the organ that writes it, never to assume the number. The three weakest MEASURED rows are mechanism_clusters_occupied at 0.0 clusters against a first target of 10.0; pit_compliance_pct at 0.0 pct against a first target of 100.0; research_conversion_backlog at 1006359.0 candidates against a first target of 0.0. Those buy the most next hour, because the rest of the board is read through them: breadth that is not point-in-time clean cannot be trusted, a live trade that cannot be attributed cannot feed credit assignment, and a backlog that does not shrink is a claim the desk cannot cash. Nothing here is asserted -- a number moves when an organ writes a better artifact, never when this file is edited."
+  "why": "1 of 14 dimensions are AT or ABOVE their first target, 12 are BELOW and 1 are UNMEASURED -- each of those names the artifact path it looked for, so the work there is to schedule the organ that writes it, never to assume the number. The three weakest MEASURED rows are mechanism_clusters_occupied at 0.0 clusters against a first target of 10.0; pit_compliance_pct at 0.0 pct against a first target of 100.0; research_conversion_backlog at 1186801.0 candidates against a first target of 0.0. Those buy the most next hour, because the rest of the board is read through them: breadth that is not point-in-time clean cannot be trusted, a live trade that cannot be attributed cannot feed credit assignment, and a backlog that does not shrink is a claim the desk cannot cash. Nothing here is asserted -- a number moves when an organ writes a better artifact, never when this file is edited."
  }
 }
