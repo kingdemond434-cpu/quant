@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 4485.55,
- "generated_utc": "2026-12-06T21:36:15+00:00",
+ "elapsed_s": 393.03,
+ "generated_utc": "2026-12-06T23:07:42+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -113,14 +113,17 @@
    "blocks_written": 2,
    "seats": {
     "deepseek": {
-     "compiled_rows": 0,
+     "compiled_rows": 166,
      "died_of": {
       "DEAD_DATA": 19,
       "DUPLICATE": 3,
       "EXOTIC_UNIVERSE": 21
      },
      "judged": 148,
-     "not_testable": {},
+     "not_testable": {
+      "DEFAULTS_ONLY": 38,
+      "PROSE_ONLY": 8
+     },
      "producer_keys": [
       "deepseek",
       "deepseek_cycle",
@@ -128,7 +131,7 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 0
+     "testable_rows": 120
     },
     "kimi_hunt": {
      "compiled_rows": 0,
@@ -183,10 +186,10 @@
   "near_miss": {
    "calls": 0,
    "exotic_untradable_set_aside": 0,
-   "parents": 8,
+   "parents": 28,
    "roster": "READ",
    "skipped": {
-    "budget": 8
+    "budget": 25
    }
   },
   "redundancy_critic": {
@@ -202,25 +205,30 @@
   },
   "translator": {
    "by_input": {
+    "compiler_prose": 703,
     "registry_sandbox": 1869,
     "sandbox_queue": 135
    },
-   "calls": 0,
-   "dropped": {},
+   "calls": 1,
+   "dropped": {
+    "model_skipped": 10
+   },
    "errors": [],
    "exotic_untradable_set_aside": 1222,
-   "inputs": 2004,
+   "inputs": 2707,
    "lake": "READ",
-   "llm_queue": 1972,
-   "models": {},
-   "pending": 1972,
+   "llm_queue": 2675,
+   "models": {
+    "hcnsec/MiniMax-M3.1-Flash": 1
+   },
+   "pending": 2675,
    "registry": "READ"
   }
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 80,
-   "outputs": 78
+   "inputs": 84,
+   "outputs": 82
   },
   "math_proposer": {
    "dropped": 8,
@@ -229,7 +237,7 @@
    "proposals": 10
   },
   "near_miss": {
-   "inputs": 337,
+   "inputs": 393,
    "outputs": 26,
    "proposals": 26
   },
@@ -238,8 +246,8 @@
    "outputs": 27
   },
   "translator": {
-   "dropped": 70,
-   "inputs": 267910,
+   "dropped": 80,
+   "inputs": 277462,
    "outputs": 1,
    "proposals": 2
   }
