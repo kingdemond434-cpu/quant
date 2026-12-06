@@ -1,5 +1,5 @@
 {
-  "swept_at": "2026-12-06T11:47:59.167450+00:00",
+  "swept_at": "2026-12-06T12:01:16.784808+00:00",
   "sleeves": {
     "AUDCAD|clock_transition_asia#entry_timing=delayed_execution_style=market_label=broker_rollover_representation=event_stamp_hour=23": {
       "n": 0,
@@ -383,7 +383,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": -0.0821,
+      "shadow_exp_r": -0.0958,
       "woke_on_shadow": false
     },
     "AUDCAD|clock_transition_asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1": {
@@ -406,6 +406,17 @@
       "flag": "ok",
       "shadow_n": 90,
       "shadow_exp_r": -0.0821,
+      "woke_on_shadow": false
+    },
+    "AUDCAD|clock_transition_asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 56,
+      "shadow_exp_r": 0.0329,
       "woke_on_shadow": false
     },
     "AUDCAD|clock_transition_asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
@@ -55705,6 +55716,17 @@
       "shadow_exp_r": 0.6354,
       "woke_on_shadow": false
     },
+    "NZDCHF|overnight_gap_decay_asia#own": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 22,
+      "shadow_exp_r": 0.5445,
+      "woke_on_shadow": false
+    },
     "NZDCHF|overnight_gap_decay_asia#regime=low_vol_representation=macro": {
       "n": 0,
       "exp_r": 0.0,
@@ -55738,6 +55760,17 @@
       "shadow_exp_r": 0.5468,
       "woke_on_shadow": false
     },
+    "NZDCHF|overnight_gap_decay_asia#representation=price_only_session=overlap": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 22,
+      "shadow_exp_r": 0.5445,
+      "woke_on_shadow": false
+    },
     "NZDCHF|overnight_gap_decay_asia#selector=asia": {
       "n": 0,
       "exp_r": 0.0,
@@ -55758,6 +55791,28 @@
       "flag": "ok",
       "shadow_n": 21,
       "shadow_exp_r": 0.5468,
+      "woke_on_shadow": false
+    },
+    "NZDCHF|overnight_gap_decay_asia#session=asia": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 22,
+      "shadow_exp_r": 0.5445,
+      "woke_on_shadow": false
+    },
+    "NZDCHF|overnight_gap_decay_asia#session=overlap": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 22,
+      "shadow_exp_r": 0.5445,
       "woke_on_shadow": false
     },
     "NZDJPY|clock_transition_asia@M30#label=tokyo_open_side=1_stamp_hour=0": {
