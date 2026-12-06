@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T19:52:37+00:00",
+ "generated_at": "2026-12-06T21:06:44+00:00",
  "budget_s": 420.0,
  "dry_run": false,
  "family": "formula",
@@ -9,80 +9,72 @@
    "seat": "gplearn_factory",
    "symbols": [
     {
-     "symbol": "WHEAT",
-     "found": 2,
-     "donated": 2,
+     "symbol": "XAGEUR",
+     "found": 4,
+     "donated": 4,
      "programs_evaluated": 1500,
+     "episodes": null,
+     "rows": 2000
+    },
+    {
+     "symbol": "XAGUSD",
+     "found": 5,
+     "donated": 5,
+     "programs_evaluated": 1500,
+     "episodes": null,
+     "rows": 2000
+    },
+    {
+     "symbol": "XALUSD",
+     "found": 4,
+     "donated": 4,
+     "programs_evaluated": 900,
+     "episodes": null,
+     "rows": 2000
+    },
+    {
+     "symbol": "XAUAUD",
+     "found": 8,
+     "donated": 8,
+     "programs_evaluated": 300,
      "episodes": null,
      "rows": 2000
     }
    ],
-   "cells": 2,
-   "trials": 2,
+   "cells": 21,
+   "trials": 21,
    "status": "RAN"
   },
   "alphagen": {
    "seat": "alphagen_factory",
    "symbols": [
     {
-     "symbol": "EURAUD",
-     "found": 10,
-     "donated": 5,
-     "programs_evaluated": null,
-     "episodes": 64,
-     "rows": null
-    },
-    {
-     "symbol": "EURCAD",
-     "found": 10,
-     "donated": 10,
-     "programs_evaluated": null,
-     "episodes": 47,
-     "rows": null
-    },
-    {
-     "symbol": "EURCHF",
-     "found": 10,
-     "donated": 10,
-     "programs_evaluated": null,
-     "episodes": 54,
-     "rows": null
-    },
-    {
-     "symbol": "EURGBP",
-     "found": 10,
-     "donated": 10,
-     "programs_evaluated": null,
-     "episodes": 64,
-     "rows": null
-    },
-    {
-     "symbol": "EURJPY",
+     "symbol": "EUSTX50",
      "found": 10,
      "donated": 6,
+     "programs_evaluated": null,
+     "episodes": 53,
+     "rows": null
+    },
+    {
+     "symbol": "FRA40",
+     "found": 10,
+     "donated": 5,
      "programs_evaluated": null,
      "episodes": 52,
      "rows": null
     },
     {
-     "symbol": "EURNZD",
+     "symbol": "GBPAUD",
      "found": 10,
-     "donated": 4,
+     "donated": 5,
      "programs_evaluated": null,
-     "episodes": 77,
-     "rows": null
-    },
-    {
-     "symbol": "EURUSD",
-     "found": 10,
-     "donated": 6,
-     "programs_evaluated": null,
-     "episodes": 30,
+     "episodes": 67,
      "rows": null
     }
    ],
-   "cells": 51,
-   "trials": 51,
+   "cells": 16,
+   "trials": 16,
    "status": "RAN"
   }
  },
@@ -134,66 +126,66 @@
   "alpha101_alpha054",
   "alpha101_alpha101"
  ],
- "horizon": 24,
+ "horizon": 8,
  "alphagen_policy": {
-  "baseline": -0.024667,
-  "episodes": 160994,
+  "baseline": 3e-06,
+  "episodes": 165969,
   "top_tokens": [
    [
     "op:sub",
-    7.935752961395815
-   ],
-   [
-    "op:LEAF",
-    7.732423779495091
-   ],
-   [
-    "op:div",
-    7.56442949434263
+    7.969804914411923
    ],
    [
     "leaf:high",
-    7.531164754504278
+    7.96969829551051
+   ],
+   [
+    "op:LEAF",
+    7.93704128798987
+   ],
+   [
+    "op:div",
+    7.76296571332996
    ],
    [
     "leaf:flow",
-    7.433492773845824
+    7.434620841765788
    ],
    [
     "leaf:activity",
-    6.79171894327807
+    7.375497171392952
    ],
    [
     "leaf:lib:alpha158_WVMA20",
-    1.5856240013906011
+    1.581389642796324
    ],
    [
     "leaf:lib:alpha101_alpha006",
-    0.997073022111876
+    1.0153302366738857
    ],
    [
     "op:corr",
-    0.9647658685272854
+    1.0110108682030978
    ],
    [
     "leaf:lib:alpha101_alpha012",
-    0.6814332772658039
+    0.5877084673524603
    ],
    [
     "op:mul",
-    0.5186240122762592
+    0.5585626676813309
    ],
    [
     "leaf:lib:alpha158_CORR20",
-    0.4861835923552207
+    0.4866931803203426
    ]
   ]
  },
  "alphalens": {
-  "tearsheets": 72,
-  "median_abs_ic_h8": 0.03862,
+  "tearsheets": 51,
+  "median_abs_ic_h8": 0.03837,
   "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen"
  },
- "cells_total": 53,
- "seconds": 415.9
+ "cells_total": 37,
+ "seconds": 501.9
 }
