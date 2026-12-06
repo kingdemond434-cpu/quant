@@ -1,12 +1,12 @@
 {
- "at": "2026-12-06T01:19:23+00:00",
+ "at": "2026-12-06T01:35:24+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=558/978, swarm=16/35, judge=59/99, allocator=17/32, execution=53/72, data=46/76, risk=10/26",
+   "why": "components with at least one measured scoreboard row: miners=558/978, swarm=30/68, judge=59/99, allocator=17/32, execution=53/72, data=46/78, risk=10/26",
    "gap": null
   },
   {
@@ -24,14 +24,14 @@
   {
    "metric": "sweeper.component.swarm",
    "value": {
-    "ok": 16,
-    "below": 18,
-    "unmeasured": 1
+    "ok": 30,
+    "below": 38,
+    "unmeasured": 0
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "swarm.ideas_built; swarm.ideas_survived; swarm.topics_covered_today; component.seat.-; component.seat.agentrouter; component.seat.cohere",
-   "gap": 0.5143
+   "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.modelscope; swarm.provider.nvidia; swarm.provider.zhipu; swarm.ideas_built",
+   "gap": 0.5588
   },
   {
    "metric": "sweeper.component.judge",
@@ -74,12 +74,12 @@
    "value": {
     "ok": 46,
     "below": 27,
-    "unmeasured": 3
+    "unmeasured": 5
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "generator.calendar_and_seasonal_anomalies_turn_of_; generator.money_flow_factors_from_signed_tick_volu; generator.sakata_candlestick_patterns_as_systemati; producer.MT5-Dept-Macro (signal combiner); producer.MT5-Hourly (tick features); producer.MT5-TickRecorder",
-   "gap": 0.3553
+   "gap": 0.3462
   },
   {
    "metric": "sweeper.component.risk",
@@ -90,7 +90,7 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "box.disk_queue; disk.free_pct; optflow.fx_risk_reversal; producer.auto_disk_census; producer.auto_drawdown_alpha; producer.drawdown_alpha_miner",
+   "why": "disk.free_pct; optflow.fx_risk_reversal; box.disk_queue; producer.auto_disk_census; producer.auto_drawdown_alpha; producer.drawdown_alpha_miner",
    "gap": 0.3846
   },
   {
@@ -22648,7 +22648,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 38.4,
+   "value": 54.5,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -22688,7 +22688,7 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 3.0,
+   "value": 4.0,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",

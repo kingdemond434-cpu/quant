@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 5257.82,
- "generated_utc": "2026-12-05T23:18:03+00:00",
+ "elapsed_s": 5176.48,
+ "generated_utc": "2026-12-05T23:57:45+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -113,14 +113,17 @@
    "blocks_written": 2,
    "seats": {
     "deepseek": {
-     "compiled_rows": 0,
+     "compiled_rows": 63,
      "died_of": {
       "DEAD_DATA": 19,
       "DUPLICATE": 3,
       "EXOTIC_UNIVERSE": 21
      },
      "judged": 148,
-     "not_testable": {},
+     "not_testable": {
+      "DEFAULTS_ONLY": 15,
+      "PROSE_ONLY": 3
+     },
      "producer_keys": [
       "deepseek",
       "deepseek_cycle",
@@ -128,13 +131,16 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 0
+     "testable_rows": 45
     },
     "kimi_hunt": {
-     "compiled_rows": 0,
+     "compiled_rows": 63,
      "died_of": "UNMEASURED",
      "judged": 1,
-     "not_testable": {},
+     "not_testable": {
+      "DEFAULTS_ONLY": 15,
+      "PROSE_ONLY": 3
+     },
      "producer_keys": [
       "kimi",
       "kimi_hunt",
@@ -143,7 +149,7 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 0
+     "testable_rows": 45
     }
    }
   },
@@ -183,11 +189,9 @@
   "near_miss": {
    "calls": 0,
    "exotic_untradable_set_aside": 0,
-   "parents": 81,
+   "parents": 0,
    "roster": "READ",
-   "skipped": {
-    "budget": 25
-   }
+   "skipped": {}
   },
   "redundancy_critic": {
    "model": "none (deterministic by design)",
@@ -202,6 +206,7 @@
   },
   "translator": {
    "by_input": {
+    "compiler_prose": 999,
     "registry_sandbox": 1869,
     "sandbox_queue": 108
    },
@@ -209,18 +214,18 @@
    "dropped": {},
    "errors": [],
    "exotic_untradable_set_aside": 1222,
-   "inputs": 1977,
+   "inputs": 2976,
    "lake": "READ",
-   "llm_queue": 1945,
+   "llm_queue": 2944,
    "models": {},
-   "pending": 1945,
+   "pending": 2944,
    "registry": "READ"
   }
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 30,
-   "outputs": 28
+   "inputs": 32,
+   "outputs": 30
   },
   "math_proposer": {
    "dropped": 8,
@@ -229,7 +234,7 @@
    "proposals": 10
   },
   "near_miss": {
-   "inputs": 240,
+   "inputs": 173,
    "outputs": 26,
    "proposals": 26
   },
@@ -239,7 +244,7 @@
   },
   "translator": {
    "dropped": 62,
-   "inputs": 125410,
+   "inputs": 129050,
    "outputs": 0,
    "proposals": 0
   }
