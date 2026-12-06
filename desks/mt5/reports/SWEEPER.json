@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T18:34:23+00:00",
+ "at": "2026-12-06T18:49:23+00:00",
  "heavy": false,
  "components": {
   "miners": {
@@ -9,10 +9,10 @@
    "unmeasured": 56
   },
   "swarm": {
-   "total": 62,
-   "ok": 29,
-   "below": 32,
-   "unmeasured": 1
+   "total": 68,
+   "ok": 34,
+   "below": 34,
+   "unmeasured": 0
   },
   "judge": {
    "total": 99,
@@ -46,8 +46,8 @@
   },
   "ops": {
    "total": 654,
-   "ok": 229,
-   "below": 124,
+   "ok": 227,
+   "below": 126,
    "unmeasured": 301
   }
  },
@@ -212,6 +212,7 @@
   "components": 59,
   "firing": [
    "alloc.fusion",
+   "alloc.overlaps",
    "brain.daily",
    "builder.six_hour",
    "code.cim",
@@ -236,7 +237,7 @@
   {
    "key": "row:book_fresh.fusion",
    "component": "execution",
-   "what": "book_fresh.fusion = 2223.1 (target <= 120 min)",
+   "what": "book_fresh.fusion = 2235.1 (target <= 120 min)",
    "why": "age in minutes",
    "repair": "Claude fix runs: 3",
    "elog_bp_day": 29.94,
@@ -244,10 +245,20 @@
    "first_seen": "2026-12-05T07:28:56+00:00"
   },
   {
+   "key": "row:decay.columns_covered",
+   "component": "execution",
+   "what": "decay.columns_covered = {\"prop\": 7, \"prop_live\": 19, \"fusion_decay_monitor\": 572} (target every live prop column)",
+   "why": "uncovered: ['NZDCHF_clock_transition_asia', 'RV2_NZDCAD_overnight_g', 'RV2_NZDCHF_overnight_g', 'RV3_NZDCHF_overnight_g', 'RV_AUDCHF_overnight_ga', 'RV_CADCHF_overnight_ga']",
+   "repair": "watchdog restarts exhausted or not applicable",
+   "elog_bp_day": 18.91,
+   "detector": "watchdog:row",
+   "first_seen": "2026-12-06T18:41:52+00:00"
+  },
+  {
    "key": "row:component.deploy-live",
    "component": "execution",
    "what": "component.deploy-live = {\"state\": \"idle\", \"last_output\": \"2026-12-05T19:14:09+00:00\"} (target producing)",
-   "why": "1399 min old; resealed on every landing; the QuantDeploy-Live task row covers the 5-min cadence",
+   "why": "1411 min old; resealed on every landing; the QuantDeploy-Live task row covers the 5-min cadence",
    "repair": "watchdog restarts exhausted or not applicable",
    "elog_bp_day": 14.97,
    "detector": "watchdog:row",
@@ -256,8 +267,8 @@
   {
    "key": "row:component.ftmo-executor",
    "component": "execution",
-   "what": "component.ftmo-executor = {\"state\": \"failing\", \"last_output\": \"2026-12-06T18:30:33+00:00\"} (target producing)",
-   "why": "status MARKET_CLOSED; 2 min old",
+   "what": "component.ftmo-executor = {\"state\": \"failing\", \"last_output\": \"2026-12-06T18:40:43+00:00\"} (target producing)",
+   "why": "status MARKET_CLOSED; 4 min old",
    "repair": "watchdog restarts exhausted or not applicable",
    "elog_bp_day": 14.97,
    "detector": "watchdog:row",
@@ -286,7 +297,7 @@
   {
    "key": "disk:free",
    "component": "risk",
-   "what": "disk free 9.35% < 15%",
+   "what": "disk free 9.34% < 15%",
    "why": "safe cleanup ran 3+ times and the disk is still below the guard: find what is growing (never evidence)",
    "repair": "watchdog restarts exhausted or not applicable",
    "elog_bp_day": 14.94,
@@ -322,22 +333,12 @@
    "elog_bp_day": 11.23,
    "detector": "watchdog:row",
    "first_seen": "2026-12-05T11:57:52+00:00"
-  },
-  {
-   "key": "row:component.fusion-allocator",
-   "component": "allocator",
-   "what": "component.fusion-allocator = {\"state\": \"idle\", \"last_output\": \"2026-12-05T05:26:45+00:00\"} (target producing)",
-   "why": "2226 min old",
-   "repair": "watchdog restarts exhausted or not applicable",
-   "elog_bp_day": 9.98,
-   "detector": "watchdog:row",
-   "first_seen": "2026-12-05T07:28:56+00:00"
   }
  ],
  "detectors": {
   "provider": {
    "found": 27,
-   "confirmed": 27021,
+   "confirmed": 27216,
    "cleared": 14,
    "precision": 0.999,
    "stick_rate": 0.519
@@ -351,49 +352,49 @@
   },
   "coverage": {
    "found": 2,
-   "confirmed": 3957,
+   "confirmed": 3972,
    "cleared": 1,
    "precision": 0.999,
    "stick_rate": 0.5
   },
   "plan": {
    "found": 55,
-   "confirmed": 35345,
+   "confirmed": 35570,
    "cleared": 40,
    "precision": 0.998,
    "stick_rate": 0.727
   },
   "watchdog:row": {
-   "found": 3702,
-   "confirmed": 1573963,
-   "cleared": 3184,
+   "found": 3709,
+   "confirmed": 1581786,
+   "cleared": 3186,
    "precision": 0.998,
-   "stick_rate": 0.86
+   "stick_rate": 0.859
   },
   "watchdog:task": {
    "found": 254,
-   "confirmed": 28987,
+   "confirmed": 29212,
    "cleared": 239,
    "precision": 0.991,
    "stick_rate": 0.941
   },
   "watchdog:disk": {
    "found": 9,
-   "confirmed": 2343,
+   "confirmed": 2358,
    "cleared": 8,
    "precision": 0.996,
    "stick_rate": 0.889
   },
   "logsig": {
    "found": 76,
-   "confirmed": 13884,
+   "confirmed": 14034,
    "cleared": 66,
-   "precision": 0.994,
+   "precision": 0.995,
    "stick_rate": 0.868
   },
   "asks": {
    "found": 5,
-   "confirmed": 11785,
+   "confirmed": 11860,
    "cleared": 0,
    "precision": 1.0,
    "stick_rate": 0.0
@@ -421,14 +422,14 @@
   },
   "regime": {
    "found": 1,
-   "confirmed": 2348,
+   "confirmed": 2363,
    "cleared": 0,
    "precision": 0.999,
    "stick_rate": 0.0
   },
   "tier1": {
    "found": 3,
-   "confirmed": 7044,
+   "confirmed": 7089,
    "cleared": 0,
    "precision": 0.999,
    "stick_rate": 0.0
@@ -456,21 +457,21 @@
   },
   "asia": {
    "found": 289,
-   "confirmed": 82302,
+   "confirmed": 82647,
    "cleared": 266,
-   "precision": 0.996,
+   "precision": 0.997,
    "stick_rate": 0.92
   },
   "cadence": {
    "found": 47,
-   "confirmed": 15292,
+   "confirmed": 15412,
    "cleared": 39,
    "precision": 0.997,
    "stick_rate": 0.83
   },
   "producer": {
    "found": 6,
-   "confirmed": 3627,
+   "confirmed": 3642,
    "cleared": 5,
    "precision": 0.998,
    "stick_rate": 0.833
@@ -484,7 +485,7 @@
   },
   "paperclip": {
    "found": 1,
-   "confirmed": 930,
+   "confirmed": 945,
    "cleared": 0,
    "precision": 0.998,
    "stick_rate": 0.0
@@ -496,7 +497,7 @@
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=646/997, swarm=29/62, judge=60/99, allocator=23/32, execution=55/72, data=54/79, risk=11/27",
+   "why": "components with at least one measured scoreboard row: miners=646/997, swarm=34/68, judge=60/99, allocator=23/32, execution=55/72, data=54/79, risk=11/27",
    "gap": null
   },
   {
@@ -514,14 +515,14 @@
   {
    "metric": "sweeper.component.swarm",
    "value": {
-    "ok": 29,
-    "below": 32,
-    "unmeasured": 1
+    "ok": 34,
+    "below": 34,
+    "unmeasured": 0
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.modelscope; swarm.provider.nvidia; swarm.provider.zhipu; swarm.ideas_built",
-   "gap": 0.5161
+   "gap": 0.5
   },
   {
    "metric": "sweeper.component.judge",
@@ -580,7 +581,7 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "disk.free_pct; box.disk_queue; optflow.fx_risk_reversal; producer.auto_disk_census; producer.auto_drawdown_alpha; producer.drawdown_alpha_miner",
+   "why": "box.disk_queue; disk.free_pct; optflow.fx_risk_reversal; producer.auto_disk_census; producer.auto_drawdown_alpha; producer.drawdown_alpha_miner",
    "gap": 0.3704
   },
   {
@@ -23478,7 +23479,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 41.8,
+   "value": 56.8,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -23525,5 +23526,5 @@
    "gap": null
   }
  ],
- "elapsed_s": 20.44
+ "elapsed_s": 16.08
 }

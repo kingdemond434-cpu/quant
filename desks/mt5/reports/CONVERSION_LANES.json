@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 1056.11,
- "generated_utc": "2026-12-06T17:19:49+00:00",
+ "elapsed_s": 3931.02,
+ "generated_utc": "2026-12-06T17:40:25+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -131,10 +131,13 @@
      "testable_rows": 0
     },
     "kimi_hunt": {
-     "compiled_rows": 0,
+     "compiled_rows": 42,
      "died_of": "UNMEASURED",
      "judged": 1,
-     "not_testable": {},
+     "not_testable": {
+      "DEFAULTS_ONLY": 10,
+      "PROSE_ONLY": 2
+     },
      "producer_keys": [
       "kimi",
       "kimi_hunt",
@@ -143,7 +146,7 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 0
+     "testable_rows": 30
     }
    }
   },
@@ -200,26 +203,28 @@
   },
   "translator": {
    "by_input": {
-    "compiler_prose": 42,
+    "compiler_prose": 128,
     "registry_sandbox": 1869,
     "sandbox_queue": 108
    },
-   "calls": 0,
+   "calls": 1,
    "dropped": {},
-   "errors": [],
+   "errors": [
+    "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m88846k0ebj8cv2krsrpxj41` service tier `on_demand` on t"
+   ],
    "exotic_untradable_set_aside": 1222,
-   "inputs": 2019,
+   "inputs": 2105,
    "lake": "READ",
-   "llm_queue": 1987,
+   "llm_queue": 2073,
    "models": {},
-   "pending": 1987,
+   "pending": 2073,
    "registry": "READ"
   }
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 70,
-   "outputs": 68
+   "inputs": 72,
+   "outputs": 70
   },
   "math_proposer": {
    "dropped": 8,
@@ -238,7 +243,7 @@
   },
   "translator": {
    "dropped": 70,
-   "inputs": 256682,
+   "inputs": 258755,
    "outputs": 1,
    "proposals": 2
   }
