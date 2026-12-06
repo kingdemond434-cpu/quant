@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T16:41:11+00:00",
+ "at": "2026-12-06T17:03:22+00:00",
  "legs": {
   "alpha_evolution": {
    "leg": "alpha_evolution",
@@ -9,9 +9,9 @@
     "combine_survivors",
     "new_mechanism"
    ],
-   "at": "2026-12-06T14:19:49+00:00",
-   "bandit_at": "2026-12-06T05:21:57.977804+00:00",
-   "hour": "2026-12-06T14",
+   "at": "2026-12-06T17:03:02+00:00",
+   "bandit_at": "2026-12-06T16:15:04.416103+00:00",
+   "hour": "2026-12-06T17",
    "arm": "none",
    "wanted_s": 480,
    "floor_s": 240,
@@ -22,25 +22,25 @@
    "surplus_why": "department 'discovery' measured spare 0s/hour",
    "contract": {
     "n_treated": 23,
-    "n_control": 10,
+    "n_control": 9,
     "mean_treated": 0.0,
     "mean_control": 0.0,
     "delta": 0.0,
     "t": 0.0,
     "verdict": "UNDECIDED",
-    "why": "Welch t=0.0 over 23 treated vs 10 held-out leg-runs in the last 14 days",
+    "why": "Welch t=0.0 over 23 treated vs 9 held-out leg-runs in the last 14 days",
     "window_d": 14.0
    },
    "trial": false,
    "authoritative": false,
    "governed_why": "no uplift due (wanted +240; surplus: department 'discovery' measured spare 0s/hour); the floor runs",
-   "share": 0.2922,
+   "share": 0.3041,
    "baseline": 0.2727,
    "ladder_factor": 0.866,
    "department_factor": 1.0,
    "department_authoritative": false,
    "department_why": "exchange not authoritative: sample binds but the desk measures no per-department denominator for it (None); reported, never spent; x compute policy (compute policy MEASURED from compute_policy.json: split {'exploitation': 0.6272, 'exploration': 0.2832, 'frontier': 0.0896} learned from survivors per hour, two-sided)",
-   "archive_factor": 0.904,
+   "archive_factor": 1.0,
    "auction_factor": 2.0,
    "auction_why": "auction: department discovery cleared x2.00 for epoch 2026-12-06T00",
    "engine_factor": 1.0,
@@ -55,7 +55,7 @@
    "applied_s": 240,
    "applied": true,
    "granted": false,
-   "why": "share 0.292 of arms ['mutate_survivor', 'combine_survivors', 'new_mechanism'] vs equal-share baseline 0.273 -> x2.00, clipped to [1.0, 2.0]; department factor x1.00 (reported only); no uplift due (wanted +240; surplus: department 'discovery' measured spare 0s/hour); the floor runs"
+   "why": "share 0.304 of arms ['mutate_survivor', 'combine_survivors', 'new_mechanism'] vs equal-share baseline 0.273 -> x2.00, clipped to [1.0, 2.0]; department factor x1.00 (reported only); no uplift due (wanted +240; surplus: department 'discovery' measured spare 0s/hour); the floor runs"
   },
   "deepen": {
    "leg": "deepen",
@@ -239,13 +239,13 @@
   "legs": {
    "alpha_evolution": {
     "n_treated": 23,
-    "n_control": 10,
+    "n_control": 9,
     "mean_treated": 0.0,
     "mean_control": 0.0,
     "delta": 0.0,
     "t": 0.0,
     "verdict": "UNDECIDED",
-    "why": "Welch t=0.0 over 23 treated vs 10 held-out leg-runs in the last 14 days",
+    "why": "Welch t=0.0 over 23 treated vs 9 held-out leg-runs in the last 14 days",
     "window_d": 14.0
    },
    "deepen": {
