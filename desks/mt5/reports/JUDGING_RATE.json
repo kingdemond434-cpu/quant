@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T05:02:01+00:00",
+ "at": "2026-12-06T05:58:27+00:00",
  "status": "MEASURED",
  "verdicts": {
   "status": "MEASURED",
@@ -38,12 +38,12 @@
  "created": {
   "status": "MEASURED",
   "counts": {
-   "24h": 160638,
-   "7d": 198289
+   "24h": 167651,
+   "7d": 205281
   },
   "per_hour": {
-   "24h": 6693.25,
-   "7d": 1180.292
+   "24h": 6985.458,
+   "7d": 1221.911
   }
  },
  "verdicts_per_hour": 4826.208,
@@ -51,22 +51,26 @@
  "verdict_rate_basis": "changed verdict events, not total completed tests",
  "first_judged_per_day": 37329.0,
  "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
- "coverage_backlog_fresh": true,
- "created_per_day": 160638.0,
- "backlog": 1168662,
- "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\JUDGE_COVERAGE.json totals.unjudged_total",
+ "coverage_backlog_fresh": false,
+ "created_per_day": 167651.0,
+ "backlog": "UNMEASURED",
+ "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
  "eta_to_drain": {
-  "status": "GROWING",
-  "hours": null,
-  "net_per_day": -123309.0,
-  "why": "the judge returns fewer verdicts an hour than the desk creates cells; the backlog cannot drain at this rate"
+  "status": "UNMEASURED",
+  "why": "JUDGE_COVERAGE.json: stale: 2.0h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
+  "missing_inputs": [
+   "JUDGE_COVERAGE.json",
+   "GAUNTLET_BACKPRESSURE.json"
+  ],
+  "unmeasured_readings": 1,
+  "unmeasured_since": "2026-12-06T05:58:27+00:00"
  },
  "workers_planned": 18,
  "workers_last_sweep": 1,
  "cores_basis": "fixed_reservation",
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-06T05:01:37+00:00",
-  "pid": 4792
+  "started_at": "2026-12-06T05:58:14+00:00",
+  "pid": 24892
  }
 }
