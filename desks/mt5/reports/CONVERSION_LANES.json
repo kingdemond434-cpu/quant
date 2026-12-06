@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 1758.18,
- "generated_utc": "2026-12-06T08:09:01+00:00",
+ "elapsed_s": 1532.45,
+ "generated_utc": "2026-12-06T08:42:55+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -113,14 +113,17 @@
    "blocks_written": 2,
    "seats": {
     "deepseek": {
-     "compiled_rows": 0,
+     "compiled_rows": 63,
      "died_of": {
       "DEAD_DATA": 19,
       "DUPLICATE": 3,
       "EXOTIC_UNIVERSE": 21
      },
      "judged": 148,
-     "not_testable": {},
+     "not_testable": {
+      "DEFAULTS_ONLY": 15,
+      "PROSE_ONLY": 3
+     },
      "producer_keys": [
       "deepseek",
       "deepseek_cycle",
@@ -128,13 +131,16 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 0
+     "testable_rows": 45
     },
     "kimi_hunt": {
-     "compiled_rows": 0,
+     "compiled_rows": 166,
      "died_of": "UNMEASURED",
      "judged": 1,
-     "not_testable": {},
+     "not_testable": {
+      "DEFAULTS_ONLY": 39,
+      "PROSE_ONLY": 8
+     },
      "producer_keys": [
       "kimi",
       "kimi_hunt",
@@ -143,7 +149,7 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 0
+     "testable_rows": 119
     }
    }
   },
@@ -202,7 +208,7 @@
   },
   "translator": {
    "by_input": {
-    "compiler_prose": 1,
+    "compiler_prose": 3893,
     "registry_sandbox": 1869,
     "sandbox_queue": 108
    },
@@ -210,18 +216,18 @@
    "dropped": {},
    "errors": [],
    "exotic_untradable_set_aside": 1222,
-   "inputs": 1978,
+   "inputs": 5870,
    "lake": "READ",
-   "llm_queue": 1946,
+   "llm_queue": 5838,
    "models": {},
-   "pending": 1946,
+   "pending": 5838,
    "registry": "READ"
   }
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 48,
-   "outputs": 46
+   "inputs": 50,
+   "outputs": 48
   },
   "math_proposer": {
    "dropped": 8,
@@ -230,7 +236,7 @@
    "proposals": 10
   },
   "near_miss": {
-   "inputs": 190,
+   "inputs": 207,
    "outputs": 26,
    "proposals": 26
   },
@@ -240,7 +246,7 @@
   },
   "translator": {
    "dropped": 62,
-   "inputs": 162710,
+   "inputs": 168548,
    "outputs": 0,
    "proposals": 0
   }
