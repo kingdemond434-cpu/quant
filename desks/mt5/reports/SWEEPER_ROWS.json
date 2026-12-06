@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T02:50:24+00:00",
+ "at": "2026-12-06T03:04:23+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
@@ -25,13 +25,13 @@
    "metric": "sweeper.component.swarm",
    "value": {
     "ok": 32,
-    "below": 36,
-    "unmeasured": 0
+    "below": 35,
+    "unmeasured": 1
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.modelscope; swarm.provider.nvidia; swarm.provider.zhipu; swarm.ideas_built",
-   "gap": 0.5294
+   "gap": 0.5147
   },
   {
    "metric": "sweeper.component.judge",
@@ -22710,7 +22710,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 7.7,
+   "value": 21.7,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -22750,7 +22750,7 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 2.9,
+   "value": 1.0,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",
