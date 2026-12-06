@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 335.96,
- "generated_utc": "2026-12-06T06:06:17+00:00",
+ "elapsed_s": 369.64,
+ "generated_utc": "2026-12-06T06:40:55+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -210,9 +210,11 @@
     "registry_sandbox": 1869,
     "sandbox_queue": 108
    },
-   "calls": 0,
+   "calls": 1,
    "dropped": {},
-   "errors": [],
+   "errors": [
+    "free-tier lane budget held: swarm_producer has spent its open share and the rest of today's 900 requests is reserved for other research lanes (run_cn_ensemble, "
+   ],
    "exotic_untradable_set_aside": 1222,
    "inputs": 4597,
    "lake": "READ",
@@ -224,8 +226,8 @@
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 42,
-   "outputs": 40
+   "inputs": 44,
+   "outputs": 42
   },
   "math_proposer": {
    "dropped": 8,
@@ -244,7 +246,7 @@
   },
   "translator": {
    "dropped": 62,
-   "inputs": 151634,
+   "inputs": 156199,
    "outputs": 0,
    "proposals": 0
   }
