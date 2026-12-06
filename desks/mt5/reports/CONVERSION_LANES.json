@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 2423.39,
- "generated_utc": "2026-12-06T13:45:10+00:00",
+ "elapsed_s": 296.59,
+ "generated_utc": "2026-12-06T14:35:39+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -131,12 +131,12 @@
      "testable_rows": 0
     },
     "kimi_hunt": {
-     "compiled_rows": 247,
+     "compiled_rows": 270,
      "died_of": "UNMEASURED",
      "judged": 1,
      "not_testable": {
-      "DEFAULTS_ONLY": 57,
-      "PROSE_ONLY": 12
+      "DEFAULTS_ONLY": 62,
+      "PROSE_ONLY": 13
      },
      "producer_keys": [
       "kimi",
@@ -146,7 +146,7 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 178
+     "testable_rows": 195
     }
    }
   },
@@ -203,26 +203,28 @@
   },
   "translator": {
    "by_input": {
-    "compiler_prose": 11483,
+    "compiler_prose": 11355,
     "registry_sandbox": 1869,
     "sandbox_queue": 108
    },
-   "calls": 0,
+   "calls": 1,
    "dropped": {},
-   "errors": [],
+   "errors": [
+    "HTTP 403: {\"error\":{\"message\":\"Insufficient user quota, remaining quota: \u2726-0.001722 (request id: 202612061437027035762618268d9d6rIw7oJQJ)\",\"type\":\"new_api_error"
+   ],
    "exotic_untradable_set_aside": 1222,
-   "inputs": 13460,
+   "inputs": 13332,
    "lake": "READ",
-   "llm_queue": 13428,
+   "llm_queue": 13300,
    "models": {},
-   "pending": 13428,
+   "pending": 13300,
    "registry": "READ"
   }
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 64,
-   "outputs": 62
+   "inputs": 66,
+   "outputs": 64
   },
   "math_proposer": {
    "dropped": 8,
@@ -241,7 +243,7 @@
   },
   "translator": {
    "dropped": 70,
-   "inputs": 222965,
+   "inputs": 236265,
    "outputs": 1,
    "proposals": 2
   }
