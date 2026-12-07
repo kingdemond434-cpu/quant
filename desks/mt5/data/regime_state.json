@@ -1,5 +1,5 @@
 {
-  "swept_at": "2026-12-07T21:02:13.079095+00:00",
+  "swept_at": "2026-12-07T21:15:11.877838+00:00",
   "sleeves": {
     "AUDCAD|clock_transition_asia#entry_timing=delayed_execution_style=market_label=broker_rollover_representation=event_stamp_hour=23": {
       "n": 0,
@@ -10110,6 +10110,17 @@
       "shadow_exp_r": 0.5237,
       "woke_on_shadow": false
     },
+    "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['abs', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 80,
+      "shadow_exp_r": 0.5127,
+      "woke_on_shadow": false
+    },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['decay', 'spread', 12]_hold_bars=4_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": {
       "n": 0,
       "exp_r": 0.0,
@@ -10119,6 +10130,17 @@
       "flag": "ok",
       "shadow_n": 86,
       "shadow_exp_r": 0.353,
+      "woke_on_shadow": false
+    },
+    "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['decay', 'spread', 12]_hold_bars=8_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 83,
+      "shadow_exp_r": 0.4456,
       "woke_on_shadow": false
     },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['decay', 'spread', 24]_hold_bars=128_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": {
@@ -10528,6 +10550,17 @@
       "shadow_exp_r": 0.4332,
       "woke_on_shadow": false
     },
+    "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=12_norm=240_regime=month_end_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 15,
+      "shadow_exp_r": 0.9007,
+      "woke_on_shadow": false
+    },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=12_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
       "n": 0,
       "exp_r": 0.0,
@@ -10559,6 +10592,17 @@
       "flag": "ok",
       "shadow_n": 36,
       "shadow_exp_r": 0.5524,
+      "woke_on_shadow": false
+    },
+    "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=16_norm=240_regime=month_end_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 15,
+      "shadow_exp_r": 0.9559,
       "woke_on_shadow": false
     },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=16_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
@@ -10605,6 +10649,17 @@
       "shadow_exp_r": 0.4611,
       "woke_on_shadow": false
     },
+    "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=24_norm=240_regime=month_end_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 15,
+      "shadow_exp_r": 0.8272,
+      "woke_on_shadow": false
+    },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=24_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
       "n": 0,
       "exp_r": 0.0,
@@ -10636,6 +10691,17 @@
       "flag": "ok",
       "shadow_n": 52,
       "shadow_exp_r": 0.4553,
+      "woke_on_shadow": false
+    },
+    "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_regime=month_end_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 21,
+      "shadow_exp_r": 0.4648,
       "woke_on_shadow": false
     },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
@@ -10814,6 +10880,17 @@
       "shadow_exp_r": 0.5213,
       "woke_on_shadow": false
     },
+    "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_regime=month_end_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 15,
+      "shadow_exp_r": 0.9081,
+      "woke_on_shadow": false
+    },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
       "n": 0,
       "exp_r": 0.0,
@@ -10891,6 +10968,17 @@
       "shadow_exp_r": 0.5524,
       "woke_on_shadow": false
     },
+    "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_regime=month_end_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 15,
+      "shadow_exp_r": 0.9559,
+      "woke_on_shadow": false
+    },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
       "n": 0,
       "exp_r": 0.0,
@@ -10944,6 +11032,17 @@
       "flag": "ok",
       "shadow_n": 52,
       "shadow_exp_r": 0.4553,
+      "woke_on_shadow": false
+    },
+    "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_regime=month_end_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 21,
+      "shadow_exp_r": 0.4648,
       "woke_on_shadow": false
     },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
@@ -11065,6 +11164,17 @@
       "flag": "ok",
       "shadow_n": 43,
       "shadow_exp_r": 0.4798,
+      "woke_on_shadow": false
+    },
+    "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=4_norm=240_regime=month_end_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 16,
+      "shadow_exp_r": 0.6634,
       "woke_on_shadow": false
     },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=4_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
@@ -11210,6 +11320,17 @@
       "shadow_exp_r": 0.4553,
       "woke_on_shadow": false
     },
+    "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_regime=month_end_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 21,
+      "shadow_exp_r": 0.4648,
+      "woke_on_shadow": false
+    },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
       "n": 0,
       "exp_r": 0.0,
@@ -11265,6 +11386,17 @@
       "shadow_exp_r": 0.4798,
       "woke_on_shadow": false
     },
+    "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=4_norm=240_regime=month_end_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 16,
+      "shadow_exp_r": 0.6634,
+      "woke_on_shadow": false
+    },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=4_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
       "n": 0,
       "exp_r": 0.0,
@@ -11318,6 +11450,17 @@
       "flag": "ok",
       "shadow_n": 41,
       "shadow_exp_r": 0.2252,
+      "woke_on_shadow": false
+    },
+    "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_regime=month_end_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 15,
+      "shadow_exp_r": 0.9081,
       "woke_on_shadow": false
     },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
@@ -11551,6 +11694,17 @@
       "shadow_exp_r": 0.9765,
       "woke_on_shadow": false
     },
+    "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=64_norm=240_regime=high_vol_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 14,
+      "shadow_exp_r": 0.4456,
+      "woke_on_shadow": false
+    },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=64_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": {
       "n": 0,
       "exp_r": 0.0,
@@ -11584,6 +11738,17 @@
       "shadow_exp_r": 0.4976,
       "woke_on_shadow": false
     },
+    "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1_5_#h7407eb210dbb3a20": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 56,
+      "shadow_exp_r": 0.4043,
+      "woke_on_shadow": false
+    },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1_5_session=asia_sid#h9295b8970dbf00ef": {
       "n": 0,
       "exp_r": 0.0,
@@ -11593,6 +11758,28 @@
       "flag": "ok",
       "shadow_n": 90,
       "shadow_exp_r": 0.4269,
+      "woke_on_shadow": false
+    },
+    "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=8_norm=240_regime=high_vol_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 37,
+      "shadow_exp_r": 0.347,
+      "woke_on_shadow": false
+    },
+    "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=8_norm=240_regime=high_vol_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 37,
+      "shadow_exp_r": 0.347,
       "woke_on_shadow": false
     },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": {
