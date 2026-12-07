@@ -27,7 +27,7 @@
   "outcome": "TOOK_TURN",
   "at_utc": "2026-12-05T04:42:52+00:00"
  },
- "heartbeat_utc": "2026-12-07T07:50:14+00:00",
+ "heartbeat_utc": "2026-12-07T08:04:45+00:00",
  "sweep_phase": {
   "pid": 22652,
   "sweep_started_utc": "2026-12-07T07:20:29+00:00",
@@ -201,22 +201,22 @@
      }
     },
     "merge_and_publish": {
-     "samples": 6,
+     "samples": 85,
      "top": [
       {
        "stack": "threading.py:join:1132 < external_gauntlet.py:drain:5670 < external_gauntlet.py:_run_shards:5815 < external_gauntlet.py:main:4488 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269",
-       "n": 6,
+       "n": 85,
        "share": 1.0
       }
      ],
      "process": {
-      "cpu_s": 53.2,
-      "page_faults": 979947.0,
-      "read_bytes": 377957366.0,
-      "write_bytes": 155563912.0,
-      "sampled_s": 50.0,
-      "rss_mb_max": 6736.0,
-      "cpu_share_of_wall": 1.064
+      "cpu_s": 890.7,
+      "page_faults": 10550533.0,
+      "read_bytes": 3100670218.0,
+      "write_bytes": 2877471196.0,
+      "sampled_s": 840.0,
+      "rss_mb_max": 7293.9,
+      "cpu_share_of_wall": 1.06
      }
     }
    }
