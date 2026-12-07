@@ -104,7 +104,7 @@
     "bar_file_present": true
   },
   "last_run": "2026-12-07",
-  "updated_at": "2026-12-07T12:04:08+00:00",
+  "updated_at": "2026-12-07T12:19:47+00:00",
   "configured_sleeves": 6166,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -12146,7 +12146,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-26T22:39:30.789997+00:00",
     "sleeve_id": "e7c8f4af176ea36ca132",
-    "last_attempt_at": "2026-12-07T06:07:35.065045+00:00",
+    "last_attempt_at": "2026-12-07T12:19:14.775988+00:00",
     "bar_source": "CACHE:EURCAD_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -12170,7 +12170,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M5 bars from any source for EURCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:07:35+00:00"
+      "at": "2026-12-07T12:19:14+00:00"
     },
     "last_error": "no M5 bars from any source for EURCAD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -14161,7 +14161,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:43:01+00:00",
     "sleeve_id": "91192e25a4ef8419a612",
-    "last_attempt_at": "2026-12-07T05:45:28.008808+00:00",
+    "last_attempt_at": "2026-12-07T12:04:42.672608+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -14241,7 +14241,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for FRA40 covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:45:28+00:00"
+      "at": "2026-12-07T12:04:42+00:00"
     },
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 0.7->0.7 spread per lot; round-trip charge 4.7000->4.7000 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "revived_from": "RETIRED_ORPHAN",
@@ -14276,7 +14276,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:42:45+00:00",
     "sleeve_id": "8db01cbd75507a5c3e19",
-    "last_attempt_at": "2026-12-07T06:04:24.185772+00:00",
+    "last_attempt_at": "2026-12-07T12:17:24.295386+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -14356,7 +14356,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:04:24+00:00"
+      "at": "2026-12-07T12:17:24+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -14390,7 +14390,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-26T22:47:54.097929+00:00",
     "sleeve_id": "4ae22b3750ac4a2c9132",
-    "last_attempt_at": "2026-12-07T06:04:59.608551+00:00",
+    "last_attempt_at": "2026-12-07T12:18:01.678357+00:00",
     "bar_source": "CACHE:GBPAUD_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -14414,7 +14414,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M5 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:04:59+00:00"
+      "at": "2026-12-07T12:18:01+00:00"
     },
     "last_error": "no M5 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -21546,7 +21546,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-28T02:09:03.711366+00:00",
     "sleeve_id": "66fb213bac2f286a52c3",
-    "last_attempt_at": "2026-12-07T06:02:37.489319+00:00",
+    "last_attempt_at": "2026-12-07T12:09:24.226917+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -21570,7 +21570,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M30 bars from any source for US30 covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:02:37+00:00"
+      "at": "2026-12-07T12:09:24+00:00"
     },
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.6->1.6 spread per lot; round-trip charge 4.8845->4.8845 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "revived_from": "RETIRED_ORPHAN",
@@ -21605,7 +21605,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:09:20+00:00",
     "sleeve_id": "eac51c53333a67e9dd14",
-    "last_attempt_at": "2026-12-07T06:03:12.914303+00:00",
+    "last_attempt_at": "2026-12-07T12:09:57.321976+00:00",
     "bar_source": "CACHE:US30_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -21668,7 +21668,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M5 bars from any source for US30 covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:03:12+00:00"
+      "at": "2026-12-07T12:09:57+00:00"
     },
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.6->1.6 spread per lot; round-trip charge 4.8845->4.8845 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "last_error": "no M5 bars from any source for US30 covering SHADOW_START 2026-08-16",
@@ -21691,7 +21691,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-28T02:09:03.711372+00:00",
     "sleeve_id": "d8ace3f0d56ad69edd78",
-    "last_attempt_at": "2026-12-07T06:03:13.622530+00:00",
+    "last_attempt_at": "2026-12-07T12:09:57.776524+00:00",
     "bar_source": "CACHE:US30_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -21715,7 +21715,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M5 bars from any source for US30 covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:03:13+00:00"
+      "at": "2026-12-07T12:09:57+00:00"
     },
     "certificate_drift": true,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.6->1.6 spread per lot; round-trip charge 4.8845->4.8845 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
@@ -22393,7 +22393,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-28T02:09:03.711741+00:00",
     "sleeve_id": "e26a6168eb2f8dd4a657",
-    "last_attempt_at": "2026-12-07T05:25:16.398236+00:00",
+    "last_attempt_at": "2026-12-07T12:04:09.066888+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -22417,7 +22417,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for XAGEUR covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:25:16+00:00"
+      "at": "2026-12-07T12:04:09+00:00"
     },
     "last_error": "no M15 bars from any source for XAGEUR covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -22440,7 +22440,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-28T02:09:03.711745+00:00",
     "sleeve_id": "5c61aeb8858af6f1b23c",
-    "last_attempt_at": "2026-12-07T05:25:16.400217+00:00",
+    "last_attempt_at": "2026-12-07T12:04:09.069612+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -22464,7 +22464,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for XAGEUR covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:25:16+00:00"
+      "at": "2026-12-07T12:04:09+00:00"
     },
     "last_error": "no M15 bars from any source for XAGEUR covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-11-20T17:30:17+00:00",
@@ -22499,7 +22499,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:11:02+00:00",
     "sleeve_id": "68fceda6ecac30c881c3",
-    "last_attempt_at": "2026-12-07T05:25:16.401706+00:00",
+    "last_attempt_at": "2026-12-07T12:04:09.070836+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -22579,7 +22579,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for XAGEUR covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:25:16+00:00"
+      "at": "2026-12-07T12:04:09+00:00"
     },
     "last_error": "no M15 bars from any source for XAGEUR covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-11-20T17:30:18+00:00",
@@ -22614,7 +22614,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-28T02:09:03.711752+00:00",
     "sleeve_id": "3fb2a6fd436d5094ecb6",
-    "last_attempt_at": "2026-12-07T05:25:16.403293+00:00",
+    "last_attempt_at": "2026-12-07T12:04:09.073710+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -22638,7 +22638,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for XAGEUR covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:25:16+00:00"
+      "at": "2026-12-07T12:04:09+00:00"
     },
     "last_error": "no M15 bars from any source for XAGEUR covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -22661,7 +22661,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-28T02:09:03.711756+00:00",
     "sleeve_id": "22f282770206999885fd",
-    "last_attempt_at": "2026-12-07T05:25:16.404668+00:00",
+    "last_attempt_at": "2026-12-07T12:04:09.076912+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -22685,7 +22685,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for XAGEUR covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:25:16+00:00"
+      "at": "2026-12-07T12:04:09+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -22719,7 +22719,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-28T02:09:03.711760+00:00",
     "sleeve_id": "d8b79511348a4d817ae6",
-    "last_attempt_at": "2026-12-07T05:25:16.405837+00:00",
+    "last_attempt_at": "2026-12-07T12:04:09.080550+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -22743,7 +22743,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for XAGEUR covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:25:16+00:00"
+      "at": "2026-12-07T12:04:09+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -23037,7 +23037,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-28T02:09:03.711768+00:00",
     "sleeve_id": "c32dabb1c4bfee76bbeb",
-    "last_attempt_at": "2026-12-07T05:25:16.666244+00:00",
+    "last_attempt_at": "2026-12-07T12:04:09.082100+00:00",
     "bar_source": "CACHE:XAGEUR_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -23061,7 +23061,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M5 bars from any source for XAGEUR covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:25:16+00:00"
+      "at": "2026-12-07T12:04:09+00:00"
     },
     "last_error": "no M5 bars from any source for XAGEUR covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -23528,7 +23528,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:12:00+00:00",
     "sleeve_id": "ce1e4e0d244cadd36c24",
-    "last_attempt_at": "2026-12-07T05:25:16.395423+00:00",
+    "last_attempt_at": "2026-12-07T12:04:09.063668+00:00",
     "bar_source": "CACHE:XAGEUR_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -23608,7 +23608,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M5 bars from any source for XAGEUR covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:25:16+00:00"
+      "at": "2026-12-07T12:04:09+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -23864,7 +23864,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:12:17+00:00",
     "sleeve_id": "0d31b5b5d877e5382605",
-    "last_attempt_at": "2026-12-07T05:25:16.396981+00:00",
+    "last_attempt_at": "2026-12-07T12:04:09.065506+00:00",
     "bar_source": "CACHE:XAGEUR_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -23944,7 +23944,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M5 bars from any source for XAGEUR covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:25:16+00:00"
+      "at": "2026-12-07T12:04:09+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -31833,7 +31833,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-28T02:09:03.712248+00:00",
     "sleeve_id": "1a040291b164ef65a5b7",
-    "last_attempt_at": "2026-12-07T05:53:14.822983+00:00",
+    "last_attempt_at": "2026-12-07T12:07:42.322630+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -31857,7 +31857,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no H1 bars from any source for XBRUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:53:14+00:00"
+      "at": "2026-12-07T12:07:42+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -31891,7 +31891,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:16:24+00:00",
     "sleeve_id": "2d95e232819b29567937",
-    "last_attempt_at": "2026-12-07T05:54:35.176599+00:00",
+    "last_attempt_at": "2026-12-07T12:08:16.363042+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -31971,7 +31971,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M30 bars from any source for XBRUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:54:35+00:00"
+      "at": "2026-12-07T12:08:16+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -32005,7 +32005,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-28T02:09:03.712253+00:00",
     "sleeve_id": "7f05a55d21f03be29ef7",
-    "last_attempt_at": "2026-12-07T05:54:36.667159+00:00",
+    "last_attempt_at": "2026-12-07T12:08:16.375015+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -32029,7 +32029,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M30 bars from any source for XBRUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:54:36+00:00"
+      "at": "2026-12-07T12:08:16+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -32064,7 +32064,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-28T02:09:03.712256+00:00",
     "sleeve_id": "ea2f7860d22c17d48990",
-    "last_attempt_at": "2026-12-07T05:54:36.669812+00:00",
+    "last_attempt_at": "2026-12-07T12:08:16.385811+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -32088,7 +32088,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M30 bars from any source for XBRUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:54:36+00:00"
+      "at": "2026-12-07T12:08:16+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -32122,7 +32122,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:16:35+00:00",
     "sleeve_id": "e5bb13ef14cf0ef19b14",
-    "last_attempt_at": "2026-12-07T05:55:41.727069+00:00",
+    "last_attempt_at": "2026-12-07T12:08:49.443701+00:00",
     "bar_source": "CACHE:XBRUSD_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -32185,7 +32185,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M5 bars from any source for XBRUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:55:41+00:00"
+      "at": "2026-12-07T12:08:49+00:00"
     },
     "last_error": "no M5 bars from any source for XBRUSD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -32999,7 +32999,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-28T02:09:03.712288+00:00",
     "sleeve_id": "2fa8bf8931269f552d4a",
-    "last_attempt_at": "2026-12-07T05:51:54.676226+00:00",
+    "last_attempt_at": "2026-12-07T12:07:06.277201+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -33023,7 +33023,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no H1 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:51:54+00:00"
+      "at": "2026-12-07T12:07:06+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -33050,7 +33050,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:17:21+00:00",
     "sleeve_id": "7c9ffbf7e7542510f070",
-    "last_attempt_at": "2026-12-07T05:46:43.891161+00:00",
+    "last_attempt_at": "2026-12-07T12:05:15.835547+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -33130,7 +33130,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:46:43+00:00"
+      "at": "2026-12-07T12:05:15+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -33164,7 +33164,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:17:26+00:00",
     "sleeve_id": "8c007b84dc10c609254c",
-    "last_attempt_at": "2026-12-07T05:46:44.500059+00:00",
+    "last_attempt_at": "2026-12-07T12:05:16.217126+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -33244,7 +33244,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:46:44+00:00"
+      "at": "2026-12-07T12:05:16+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -33278,7 +33278,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:17:30+00:00",
     "sleeve_id": "68b8858ea2d05845681b",
-    "last_attempt_at": "2026-12-07T05:46:44.501538+00:00",
+    "last_attempt_at": "2026-12-07T12:05:16.220065+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -33358,7 +33358,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:46:44+00:00"
+      "at": "2026-12-07T12:05:16+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -33392,7 +33392,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-28T02:09:03.712297+00:00",
     "sleeve_id": "1d7915f29f62e52285ea",
-    "last_attempt_at": "2026-12-07T05:46:44.502993+00:00",
+    "last_attempt_at": "2026-12-07T12:05:16.221749+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -33416,7 +33416,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:46:44+00:00"
+      "at": "2026-12-07T12:05:16+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -33450,7 +33450,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:17:38+00:00",
     "sleeve_id": "527c23dd7bbaa357d311",
-    "last_attempt_at": "2026-12-07T05:46:44.503988+00:00",
+    "last_attempt_at": "2026-12-07T12:05:16.223088+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -33513,7 +33513,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:46:44+00:00"
+      "at": "2026-12-07T12:05:16+00:00"
     },
     "last_error": "no M15 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -33535,7 +33535,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:17:42+00:00",
     "sleeve_id": "0cc3baeaeeae3e146223",
-    "last_attempt_at": "2026-12-07T05:48:38.673920+00:00",
+    "last_attempt_at": "2026-12-07T12:05:49.365243+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -33615,7 +33615,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M30 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:48:38+00:00"
+      "at": "2026-12-07T12:05:49+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -33649,7 +33649,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-28T02:09:03.712305+00:00",
     "sleeve_id": "c0ef70813b50cc9fda79",
-    "last_attempt_at": "2026-12-07T05:48:47.309877+00:00",
+    "last_attempt_at": "2026-12-07T12:05:49.366604+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -33673,7 +33673,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M30 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:48:47+00:00"
+      "at": "2026-12-07T12:05:49+00:00"
     },
     "last_error": "no M30 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -33695,7 +33695,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:17:48+00:00",
     "sleeve_id": "44dc2e48e02996b12c5c",
-    "last_attempt_at": "2026-12-07T05:48:47.584072+00:00",
+    "last_attempt_at": "2026-12-07T12:05:49.367658+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -33775,7 +33775,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M30 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:48:47+00:00"
+      "at": "2026-12-07T12:05:49+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -33809,7 +33809,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-28T02:09:03.712310+00:00",
     "sleeve_id": "b6aab3f4331a6324fcbd",
-    "last_attempt_at": "2026-12-07T05:48:47.603458+00:00",
+    "last_attempt_at": "2026-12-07T12:05:49.369816+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -33833,7 +33833,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M30 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:48:47+00:00"
+      "at": "2026-12-07T12:05:49+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -33867,7 +33867,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:17:55+00:00",
     "sleeve_id": "00bb5cf2ee00e0a696ad",
-    "last_attempt_at": "2026-12-07T05:50:30.177526+00:00",
+    "last_attempt_at": "2026-12-07T12:06:25.972481+00:00",
     "bar_source": "CACHE:XTIUSD_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -33930,7 +33930,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M5 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:50:30+00:00"
+      "at": "2026-12-07T12:06:25+00:00"
     },
     "last_error": "no M5 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -33953,7 +33953,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:17:59+00:00",
     "sleeve_id": "bb75ef5de228df9e58db",
-    "last_attempt_at": "2026-12-07T05:50:41.627420+00:00",
+    "last_attempt_at": "2026-12-07T12:06:27.004265+00:00",
     "bar_source": "CACHE:XTIUSD_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -34016,7 +34016,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M5 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:50:41+00:00"
+      "at": "2026-12-07T12:06:27+00:00"
     },
     "last_error": "no M5 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -34038,7 +34038,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-28T02:09:03.712318+00:00",
     "sleeve_id": "6abd9f441bf73da345d6",
-    "last_attempt_at": "2026-12-07T05:50:41.720497+00:00",
+    "last_attempt_at": "2026-12-07T12:06:27.006277+00:00",
     "bar_source": "CACHE:XTIUSD_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -34062,7 +34062,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M5 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:50:41+00:00"
+      "at": "2026-12-07T12:06:27+00:00"
     },
     "last_error": "no M5 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -34084,7 +34084,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:18:08+00:00",
     "sleeve_id": "9ae3e1026fbc9ee4cf76",
-    "last_attempt_at": "2026-12-07T05:50:41.723440+00:00",
+    "last_attempt_at": "2026-12-07T12:06:27.014031+00:00",
     "bar_source": "CACHE:XTIUSD_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -34147,7 +34147,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M5 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:50:41+00:00"
+      "at": "2026-12-07T12:06:27+00:00"
     },
     "last_error": "no M5 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -34169,7 +34169,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-28T02:09:03.712324+00:00",
     "sleeve_id": "748c4ebed3a58c685bce",
-    "last_attempt_at": "2026-12-07T05:50:41.881275+00:00",
+    "last_attempt_at": "2026-12-07T12:06:27.015623+00:00",
     "bar_source": "CACHE:XTIUSD_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -34193,7 +34193,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M5 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T05:50:41+00:00"
+      "at": "2026-12-07T12:06:27+00:00"
     },
     "last_error": "no M5 bars from any source for XTIUSD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -37066,7 +37066,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-27T11:40:46.779379+00:00",
     "sleeve_id": "eafd780417495948f700",
-    "last_attempt_at": "2026-12-07T06:07:32.006754+00:00",
+    "last_attempt_at": "2026-12-07T12:19:14.774851+00:00",
     "bar_source": "CACHE:EURCAD_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -37090,7 +37090,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M5 bars from any source for EURCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:07:32+00:00"
+      "at": "2026-12-07T12:19:14+00:00"
     },
     "last_error": "no M5 bars from any source for EURCAD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -37371,7 +37371,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:42:36+00:00",
     "sleeve_id": "aeb0e7dc85289ce5487d",
-    "last_attempt_at": "2026-12-07T06:04:23.763686+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.913914+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -37451,7 +37451,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:04:23+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -37485,7 +37485,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:42:41+00:00",
     "sleeve_id": "a42fda3de0bc70fbec9b",
-    "last_attempt_at": "2026-12-07T06:04:24.184684+00:00",
+    "last_attempt_at": "2026-12-07T12:17:24.274195+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -37565,7 +37565,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:04:24+00:00"
+      "at": "2026-12-07T12:17:24+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -40912,7 +40912,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:36:14+00:00",
     "sleeve_id": "821226d215b387dfd824",
-    "last_attempt_at": "2026-12-07T06:06:56.635006+00:00",
+    "last_attempt_at": "2026-12-07T12:18:40.442866+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -40992,7 +40992,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for EURCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:56+00:00"
+      "at": "2026-12-07T12:18:40+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -41073,79 +41073,94 @@
     "bar_file_present": true
   },
   "engine_pass": {
-    "started_at": "2026-12-07T12:01:43+00:00",
-    "rows_reached": 13,
+    "started_at": "2026-12-07T12:16:02+00:00",
+    "rows_reached": 39,
     "rows": 6166,
     "complete": false,
     "profile": {
-      "seconds": 189.6,
-      "rows_timed": 13,
+      "seconds": 242.9,
+      "rows_timed": 39,
       "phase_seconds": {
-        "fetch": 142.9
+        "fetch": 213.7
       },
       "phase_calls": {
-        "fetch": 4
+        "fetch": 6
       },
       "reused": {},
       "family_seconds": {
-        "cross_asset_residual": 110.1,
-        "pca_residual": 33.5
+        "macro_conditional": 71.3,
+        "cross_asset_residual": 39.5,
+        "clock_transition": 37.5,
+        "session_range_breakout": 33.7,
+        "formula": 33.1,
+        "mass_screen_clock": 0.0,
+        "entry_conditioned": 0.0
       },
       "chart_seconds": {
-        "M15": 72.2,
-        "M5": 71.4
+        "M15": 77.0,
+        "M5": 71.3,
+        "H1": 33.8,
+        "M30": 33.0
       },
       "slowest_rows": [
         {
-          "key": "USCOCOA.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
-          "seconds": 38.71
+          "key": "EURCAD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=asia_side_mode=revert_ttl_bars=8",
+          "seconds": 39.15
         },
         {
-          "key": "USCOCOA.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_side_mode=revert_ttl_bars=8",
-          "seconds": 35.79
+          "key": "GBPAUD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+          "seconds": 37.43
         },
         {
-          "key": "XAGEUR.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_session=asia_side_mode=revert_ttl_bars=72",
-          "seconds": 35.62
+          "key": "GBPAUD.macro_conditional.asia@M5",
+          "seconds": 37.38
         },
         {
-          "key": "XAGEUR.pca_residual.asia@M15#factor_symbols=['ETHUSD', 'BTCUSD', 'EURCHF', 'EURJPY', 'GBPUSD', 'USDCAD', 'EURUSD', 'GBPAUD']",
-          "seconds": 33.52
+          "key": "EURCAD.macro_conditional.asia@M5#atr_n=20_regime_high=0.7_side_in_high=1_ttl_bars=96",
+          "seconds": 33.95
         },
         {
-          "key": "XAGEUR.cross_asset_residual.asia@M5#beta_win=240_entry_z=3.0_factor_symbols=['USDCHF', 'USDDKK']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
-          "seconds": 0.0
+          "key": "GBPAUD.asia#rr=2.5_session=asia",
+          "seconds": 33.66
         },
         {
-          "key": "XAGEUR.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_side_mode=revert_ttl_bars=72",
-          "seconds": 0.0
+          "key": "EURCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0",
+          "seconds": 32.99
         },
         {
-          "key": "XAGEUR.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
-          "seconds": 0.0
+          "key": "GBPAUD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_session=asia_side_mode=revert_ttl_bars=36",
+          "seconds": 0.38
         },
         {
-          "key": "USCOCOA.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=london_side_mode=revert_ttl_bars=8",
-          "seconds": 0.0
+          "key": "GBPAUD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 0.08
         },
         {
-          "key": "USCOCOA.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
-          "seconds": 0.0
+          "key": "GBPAUD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+          "seconds": 0.03
         },
         {
-          "key": "XAGEUR.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_session=ny_side_mode=revert_ttl_bars=72",
-          "seconds": 0.0
+          "key": "GBPAUD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 0.01
         },
         {
-          "key": "XAGEUR.pca_residual.asia@M5#factor_symbols=['ETHUSD', 'BTCUSD', 'EURCHF', 'EURJPY', 'GBPUSD', 'USDCAD', 'EURUSD', 'GBPAUD']",
-          "seconds": 0.0
+          "key": "GBPAUD.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 0.01
         },
         {
-          "key": "USCOCOA.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_side_mode=revert_ttl_bars=8",
-          "seconds": 0.0
+          "key": "GBPAUD.asia#regime=month_end",
+          "seconds": 0.01
         },
         {
-          "key": "USCOCOA.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_side_mode=revert_ttl_bars=8",
+          "key": "GBPAUD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_session=asia_side_mode=revert_ttl_bars=72",
+          "seconds": 0.01
+        },
+        {
+          "key": "GBPAUD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
+          "seconds": 0.01
+        },
+        {
+          "key": "GBPAUD.asia#rr=2.5_session=asia_ttl_bars=6",
           "seconds": 0.0
         }
       ]
@@ -43935,7 +43950,7 @@
     "n_historical": 54,
     "broker_offset_h": 0.0,
     "sleeve_id": "8a3b8f255ac6cf4cdd6f",
-    "last_attempt_at": "2026-12-07T06:06:12.470124+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.771161+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -43953,7 +43968,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "last_error_seen_at": null,
     "last_error_cleared": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
@@ -44071,7 +44086,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-11-05T21:53:10.194375+00:00",
     "sleeve_id": "5fa368022e8adfd6e621",
-    "last_attempt_at": "2026-12-07T06:06:12.473353+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.784389+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -44091,7 +44106,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "last_error_seen_at": null,
     "last_error_cleared": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
@@ -44145,7 +44160,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-11-05T21:53:12.326229+00:00",
     "sleeve_id": "6feeaaf2f6df67d4f0f3",
-    "last_attempt_at": "2026-12-07T06:06:12.468776+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.769891+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -44165,7 +44180,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "last_error_seen_at": null,
     "last_error_cleared": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
@@ -44799,7 +44814,7 @@
     "n_historical": 55,
     "broker_offset_h": 0.0,
     "sleeve_id": "4e92966d6accccb6311e",
-    "last_attempt_at": "2026-12-07T06:06:12.471327+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.772661+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -44817,7 +44832,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "last_error_seen_at": null,
     "last_error_cleared": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
@@ -45026,7 +45041,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-11-20T13:55:33.740968+00:00",
     "sleeve_id": "53991f6028609df83451",
-    "last_attempt_at": "2026-12-07T06:06:12.472288+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.776779+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -45046,7 +45061,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -45168,7 +45183,7 @@
     "n_historical": 67,
     "broker_offset_h": 0.0,
     "sleeve_id": "05ad4f0ee39988fe64a4",
-    "last_attempt_at": "2026-12-07T06:06:11.220513+00:00",
+    "last_attempt_at": "2026-12-07T12:16:46.288219+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -45186,7 +45201,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:11+00:00"
+      "at": "2026-12-07T12:16:46+00:00"
     },
     "spread_basis": "fill_hour_19",
     "spread_pts_charged": 2.0,
@@ -80393,11 +80408,11 @@
     "spread_pts_charged": null,
     "last_error": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-12-04T22:50:05+00:00",
-    "last_attempt_at": "2026-12-07T06:06:12.479660+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.788155+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "bars_wanted": {
       "symbol": "GBPAUD",
@@ -92042,11 +92057,11 @@
     "spread_pts_charged": null,
     "last_error": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-12-04T22:50:05+00:00",
-    "last_attempt_at": "2026-12-07T06:06:12.474195+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.785969+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "bars_wanted": {
       "symbol": "GBPAUD",
@@ -95744,11 +95759,11 @@
     "spread_pts_charged": null,
     "last_error": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-12-04T22:50:06+00:00",
-    "last_attempt_at": "2026-12-07T06:06:12.482480+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.891155+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "bars_wanted": {
       "symbol": "GBPAUD",
@@ -110476,7 +110491,7 @@
     "spread_pts_charged": null,
     "n_historical": 16,
     "broker_offset_h": 0.0,
-    "last_attempt_at": "2026-12-07T06:06:12.485886+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.907615+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -110501,7 +110516,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
@@ -184694,11 +184709,11 @@
     "spread_pts_charged": null,
     "last_error": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-12-04T22:50:05+00:00",
-    "last_attempt_at": "2026-12-07T06:06:12.478670+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.787102+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "bars_wanted": {
       "symbol": "GBPAUD",
@@ -193116,7 +193131,7 @@
     "spread_pts_charged": null,
     "n_historical": 9,
     "broker_offset_h": 0.0,
-    "last_attempt_at": "2026-12-07T06:06:12.485215+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.904138+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -193141,7 +193156,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
@@ -218699,11 +218714,11 @@
     "spread_pts_charged": null,
     "last_error": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-12-04T22:50:05+00:00",
-    "last_attempt_at": "2026-12-07T06:06:12.480341+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.791574+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "bars_wanted": {
       "symbol": "GBPAUD",
@@ -223882,7 +223897,7 @@
     "spread_pts_charged": null,
     "n_historical": 78,
     "broker_offset_h": 0.0,
-    "last_attempt_at": "2026-12-07T06:06:12.483235+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.893766+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -223918,7 +223933,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
@@ -225071,7 +225086,7 @@
     "spread_pts_charged": null,
     "n_historical": 6,
     "broker_offset_h": 0.0,
-    "last_attempt_at": "2026-12-07T06:06:12.484655+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.901890+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -225096,7 +225111,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
@@ -227967,11 +227982,11 @@
     "spread_pts_charged": null,
     "last_error": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-12-04T22:50:06+00:00",
-    "last_attempt_at": "2026-12-07T06:06:12.481803+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.879250+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "bars_wanted": {
       "symbol": "GBPAUD",
@@ -246403,7 +246418,7 @@
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.302508+00:00",
-    "last_attempt_at": "2026-12-07T06:03:47.599616+00:00",
+    "last_attempt_at": "2026-12-07T12:10:31.188013+00:00",
     "last_error": "no H1 bars from any source for US30 covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "US30",
@@ -246413,7 +246428,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no H1 bars from any source for US30 covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:03:47+00:00"
+      "at": "2026-12-07T12:10:31+00:00"
     }
   },
   "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -262752,7 +262767,7 @@
     "spread_pts_charged": null,
     "n_historical": 78,
     "broker_offset_h": 0.0,
-    "last_attempt_at": "2026-12-07T06:06:12.483935+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.895230+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -262784,7 +262799,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
@@ -310397,11 +310412,11 @@
     "spread_pts_charged": null,
     "last_error": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-12-04T22:50:06+00:00",
-    "last_attempt_at": "2026-12-07T06:06:12.481036+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.798112+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "bars_wanted": {
       "symbol": "GBPAUD",
@@ -363377,7 +363392,7 @@
     "n_historical": 176,
     "broker_offset_h": 0.0,
     "sleeve_id": "21c8ad614f70558416dd",
-    "last_attempt_at": "2026-12-07T06:06:12.463558+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.762151+00:00",
     "bar_source": "CACHE:GBPAUD_M15.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -363400,7 +363415,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "certificate_drift": true,
     "last_error": "no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
@@ -365079,11 +365094,11 @@
     "n_historical": 67,
     "last_error": "no M15 bars from any source for EURCAD covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-12-06T13:58:44+00:00",
-    "last_attempt_at": "2026-12-07T06:07:35.066362+00:00",
+    "last_attempt_at": "2026-12-07T12:19:14.777170+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for EURCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:07:35+00:00"
+      "at": "2026-12-07T12:19:14+00:00"
     },
     "bars_wanted": {
       "symbol": "EURCAD",
@@ -365131,11 +365146,11 @@
     "n_historical": 72,
     "last_error": "no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-12-06T14:42:24+00:00",
-    "last_attempt_at": "2026-12-07T06:06:12.467229+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.766952+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "bars_wanted": {
       "symbol": "GBPAUD",
@@ -365232,7 +365247,7 @@
     "n_historical": 176,
     "broker_offset_h": 0.0,
     "sleeve_id": "fb8654ac3b917d153f8f",
-    "last_attempt_at": "2026-12-07T06:06:12.434096+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.731512+00:00",
     "bar_source": "CACHE:GBPAUD_M15.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -365257,7 +365272,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "certificate_drift": true,
     "last_error": "no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
@@ -366406,7 +366421,7 @@
     "n_historical": 176,
     "broker_offset_h": 0.0,
     "sleeve_id": "4abf57324085c03ec95e",
-    "last_attempt_at": "2026-12-07T06:06:11.923812+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.719397+00:00",
     "bar_source": "CACHE:GBPAUD_M15.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -366431,7 +366446,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:11+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "certificate_drift": true,
     "last_error": "no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
@@ -367284,7 +367299,7 @@
     "n_historical": 176,
     "broker_offset_h": 0.0,
     "sleeve_id": "3d7711056c02132fe6b9",
-    "last_attempt_at": "2026-12-07T06:06:12.433403+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.730465+00:00",
     "bar_source": "CACHE:GBPAUD_M15.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -367309,7 +367324,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "certificate_drift": true,
     "last_error": "no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
@@ -368099,7 +368114,7 @@
     "n_historical": 176,
     "broker_offset_h": 0.0,
     "sleeve_id": "5e4a55c895b97ebf54fa",
-    "last_attempt_at": "2026-12-07T06:06:12.432559+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.728725+00:00",
     "bar_source": "CACHE:GBPAUD_M15.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -368122,7 +368137,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "certificate_drift": true,
     "last_error": "no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
@@ -368562,7 +368577,7 @@
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-06T08:17:25.599060+00:00",
-    "last_attempt_at": "2026-12-07T06:08:23.868510+00:00",
+    "last_attempt_at": "2026-12-07T12:19:47.764255+00:00",
     "last_error": "no M30 bars from any source for EURCAD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "EURCAD",
@@ -368572,7 +368587,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M30 bars from any source for EURCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:08:23+00:00"
+      "at": "2026-12-07T12:19:47+00:00"
     }
   },
   "GBPUSD.clock_transition.asia#label=broker_rollover_stamp_hour=23": {
@@ -373804,7 +373819,7 @@
     "n_historical": 176,
     "broker_offset_h": 0.0,
     "sleeve_id": "1361e1cf60fd07557c96",
-    "last_attempt_at": "2026-12-07T06:06:11.924783+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.721951+00:00",
     "bar_source": "CACHE:GBPAUD_M15.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -373827,7 +373842,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:11+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "certificate_drift": true,
     "last_error": "no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
@@ -375188,7 +375203,7 @@
     "n_historical": 176,
     "broker_offset_h": 0.0,
     "sleeve_id": "bca2179fd83717a5ae88",
-    "last_attempt_at": "2026-12-07T06:06:12.431288+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.726527+00:00",
     "bar_source": "CACHE:GBPAUD_M15.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -375211,7 +375226,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:12+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "certificate_drift": true,
     "last_error": "no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
@@ -375684,7 +375699,7 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 4.0->5.0 spread per lot; round-trip charge 4.9088->5.5224 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "30183afb3bfb58fdd471",
-    "last_attempt_at": "2026-12-07T06:06:11.922505+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.268603+00:00",
     "bar_source": "CACHE:GBPAUD_M15.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -375707,7 +375722,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T06:06:11+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "certificate_drift": true,
     "last_error": "no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
@@ -380746,7 +380761,7 @@
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "last_attempt_at": "2026-12-07T09:12:39.108682+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.909346+00:00",
     "last_error": "no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPAUD",
@@ -380756,7 +380771,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T09:12:39+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     },
     "forward_start": "2026-12-07T09:13:53.384557+00:00"
   },
@@ -380773,7 +380788,7 @@
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-07T09:13:53.384561+00:00",
-    "last_attempt_at": "2026-12-07T09:17:02.718708+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.911330+00:00",
     "last_error": "no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPAUD",
@@ -380783,7 +380798,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T09:17:02+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     }
   },
   "GBPAUD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -380799,7 +380814,7 @@
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-07T09:13:53.384564+00:00",
-    "last_attempt_at": "2026-12-07T09:17:02.720382+00:00",
+    "last_attempt_at": "2026-12-07T12:17:23.912747+00:00",
     "last_error": "no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPAUD",
@@ -380809,7 +380824,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T09:17:02+00:00"
+      "at": "2026-12-07T12:17:23+00:00"
     }
   },
   "GBPNZD.overnight_gap_decay.asia@M15#entry_timing=delayed_execution_style=market_gap_atr=1.0_session=asia_ttl_bars=128": {

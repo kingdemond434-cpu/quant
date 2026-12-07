@@ -3,25 +3,27 @@
     "actions":  [
                     "FAILING MT5-MoatRecorder: last result 1 twice in a row -- re-run",
                     "STATE FLOW STALLED: local state is 0.0h old but origin\u0027s newest box-published state is 434.3h old -- delivery is broken, the desk is not idle | unpushed local commits: 2005 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-07T08:22:07.3637436+01:00 SKIP: another state-sync pass held Global\\MT5-StateSync-v1 for the full 2 min; this pass yields",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 3.9h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 438.2h old -- delivery is broken, the desk is not idle",
-                    "ALERTS NOT ARMED: STALLED pages reach no one"
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 4.4h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is 0.0h old but origin\u0027s newest box-published state is 438.7h old -- delivery is broken, the desk is not idle",
+                    "ALERTS NOT ARMED: STALLED pages reach no one",
+                    "FEED LAG: 18 CLOCKED symbol(s) \u003e6h stale: AUDCAD,AUDCHF,AUDJPY,AUDNZD,AUDUSD,CADCHF,CADJPY,EURCHF,GBPAUD,GBPCAD,GBPCHF,GBPJPY,GBPNZD,GBPUSD,NZDCAD,NZDCHF,NZDJPY,XAUUSD",
+                    "FEED LAG fixer: re-selected 18 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
                   "fail.MT5-MoatRecorder":  {
                                                 "cpu":  1,
-                                                "at":  "2026-12-07T12:20:06.4903115+01:00"
+                                                "at":  "2026-12-07T12:50:09.5177115+01:00"
                                             },
-                  "shadow_cycle.tree2.20280":  {
-                                                   "cpu":  2.984375,
-                                                   "at":  "2026-12-07T12:20:06.4903115+01:00"
+                  "shadow_cycle.tree2.11472":  {
+                                                   "cpu":  40.421875,
+                                                   "at":  "2026-12-07T12:50:09.5177115+01:00"
                                                }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  101.8,
+    "free_gb":  101.9,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  36637,
+                   "free_phys_mb":  22610,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
@@ -34,20 +36,20 @@
                                       {
                                           "pid":  37724,
                                           "name":  "merge_hypotheses.py",
-                                          "commit_mb":  23727,
-                                          "rss_mb":  22558
+                                          "commit_mb":  29562,
+                                          "rss_mb":  28262
                                       },
                                       {
-                                          "pid":  32076,
-                                          "name":  "alpha_evolution.py",
-                                          "commit_mb":  12762,
-                                          "rss_mb":  5943
+                                          "pid":  38680,
+                                          "name":  "mutation_yield.py",
+                                          "commit_mb":  17838,
+                                          "rss_mb":  17807
                                       },
                                       {
-                                          "pid":  28284,
-                                          "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  8183,
-                                          "rss_mb":  6972
+                                          "pid":  19428,
+                                          "name":  "run_sharded_gauntlet.py",
+                                          "commit_mb":  7846,
+                                          "rss_mb":  6642
                                       },
                                       {
                                           "pid":  33664,
@@ -56,14 +58,14 @@
                                           "rss_mb":  99
                                       },
                                       {
-                                          "pid":  19428,
-                                          "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  5338,
-                                          "rss_mb":  4133
+                                          "pid":  28284,
+                                          "name":  "warm_gauntlet_cache.py",
+                                          "commit_mb":  5286,
+                                          "rss_mb":  4078
                                       }
                                   ],
-                   "free_commit_mb":  85851
+                   "free_commit_mb":  68472
                },
     "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-07T11:20:44.7752785Z"
+    "checked_at":  "2026-12-07T11:50:55.3642137Z"
 }
