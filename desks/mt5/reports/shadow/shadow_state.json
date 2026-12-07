@@ -90,7 +90,7 @@
     "certificate_at_revival": null
   },
   "last_run": "2026-12-07",
-  "updated_at": "2026-12-07T02:12:54+00:00",
+  "updated_at": "2026-12-07T02:25:26+00:00",
   "configured_sleeves": 6090,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -18553,10 +18553,10 @@
     "max_dd_r": -33.749279275751334,
     "first_entry": "2026-09-28 16:00:00+00:00",
     "last_entry": "2026-12-02 05:30:00+00:00",
-    "status": "KILL",
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-09-26T23:00:18+00:00",
-    "n_historical": 70,
-    "evidence_note": "102 forward observation(s) since the clock froze; 70 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "n_historical": 57,
+    "evidence_note": "86 forward observation(s) since the clock froze; 57 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-28T02:09:03.711220+00:00",
     "sleeve_id": "110975bfa7521b8c790a",
@@ -18582,8 +18582,9 @@
     "last_error_seen_at": null,
     "last_error_cleared": "no M15 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
     "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-02T15:17:18+00:00"
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: code_hash changed after the clock froze",
+      "at": "2026-12-07T02:25:26+00:00"
     },
     "last_error": "no M15 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -18597,7 +18598,13 @@
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
     "revived_at": "2026-11-20T18:48:04+00:00",
     "revived_by": "heal_orphaned_clocks",
-    "certificate_at_revival": null
+    "certificate_at_revival": null,
+    "spread_basis": "pooled_median",
+    "spread_pts_charged": null,
+    "identity_drift": [
+      "code_hash"
+    ],
+    "identity_reason": "code_hash changed after the clock froze"
   },
   "NZDCAD.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_session=ny_side_mode=revert_ttl_bars=72": {
     "n": 95,
@@ -38761,97 +38768,95 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze"
   },
   "engine_pass": {
-    "started_at": "2026-12-07T02:02:38+00:00",
-    "rows_reached": 178,
+    "started_at": "2026-12-07T02:21:54+00:00",
+    "rows_reached": 147,
     "rows": 6090,
     "complete": false,
-    "budget_s": 600.0,
-    "budget_exhausted": true,
-    "finished_at": "2026-12-07T02:12:54+00:00",
     "profile": {
-      "seconds": 664.9,
-      "rows_timed": 178,
+      "seconds": 272.6,
+      "rows_timed": 147,
       "phase_seconds": {
-        "backtest": 3.3,
-        "fetch": 151.6,
-        "resolve": 0.2,
-        "signals": 5.3
+        "backtest": 0.8,
+        "fetch": 145.4,
+        "resolve": 0.1,
+        "signals": 3.9
       },
       "phase_calls": {
-        "backtest": 20,
+        "backtest": 5,
         "fetch": 3,
-        "resolve": 20,
-        "signals": 20
+        "resolve": 5,
+        "signals": 5
       },
       "reused": {},
       "family_seconds": {
-        "formula": 614.5
+        "formula": 140.8,
+        "cross_asset_residual": 69.2
       },
       "chart_seconds": {
-        "M15": 498.1,
-        "M30": 61.9,
-        "H1": 54.5
+        "M5": 92.2,
+        "M15": 69.2,
+        "M30": 48.6
       },
       "slowest_rows": [
         {
-          "key": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=48_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 67.72
+          "key": "NZDCAD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_side_mode=revert_ttl_bars=72",
+          "seconds": 69.18
         },
         {
-          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 61.89
+          "key": "NZDCAD.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+          "seconds": 62.39
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 2]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 53.87
+          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+          "seconds": 48.37
         },
         {
-          "key": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 50.84
+          "key": "NZDCAD.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=24_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+          "seconds": 14.93
         },
         {
-          "key": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=12_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 46.61
+          "key": "NZDCAD.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['add', 'spread', 'spread']_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+          "seconds": 9.54
         },
         {
-          "key": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 39.5
+          "key": "NZDCAD.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 2], 3]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+          "seconds": 5.32
         },
         {
-          "key": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=24_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 37.6
+          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=64_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+          "seconds": 0.04
         },
         {
-          "key": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 26.94
+          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 0.03
         },
         {
-          "key": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 25.46
+          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 0.0
         },
         {
-          "key": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=3_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 23.43
+          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 0.0
         },
         {
-          "key": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 21.92
+          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 0.0
         },
         {
-          "key": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=256_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 20.79
+          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+          "seconds": 0.0
         },
         {
-          "key": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 18.99
+          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 0.0
         },
         {
-          "key": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 18.95
+          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+          "seconds": 0.0
         },
         {
-          "key": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=256_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 18.45
+          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 0.0
         }
       ]
     }
@@ -44704,9 +44709,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:38:55+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.804556+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=12_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -45329,9 +45341,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:13:59+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.992419+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -50220,9 +50239,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:59:06+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.895965+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDJPY.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1": {
     "n": 0,
@@ -51415,9 +51441,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:38:04+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.792586+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -51566,9 +51599,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:00:23+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.914078+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -51659,9 +51699,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:39:08+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.808667+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -51687,9 +51734,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:14:49+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:45+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:45.003200+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -53117,9 +53171,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:04:41+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.976160+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -54968,9 +55029,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:02:24+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.960951+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -55350,9 +55418,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:13:20+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.985337+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "XAUUSD.afternoon@M5#session=ny_ttl_bars=24": {
     "n": 0,
@@ -57158,9 +57233,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:00:57+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.917203+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -57420,9 +57502,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:13:28+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.987156+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['add', 'spread', 'spread']]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 2,
@@ -57965,9 +58054,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:14:39+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:45+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:45.001673+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -59809,9 +59905,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:38:46+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.802520+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -61039,9 +61142,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:15:06+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:45+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:45.005769+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -64048,9 +64158,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:02:37+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.963617+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -64492,9 +64609,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:14:36+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:45+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:45.000915+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -71217,9 +71341,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:14:23+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.996575+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -73024,9 +73155,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:05:49+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.982619+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -75792,9 +75930,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:37:39+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.783163+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=64_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -76551,9 +76696,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:15:10+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:45+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:45.006740+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -83876,9 +84028,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:03:20+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.969455+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -84789,9 +84948,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:37:53+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.789626+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -84839,9 +85005,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:38:00+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.791102+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -85661,9 +85834,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:04:49+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.976940+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -85715,9 +85895,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:13:22+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.986244+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=16": {
     "n": 0,
@@ -86845,9 +87032,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:38:10+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.794379+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -88111,9 +88305,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:04:56+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.977943+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1": {
     "n": 3,
@@ -88249,9 +88450,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:57:53+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.878419+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -88645,9 +88853,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:15:18+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:45+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:45.007620+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPCAD.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
     "n": 2,
@@ -94263,9 +94478,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:15:31+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:45+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:45.009321+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -95660,9 +95882,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:02:45+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.965431+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 2,
@@ -98897,9 +99126,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:14:45+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:45+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:45.002327+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -101110,9 +101346,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:01:41+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.951456+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['std', ['decay', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -103630,9 +103873,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:39:29+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.814077+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -103845,9 +104095,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:58:44+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.891242+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=24_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -109273,9 +109530,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:40:24+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.862508+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "CADJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -110176,7 +110440,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:16:47+00:00"
+      "at": "2026-12-07T02:24:11+00:00"
     }
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -110224,9 +110488,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:57:50+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.877319+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -110926,9 +111197,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:05:54+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.983202+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=8": {
     "n": 1,
@@ -111993,9 +112271,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:13:53+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.991608+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -115178,9 +115463,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:38:41+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.801757+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -116895,9 +117187,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:57:06+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.867975+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -117534,9 +117833,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:03:02+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.967840+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
     "n": 0,
@@ -118785,9 +119091,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:40:28+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.866019+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDJPY.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
     "n": 0,
@@ -120090,9 +120403,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:59:02+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.895177+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -125522,9 +125842,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:58:53+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.893271+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -126401,9 +126728,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:58:39+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.890428+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 2,
@@ -129274,9 +129608,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:05:35+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.979773+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -130999,9 +131340,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:39:49+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.817900+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -137289,9 +137637,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:01:12+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.918106+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -139623,9 +139978,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:03:25+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.970747+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -139879,9 +140241,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:02:20+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.959796+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -140164,9 +140533,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:57:30+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.873246+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -140192,9 +140568,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:13:33+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.988277+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -140561,9 +140944,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:39:25+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.813113+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -140920,9 +141310,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:58:13+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.883688+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDJPY.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
     "n": 0,
@@ -140995,9 +141392,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:06:04+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.983989+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['max', 'spread', 2]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -143053,9 +143457,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:38:49+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.803534+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDNZD.formula.asia@M5#atr_n=20_entry_z=1.5_expr=spread_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -144116,9 +144527,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:58:36+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.889411+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -144936,9 +145354,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:38:37+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.800742+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -146258,14 +146683,14 @@
     "promoted_instant": true
   },
   "NZDCAD.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 2], 3]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": -2.1504199288252295,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
-    "status": "IDENTITY_BROKEN",
+    "first_entry": "2026-12-03 23:05:00+00:00",
+    "last_entry": "2026-12-03 23:05:00+00:00",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
     "evidence_note": "1 forward observation(s) since the clock froze; 90 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-03T00:57:34.295099+00:00",
@@ -146273,16 +146698,42 @@
     "spread_pts_charged": 2.0,
     "n_historical": 90,
     "broker_offset_h": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:16:51+00:00"
-    }
+      "status": "MEASURED",
+      "at": "2026-12-07T02:24:17+00:00"
+    },
+    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 71.0->2.0 spread per lot; round-trip charge 46.6795->3.7344 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
+    "sleeve_id": "e0f9730d6dc3f71af899",
+    "last_attempt_at": "2026-12-07T02:24:17+00:00",
+    "bar_source": "CACHE:NZDCAD_M5.parquet",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "exp_r": -2.1504199288252295,
+    "sum_r2": 4.624305870288705,
+    "r_tail": [
+      [
+        "2026-12-03 23:05",
+        -2.1504
+      ]
+    ],
+    "entry_hours": {
+      "23": 1
+    },
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "days_active": 4,
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 1,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 1/20 trades",
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -146373,9 +146824,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:14:05+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.993235+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 2,
@@ -148652,7 +149110,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:16:44+00:00"
+      "at": "2026-12-07T02:23:56+00:00"
     }
   },
   "AUDCHF.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
@@ -149318,9 +149776,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:39:15+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.810554+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_rank', 'spread', 240]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -150510,9 +150975,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:38:58+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.806400+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -153476,9 +153948,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:58:05+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.881466+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -154689,9 +155168,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:58:27+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.887414+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 2], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -158049,9 +158535,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:37:42+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.787440+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -160323,9 +160816,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:59:55+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.911056+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', ['abs', 'spread'], 12], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -160379,9 +160879,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:59:58+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.912851+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['ts_backfill', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -163559,9 +164066,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:59:46+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.904457+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -167760,9 +168274,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:00:33+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.915205+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDJPY.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=2": {
     "n": 0,
@@ -169362,9 +169883,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:59:28+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.900843+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -170612,9 +171140,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:58:30+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.888201+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPJPY.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
     "n": 5,
@@ -170857,9 +171392,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:57:14+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.869396+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['std', ['decay', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -173638,9 +174180,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:58:47+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.892210+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', 'spread', 240], 48]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -175964,9 +176513,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:38:19+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.796534+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -176018,9 +176574,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:39:40+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.815691+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1": {
     "n": 0,
@@ -177590,9 +178153,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:38:13+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.795410+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -179358,9 +179928,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:15:24+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:45+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:45.008485+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -180374,9 +180951,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:03:09+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.968704+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -180718,9 +181302,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:40:08+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.859365+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -181364,9 +181955,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:02:55+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.967025+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1": {
     "n": 3,
@@ -182438,9 +183036,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:57:26+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.872294+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -183414,9 +184019,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:39:58+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.857437+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -186314,9 +186926,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:05:25+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.979143+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDNZD.exit_operated.asia#base_family=overnight_gap_decay_exit_on_anchor_flip=False_expansion_mult=1.25": {
     "n": 0,
@@ -188260,9 +188879,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:04:37+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.975285+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -191912,9 +192538,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:05:40+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.980857+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -193088,9 +193721,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:57:36+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.874336+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCAD.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
     "n": 0,
@@ -193537,9 +194177,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:37:31+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.781017+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -194211,9 +194858,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:59:12+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.897078+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -195756,9 +196410,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:39:19+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.812134+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -195884,9 +196545,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:15:47+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:45+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:45.014816+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delay', 'spread', 120]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -196751,9 +197419,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:59:24+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.899839+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -204850,9 +205525,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:58:15+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.884637+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -205714,9 +206396,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:01:51+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.954045+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -207299,9 +207988,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:58:20+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.885599+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -208279,9 +208975,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:59:49+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.909091+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCAD.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 1,
@@ -211748,9 +212451,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:01:55+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.955085+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -211890,9 +212600,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:57:39+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.875320+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -212592,9 +213309,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:15:43+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:45+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:45.012391+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -212837,9 +213561,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:38:22+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.797496+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -213953,9 +214684,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:14:16+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.994877+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -214213,7 +214951,6 @@
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 65 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
-    "integrity_hold": "HELD_UNREPLICATED (UNMEASURED): no independent replication under this spec yet -- no written specification in the spec book for family 'formula'",
     "forward_start": "2026-12-06T15:38:59+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
@@ -214248,9 +214985,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:39:05+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.807464+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -214938,9 +215682,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:58:08+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.882676+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 2], 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -216443,7 +217194,6 @@
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 16 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
-    "integrity_hold": "HELD_UNREPLICATED (UNMEASURED): no independent replication under this spec yet -- no written specification in the spec book for family 'formula'",
     "forward_start": "2026-12-06T16:04:58+00:00",
     "spread_basis": "fill_hour_05",
     "spread_pts_charged": 2.0,
@@ -216478,9 +217228,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:05:10+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.978621+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDNZD.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 2]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -220988,9 +221745,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:04:16+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.973290+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -221454,9 +222218,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:39:37+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.814901+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -224374,9 +225145,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:03:50+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.972551+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=32_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -226649,9 +227427,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:13:40+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.989139+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -227070,9 +227855,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:38:31+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.799269+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -228696,9 +229488,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:15:35+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:45+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:45.010756+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -235906,14 +236705,14 @@
     }
   },
   "NZDCAD.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": -2.1504199288252295,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
-    "status": "IDENTITY_BROKEN",
+    "first_entry": "2026-12-03 23:05:00+00:00",
+    "last_entry": "2026-12-03 23:05:00+00:00",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
     "evidence_note": "1 forward observation(s) since the clock froze; 87 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-03T00:57:34.305683+00:00",
@@ -235921,16 +236720,42 @@
     "spread_pts_charged": 2.0,
     "n_historical": 87,
     "broker_offset_h": 0.0,
-    "identity_drift": [
-      "code_hash",
-      "cost_hash"
-    ],
-    "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:16:41+00:00"
-    }
+      "status": "MEASURED",
+      "at": "2026-12-07T02:23:46+00:00"
+    },
+    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 71.0->2.0 spread per lot; round-trip charge 46.6795->3.7344 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
+    "sleeve_id": "e228cb2f70f498603249",
+    "last_attempt_at": "2026-12-07T02:23:46+00:00",
+    "bar_source": "CACHE:NZDCAD_M5.parquet",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "exp_r": -2.1504199288252295,
+    "sum_r2": 4.624305870288705,
+    "r_tail": [
+      [
+        "2026-12-03 23:05",
+        -2.1504
+      ]
+    ],
+    "entry_hours": {
+      "23": 1
+    },
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "days_active": 4,
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 1,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 1/20 trades",
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -235955,9 +236780,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:59:17+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.898244+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delay', 'spread', 120]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -237225,9 +238057,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:14:27+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:45+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:45.000193+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDJPY.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
     "n": 0,
@@ -238135,9 +238974,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:58:00+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.879898+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -238813,7 +239659,6 @@
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 36 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
-    "integrity_hold": "HELD_UNREPLICATED (UNMEASURED): no independent replication under this spec yet -- no written specification in the spec book for family 'formula'",
     "forward_start": "2026-12-06T16:13:45+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
@@ -238848,9 +239693,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:13:50+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.990809+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -239836,9 +240688,16 @@
     "identity_reason": "code_hash, cost_hash, runtime_version changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-06T16:01:36+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.919143+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -240054,9 +240913,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:14:12+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.994125+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 2,
@@ -240577,9 +241443,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:37:19+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.777825+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -241448,7 +242321,6 @@
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 131 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
-    "integrity_hold": "HELD_UNREPLICATED (UNMEASURED): no independent replication under this spec yet -- no written specification in the spec book for family 'formula'",
     "forward_start": "2026-12-06T15:38:23+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
@@ -241483,9 +242355,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:38:28+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.798540+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "EURCHF.mass_screen_cond.asia@M15#atr_n=20_cond_feat=hour_cond_hi=8.0_cond_lo=0.0_direction=1_feat=ret_2_gv=1_hold=8_hour=-1_leader=_op=lt_session=asia_stop_atr=2.5_thr=-1.56257_weekday=-1": {
     "n": 0,
@@ -242589,9 +243468,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:57:45+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.876198+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', 'spread', 240], 48]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -243601,9 +244487,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:03:37+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.971716+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -245063,9 +245956,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:02:10+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.958448+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -251957,9 +252857,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:58:22+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.886610+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=128": {
     "n": 0,
@@ -254631,9 +255538,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:13:44+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.989987+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=16": {
     "n": 1,
@@ -255611,9 +256525,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:39:46+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.816472+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=3_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -256512,9 +257433,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:59:39+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.903436+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -256562,9 +257490,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:15:55+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:45+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:45.016028+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_session=asia_stop_atr=2.5_thr=0.0_weekday=4": {
     "n": 0,
@@ -257896,9 +258831,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:39:55+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.853719+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -259136,9 +260078,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:37:27+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.779390+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -259352,9 +260301,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:37:50+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.788552+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -259760,9 +260716,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:04:28+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.974020+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -262730,9 +263693,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:02:04+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.956777+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDJPY.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
     "n": 0,
@@ -267424,9 +268394,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:14:54+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:45+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:45.003948+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -270100,9 +271077,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:58:56+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.894081+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['delta', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -271474,9 +272458,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:13:13+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.984720+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -273275,9 +274266,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:40:18+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.860711+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -274006,9 +275004,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:00:46+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.916248+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -276309,9 +277314,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:59:36+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.902411+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -280675,9 +281687,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:02:32+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.961807+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -281424,9 +282443,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:14:57+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:45+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:45.004794+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -281549,9 +282575,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:57:57+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.879247+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 2,
@@ -281633,9 +282666,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T16:02:49+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.966142+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['delay', 'spread', 24], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -283812,9 +284852,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
-      "at": "2026-12-06T15:57:20+00:00"
-    }
+      "why": "BLOCKED_NO_BARS: no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T02:22:44+00:00"
+    },
+    "last_attempt_at": "2026-12-07T02:22:44.871265+00:00",
+    "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "NZDCAD",
+      "timeframe": "M30"
+    },
+    "bar_file_present": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
