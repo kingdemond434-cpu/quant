@@ -1,28 +1,28 @@
 {
- "at": "2026-12-07T07:59:48+00:00",
+ "at": "2026-12-07T08:42:09+00:00",
  "ladder": {
   "counts": "first terminal verdicts (JUDGING_RATE verdicts.first_terminal_counts.24h)",
   "floor_now": 100000,
   "next_floor": 200000,
-  "measured_rate_24h": 57984.0,
-  "per_core": 9664.0,
+  "measured_rate_24h": 61911.0,
+  "per_core": 10318.5,
   "per_core_basis": "first verdicts / day / reserved judge core",
   "met": false,
   "raised_this_pass": false,
-  "gap_per_day": 42016.0,
+  "gap_per_day": 38089.0,
   "judged_cells_per_day": null,
   "required_per_hour": 4166.7,
   "required_per_hour_per_core_at_ceiling": 320.5,
   "rule": "floor_now rises to next_floor when measured_rate_24h >= floor_now; 100k -> 200k -> 300k -> +100k; floors never fall"
  },
  "before": {
-  "first_verdicts_24h": 57984.0,
-  "first_verdicts_per_day_7d": 15004.3,
-  "changed_verdicts_24h": 166039.0,
-  "created_24h": 113805.0,
-  "created_per_day_7d": 46409.9,
+  "first_verdicts_24h": 61911.0,
+  "first_verdicts_per_day_7d": 15565.3,
+  "changed_verdicts_24h": 176675.0,
+  "created_24h": 111648.0,
+  "created_per_day_7d": 46782.1,
   "judged_cells_last_sweep": null,
-  "last_sweep_s": 2984.5,
+  "last_sweep_s": 1424.0,
   "judged_cells_per_day": null,
   "judged_cells_per_day_method": "JUDGE_STALL zero_judged_sweep.cells (n_judged of the last completed sweep) / JUDGE_RESIDENT last_sweep_s x 86400",
   "rejudge_rate": null,
@@ -30,31 +30,24 @@
   "cores": {
    "n_cpus": 18.0,
    "reserved": 6,
-   "judge_busy_sampled": 0.98,
-   "others_busy_sampled": 14.29,
-   "idle_sampled": 2.73,
+   "judge_busy_sampled": 0.52,
+   "others_busy_sampled": 14.15,
+   "idle_sampled": 3.33,
    "judge_tree_avg_this_sweep": 0.81,
    "samples": "JUDGING_THROUGHPUT.box and JUDGE_STALL.cores_idle: two 1-s instants; judge_tree_avg = GAUNTLET_HEARTBEAT tree.cpu_s / run wall"
   },
-  "reservation_utilisation": 0.164,
+  "reservation_utilisation": 0.086,
   "time_split": {
-   "plan_s": 1221.4,
-   "cache_prune_s": 42.4,
-   "cache_prune_share_of_plan": 0.035,
+   "plan_s": null,
+   "cache_prune_s": null,
+   "cache_prune_share_of_plan": null,
    "plan_stat_share": 0,
    "plan_unlink_share": 0,
    "plan_steps": {
-    "lane_and_docket": 71.7,
-    "docket_grouping": 92.9,
-    "gate0": 122.6,
-    "preflight": 210.0,
-    "cache_prune": 42.4,
-    "order": 622.4,
-    "yield_allocation": 59.4,
-    "prewarm": 0.6
+    "lane_and_docket": 70.8
    },
-   "phase_now": "merge_and_publish",
-   "phase_now_elapsed_s": 714.8,
+   "phase_now": "plan",
+   "phase_now_elapsed_s": 134.2,
    "prewarm_main_thread_waiting_share": null,
    "prewarm_write_bytes": null,
    "build_vs_evaluate": "UNMEASURED",
@@ -70,23 +63,17 @@
   },
   "never_judged_in_sweep_docket": null,
   "per_core": {
-   "first_verdicts_per_day_per_reserved_core": 9664.0,
-   "first_verdicts_per_day_per_busy_core": 58867.0,
+   "first_verdicts_per_day_per_reserved_core": 10318.5,
+   "first_verdicts_per_day_per_busy_core": 120215.5,
    "judged_cells_per_day_per_reserved_core": null,
    "judged_cells_per_day_per_busy_core": null
   },
   "elastic": "UNMEASURED"
  },
  "after_estimate": {
-  "prune_scandir": {
-   "saved_s_per_sweep": 0.0,
-   "sweep_speedup": 1.0,
-   "method": "plan_s x the plan's wall-profile share in external_gauntlet main's stat() (the per-file stat DirEntry.stat removes; unlink stays)",
-   "where": "SEAL_CLEAR patch (external_gauntlet.py is sealed)"
-  },
   "elastic_cores": {
    "granted_cores_at_sample": 6,
-   "usable_cores": 0.98,
+   "usable_cores": 0.52,
    "speedup": 1.0,
    "method": "granted = clamp(n - 2 live reserve - others busy, 6, floor(0.75 n)); usable = granted x measured reservation fill (judge busy / 6); speedup = usable / judge busy, on the two sampled instants",
    "full_borrow_speedup_bound": 2.167
@@ -95,7 +82,7 @@
   "combined_speedup": 1.0,
   "first_verdicts_per_day_after": {
    "compute_bound": null,
-   "supply_bound_steady_state": 113805.0,
+   "supply_bound_steady_state": 111648.0,
    "backlog_unjudged": 1380151,
    "estimate": null,
    "method": "without the reorder and with today's docket: measured first verdicts x the combined speedup. With the reorder applied and a docket whose never-judged tier is as deep as the sweep's reach, first verdicts approach the compute bound until the coverage backlog drains, then the creation rate"
