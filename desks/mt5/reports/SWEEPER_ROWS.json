@@ -1,37 +1,37 @@
 {
- "at": "2026-12-07T11:04:23+00:00",
+ "at": "2026-12-07T11:19:22+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=620/1005, swarm=26/66, judge=64/99, allocator=21/32, execution=55/72, data=48/79, risk=9/27",
+   "why": "components with at least one measured scoreboard row: miners=619/1005, swarm=23/60, judge=64/99, allocator=21/32, execution=55/72, data=48/79, risk=9/27",
    "gap": null
   },
   {
    "metric": "sweeper.component.miners",
    "value": {
-    "ok": 620,
-    "below": 330,
+    "ok": 619,
+    "below": 331,
     "unmeasured": 55
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "component.task.MT5-MoatFence; component.task.MT5-MoatRecorder; producers.producing_share; producers.healthy_pct; component.task.MT5-Dept-Execution; component.task.MT5-Dept-Intel",
-   "gap": 0.3284
+   "gap": 0.3294
   },
   {
    "metric": "sweeper.component.swarm",
    "value": {
-    "ok": 26,
-    "below": 40,
-    "unmeasured": 0
+    "ok": 23,
+    "below": 36,
+    "unmeasured": 1
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.modelscope; swarm.provider.nvidia; swarm.provider.zhipu; swarm.ideas_built",
-   "gap": 0.6061
+   "gap": 0.6
   },
   {
    "metric": "sweeper.component.judge",
@@ -23105,7 +23105,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 1.1,
+   "value": 16.1,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -23124,7 +23124,7 @@
    "value": "119/168",
    "target": ">= 165/168 (rising)",
    "status": "BELOW",
-   "why": "by asset class: {'fx': 119, 'metals': 0, 'energy': 0, 'indices': 119, 'softs': 0, 'crypto': 0, 'equity': 0}; books {'e8': 8, 'ftmo': 6}",
+   "why": "by asset class: {'fx': 119, 'metals': 0, 'energy': 0, 'indices': 119, 'softs': 0, 'crypto': 0, 'equity': 0}; books {'e8': 8, 'ftmo': 14}",
    "gap": 0.2917
   },
   {
@@ -23145,7 +23145,7 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 1.1,
+   "value": 1.0,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",
