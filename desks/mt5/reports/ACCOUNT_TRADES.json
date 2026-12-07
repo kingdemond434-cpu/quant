@@ -1,23 +1,23 @@
 {
- "generated_utc": "2026-12-07T22:31:38+00:00",
- "at": "2026-12-07T22:31:38+00:00",
+ "generated_utc": "2026-12-07T22:46:38+00:00",
+ "at": "2026-12-07T22:46:38+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
   "e8": {
    "status": "MEASURED",
-   "deals_24h": 5,
-   "deals_7d": 8,
-   "deals_30d": 8,
-   "last_deal_utc": "2026-12-07T22:31:27+00:00",
+   "deals_24h": 6,
+   "deals_7d": 9,
+   "deals_30d": 9,
+   "last_deal_utc": "2026-12-07T22:36:42+00:00",
    "last_deal": {
-    "symbol": "EURAUD",
+    "symbol": "NZDCAD",
     "lane": "e8_sleeve",
-    "side": "sell",
-    "volume": 0.01,
-    "r_multiple": null
+    "side": "buy",
+    "volume": 0.02,
+    "r_multiple": -1.0086
    },
-   "days_since_last_deal": 0.0,
+   "days_since_last_deal": 0.01,
    "symbols_30d": [
     "AUDNZD",
     "EURAUD",
@@ -37,8 +37,8 @@
     "e8_sleeve:NZDCAD:buy",
     "e8_sleeve:NZDJPY:buy"
    ],
-   "r_measured_30d": 7,
-   "r_sum_30d": 1.8215
+   "r_measured_30d": 8,
+   "r_sum_30d": 0.8129
   },
   "ftmo": {
    "status": "MEASURED",
@@ -53,7 +53,7 @@
     "volume": 0.2,
     "r_multiple": 0.1759
    },
-   "days_since_last_deal": 0.13,
+   "days_since_last_deal": 0.14,
    "symbols_30d": [
     "EURGBP",
     "XAUUSD"
@@ -74,17 +74,17 @@
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-07T22:31:38+00:00",
+   "measured_at": "2026-12-07T22:46:38+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
-   "last_deal_utc": "2026-12-07T22:31:27+00:00",
-   "deals_24h": 5,
-   "deals_7d": 8,
-   "deals_30d": 8
+   "last_deal_utc": "2026-12-07T22:36:42+00:00",
+   "deals_24h": 6,
+   "deals_7d": 9,
+   "deals_30d": 9
   },
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-07T22:31:38+00:00",
+   "measured_at": "2026-12-07T22:46:38+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-07T19:31:04+00:00",
    "deals_24h": 1,
