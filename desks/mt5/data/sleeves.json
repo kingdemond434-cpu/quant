@@ -147269,6 +147269,856 @@
         "timeframe": "M15"
       },
       "exec": "family_market"
+    },
+    {
+      "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=48_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+      "symbol": "NZDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 45.7h old and its admission scan 58.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-07T03:07:41+00:00",
+      "shadow_exp": 0.11710669492273851,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=48_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "ab559521c75934c910b7",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "mean",
+            [
+              "std",
+              "spread",
+              12
+            ],
+            5
+          ]
+        ],
+        "hold_bars": 48,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=12_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+      "symbol": "NZDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 45.7h old and its admission scan 58.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-07T03:07:42+00:00",
+      "shadow_exp": -0.28257690079118,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=12_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "bf902828a6f302be7415",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "mean",
+            [
+              "std",
+              "spread",
+              12
+            ],
+            5
+          ]
+        ],
+        "hold_bars": 12,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['mean', 'spread', 8], 48]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "symbol": "NZDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 45.7h old and its admission scan 58.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-07T03:07:44+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['mean', 'spread', 8], 48]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "cad3732c16711a1103b6",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "max",
+          [
+            "mean",
+            "spread",
+            8
+          ],
+          48
+        ],
+        "hold_bars": 16,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+      "symbol": "NZDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 45.7h old and its admission scan 58.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-07T03:07:45+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "675e348167be08494daf",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "mean",
+            [
+              "std",
+              "spread",
+              12
+            ],
+            5
+          ]
+        ],
+        "hold_bars": 24,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "NZDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 45.7h old and its admission scan 58.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-07T03:07:46+00:00",
+      "shadow_exp": -0.000803870894284899,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "27ee4f12143e20600544",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "sum",
+          "spread",
+          24
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "NZDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 45.7h old and its admission scan 58.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-07T03:07:47+00:00",
+      "shadow_exp": -0.9327066063068589,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "b95a53b5e9f74ce39fd9",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "sum",
+          "spread",
+          24
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+      "symbol": "NZDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 45.7h old and its admission scan 58.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-07T03:07:49+00:00",
+      "shadow_exp": 0.11710669492273851,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "3d023cb8d474e68ad9ed",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "mean",
+            [
+              "std",
+              "spread",
+              12
+            ],
+            5
+          ]
+        ],
+        "hold_bars": 24,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['mean', 'spread', 8], 48]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "symbol": "NZDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 45.7h old and its admission scan 58.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-07T03:07:50+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['mean', 'spread', 8], 48]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "8221f49b71d3cb02a78a",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "max",
+          [
+            "mean",
+            "spread",
+            8
+          ],
+          48
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+      "symbol": "NZDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 45.7h old and its admission scan 58.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-07T03:07:51+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "3634eee47b58329d0dd1",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "mean",
+            [
+              "std",
+              "spread",
+              12
+            ],
+            5
+          ]
+        ],
+        "hold_bars": 3,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=3_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+      "symbol": "NZDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 45.7h old and its admission scan 58.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-07T03:07:53+00:00",
+      "shadow_exp": -0.128559016962502,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=3_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "d16767881c4464e24cef",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "mean",
+            [
+              "std",
+              "spread",
+              12
+            ],
+            5
+          ]
+        ],
+        "hold_bars": 3,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=6_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+      "symbol": "NZDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 45.7h old and its admission scan 58.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-07T03:07:55+00:00",
+      "shadow_exp": -0.13702638860805783,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=6_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "c1321f3647a27b28e9f5",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "mean",
+            [
+              "std",
+              "spread",
+              12
+            ],
+            5
+          ]
+        ],
+        "hold_bars": 6,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "NZDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 45.7h old and its admission scan 58.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-07T03:07:57+00:00",
+      "shadow_exp": 0.3816945872561326,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "709422964439d4031371",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "delay",
+          [
+            "decay",
+            "spread",
+            3
+          ],
+          3
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+      "symbol": "NZDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 45.7h old and its admission scan 58.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-07T03:07:59+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "17112839299bfddb476b",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "mean",
+            [
+              "std",
+              "spread",
+              12
+            ],
+            5
+          ]
+        ],
+        "hold_bars": 12,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['mean', 'spread', 8], 48]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "NZDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 45.7h old and its admission scan 58.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-07T03:08:01+00:00",
+      "shadow_exp": 1.0074542857144053,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['mean', 'spread', 8], 48]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "b3d8f81ee88a01c06c70",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "max",
+          [
+            "mean",
+            "spread",
+            8
+          ],
+          48
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+      "symbol": "NZDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 45.7h old and its admission scan 58.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-07T03:08:11+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "b5e24ef5431d80f38cf9",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "decay",
+            "spread",
+            48
+          ]
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['mean', 'spread', 8], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "symbol": "NZDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 45.7h old and its admission scan 58.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-07T03:08:13+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['mean', 'spread', 8], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "62942022ec0d1bc86ba4",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "max",
+          [
+            "mean",
+            "spread",
+            8
+          ],
+          48
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "symbol": "NZDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 45.7h old and its admission scan 58.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-07T03:08:17+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "401f58ca9d4a16ee3667",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "delay",
+          [
+            "decay",
+            "spread",
+            3
+          ],
+          3
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+      "symbol": "NZDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 45.7h old and its admission scan 58.8h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-07T03:08:21+00:00",
+      "shadow_exp": 0.320201879634688,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "0153e30a5d7d29eacc48",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "decay",
+            "spread",
+            48
+          ]
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market"
     }
   ]
 }
