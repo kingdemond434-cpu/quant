@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:23:47+00:00",
+  "updated_at": "2026-12-07T01:57:35+00:00",
   "certificate_lookup_error": null,
   "shadow_start": "2026-08-22T18:00:00+00:00",
   "source": {
@@ -58,8 +58,9 @@
       "matured": true,
       "source_trading_lag_hours": 4.0,
       "source_stale": true,
-      "promotion_authority": true,
-      "note": "Fusion-native forward shadow."
+      "promotion_authority": false,
+      "note": "Fusion-native forward shadow.",
+      "gate_reason": "no canonical ten-gate certificate; promotion authority REVOKED until certified. The sleeve keeps accruing forward evidence -- that costs nothing and is never wasted -- but it cannot promote. Certifying it needs a gauntlet on its own timeframe (register #134)."
     },
     "xau_m5_anti_momentum_ny": {
       "forward_start": "2026-08-22T18:00:00+00:00",
@@ -100,8 +101,9 @@
       "matured": true,
       "source_trading_lag_hours": 4.0,
       "source_stale": true,
-      "promotion_authority": true,
-      "note": "Fusion-native forward shadow."
+      "promotion_authority": false,
+      "note": "Fusion-native forward shadow.",
+      "gate_reason": "no canonical ten-gate certificate; promotion authority REVOKED until certified. The sleeve keeps accruing forward evidence -- that costs nothing and is never wasted -- but it cannot promote. Certifying it needs a gauntlet on its own timeframe (register #134)."
     },
     "xau_m15_anti_breakout": {
       "forward_start": "2026-08-22T18:00:00+00:00",
@@ -142,8 +144,9 @@
       "matured": true,
       "source_trading_lag_hours": 4.0,
       "source_stale": true,
-      "promotion_authority": true,
-      "note": "Fusion-native forward shadow."
+      "promotion_authority": false,
+      "note": "Fusion-native forward shadow.",
+      "gate_reason": "no canonical ten-gate certificate; promotion authority REVOKED until certified. The sleeve keeps accruing forward evidence -- that costs nothing and is never wasted -- but it cannot promote. Certifying it needs a gauntlet on its own timeframe (register #134)."
     },
     "xau_m15_anti_momentum": {
       "forward_start": "2026-08-22T18:00:00+00:00",
@@ -184,11 +187,11 @@
       "matured": true,
       "source_trading_lag_hours": 4.0,
       "source_stale": true,
-      "promotion_authority": true,
-      "note": "Fusion-native forward shadow."
+      "promotion_authority": false,
+      "note": "Fusion-native forward shadow.",
+      "gate_reason": "no canonical ten-gate certificate; promotion authority REVOKED until certified. The sleeve keeps accruing forward evidence -- that costs nothing and is never wasted -- but it cannot promote. Certifying it needs a gauntlet on its own timeframe (register #134)."
     }
   },
   "quarantined_candidates": {},
-  "represented_sleeves": 4,
-  "identity_stamped_at": "2026-12-07T01:22:59+00:00"
+  "represented_sleeves": 4
 }
