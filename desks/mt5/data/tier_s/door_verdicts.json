@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T15:21:51.983665+00:00",
+ "generated_utc": "2026-12-07T16:28:49.229407+00:00",
  "rows": {
   "external.AUDCHF.overnight_gap_decay.p=44136fa355b3678a": {
    "verdict": "CHALLENGED",
@@ -66647,7 +66647,7 @@
    }
   },
   "external.AUDNZD@M30.clock_transition.p=4d2a992d00717402": {
-   "verdict": "FAILED",
+   "verdict": "CHALLENGED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -66669,7 +66669,7 @@
    }
   },
   "external.CADJPY@M30.clock_transition.p=745429939ab7aa3d": {
-   "verdict": "FAILED",
+   "verdict": "CHALLENGED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -66680,7 +66680,7 @@
    }
   },
   "external.CADJPY@M30.clock_transition.p=4d2a992d00717402": {
-   "verdict": "FAILED",
+   "verdict": "CHALLENGED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -66691,7 +66691,7 @@
    }
   },
   "external.CADJPY@M30.clock_transition.p=f04e0d40e3a4a91f": {
-   "verdict": "FAILED",
+   "verdict": "CHALLENGED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -66702,7 +66702,7 @@
    }
   },
   "external.NZDJPY@M30.clock_transition.p=9f2fc8d7d3202a31": {
-   "verdict": "FAILED",
+   "verdict": "CHALLENGED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -66713,7 +66713,7 @@
    }
   },
   "external.AUDCAD@M15.clock_transition.p=caeb270d47a4c42f": {
-   "verdict": "FAILED",
+   "verdict": "CHALLENGED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -66724,7 +66724,7 @@
    }
   },
   "external.AUDCHF@M15.clock_transition.p=094be6e0397efce4": {
-   "verdict": "FAILED",
+   "verdict": "CHALLENGED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -66735,7 +66735,7 @@
    }
   },
   "external.AUDNZD@M15.clock_transition.p=caeb270d47a4c42f": {
-   "verdict": "FAILED",
+   "verdict": "CHALLENGED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -66746,7 +66746,7 @@
    }
   },
   "external.AUDCAD@M30.clock_transition.p=4adaf5ad8c6cd883": {
-   "verdict": "CHALLENGED",
+   "verdict": "FAILED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -66757,7 +66757,7 @@
    }
   },
   "external.AUDCAD@M30.clock_transition.p=a5af4ebc3447cf2a": {
-   "verdict": "CHALLENGED",
+   "verdict": "FAILED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -66768,7 +66768,7 @@
    }
   },
   "external.AUDJPY@M30.clock_transition.p=a5af4ebc3447cf2a": {
-   "verdict": "CHALLENGED",
+   "verdict": "FAILED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -66779,7 +66779,7 @@
    }
   },
   "external.AUDNZD@M30.clock_transition.p=37ac1fb1df103a3f": {
-   "verdict": "CHALLENGED",
+   "verdict": "FAILED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -66790,7 +66790,7 @@
    }
   },
   "external.CADJPY@M30.clock_transition.p=37ac1fb1df103a3f": {
-   "verdict": "CHALLENGED",
+   "verdict": "FAILED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -66812,7 +66812,7 @@
    }
   },
   "external.GBPCAD@M30.clock_transition.p=39628ee3b2028d93": {
-   "verdict": "CHALLENGED",
+   "verdict": "FAILED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -66823,7 +66823,7 @@
    }
   },
   "external.GBPJPY@M30.clock_transition.p=37ac1fb1df103a3f": {
-   "verdict": "CHALLENGED",
+   "verdict": "FAILED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -66834,7 +66834,7 @@
    }
   },
   "external.NZDCAD@M30.clock_transition.p=f268852d02b7c51b": {
-   "verdict": "CHALLENGED",
+   "verdict": "FAILED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -151745,6 +151745,83 @@
     "confidence": 0.9091,
     "sd": 0.083,
     "status": "UNMEASURED"
+   }
+  },
+  "external.CADCHF@M5.clock_transition.p=ea3673aced103eeb": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 21,
+    "confidence": 0.1321,
+    "sd": 0.0461,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCHF@M5.clock_transition.p=ea3673aced103eeb": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 21,
+    "confidence": 0.1321,
+    "sd": 0.0461,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCHF@M5.clock_transition.p=6465b4ece4b5eb90": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 21,
+    "confidence": 0.1321,
+    "sd": 0.0461,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCHF@M5.clock_transition.p=2b8b462b79d2a24b": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 21,
+    "confidence": 0.1321,
+    "sd": 0.0461,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCHF@M5.clock_transition.p=4d8642a41acfd551": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 21,
+    "confidence": 0.1321,
+    "sd": 0.0461,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCHF@M5.joint_genome.p=6c435abbd7f13f01": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "joint_genome",
+   "theory": {
+    "n_oos": 2,
+    "confidence": 0.125,
+    "sd": 0.1102,
+    "status": "UNMEASURED"
+   }
+  },
+  "external.AUDCHF@M5.clock_transition.p=ea3673aced103eeb": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 21,
+    "confidence": 0.1321,
+    "sd": 0.0461,
+    "status": "REFUTED"
    }
   }
  },
