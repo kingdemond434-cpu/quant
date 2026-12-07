@@ -2,31 +2,31 @@
  "schema": "dsr_inputs/v1",
  "status": "MEASURED",
  "unmeasured_reason": null,
- "measured_at": "2026-12-07T03:08:29+00:00",
+ "measured_at": "2026-12-07T15:26:36+00:00",
  "max_age_s": 14400,
  "variance": {
   "units": "per-period (daily) Sharpe, not annualised: the units of libs.validation.dsr.expected_max_sharpe",
   "method": "sample variance (ddof=1) of the latest per-period Sharpe (libs.validation.dsr.sharpe_ratio on the development-window daily series, the units expected_max_sharpe takes; not annualised) of every distinct cell judged in the window; no winsorising, floor or shrinkage",
   "window": {
    "days": 30,
-   "start": "2026-11-07T03:08:29+00:00",
-   "end": "2026-12-07T03:08:29+00:00"
+   "start": "2026-11-07T15:26:36+00:00",
+   "end": "2026-12-07T15:26:36+00:00"
   },
   "min_family_n": 30,
   "min_pooled_n": 100,
   "pooled": {
-   "n": 314881,
-   "variance": 0.2878379227,
+   "n": 221616,
+   "variance": 0.3043165338,
    "status": "MEASURED"
   },
   "lifetime_pooled": {
    "n": 402594,
-   "variance": 0.2721460596
+   "variance": 0.2721460955
   },
   "by_family": {
    "adx_channel_hybrid": {
     "n": 2432,
-    "variance": 0.0976055969,
+    "variance": 0.0976009553,
     "status": "MEASURED"
    },
    "alt_series_momentum": {
@@ -42,12 +42,12 @@
    },
    "asia_momentum": {
     "n": 1926,
-    "variance": 0.04647661,
+    "variance": 0.0464883612,
     "status": "MEASURED"
    },
    "carry": {
-    "n": 11181,
-    "variance": 0.2164214337,
+    "n": 9514,
+    "variance": 0.2034509104,
     "status": "MEASURED"
    },
    "carry_risk_off": {
@@ -56,13 +56,13 @@
     "status": "MEASURED"
    },
    "clock_transition": {
-    "n": 8277,
-    "variance": 0.5098022305,
+    "n": 7724,
+    "variance": 0.5236392882,
     "status": "MEASURED"
    },
    "comex_settlement": {
     "n": 1556,
-    "variance": 0.0663813574,
+    "variance": 0.0663676097,
     "status": "MEASURED"
    },
    "correlation_regime": {
@@ -72,13 +72,13 @@
    },
    "cot_change_fade": {
     "n": 2,
-    "variance": 0.00468512,
+    "variance": 0.003452805,
     "status": "UNMEASURED",
     "why": "2 distinct cells in the window, 30 required"
    },
    "cot_change_momentum": {
     "n": 14,
-    "variance": 0.3875519253,
+    "variance": 0.3880371552,
     "status": "UNMEASURED",
     "why": "14 distinct cells in the window, 30 required"
    },
@@ -90,7 +90,7 @@
    },
    "cot_net_fade": {
     "n": 12,
-    "variance": 0.0303100936,
+    "variance": 0.0295621509,
     "status": "UNMEASURED",
     "why": "12 distinct cells in the window, 30 required"
    },
@@ -101,8 +101,8 @@
     "why": "10 distinct cells in the window, 30 required"
    },
    "cross_asset_residual": {
-    "n": 22499,
-    "variance": 0.0566963033,
+    "n": 9022,
+    "variance": 0.0736521437,
     "status": "MEASURED"
    },
    "cross_sectional_class_value": {
@@ -150,7 +150,7 @@
    },
    "dav_macd_qqe": {
     "n": 238,
-    "variance": 0.4420863335,
+    "variance": 0.4416661088,
     "status": "MEASURED"
    },
    "dav_momentum_cont": {
@@ -159,8 +159,8 @@
     "status": "MEASURED"
    },
    "dav_range_filter_adx": {
-    "n": 2175,
-    "variance": 0.2197048221,
+    "n": 1971,
+    "variance": 0.2357467041,
     "status": "MEASURED"
    },
    "dav_rsi_div_rev": {
@@ -175,7 +175,7 @@
    },
    "dav_supertrend_trail": {
     "n": 235,
-    "variance": 0.2964677589,
+    "variance": 0.2960984721,
     "status": "MEASURED"
    },
    "dav_t3_trend": {
@@ -185,7 +185,7 @@
    },
    "dow_effect": {
     "n": 1287,
-    "variance": 0.0515265707,
+    "variance": 0.0515211052,
     "status": "MEASURED"
    },
    "drawdown_conditional": {
@@ -196,7 +196,7 @@
    },
    "engulfing_reversal": {
     "n": 221,
-    "variance": 0.4325550879,
+    "variance": 0.4326421035,
     "status": "MEASURED"
    },
    "ensemble": {
@@ -215,8 +215,8 @@
     "status": "MEASURED"
    },
    "execution_state": {
-    "n": 1065,
-    "variance": 0.0881218778,
+    "n": 685,
+    "variance": 0.0726730608,
     "status": "MEASURED"
    },
    "exit_operated": {
@@ -240,13 +240,13 @@
     "status": "MEASURED"
    },
    "formula": {
-    "n": 153774,
-    "variance": 0.3054371193,
+    "n": 105577,
+    "variance": 0.309656127,
     "status": "MEASURED"
    },
    "fx_fixing_reversal": {
     "n": 3333,
-    "variance": 0.3508615164,
+    "variance": 0.3508282352,
     "status": "MEASURED"
    },
    "gbm_classifier": {
@@ -255,8 +255,8 @@
     "status": "MEASURED"
    },
    "generic": {
-    "n": 1702,
-    "variance": 0.28727022,
+    "n": 538,
+    "variance": 0.1749166016,
     "status": "MEASURED"
    },
    "gotobi_tokyo_fix": {
@@ -266,17 +266,17 @@
    },
    "hedging_demand_close": {
     "n": 852,
-    "variance": 0.2833952506,
+    "variance": 0.2832498729,
     "status": "MEASURED"
    },
    "htf_anchor_trend": {
     "n": 180,
-    "variance": 0.5219193474,
+    "variance": 0.5218905096,
     "status": "MEASURED"
    },
    "ict_fvg": {
     "n": 368,
-    "variance": 0.7962156211,
+    "variance": 0.7959714878,
     "status": "MEASURED"
    },
    "joint_genome": {
@@ -286,7 +286,7 @@
    },
    "jump": {
     "n": 119,
-    "variance": 0.2458086525,
+    "variance": 0.2449122631,
     "status": "MEASURED"
    },
    "lead_lag": {
@@ -295,13 +295,13 @@
     "status": "MEASURED"
    },
    "level_breakout": {
-    "n": 3113,
-    "variance": 0.109803878,
+    "n": 2196,
+    "variance": 0.1001539147,
     "status": "MEASURED"
    },
    "liquidity_gamma_reversal": {
     "n": 11,
-    "variance": 0.5199763509,
+    "variance": 0.5294673347,
     "status": "UNMEASURED",
     "why": "11 distinct cells in the window, 30 required"
    },
@@ -312,12 +312,12 @@
    },
    "london_close_momentum": {
     "n": 3239,
-    "variance": 0.1699690418,
+    "variance": 0.1700082371,
     "status": "MEASURED"
    },
    "macro_conditional": {
-    "n": 5074,
-    "variance": 0.4094714927,
+    "n": 4969,
+    "variance": 0.4006469313,
     "status": "MEASURED"
    },
    "mass_screen_clock": {
@@ -332,13 +332,13 @@
     "status": "MEASURED"
    },
    "mean_reversion_bollinger": {
-    "n": 4026,
-    "variance": 0.0693299528,
+    "n": 3026,
+    "variance": 0.0748349776,
     "status": "MEASURED"
    },
    "mean_reversion_rsi": {
-    "n": 3156,
-    "variance": 0.3109593045,
+    "n": 1805,
+    "variance": 0.1951062072,
     "status": "MEASURED"
    },
    "moat_spread_window": {
@@ -353,17 +353,17 @@
    },
    "monday_gap": {
     "n": 1975,
-    "variance": 0.0464304857,
+    "variance": 0.0464369007,
     "status": "MEASURED"
    },
    "multi_speed_trend": {
-    "n": 2419,
-    "variance": 0.0807268569,
+    "n": 1548,
+    "variance": 0.0763619828,
     "status": "MEASURED"
    },
    "opening_range": {
     "n": 2309,
-    "variance": 0.279377465,
+    "variance": 0.2793582368,
     "status": "MEASURED"
    },
    "orderflow_imbalance": {
@@ -378,33 +378,33 @@
     "why": "1 distinct cells in the window, 30 required"
    },
    "overnight_drift": {
-    "n": 4195,
-    "variance": 0.0354165075,
+    "n": 2320,
+    "variance": 0.0356539864,
     "status": "MEASURED"
    },
    "overnight_gap_decay": {
     "n": 2176,
-    "variance": 0.1328988595,
+    "variance": 0.1329084638,
     "status": "MEASURED"
    },
    "pca_residual": {
-    "n": 1077,
-    "variance": 0.1342724338,
+    "n": 240,
+    "variance": 0.1050502698,
     "status": "MEASURED"
    },
    "pin_bar_reversal": {
     "n": 90,
-    "variance": 0.2389795201,
+    "variance": 0.2389596042,
     "status": "MEASURED"
    },
    "pullback_entry": {
     "n": 301,
-    "variance": 0.0543610877,
+    "variance": 0.0543420989,
     "status": "MEASURED"
    },
    "range_reversion": {
-    "n": 4731,
-    "variance": 0.0252533487,
+    "n": 2383,
+    "variance": 0.0253028609,
     "status": "MEASURED"
    },
    "ranked_linear": {
@@ -419,13 +419,13 @@
     "why": "15 distinct cells in the window, 30 required"
    },
    "relative_value": {
-    "n": 6020,
-    "variance": 0.1569039167,
+    "n": 2314,
+    "variance": 0.1760718068,
     "status": "MEASURED"
    },
    "retail_overlap_reversal": {
     "n": 3001,
-    "variance": 0.388785437,
+    "variance": 0.3887805043,
     "status": "MEASURED"
    },
    "rule_builder": {
@@ -440,17 +440,17 @@
    },
    "session_handoff": {
     "n": 1266,
-    "variance": 0.3555084678,
+    "variance": 0.3554592752,
     "status": "MEASURED"
    },
    "session_range_breakout": {
-    "n": 10566,
-    "variance": 0.2166476438,
+    "n": 5975,
+    "variance": 0.2150134191,
     "status": "MEASURED"
    },
    "spread_state": {
-    "n": 8393,
-    "variance": 0.2830179751,
+    "n": 2335,
+    "variance": 0.1561991969,
     "status": "MEASURED"
    },
    "stop_cluster_cascade": {
@@ -465,18 +465,18 @@
    },
    "style_premia": {
     "n": 17,
-    "variance": 0.0911910069,
+    "variance": 0.0910377863,
     "status": "UNMEASURED",
     "why": "17 distinct cells in the window, 30 required"
    },
    "trend_ma_cross": {
-    "n": 2529,
-    "variance": 0.1291794165,
+    "n": 1894,
+    "variance": 0.1350730162,
     "status": "MEASURED"
    },
    "turn_of_month": {
     "n": 1103,
-    "variance": 0.1249886518,
+    "variance": 0.1249740226,
     "status": "MEASURED"
    },
    "value_area_rule": {
@@ -490,8 +490,8 @@
     "status": "MEASURED"
    },
    "vol_transition": {
-    "n": 5651,
-    "variance": 0.2880749489,
+    "n": 3367,
+    "variance": 0.2918694785,
     "status": "MEASURED"
    },
    "volatility_breakout_kr": {
@@ -501,19 +501,19 @@
    },
    "volatility_squeeze": {
     "n": 433,
-    "variance": 0.0640956264,
+    "variance": 0.0640575563,
     "status": "MEASURED"
    },
    "volume_spike": {
-    "n": 4279,
-    "variance": 0.0741181996,
+    "n": 3234,
+    "variance": 0.0829329955,
     "status": "MEASURED"
    }
   },
   "by_campaign": {
    "external_discoveries": {
-    "n": 314881,
-    "variance": 0.2878379227,
+    "n": 221616,
+    "variance": 0.3043165338,
     "status": "MEASURED"
    }
   }
@@ -1089,45 +1089,45 @@
   },
   "method": "lifetime per family: sum over distinct judged cells of rho = n_effective / n_raw of the judge's own correlation census (null-calibrated participation ratio of the eigenvalues of the sweep's daily-return correlation matrix) for the sweep that first judged the cell, 1.0 when that census was unmeasurable; ceil, floored at the family's distinct symbols, capped at its distinct cells"
  },
- "sr0_pooled_at_lifetime_effective": 2.511748,
+ "sr0_pooled_at_lifetime_effective": 2.582646,
  "provenance": {
   "sources": [
    {
     "path": "desks/mt5/data/dsr_trial_sharpes.jsonl",
     "role": "append-only ledger of judged trial Sharpes",
-    "sha256": "8c6f9c39dd9f87b6e561ca01c89e4286f326262f7fc58906bae6661dfb469b42",
-    "rows": 654657,
+    "sha256": "00d54c61d025b7c021817c44d80c84a9d8f3abc80ad9ab17ffe1e3f0f80e34e5",
+    "rows": 655380,
     "distinct_cells": 402594
    },
    {
     "path": "desks/mt5/reports/universal_gates_external.json",
     "role": "latest sweep report harvested into the ledger",
-    "sha256": "f7e24c2e1370aab574ed1b34daa8d59745bde6158c3bb25591dade9eda10ded5"
+    "sha256": "1929f615fb38ecb6e144361bc47a2c7b25f9aff49cd4bf425dd4071acca5fff0"
    }
   ],
   "harvest": {
    "status": "MEASURED",
-   "appended": 11232,
-   "sweep_id": "f7e24c2e1370aab5",
-   "sha256": "f7e24c2e1370aab574ed1b34daa8d59745bde6158c3bb25591dade9eda10ded5",
-   "swept_at": "2026-12-07T02:20:05+00:00",
+   "appended": 723,
+   "sweep_id": "1929f615fb38ecb6",
+   "sha256": "1929f615fb38ecb6e144361bc47a2c7b25f9aff49cd4bf425dd4071acca5fff0",
+   "swept_at": "2026-12-07T13:13:11+00:00",
    "campaign": "external_discoveries"
   },
   "code": {
    "path": "libs/research/dsr_inputs.py",
    "sha256": "a6b6de272c5e1344d3d4f9b164287794c507c03b90bc20ffe68844ab1212a696"
   },
-  "n": 314881,
+  "n": 221616,
   "window": {
    "days": 30,
-   "start": "2026-11-07T03:08:29+00:00",
-   "end": "2026-12-07T03:08:29+00:00"
+   "start": "2026-11-07T15:26:36+00:00",
+   "end": "2026-12-07T15:26:36+00:00"
   },
   "method": {
    "variance": "sample variance (ddof=1) of the latest per-period Sharpe (libs.validation.dsr.sharpe_ratio on the development-window daily series, the units expected_max_sharpe takes; not annualised) of every distinct cell judged in the window; no winsorising, floor or shrinkage",
    "effective_trials": "lifetime per family: sum over distinct judged cells of rho = n_effective / n_raw of the judge's own correlation census (null-calibrated participation ratio of the eigenvalues of the sweep's daily-return correlation matrix) for the sweep that first judged the cell, 1.0 when that census was unmeasurable; ceil, floored at the family's distinct symbols, capped at its distinct cells"
   },
-  "timestamp": "2026-12-07T03:08:29+00:00"
+  "timestamp": "2026-12-07T15:26:36+00:00"
  },
- "content_sha256": "1ebde52c4e4f0c6b6560d4503e2799a71ba060473e4316f660a8ae4135e2220a"
+ "content_sha256": "ddd22cb9bfc8a75ffcbe20cdf6d7de883faddba666e8d4f9aba55adf8111e9f6"
 }

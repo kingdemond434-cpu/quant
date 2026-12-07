@@ -17,7 +17,7 @@
  "uptime_s": 2501.3,
  "last_sweep_ended_utc": "2026-12-07T14:42:45+00:00",
  "backoff_s": 15,
- "heartbeat_utc": "2026-12-07T15:19:44+00:00",
+ "heartbeat_utc": "2026-12-07T15:35:16+00:00",
  "sweep_phase": {
   "pid": 16216,
   "sweep_started_utc": "2026-12-07T14:43:28+00:00",
@@ -186,32 +186,42 @@
      }
     },
     "merge_and_publish": {
-     "samples": 30,
+     "samples": 114,
      "top": [
       {
        "stack": "threading.py:join:1132 < external_gauntlet.py:drain:5670 < external_gauntlet.py:_run_shards:5815 < external_gauntlet.py:main:4488 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269",
-       "n": 25,
-       "share": 0.833
+       "n": 92,
+       "share": 0.807
       },
       {
        "stack": "shutil.py:_copyfileobj_readinto:239 < shutil.py:copyfile:341 < run_sharded_gauntlet.py:snapshot_merge_outputs:1138 < run_sharded_gauntlet.py:_timed_dispatch:4266 < external_gauntlet.py:_run_shards:5811 < external_gauntlet.py:main:4488",
        "n": 4,
-       "share": 0.133
+       "share": 0.035
       },
       {
-       "stack": "shutil.py:_copyfileobj_readinto:247 < shutil.py:copyfile:341 < run_sharded_gauntlet.py:snapshot_merge_outputs:1138 < run_sharded_gauntlet.py:_timed_dispatch:4266 < external_gauntlet.py:_run_shards:5811 < external_gauntlet.py:main:4488",
+       "stack": "_axis_nan_policy.py:_broadcast_shapes:100 < _axis_nan_policy.py:_broadcast_arrays:55 < _axis_nan_policy.py:axis_nan_policy_wrapper:541 < dsr.py:probabilistic_sharpe_ratio:36 < dsr.py:deflated_sharpe_ratio:85 < external_gauntlet.py:run_gauntlet:3741",
+       "n": 2,
+       "share": 0.018
+      },
+      {
+       "stack": "<frozen abc>:__instancecheck__:117 < datetimes.py:_new_DatetimeIndex:78 < external_gauntlet.py:_unpickle:5308 < external_gauntlet.py:_shard_collect:5475 < external_gauntlet.py:_run_shards:5821 < external_gauntlet.py:main:4488",
        "n": 1,
-       "share": 0.033
+       "share": 0.009
+      },
+      {
+       "stack": "__init__.py:using_copy_on_write:34 < managers.py:get_rows_with_mask:1976 < series.py:_get_rows_with_mask:1229 < series.py:__getitem__:1163 < gate_policy.py:carve_lockbox:181 < external_gauntlet.py:run_gauntlet:3562",
+       "n": 1,
+       "share": 0.009
       }
      ],
      "process": {
-      "cpu_s": 331.7,
-      "page_faults": 3228169.0,
-      "read_bytes": 1142180700.0,
-      "write_bytes": 1130398076.0,
-      "sampled_s": 290.0,
-      "rss_mb_max": 7011.9,
-      "cpu_share_of_wall": 1.144
+      "cpu_s": 1245.2,
+      "page_faults": 16833232.0,
+      "read_bytes": 4047026813.0,
+      "write_bytes": 3024113880.0,
+      "sampled_s": 1130.0,
+      "rss_mb_max": 7022.1,
+      "cpu_share_of_wall": 1.102
      }
     }
    }
