@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 9267.32,
- "generated_utc": "2026-12-07T11:06:27+00:00",
+ "elapsed_s": 2918.14,
+ "generated_utc": "2026-12-07T14:00:50+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -177,7 +177,7 @@
    "models": {},
    "proposed": 0,
    "queue": "C:\\opt\\quant\\desks\\mt5\\data\\conversion_lanes\\math_proposals.jsonl",
-   "registry": "READ",
+   "registry": "UNMEASURED: no registry on host",
    "status": "OK"
   },
   "near_miss": {
@@ -200,26 +200,29 @@
   },
   "translator": {
    "by_input": {
-    "compiler_prose": 105,
-    "registry_sandbox": 1869,
+    "compiler_prose": 3191,
     "sandbox_queue": 557
    },
-   "calls": 0,
-   "dropped": {},
+   "calls": 1,
+   "dropped": {
+    "model_skipped": 10
+   },
    "errors": [],
-   "exotic_untradable_set_aside": 1222,
-   "inputs": 2531,
+   "exotic_untradable_set_aside": 0,
+   "inputs": 3748,
    "lake": "READ",
-   "llm_queue": 2499,
-   "models": {},
-   "pending": 2499,
-   "registry": "READ"
+   "llm_queue": 3748,
+   "models": {
+    "groq/qwen/qwen3.8-27b": 1
+   },
+   "pending": 3748,
+   "registry": "UNMEASURED: no registry on host"
   }
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 96,
-   "outputs": 94
+   "inputs": 98,
+   "outputs": 96
   },
   "math_proposer": {
    "dropped": 8,
@@ -237,8 +240,8 @@
    "outputs": 27
   },
   "translator": {
-   "dropped": 80,
-   "inputs": 291586,
+   "dropped": 90,
+   "inputs": 295334,
    "outputs": 1,
    "proposals": 2
   }
