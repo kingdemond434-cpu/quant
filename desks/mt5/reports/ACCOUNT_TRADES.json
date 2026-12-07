@@ -1,40 +1,42 @@
 {
- "generated_utc": "2026-12-07T19:46:41+00:00",
- "at": "2026-12-07T19:46:41+00:00",
+ "generated_utc": "2026-12-07T20:01:35+00:00",
+ "at": "2026-12-07T20:01:35+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
   "e8": {
    "status": "MEASURED",
-   "deals_24h": 3,
-   "deals_7d": 6,
-   "deals_30d": 6,
-   "last_deal_utc": "2026-12-07T18:41:37+00:00",
+   "deals_24h": 4,
+   "deals_7d": 7,
+   "deals_30d": 7,
+   "last_deal_utc": "2026-12-07T19:51:28+00:00",
    "last_deal": {
-    "symbol": "NZDCAD",
+    "symbol": "AUDNZD",
     "lane": "e8_sleeve",
     "side": "buy",
     "volume": 0.01,
-    "r_multiple": 2.013
+    "r_multiple": -0.9907
    },
-   "days_since_last_deal": 0.05,
+   "days_since_last_deal": 0.01,
    "symbols_30d": [
+    "AUDNZD",
     "EURCAD",
     "GBPJPY",
     "NZDCAD",
     "NZDJPY",
     "XAUUSD"
    ],
-   "edges_30d": 5,
+   "edges_30d": 6,
    "edge_keys_30d": [
     "e8_gold:XAUUSD:buy",
+    "e8_sleeve:AUDNZD:buy",
     "e8_sleeve:EURCAD:buy",
     "e8_sleeve:GBPJPY:buy",
     "e8_sleeve:NZDCAD:buy",
     "e8_sleeve:NZDJPY:buy"
    ],
-   "r_measured_30d": 6,
-   "r_sum_30d": 2.8122
+   "r_measured_30d": 7,
+   "r_sum_30d": 1.8215
   },
   "ftmo": {
    "status": "MEASURED",
@@ -49,7 +51,7 @@
     "volume": 0.2,
     "r_multiple": 0.1759
    },
-   "days_since_last_deal": 0.01,
+   "days_since_last_deal": 0.02,
    "symbols_30d": [
     "EURGBP",
     "XAUUSD"
@@ -70,17 +72,17 @@
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-07T19:46:41+00:00",
+   "measured_at": "2026-12-07T20:01:35+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
-   "last_deal_utc": "2026-12-07T18:41:37+00:00",
-   "deals_24h": 3,
-   "deals_7d": 6,
-   "deals_30d": 6
+   "last_deal_utc": "2026-12-07T19:51:28+00:00",
+   "deals_24h": 4,
+   "deals_7d": 7,
+   "deals_30d": 7
   },
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-07T19:46:41+00:00",
+   "measured_at": "2026-12-07T20:01:35+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-07T19:31:04+00:00",
    "deals_24h": 1,
