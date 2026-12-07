@@ -1,42 +1,42 @@
 {
- "at": "2026-12-07T21:04:36+00:00",
+ "at": "2026-12-07T22:01:04+00:00",
  "ladder": {
   "counts": "first terminal verdicts (JUDGING_RATE verdicts.first_terminal_counts.24h)",
   "floor_now": 100000,
   "next_floor": 200000,
-  "measured_rate_24h": 50956.0,
-  "per_core": 8492.7,
+  "measured_rate_24h": 50999.0,
+  "per_core": 8499.8,
   "per_core_basis": "first verdicts / day / reserved judge core",
   "met": false,
   "raised_this_pass": false,
-  "gap_per_day": 49044.0,
-  "judged_cells_per_day": 354528.2,
+  "gap_per_day": 49001.0,
+  "judged_cells_per_day": 22239.3,
   "required_per_hour": 4166.7,
   "required_per_hour_per_core_at_ceiling": 320.5,
   "rule": "floor_now rises to next_floor when measured_rate_24h >= floor_now; 100k -> 200k -> 300k -> +100k; floors never fall"
  },
  "before": {
-  "first_verdicts_24h": 50956.0,
-  "first_verdicts_per_day_7d": 17747.6,
-  "changed_verdicts_24h": 130107.0,
-  "created_24h": 54912.0,
-  "created_per_day_7d": 48907.4,
-  "judged_cells_last_sweep": 6679.0,
-  "last_sweep_s": 1627.7,
-  "judged_cells_per_day": 354528.2,
+  "first_verdicts_24h": 50999.0,
+  "first_verdicts_per_day_7d": 17753.7,
+  "changed_verdicts_24h": 130232.0,
+  "created_24h": 50375.0,
+  "created_per_day_7d": 49038.3,
+  "judged_cells_last_sweep": 794.0,
+  "last_sweep_s": 3084.7,
+  "judged_cells_per_day": 22239.3,
   "judged_cells_per_day_method": "JUDGE_STALL zero_judged_sweep.cells (n_judged of the last completed sweep) / JUDGE_RESIDENT last_sweep_s x 86400",
-  "rejudge_rate": 0.8563,
+  "rejudge_rate": -1.2932,
   "rejudge_rate_method": "1 - first_verdicts_24h / judged_cells_per_day",
   "cores": {
    "n_cpus": 18.0,
    "reserved": 6,
-   "judge_busy_sampled": 0.46,
-   "others_busy_sampled": 13.93,
-   "idle_sampled": 3.61,
-   "judge_tree_avg_this_sweep": 0.75,
+   "judge_busy_sampled": 0.92,
+   "others_busy_sampled": 14.1,
+   "idle_sampled": 2.98,
+   "judge_tree_avg_this_sweep": 0.87,
    "samples": "JUDGING_THROUGHPUT.box and JUDGE_STALL.cores_idle: two 1-s instants; judge_tree_avg = GAUNTLET_HEARTBEAT tree.cpu_s / run wall"
   },
-  "reservation_utilisation": 0.077,
+  "reservation_utilisation": 0.153,
   "time_split": {
    "plan_s": null,
    "cache_prune_s": null,
@@ -44,10 +44,12 @@
    "plan_stat_share": 0,
    "plan_unlink_share": 0,
    "plan_steps": {
-    "lane_and_docket": 76.9
+    "lane_and_docket": 75.7,
+    "docket_grouping": 118.8,
+    "gate0": 131.1
    },
    "phase_now": "plan",
-   "phase_now_elapsed_s": 102.2,
+   "phase_now_elapsed_s": 409.6,
    "prewarm_main_thread_waiting_share": null,
    "prewarm_write_bytes": null,
    "build_vs_evaluate": "UNMEASURED",
@@ -63,28 +65,28 @@
   },
   "never_judged_in_sweep_docket": null,
   "per_core": {
-   "first_verdicts_per_day_per_reserved_core": 8492.7,
-   "first_verdicts_per_day_per_busy_core": 110773.9,
-   "judged_cells_per_day_per_reserved_core": 59088.0,
-   "judged_cells_per_day_per_busy_core": 770713.5
+   "first_verdicts_per_day_per_reserved_core": 8499.8,
+   "first_verdicts_per_day_per_busy_core": 55433.7,
+   "judged_cells_per_day_per_reserved_core": 3706.6,
+   "judged_cells_per_day_per_busy_core": 24173.2
   },
   "elastic": "UNMEASURED"
  },
  "after_estimate": {
   "elastic_cores": {
    "granted_cores_at_sample": 6,
-   "usable_cores": 0.46,
+   "usable_cores": 0.92,
    "speedup": 1.0,
    "method": "granted = clamp(n - 2 live reserve - others busy, 6, floor(0.75 n)); usable = granted x measured reservation fill (judge busy / 6); speedup = usable / judge busy, on the two sampled instants",
    "full_borrow_speedup_bound": 2.167
   },
-  "judged_cells_per_day_after": 354528.0,
+  "judged_cells_per_day_after": 22239.0,
   "combined_speedup": 1.0,
   "first_verdicts_per_day_after": {
-   "compute_bound": 354528.0,
-   "supply_bound_steady_state": 54912.0,
+   "compute_bound": 22239.0,
+   "supply_bound_steady_state": 50375.0,
    "backlog_unjudged": 1440229,
-   "estimate": 50956.0,
+   "estimate": 22239.0,
    "method": "without the reorder and with today's docket: measured first verdicts x the combined speedup. With the reorder applied and a docket whose never-judged tier is as deep as the sweep's reach, first verdicts approach the compute bound until the coverage backlog drains, then the creation rate"
   }
  },
