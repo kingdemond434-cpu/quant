@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T02:05:38.691582+00:00",
+ "generated_utc": "2026-12-07T03:04:47.207572+00:00",
  "rows": {
   "external.AUDCHF.overnight_gap_decay.p=44136fa355b3678a": {
    "verdict": "CHALLENGED",
@@ -150888,6 +150888,136 @@
    }
   },
   "external.NZDCAD@M15.formula.p=0cc378163117addf": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 84,
+    "confidence": 0.5559,
+    "sd": 0.0408,
+    "status": "CONTESTED"
+   }
+  },
+  "external.CADCHF@M5.formula.p=0cbf006c46c49a95": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 84,
+    "confidence": 0.5559,
+    "sd": 0.0408,
+    "status": "CONTESTED"
+   }
+  },
+  "external.EURCHF@M5.clock_transition.p=43d99fc6b1fc0aaf": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 14,
+    "confidence": 0.1647,
+    "sd": 0.0562,
+    "status": "REFUTED"
+   }
+  },
+  "external.AUDCHF@M5.formula.p=5f3a94c4f7256eb3": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 84,
+    "confidence": 0.5559,
+    "sd": 0.0408,
+    "status": "CONTESTED"
+   }
+  },
+  "external.AUDCHF@M5.formula.p=008d3d25b49cdf39": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 84,
+    "confidence": 0.5559,
+    "sd": 0.0408,
+    "status": "CONTESTED"
+   }
+  },
+  "external.AUDJPY@M5.ensemble.p=d55c5fd2407e24ee": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "ensemble",
+   "theory": {
+    "status": "UNMEASURED",
+    "n_oos": 0
+   }
+  },
+  "external.GBPCHF@M5.formula.p=0b21bea2201c390d": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 84,
+    "confidence": 0.5559,
+    "sd": 0.0408,
+    "status": "CONTESTED"
+   }
+  },
+  "external.GBPCHF@M5.formula.p=4f8841504607c179": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 84,
+    "confidence": 0.5559,
+    "sd": 0.0408,
+    "status": "CONTESTED"
+   }
+  },
+  "external.GBPCHF@M5.formula.p=5d43d6d0e01bab64": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 84,
+    "confidence": 0.5559,
+    "sd": 0.0408,
+    "status": "CONTESTED"
+   }
+  },
+  "external.GBPCHF@M5.formula.p=671cb21b68699cdc": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 84,
+    "confidence": 0.5559,
+    "sd": 0.0408,
+    "status": "CONTESTED"
+   }
+  },
+  "external.GBPCHF@M5.formula.p=f7ef60c4719c3452": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 84,
+    "confidence": 0.5559,
+    "sd": 0.0408,
+    "status": "CONTESTED"
+   }
+  },
+  "external.GBPCHF@M5.formula.p=a9e5f61dbf209337": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 84,
+    "confidence": 0.5559,
+    "sd": 0.0408,
+    "status": "CONTESTED"
+   }
+  },
+  "external.GBPCHF@M5.formula.p=ba013eb7096b4f76": {
    "verdict": "FAILED",
    "review_failed": [],
    "family": "formula",
