@@ -1,17 +1,17 @@
 {
- "at": "2026-12-07T12:35:19+00:00",
+ "at": "2026-12-07T13:01:43+00:00",
  "status": "MEASURED",
  "verdicts": {
   "status": "MEASURED",
-  "rows_total": 2222829,
+  "rows_total": 2222831,
   "rows_unstamped": 0,
-  "last_verdict_at": "2026-12-07T12:00:36+00:00",
+  "last_verdict_at": "2026-12-07T12:56:29+00:00",
   "counts": {
-   "1h": 7,
-   "24h": 133243,
-   "7d": 329179,
-   "build_step_lo": 773,
-   "build_step_hi": 0
+   "1h": 2,
+   "24h": 133245,
+   "7d": 329181,
+   "build_step_lo": 775,
+   "build_step_hi": 2
   },
   "count_basis": "changed verdict events; unchanged retests do not append",
   "first_terminal_counts": {
@@ -28,37 +28,37 @@
    "7d": 649.899
   },
   "per_hour": {
-   "1h": 7.0,
-   "24h": 5551.792,
-   "7d": 1959.399
+   "1h": 2.0,
+   "24h": 5551.875,
+   "7d": 1959.411
   },
-  "resumed_from_row": 2222827,
+  "resumed_from_row": 2222829,
   "checkpoint": "saved"
  },
  "created": {
   "status": "MEASURED",
   "counts": {
-   "24h": 92403,
-   "7d": 330551
+   "24h": 90501,
+   "7d": 330922
   },
   "per_hour": {
-   "24h": 3850.125,
-   "7d": 1967.565
+   "24h": 3770.875,
+   "7d": 1969.774
   }
  },
- "verdicts_per_hour": 5551.792,
- "verdicts_per_day": 133243.0,
+ "verdicts_per_hour": 5551.875,
+ "verdicts_per_day": 133245.0,
  "verdict_rate_basis": "changed verdict events, not total completed tests",
  "first_judged_per_day": 46871.0,
  "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
  "coverage_backlog_fresh": true,
- "created_per_day": 92403.0,
+ "created_per_day": 90501.0,
  "backlog": 1440229,
  "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\JUDGE_COVERAGE.json totals.unjudged_total",
  "eta_to_drain": {
   "status": "GROWING",
   "hours": null,
-  "net_per_day": -45532.0,
+  "net_per_day": -43630.0,
   "why": "the judge returns fewer verdicts an hour than the desk creates cells; the backlog cannot drain at this rate"
  },
  "workers_planned": 15,
@@ -66,7 +66,7 @@
  "cores_basis": "fixed_reservation",
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-07T12:34:48+00:00",
-  "pid": 1444
+  "started_at": "2026-12-07T13:01:05+00:00",
+  "pid": 19972
  }
 }
