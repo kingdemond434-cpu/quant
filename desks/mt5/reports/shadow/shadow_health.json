@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T17:07:29+00:00",
-  "configured_sleeves": 2350,
-  "represented_sleeves": 2350,
+  "updated_at": "2026-12-07T17:26:51+00:00",
+  "configured_sleeves": 2388,
+  "represented_sleeves": 2388,
   "certified_sleeves_total": 6482,
   "certified_canon_total": 13807,
   "certified_excluded": {
@@ -12,17 +12,17 @@
   },
   "certified_non_exotic_total": 6482,
   "clock_rotation": {
-    "at": "2026-12-07T16:48:50+00:00",
+    "at": "2026-12-07T17:21:30+00:00",
     "n_clocks": 6173,
-    "reached_this_pass": 1,
-    "rows_reached": 1,
+    "reached_this_pass": 115,
+    "rows_reached": 115,
     "pass_complete": false,
     "never_evaluated": 0,
     "budget_s": 600.0,
-    "elapsed_s": 709.8,
-    "est_passes_per_full_rotation": 6173,
-    "oldest_age_h": 9.518,
-    "median_age_h": 6.739,
+    "elapsed_s": 634.6,
+    "est_passes_per_full_rotation": 54,
+    "oldest_age_h": 10.063,
+    "median_age_h": 7.283,
     "next_cursor_symbol": "NZDCAD",
     "priority_source": "FORWARD_SLOT_RANKER.json at 2026-12-07T10:15:32.877340+00:00 (0 ranked clocks)",
     "excluded": {
@@ -42,26 +42,26 @@
     "n_missing": 0,
     "missing_by_reason": {}
   },
-  "forward_clocks_total": 2350,
+  "forward_clocks_total": 2388,
   "certificate_basis": "reports/UNIVERSAL_SURVIVORS.json exact ten-gate policy",
-  "n_distinct_param_hashes": 1114,
+  "n_distinct_param_hashes": 1146,
   "n_mechanisms": 21,
   "retired_shadow_sleeves": 166,
   "quarantined_uncertified_candidates": 0,
-  "sleeves_with_forward_trades": 901,
+  "sleeves_with_forward_trades": 983,
   "zero_trade_clocks": {
-    "count": 1449,
+    "count": 1405,
     "by_status": {
       "BLOCKED_NO_BARS": 17,
       "IDENTITY_BROKEN": 494,
-      "PROMOTION CANDIDATE": 938
+      "PROMOTION CANDIDATE": 894
     },
-    "age_measured": 1449,
-    "median_age_days": 4.969,
+    "age_measured": 1405,
+    "median_age_days": 4.985,
     "mature_14d_without_trade": 76,
-    "fresh_attempts": 21,
+    "fresh_attempts": 20,
     "naturally_inactive": 0,
-    "suppressed_or_unproven": 1449,
+    "suppressed_or_unproven": 1405,
     "suppressed_examples": [
       "UNKNOWN",
       "UNKNOWN",
@@ -106,47 +106,104 @@
     ],
     "rule": "zero trades is not automatically a plumbing failure: blocked statuses name a repair; only ACTIVE + fresh attempt + valid bar source + no current error is natural inactivity. An ACTIVE clock older than 14 days is a low-frequency/selection finding routed to forward exploitation; no synthetic or backdated trade is ever created"
   },
-  "evidence_blocked_sleeves": 1449,
+  "evidence_blocked_sleeves": 1405,
   "missing_sleeves": [
-    "3966 certified sleeve(s)"
+    "3928 certified sleeve(s)"
   ],
   "errors": {},
-  "seconds": 2835.802,
+  "seconds": 987.884,
   "stage_seconds": {
     "scalp_bar_refresh": 0.0,
-    "external_state_reconcile": 2.6,
-    "legacy_shadow": 1735.5,
-    "scalp_shadow": 416.3,
-    "qquant_shadow": 55.2,
-    "exotic_archive": 232.8,
-    "promoter": 387.9
+    "external_state_reconcile": 1.9,
+    "legacy_shadow": 672.0,
+    "scalp_shadow": 50.3,
+    "qquant_shadow": 13.9,
+    "exotic_archive": 239.1,
+    "promoter": 0.0
   },
   "engine_profile": {
-    "seconds": 1653.4,
-    "rows_timed": 1,
+    "seconds": 635.5,
+    "rows_timed": 115,
     "phase_seconds": {
-      "backtest": 0.0,
-      "fetch": 100.7,
-      "resolve": 4.8,
-      "signals": 9.7
+      "backtest": 3.2,
+      "fetch": 0.3,
+      "resolve": 0.1,
+      "signals": 7.2
     },
     "phase_calls": {
-      "backtest": 1,
+      "backtest": 107,
       "fetch": 1,
-      "resolve": 1,
-      "signals": 1
+      "resolve": 115,
+      "signals": 115
     },
     "reused": {},
     "family_seconds": {
-      "entry_conditioned": 473.1
+      "formula": 581.9,
+      "entry_conditioned": 19.8
     },
     "chart_seconds": {
-      "H1": 473.1
+      "H1": 601.8
     },
     "slowest_rows": [
       {
+        "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 40.93
+      },
+      {
+        "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 26.31
+      },
+      {
+        "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 17.86
+      },
+      {
+        "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 17.77
+      },
+      {
+        "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 16.8
+      },
+      {
+        "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 15.16
+      },
+      {
+        "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 13.39
+      },
+      {
+        "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 12.38
+      },
+      {
         "key": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=CADCHF",
-        "seconds": 473.12
+        "seconds": 12.1
+      },
+      {
+        "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 10.89
+      },
+      {
+        "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 9.77
+      },
+      {
+        "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 9.52
+      },
+      {
+        "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 9.43
+      },
+      {
+        "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 9.32
+      },
+      {
+        "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 8.93
       }
     ]
   },
