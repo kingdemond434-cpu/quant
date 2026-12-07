@@ -143,7 +143,7 @@
    "floored": false
   },
   "task_time_limit_s": 0.0,
-  "task_time_limit_basis": "previous_pass (re-read in the apply phase)"
+  "task_time_limit_basis": "schtasks"
  },
  "floor": {
   "at": "2026-12-07T18:04:45+00:00",
@@ -186,8 +186,36 @@
  },
  "applied": {
   "env_file": "C:\\opt\\quant\\desks\\mt5\\data\\judging_throughput.env.json",
-  "machine_env": "PENDING",
-  "cadence": "PENDING",
+  "machine_env": {
+   "status": "PARTIAL",
+   "set": {
+    "GAUNTLET_HEADROOM_CAP_MB": "7134"
+   },
+   "unchanged": {
+    "GAUNTLET_SHARDS": "9",
+    "GAUNTLET_PER_WORKER_MB": "768",
+    "GAUNTLET_FRESH_BUDGET_SEC": "8111"
+   },
+   "failed": {
+    "GAUNTLET_WORKERS": "TimeoutExpired",
+    "GAUNTLET_MEMORY_BUDGET_MB": "TimeoutExpired"
+   },
+   "retired": {
+    "WARM_WORKERS": "ABSENT"
+   }
+  },
+  "cadence": {
+   "status": "FAILED",
+   "minutes": 1,
+   "task": "MT5-Gauntlet",
+   "next_run_before": "12/7/2026 7:06:00 PM",
+   "attempts": [
+    "attempt 1: TimeoutExpired",
+    "attempt 2: TimeoutExpired"
+   ],
+   "why": "attempt 2: TimeoutExpired",
+   "state_file": "C:\\opt\\quant\\desks\\mt5\\data\\gauntlet_cadence_state.json"
+  },
   "process_env": {
    "GAUNTLET_SHARDS": "9"
   }
@@ -312,5 +340,6 @@
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
   "started_at": "2026-12-07T18:04:26+00:00",
   "pid": 12412
- }
+ },
+ "seconds": 109.5
 }

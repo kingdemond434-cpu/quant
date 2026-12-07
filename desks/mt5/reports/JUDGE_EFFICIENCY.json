@@ -1,28 +1,28 @@
 {
- "at": "2026-12-07T17:04:25+00:00",
+ "at": "2026-12-07T18:06:16+00:00",
  "ladder": {
   "counts": "first terminal verdicts (JUDGING_RATE verdicts.first_terminal_counts.24h)",
   "floor_now": 100000,
   "next_floor": 200000,
-  "measured_rate_24h": 43318.0,
-  "per_core": 7219.7,
+  "measured_rate_24h": 46914.0,
+  "per_core": 7819.0,
   "per_core_basis": "first verdicts / day / reserved judge core",
   "met": false,
   "raised_this_pass": false,
-  "gap_per_day": 56682.0,
+  "gap_per_day": 53086.0,
   "judged_cells_per_day": null,
   "required_per_hour": 4166.7,
   "required_per_hour_per_core_at_ceiling": 320.5,
   "rule": "floor_now rises to next_floor when measured_rate_24h >= floor_now; 100k -> 200k -> 300k -> +100k; floors never fall"
  },
  "before": {
-  "first_verdicts_24h": 43318.0,
-  "first_verdicts_per_day_7d": 16154.9,
-  "changed_verdicts_24h": 118193.0,
-  "created_24h": 69424.0,
-  "created_per_day_7d": 48027.3,
+  "first_verdicts_24h": 46914.0,
+  "first_verdicts_per_day_7d": 16818.0,
+  "changed_verdicts_24h": 126647.0,
+  "created_24h": 65311.0,
+  "created_per_day_7d": 48379.3,
   "judged_cells_last_sweep": null,
-  "last_sweep_s": 2729.7,
+  "last_sweep_s": 1892.7,
   "judged_cells_per_day": null,
   "judged_cells_per_day_method": "JUDGE_STALL zero_judged_sweep.cells (n_judged of the last completed sweep) / JUDGE_RESIDENT last_sweep_s x 86400",
   "rejudge_rate": null,
@@ -31,30 +31,24 @@
    "n_cpus": 18.0,
    "reserved": 6,
    "judge_busy_sampled": 0.92,
-   "others_busy_sampled": 14.37,
-   "idle_sampled": 2.71,
-   "judge_tree_avg_this_sweep": 0.78,
+   "others_busy_sampled": 12.84,
+   "idle_sampled": 4.25,
+   "judge_tree_avg_this_sweep": 0.81,
    "samples": "JUDGING_THROUGHPUT.box and JUDGE_STALL.cores_idle: two 1-s instants; judge_tree_avg = GAUNTLET_HEARTBEAT tree.cpu_s / run wall"
   },
-  "reservation_utilisation": 0.153,
+  "reservation_utilisation": 0.152,
   "time_split": {
-   "plan_s": 1306.3,
-   "cache_prune_s": 6.7,
-   "cache_prune_share_of_plan": 0.005,
+   "plan_s": null,
+   "cache_prune_s": null,
+   "cache_prune_share_of_plan": null,
    "plan_stat_share": 0,
    "plan_unlink_share": 0,
    "plan_steps": {
-    "lane_and_docket": 76.4,
-    "docket_grouping": 110.7,
-    "gate0": 185.9,
-    "preflight": 226.4,
-    "cache_prune": 6.7,
-    "order": 629.5,
-    "yield_allocation": 70.3,
-    "prewarm": 0.7
+    "lane_and_docket": 87.2,
+    "docket_grouping": 129.3
    },
-   "phase_now": "merge_and_publish",
-   "phase_now_elapsed_s": 575.9,
+   "phase_now": "plan",
+   "phase_now_elapsed_s": 341.7,
    "prewarm_main_thread_waiting_share": null,
    "prewarm_write_bytes": null,
    "build_vs_evaluate": "UNMEASURED",
@@ -70,20 +64,14 @@
   },
   "never_judged_in_sweep_docket": null,
   "per_core": {
-   "first_verdicts_per_day_per_reserved_core": 7219.7,
-   "first_verdicts_per_day_per_busy_core": 47084.8,
+   "first_verdicts_per_day_per_reserved_core": 7819.0,
+   "first_verdicts_per_day_per_busy_core": 51272.1,
    "judged_cells_per_day_per_reserved_core": null,
    "judged_cells_per_day_per_busy_core": null
   },
   "elastic": "UNMEASURED"
  },
  "after_estimate": {
-  "prune_scandir": {
-   "saved_s_per_sweep": 0.0,
-   "sweep_speedup": 1.0,
-   "method": "plan_s x the plan's wall-profile share in external_gauntlet main's stat() (the per-file stat DirEntry.stat removes; unlink stays)",
-   "where": "SEAL_CLEAR patch (external_gauntlet.py is sealed)"
-  },
   "elastic_cores": {
    "granted_cores_at_sample": 6,
    "usable_cores": 0.92,
@@ -95,7 +83,7 @@
   "combined_speedup": 1.0,
   "first_verdicts_per_day_after": {
    "compute_bound": null,
-   "supply_bound_steady_state": 69424.0,
+   "supply_bound_steady_state": 65311.0,
    "backlog_unjudged": 1440229,
    "estimate": null,
    "method": "without the reorder and with today's docket: measured first verdicts x the combined speedup. With the reorder applied and a docket whose never-judged tier is as deep as the sweep's reach, first verdicts approach the compute bound until the coverage backlog drains, then the creation rate"
