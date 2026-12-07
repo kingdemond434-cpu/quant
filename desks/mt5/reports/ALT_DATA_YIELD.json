@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-07T23:15:27+00:00",
- "generated_at": "2026-12-07T23:15:27+00:00",
+ "generated_utc": "2026-12-07T23:31:32+00:00",
+ "generated_at": "2026-12-07T23:31:32+00:00",
  "summary": {
   "platforms": 14,
   "platforms_yielding": 9,
   "vectors_named": 7871,
-  "vectors_attempted_this_week": 217,
-  "vectors_never_attempted": 7654,
+  "vectors_attempted_this_week": 277,
+  "vectors_never_attempted": 7594,
   "vectors_by_outcome": {
-   "NAMED_ONLY": 7654,
-   "BLOCKED": 105,
-   "EMPTY": 105,
+   "NAMED_ONLY": 7594,
+   "BLOCKED": 133,
+   "EMPTY": 137,
    "YIELDED": 7
   }
  },
@@ -240,28 +240,28 @@
  "vectors": {
   "named": 7871,
   "by_outcome": {
-   "NAMED_ONLY": 7654,
-   "BLOCKED": 105,
-   "EMPTY": 105,
+   "NAMED_ONLY": 7594,
+   "BLOCKED": 133,
+   "EMPTY": 137,
    "YIELDED": 7
   },
-  "never_attempted": 7654,
+  "never_attempted": 7594,
   "empty_vectors_extract_funnel": {
-   "chars": 7038531,
-   "sentences": 65004,
-   "in_length": 45338,
-   "has_quantity": 3106,
-   "has_direction": 1417,
-   "has_horizon": 2269,
-   "all_three": 142,
-   "mapped": 81,
-   "claims": 77,
-   "pages": 1029,
-   "dropped_unmappable": 61,
+   "chars": 8489132,
+   "sentences": 76830,
+   "in_length": 53116,
+   "has_quantity": 3904,
+   "has_direction": 1809,
+   "has_horizon": 2691,
+   "all_three": 169,
+   "mapped": 102,
+   "claims": 97,
+   "pages": 1251,
+   "dropped_unmappable": 66,
    "dropped_impossible_metric": 0
   },
-  "attempted_this_week": 217,
-  "attempted_this_week_share": 0.0276,
+  "attempted_this_week": 277,
+  "attempted_this_week_share": 0.0352,
   "rows_by_vector": {
    "36氪 量化与AI (search)": {
     "outcome": "NAMED_ONLY",
@@ -1439,8 +1439,8 @@
     "region": "cl"
    },
    "BCEAO (Burkina Faso)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -1457,14 +1457,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 6,
+    "attempts_7d": 8,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "BLOCKED",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:24:00.120333+00:00",
     "language": "fr",
     "region": "bf"
    },
@@ -1696,10 +1696,10 @@
     "region": "institutional"
    },
    "BIS statistics": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
-    "successes": 8,
-    "last_output_at": "2026-12-07T22:24:08+00:00",
+    "outcome": "EMPTY",
+    "attempts": 1,
+    "successes": 9,
+    "last_output_at": "2026-12-07T23:16:22+00:00",
     "extract_funnel": {
      "chars": 232138,
      "sentences": 2419,
@@ -1714,22 +1714,22 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 8,
-    "successes_7d": 8,
+    "attempts_7d": 9,
+    "successes_7d": 9,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 23,
+    "datasets": 26,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:16:22.173792+00:00",
     "language": "en",
     "region": "institutional"
    },
    "BIS working papers": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
-    "successes": 8,
-    "last_output_at": "2026-12-07T22:24:01+00:00",
+    "outcome": "EMPTY",
+    "attempts": 1,
+    "successes": 9,
+    "last_output_at": "2026-12-07T23:21:46+00:00",
     "extract_funnel": {
      "chars": 34296,
      "sentences": 170,
@@ -1744,14 +1744,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 8,
-    "successes_7d": 8,
+    "attempts_7d": 9,
+    "successes_7d": 9,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 16,
+    "datasets": 18,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:21:44.477028+00:00",
     "language": "en",
     "region": "institutional"
    },
@@ -2025,19 +2025,19 @@
     "region": "bh"
    },
    "Baltic Exchange": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 8,
+    "attempts_7d": 9,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "ROBOTS_REFUSED: robots.txt HTTP 403",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:18:25.575855+00:00",
     "language": "en",
     "region": "institutional"
    },
@@ -2465,19 +2465,19 @@
     "region": "br"
    },
    "Banco Nacional de Angola (Angola)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 2,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 6,
+    "attempts_7d": 8,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "ROBOTS_REFUSED: robots.txt answered HTML",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:23:38.382718+00:00",
     "language": "pt",
     "region": "ao"
    },
@@ -3038,10 +3038,10 @@
     "region": "er"
    },
    "Bank of Ghana (Ghana)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
-    "successes": 6,
-    "last_output_at": "2026-12-07T22:13:59+00:00",
+    "outcome": "EMPTY",
+    "attempts": 1,
+    "successes": 7,
+    "last_output_at": "2026-12-07T23:22:59+00:00",
     "extract_funnel": {
      "chars": 6607,
      "sentences": 49,
@@ -3056,14 +3056,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 6,
-    "successes_7d": 6,
+    "attempts_7d": 7,
+    "successes_7d": 7,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 6,
+    "datasets": 7,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:22:59.084138+00:00",
     "language": "en",
     "region": "gh"
    },
@@ -3375,10 +3375,10 @@
     "region": "ss"
    },
    "Bank of Tanzania (Tanzania, United Republic of)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
-    "successes": 5,
-    "last_output_at": "2026-12-07T22:14:05+00:00",
+    "outcome": "EMPTY",
+    "attempts": 1,
+    "successes": 6,
+    "last_output_at": "2026-12-07T23:29:14+00:00",
     "extract_funnel": {
      "chars": 13728,
      "sentences": 84,
@@ -3393,14 +3393,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 6,
-    "successes_7d": 5,
+    "attempts_7d": 7,
+    "successes_7d": 6,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 5,
+    "datasets": 6,
     "last_error": "ROBOTS_REFUSED: robots.txt HTTP 403",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:27:40.089052+00:00",
     "language": "en",
     "region": "tz"
    },
@@ -3584,10 +3584,10 @@
     "region": "tn"
    },
    "Banque Centrale de la Republique de Guinee (Guinea)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
-    "successes": 6,
-    "last_output_at": "2026-12-07T22:14:00+00:00",
+    "outcome": "EMPTY",
+    "attempts": 1,
+    "successes": 7,
+    "last_output_at": "2026-12-07T23:26:04+00:00",
     "extract_funnel": {
      "chars": 9318,
      "sentences": 105,
@@ -3602,14 +3602,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 6,
-    "successes_7d": 6,
+    "attempts_7d": 7,
+    "successes_7d": 7,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 6,
+    "datasets": 7,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:26:03.964784+00:00",
     "language": "fr",
     "region": "gn"
    },
@@ -4114,17 +4114,17 @@
     "region": "cn"
    },
    "Bilibili": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 2,
     "last_output_at": "2026-12-07T20:13:19+00:00",
     "extract_funnel": {
-     "chars": 11576,
-     "sentences": 328,
-     "in_length": 269,
-     "has_quantity": 120,
-     "has_direction": 27,
-     "has_horizon": 56,
+     "chars": 11372,
+     "sentences": 323,
+     "in_length": 262,
+     "has_quantity": 114,
+     "has_direction": 23,
+     "has_horizon": 54,
      "all_three": 8,
      "mapped": 6,
      "claims": 6,
@@ -4132,14 +4132,14 @@
      "dropped_unmappable": 2,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 6,
+    "attempts_7d": 7,
     "successes_7d": 2,
     "rows_7d": 4,
     "rows": 4,
     "findings_total": 0,
     "datasets": 0,
-    "last_error": "BV1TAp4eTEcv: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path; BV1ffkmzxExL: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path",
-    "last_attempt": "",
+    "last_error": "BV1TAp4eTEcv: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path; BV1MRk9zsEb7: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path",
+    "last_attempt": "2026-12-07T23:22:06.515866+00:00",
     "language": "zh",
     "region": "cn"
    },
@@ -4635,8 +4635,8 @@
     "region": "sk"
    },
    "Broker execution and MT5 archaeology": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -4653,14 +4653,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 11,
+    "attempts_7d": 12,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "bing: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path; duckduckgo: RobotsRefused: ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:27:00.304187+00:00",
     "language": "en",
     "region": "global"
    },
@@ -5413,19 +5413,19 @@
     "region": "cm"
    },
    "CSDN": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 6,
+    "attempts_7d": 7,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "bing: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path; duckduckgo: RobotsRefused: ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:23:07.822017+00:00",
     "language": "zh",
     "region": "cn"
    },
@@ -5764,7 +5764,7 @@
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 4,
+    "attempts_7d": 5,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
@@ -7328,8 +7328,8 @@
     "region": "hr"
    },
    "Cross-disciplinary methods and alternative representations": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
@@ -7340,7 +7340,7 @@
     "findings_total": 0,
     "datasets": 0,
     "last_error": "bing: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path; duckduckgo: RobotsRefused: ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:27:37.518459+00:00",
     "language": "en",
     "region": "institutional"
    },
@@ -7815,8 +7815,8 @@
     "region": "dk"
    },
    "Dar es Salaam Stock Exchange (Tanzania, United Republic of)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -7833,14 +7833,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 6,
+    "attempts_7d": 7,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:27:42.120796+00:00",
     "language": "en",
     "region": "tz"
    },
@@ -8144,10 +8144,10 @@
     "region": "dm"
    },
    "Drewry World Container Index": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
-    "successes": 8,
-    "last_output_at": "2026-12-07T22:24:05+00:00",
+    "outcome": "EMPTY",
+    "attempts": 1,
+    "successes": 9,
+    "last_output_at": "2026-12-07T23:20:07+00:00",
     "extract_funnel": {
      "chars": 48521,
      "sentences": 212,
@@ -8162,14 +8162,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 8,
-    "successes_7d": 8,
+    "attempts_7d": 9,
+    "successes_7d": 9,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 32,
+    "datasets": 36,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:19:19.597093+00:00",
     "language": "en",
     "region": "institutional"
    },
@@ -8298,10 +8298,10 @@
     "region": "institutional"
    },
    "ECB working papers": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
-    "successes": 8,
-    "last_output_at": "2026-12-07T22:24:38+00:00",
+    "outcome": "EMPTY",
+    "attempts": 1,
+    "successes": 9,
+    "last_output_at": "2026-12-07T23:22:47+00:00",
     "extract_funnel": {
      "chars": 110649,
      "sentences": 235,
@@ -8316,14 +8316,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 8,
-    "successes_7d": 8,
+    "attempts_7d": 9,
+    "successes_7d": 9,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 56,
+    "datasets": 63,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:22:46.608384+00:00",
     "language": "en",
     "region": "institutional"
    },
@@ -8640,19 +8640,19 @@
     "region": "us"
    },
    "Enforcement court and disciplinary mechanics": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 8,
+    "attempts_7d": 9,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "bing: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path; duckduckgo: RobotsRefused: ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:27:53.061294+00:00",
     "language": "en",
     "region": "institutional"
    },
@@ -8888,19 +8888,19 @@
     "region": "fr"
    },
    "Exchange rulebook and microstructure revisions": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 8,
+    "attempts_7d": 9,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "bing: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path; duckduckgo: RobotsRefused: ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:25:47.297416+00:00",
     "language": "en",
     "region": "institutional"
    },
@@ -8939,10 +8939,10 @@
     "region": "vn"
    },
    "FAO data and price index": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
-    "successes": 8,
-    "last_output_at": "2026-12-07T22:23:50+00:00",
+    "outcome": "EMPTY",
+    "attempts": 1,
+    "successes": 9,
+    "last_output_at": "2026-12-07T23:17:24+00:00",
     "extract_funnel": {
      "chars": 7,
      "sentences": 1,
@@ -8957,14 +8957,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 8,
-    "successes_7d": 8,
+    "attempts_7d": 9,
+    "successes_7d": 9,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 8,
+    "datasets": 9,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:17:23.491683+00:00",
     "language": "en",
     "region": "institutional"
    },
@@ -9191,10 +9191,10 @@
     "region": "fk"
    },
    "Federal Reserve FEDS papers": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
-    "successes": 8,
-    "last_output_at": "2026-12-07T22:24:40+00:00",
+    "outcome": "EMPTY",
+    "attempts": 1,
+    "successes": 9,
+    "last_output_at": "2026-12-07T23:23:20+00:00",
     "extract_funnel": {
      "chars": 243189,
      "sentences": 1524,
@@ -9209,14 +9209,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 8,
-    "successes_7d": 8,
+    "attempts_7d": 9,
+    "successes_7d": 9,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 24,
+    "datasets": 27,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:23:18.222705+00:00",
     "language": "en",
     "region": "institutional"
    },
@@ -9251,10 +9251,10 @@
     "region": "institutional"
    },
    "Federal Reserve data releases": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
-    "successes": 8,
-    "last_output_at": "2026-12-07T22:23:59+00:00",
+    "outcome": "EMPTY",
+    "attempts": 1,
+    "successes": 9,
+    "last_output_at": "2026-12-07T23:21:13+00:00",
     "extract_funnel": {
      "chars": 24166,
      "sentences": 146,
@@ -9269,14 +9269,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 8,
-    "successes_7d": 8,
+    "attempts_7d": 9,
+    "successes_7d": 9,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 16,
+    "datasets": 18,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:21:11.874635+00:00",
     "language": "en",
     "region": "institutional"
    },
@@ -9311,19 +9311,19 @@
     "region": "fj"
    },
    "Fin24 / BusinessTech markets": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 4,
+    "attempts_7d": 5,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "bing: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path; duckduckgo: RobotsRefused: ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:29:34.485183+00:00",
     "language": "en",
     "region": "za"
    },
@@ -9503,19 +9503,19 @@
     "region": "pl"
    },
    "Freightos Baltic Index": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 8,
+    "attempts_7d": 9,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "ROBOTS_REFUSED: robots.txt answered HTML",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:20:39.289283+00:00",
     "language": "en",
     "region": "institutional"
    },
@@ -9839,8 +9839,8 @@
    "Ghana Minerals Commission (Ghana)": {
     "outcome": "NAMED_ONLY",
     "attempts": 0,
-    "successes": 6,
-    "last_output_at": "2026-12-07T22:14:02+00:00",
+    "successes": 7,
+    "last_output_at": "2026-12-07T23:25:33+00:00",
     "extract_funnel": {
      "chars": 12283,
      "sentences": 95,
@@ -9855,20 +9855,20 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 6,
-    "successes_7d": 6,
+    "attempts_7d": 7,
+    "successes_7d": 7,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 12,
+    "datasets": 14,
     "last_error": "",
     "last_attempt": "",
     "language": "en",
     "region": "gh"
    },
    "Ghana Statistical Service (Ghana)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -9885,20 +9885,20 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 6,
+    "attempts_7d": 7,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:21:58.269139+00:00",
     "language": "en",
     "region": "gh"
    },
    "Ghana Stock Exchange (Ghana)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -9915,14 +9915,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 6,
+    "attempts_7d": 7,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:25:01.085954+00:00",
     "language": "en",
     "region": "gh"
    },
@@ -11009,19 +11009,19 @@
     "region": "ru"
    },
    "Hacker News finance threads": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 11,
+    "attempts_7d": 12,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "bing: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path; duckduckgo: RobotsRefused: ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:17:54.182088+00:00",
     "language": "en",
     "region": "global"
    },
@@ -11517,19 +11517,19 @@
     "region": "institutional"
    },
    "IMF working papers": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 8,
+    "attempts_7d": 9,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "BLOCKED",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:22:15.906337+00:00",
     "language": "en",
     "region": "institutional"
    },
@@ -11585,8 +11585,8 @@
     "region": "es"
    },
    "INE Angola (Angola)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 2,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -11603,14 +11603,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 6,
+    "attempts_7d": 8,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:24:08.967219+00:00",
     "language": "pt",
     "region": "ao"
    },
@@ -12089,8 +12089,8 @@
     "region": "ci"
    },
    "INS Guinee (Guinea)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -12107,14 +12107,14 @@
      "dropped_unmappable": 1,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 6,
+    "attempts_7d": 7,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:26:34.560630+00:00",
     "language": "fr",
     "region": "gn"
    },
@@ -12196,10 +12196,10 @@
     "region": "tn"
    },
    "INSD Burkina Faso (Burkina Faso)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
-    "successes": 6,
-    "last_output_at": "2026-12-07T22:13:47+00:00",
+    "outcome": "EMPTY",
+    "attempts": 2,
+    "successes": 8,
+    "last_output_at": "2026-12-07T23:29:15+00:00",
     "extract_funnel": {
      "chars": 5564,
      "sentences": 9,
@@ -12214,14 +12214,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 6,
-    "successes_7d": 6,
+    "attempts_7d": 8,
+    "successes_7d": 8,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 6,
+    "datasets": 8,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:29:14.090756+00:00",
     "language": "fr",
     "region": "bf"
    },
@@ -12397,8 +12397,8 @@
     "region": "mg"
    },
    "INSTAT Mali (Mali)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -12422,7 +12422,7 @@
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:27:36.499011+00:00",
     "language": "fr",
     "region": "ml"
    },
@@ -14439,8 +14439,8 @@
     "region": "us"
    },
    "Meta-strategy allocation and research-process archaeology": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 11,
     "last_output_at": "2026-12-07T22:32:23+00:00",
     "extract_funnel": {
@@ -14464,7 +14464,7 @@
     "findings_total": 0,
     "datasets": 66,
     "last_error": "bing: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path; duckduckgo: RobotsRefused: ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:27:45.414653+00:00",
     "language": "en",
     "region": "global"
    },
@@ -14580,19 +14580,19 @@
     "region": "bj"
    },
    "Ministere de l'Economie et des Finances (Burkina Faso)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 2,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 6,
+    "attempts_7d": 8,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "ROBOTS_REFUSED: robots.txt HTTP 500",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:29:14.480634+00:00",
     "language": "fr",
     "region": "bf"
    },
@@ -14631,19 +14631,19 @@
     "region": "dj"
    },
    "Ministere de l'Economie et des Finances (Guinea)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 6,
+    "attempts_7d": 7,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "ROBOTS_REFUSED: robots.txt answered HTML",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:27:04.960081+00:00",
     "language": "fr",
     "region": "gn"
    },
@@ -14695,8 +14695,8 @@
     "region": "mg"
    },
    "Ministere de l'Economie et des Finances (Mali)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
@@ -14707,7 +14707,7 @@
     "findings_total": 0,
     "datasets": 0,
     "last_error": "ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:27:39.699270+00:00",
     "language": "fr",
     "region": "ml"
    },
@@ -15097,19 +15097,19 @@
     "region": "mz"
    },
    "Ministerio das Financas (Angola)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 2,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 6,
+    "attempts_7d": 8,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "ROBOTS_REFUSED: robots.txt answered HTML",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:24:39.408142+00:00",
     "language": "pt",
     "region": "ao"
    },
@@ -15742,19 +15742,19 @@
     "region": "am"
    },
    "Ministry of Finance (Azerbaijan)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 4,
+    "attempts_7d": 5,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:26:12.590307+00:00",
     "language": "en",
     "region": "az"
    },
@@ -16109,8 +16109,8 @@
     "region": "ge"
    },
    "Ministry of Finance (Ghana)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -16127,14 +16127,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 6,
+    "attempts_7d": 7,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:24:30.486428+00:00",
     "language": "en",
     "region": "gh"
    },
@@ -16904,8 +16904,8 @@
     "region": "sb"
    },
    "Ministry of Finance (Tanzania, United Republic of)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -16922,14 +16922,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 6,
+    "attempts_7d": 7,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:27:41.020732+00:00",
     "language": "en",
     "region": "tz"
    },
@@ -17058,19 +17058,19 @@
     "region": "zm"
    },
    "Ministry of Finance (Zimbabwe)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 6,
+    "attempts_7d": 7,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:29:17.717022+00:00",
     "language": "en",
     "region": "zw"
    },
@@ -17527,19 +17527,19 @@
     "region": "za"
    },
    "Moneyweb trader interviews (search)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 4,
+    "attempts_7d": 5,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "bing: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path; duckduckgo: RobotsRefused: ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:29:32.406216+00:00",
     "language": "en",
     "region": "za"
    },
@@ -17659,25 +17659,25 @@
     "region": "om"
    },
    "MyBroadband investing forum (search)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 4,
+    "attempts_7d": 5,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "bing: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path; duckduckgo: RobotsRefused: ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:29:31.021953+00:00",
     "language": "en",
     "region": "za"
    },
    "NBER working papers": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -17694,14 +17694,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 8,
+    "attempts_7d": 9,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:24:24.084989+00:00",
     "language": "en",
     "region": "institutional"
    },
@@ -17992,10 +17992,10 @@
     "region": "institutional"
    },
    "NY Fed staff reports": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
-    "successes": 8,
-    "last_output_at": "2026-12-07T22:24:13+00:00",
+    "outcome": "EMPTY",
+    "attempts": 1,
+    "successes": 9,
+    "last_output_at": "2026-12-07T23:23:53+00:00",
     "extract_funnel": {
      "chars": 44068,
      "sentences": 235,
@@ -18010,14 +18010,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 8,
-    "successes_7d": 8,
+    "attempts_7d": 9,
+    "successes_7d": 9,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 38,
+    "datasets": 43,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:23:50.703270+00:00",
     "language": "en",
     "region": "institutional"
    },
@@ -18082,8 +18082,8 @@
     "region": "kp"
    },
    "Nairaland Business/forex (search)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
@@ -18094,24 +18094,24 @@
     "findings_total": 0,
     "datasets": 0,
     "last_error": "bing: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path; duckduckgo: RobotsRefused: ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:27:38.987722+00:00",
     "language": "en",
     "region": "ng"
    },
    "Nairaland investment board": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 4,
+    "attempts_7d": 5,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "bing: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path; duckduckgo: RobotsRefused: ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:29:26.594796+00:00",
     "language": "en",
     "region": "ng"
    },
@@ -18655,10 +18655,10 @@
     "region": "md"
    },
    "National Bureau of Statistics (Tanzania, United Republic of)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
-    "successes": 6,
-    "last_output_at": "2026-12-07T22:14:08+00:00",
+    "outcome": "EMPTY",
+    "attempts": 1,
+    "successes": 7,
+    "last_output_at": "2026-12-07T23:29:14+00:00",
     "extract_funnel": {
      "chars": 12330,
      "sentences": 65,
@@ -18673,14 +18673,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 6,
-    "successes_7d": 6,
+    "attempts_7d": 7,
+    "successes_7d": 7,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 6,
+    "datasets": 7,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:27:40.561020+00:00",
     "language": "en",
     "region": "tz"
    },
@@ -19616,19 +19616,19 @@
     "region": "global"
    },
    "Options volatility specialist ecology": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 8,
+    "attempts_7d": 9,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "bing: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path; duckduckgo: RobotsRefused: ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:26:53.690689+00:00",
     "language": "en",
     "region": "institutional"
    },
@@ -20141,17 +20141,17 @@
     "region": "qa"
    },
    "Platform-native strategy ecosystems": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
-    "successes": 11,
-    "last_output_at": "2026-12-07T22:30:14+00:00",
+    "outcome": "EMPTY",
+    "attempts": 1,
+    "successes": 12,
+    "last_output_at": "2026-12-07T23:27:33+00:00",
     "extract_funnel": {
-     "chars": 22828,
-     "sentences": 150,
-     "in_length": 145,
-     "has_quantity": 6,
-     "has_direction": 1,
-     "has_horizon": 2,
+     "chars": 22579,
+     "sentences": 148,
+     "in_length": 136,
+     "has_quantity": 9,
+     "has_direction": 2,
+     "has_horizon": 0,
      "all_three": 0,
      "mapped": 0,
      "claims": 0,
@@ -20159,14 +20159,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 11,
-    "successes_7d": 11,
+    "attempts_7d": 12,
+    "successes_7d": 12,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 41,
+    "datasets": 45,
     "last_error": "bing: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path; duckduckgo: RobotsRefused: ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:27:32.796867+00:00",
     "language": "en",
     "region": "global"
    },
@@ -20248,19 +20248,19 @@
     "region": "global"
    },
    "Public messaging and regional trading communities": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 11,
+    "attempts_7d": 12,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "bing: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path; duckduckgo: RobotsRefused: ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:15:50.197384+00:00",
     "language": "en",
     "region": "global"
    },
@@ -21094,12 +21094,12 @@
     "region": "institutional"
    },
    "Repository archaeology beyond README": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
-    "successes": 10,
-    "last_output_at": "2026-12-07T22:32:21+00:00",
+    "outcome": "EMPTY",
+    "attempts": 1,
+    "successes": 11,
+    "last_output_at": "2026-12-07T23:26:23+00:00",
     "extract_funnel": {
-     "chars": 69116,
+     "chars": 69131,
      "sentences": 564,
      "in_length": 445,
      "has_quantity": 68,
@@ -21112,14 +21112,14 @@
      "dropped_unmappable": 1,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 11,
-    "successes_7d": 10,
+    "attempts_7d": 12,
+    "successes_7d": 11,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 60,
+    "datasets": 66,
     "last_error": "bing: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path; duckduckgo: RobotsRefused: ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:26:21.621612+00:00",
     "language": "en",
     "region": "global"
    },
@@ -21175,25 +21175,25 @@
     "region": "vu"
    },
    "Reserve Bank of Zimbabwe (Zimbabwe)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 6,
+    "attempts_7d": 7,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "ROBOTS_REFUSED: robots.txt HTTP 403",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:28:09.411156+00:00",
     "language": "en",
     "region": "zw"
    },
    "Retractions replication failures and negative results": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -21217,7 +21217,7 @@
     "findings_total": 0,
     "datasets": 0,
     "last_error": "bing: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path; duckduckgo: RobotsRefused: ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:27:43.282798+00:00",
     "language": "en",
     "region": "institutional"
    },
@@ -21880,19 +21880,19 @@
     "region": "de"
    },
    "SOFAZ (Azerbaijan)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 4,
+    "attempts_7d": 5,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:26:43.160133+00:00",
     "language": "en",
     "region": "az"
    },
@@ -22517,7 +22517,7 @@
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 5,
+    "attempts_7d": 6,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
@@ -23414,10 +23414,10 @@
     "region": "ca"
    },
    "Tanzania Ministry of Minerals (Tanzania, United Republic of)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
-    "successes": 6,
-    "last_output_at": "2026-12-07T22:14:13+00:00",
+    "outcome": "EMPTY",
+    "attempts": 1,
+    "successes": 7,
+    "last_output_at": "2026-12-07T23:29:14+00:00",
     "extract_funnel": {
      "chars": 7969,
      "sentences": 41,
@@ -23432,14 +23432,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 6,
-    "successes_7d": 6,
+    "attempts_7d": 7,
+    "successes_7d": 7,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 6,
+    "datasets": 7,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:27:41.667778+00:00",
     "language": "en",
     "region": "tz"
    },
@@ -24324,10 +24324,10 @@
     "region": "us"
    },
    "USDA WASDE and reports": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
-    "successes": 8,
-    "last_output_at": "2026-12-07T22:23:57+00:00",
+    "outcome": "EMPTY",
+    "attempts": 1,
+    "successes": 9,
+    "last_output_at": "2026-12-07T23:16:53+00:00",
     "extract_funnel": {
      "chars": 41970,
      "sentences": 317,
@@ -24342,14 +24342,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 8,
-    "successes_7d": 8,
+    "attempts_7d": 9,
+    "successes_7d": 9,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 8,
+    "datasets": 9,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:16:52.697685+00:00",
     "language": "en",
     "region": "institutional"
    },
@@ -24593,19 +24593,19 @@
     "region": "global"
    },
    "Victoria Falls Stock Exchange (Zimbabwe)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 6,
+    "attempts_7d": 7,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "ROBOTS_REFUSED: robots.txt HTTP 405",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:29:15.383784+00:00",
     "language": "en",
     "region": "zw"
    },
@@ -36398,8 +36398,8 @@
     "region": "au"
    },
    "YouTube Africa forex": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
@@ -36410,7 +36410,7 @@
     "findings_total": 0,
     "datasets": 0,
     "last_error": "bing: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path; duckduckgo: RobotsRefused: ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:29:35.397613+00:00",
     "language": "en",
     "region": "za"
    },
@@ -36884,8 +36884,8 @@
     "region": "in"
    },
    "Zimbabwe National Statistics Agency (Zimbabwe)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -36902,14 +36902,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 6,
+    "attempts_7d": 7,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:28:47.297800+00:00",
     "language": "en",
     "region": "zw"
    },
@@ -140761,19 +140761,19 @@
     "region": "cn"
    },
    "微信公众号 via 搜狗": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 6,
+    "attempts_7d": 7,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "principal off-limits ground (WeChat/Baidu, incl. the Sogou route into WeChat): never fetched [weixin; principal off-limits ground (WeChat/Baidu, incl. the Sogou route into WeChat): never fetched [weix",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:21:35.812782+00:00",
     "language": "zh",
     "region": "cn"
    },
@@ -141162,19 +141162,19 @@
     "region": "cn"
    },
    "知乎": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 6,
+    "attempts_7d": 7,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "bing: RobotsRefused: ROBOTS_REFUSED: robots.txt disallows this path; duckduckgo: RobotsRefused: ROBOTS_REFUSED: robots.txt unreadable",
-    "last_attempt": "",
+    "last_attempt": "2026-12-07T23:22:37.389034+00:00",
     "language": "zh",
     "region": "cn"
    },
@@ -141874,16 +141874,16 @@
    "wall_s_24h": "UNMEASURED"
   },
   "deep_forest_miner": {
-   "runs": 137,
-   "fetches": 16680,
-   "ok": 12147,
-   "http_errors": 1861,
-   "transport_errors": 2672,
-   "seconds": 46246.5,
-   "rows": 3201,
-   "last_run": "2026-12-07T22:44:18+00:00",
-   "fetches_per_s": 0.3607,
-   "success_rate": 0.7282,
+   "runs": 138,
+   "fetches": 16707,
+   "ok": 12159,
+   "http_errors": 1864,
+   "transport_errors": 2684,
+   "seconds": 46968.3,
+   "rows": 3202,
+   "last_run": "2026-12-07T23:31:32+00:00",
+   "fetches_per_s": 0.3557,
+   "success_rate": 0.7278,
    "wall_s_24h": 1036.4,
    "cpu_s_24h": 79.7
   },
@@ -141926,8 +141926,8 @@
    "last_run": "2026-12-07T22:18:20+00:00",
    "fetches_per_s": 0.3932,
    "success_rate": 0.6978,
-   "wall_s_24h": 17950.2,
-   "cpu_s_24h": 4433.0
+   "wall_s_24h": 17342.0,
+   "cpu_s_24h": 4239.5
   },
   "forest_europe": {
    "runs": 69,
@@ -141954,8 +141954,8 @@
    "last_run": "2026-12-07T21:44:59+00:00",
    "fetches_per_s": 0.5577,
    "success_rate": 0.8199,
-   "wall_s_24h": 15015.6,
-   "cpu_s_24h": 3155.2
+   "wall_s_24h": 14420.0,
+   "cpu_s_24h": 2936.1
   },
   "forest_global_macro": {
    "runs": 49,
@@ -142028,32 +142028,32 @@
    "cpu_s_24h": 2730.3
   },
   "forest_korea": {
-   "runs": 79,
-   "fetches": 9942,
-   "ok": 7946,
-   "http_errors": 526,
+   "runs": 78,
+   "fetches": 9857,
+   "ok": 7862,
+   "http_errors": 525,
    "transport_errors": 1470,
-   "seconds": 32668.1,
-   "rows": 2009,
+   "seconds": 32547.5,
+   "rows": 1995,
    "last_run": "2026-12-07T22:43:36+00:00",
-   "fetches_per_s": 0.3043,
-   "success_rate": 0.7992,
+   "fetches_per_s": 0.3028,
+   "success_rate": 0.7976,
    "wall_s_24h": 15019.0,
    "cpu_s_24h": 3486.6
   },
   "forest_latam": {
-   "runs": 74,
-   "fetches": 20714,
-   "ok": 15806,
-   "http_errors": 2342,
-   "transport_errors": 2566,
-   "seconds": 51620.7,
-   "rows": 3010,
+   "runs": 73,
+   "fetches": 20499,
+   "ok": 15717,
+   "http_errors": 2227,
+   "transport_errors": 2555,
+   "seconds": 51370.0,
+   "rows": 2973,
    "last_run": "2026-12-07T22:29:50+00:00",
-   "fetches_per_s": 0.4013,
-   "success_rate": 0.7631,
-   "wall_s_24h": 19886.0,
-   "cpu_s_24h": 5549.5
+   "fetches_per_s": 0.399,
+   "success_rate": 0.7667,
+   "wall_s_24h": 19181.0,
+   "cpu_s_24h": 5284.5
   },
   "forest_mena": {
    "runs": 75,
@@ -142080,8 +142080,8 @@
    "last_run": "2026-12-07T22:32:16+00:00",
    "fetches_per_s": 0.5093,
    "success_rate": 0.6988,
-   "wall_s_24h": 18565.5,
-   "cpu_s_24h": 4106.8
+   "wall_s_24h": 17777.6,
+   "cpu_s_24h": 3859.6
   },
   "forest_oceania": {
    "runs": 79,
@@ -142130,8 +142130,8 @@
    "last_run": "2026-12-07T20:05:22+00:00",
    "fetches_per_s": 0.2683,
    "success_rate": 0.7769,
-   "wall_s_24h": 21631.0,
-   "cpu_s_24h": 4716.3
+   "wall_s_24h": 24800.7,
+   "cpu_s_24h": 4900.7
   }
  },
  "sources": {
