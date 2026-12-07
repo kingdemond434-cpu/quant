@@ -1,25 +1,25 @@
 {
- "at": "2026-12-07T05:07:47.566007+00:00",
+ "at": "2026-12-07T06:18:32.029064+00:00",
  "partial": true,
  "phase": "donated",
  "dry_run": false,
- "elapsed_s": 599.7,
+ "elapsed_s": 550.46,
  "objects": {
-  "admitted": 120
+  "admitted": 133
  },
  "donation": {
-  "donated": 1,
-  "path": "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\mathlab\\discoveries_20261207_0506.json",
-  "refused_untradeable": 58,
+  "donated": 5,
+  "path": "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\mathlab\\discoveries_20261207_0617.json",
+  "refused_untradeable": 66,
   "refusal_classes": {
-   "NON_BAR_SERIES": 42,
+   "NON_BAR_SERIES": 51,
    "UNIT_ALGEBRA_OR_DEPTH": 4,
    "NO_TRADE_OPERATOR": 6,
-   "CONSTANT_LEAF": 6
+   "CONSTANT_LEAF": 5
   },
-  "offered_rows": 1,
+  "offered_rows": 5,
   "refusals": [],
-  "already_donated_in_a_previous_pass": 61,
+  "already_donated_in_a_previous_pass": 62,
   "ledger": {
    "ledger": "v2"
   },
@@ -28,20 +28,24 @@
   "refused_wrong_lane": 0,
   "lane_refusals": [],
   "blinded": {
-   "rows": 1,
-   "violations": 1,
-   "fields_stripped": 3
+   "rows": 5,
+   "violations": 5,
+   "fields_stripped": 14
   },
   "prereg": {
-   "preregistered": 1,
+   "preregistered": 5,
    "failed": 0,
    "already": 0,
    "reasons": {},
    "failures": []
   },
-  "registry_error": "OperationalError: database is locked",
+  "registry_seconds": 49.976,
+  "registry_rows_per_s": 0.1,
   "by_tradition": {
-   "causal": 1
+   "dynamical_systems": 2,
+   "optimal_transport": 1,
+   "information_theory": 1,
+   "symmetry_invariance": 1
   },
   "status": "DONATED"
  },

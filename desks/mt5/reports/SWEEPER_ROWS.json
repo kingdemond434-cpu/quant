@@ -1,25 +1,25 @@
 {
- "at": "2026-12-07T06:04:23+00:00",
+ "at": "2026-12-07T06:19:22+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=651/1004, swarm=11/33, judge=62/99, allocator=21/32, execution=53/72, data=50/77, risk=9/27",
+   "why": "components with at least one measured scoreboard row: miners=649/1004, swarm=11/33, judge=62/99, allocator=22/32, execution=53/72, data=50/77, risk=9/27",
    "gap": null
   },
   {
    "metric": "sweeper.component.miners",
    "value": {
-    "ok": 651,
-    "below": 297,
+    "ok": 649,
+    "below": 299,
     "unmeasured": 56
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "compiler.forest_unprocessed; component.task.MT5-MoatFence; component.task.MT5-MoatRecorder; producers.producing_share; component.task.MT5-Dept-Execution; component.task.MT5-Dept-Intel",
-   "gap": 0.2958
+   "gap": 0.2978
   },
   {
    "metric": "sweeper.component.swarm",
@@ -42,20 +42,20 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "convert.cell_types_unsupported; paperclip.judge_survivors_7d; convert.untestable_in; judge.testable_share; component.task.MT5-GateAttest; judge.build_core_utilisation",
+   "why": "convert.cell_types_unsupported; paperclip.judge_survivors_7d; convert.untestable_in; judge.testable_share; judge.build_core_utilisation; verdicts_first_terminal.24h",
    "gap": 0.303
   },
   {
    "metric": "sweeper.component.allocator",
    "value": {
-    "ok": 21,
-    "below": 7,
+    "ok": 22,
+    "below": 6,
     "unmeasured": 4
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "component.fusion-allocator; component.task.MT5-E8-AllocatorQuick; component.task.MT5-FTMO-AllocatorQuick; producer.MT5-AllocatorFast; producer.allocator_join; producer.auto_allocator_attribution",
-   "gap": 0.2188
+   "why": "component.fusion-allocator; component.task.MT5-FTMO-AllocatorQuick; producer.MT5-AllocatorFast; producer.allocator_join; producer.auto_allocator_attribution; producer.kelly_survival",
+   "gap": 0.1875
   },
   {
    "metric": "sweeper.component.execution",
@@ -23037,7 +23037,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 2.8,
+   "value": 17.7,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -23077,7 +23077,7 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 2.8,
+   "value": 3.0,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",
