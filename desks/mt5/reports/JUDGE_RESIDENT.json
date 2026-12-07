@@ -27,7 +27,7 @@
   "outcome": "TOOK_TURN",
   "at_utc": "2026-12-05T04:42:52+00:00"
  },
- "heartbeat_utc": "2026-12-07T05:49:59+00:00",
+ "heartbeat_utc": "2026-12-07T06:05:00+00:00",
  "sweep_phase": {
   "pid": 30672,
   "sweep_started_utc": "2026-12-07T05:48:22+00:00",
@@ -35,13 +35,66 @@
   "phase": "plan",
   "phase_started_utc": "2026-12-07T05:48:22+00:00",
   "plan_steps": {
-   "lane_and_docket": 74.6
+   "lane_and_docket": 74.6,
+   "docket_grouping": 95.2,
+   "gate0": 102.1,
+   "preflight": 174.5,
+   "cache_prune": 4.7,
+   "order": 505.7
   },
-  "plan_step": "docket_grouping",
-  "plan_step_started_utc": "2026-12-07T05:49:37+00:00",
+  "plan_step": "yield_allocation",
+  "plan_step_started_utc": "2026-12-07T06:04:19+00:00",
   "plan_counts": {
-   "docket_rows": 1873698
+   "docket_rows": 1873698,
+   "unique_cells": 1872664,
+   "gate0_advance": 1872664
   },
-  "plan_last_marker": "Loaded 1873698 external survivors by streaming census"
+  "plan_last_marker": "  novelty: 1500 of 1500 screened cell(s) set aside as REDUNDANT (twins named) -> NOVELTY_SET_ASIDE.json",
+  "wall_profile": {
+   "every_s": 10.0,
+   "depth": 6,
+   "authority": "report_only",
+   "phases": {
+    "plan": {
+     "samples": 93,
+     "top": [
+      {
+       "stack": "__init__.py:open:776 < __init__.py:read_text:792 < family_policy.py:banned_families:86 < family_policy.py:family_banned:102 < external_gauntlet.py:main:4244 < external_gauntlet.py:run_sharded:5859",
+       "n": 9,
+       "share": 0.097
+      },
+      {
+       "stack": "__init__.py:read_text:792 < family_policy.py:banned_families:86 < family_policy.py:family_banned:102 < external_gauntlet.py:main:4244 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269",
+       "n": 6,
+       "share": 0.065
+      },
+      {
+       "stack": "glob.py:scandir:529 < glob.py:select_wildcard:427 < forward_ledger.py:iter_ledgers:286 < novelty_gate.py:_series_for:392 < novelty_gate.py:returns_similarity:421 < novelty_gate.py:admit:637",
+       "n": 6,
+       "share": 0.065
+      },
+      {
+       "stack": "<string>:__init__:3 < novelty_gate.py:_member:303 < novelty_gate.py:load:533 < novelty_gate.py:screen:718 < external_gauntlet.py:main:4378 < external_gauntlet.py:run_sharded:5859",
+       "n": 5,
+       "share": 0.054
+      },
+      {
+       "stack": "__init__.py:read_text:793 < family_policy.py:banned_families:86 < family_policy.py:family_banned:102 < external_gauntlet.py:main:4244 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269",
+       "n": 5,
+       "share": 0.054
+      }
+     ],
+     "process": {
+      "cpu_s": 883.5,
+      "page_faults": 11399587.0,
+      "read_bytes": 8901070040.0,
+      "write_bytes": 70653932.0,
+      "sampled_s": 920.0,
+      "rss_mb_max": 8695.3,
+      "cpu_share_of_wall": 0.96
+     }
+    }
+   }
+  }
  }
 }
