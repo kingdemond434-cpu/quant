@@ -17,7 +17,7 @@
  "uptime_s": 25246.9,
  "last_sweep_ended_utc": "2026-12-07T21:01:50+00:00",
  "backoff_s": 15,
- "heartbeat_utc": "2026-12-07T21:30:16+00:00",
+ "heartbeat_utc": "2026-12-07T21:50:17+00:00",
  "sweep_phase": {
   "pid": 17468,
   "sweep_started_utc": "2026-12-07T21:02:28+00:00",
@@ -186,27 +186,42 @@
      }
     },
     "merge_and_publish": {
-     "samples": 11,
+     "samples": 111,
      "top": [
       {
        "stack": "threading.py:join:1132 < external_gauntlet.py:drain:5670 < external_gauntlet.py:_run_shards:5815 < external_gauntlet.py:main:4488 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269",
-       "n": 10,
-       "share": 0.909
+       "n": 96,
+       "share": 0.865
       },
       {
-       "stack": "shutil.py:_copyfileobj_readinto:247 < shutil.py:copyfile:341 < run_sharded_gauntlet.py:snapshot_merge_outputs:1138 < run_sharded_gauntlet.py:_timed_dispatch:4266 < external_gauntlet.py:_run_shards:5811 < external_gauntlet.py:main:4488",
+       "stack": "<frozen abc>:__instancecheck__:117 < datetimes.py:_new_DatetimeIndex:78 < external_gauntlet.py:_unpickle:5308 < external_gauntlet.py:_shard_collect:5475 < external_gauntlet.py:_run_shards:5821 < external_gauntlet.py:main:4488",
+       "n": 2,
+       "share": 0.018
+      },
+      {
+       "stack": "encoder.py:iterencode:261 < encoder.py:encode:200 < __init__.py:dumps:238 < frontier_identity.py:cell_id:63 < external_gauntlet.py:<lambda>:4594 < external_gauntlet.py:_safe:2714",
+       "n": 2,
+       "share": 0.018
+      },
+      {
+       "stack": "encoder.py:iterencode:261 < encoder.py:encode:200 < __init__.py:dumps:238 < frontier_identity.py:cell_id:63 < external_gauntlet.py:main:4546 < external_gauntlet.py:run_sharded:5859",
+       "n": 2,
+       "share": 0.018
+      },
+      {
+       "stack": "_linalg.py:eigvalsh:1359 < trial_ledger.py:participation_ratio:239 < trial_ledger.py:family_census:260 < trial_ledger.py:census:275 < external_gauntlet.py:structural_trial_census:2770 < external_gauntlet.py:<lambda>:3876",
        "n": 1,
-       "share": 0.091
+       "share": 0.009
       }
      ],
      "process": {
-      "cpu_s": 108.2,
-      "page_faults": 236120.0,
-      "read_bytes": 10077138.0,
-      "write_bytes": 9185532.0,
-      "sampled_s": 100.0,
-      "rss_mb_max": 6956.4,
-      "cpu_share_of_wall": 1.082
+      "cpu_s": 1223.9,
+      "page_faults": 14357941.0,
+      "read_bytes": 3789929117.0,
+      "write_bytes": 1002405957.0,
+      "sampled_s": 1100.0,
+      "rss_mb_max": 7338.8,
+      "cpu_share_of_wall": 1.113
      }
     }
    }
