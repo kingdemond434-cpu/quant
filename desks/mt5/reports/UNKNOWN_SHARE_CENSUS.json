@@ -6,12 +6,12 @@
   "sample": 6000,
   "overlay": [],
   "complete": false,
-  "stage": "siblings_minted",
+  "stage": "building",
   "utc_day": "2026-12-07",
   "started_at": "2026-12-07T13:06:07+00:00",
-  "written_at": "2026-12-07T13:09:12+00:00",
+  "written_at": "2026-12-07T13:25:17+00:00",
   "cells_planned": 6010,
-  "cells_visited": 0,
+  "cells_visited": 389,
   "judge": {
     "named_unknowns": true,
     "cell_lockbox_cut": true,
@@ -22,12 +22,12 @@
   "memory": {
     "available_mb": 44426,
     "rss_cap_mb": 11106,
-    "peak_rss_mb": 597
+    "peak_rss_mb": 740
   },
-  "lockbox_cut": null,
-  "lockbox_frac": null,
-  "cells_carved_at_own_tail": null,
-  "elapsed_s": 175.4,
+  "lockbox_cut": "2024-05-10",
+  "lockbox_frac": 0.2,
+  "cells_carved_at_own_tail": 63,
+  "elapsed_s": 1140.7,
   "siblings": {
     "status": "MEASURED",
     "peerless_rows": 19,
@@ -40,38 +40,124 @@
     }
   },
   "sampled_cells": {
-    "cells": 0,
+    "cells": 389,
     "gate0_rejected": {},
-    "preflight_refused": 0,
-    "build_failed": 0,
-    "build_failed_by_reason": {},
+    "preflight_refused": 137,
+    "build_failed": 2,
+    "build_failed_by_reason": {
+      "family_raised:TypeError": 2
+    },
     "deferred": 0,
-    "judged_built": 0,
-    "unknown": 0,
-    "unknown_share_of_judged": null,
-    "wilson95": null,
-    "unknown_by_reason": {},
+    "judged_built": 250,
+    "unknown": 89,
+    "unknown_share_of_judged": 0.356,
+    "wilson95": [
+      0.2992,
+      0.4171
+    ],
+    "unknown_by_reason": {
+      "no_signals": 34,
+      "short_history_after_cut": 22,
+      "lockbox_consumed_history": 19,
+      "too_rare": 13,
+      "signals_no_trades": 1
+    },
     "unknown_by_cause": {},
-    "unknown_by_family": {},
-    "unknown_by_chart": {},
-    "judged_by_chart": {}
+    "unknown_by_family": {
+      "exogenous_conditioner": 27,
+      "formula": 6,
+      "session_range_breakout": 5,
+      "momentum_volgate": 4,
+      "monday_gap": 4,
+      "calendar_month": 3,
+      "pca_residual": 3,
+      "clock_transition": 2,
+      "orderflow_imbalance": 2,
+      "htf_anchor_trend": 2,
+      "session_handoff": 2,
+      "event_reaction": 2,
+      "vol_transition": 2,
+      "overnight_gap_decay": 1,
+      "cross_sectional_class_low_vol": 1
+    },
+    "unknown_by_chart": {
+      "H1": 24,
+      "H4": 22,
+      "M15": 16,
+      "M30": 14,
+      "M5": 6,
+      "M1": 5,
+      "D1": 2
+    },
+    "judged_by_chart": {
+      "H1": 84,
+      "M30": 43,
+      "M15": 43,
+      "H4": 37,
+      "M5": 34,
+      "M1": 6,
+      "D1": 3
+    }
   },
   "sampled_plus_siblings": {
-    "cells": 0,
+    "cells": 389,
     "gate0_rejected": {},
-    "preflight_refused": 0,
-    "build_failed": 0,
-    "build_failed_by_reason": {},
+    "preflight_refused": 137,
+    "build_failed": 2,
+    "build_failed_by_reason": {
+      "family_raised:TypeError": 2
+    },
     "deferred": 0,
-    "judged_built": 0,
-    "unknown": 0,
-    "unknown_share_of_judged": null,
-    "wilson95": null,
-    "unknown_by_reason": {},
+    "judged_built": 250,
+    "unknown": 89,
+    "unknown_share_of_judged": 0.356,
+    "wilson95": [
+      0.2992,
+      0.4171
+    ],
+    "unknown_by_reason": {
+      "no_signals": 34,
+      "short_history_after_cut": 22,
+      "lockbox_consumed_history": 19,
+      "too_rare": 13,
+      "signals_no_trades": 1
+    },
     "unknown_by_cause": {},
-    "unknown_by_family": {},
-    "unknown_by_chart": {},
-    "judged_by_chart": {}
+    "unknown_by_family": {
+      "exogenous_conditioner": 27,
+      "formula": 6,
+      "session_range_breakout": 5,
+      "momentum_volgate": 4,
+      "monday_gap": 4,
+      "calendar_month": 3,
+      "pca_residual": 3,
+      "clock_transition": 2,
+      "orderflow_imbalance": 2,
+      "htf_anchor_trend": 2,
+      "session_handoff": 2,
+      "event_reaction": 2,
+      "vol_transition": 2,
+      "overnight_gap_decay": 1,
+      "cross_sectional_class_low_vol": 1
+    },
+    "unknown_by_chart": {
+      "H1": 24,
+      "H4": 22,
+      "M15": 16,
+      "M30": 14,
+      "M5": 6,
+      "M1": 5,
+      "D1": 2
+    },
+    "judged_by_chart": {
+      "H1": 84,
+      "M30": 43,
+      "M15": 43,
+      "H4": 37,
+      "M5": 34,
+      "M1": 6,
+      "D1": 3
+    }
   },
   "siblings_only": {
     "cells": 0,
