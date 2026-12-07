@@ -1,11 +1,11 @@
 {
- "at": "2026-12-06T00:30:05+00:00",
+ "at": "2026-12-07T00:30:05+00:00",
  "status": "OK",
  "n_critics_answered": 8,
  "n_subjects_with_a_panel": 1,
  "n_subjects": 1,
  "calls_made": 14,
- "free_budget_left_after": 855,
+ "free_budget_left_after": 875,
  "roles": [
   "causal_critic",
   "statistician",
@@ -84,75 +84,88 @@
  "results": [
   {
    "subject": {
-    "key": "external.XAUUSD@M15.formula.p=cd7434ad91a8aa5e",
-    "symbol": "XAUUSD",
+    "key": "external.NZDCAD@M15.formula.p=0cc378163117addf",
+    "symbol": "NZDCAD",
     "family": "formula",
     "params": {
-     "expr": "ts_backfill(delay(close, 2), 12)",
-     "population": "program_synthesis",
+     "atr_n": 20,
+     "entry_z": 1.5,
+     "expr": [
+      "neg",
+      [
+       "decay",
+       "spread",
+       48
+      ]
+     ],
+     "hold_bars": 4,
+     "norm": 240,
+     "rr": 1.5,
+     "side_mode": "fade",
+     "stop_atr": 2.0,
      "timeframe": "M15",
-     "session": "ny"
+     "session": "london_am"
     },
     "selector": "asia",
-    "gated_at": "2026-12-05T23:42:06.473046+00:00",
-    "days": 94,
+    "gated_at": "2026-12-06T22:36:57.207864+00:00",
+    "days": 384,
     "gates": {
      "economic_prior": {
       "passed": true,
-      "message": "search population program_synthesis over the desk's own grammar",
+      "message": "edge transfer of NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0 (STANDBY) to session london_am; judged on its own OOS with that window's measured costs",
       "mechanism_status": "NAMED"
      },
      "in_sample_screen": {
       "passed": true,
-      "sharpe": 0.2525
+      "sharpe": 0.24
      },
      "deflated_sharpe": {
       "passed": true,
-      "dsr": 0.9521,
+      "dsr": 0.9985,
       "sr0": 0.0873,
       "n_trials": 1670983236,
       "campaign_trials": 109,
       "lifetime_basis": "lifetime union trials 1670983236 (family formula: 980259; campaign 109)",
       "variance_of_sharpes": 0.0002,
       "variance_basis": "fixed_variance_of_sharpes(0.0002)",
-      "variance_measured_this_sweep": 2.322639
+      "variance_measured_this_sweep": 2.971019
      },
      "pbo": {
       "passed": true,
-      "pbo": 0.0
+      "pbo": 0.003
      },
      "reality_check_spa": {
       "passed": true,
-      "p_value": 0.0
+      "p_value": 0.019
      },
      "cpcv": {
       "passed": true,
-      "mean_oos_sharpe": 0.2477,
+      "mean_oos_sharpe": 0.2421,
       "folds": 15
      },
      "walk_forward": {
       "passed": true,
-      "oos_sharpe": 0.257,
+      "oos_sharpe": 0.3062,
       "stability": 1.0
      },
      "stress_costs": {
       "passed": true,
-      "exp_x3": 0.3009
+      "exp_x3": 0.1919
      },
      "lockbox": {
       "passed": true,
-      "lockbox_sharpe": 0.2008,
-      "n_days": 40,
+      "lockbox_sharpe": 0.2607,
+      "n_days": 97,
       "hurdle_sr0": 0.0873,
-      "tail_sharpe": 0.1657,
-      "half_degradation_z": 0.4542,
+      "tail_sharpe": 0.264,
+      "half_degradation_z": 0.4471,
       "basis": "reserved_final_calendar_fraction_carved_before_program_matrix; held, recent-tail and half-split reads all clear the cell's deflated hurdle sr0 (v4)",
-      "cut": "2026-09-07 00:00:00",
+      "cut": "2026-06-29 00:00:00",
       "cut_basis": "cell_own_tail (history begins after the campaign cut)"
      },
      "expected_value": {
       "passed": true,
-      "ev": 0.3116
+      "ev": 0.2643
      },
      "swap_cost": {
       "passed": true,
@@ -178,8 +191,8 @@
      "saw": [
       "mechanism"
      ],
-     "verdict": "UNPARSED",
-     "text": "",
+     "verdict": "CANNOT_JUDGE",
+     "text": "**(1) Payer.** I can name none, plainly. NZDCAD is a free-floating cross of two liquid \"commodity\" currencies. Both central banks float; no peg forces convertibility. Commercial hedgers exist (NZ dairy exporters, Canadian energy traders), but they transact on price-sensitive commercial motives \u2014 not \"regardless of price\" \u2014 and sit on offsetting sides. Without a captive, price-insensitive payer, there is no forced flow to harvest.\n\n**(2) Required structure.** A formula edge surviving on hourly bars needs durable friction: inelastic order flow, sticky inventory, a managed corridor, or audited band flows. NZDCAD offers the opposite \u2014 deep liquidity, tight spreads, continuous arbitrage. Hourly horizons are dominated by microstructure noise rather than structural mispricing. Persistence would require a persistent, un-arbitraged flow imbalance, which is not stated.\n\n**(3) Direction.** No direction or edge is actually specified; \"formula\" is only a family tag. There is no claim attached to test, so I cannot assess whether the mechanism could produce one. I won't speculate on construction, costs, or numbers.\n\nThe honest limit: a liquid FX cross with no identifiable payer gives a persistence claim little to stand on, but the central question \u2014 can it produce the claimed direction \u2014 has no claim to evaluate.\n\nVERDICT: CANNOT_JUDGE",
      "intake": {
       "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
@@ -216,8 +229,8 @@
      "saw": [
       "pit"
      ],
-     "verdict": "SUPPORTS",
-     "text": "The **live_ledger** path carries zero certification. Its missing **valuation_time** (or **event_time**) field is the single fact that most endangers a live decision. Without a certified, point-in-time timestamp on every ledger row, you cannot know whether a position, cash balance, or margin figure is current, stale, or from a future that hasn't happened. A wrong answer here means you trade, risk-manage, or report on phantom state \u2014 the cost is **unbounded financial loss** (margin breach, unreconciled P&L, regulatory breach, or forced liquidation at worst prices).\n\nVERDICT: SUPPORTS",
+     "verdict": "CANNOT_JUDGE",
+     "text": "The audit shows 0% coverage with all five money paths uncertified: universe_bars, macro_events, cost_surface, carry_state, live_ledger. But it does not enumerate which specific time-fact (e.g., bar_close_ts, event_effective_ts, cost_asof_ts, carry_reset_ts, ledger_post_ts) is absent from which path. Without knowing the missing field and its path, I cannot identify the single fact that most endangers a live decision or quantify the cost of a wrong answer.\n\nVERDICT: CANNOT_JUDGE",
      "intake": {
       "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
@@ -240,8 +253,8 @@
      "saw": [
       "portfolio"
      ],
-     "verdict": "CANNOT_JUDGE",
-     "text": "The given evidence only reports n_eff_linear = 2.37, n_eff_tail = null, and hidden_dependence = null. It does not specify whether the withheld addition is independent of the existing book, whether it is positive-expectancy within the same heat, or whether it duplicates an existing exposure. Effective breadth alone does not determine duplication versus new independent bets, especially with tail dependence unknown. I cannot classify the addition from what was provided.\n\nVERDICT: CANNOT_JUDGE",
+     "verdict": "UNPARSED",
+     "text": "",
      "intake": {
       "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
@@ -281,8 +294,8 @@
       "mechanism",
       "construction"
      ],
-     "verdict": "UNPARSED",
-     "text": "",
+     "verdict": "UNDERMINES",
+     "text": "Failure: it fades NZDCAD spread decay, not price, with a 48-bar decay, London-AM session, and a four-bar hold against a two-ATR stop; it also signals on closed hourly bars while parameters say M15. Worst condition: RBNZ/BoC/CPI or US event risk, London-AM illiquidity, quarter-end, or a macro shock that makes spreads jump and stay wide. The fade triggers as spreads compress, then price/spreads gap through the stop; a trend or liquidity regime, not mean reversion, kills it. Recognition is immediate at the quote level: a market maker sees repeated spread-fade flow and identifies the formula after a few fills, no waiting. An informed counterparty would widen and requote, delay fills, internalize the flow, and trade against the desk by pushing spreads into the stop, then fading back. The failure is spread-decay fading with no liquidity/regime filter.\n\nVERDICT: UNDERMINES",
      "intake": {
       "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
@@ -322,7 +335,7 @@
       "worlds"
      ],
      "verdict": "UNDERMINES",
-     "text": "The construction specifies M15 timeframe but the signal generation regime explicitly uses CLOSED hourly bars. The formula `ts_backfill(delay(close, 2), 12)` operates on 15-minute bars (delay 2 = 30 minutes, backfill 12 = 3 hours), yet entries fill on the next hourly bar's open. This creates a frequency mismatch: the indicator computes on a 15-minute grid while trading logic assumes an hourly grid. In the synthetic world where bar frequency and signal generation frequency must align, this breaks first. The failure appears as either lookahead bias (using future M15 data to form an hourly signal) or stale data (the hourly \"close\" used for entry is actually 45 minutes old relative to the latest M15 bar). The single regime that settles it: enforce identical bar frequency for formula evaluation and signal generation \u2014 either promote the formula to H1 or demote signal generation to M15.\n\nVERDICT: UNDERMINES",
+     "text": "The construction breaks first in the **intraday momentum persistence regime** (strong directional flow lasting 2\u20136 hours during London AM).\n\n**Failure mode**: The signal engine reads a *closed hourly bar* and computes `neg(decay(spread,48))` \u2014 a mean-reversion cue that the hourly spread has stretched and should snap back. But execution occurs on the *next M15 open*. In a momentum regime, the hourly bar closes *after* the move has already extended 8\u201316 M15 bars; the fade entry arrives at the moment of maximum adverse excursion. The 2 ATR stop (M15) is hit before the hourly reversion materializes. The 4-bar TTL (1 hour) is too short for hourly-scale reversion. Result: a string of \u22122R stops clustered at session open, each hourly signal \"correct\" on its timeframe but systematically late on the execution timeframe.\n\n**Single regime to settle it**: **Multi-timeframe confirmation regime** \u2014 require M15-scale exhaustion (e.g., M15 RSI > 80 / < 20, or M15 ATR expansion stall) *before* the hourly fade signal is allowed to trigger. This aligns entry timing with the execution horizon.\n\nVERDICT: UNDERMINES",
      "intake": {
       "verdict": "UNCLASSIFIED",
       "matched": null,
@@ -331,36 +344,31 @@
     }
    ],
    "tally": {
-    "supports": 1,
-    "undermines": 1,
-    "cannot_judge": 1,
+    "supports": 0,
+    "undermines": 2,
+    "cannot_judge": 2,
     "errors": 4
    },
-   "dissent_pairs": [
-    {
-     "supports": "data_pit_critic",
-     "undermines": "simulation"
-    }
-   ],
-   "n_dissent_pairs": 1,
+   "dissent_pairs": [],
+   "n_dissent_pairs": 0,
    "review": {
     "status": "OK",
-    "text": "AGREEMENTS: No point was addressed by multiple critics with substantive content. Each critic examined distinct evidence (mechanism, construction, pit, portfolio, numbers, frontier, worlds) and only three produced parsed verdicts \u2014 each on a separate topic.\n\nDISSENTS: No point received conflicting substantive assessments. The three parsed verdicts (data_pit_critic: SUPPORTS on pit; portfolio_critic: CANNOT_JUDGE on portfolio; simulation: UNDERMINES on construction/worlds) concern non-overlapping evidence. Critics sharing evidence (e.g., construction: leakage_hunter, red_team, simulation) did not all produce parsed positions \u2014 two returned UNPARSED with no text.\n\nVERDICT: CANNOT_JUDGE"
+    "text": ""
    },
    "meta_review": {
     "status": "OK",
-    "text": "The review makes claims about evidence assignments and critic overlaps that are absent from the verdicts. The verdicts contain only role, verdict, and text \u2014 no metadata linking critics to topics like \"mechanism,\" \"construction,\" \"numbers,\" \"frontier,\" or \"worlds.\" The review asserts \"Each critic examined distinct evidence (mechanism, construction, pit, portfolio, numbers, frontier, worlds)\" and \"Critics sharing evidence (e.g., construction: leakage_hunter, red_team, simulation)\" \u2014 none of this appears in the provided verdicts. The simulation text mentions \"construction\" and \"worlds,\" data_pit_critic mentions \"pit,\" portfolio_critic mentions \"portfolio,\" but the review's full topic map is unsourced.\n\nThe review also concludes \"VERDICT: CANNOT_JUDGE\" without explaining how a SUPPORTS (data_pit_critic) and an UNDERMINES (simulation) on different topics aggregate to CANNOT_JUDGE. The verdicts do not jointly support that meta-verdict; they simply coexist.\n\nVERDICT: UNDERMINES"
+    "text": "No review text was provided in the input \u2014 only eight verdicts (not ten) and a withheld-items list. Without the review to audit, I cannot identify dropped disagreements or unsupported conclusions.\n\nVERDICT: CANNOT_JUDGE"
    },
    "refused_by_standing_order": []
   }
  ],
- "n_dissent_pairs": 1,
+ "n_dissent_pairs": 0,
  "ledger": {
   "appended": 1,
   "path": "C:\\opt\\quant\\desks\\mt5\\data\\scientist_tournament_ledger.jsonl"
  },
  "ledger_note": "tournament verdicts are recorded in data/scientist_tournament_ledger.jsonl and are deliberately NOT written to blind_review_ledger.jsonl: that ledger vetoes live promotion and adding a veto is refused under the never-reduce-aggressiveness standing order",
- "headline": "1 dissent pair(s) across 1 seated panel(s) -- each a place where two critics reading DIFFERENT evidence reached opposite verdicts, which is the only place a new experiment is worth running.",
+ "headline": "8 critic(s) answered and none contradicted another. Read that carefully: consensus among critics is nearly free to manufacture and carries little information, especially where the free catalogue seats them on one vendor.",
  "boundary": "NOTHING HERE CERTIFIES, SIZES OR PROMOTES. Verdicts are opinions with an audit trail. Every recommendation passes audit_intake first: anything touching the 20% heat floor and anything proposing a smaller book is REFUSED on sight and the refusal kept on the record. A critic may be timid; the desk may not act on it.",
  "why": "consensus among critics is nearly free to manufacture -- a shared brief and a shared model produce it by construction -- and carries almost no information. Two independent readers of different evidence reaching OPPOSITE verdicts have located the exact place where the desk's belief is unsupported."
 }

@@ -27,7 +27,7 @@
   "outcome": "TOOK_TURN",
   "at_utc": "2026-12-05T04:42:52+00:00"
  },
- "heartbeat_utc": "2026-12-07T00:35:25+00:00",
+ "heartbeat_utc": "2026-12-07T00:50:28+00:00",
  "sweep_phase": {
   "pid": 36540,
   "sweep_started_utc": "2026-12-06T23:48:22+00:00",
@@ -101,22 +101,27 @@
      }
     },
     "build_shards": {
-     "samples": 179,
+     "samples": 263,
      "top": [
       {
        "stack": "threading.py:wait:373 < threading.py:wait:669 < _base.py:wait:299 < run_sharded_gauntlet.py:_admitted_wave:282 < run_sharded_gauntlet.py:dispatch:1468 < run_sharded_gauntlet.py:_timed_dispatch:4254",
-       "n": 179,
-       "share": 1.0
+       "n": 219,
+       "share": 0.833
+      },
+      {
+       "stack": "threading.py:wait:369 < _base.py:result:445 < run_sharded_gauntlet.py:_admitted_wave:283 < run_sharded_gauntlet.py:dispatch:1468 < run_sharded_gauntlet.py:_timed_dispatch:4254 < external_gauntlet.py:_run_shards:5788",
+       "n": 44,
+       "share": 0.167
       }
      ],
      "process": {
-      "cpu_s": 83.3,
-      "page_faults": 3679419.0,
-      "read_bytes": 23806.0,
-      "write_bytes": 164415.0,
-      "sampled_s": 1780.0,
+      "cpu_s": 119.6,
+      "page_faults": 5359579.0,
+      "read_bytes": 35107.0,
+      "write_bytes": 267366.0,
+      "sampled_s": 2620.0,
       "rss_mb_max": 5019.3,
-      "cpu_share_of_wall": 0.047
+      "cpu_share_of_wall": 0.046
      }
     }
    }
@@ -124,16 +129,16 @@
   "shards": {
    "phase": "build",
    "total": 15,
-   "started": 11,
-   "done_ok": 3,
+   "started": 15,
+   "done_ok": 9,
    "failed": 0,
    "retries": 0,
-   "running": 8,
-   "last_finish_epoch": 1796602340.6252894,
-   "last_finish_utc": "2026-12-07T00:12:20+00:00",
-   "longest_shard_s": 467.0,
-   "seconds_since_last_finish": 1385.3,
-   "stalled_hint": true,
+   "running": 6,
+   "last_finish_epoch": 1796604622.5997806,
+   "last_finish_utc": "2026-12-07T00:50:22+00:00",
+   "longest_shard_s": 2282.0,
+   "seconds_since_last_finish": 5.6,
+   "stalled_hint": false,
    "stalled_hint_authority": "report_only"
   }
  }
