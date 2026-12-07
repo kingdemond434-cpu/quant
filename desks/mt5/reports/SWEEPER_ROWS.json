@@ -1,12 +1,12 @@
 {
- "at": "2026-12-07T18:34:23+00:00",
+ "at": "2026-12-07T18:49:23+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=611/1008, swarm=22/60, judge=62/100, allocator=21/32, execution=59/72, data=51/80, risk=12/27",
+   "why": "components with at least one measured scoreboard row: miners=611/1008, swarm=19/60, judge=61/100, allocator=21/32, execution=59/72, data=51/80, risk=12/27",
    "gap": null
   },
   {
@@ -24,26 +24,26 @@
   {
    "metric": "sweeper.component.swarm",
    "value": {
-    "ok": 22,
-    "below": 36,
+    "ok": 19,
+    "below": 39,
     "unmeasured": 2
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.modelscope; swarm.provider.nvidia; swarm.provider.zhipu; swarm.ideas_built",
-   "gap": 0.6
+   "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.hcnsec; swarm.provider.huggingface; swarm.provider.mistral; swarm.provider.modelscope",
+   "gap": 0.65
   },
   {
    "metric": "sweeper.component.judge",
    "value": {
-    "ok": 62,
-    "below": 31,
+    "ok": 61,
+    "below": 32,
     "unmeasured": 7
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "convert.cell_types_unsupported; convert.untestable_in; judge.testable_share; judge.build_core_utilisation; verdicts_first_terminal.24h; judge.first_verdicts_24h",
-   "gap": 0.31
+   "why": "convert.cell_types_unsupported; convert.untestable_in; judge.testable_share; judge.build_core_utilisation; verdicts_first_terminal.24h; judge.first_verdicts_per_day_vs_100k",
+   "gap": 0.32
   },
   {
    "metric": "sweeper.component.allocator",
@@ -98,7 +98,7 @@
    "value": "2/14",
    "target": "14/14",
    "status": "BELOW",
-   "why": "live: cloudflare, groq | dark: agentrouter: needs the principal's key on the box (setx /M by name); cerebras: quota: successor slots carry its calls until the window reopens; cohere: kept disabled on terms; gemini: needs the principal's key on the box (setx /M by name); github_models: kept disabled on terms; groq: quota: successor slots carry its calls until the window reopens; hcnsec: needs the principal's key on the box (setx /M by name); huggingface: unknown; mistral: needs the principal's key on the box (setx /M by name); modelscope: needs the principal's key on the box (setx /M by name); nvidia: needs the principal's k",
+   "why": "live: cloudflare, groq | dark: agentrouter: needs the principal's key on the box (setx /M by name); cerebras: quota: successor slots carry its calls until the window reopens; cohere: kept disabled on terms; gemini: needs the principal's key on the box (setx /M by name); github_models: kept disabled on terms; hcnsec: needs the principal's key on the box (setx /M by name); huggingface: unknown; mistral: needs the principal's key on the box (setx /M by name); modelscope: needs the principal's key on the box (setx /M by name); nvidia: needs the principal's key on the box (setx /M by name); openrouter: needs the principal's key ",
    "gap": 0.8571
   },
   {
@@ -23163,7 +23163,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 25.0,
+   "value": 40.0,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
