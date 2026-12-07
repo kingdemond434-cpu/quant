@@ -1,21 +1,21 @@
 {
- "generated_utc": "2026-12-06T14:59:36.411930+00:00",
+ "generated_utc": "2026-12-07T21:00:13.586074+00:00",
  "stages": {
   "intake": {
-   "files": 69415,
-   "files_7d": 4672,
+   "files": 72340,
+   "files_7d": 7224,
    "rows_recent_files": 3016
   },
   "proposers": {
    "factor_residual": {
-    "files": 234,
-    "rows_latest": 2,
-    "last": "2026-12-06T00:43:32.313668+00:00"
+    "files": 238,
+    "rows_latest": 1,
+    "last": "2026-12-07T18:50:05.619141+00:00"
    },
    "plumbing": {
-    "files": 45,
+    "files": 46,
     "rows_latest": 16,
-    "last": "2026-12-06T03:13:05.596828+00:00"
+    "last": "2026-12-07T03:08:11.383464+00:00"
    },
    "transition_alpha": {
     "files": 0,
@@ -29,79 +29,77 @@
    }
   },
   "compiled": {
-   "candidates": 196370
+   "candidates": 131938
   },
   "deepening": {
-   "queued": 1511,
+   "queued": 2130,
    "decided_total": 75286,
    "backlog": 0
   },
   "judged": {
-   "cells": 630882,
-   "unmeasured": 28228
+   "cells": 685813,
+   "unmeasured": 22997
   },
   "certified": {
-   "cells": 13607,
-   "last_certified": "2026-12-06",
-   "certified_last_30d": 12234
+   "cells": 13807,
+   "last_certified": "2026-12-07",
+   "certified_last_30d": 11612
   },
   "forward": {
    "source": "reports/shadow/*_state.json + reports/FORWARD_ENROLMENT.json",
-   "certificates": 13607,
+   "certificates": 13807,
    "banned_family_certificates": 0,
-   "forward_eligible_certificates": 13607,
+   "forward_eligible_certificates": 13807,
    "moat_backup_ledgers": 60,
    "moat_backup_ledgers_updated_7d": 0,
-   "clock_rows": 6207,
-   "clocks_ticked_24h": 859,
-   "clocks_ticked_7d": 3050,
-   "last_tick": "2026-12-06T14:59:25+00:00",
-   "engine_silent_hours": 0.0,
-   "n_certificates": 6337,
-   "n_enrolled": 6337,
-   "n_accruing": 893,
-   "n_blocked": 4196,
+   "clock_rows": 6445,
+   "clocks_ticked_24h": 6215,
+   "clocks_ticked_7d": 6254,
+   "last_tick": "2026-12-07T20:53:22+00:00",
+   "engine_silent_hours": 0.1,
+   "n_certificates": 6482,
+   "n_enrolled": 6482,
+   "n_accruing": 114,
+   "n_blocked": 4377,
    "n_missing": 0,
    "n_overdue": 0,
    "n_dropped_at_admission": 0,
    "blocked_by_status": {
-    "HELD_REVIVED_UNCERTIFIED": 63,
-    "IDENTITY_BROKEN": 2967,
-    "ENGINE_SILENT": 26,
-    "BLOCKED_NO_BARS": 760,
-    "BLOCKED_SLEEVE_ERROR": 307,
-    "BLOCKED_TIER_S": 1,
-    "HELD_SPREAD_UNMEASURED": 72
+    "BLOCKED_NO_BARS": 1230,
+    "HELD_REVIVED_UNCERTIFIED": 37,
+    "IDENTITY_BROKEN": 2988,
+    "ENGINE_SILENT": 57,
+    "BLOCKED_SLEEVE_ERROR": 65
    },
-   "census_at": "2026-12-06T13:57:21+00:00"
+   "census_at": "2026-12-07T20:29:42+00:00"
   },
   "recommendations": {
    "total": 784,
    "open": 216,
-   "open_median_age_days": 101.0
+   "open_median_age_days": 103.0
   },
   "judge": {
    "evidence": "universal_gates_external.json",
    "sweep_report": "universal_gates_external.json",
    "lease_source": "scripts/check_judge_coverage.STALE_H",
    "stale_after_hours": 6.0,
-   "newest_ledger_verdict_at": "2026-12-06T13:59:43+00:00",
-   "sweep_n_judged": 1575,
-   "sweep_report_mtime": "2026-12-06T13:59:54.406284+00:00",
+   "newest_ledger_verdict_at": "2026-12-07T20:29:24+00:00",
+   "sweep_n_judged": 6679,
+   "sweep_report_mtime": "2026-12-07T20:29:51.285087+00:00",
    "status": "MEASURED",
-   "newest_verdict_at": "2026-12-06T13:59:54.406284+00:00",
-   "age_hours": 1.0,
+   "newest_verdict_at": "2026-12-07T20:29:51.285087+00:00",
+   "age_hours": 0.5,
    "silent": false
   }
  },
  "conversion": {
-  "intake_to_compiled": 65.1094,
-  "judged_to_certified": 0.0216,
-  "certified_to_forward": 0.0656,
-  "certified_to_clock": 0.4657
+  "intake_to_compiled": 43.746,
+  "judged_to_certified": 0.0201,
+  "certified_to_forward": 0.0083,
+  "certified_to_clock": 0.4695
  },
  "bottleneck": "none obvious",
  "bottleneck_detail": {
-  "judge_age_hours": 1.0
+  "judge_age_hours": 0.5
  }
 }
