@@ -1,39 +1,39 @@
 {
  "schema": "box_headroom/1",
- "at": "2026-12-06T19:46:21+00:00",
+ "at": "2026-12-07T05:10:00+00:00",
  "disk": {
   "total_gb": 1199.66,
-  "free_gb": 110.81,
-  "used_frac": 0.9076,
+  "free_gb": 108.26,
+  "used_frac": 0.9098,
   "warn_frac": 0.75,
   "pause_frac": 0.8,
-  "growth_gb_per_day": 11.6,
+  "growth_gb_per_day": 10.26,
   "days_to_pause": 0.0,
   "ok": false,
-  "used": 1169146867712,
-  "why": "90.8% used (line 75%), days to the 80% recorder pause: 0.0"
+  "used": 1171886985216,
+  "why": "91.0% used (line 75%), days to the 80% recorder pause: 0.0"
  },
  "ram": {
   "total_gb": 95.99,
-  "available_gb": 32.66,
-  "used_frac": 0.66,
+  "available_gb": 40.86,
+  "used_frac": 0.574,
   "warn_frac": 0.9,
   "ok": true,
   "why": "holds"
  },
  "cpu": {
   "cores": 18,
-  "pct": 95.9,
+  "pct": 89.5,
   "warn_pct": 95.0,
-  "ok": false,
-  "why": "CPU 96% busy"
+  "ok": true,
+  "why": "holds"
  },
  "terminals": {
   "count": 3,
   "cap": 8,
   "below_priority": [],
   "recorders_below_priority": [],
-  "live_rss_gb": 0.06,
+  "live_rss_gb": 0.18,
   "research_share_line": 0.75,
   "ok": true,
   "why": "holds"
@@ -41,9 +41,9 @@
  "quotas": {
   "providers": {
    "hcnsec": {
-    "calls_today": 17,
+    "calls_today": 1,
     "cap": 240,
-    "frac": 0.071
+    "frac": 0.004
    },
    "agentrouter": {
     "calls_today": 0,
@@ -51,14 +51,14 @@
     "frac": 0.0
    },
    "yjs": {
-    "calls_today": 4,
+    "calls_today": 0,
     "cap": 240,
-    "frac": 0.017
+    "frac": 0.0
    },
    "groq": {
-    "calls_today": 90,
+    "calls_today": 33,
     "cap": 90,
-    "frac": 1.0
+    "frac": 0.367
    },
    "cloudflare": {
     "calls_today": 20,
@@ -66,34 +66,33 @@
     "frac": 1.0
    },
    "siliconflow": {
-    "calls_today": 240,
+    "calls_today": 88,
     "cap": 240,
-    "frac": 1.0
+    "frac": 0.367
    }
   },
   "worst_frac": 1.0,
   "warn_frac": 0.9,
   "ok": true,
   "near": [
-   "groq",
-   "cloudflare",
-   "siliconflow"
+   "cloudflare"
   ],
   "why": "holds"
  },
  "priority": {
-  "live": 7,
-  "research": 124,
+  "live": 8,
+  "research": 131,
   "live_below": [
-   "run_desk_self_heal.py pid 39176 NORMAL_PRIORITY_CLASS"
+   "run_desk_self_heal.py pid 33136 NORMAL_PRIORITY_CLASS"
   ],
   "research_at_or_above_live": [
-   "python.exe pid 2004 NORMAL_PRIORITY_CLASS",
+   "src.main pid 3544 NORMAL_PRIORITY_CLASS",
+   "box_loop.py pid 4272 NORMAL_PRIORITY_CLASS",
+   "reap_orphaned_workers.py pid 7644 NORMAL_PRIORITY_CLASS",
    "risk_engine.py pid 8228 ABOVE_NORMAL_PRIORITY_CLASS",
    "src.runtime.program_capture pid 8388 NORMAL_PRIORITY_CLASS",
-   "run_sharded_gauntlet.py pid 9852 NORMAL_PRIORITY_CLASS",
    "src.terminal.server pid 10284 NORMAL_PRIORITY_CLASS",
-   "miner_candidate_compiler.py pid 10624 NORMAL_PRIORITY_CLASS",
+   "pf_allocator.py pid 10592 NORMAL_PRIORITY_CLASS",
    "src.runtime.market_gateway pid 10744 NORMAL_PRIORITY_CLASS",
    "src.runtime.program_capture pid 11276 NORMAL_PRIORITY_CLASS",
    "vault_mcp_server.py pid 11520 NORMAL_PRIORITY_CLASS",
@@ -101,34 +100,36 @@
    "src.runtime.market_gateway pid 11804 NORMAL_PRIORITY_CLASS",
    "run_sharded_gauntlet.py pid 13056 NORMAL_PRIORITY_CLASS",
    "run_sharded_gauntlet.py pid 13124 NORMAL_PRIORITY_CLASS",
+   "box_loop.py pid 13912 NORMAL_PRIORITY_CLASS",
+   "run_sharded_gauntlet.py pid 14496 NORMAL_PRIORITY_CLASS",
    "vault_mcp_server.py pid 15240 NORMAL_PRIORITY_CLASS",
+   "hourly_cycle.py pid 16572 NORMAL_PRIORITY_CLASS",
+   "plumbing_watchdog.py pid 16856 NORMAL_PRIORITY_CLASS",
    "signal_gate.py pid 17300 ABOVE_NORMAL_PRIORITY_CLASS",
-   "run_sharded_gauntlet.py pid 17944 NORMAL_PRIORITY_CLASS",
-   "pin_writer.py pid 20464 NORMAL_PRIORITY_CLASS",
-   "src.main pid 22708 NORMAL_PRIORITY_CLASS",
-   "box_loop.py pid 23932 NORMAL_PRIORITY_CLASS",
-   "hourly_cycle.py pid 24716 NORMAL_PRIORITY_CLASS",
-   "allocator_evolution.py pid 25312 NORMAL_PRIORITY_CLASS",
-   "merge_hypotheses.py pid 25876 NORMAL_PRIORITY_CLASS",
-   "src.main pid 25880 NORMAL_PRIORITY_CLASS",
+   "allocator_evolution.py pid 21992 NORMAL_PRIORITY_CLASS",
+   "run_sharded_gauntlet.py pid 26460 NORMAL_PRIORITY_CLASS",
+   "python.exe pid 26768 NORMAL_PRIORITY_CLASS",
+   "pin_writer.py pid 26936 NORMAL_PRIORITY_CLASS",
+   "src.main pid 27268 NORMAL_PRIORITY_CLASS",
    "box_io_priority.py pid 27712 NORMAL_PRIORITY_CLASS",
-   "python.exe pid 30336 NORMAL_PRIORITY_CLASS",
-   "box_loop.py pid 32012 NORMAL_PRIORITY_CLASS",
-   "warm_gauntlet_cache.py pid 32528 NORMAL_PRIORITY_CLASS",
-   "hourly_cycle.py pid 32608 NORMAL_PRIORITY_CLASS"
+   "py.exe pid 32504 NORMAL_PRIORITY_CLASS",
+   "prop_challenge_allocator.py pid 32680 NORMAL_PRIORITY_CLASS",
+   "warm_gauntlet_cache.py pid 32868 NORMAL_PRIORITY_CLASS",
+   "merge_hypotheses.py pid 35992 NORMAL_PRIORITY_CLASS",
+   "pf_allocator.py pid 37512 NORMAL_PRIORITY_CLASS"
   ],
-  "research_share": 0.6511,
+  "research_share": 0.6297,
   "research_share_line": 0.75,
   "ok": false,
-  "why": "PRIORITY_INVERSION: live below ABOVE_NORMAL: run_desk_self_heal.py pid 39176 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: python.exe pid 2004 NORMAL_PRIORITY_CLASS, risk_engine.py pid 8228 ABOVE_NORMAL_PRIORITY_CLASS, src.runtime.program_capture pid 8388 NORMAL_PRIORITY_CLASS, run_sharded_gauntlet.py pid 9852 NORMAL_PRIORITY_CLASS"
+  "why": "PRIORITY_INVERSION: live below ABOVE_NORMAL: run_desk_self_heal.py pid 33136 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: src.main pid 3544 NORMAL_PRIORITY_CLASS, box_loop.py pid 4272 NORMAL_PRIORITY_CLASS, reap_orphaned_workers.py pid 7644 NORMAL_PRIORITY_CLASS, risk_engine.py pid 8228 ABOVE_NORMAL_PRIORITY_CLASS"
  },
  "reclaim": {
-  "applied": false,
-  "freed_gb": 0.0,
-  "done": {},
-  "not_done": {
+  "applied": true,
+  "freed_gb": 0.14,
+  "done": {
    "derived_cache": 180
   },
+  "not_done": {},
   "rule": "derived caches removed past the line; logs rolled/compressed, never deleted; tape, data, ledgers and reports never touched"
  },
  "never": "research, healing and live trading are never shed; evidence is never deleted (compressed only); the tick tape is never touched",
