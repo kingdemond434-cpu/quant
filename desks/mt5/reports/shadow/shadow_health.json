@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T03:24:42+00:00",
+  "updated_at": "2026-12-07T03:46:59+00:00",
   "configured_sleeves": 2322,
   "represented_sleeves": 2322,
   "certified_sleeves_total": 6410,
@@ -12,18 +12,18 @@
   },
   "certified_non_exotic_total": 6410,
   "clock_rotation": {
-    "at": "2026-12-07T03:22:10+00:00",
+    "at": "2026-12-07T03:44:54+00:00",
     "n_clocks": 6102,
-    "reached_this_pass": 1344,
-    "rows_reached": 1344,
+    "reached_this_pass": 471,
+    "rows_reached": 471,
     "pass_complete": false,
-    "never_evaluated": 985,
+    "never_evaluated": 703,
     "budget_s": 600.0,
-    "elapsed_s": 614.5,
-    "est_passes_per_full_rotation": 5,
-    "oldest_age_h": 469.339,
-    "median_age_h": 1.31,
-    "next_cursor_symbol": "AUDNZD",
+    "elapsed_s": 720.9,
+    "est_passes_per_full_rotation": 13,
+    "oldest_age_h": 469.718,
+    "median_age_h": 0.793,
+    "next_cursor_symbol": "CHFJPY",
     "priority_source": "FORWARD_SLOT_RANKER.json at 2026-12-06T20:35:54.807320+00:00 (4 ranked clocks)",
     "excluded": {
       "exotic": {
@@ -59,9 +59,9 @@
       "PROMOTION CANDIDATE": 1107
     },
     "age_measured": 1624,
-    "median_age_days": 4.393,
+    "median_age_days": 4.409,
     "mature_14d_without_trade": 84,
-    "fresh_attempts": 1048,
+    "fresh_attempts": 1173,
     "naturally_inactive": 0,
     "suppressed_or_unproven": 1624,
     "suppressed_examples": [
@@ -115,103 +115,104 @@
   "errors": {
     "scalp_bar_refresh": "RuntimeError: no MT5 history source: C:/Program Files/Fusion Markets MetaTrader 5/terminal64.exe: initialize failed: (1, 'Success') | C:\\Program Files\\Fusion Markets MetaTrader 5\\terminal64.exe: initialize failed: (1, 'Success')"
   },
-  "seconds": 868.993,
+  "seconds": 1303.93,
   "stage_seconds": {
-    "scalp_bar_refresh": 67.3,
-    "external_state_reconcile": 5.9,
-    "legacy_shadow": 644.3,
-    "scalp_shadow": 30.1,
-    "qquant_shadow": 3.9,
-    "exotic_archive": 102.6,
+    "scalp_bar_refresh": 40.7,
+    "external_state_reconcile": 10.6,
+    "legacy_shadow": 1129.5,
+    "scalp_shadow": 41.2,
+    "qquant_shadow": 4.5,
+    "exotic_archive": 63.2,
     "promoter": 0.0
   },
   "engine_profile": {
-    "seconds": 639.5,
-    "rows_timed": 1344,
+    "seconds": 1117.4,
+    "rows_timed": 471,
     "phase_seconds": {
-      "fetch": 564.6
+      "fetch": 688.3
     },
     "phase_calls": {
-      "fetch": 12
+      "fetch": 10
     },
     "reused": {},
     "family_seconds": {
-      "clock_transition": 440.3,
-      "formula": 116.4,
-      "ensemble": 53.6,
-      "overnight_gap_decay": 0.3,
-      "entry_conditioned": 0.2,
-      "cross_asset_residual": 0.1,
-      "mass_screen_clock": 0.0,
+      "formula": 372.1,
+      "clock_transition": 249.4,
+      "cross_asset_residual": 90.3,
+      "mass_screen_clock": 0.1,
+      "overnight_gap_decay": 0.0,
+      "macro_conditional": 0.0,
+      "entry_conditioned": 0.0,
       "exit_operated": 0.0,
-      "carry": 0.0
+      "joint_genome": 0.0
     },
     "chart_seconds": {
-      "M15": 166.0,
-      "M30": 165.7,
-      "H1": 148.5,
-      "M5": 130.7
+      "M30": 275.3,
+      "H1": 164.1,
+      "M15": 128.3,
+      "M5": 90.4,
+      "H4": 53.8
     },
     "slowest_rows": [
       {
-        "key": "AUDCHF.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-        "seconds": 73.94
+        "key": "CHFJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+        "seconds": 120.81
       },
       {
-        "key": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-        "seconds": 54.51
+        "key": "AUDNZD.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=asia_side_mode=revert_ttl_bars=16",
+        "seconds": 90.19
       },
       {
-        "key": "AUDCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-        "seconds": 54.4
+        "key": "AUDNZD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+        "seconds": 82.03
       },
       {
-        "key": "AUDJPY.ensemble.asia@M5#hold_bars=4_members=[{'symbol': 'AUDJPY', 'family': 'clock_transition', 'params': {'hold_bars': 4, 'label': 'broker_rollover', 'lead_bars': 1, 'mode': 'into', 'side': -1, 'stamp_hour': 23}}, {'symbol': 'AUDJPY', 'family': 'session_range_breakout', 'params': {'lot': 'auto_ramp', 'risk_frac': 0.0}}]_threshold=0.5",
-        "seconds": 53.55
+        "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 70.3
       },
       {
-        "key": "AUDJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-        "seconds": 52.2
+        "key": "CADJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 66.99
       },
       {
-        "key": "AUDJPY.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-        "seconds": 48.22
+        "key": "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 60.81
       },
       {
-        "key": "AUDCHF.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-        "seconds": 43.75
+        "key": "AUDNZD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+        "seconds": 59.71
       },
       {
-        "key": "AUDCHF.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_label=tokyo_open_session=asia_side=1_stamp_hour=0",
-        "seconds": 43.21
+        "key": "AUDNZD.clock_transition.asia@H4#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_side=-1_stamp_hour=12",
+        "seconds": 53.79
       },
       {
-        "key": "AUDCHF.clock_transition.asia@M5#hold_bars=1_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-        "seconds": 42.17
+        "key": "AUDNZD.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+        "seconds": 51.98
       },
       {
-        "key": "AUDJPY.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-        "seconds": 41.6
+        "key": "CHFJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 46.01
       },
       {
-        "key": "AUDCAD.formula.asia@M5#atr_n=20_entry_z=1.5_expr=spread_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-        "seconds": 34.78
+        "key": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 1.53
       },
       {
-        "key": "AUDCAD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-        "seconds": 34.7
+        "key": "AUDNZD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 0.8
       },
       {
-        "key": "AUDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-        "seconds": 7.29
+        "key": "AUDNZD.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+        "seconds": 0.75
       },
       {
-        "key": "AUDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-        "seconds": 4.16
+        "key": "AUDNZD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['mean', 'spread', 8], 48]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 0.55
       },
       {
-        "key": "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-        "seconds": 2.81
+        "key": "AUDNZD.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+        "seconds": 0.44
       }
     ]
   },
