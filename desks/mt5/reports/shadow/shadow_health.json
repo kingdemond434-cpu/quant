@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T16:19:44+00:00",
+  "updated_at": "2026-12-07T17:07:29+00:00",
   "configured_sleeves": 2350,
   "represented_sleeves": 2350,
   "certified_sleeves_total": 6482,
@@ -12,17 +12,17 @@
   },
   "certified_non_exotic_total": 6482,
   "clock_rotation": {
-    "at": "2026-12-07T16:14:15+00:00",
+    "at": "2026-12-07T16:48:50+00:00",
     "n_clocks": 6173,
-    "reached_this_pass": 8,
-    "rows_reached": 8,
+    "reached_this_pass": 1,
+    "rows_reached": 1,
     "pass_complete": false,
     "never_evaluated": 0,
     "budget_s": 600.0,
-    "elapsed_s": 989.9,
-    "est_passes_per_full_rotation": 772,
-    "oldest_age_h": 8.942,
-    "median_age_h": 6.162,
+    "elapsed_s": 709.8,
+    "est_passes_per_full_rotation": 6173,
+    "oldest_age_h": 9.518,
+    "median_age_h": 6.739,
     "next_cursor_symbol": "NZDCAD",
     "priority_source": "FORWARD_SLOT_RANKER.json at 2026-12-07T10:15:32.877340+00:00 (0 ranked clocks)",
     "excluded": {
@@ -34,11 +34,11 @@
     "rule": "stalest symbol first, never-evaluated first of all, ties by forward_slot_ranker rank; `last_attempt_at` is the cursor, so successive budgeted passes cover every clock; a clock deploys no capital and no gate is touched"
   },
   "clock_coverage": {
-    "at": "2026-12-07T14:56:36+00:00",
+    "at": "2026-12-07T16:50:03+00:00",
     "status": "GREEN",
-    "n_certified": 13800,
-    "n_owed": 6475,
-    "n_clocked": 6475,
+    "n_certified": 13807,
+    "n_owed": 6482,
+    "n_clocked": 6482,
     "n_missing": 0,
     "missing_by_reason": {}
   },
@@ -57,9 +57,9 @@
       "PROMOTION CANDIDATE": 938
     },
     "age_measured": 1449,
-    "median_age_days": 4.936,
+    "median_age_days": 4.969,
     "mature_14d_without_trade": 76,
-    "fresh_attempts": 34,
+    "fresh_attempts": 21,
     "naturally_inactive": 0,
     "suppressed_or_unproven": 1449,
     "suppressed_examples": [
@@ -111,73 +111,42 @@
     "3966 certified sleeve(s)"
   ],
   "errors": {},
-  "seconds": 1769.898,
+  "seconds": 2835.802,
   "stage_seconds": {
     "scalp_bar_refresh": 0.0,
-    "external_state_reconcile": 9.1,
-    "legacy_shadow": 1453.9,
-    "scalp_shadow": 128.6,
-    "qquant_shadow": 15.7,
-    "exotic_archive": 153.8,
-    "promoter": 0.0
+    "external_state_reconcile": 2.6,
+    "legacy_shadow": 1735.5,
+    "scalp_shadow": 416.3,
+    "qquant_shadow": 55.2,
+    "exotic_archive": 232.8,
+    "promoter": 387.9
   },
   "engine_profile": {
-    "seconds": 1398.6,
-    "rows_timed": 8,
+    "seconds": 1653.4,
+    "rows_timed": 1,
     "phase_seconds": {
-      "backtest": 27.7,
-      "fetch": 2.2,
-      "resolve": 0.0,
-      "signals": 2.1
+      "backtest": 0.0,
+      "fetch": 100.7,
+      "resolve": 4.8,
+      "signals": 9.7
     },
     "phase_calls": {
-      "backtest": 8,
-      "fetch": 4,
-      "resolve": 8,
-      "signals": 8
+      "backtest": 1,
+      "fetch": 1,
+      "resolve": 1,
+      "signals": 1
     },
     "reused": {},
     "family_seconds": {
-      "joint_genome": 471.9,
-      "entry_conditioned": 433.2,
-      "clock_transition": 53.3
+      "entry_conditioned": 473.1
     },
     "chart_seconds": {
-      "M5": 525.2,
-      "H1": 433.2
+      "H1": 473.1
     },
     "slowest_rows": [
       {
-        "key": "EURCHF.joint_genome.asia@M5#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
-        "seconds": 471.9
-      },
-      {
         "key": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=CADCHF",
-        "seconds": 433.16
-      },
-      {
-        "key": "AUDCHF.clock_transition.asia@M5#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-        "seconds": 12.82
-      },
-      {
-        "key": "EURCHF.clock_transition.asia@M5#hold_bars=256_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-        "seconds": 8.9
-      },
-      {
-        "key": "CADCHF.clock_transition.asia@M5#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-        "seconds": 8.36
-      },
-      {
-        "key": "EURCHF.clock_transition.asia@M5#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-        "seconds": 8.32
-      },
-      {
-        "key": "EURCHF.clock_transition.asia@M5#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-        "seconds": 7.68
-      },
-      {
-        "key": "EURCHF.clock_transition.asia@M5#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-        "seconds": 7.23
+        "seconds": 473.12
       }
     ]
   },
