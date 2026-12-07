@@ -6,62 +6,58 @@
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "external_gauntlet.tree2.23176":  {
-                                                        "cpu":  16.4375,
-                                                        "at":  "2026-12-07T15:20:12.0835146+01:00"
-                                                    },
                   "shadow_cycle.tree2.26276":  {
-                                                   "cpu":  5.515625,
-                                                   "at":  "2026-12-07T15:20:12.0835146+01:00"
+                                                   "cpu":  22.9375,
+                                                   "at":  "2026-12-07T15:50:16.2726142+01:00"
                                                }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  108,
+    "free_gb":  111.5,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  37654,
+                   "free_phys_mb":  45630,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
                                           "pid":  23772,
                                           "name":  "merge_hypotheses.py",
-                                          "commit_mb":  13736,
-                                          "rss_mb":  12623
-                                      },
-                                      {
-                                          "pid":  15920,
-                                          "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  6394,
-                                          "rss_mb":  5169
+                                          "commit_mb":  15217,
+                                          "rss_mb":  14102
                                       },
                                       {
                                           "pid":  11316,
                                           "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  5497,
-                                          "rss_mb":  4295
+                                          "commit_mb":  5365,
+                                          "rss_mb":  4169
                                       },
                                       {
-                                          "pid":  26568,
-                                          "name":  "counterfactual_attribution.py",
-                                          "commit_mb":  4312,
-                                          "rss_mb":  4309
-                                      },
-                                      {
-                                          "pid":  10492,
-                                          "name":  "pf_allocator.py",
-                                          "commit_mb":  3243,
-                                          "rss_mb":  1794
+                                          "pid":  16216,
+                                          "name":  "run_sharded_gauntlet.py",
+                                          "commit_mb":  5282,
+                                          "rss_mb":  4069
                                       },
                                       {
                                           "pid":  5364,
                                           "name":  "terminal64.exe",
-                                          "commit_mb":  3117,
-                                          "rss_mb":  3056
+                                          "commit_mb":  3907,
+                                          "rss_mb":  3699
+                                      },
+                                      {
+                                          "pid":  26492,
+                                          "name":  "trajectory_evolution.py",
+                                          "commit_mb":  3649,
+                                          "rss_mb":  3094
+                                      },
+                                      {
+                                          "pid":  10492,
+                                          "name":  "pf_allocator.py",
+                                          "commit_mb":  3242,
+                                          "rss_mb":  1794
                                       }
                                   ],
-                   "free_commit_mb":  133174
+                   "free_commit_mb":  144396
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-07T14:24:26.1759916Z"
+    "checked_at":  "2026-12-07T14:52:16.6710942Z"
 }
