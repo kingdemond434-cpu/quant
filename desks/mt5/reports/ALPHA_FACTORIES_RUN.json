@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T04:16:32+00:00",
+ "generated_at": "2026-12-07T05:32:07+00:00",
  "budget_s": 420.0,
  "dry_run": false,
  "family": "formula",
@@ -9,7 +9,7 @@
    "seat": "gplearn_factory",
    "symbols": [
     {
-     "symbol": "AUDJPY",
+     "symbol": "AUS200",
      "found": 3,
      "donated": 3,
      "programs_evaluated": 1500,
@@ -17,48 +17,104 @@
      "rows": 2000
     },
     {
-     "symbol": "AUDNZD",
-     "found": 5,
-     "donated": 3,
-     "programs_evaluated": 1500,
+     "symbol": "AVAXUSD",
+     "found": 6,
+     "donated": 6,
+     "programs_evaluated": 1200,
      "episodes": null,
      "rows": 2000
     },
     {
-     "symbol": "AUDUSD",
-     "found": 3,
-     "donated": 3,
-     "programs_evaluated": 1500,
+     "symbol": "BCHUSD",
+     "found": 4,
+     "donated": 4,
+     "programs_evaluated": 1200,
+     "episodes": null,
+     "rows": 2000
+    },
+    {
+     "symbol": "BNBUSD",
+     "found": 6,
+     "donated": 6,
+     "programs_evaluated": 600,
+     "episodes": null,
+     "rows": 2000
+    },
+    {
+     "symbol": "BTCUSD",
+     "found": 8,
+     "donated": 8,
+     "programs_evaluated": 300,
      "episodes": null,
      "rows": 2000
     }
    ],
-   "cells": 9,
-   "trials": 9,
+   "cells": 27,
+   "trials": 27,
    "status": "RAN"
   },
   "alphagen": {
    "seat": "alphagen_factory",
    "symbols": [
     {
-     "symbol": "USDCHF",
-     "found": 10,
-     "donated": 7,
+     "symbol": "USDX",
+     "found": 4,
+     "donated": 4,
      "programs_evaluated": null,
-     "episodes": 54,
+     "episodes": 84,
      "rows": null
     },
     {
-     "symbol": "USDJPY",
+     "symbol": "UST05Y",
      "found": 10,
+     "donated": 10,
+     "programs_evaluated": null,
+     "episodes": 65,
+     "rows": null
+    },
+    {
+     "symbol": "UST10Y",
+     "found": 10,
+     "donated": 10,
+     "programs_evaluated": null,
+     "episodes": 71,
+     "rows": null
+    },
+    {
+     "symbol": "WHEAT",
+     "found": 10,
+     "donated": 10,
+     "programs_evaluated": null,
+     "episodes": 53,
+     "rows": null
+    },
+    {
+     "symbol": "XAGEUR",
+     "found": 10,
+     "donated": 10,
+     "programs_evaluated": null,
+     "episodes": 65,
+     "rows": null
+    },
+    {
+     "symbol": "XAGUSD",
+     "found": 8,
      "donated": 5,
      "programs_evaluated": null,
-     "episodes": 57,
+     "episodes": 18,
+     "rows": null
+    },
+    {
+     "symbol": "XALUSD",
+     "found": 9,
+     "donated": 6,
+     "programs_evaluated": null,
+     "episodes": 18,
      "rows": null
     }
    ],
-   "cells": 12,
-   "trials": 12,
+   "cells": 55,
+   "trials": 55,
    "status": "RAN"
   }
  },
@@ -110,10 +166,10 @@
   "alpha101_alpha054",
   "alpha101_alpha101"
  ],
- "horizon": 24,
+ "horizon": 8,
  "alphagen_policy": {
-  "baseline": -0.0,
-  "episodes": 212940,
+  "baseline": -0.000127,
+  "episodes": 221702,
   "top_tokens": [
    [
     "op:LEAF",
@@ -124,52 +180,52 @@
     8.0
    ],
    [
-    "leaf:high",
+    "leaf:flow",
     8.0
    ],
    [
-    "leaf:flow",
-    7.90412813499778
+    "leaf:activity",
+    8.0
    ],
    [
     "op:div",
-    7.753536989264712
+    7.798209538710661
    ],
    [
-    "leaf:activity",
-    6.7253092865746416
+    "leaf:high",
+    7.273061649276016
    ],
    [
     "leaf:lib:alpha101_alpha006",
-    1.2865164037884325
+    1.342364478781377
    ],
    [
     "op:corr",
-    0.8157584182647533
+    0.8724555459554066
    ],
    [
     "leaf:lib:alpha101_alpha012",
-    0.6733029833570984
+    0.7322652340911237
    ],
    [
     "leaf:lib:alpha158_WVMA20",
-    0.5440099209897936
+    0.628524509741226
    ],
    [
     "op:mul",
-    0.5093099520002103
+    0.5490588627609605
    ],
    [
     "leaf:lib:alpha158_CORR20",
-    0.44171507071905614
+    0.4417180874890219
    ]
   ]
  },
  "alphalens": {
-  "tearsheets": 31,
-  "median_abs_ic_h8": 0.05717,
+  "tearsheets": 88,
+  "median_abs_ic_h8": 0.03732,
   "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen"
  },
- "cells_total": 21,
- "seconds": 431.3
+ "cells_total": 82,
+ "seconds": 416.2
 }

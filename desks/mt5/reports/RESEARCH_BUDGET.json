@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T05:33:10+00:00",
+ "at": "2026-12-07T05:50:17+00:00",
  "legs": {
   "alpha_evolution": {
    "leg": "alpha_evolution",
@@ -9,9 +9,9 @@
     "combine_survivors",
     "new_mechanism"
    ],
-   "at": "2026-12-07T03:26:17+00:00",
+   "at": "2026-12-07T05:49:56+00:00",
    "bandit_at": "2026-12-06T16:15:04.416103+00:00",
-   "hour": "2026-12-07T03",
+   "hour": "2026-12-07T05",
    "arm": "none",
    "wanted_s": 480,
    "floor_s": 240,
@@ -21,14 +21,14 @@
    "surplus_s": 0.0,
    "surplus_why": "department 'discovery' measured spare 0s/hour",
    "contract": {
-    "n_treated": 22,
+    "n_treated": 21,
     "n_control": 9,
     "mean_treated": 0.0,
     "mean_control": 0.0,
     "delta": 0.0,
     "t": 0.0,
     "verdict": "UNDECIDED",
-    "why": "Welch t=0.0 over 22 treated vs 9 held-out leg-runs in the last 14 days",
+    "why": "Welch t=0.0 over 21 treated vs 9 held-out leg-runs in the last 14 days",
     "window_d": 14.0
    },
    "trial": false,
@@ -42,7 +42,7 @@
    "department_why": "exchange not authoritative: sample binds but the desk measures no per-department denominator for it (None); reported, never spent; x compute policy (compute policy MEASURED from compute_policy.json: split {'exploitation': 0.6272, 'exploration': 0.2832, 'frontier': 0.0896} learned from survivors per hour, two-sided)",
    "archive_factor": 0.904,
    "auction_factor": 2.0,
-   "auction_why": "auction: department discovery cleared x2.00 for epoch 2026-12-06T00",
+   "auction_why": "auction: department discovery cleared x2.00 for epoch 2026-12-07T05",
    "engine_factor": 1.0,
    "engine_why": "engine registry: no share for leg 'alpha_evolution'; par",
    "meta_factor": 2.0,
@@ -209,7 +209,7 @@
    "leg": "hypgen_gbm_learner",
    "base_s": 180.0,
    "arms": [],
-   "at": "2026-12-07T02:46:26+00:00",
+   "at": "2026-12-07T05:37:38+00:00",
    "bandit_at": "2026-12-06T16:15:04.416103+00:00",
    "applied_s": 180,
    "factor": 1.0,
@@ -238,14 +238,14 @@
   "admitted": 0.0,
   "legs": {
    "alpha_evolution": {
-    "n_treated": 22,
+    "n_treated": 21,
     "n_control": 9,
     "mean_treated": 0.0,
     "mean_control": 0.0,
     "delta": 0.0,
     "t": 0.0,
     "verdict": "UNDECIDED",
-    "why": "Welch t=0.0 over 22 treated vs 9 held-out leg-runs in the last 14 days",
+    "why": "Welch t=0.0 over 21 treated vs 9 held-out leg-runs in the last 14 days",
     "window_d": 14.0
    },
    "deepen": {
