@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T00:19:23+00:00",
+ "at": "2026-12-07T00:34:22+00:00",
  "heavy": false,
  "components": {
   "miners": {
@@ -9,9 +9,9 @@
    "unmeasured": 55
   },
   "swarm": {
-   "total": 35,
-   "ok": 14,
-   "below": 20,
+   "total": 62,
+   "ok": 23,
+   "below": 38,
    "unmeasured": 1
   },
   "judge": {
@@ -33,10 +33,10 @@
    "unmeasured": 12
   },
   "data": {
-   "total": 77,
-   "ok": 53,
+   "total": 79,
+   "ok": 54,
    "below": 21,
-   "unmeasured": 3
+   "unmeasured": 4
   },
   "risk": {
    "total": 27,
@@ -45,10 +45,10 @@
    "unmeasured": 6
   },
   "ops": {
-   "total": 650,
-   "ok": 222,
-   "below": 129,
-   "unmeasured": 299
+   "total": 654,
+   "ok": 223,
+   "below": 131,
+   "unmeasured": 300
   }
  },
  "providers": {
@@ -89,20 +89,20 @@
    "repair": "needs the principal's key on the box (setx /M by name)"
   },
   "groq": {
-   "state": "COOLING",
-   "lit": 0,
-   "cooling": 4,
-   "ok_calls": 834,
-   "day_calls": 565,
-   "reason": "DARK: model no longer listed by the provider (stale pin)",
-   "repair": "quota: successor slots carry its calls until the window reopens"
+   "state": "LIT",
+   "lit": 1,
+   "cooling": 3,
+   "ok_calls": 934,
+   "day_calls": 12,
+   "reason": "",
+   "repair": "none needed"
   },
   "cloudflare": {
    "state": "LIT",
    "lit": 19,
    "cooling": 1,
-   "ok_calls": 34,
-   "day_calls": 13,
+   "ok_calls": 40,
+   "day_calls": 7,
    "reason": "",
    "repair": "none needed"
   },
@@ -237,7 +237,7 @@
   {
    "key": "row:book_fresh.fusion",
    "component": "execution",
-   "what": "book_fresh.fusion = 2567.1 (target <= 120 min)",
+   "what": "book_fresh.fusion = 2583.1 (target <= 120 min)",
    "why": "age in minutes",
    "repair": "Claude fix runs: 4",
    "elog_bp_day": 29.94,
@@ -247,8 +247,8 @@
   {
    "key": "row:box.disk_queue",
    "component": "risk",
-   "what": "box.disk_queue = {\"now\": 12.8431, \"mean_5m\": 21.529, \"p95_5m\": 34.1437, \"max_1h\": 1340.48, \"sec_per_xfer_5m\": 0.013, \"xfers_per_s_5m\": 16 (target <= 4.0 (5-min ",
-   "why": "ALARM: queue 21.529 > 4.0",
+   "what": "box.disk_queue = {\"now\": 32.8319, \"mean_5m\": 33.722, \"p95_5m\": 90.2535, \"max_1h\": 1340.48, \"sec_per_xfer_5m\": 0.019, \"xfers_per_s_5m\": 19 (target <= 4.0 (5-min ",
+   "why": "ALARM: queue 33.722 > 4.0",
    "repair": "Claude fix runs: 3",
    "elog_bp_day": 24.95,
    "detector": "watchdog:row",
@@ -258,7 +258,7 @@
    "key": "row:component.deploy-live",
    "component": "execution",
    "what": "component.deploy-live = {\"state\": \"idle\", \"last_output\": \"2026-12-05T19:14:09+00:00\"} (target producing)",
-   "why": "1743 min old; resealed on every landing; the QuantDeploy-Live task row covers the 5-min cadence",
+   "why": "1759 min old; resealed on every landing; the QuantDeploy-Live task row covers the 5-min cadence",
    "repair": "watchdog restarts exhausted or not applicable",
    "elog_bp_day": 14.97,
    "detector": "watchdog:row",
@@ -287,7 +287,7 @@
   {
    "key": "disk:free",
    "component": "risk",
-   "what": "disk free 9.06% < 15%",
+   "what": "disk free 9.2% < 15%",
    "why": "safe cleanup ran 3+ times and the disk is still below the guard: find what is growing (never evidence)",
    "repair": "watchdog restarts exhausted or not applicable",
    "elog_bp_day": 14.94,
@@ -328,7 +328,7 @@
    "key": "row:component.fusion-allocator",
    "component": "allocator",
    "what": "component.fusion-allocator = {\"state\": \"idle\", \"last_output\": \"2026-12-05T05:26:45+00:00\"} (target producing)",
-   "why": "2570 min old",
+   "why": "2586 min old",
    "repair": "watchdog restarts exhausted or not applicable",
    "elog_bp_day": 9.98,
    "detector": "watchdog:row",
@@ -338,7 +338,7 @@
  "detectors": {
   "provider": {
    "found": 27,
-   "confirmed": 31428,
+   "confirmed": 31623,
    "cleared": 14,
    "precision": 0.999,
    "stick_rate": 0.519
@@ -352,49 +352,49 @@
   },
   "coverage": {
    "found": 2,
-   "confirmed": 4296,
+   "confirmed": 4311,
    "cleared": 1,
    "precision": 0.999,
    "stick_rate": 0.5
   },
   "plan": {
    "found": 57,
-   "confirmed": 40428,
+   "confirmed": 40653,
    "cleared": 42,
    "precision": 0.999,
    "stick_rate": 0.737
   },
   "watchdog:row": {
-   "found": 3824,
-   "confirmed": 1750197,
-   "cleared": 3322,
+   "found": 3851,
+   "confirmed": 1757888,
+   "cleared": 3329,
    "precision": 0.998,
-   "stick_rate": 0.869
+   "stick_rate": 0.864
   },
   "watchdog:task": {
    "found": 290,
-   "confirmed": 33670,
+   "confirmed": 33835,
    "cleared": 279,
    "precision": 0.991,
    "stick_rate": 0.962
   },
   "watchdog:disk": {
    "found": 10,
-   "confirmed": 2680,
+   "confirmed": 2695,
    "cleared": 9,
    "precision": 0.996,
    "stick_rate": 0.9
   },
   "logsig": {
    "found": 88,
-   "confirmed": 16824,
+   "confirmed": 16959,
    "cleared": 79,
    "precision": 0.995,
    "stick_rate": 0.898
   },
   "asks": {
    "found": 5,
-   "confirmed": 13480,
+   "confirmed": 13555,
    "cleared": 0,
    "precision": 1.0,
    "stick_rate": 0.0
@@ -422,14 +422,14 @@
   },
   "regime": {
    "found": 1,
-   "confirmed": 2687,
+   "confirmed": 2702,
    "cleared": 0,
    "precision": 0.999,
    "stick_rate": 0.0
   },
   "tier1": {
    "found": 3,
-   "confirmed": 8061,
+   "confirmed": 8106,
    "cleared": 0,
    "precision": 1.0,
    "stick_rate": 0.0
@@ -457,21 +457,21 @@
   },
   "asia": {
    "found": 289,
-   "confirmed": 89778,
+   "confirmed": 90108,
    "cleared": 267,
    "precision": 0.997,
    "stick_rate": 0.924
   },
   "cadence": {
    "found": 65,
-   "confirmed": 20620,
+   "confirmed": 20980,
    "cleared": 41,
    "precision": 0.997,
    "stick_rate": 0.631
   },
   "producer": {
    "found": 6,
-   "confirmed": 3966,
+   "confirmed": 3981,
    "cleared": 5,
    "precision": 0.998,
    "stick_rate": 0.833
@@ -485,7 +485,7 @@
   },
   "paperclip": {
    "found": 1,
-   "confirmed": 1269,
+   "confirmed": 1284,
    "cleared": 0,
    "precision": 0.999,
    "stick_rate": 0.0
@@ -497,7 +497,7 @@
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=655/997, swarm=14/35, judge=66/99, allocator=23/32, execution=56/72, data=53/77, risk=11/27",
+   "why": "components with at least one measured scoreboard row: miners=655/997, swarm=23/62, judge=66/99, allocator=23/32, execution=56/72, data=54/79, risk=11/27",
    "gap": null
   },
   {
@@ -515,14 +515,14 @@
   {
    "metric": "sweeper.component.swarm",
    "value": {
-    "ok": 14,
-    "below": 20,
+    "ok": 23,
+    "below": 38,
     "unmeasured": 1
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "swarm.ideas_built; component.seat.-; component.seat.agentrouter; component.seat.cerebras; component.seat.cohere; component.seat.gemini",
-   "gap": 0.5714
+   "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.hcnsec; swarm.provider.huggingface; swarm.provider.mistral; swarm.provider.modelscope",
+   "gap": 0.6129
   },
   {
    "metric": "sweeper.component.judge",
@@ -563,14 +563,14 @@
   {
    "metric": "sweeper.component.data",
    "value": {
-    "ok": 53,
+    "ok": 54,
     "below": 21,
-    "unmeasured": 3
+    "unmeasured": 4
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "generator.calendar_and_seasonal_anomalies_turn_of_; generator.money_flow_factors_from_signed_tick_volu; generator.sakata_candlestick_patterns_as_systemati; producer.MT5-Hourly (tick features); producer.MT5-TickRecorder; producer.archive_tape",
-   "gap": 0.2727
+   "gap": 0.2658
   },
   {
    "metric": "sweeper.component.risk",
@@ -589,7 +589,7 @@
    "value": "2/14",
    "target": "14/14",
    "status": "BELOW",
-   "why": "live: cloudflare, groq | dark: agentrouter: needs the principal's key on the box (setx /M by name); cerebras: quota: successor slots carry its calls until the window reopens; cohere: kept disabled on terms; gemini: needs the principal's key on the box (setx /M by name); github_models: kept disabled on terms; groq: quota: successor slots carry its calls until the window reopens; hcnsec: needs the principal's key on the box (setx /M by name); huggingface: unknown; mistral: needs the principal's key on the box (setx /M by name); modelscope: needs the principal's key on the box (setx /M by name); nvidia: needs the principal's k",
+   "why": "live: cloudflare, groq | dark: agentrouter: needs the principal's key on the box (setx /M by name); cerebras: quota: successor slots carry its calls until the window reopens; cohere: kept disabled on terms; gemini: needs the principal's key on the box (setx /M by name); github_models: kept disabled on terms; hcnsec: needs the principal's key on the box (setx /M by name); huggingface: unknown; mistral: needs the principal's key on the box (setx /M by name); modelscope: needs the principal's key on the box (setx /M by name); nvidia: needs the principal's key on the box (setx /M by name); openrouter: needs the principal's key ",
    "gap": 0.8571
   },
   {
@@ -23471,7 +23471,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 21.5,
+   "value": 36.5,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -23518,5 +23518,5 @@
    "gap": null
   }
  ],
- "elapsed_s": 12.54
+ "elapsed_s": 17.81
 }

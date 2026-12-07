@@ -1,6 +1,6 @@
 {
   "schema": "box_state_flow/1",
-  "measured_at": "2026-12-06T17:31:40+00:00",
+  "measured_at": "2026-12-07T00:25:11+00:00",
   "stall_h": 3.0,
   "flow_rel": "desks/mt5/reports/BOX_STATE_FLOW.json",
   "published_paths": 156,
@@ -9,19 +9,19 @@
   "publisher_identity": "quant-box",
   "last_published_commit": "a301e334c2",
   "last_published_at": "2026-11-19T05:08:15+00:00",
-  "newest_local_state_at": "2026-12-06T17:31:37+00:00",
+  "newest_local_state_at": "2026-12-07T00:25:18+00:00",
   "local_commits_not_on_origin": 2005,
   "hooks_path": "C:\\opt\\quant\\ops\\githooks",
   "sync_log": {
     "readable": true,
     "last_success_line": null,
-    "last_refusal_line": "2026-12-06T18:26:06.6887871+01:00 SKIP report desks/mt5/reports/CERTIFICATE_CLOCK_LAW.json: 14,985,365 bytes exceeds the 4,194,304-byte cap for this wire",
-    "last_line": "2026-12-06T18:31:39.7272303+01:00 shadow state handed to the forge state stage (claude/box-state; fenced on origin/claude/llm-auto-upgrade-verify-gcjac3's tip): 129 path(s)"
+    "last_refusal_line": "2026-12-07T01:25:07.4838456+01:00 SKIP: another state-sync pass held Global\\MT5-StateSync-v1 for the full 2 min; this pass yields",
+    "last_line": "2026-12-07T01:25:07.4838456+01:00 SKIP: another state-sync pass held Global\\MT5-StateSync-v1 for the full 2 min; this pass yields"
   },
-  "published_age_h": 420.39,
-  "local_state_age_h": 0.0,
+  "published_age_h": 427.28,
+  "local_state_age_h": -0.0,
   "verdict": "STALLED",
-  "why": "local state is 0.0h old but origin's newest box-published state is 420.4h old -- delivery is broken, the desk is not idle",
+  "why": "local state is -0.0h old but origin's newest box-published state is 427.3h old -- delivery is broken, the desk is not idle",
   "page": {
     "sent": true,
     "reason": "verdict changed",
