@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T06:27:21+00:00",
+  "updated_at": "2026-12-07T07:01:59+00:00",
   "configured_sleeves": 2322,
   "represented_sleeves": 2322,
   "certified_sleeves_total": 6410,
@@ -12,17 +12,17 @@
   },
   "certified_non_exotic_total": 6410,
   "clock_rotation": {
-    "at": "2026-12-07T06:26:27+00:00",
+    "at": "2026-12-07T06:49:12+00:00",
     "n_clocks": 6102,
-    "reached_this_pass": 1644,
-    "rows_reached": 1644,
+    "reached_this_pass": 634,
+    "rows_reached": 634,
     "pass_complete": false,
     "never_evaluated": 0,
     "budget_s": 600.0,
-    "elapsed_s": 617.2,
-    "est_passes_per_full_rotation": 4,
-    "oldest_age_h": 11.901,
-    "median_age_h": 2.115,
+    "elapsed_s": 663.8,
+    "est_passes_per_full_rotation": 10,
+    "oldest_age_h": 8.522,
+    "median_age_h": 2.435,
     "next_cursor_symbol": "NZDCAD",
     "priority_source": "FORWARD_SLOT_RANKER.json at 2026-12-07T03:27:35.897801+00:00 (0 ranked clocks)",
     "excluded": {
@@ -34,7 +34,7 @@
     "rule": "stalest symbol first, never-evaluated first of all, ties by forward_slot_ranker rank; `last_attempt_at` is the cursor, so successive budgeted passes cover every clock; a clock deploys no capital and no gate is touched"
   },
   "clock_coverage": {
-    "at": "2026-12-07T05:19:33+00:00",
+    "at": "2026-12-07T06:52:13+00:00",
     "status": "GREEN",
     "n_certified": 13735,
     "n_owed": 6410,
@@ -57,9 +57,9 @@
       "PROMOTION CANDIDATE": 1107
     },
     "age_measured": 1624,
-    "median_age_days": 4.52,
+    "median_age_days": 4.544,
     "mature_14d_without_trade": 84,
-    "fresh_attempts": 539,
+    "fresh_attempts": 567,
     "naturally_inactive": 0,
     "suppressed_or_unproven": 1624,
     "suppressed_examples": [
@@ -113,105 +113,74 @@
   "errors": {
     "scalp_bar_refresh": "RuntimeError: no MT5 history source: C:/Program Files/Fusion Markets MetaTrader 5/terminal64.exe: initialize failed: (1, 'Success') | C:\\Program Files\\Fusion Markets MetaTrader 5\\terminal64.exe: initialize failed: (1, 'Success')"
   },
-  "seconds": 731.313,
+  "seconds": 1805.119,
   "stage_seconds": {
-    "scalp_bar_refresh": 36.4,
-    "external_state_reconcile": 1.2,
-    "legacy_shadow": 640.2,
-    "scalp_shadow": 5.4,
-    "qquant_shadow": 2.1,
-    "exotic_archive": 27.3,
-    "promoter": 0.0
+    "scalp_bar_refresh": 66.6,
+    "external_state_reconcile": 24.5,
+    "legacy_shadow": 950.5,
+    "scalp_shadow": 15.6,
+    "qquant_shadow": 3.0,
+    "exotic_archive": 36.1,
+    "promoter": 698.3
   },
   "engine_profile": {
-    "seconds": 638.3,
-    "rows_timed": 1644,
+    "seconds": 203.6,
+    "rows_timed": 9,
     "phase_seconds": {
-      "fetch": 598.2
+      "fetch": 155.9
     },
     "phase_calls": {
-      "fetch": 14
+      "fetch": 4
     },
     "reused": {},
     "family_seconds": {
-      "clock_transition": 348.2,
-      "formula": 140.0,
-      "overnight_gap_decay": 75.4,
-      "cross_asset_residual": 51.2,
-      "mass_screen_clock": 0.0,
-      "entry_conditioned": 0.0,
-      "relative_value": 0.0,
-      "macro_conditional": 0.0,
-      "mass_screen_cond": 0.0,
-      "jump": 0.0,
-      "joint_genome": 0.0
+      "formula": 69.0,
+      "clock_transition": 53.0,
+      "cross_asset_residual": 34.5,
+      "macro_conditional": 0.0
     },
     "chart_seconds": {
-      "H1": 189.4,
-      "M15": 170.8,
-      "M5": 142.7,
-      "M30": 112.0
+      "H1": 53.0,
+      "M5": 34.6,
+      "M15": 34.5,
+      "M30": 34.4
     },
     "slowest_rows": [
       {
-        "key": "NZDJPY.clock_transition.asia#hold_bars=1_label=broker_rollover_lead_bars=2_mode=out_of_session=asia_stamp_hour=0",
-        "seconds": 68.4
+        "key": "NZDCAD.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+        "seconds": 53.03
       },
       {
-        "key": "CADCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
-        "seconds": 62.93
+        "key": "NZDCAD.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 2], 3]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+        "seconds": 34.61
       },
       {
-        "key": "NZDJPY.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_side_mode=revert_ttl_bars=8",
-        "seconds": 51.1
+        "key": "NZDCAD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_side_mode=revert_ttl_bars=72",
+        "seconds": 34.46
       },
       {
-        "key": "NZDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-        "seconds": 50.6
+        "key": "EURGBP.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+        "seconds": 34.42
       },
       {
-        "key": "CADCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-        "seconds": 40.95
+        "key": "NZDCAD.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['add', 'spread', 'spread']_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+        "seconds": 0.01
       },
       {
-        "key": "NZDCAD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-        "seconds": 39.89
+        "key": "NZDCAD.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=24_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 0.0
       },
       {
-        "key": "NZDCAD.clock_transition.asia@M30#entry_timing=delayed_execution_style=market_label=tokyo_open_session=asia_side=1_stamp_hour=0",
-        "seconds": 38.7
+        "key": "NZDCAD.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_session=ny_side_mode=revert_ttl_bars=72",
+        "seconds": 0.0
       },
       {
-        "key": "NZDCAD.overnight_gap_decay.asia#regime=high_vol_representation=cross_asset",
-        "seconds": 38.49
+        "key": "NZDCAD.macro_conditional.asia@M5",
+        "seconds": 0.0
       },
       {
-        "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-        "seconds": 37.47
-      },
-      {
-        "key": "NZDCHF.clock_transition.asia@M30#entry_timing=delayed_execution_style=market_label=tokyo_open_session=asia_side=1_stamp_hour=0",
-        "seconds": 37.29
-      },
-      {
-        "key": "NZDCHF.overnight_gap_decay.asia#selector=asia_session=asia",
-        "seconds": 36.85
-      },
-      {
-        "key": "NZDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-        "seconds": 34.03
-      },
-      {
-        "key": "NZDJPY.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-        "seconds": 33.51
-      },
-      {
-        "key": "NZDJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-        "seconds": 32.9
-      },
-      {
-        "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-        "seconds": 1.42
+        "key": "NZDCAD.macro_conditional.asia@M5#session=ny",
+        "seconds": 0.0
       }
     ]
   },
