@@ -104,7 +104,7 @@
     "bar_file_present": true
   },
   "last_run": "2026-12-07",
-  "updated_at": "2026-12-07T15:03:35+00:00",
+  "updated_at": "2026-12-07T15:19:12+00:00",
   "configured_sleeves": 6166,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -45252,39 +45252,93 @@
     "bar_file_present": true
   },
   "engine_pass": {
-    "started_at": "2026-12-07T14:53:08+00:00",
-    "rows_reached": 1,
+    "started_at": "2026-12-07T15:17:06+00:00",
+    "rows_reached": 22,
     "rows": 6166,
     "complete": false,
-    "budget_s": 600.0,
-    "budget_exhausted": true,
-    "finished_at": "2026-12-07T15:03:35+00:00",
     "profile": {
-      "seconds": 2540.9,
-      "rows_timed": 1,
+      "seconds": 231.1,
+      "rows_timed": 22,
       "phase_seconds": {
-        "backtest": 0.0,
-        "fetch": 19.7,
-        "resolve": 0.1,
-        "signals": 3.4
+        "backtest": 0.1,
+        "fetch": 0.4,
+        "resolve": 0.0,
+        "signals": 1.6
       },
       "phase_calls": {
-        "backtest": 1,
+        "backtest": 6,
         "fetch": 1,
-        "resolve": 1,
-        "signals": 1
+        "resolve": 22,
+        "signals": 22
       },
       "reused": {},
       "family_seconds": {
-        "entry_conditioned": 121.8
+        "formula": 105.2,
+        "entry_conditioned": 17.8
       },
       "chart_seconds": {
-        "H1": 121.8
+        "H1": 123.1
       },
       "slowest_rows": [
         {
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 10.59
+        },
+        {
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 9.63
+        },
+        {
+          "key": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPMXN",
+          "seconds": 9.29
+        },
+        {
           "key": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=CADCHF",
-          "seconds": 121.8
+          "seconds": 8.56
+        },
+        {
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['delta', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 7.71
+        },
+        {
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 7.1
+        },
+        {
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['delta', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 6.8
+        },
+        {
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 6.73
+        },
+        {
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 6.03
+        },
+        {
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 5.67
+        },
+        {
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 4.61
+        },
+        {
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 4.44
+        },
+        {
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 4.32
+        },
+        {
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 4.16
+        },
+        {
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 4.09
         }
       ]
     }
@@ -49770,7 +49824,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -49778,13 +49832,13 @@
     "forward_start": "2026-12-03T00:57:34.285827+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-    "last_error_at": "2026-12-06T21:02:18+00:00",
-    "last_attempt_at": "2026-12-07T07:19:54.819818+00:00",
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-07T15:18:23+00:00",
+    "last_attempt_at": "2026-12-07T15:18:23+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T07:19:54+00:00"
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-07T15:18:23+00:00"
     },
     "bars_wanted": {
       "symbol": "NZDCAD",
@@ -52288,7 +52342,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -52296,13 +52350,13 @@
     "forward_start": "2026-12-03T00:57:34.285997+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-    "last_error_at": "2026-12-06T21:01:57+00:00",
-    "last_attempt_at": "2026-12-07T07:19:54.801954+00:00",
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-07T15:17:39+00:00",
+    "last_attempt_at": "2026-12-07T15:17:39+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T07:19:54+00:00"
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-07T15:17:39+00:00"
     },
     "bars_wanted": {
       "symbol": "NZDCAD",
@@ -55967,21 +56021,21 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "forward_start": "2026-12-03T00:57:34.286265+00:00",
-    "spread_basis": "fill_hour_01",
-    "spread_pts_charged": 3.0,
-    "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-    "last_error_at": "2026-12-06T21:02:06+00:00",
-    "last_attempt_at": "2026-12-07T07:19:54.808112+00:00",
+    "spread_basis": "fill_hour_06",
+    "spread_pts_charged": 2.0,
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-07T15:17:54+00:00",
+    "last_attempt_at": "2026-12-07T15:17:54+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T07:19:54+00:00"
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-07T15:17:54+00:00"
     },
     "bars_wanted": {
       "symbol": "NZDCAD",
@@ -59913,7 +59967,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -59921,13 +59975,13 @@
     "forward_start": "2026-12-03T00:57:34.286538+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-    "last_error_at": "2026-12-06T22:44:38+00:00",
-    "last_attempt_at": "2026-12-07T07:19:54.867256+00:00",
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-07T15:18:58+00:00",
+    "last_attempt_at": "2026-12-07T15:18:58+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T07:19:54+00:00"
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-07T15:18:58+00:00"
     },
     "bars_wanted": {
       "symbol": "NZDCAD",
@@ -88053,16 +88107,16 @@
     "bar_file_present": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.39328564705882957,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-07 01:00:00+00:00",
+    "last_entry": "2026-12-07 01:00:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 74 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 74 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-05T19:35:14+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
@@ -88086,35 +88140,41 @@
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
+    "exp_r": 0.39328564705882957,
     "days_active": 1,
     "n_historical": 74,
     "broker_offset_h": 0.0,
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T07:19:54+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-07T15:19:12+00:00"
     },
     "sleeve_id": "dd6ef5efb8bf9d269df7",
-    "last_attempt_at": "2026-12-07T07:19:54.873344+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
+    "last_attempt_at": "2026-12-07T15:19:12+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "sum_r2": 0.15467360018248225,
+    "r_tail": [
+      [
+        "2026-12-07 01:00",
+        0.3933
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
@@ -97083,7 +97143,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -97091,13 +97151,13 @@
     "forward_start": "2026-12-03T00:57:34.289114+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-    "last_error_at": "2026-12-06T21:02:31+00:00",
-    "last_attempt_at": "2026-12-07T07:19:54.828494+00:00",
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-07T15:18:49+00:00",
+    "last_attempt_at": "2026-12-07T15:18:49+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T07:19:54+00:00"
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-07T15:18:49+00:00"
     },
     "bars_wanted": {
       "symbol": "NZDCAD",
@@ -119015,7 +119075,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -119023,13 +119083,13 @@
     "forward_start": "2026-12-03T00:57:34.291160+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-    "last_error_at": "2026-12-06T21:02:00+00:00",
-    "last_attempt_at": "2026-12-07T07:19:54.805811+00:00",
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-07T15:17:45+00:00",
+    "last_attempt_at": "2026-12-07T15:17:45+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T07:19:54+00:00"
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-07T15:17:45+00:00"
     },
     "bars_wanted": {
       "symbol": "NZDCAD",
@@ -141016,7 +141076,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-07T15:03:35+00:00"
+      "at": "2026-12-07T15:17:18+00:00"
     },
     "certificate_drift": true,
     "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
@@ -144210,7 +144270,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -144218,13 +144278,13 @@
     "forward_start": "2026-12-03T00:57:34.293516+00:00",
     "spread_basis": "fill_hour_03",
     "spread_pts_charged": 2.0,
-    "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-    "last_error_at": "2026-12-06T21:02:25+00:00",
-    "last_attempt_at": "2026-12-07T07:19:54.825195+00:00",
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-07T15:18:39+00:00",
+    "last_attempt_at": "2026-12-07T15:18:39+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T07:19:54+00:00"
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-07T15:18:39+00:00"
     },
     "bars_wanted": {
       "symbol": "NZDCAD",
@@ -151767,7 +151827,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-07T14:06:40+00:00"
+      "at": "2026-12-07T15:17:27+00:00"
     },
     "certificate_drift": true,
     "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
@@ -153211,7 +153271,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -153219,13 +153279,13 @@
     "forward_start": "2026-12-03T00:57:34.294138+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-    "last_error_at": "2026-12-06T21:02:21+00:00",
-    "last_attempt_at": "2026-12-07T07:19:54.821181+00:00",
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-07T15:18:27+00:00",
+    "last_attempt_at": "2026-12-07T15:18:27+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T07:19:54+00:00"
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-07T15:18:27+00:00"
     },
     "bars_wanted": {
       "symbol": "NZDCAD",
@@ -155627,34 +155687,33 @@
     "bar_file_present": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 2,
-    "cum_r": -1.5228788130942592,
+    "n": 3,
+    "cum_r": -1.1295931660354297,
     "max_dd_r": -0.4593986784141275,
     "first_entry": "2026-12-03 01:00:00+00:00",
-    "last_entry": "2026-12-04 01:00:00+00:00",
+    "last_entry": "2026-12-07 01:00:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "2 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "3 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-03T00:57:34.294298+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "n_historical": 78,
     "broker_offset_h": 0.0,
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T07:19:54+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-07T15:19:09+00:00"
     },
     "sleeve_id": "f4dacab1fa1bd62fbb7d",
-    "last_attempt_at": "2026-12-07T07:19:54.872261+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
+    "last_attempt_at": "2026-12-07T15:19:09+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": -0.7614394065471296,
-    "sum_r2": 1.342037142587918,
+    "exp_r": -0.37653105534514325,
+    "sum_r2": 1.4967107427704003,
     "r_tail": [
       [
         "2026-12-03 01:00",
@@ -155663,23 +155722,27 @@
       [
         "2026-12-04 01:00",
         -0.4594
+      ],
+      [
+        "2026-12-07 01:00",
+        0.3933
       ]
     ],
     "entry_hours": {
-      "1": 2
+      "1": 3
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 3,
-    "forward_t": -2.521,
+    "days_active": 4,
+    "forward_t": -0.891,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 2,
+    "e_n": 3,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 2/20 trades",
+    "e_status": "UNMEASURED: 3/20 trades",
     "promoted_instant": true,
     "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -173675,21 +173738,21 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "forward_start": "2026-12-03T00:57:34.295629+00:00",
-    "spread_basis": "fill_hour_01",
-    "spread_pts_charged": 3.0,
-    "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-    "last_error_at": "2026-12-06T21:02:03+00:00",
-    "last_attempt_at": "2026-12-07T07:19:54.806941+00:00",
+    "spread_basis": "fill_hour_06",
+    "spread_pts_charged": 2.0,
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-07T15:17:49+00:00",
+    "last_attempt_at": "2026-12-07T15:17:49+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T07:19:54+00:00"
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-07T15:17:49+00:00"
     },
     "bars_wanted": {
       "symbol": "NZDCAD",
@@ -203452,16 +203515,16 @@
     "bar_file_present": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.11093270588232892,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-07 01:00:00+00:00",
+    "last_entry": "2026-12-07 01:00:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 80 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 80 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-05T17:20:16+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
@@ -203485,35 +203548,41 @@
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
+    "exp_r": 0.11093270588232892,
     "days_active": 1,
     "n_historical": 80,
     "broker_offset_h": 0.0,
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T07:19:54+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-07T15:19:03+00:00"
     },
     "sleeve_id": "2c32819d5df0f6edb06e",
-    "last_attempt_at": "2026-12-07T07:19:54.869126+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
+    "last_attempt_at": "2026-12-07T15:19:03+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "sum_r2": 0.012306065234375295,
+    "r_tail": [
+      [
+        "2026-12-07 01:00",
+        0.1109
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -207420,21 +207489,21 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "forward_start": "2026-12-03T00:57:34.297926+00:00",
-    "spread_basis": "fill_hour_01",
-    "spread_pts_charged": 3.0,
-    "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-    "last_error_at": "2026-12-06T21:02:09+00:00",
-    "last_attempt_at": "2026-12-07T07:19:54.814911+00:00",
+    "spread_basis": "fill_hour_06",
+    "spread_pts_charged": 2.0,
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-07T15:17:59+00:00",
+    "last_attempt_at": "2026-12-07T15:17:59+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T07:19:54+00:00"
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-07T15:17:59+00:00"
     },
     "bars_wanted": {
       "symbol": "NZDCAD",
@@ -212275,22 +212344,22 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_REPLICATION_MISMATCH: an independent rebuild from the written spec disagrees with the desk's implementation (Sharpe SIGN disagrees: recorded +0.282, rebuilt -1.113)",
     "forward_start": "2026-12-03T00:57:34.299459+00:00",
-    "spread_basis": "fill_hour_04",
+    "spread_basis": "fill_hour_03",
     "spread_pts_charged": 2.0,
-    "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-    "last_error_at": "2026-12-06T21:02:23+00:00",
-    "last_attempt_at": "2026-12-07T07:19:54.823315+00:00",
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-07T15:18:35+00:00",
+    "last_attempt_at": "2026-12-07T15:18:35+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T07:19:54+00:00"
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-07T15:18:35+00:00"
     },
     "bars_wanted": {
       "symbol": "NZDCAD",
@@ -231071,7 +231140,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -231079,13 +231148,13 @@
     "forward_start": "2026-12-03T00:57:34.300781+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-    "last_error_at": "2026-12-06T22:44:27+00:00",
-    "last_attempt_at": "2026-12-07T07:19:54.863744+00:00",
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-07T15:18:55+00:00",
+    "last_attempt_at": "2026-12-07T15:18:55+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T07:19:54+00:00"
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-07T15:18:55+00:00"
     },
     "bars_wanted": {
       "symbol": "NZDCAD",
@@ -244813,7 +244882,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -244821,13 +244890,13 @@
     "forward_start": "2026-12-03T00:57:34.301769+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-    "last_error_at": "2026-12-06T21:02:15+00:00",
-    "last_attempt_at": "2026-12-07T07:19:54.818026+00:00",
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-07T15:18:14+00:00",
+    "last_attempt_at": "2026-12-07T15:18:14+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T07:19:54+00:00"
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-07T15:18:14+00:00"
     },
     "bars_wanted": {
       "symbol": "NZDCAD",
@@ -253314,7 +253383,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -253322,13 +253391,13 @@
     "forward_start": "2026-12-03T00:57:34.302599+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-    "last_error_at": "2026-12-06T21:02:28+00:00",
-    "last_attempt_at": "2026-12-07T07:19:54.826991+00:00",
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-07T15:18:45+00:00",
+    "last_attempt_at": "2026-12-07T15:18:45+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T07:19:54+00:00"
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-07T15:18:45+00:00"
     },
     "bars_wanted": {
       "symbol": "NZDCAD",
@@ -253504,7 +253573,7 @@
     "last_entry": null,
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 35 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-05T17:37:40+00:00",
@@ -253535,13 +253604,12 @@
     "n_historical": 35,
     "broker_offset_h": 0.0,
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T07:19:54+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-07T15:19:06+00:00"
     },
     "sleeve_id": "38c724e98099e29a0efd",
-    "last_attempt_at": "2026-12-07T07:19:54.870966+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
+    "last_attempt_at": "2026-12-07T15:19:06+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
@@ -289975,7 +290043,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -289983,13 +290051,13 @@
     "forward_start": "2026-12-03T00:57:34.309240+00:00",
     "spread_basis": "fill_hour_02",
     "spread_pts_charged": 2.0,
-    "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-    "last_error_at": "2026-12-06T21:01:55+00:00",
-    "last_attempt_at": "2026-12-07T07:19:54.797360+00:00",
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-07T15:17:33+00:00",
+    "last_attempt_at": "2026-12-07T15:17:33+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T07:19:54+00:00"
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-07T15:17:33+00:00"
     },
     "bars_wanted": {
       "symbol": "NZDCAD",
@@ -310397,7 +310465,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -310405,13 +310473,13 @@
     "forward_start": "2026-12-03T00:57:34.311050+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-    "last_error_at": "2026-12-06T21:02:12+00:00",
-    "last_attempt_at": "2026-12-07T07:19:54.816654+00:00",
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-07T15:18:08+00:00",
+    "last_attempt_at": "2026-12-07T15:18:08+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T07:19:54+00:00"
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-07T15:18:08+00:00"
     },
     "bars_wanted": {
       "symbol": "NZDCAD",
