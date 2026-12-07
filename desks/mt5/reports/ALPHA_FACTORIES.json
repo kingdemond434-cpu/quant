@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T09:01:36+00:00",
+ "generated_at": "2026-12-07T09:08:49+00:00",
  "window_h": 24.0,
  "stale_after_h": 26.0,
  "generators": {
@@ -68,31 +68,31 @@
    "name": "gplearn genetic factor mining",
    "carrier": "research/alpha_factories.py",
    "status": "LIVE",
-   "cells_24h": 307,
+   "cells_24h": 310,
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-07T08:01:45+00:00",
+   "last_run": "2026-12-07T09:06:05+00:00",
    "last_status": "RAN",
-   "last_cells": 13,
+   "last_cells": 3,
    "pass_status": "RAN",
-   "trials_charged": 13,
-   "symbols_this_pass": 3
+   "trials_charged": 3,
+   "symbols_this_pass": 1
   },
   "alphagen": {
    "name": "AlphaGen RL formula generator",
    "carrier": "research/alpha_factories.py",
    "status": "LIVE",
-   "cells_24h": 666,
+   "cells_24h": 706,
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-07T08:06:41+00:00",
+   "last_run": "2026-12-07T09:08:49+00:00",
    "last_status": "RAN",
-   "last_cells": 30,
+   "last_cells": 40,
    "pass_status": "RAN",
-   "trials_charged": 30,
-   "symbols_this_pass": 3
+   "trials_charged": 40,
+   "symbols_this_pass": 4
   },
   "alphalens": {
    "name": "alphalens factor tearsheets",
@@ -102,7 +102,7 @@
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-07T08:06:41+00:00",
+   "last_run": "2026-12-07T09:08:49+00:00",
    "last_status": "RAN",
    "last_cells": 0,
    "pass_status": "RAN",
@@ -110,7 +110,7 @@
    "symbols_this_pass": 0,
    "not_a_generator": true,
    "tearsheets": 43,
-   "median_abs_ic_h8": 0.07261,
+   "median_abs_ic_h8": 0.02749,
    "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen",
    "why_native": "alphalens-reloaded 0.5.1 not installed: its dry run adds 28 packages incl. a wrapt 2.6.0 pre-release to the trading box's interpreter"
   },
@@ -130,11 +130,11 @@
  },
  "verdict_scan": {
   "status": "OK",
-  "bytes_read": 199945,
-  "offset": 711801535,
-  "size": 711801535,
+  "bytes_read": 61206,
+  "offset": 711863117,
+  "size": 711863117,
   "caught_up": true,
-  "ledger_last_verdict_at": "2026-12-07T08:12:41+00:00"
+  "ledger_last_verdict_at": "2026-12-07T09:08:35+00:00"
  },
  "rule": "written by the generator legs themselves at the end of each pass; survivors credited only through the exact graph_id of a donated cell"
 }
