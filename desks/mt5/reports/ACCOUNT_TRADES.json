@@ -1,35 +1,37 @@
 {
- "generated_utc": "2026-12-07T22:16:27+00:00",
- "at": "2026-12-07T22:16:27+00:00",
+ "generated_utc": "2026-12-07T22:31:38+00:00",
+ "at": "2026-12-07T22:31:38+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
   "e8": {
    "status": "MEASURED",
-   "deals_24h": 4,
-   "deals_7d": 7,
-   "deals_30d": 7,
-   "last_deal_utc": "2026-12-07T19:51:28+00:00",
+   "deals_24h": 5,
+   "deals_7d": 8,
+   "deals_30d": 8,
+   "last_deal_utc": "2026-12-07T22:31:27+00:00",
    "last_deal": {
-    "symbol": "AUDNZD",
+    "symbol": "EURAUD",
     "lane": "e8_sleeve",
-    "side": "buy",
+    "side": "sell",
     "volume": 0.01,
-    "r_multiple": -0.9907
+    "r_multiple": null
    },
-   "days_since_last_deal": 0.1,
+   "days_since_last_deal": 0.0,
    "symbols_30d": [
     "AUDNZD",
+    "EURAUD",
     "EURCAD",
     "GBPJPY",
     "NZDCAD",
     "NZDJPY",
     "XAUUSD"
    ],
-   "edges_30d": 6,
+   "edges_30d": 7,
    "edge_keys_30d": [
     "e8_gold:XAUUSD:buy",
     "e8_sleeve:AUDNZD:buy",
+    "e8_sleeve:EURAUD:sell",
     "e8_sleeve:EURCAD:buy",
     "e8_sleeve:GBPJPY:buy",
     "e8_sleeve:NZDCAD:buy",
@@ -51,7 +53,7 @@
     "volume": 0.2,
     "r_multiple": 0.1759
    },
-   "days_since_last_deal": 0.11,
+   "days_since_last_deal": 0.13,
    "symbols_30d": [
     "EURGBP",
     "XAUUSD"
@@ -72,17 +74,17 @@
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-07T22:16:27+00:00",
+   "measured_at": "2026-12-07T22:31:38+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
-   "last_deal_utc": "2026-12-07T19:51:28+00:00",
-   "deals_24h": 4,
-   "deals_7d": 7,
-   "deals_30d": 7
+   "last_deal_utc": "2026-12-07T22:31:27+00:00",
+   "deals_24h": 5,
+   "deals_7d": 8,
+   "deals_30d": 8
   },
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-07T22:16:27+00:00",
+   "measured_at": "2026-12-07T22:31:38+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-07T19:31:04+00:00",
    "deals_24h": 1,
