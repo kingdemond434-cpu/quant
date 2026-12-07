@@ -1,38 +1,39 @@
 {
+ "status": "STALLED",
  "reason": "died_unrecorded",
- "detail": "sweep pid 35512 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 48s old in phase build_shards: it was killed from outside (OOM, reboot, hand kill) before it could record why",
- "stalled_utc": "2026-12-05T08:59:55+00:00",
- "pid": 35512,
+ "detail": "sweep pid 30396 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 370s old in phase build_shards: it was killed from outside (OOM, reboot, hand kill) before it could record why",
+ "stalled_utc": "2026-12-07T14:01:42+00:00",
+ "pid": 30396,
  "phase": "build_shards",
  "shard": null,
  "last_progress": {
-  "beat_utc": "2026-12-05T08:59:08+00:00",
+  "beat_utc": "2026-12-07T13:55:32+00:00",
   "phase": "build_shards",
-  "phase_elapsed_s": 2779.4,
+  "phase_elapsed_s": 950.4,
   "shards": {
    "phase": "build",
-   "total": 18,
+   "total": 15,
    "done": 7,
    "failed": 0,
-   "running": 3,
+   "running": 8,
    "stalled": 0,
    "slow": 0,
    "retrying": 0,
-   "shard_slow_s": 64800.0,
+   "shard_slow_s": 42781.5,
    "shard_idle_kill_s": 1800.0,
-   "wave_started_utc": "2026-12-05T08:12:49+00:00"
+   "wave_started_utc": "2026-12-07T13:39:42+00:00"
   },
   "tree": {
-   "procs": 7,
-   "rss_mb": 11716.2,
-   "cpu_s": 3236.0
+   "procs": 17,
+   "rss_mb": 14922.1,
+   "cpu_s": 2631.6
   },
-  "last_progress_utc": "2026-12-05T08:59:08+00:00",
+  "last_progress_utc": "2026-12-07T13:55:32+00:00",
   "idle_s": 0.0
  },
  "wall_profile": null,
  "counts_toward_widening": false,
- "lost_s": 4214.0,
+ "lost_s": 2230.0,
  "kill": null,
  "restored_from_merge_snapshot": [],
  "lock": "LOCKED",
@@ -586,6 +587,45 @@
    "lost_s": 4214.0,
    "kill": null,
    "restored_from_merge_snapshot": []
+  },
+  {
+   "status": "STALLED",
+   "reason": "died_unrecorded",
+   "detail": "sweep pid 30396 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 370s old in phase build_shards: it was killed from outside (OOM, reboot, hand kill) before it could record why",
+   "stalled_utc": "2026-12-07T14:01:42+00:00",
+   "pid": 30396,
+   "phase": "build_shards",
+   "shard": null,
+   "last_progress": {
+    "beat_utc": "2026-12-07T13:55:32+00:00",
+    "phase": "build_shards",
+    "phase_elapsed_s": 950.4,
+    "shards": {
+     "phase": "build",
+     "total": 15,
+     "done": 7,
+     "failed": 0,
+     "running": 8,
+     "stalled": 0,
+     "slow": 0,
+     "retrying": 0,
+     "shard_slow_s": 42781.5,
+     "shard_idle_kill_s": 1800.0,
+     "wave_started_utc": "2026-12-07T13:39:42+00:00"
+    },
+    "tree": {
+     "procs": 17,
+     "rss_mb": 14922.1,
+     "cpu_s": 2631.6
+    },
+    "last_progress_utc": "2026-12-07T13:55:32+00:00",
+    "idle_s": 0.0
+   },
+   "wall_profile": null,
+   "counts_toward_widening": false,
+   "lost_s": 2230.0,
+   "kill": null,
+   "restored_from_merge_snapshot": []
   }
  ],
  "missed_growth": [
@@ -780,9 +820,20 @@
    "reason": "died_unrecorded",
    "lost_s": 4214.0,
    "why": "sweep pid 35512 died_unrecorded: sweep pid 35512 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 48s old in phase build_shards: it was killed from outside (OOM, reboot, hand kill) bef. Every unfinished shard is re-planned by the next sweep, so this wall bought no verdict; its E[log W] price is not measured"
+  },
+  {
+   "day": "2026-12-07",
+   "at": "2026-12-07T14:01:42+00:00",
+   "rail": "gauntlet_watchdog",
+   "kind": "opportunity_cost",
+   "value": null,
+   "verdict": "UNMEASURED",
+   "units": "judge wall-seconds discarded",
+   "reason": "died_unrecorded",
+   "lost_s": 2230.0,
+   "why": "sweep pid 30396 died_unrecorded: sweep pid 30396 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 370s old in phase build_shards: it was killed from outside (OOM, reboot, hand kill) be. Every unfinished shard is re-planned by the next sweep, so this wall bought no verdict; its E[log W] price is not measured"
   }
  ],
  "last_clear_utc": "2026-12-07T13:18:17+00:00",
- "next_run": "starts fresh: the sealed protocol re-plans every unfinished shard's cells; nothing from the stalled run was marked judged",
- "status": "CLEAR"
+ "next_run": "starts fresh: the sealed protocol re-plans every unfinished shard's cells; nothing from the stalled run was marked judged"
 }

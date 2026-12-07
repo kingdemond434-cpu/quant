@@ -3,7 +3,7 @@
  "idea_row": 225,
  "report_only": true,
  "veto_wired": false,
- "generated_at_utc": "2026-12-07T06:59:01+00:00",
+ "generated_at_utc": "2026-12-07T13:40:04+00:00",
  "bar_clock": "broker (NY+7)",
  "bar_clock_note": "bar and leg timestamps are broker wall-clock (NY+7), not UTC",
  "login_fence": "libs.ops.login_fence.is_login_key",
@@ -25,9 +25,9 @@
   "XAUUSD": {
    "symbol": "XAUUSD",
    "clock": "broker (NY+7)",
-   "first_bar_broker": "2026-11-16T07:28",
-   "last_bar_broker": "2026-12-04T23:45",
-   "n_bars": 20000,
+   "first_bar_broker": "2026-11-16T21:41",
+   "last_bar_broker": "2026-12-07T15:32",
+   "n_bars": 20032,
    "rows_truncated_to_budget": false,
    "n_z": 0,
    "scale_floor_share": "UNMEASURED",
@@ -43,29 +43,29 @@
    "symbol": "EURUSD",
    "clock": "broker (NY+7)",
    "first_bar_broker": "2026-08-27T13:59",
-   "last_bar_broker": "2026-12-04T18:54",
-   "n_bars": 102069,
+   "last_bar_broker": "2026-12-07T15:30",
+   "n_bars": 103302,
    "rows_truncated_to_budget": false,
-   "n_z": 73313,
+   "n_z": 74546,
    "scale_floor_share": 0.9976,
    "spread_points_median": 0.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 71558,
-    "spearman_z_vs_range": -0.0065,
+    "n_pairs": 72776,
+    "spearman_z_vs_range": -0.007,
     "by_z_bucket": {
      "z<1": {
-      "n": 71457,
-      "mean_range_bps": 5.1
+      "n": 72671,
+      "mean_range_bps": 5.091
      },
      "1<=z<2": {
-      "n": 45,
-      "mean_range_bps": 3.143
+      "n": 46,
+      "mean_range_bps": 3.173
      },
      "z>=2": {
-      "n": 56,
-      "mean_range_bps": 2.829
+      "n": 59,
+      "mean_range_bps": 2.891
      }
     },
     "min_bucket": 30
@@ -75,29 +75,29 @@
    "symbol": "USDJPY",
    "clock": "broker (NY+7)",
    "first_bar_broker": "2026-08-27T18:03",
-   "last_bar_broker": "2026-12-04T23:57",
-   "n_bars": 102137,
+   "last_bar_broker": "2026-12-07T15:32",
+   "n_bars": 103065,
    "rows_truncated_to_budget": false,
-   "n_z": 73381,
-   "scale_floor_share": 0.9622,
+   "n_z": 74309,
+   "scale_floor_share": 0.9619,
    "spread_points_median": 0.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 71981,
-    "spearman_z_vs_range": -0.0092,
+    "n_pairs": 72890,
+    "spearman_z_vs_range": -0.0084,
     "by_z_bucket": {
      "z<1": {
-      "n": 70951,
-      "mean_range_bps": 5.579
+      "n": 71851,
+      "mean_range_bps": 5.571
      },
      "1<=z<2": {
-      "n": 685,
-      "mean_range_bps": 4.238
+      "n": 689,
+      "mean_range_bps": 4.234
      },
      "z>=2": {
-      "n": 345,
-      "mean_range_bps": 3.947
+      "n": 350,
+      "mean_range_bps": 3.946
      }
     },
     "min_bucket": 30
@@ -107,29 +107,29 @@
    "symbol": "GBPUSD",
    "clock": "broker (NY+7)",
    "first_bar_broker": "2026-08-27T12:32",
-   "last_bar_broker": "2026-12-04T19:18",
-   "n_bars": 102247,
+   "last_bar_broker": "2026-12-07T15:31",
+   "n_bars": 103457,
    "rows_truncated_to_budget": false,
-   "n_z": 73491,
-   "scale_floor_share": 0.9737,
+   "n_z": 74701,
+   "scale_floor_share": 0.9732,
    "spread_points_median": 0.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 72023,
-    "spearman_z_vs_range": 0.0372,
+    "n_pairs": 73218,
+    "spearman_z_vs_range": 0.0391,
     "by_z_bucket": {
      "z<1": {
-      "n": 71470,
-      "mean_range_bps": 4.939
+      "n": 72653,
+      "mean_range_bps": 4.928
      },
      "1<=z<2": {
-      "n": 327,
-      "mean_range_bps": 2.728
+      "n": 334,
+      "mean_range_bps": 2.742
      },
      "z>=2": {
-      "n": 226,
-      "mean_range_bps": 2.551
+      "n": 231,
+      "mean_range_bps": 2.555
      }
     },
     "min_bucket": 30
@@ -198,5 +198,5 @@
   "spearman_zpre_vs_r": "UNMEASURED"
  },
  "status": "PARTIAL",
- "elapsed_s": 54.676
+ "elapsed_s": 124.173
 }
