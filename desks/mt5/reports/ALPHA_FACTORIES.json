@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T15:55:20+00:00",
+ "generated_at": "2026-12-07T17:01:48+00:00",
  "window_h": 24.0,
  "stale_after_h": 26.0,
  "generators": {
@@ -11,12 +11,12 @@
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-07T15:50:08+00:00",
+   "last_run": "2026-12-07T16:54:34+00:00",
    "last_status": "RAN",
-   "last_cells": 12,
+   "last_cells": 0,
    "formulas_testable": 100,
    "pass_status": "RAN",
-   "stop": "budget_spent"
+   "stop": "deadline_reserve"
   },
   "gtja191": {
    "name": "GTJA Alpha191 (\u56fd\u6cf0\u541b\u5b89)",
@@ -26,12 +26,12 @@
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-07T15:50:06+00:00",
+   "last_run": "2026-12-07T16:54:34+00:00",
    "last_status": "RAN",
-   "last_cells": 41,
+   "last_cells": 0,
    "formulas_testable": 140,
    "pass_status": "RAN",
-   "stop": "budget_spent"
+   "stop": "deadline_reserve"
   },
   "alpha158": {
    "name": "Qlib Alpha158",
@@ -41,12 +41,12 @@
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-07T15:50:08+00:00",
+   "last_run": "2026-12-07T16:54:34+00:00",
    "last_status": "RAN",
-   "last_cells": 47,
+   "last_cells": 0,
    "formulas_testable": 157,
    "pass_status": "RAN",
-   "stop": "budget_spent"
+   "stop": "deadline_reserve"
   },
   "alpha360": {
    "name": "Qlib Alpha360",
@@ -56,42 +56,42 @@
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-07T15:50:11+00:00",
+   "last_run": "2026-12-07T16:54:34+00:00",
    "last_status": "RAN",
    "last_cells": 0,
    "formulas_testable": 300,
    "pass_status": "RAN",
-   "stop": "budget_spent",
+   "stop": "deadline_reserve",
    "not_minted_because": "implemented and verified; not minted: its testable rows are raw lagged prices Qlib feeds to a learner (Ref($close, i)/$close, i = 1..59), not standalone signals; minting them would charge hundreds of trials on one lag structure"
   },
   "gplearn": {
    "name": "gplearn genetic factor mining",
    "carrier": "research/alpha_factories.py",
    "status": "LIVE",
-   "cells_24h": 242,
+   "cells_24h": 261,
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-07T15:55:20+00:00",
+   "last_run": "2026-12-07T16:58:21+00:00",
    "last_status": "RAN",
-   "last_cells": 7,
+   "last_cells": 19,
    "pass_status": "RAN",
-   "trials_charged": 7,
-   "symbols_this_pass": 2
+   "trials_charged": 19,
+   "symbols_this_pass": 4
   },
   "alphagen": {
    "name": "AlphaGen RL formula generator",
    "carrier": "research/alpha_factories.py",
    "status": "LIVE",
-   "cells_24h": 513,
+   "cells_24h": 543,
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-07T14:44:15+00:00",
+   "last_run": "2026-12-07T17:01:47+00:00",
    "last_status": "RAN",
-   "last_cells": 22,
+   "last_cells": 30,
    "pass_status": "RAN",
-   "trials_charged": 22,
+   "trials_charged": 30,
    "symbols_this_pass": 4
   },
   "alphalens": {
@@ -102,15 +102,15 @@
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-07T14:44:15+00:00",
+   "last_run": "2026-12-07T17:01:48+00:00",
    "last_status": "RAN",
    "last_cells": 0,
    "pass_status": "RAN",
    "trials_charged": null,
    "symbols_this_pass": 0,
    "not_a_generator": true,
-   "tearsheets": 46,
-   "median_abs_ic_h8": 0.02814,
+   "tearsheets": 59,
+   "median_abs_ic_h8": 0.06007,
    "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen",
    "why_native": "alphalens-reloaded 0.5.1 not installed: its dry run adds 28 packages incl. a wrapt 2.6.0 pre-release to the trading box's interpreter"
   },
@@ -129,7 +129,12 @@
   }
  },
  "verdict_scan": {
-  "status": "SKIPPED"
+  "status": "OK",
+  "bytes_read": 320372,
+  "offset": 716790565,
+  "size": 716790565,
+  "caught_up": true,
+  "ledger_last_verdict_at": "2026-12-07T16:59:21+00:00"
  },
  "rule": "written by the generator legs themselves at the end of each pass; survivors credited only through the exact graph_id of a donated cell"
 }
