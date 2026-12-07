@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 343.37,
- "generated_utc": "2026-12-06T23:28:07+00:00",
+ "elapsed_s": 8304.24,
+ "generated_utc": "2026-12-06T23:49:29+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -113,17 +113,14 @@
    "blocks_written": 2,
    "seats": {
     "deepseek": {
-     "compiled_rows": 166,
+     "compiled_rows": 0,
      "died_of": {
       "DEAD_DATA": 19,
       "DUPLICATE": 3,
       "EXOTIC_UNIVERSE": 21
      },
      "judged": 148,
-     "not_testable": {
-      "DEFAULTS_ONLY": 38,
-      "PROSE_ONLY": 8
-     },
+     "not_testable": {},
      "producer_keys": [
       "deepseek",
       "deepseek_cycle",
@@ -131,7 +128,7 @@
      ],
      "reach": "REACHING",
      "survived": 0,
-     "testable_rows": 120
+     "testable_rows": 0
     },
     "kimi_hunt": {
      "compiled_rows": 0,
@@ -186,10 +183,10 @@
   "near_miss": {
    "calls": 0,
    "exotic_untradable_set_aside": 0,
-   "parents": 28,
+   "parents": 1,
    "roster": "READ",
    "skipped": {
-    "budget": 25
+    "budget": 1
    }
   },
   "redundancy_critic": {
@@ -205,7 +202,7 @@
   },
   "translator": {
    "by_input": {
-    "compiler_prose": 703,
+    "compiler_prose": 210,
     "registry_sandbox": 1869,
     "sandbox_queue": 135
    },
@@ -213,18 +210,18 @@
    "dropped": {},
    "errors": [],
    "exotic_untradable_set_aside": 1222,
-   "inputs": 2707,
+   "inputs": 2214,
    "lake": "READ",
-   "llm_queue": 2665,
+   "llm_queue": 2172,
    "models": {},
-   "pending": 2665,
+   "pending": 2172,
    "registry": "READ"
   }
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 86,
-   "outputs": 84
+   "inputs": 88,
+   "outputs": 86
   },
   "math_proposer": {
    "dropped": 8,
@@ -233,7 +230,7 @@
    "proposals": 10
   },
   "near_miss": {
-   "inputs": 421,
+   "inputs": 422,
    "outputs": 26,
    "proposals": 26
   },
@@ -243,7 +240,7 @@
   },
   "translator": {
    "dropped": 80,
-   "inputs": 280127,
+   "inputs": 282299,
    "outputs": 1,
    "proposals": 2
   }
