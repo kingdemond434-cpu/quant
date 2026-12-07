@@ -1,28 +1,35 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
+                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is 0.0h old but origin\u0027s newest box-published state is 448.5h old -- delivery is broken, the desk is not idle | unpushed local commits: 2014 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-07T22:37:08.1713272+01:00 SKIP: another state-sync pass held Global\\MT5-StateSync-v1 for the full 2 min; this pass yields",
                     "ALERTS NOT ARMED: STALLED pages reach no one"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
                   "shadow_cycle.tree2.30448":  {
-                                                   "cpu":  1.15625,
-                                                   "at":  "2026-12-07T23:20:10.7829887+01:00"
+                                                   "cpu":  93.171875,
+                                                   "at":  "2026-12-07T23:50:08.4931953+01:00"
                                                },
-                  "external_gauntlet.tree2.11912":  {
-                                                        "cpu":  265.53125,
-                                                        "at":  "2026-12-07T23:20:10.7829887+01:00"
-                                                    }
+                  "moat_silver.tree2.6580":  {
+                                                 "cpu":  202.109375,
+                                                 "at":  "2026-12-07T23:50:08.4931953+01:00"
+                                             }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  112.5,
+    "free_gb":  100.7,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  35434,
+                   "free_phys_mb":  32028,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
+                                      {
+                                          "pid":  28512,
+                                          "name":  "run_sharded_gauntlet.py",
+                                          "commit_mb":  10049,
+                                          "rss_mb":  8778
+                                      },
                                       {
                                           "pid":  28284,
                                           "name":  "prop_challenge_allocator.py",
@@ -33,35 +40,29 @@
                                           "pid":  8248,
                                           "name":  "breadth_sweep.py",
                                           "commit_mb":  9122,
-                                          "rss_mb":  104
+                                          "rss_mb":  98
+                                      },
+                                      {
+                                          "pid":  30000,
+                                          "name":  "python.exe",
+                                          "commit_mb":  8820,
+                                          "rss_mb":  7602
                                       },
                                       {
                                           "pid":  19232,
                                           "name":  "alpha_breadth.py",
-                                          "commit_mb":  8691,
+                                          "commit_mb":  8690,
                                           "rss_mb":  98
                                       },
                                       {
-                                          "pid":  14940,
-                                          "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  8260,
-                                          "rss_mb":  7042
-                                      },
-                                      {
-                                          "pid":  23148,
-                                          "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  6447,
-                                          "rss_mb":  5216
-                                      },
-                                      {
-                                          "pid":  12744,
-                                          "name":  "research_tree.py",
-                                          "commit_mb":  5919,
-                                          "rss_mb":  33
+                                          "pid":  5364,
+                                          "name":  "terminal64.exe",
+                                          "commit_mb":  6005,
+                                          "rss_mb":  5187
                                       }
                                   ],
-                   "free_commit_mb":  104362
+                   "free_commit_mb":  99292
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-07T22:25:10.0828673Z"
+    "checked_at":  "2026-12-07T22:51:12.0088802Z"
 }
