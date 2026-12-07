@@ -1,12 +1,12 @@
 {
- "at": "2026-12-07T17:35:24+00:00",
+ "at": "2026-12-07T17:49:23+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=613/1008, swarm=29/66, judge=61/100, allocator=21/32, execution=58/72, data=49/80, risk=12/27",
+   "why": "components with at least one measured scoreboard row: miners=613/1008, swarm=28/66, judge=61/100, allocator=21/32, execution=59/72, data=49/80, risk=12/27",
    "gap": null
   },
   {
@@ -24,9 +24,9 @@
   {
    "metric": "sweeper.component.swarm",
    "value": {
-    "ok": 29,
+    "ok": 28,
     "below": 37,
-    "unmeasured": 0
+    "unmeasured": 1
    },
    "target": "0 below",
    "status": "BELOW",
@@ -42,7 +42,7 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "convert.cell_types_unsupported; verdicts_first_terminal.1h; convert.untestable_in; judge.testable_share; judge.build_core_utilisation; verdicts_first_terminal.24h",
+   "why": "convert.cell_types_unsupported; judge.idle_seconds_between_builds; verdicts_first_terminal.1h; convert.untestable_in; judge.testable_share; judge.build_core_utilisation",
    "gap": 0.32
   },
   {
@@ -60,14 +60,14 @@
   {
    "metric": "sweeper.component.execution",
    "value": {
-    "ok": 58,
-    "below": 3,
+    "ok": 59,
+    "below": 2,
     "unmeasured": 11
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "book_fresh.fusion; producer.release_identity; log_growth.ftmo.today",
-   "gap": 0.0417
+   "why": "book_fresh.fusion; producer.release_identity",
+   "gap": 0.0278
   },
   {
    "metric": "sweeper.component.data",
@@ -90,7 +90,7 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "box.disk_queue; disk.free_pct; optflow.fx_risk_reversal; producer.auto_disk_census; producer.auto_drawdown_alpha; producer.drawdown_alpha_miner",
+   "why": "disk.free_pct; optflow.fx_risk_reversal; box.disk_queue; producer.auto_disk_census; producer.auto_drawdown_alpha; producer.drawdown_alpha_miner",
    "gap": 0.3333
   },
   {
@@ -23160,7 +23160,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 27.5,
+   "value": 41.5,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -23184,8 +23184,8 @@
   },
   {
    "metric": "live_coverage.slots_traded_28d",
-   "value": "13/168",
-   "target": ">= 13/168 (rising)",
+   "value": "14/168",
+   "target": ">= 14/168 (rising)",
    "status": "OK",
    "why": "slots with a realised live/prop trade entered in the last 28 d -- 'covered' above counts ARMED sleeves (an H1 scanner is armed every hour), this counts what actually traded",
    "gap": null
@@ -23200,7 +23200,7 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 2.0,
+   "value": 1.0,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",
