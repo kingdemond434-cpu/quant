@@ -104,7 +104,7 @@
     "bar_file_present": true
   },
   "last_run": "2026-12-07",
-  "updated_at": "2026-12-07T16:13:47+00:00",
+  "updated_at": "2026-12-07T16:47:51+00:00",
   "configured_sleeves": 6173,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -45252,70 +45252,39 @@
     "bar_file_present": true
   },
   "engine_pass": {
-    "started_at": "2026-12-07T15:57:46+00:00",
-    "rows_reached": 8,
+    "started_at": "2026-12-07T16:37:00+00:00",
+    "rows_reached": 1,
     "rows": 6173,
     "complete": false,
     "budget_s": 600.0,
     "budget_exhausted": true,
-    "finished_at": "2026-12-07T16:13:47+00:00",
+    "finished_at": "2026-12-07T16:47:51+00:00",
     "profile": {
-      "seconds": 1398.6,
-      "rows_timed": 8,
+      "seconds": 1653.4,
+      "rows_timed": 1,
       "phase_seconds": {
-        "backtest": 27.7,
-        "fetch": 2.2,
-        "resolve": 0.0,
-        "signals": 2.1
+        "backtest": 0.0,
+        "fetch": 100.7,
+        "resolve": 4.8,
+        "signals": 9.7
       },
       "phase_calls": {
-        "backtest": 8,
-        "fetch": 4,
-        "resolve": 8,
-        "signals": 8
+        "backtest": 1,
+        "fetch": 1,
+        "resolve": 1,
+        "signals": 1
       },
       "reused": {},
       "family_seconds": {
-        "joint_genome": 471.9,
-        "entry_conditioned": 433.2,
-        "clock_transition": 53.3
+        "entry_conditioned": 473.1
       },
       "chart_seconds": {
-        "M5": 525.2,
-        "H1": 433.2
+        "H1": 473.1
       },
       "slowest_rows": [
         {
-          "key": "EURCHF.joint_genome.asia@M5#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
-          "seconds": 471.9
-        },
-        {
           "key": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=CADCHF",
-          "seconds": 433.16
-        },
-        {
-          "key": "AUDCHF.clock_transition.asia@M5#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-          "seconds": 12.82
-        },
-        {
-          "key": "EURCHF.clock_transition.asia@M5#hold_bars=256_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-          "seconds": 8.9
-        },
-        {
-          "key": "CADCHF.clock_transition.asia@M5#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-          "seconds": 8.36
-        },
-        {
-          "key": "EURCHF.clock_transition.asia@M5#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-          "seconds": 8.32
-        },
-        {
-          "key": "EURCHF.clock_transition.asia@M5#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-          "seconds": 7.68
-        },
-        {
-          "key": "EURCHF.clock_transition.asia@M5#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-          "seconds": 7.23
+          "seconds": 473.12
         }
       ]
     }
@@ -141387,7 +141356,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-07T16:13:42+00:00"
+      "at": "2026-12-07T16:47:45+00:00"
     },
     "certificate_drift": true,
     "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",

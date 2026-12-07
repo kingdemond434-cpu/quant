@@ -5,8 +5,8 @@
   "translator": 4
  },
  "donated": 0,
- "elapsed_s": 2918.14,
- "generated_utc": "2026-12-07T14:00:50+00:00",
+ "elapsed_s": 2502.11,
+ "generated_utc": "2026-12-07T16:08:13+00:00",
  "jobs": [
   {
    "added_at": "2026-11-25T00:00:00+00:00",
@@ -177,15 +177,17 @@
    "models": {},
    "proposed": 0,
    "queue": "C:\\opt\\quant\\desks\\mt5\\data\\conversion_lanes\\math_proposals.jsonl",
-   "registry": "UNMEASURED: no registry on host",
+   "registry": "READ",
    "status": "OK"
   },
   "near_miss": {
    "calls": 0,
    "exotic_untradable_set_aside": 0,
-   "parents": 0,
+   "parents": 9,
    "roster": "READ",
-   "skipped": {}
+   "skipped": {
+    "budget": 9
+   }
   },
   "redundancy_critic": {
    "model": "none (deterministic by design)",
@@ -200,29 +202,26 @@
   },
   "translator": {
    "by_input": {
-    "compiler_prose": 3191,
+    "compiler_prose": 185,
+    "registry_sandbox": 1869,
     "sandbox_queue": 557
    },
-   "calls": 1,
-   "dropped": {
-    "model_skipped": 10
-   },
+   "calls": 0,
+   "dropped": {},
    "errors": [],
-   "exotic_untradable_set_aside": 0,
-   "inputs": 3748,
+   "exotic_untradable_set_aside": 1222,
+   "inputs": 2611,
    "lake": "READ",
-   "llm_queue": 3748,
-   "models": {
-    "groq/qwen/qwen3.8-27b": 1
-   },
-   "pending": 3748,
-   "registry": "UNMEASURED: no registry on host"
+   "llm_queue": 2579,
+   "models": {},
+   "pending": 2579,
+   "registry": "READ"
   }
  },
  "ledger": {
   "judge_feedback": {
-   "inputs": 98,
-   "outputs": 96
+   "inputs": 100,
+   "outputs": 98
   },
   "math_proposer": {
    "dropped": 8,
@@ -231,7 +230,7 @@
    "proposals": 10
   },
   "near_miss": {
-   "inputs": 479,
+   "inputs": 488,
    "outputs": 26,
    "proposals": 26
   },
@@ -241,7 +240,7 @@
   },
   "translator": {
    "dropped": 90,
-   "inputs": 295334,
+   "inputs": 297913,
    "outputs": 1,
    "proposals": 2
   }

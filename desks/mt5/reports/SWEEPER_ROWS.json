@@ -1,12 +1,12 @@
 {
- "at": "2026-12-07T16:35:23+00:00",
+ "at": "2026-12-07T16:50:23+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=616/1008, swarm=29/66, judge=60/100, allocator=21/32, execution=57/72, data=49/80, risk=12/27",
+   "why": "components with at least one measured scoreboard row: miners=616/1008, swarm=24/60, judge=60/100, allocator=21/32, execution=57/72, data=49/80, risk=12/27",
    "gap": null
   },
   {
@@ -24,14 +24,14 @@
   {
    "metric": "sweeper.component.swarm",
    "value": {
-    "ok": 29,
-    "below": 37,
-    "unmeasured": 0
+    "ok": 24,
+    "below": 35,
+    "unmeasured": 1
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.modelscope; swarm.provider.nvidia; swarm.provider.zhipu; swarm.ideas_built",
-   "gap": 0.5606
+   "gap": 0.5833
   },
   {
    "metric": "sweeper.component.judge",
@@ -23164,7 +23164,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 28.8,
+   "value": 43.7,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",

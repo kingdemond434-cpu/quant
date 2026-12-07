@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T14:18:18.713168+00:00",
+ "generated_utc": "2026-12-07T16:15:42.199923+00:00",
  "over_budget": [
   {
    "test_id": "external.USDZAR@M15.cross_asset_residual.p=5740a1a3a11c0f48",
@@ -185902,6 +185902,97 @@
    "elond_reject": false,
    "certified": true,
    "over_budget": true
+  },
+  {
+   "test_id": "external.CADCHF@M5.clock_transition.p=ea3673aced103eeb",
+   "at": "2026-12-07T15:38:08.724543+00:00",
+   "family": "clock_transition",
+   "p": 0.0050000000000000044,
+   "e": 7.071067811865472,
+   "lord_level": 0.03054002275112666,
+   "lord_reject": true,
+   "elond_level": 3.6289172287854655e-05,
+   "elond_reject": false,
+   "certified": true,
+   "over_budget": false
+  },
+  {
+   "test_id": "external.EURCHF@M5.clock_transition.p=ea3673aced103eeb",
+   "at": "2026-12-07T15:38:12.631471+00:00",
+   "family": "clock_transition",
+   "p": 0.00039999999999995595,
+   "e": 25.00000000000138,
+   "lord_level": 0.03472081275816758,
+   "lord_reject": true,
+   "elond_level": 3.628907277428667e-05,
+   "elond_reject": false,
+   "certified": true,
+   "over_budget": false
+  },
+  {
+   "test_id": "external.EURCHF@M5.clock_transition.p=6465b4ece4b5eb90",
+   "at": "2026-12-07T15:38:16.483854+00:00",
+   "family": "clock_transition",
+   "p": 0.00039999999999995595,
+   "e": 25.00000000000138,
+   "lord_level": 0.03504931270885593,
+   "lord_reject": true,
+   "elond_level": 3.6288973261248445e-05,
+   "elond_reject": false,
+   "certified": true,
+   "over_budget": false
+  },
+  {
+   "test_id": "external.EURCHF@M5.clock_transition.p=2b8b462b79d2a24b",
+   "at": "2026-12-07T15:38:19.999814+00:00",
+   "family": "clock_transition",
+   "p": 0.00039999999999995595,
+   "e": 25.00000000000138,
+   "lord_level": 0.03533259374403099,
+   "lord_reject": true,
+   "elond_level": 3.6288873748739995e-05,
+   "elond_reject": false,
+   "certified": true,
+   "over_budget": false
+  },
+  {
+   "test_id": "external.EURCHF@M5.clock_transition.p=4d8642a41acfd551",
+   "at": "2026-12-07T15:38:23.806790+00:00",
+   "family": "clock_transition",
+   "p": 0.00039999999999995595,
+   "e": 25.00000000000138,
+   "lord_level": 0.03554623670156069,
+   "lord_reject": true,
+   "elond_level": 3.6288774236761314e-05,
+   "elond_reject": false,
+   "certified": true,
+   "over_budget": false
+  },
+  {
+   "test_id": "external.EURCHF@M5.joint_genome.p=6c435abbd7f13f01",
+   "at": "2026-12-07T15:38:27.686262+00:00",
+   "family": "joint_genome",
+   "p": 0.04139999999999999,
+   "e": 2.4573659359149524,
+   "lord_level": 0.03570918172344177,
+   "lord_reject": false,
+   "elond_level": 3.6288674725312415e-05,
+   "elond_reject": false,
+   "certified": true,
+   "over_budget": true
+  },
+  {
+   "test_id": "external.AUDCHF@M5.clock_transition.p=ea3673aced103eeb",
+   "at": "2026-12-07T15:38:32.233025+00:00",
+   "family": "clock_transition",
+   "p": 0.0,
+   "e": 5e+149,
+   "lord_level": 0.03070967981146291,
+   "lord_reject": true,
+   "elond_level": 3.628857521439325e-05,
+   "elond_reject": true,
+   "certified": true,
+   "over_budget": false
   }
  ]
 }
