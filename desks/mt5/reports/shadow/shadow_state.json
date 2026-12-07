@@ -90,7 +90,7 @@
     "certificate_at_revival": null
   },
   "last_run": "2026-12-07",
-  "updated_at": "2026-12-07T01:19:50+00:00",
+  "updated_at": "2026-12-07T01:14:59+00:00",
   "configured_sleeves": 6090,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -38762,30 +38762,30 @@
   },
   "engine_pass": {
     "started_at": "2026-12-07T01:12:54+00:00",
-    "rows_reached": 31,
+    "rows_reached": 12,
     "rows": 6090,
     "complete": false,
     "profile": {
-      "seconds": 498.7,
-      "rows_timed": 31,
+      "seconds": 207.9,
+      "rows_timed": 12,
       "phase_seconds": {
-        "backtest": 4.5,
+        "backtest": 1.2,
         "fetch": 51.5,
         "resolve": 0.0,
-        "signals": 4.7
+        "signals": 1.1
       },
       "phase_calls": {
-        "backtest": 31,
+        "backtest": 12,
         "fetch": 1,
-        "resolve": 31,
-        "signals": 31
+        "resolve": 12,
+        "signals": 12
       },
       "reused": {},
       "family_seconds": {
-        "formula": 413.9
+        "formula": 123.1
       },
       "chart_seconds": {
-        "H1": 413.9
+        "H1": 123.1
       },
       "slowest_rows": [
         {
@@ -38793,60 +38793,48 @@
           "seconds": 56.47
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 42.32
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 8.51
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 26.97
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 8.32
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 22.08
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+          "seconds": 8.29
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 20.98
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+          "seconds": 6.1
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 18.61
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+          "seconds": 5.48
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 15.93
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 5.35
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 15.81
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+          "seconds": 5.25
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 15.49
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 5.11
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 14.72
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 4.9
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 13.87
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+          "seconds": 4.83
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 13.3
-        },
-        {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 11.15
-        },
-        {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 10.47
-        },
-        {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 9.18
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 4.49
         }
       ]
     }
@@ -56390,9 +56378,9 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 80 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-06T01:06:29+00:00",
@@ -56419,35 +56407,19 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.0,
-    "days_active": 1,
+    "days_active": 0,
     "n_historical": 80,
     "broker_offset_h": 0.0,
+    "identity_drift": [
+      "code_hash",
+      "cost_hash"
+    ],
+    "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-07T01:18:09+00:00"
-    },
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 71.0->3.0000000000000004 spread per lot; round-trip charge 46.6795->4.3568 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "eb282a96a421e0f512a3",
-    "last_attempt_at": "2026-12-07T01:18:08+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
-    "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
-    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
-    "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "forward_t": 0.0,
-    "e_value": "UNMEASURED",
-    "e_crossed_at": null,
-    "e_crossed_stamp": null,
-    "e_n": 0,
-    "e_alpha": 0.01,
-    "e_threshold": 100.0,
-    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
-    "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
+      "at": "2026-12-06T01:06:37+00:00"
+    }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -58380,7 +58352,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 2/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPJPY.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_label=broker_rollover_representation=event_stamp_hour=0": {
     "n": 1,
@@ -62068,60 +62041,32 @@
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 2,
-    "cum_r": -1.3356541434907352,
-    "max_dd_r": -0.2721740088106035,
-    "first_entry": "2026-12-03 01:00:00+00:00",
-    "last_entry": "2026-12-04 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "2 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.287292+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "n_historical": 78,
     "broker_offset_h": 0.0,
-    "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-07T01:17:25+00:00"
-    },
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 71.0->3.0000000000000004 spread per lot; round-trip charge 46.6795->4.3568 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "b5e02cfb5b6f99b2d0a3",
-    "last_attempt_at": "2026-12-07T01:17:25+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
-    "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
-    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": -0.6678270717453676,
-    "sum_r2": 1.2050686879313057,
-    "r_tail": [
-      [
-        "2026-12-03 01:00",
-        -1.0635
-      ],
-      [
-        "2026-12-04 01:00",
-        -0.2722
-      ]
+    "identity_drift": [
+      "code_hash",
+      "cost_hash"
     ],
-    "entry_hours": {
-      "1": 2
-    },
-    "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 4,
-    "forward_t": -1.688,
-    "e_value": "UNMEASURED",
-    "e_crossed_at": null,
-    "e_crossed_stamp": null,
-    "e_n": 2,
-    "e_alpha": 0.01,
-    "e_threshold": 100.0,
-    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
-    "e_kill_supported": false,
-    "e_status": "UNMEASURED: 2/20 trades",
-    "promoted_instant": true
+    "identity_reason": "code_hash, cost_hash changed after the clock froze",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
+      "at": "2026-12-06T01:06:16+00:00"
+    }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -81922,60 +81867,32 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze"
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 2,
-    "cum_r": 0.3681978863524826,
+    "n": 0,
+    "cum_r": 0.0,
     "max_dd_r": 0.0,
-    "first_entry": "2026-12-03 01:00:00+00:00",
-    "last_entry": "2026-12-04 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "first_entry": null,
+    "last_entry": null,
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "2 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.288919+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "n_historical": 78,
     "broker_offset_h": 0.0,
-    "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-07T01:18:25+00:00"
-    },
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 71.0->3.0000000000000004 spread per lot; round-trip charge 46.6795->4.3568 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "61917a53db0b012bd2b6",
-    "last_attempt_at": "2026-12-07T01:18:24+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
-    "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
-    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.1840989431762413,
-    "sum_r2": 0.12553680270639409,
-    "r_tail": [
-      [
-        "2026-12-03 01:00",
-        0.354
-      ],
-      [
-        "2026-12-04 01:00",
-        0.0142
-      ]
+    "identity_drift": [
+      "code_hash",
+      "cost_hash"
     ],
-    "entry_hours": {
-      "1": 2
-    },
-    "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 4,
-    "forward_t": 1.083,
-    "e_value": "UNMEASURED",
-    "e_crossed_at": null,
-    "e_crossed_stamp": null,
-    "e_n": 2,
-    "e_alpha": 0.01,
-    "e_threshold": 100.0,
-    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
-    "e_kill_supported": false,
-    "e_status": "UNMEASURED: 2/20 trades",
-    "promoted_instant": true
+    "identity_reason": "code_hash, cost_hash changed after the clock froze",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
+      "at": "2026-12-06T01:06:41+00:00"
+    }
   },
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -82969,11 +82886,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 80 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-06T01:06:17+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
@@ -82998,35 +82916,19 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.0,
-    "days_active": 1,
+    "days_active": 0,
     "n_historical": 80,
     "broker_offset_h": 0.0,
+    "identity_drift": [
+      "code_hash",
+      "cost_hash"
+    ],
+    "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-07T01:17:37+00:00"
-    },
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 71.0->3.0000000000000004 spread per lot; round-trip charge 46.6795->4.3568 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "a9e483beb5f9ddb023e2",
-    "last_attempt_at": "2026-12-07T01:17:36+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
-    "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
-    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
-    "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "forward_t": 0.0,
-    "e_value": "UNMEASURED",
-    "e_crossed_at": null,
-    "e_crossed_stamp": null,
-    "e_n": 0,
-    "e_alpha": 0.01,
-    "e_threshold": 100.0,
-    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
-    "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
+      "at": "2026-12-06T01:06:23+00:00"
+    }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -89148,7 +89050,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 2/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -92406,9 +92309,9 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 80 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-06T01:05:48+00:00",
@@ -92435,35 +92338,19 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.0,
-    "days_active": 1,
+    "days_active": 0,
     "n_historical": 80,
     "broker_offset_h": 0.0,
+    "identity_drift": [
+      "code_hash",
+      "cost_hash"
+    ],
+    "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-07T01:16:59+00:00"
-    },
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 71.0->3.0000000000000004 spread per lot; round-trip charge 46.6795->4.3568 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "9b5e11bcd94e32310f70",
-    "last_attempt_at": "2026-12-07T01:16:59+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
-    "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
-    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
-    "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "forward_t": 0.0,
-    "e_value": "UNMEASURED",
-    "e_crossed_at": null,
-    "e_crossed_stamp": null,
-    "e_n": 0,
-    "e_alpha": 0.01,
-    "e_threshold": 100.0,
-    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
-    "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
+      "at": "2026-12-06T01:05:54+00:00"
+    }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -92949,7 +92836,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 2/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -119069,7 +118957,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -130671,60 +130560,32 @@
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 2,
-    "cum_r": -0.5230123066197628,
-    "max_dd_r": -0.21710792951545665,
-    "first_entry": "2026-12-03 01:00:00+00:00",
-    "last_entry": "2026-12-04 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "2 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.293887+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "n_historical": 78,
     "broker_offset_h": 0.0,
-    "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-07T01:17:10+00:00"
-    },
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 71.0->3.0000000000000004 spread per lot; round-trip charge 46.6795->4.3568 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "55a4e5f9f6c093581eff",
-    "last_attempt_at": "2026-12-07T01:17:10+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
-    "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
-    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": -0.2615061533098814,
-    "sum_r2": 0.14071334099006208,
-    "r_tail": [
-      [
-        "2026-12-03 01:00",
-        -0.3059
-      ],
-      [
-        "2026-12-04 01:00",
-        -0.2171
-      ]
+    "identity_drift": [
+      "code_hash",
+      "cost_hash"
     ],
-    "entry_hours": {
-      "1": 2
-    },
-    "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 4,
-    "forward_t": -5.89,
-    "e_value": "UNMEASURED",
-    "e_crossed_at": null,
-    "e_crossed_stamp": null,
-    "e_n": 2,
-    "e_alpha": 0.01,
-    "e_threshold": 100.0,
-    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
-    "e_kill_supported": false,
-    "e_status": "UNMEASURED: 2/20 trades",
-    "promoted_instant": true
+    "identity_reason": "code_hash, cost_hash changed after the clock froze",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
+      "at": "2026-12-06T01:05:59+00:00"
+    }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -136138,7 +135999,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=48_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -139802,7 +139664,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=48_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -146644,60 +146507,32 @@
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 2,
-    "cum_r": -0.5230123066197628,
-    "max_dd_r": -0.21710792951545665,
-    "first_entry": "2026-12-03 01:00:00+00:00",
-    "last_entry": "2026-12-04 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "2 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.295203+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "n_historical": 78,
     "broker_offset_h": 0.0,
-    "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-07T01:15:21+00:00"
-    },
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 71.0->3.0000000000000004 spread per lot; round-trip charge 46.6795->4.3568 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "75a728b83ffce5fee47d",
-    "last_attempt_at": "2026-12-07T01:15:21+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
-    "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
-    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": -0.2615061533098814,
-    "sum_r2": 0.14071334099006208,
-    "r_tail": [
-      [
-        "2026-12-03 01:00",
-        -0.3059
-      ],
-      [
-        "2026-12-04 01:00",
-        -0.2171
-      ]
+    "identity_drift": [
+      "code_hash",
+      "cost_hash"
     ],
-    "entry_hours": {
-      "1": 2
-    },
-    "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 4,
-    "forward_t": -5.89,
-    "e_value": "UNMEASURED",
-    "e_crossed_at": null,
-    "e_crossed_stamp": null,
-    "e_n": 2,
-    "e_alpha": 0.01,
-    "e_threshold": 100.0,
-    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
-    "e_kill_supported": false,
-    "e_status": "UNMEASURED: 2/20 trades",
-    "promoted_instant": true
+    "identity_reason": "code_hash, cost_hash changed after the clock froze",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
+      "at": "2026-12-06T00:52:04+00:00"
+    }
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 2]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -151009,11 +150844,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 80 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNMEASURED): no independent replication under this spec yet -- no written specification in the spec book for family 'formula'",
     "forward_start": "2026-12-06T01:06:50+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
@@ -151038,35 +150874,19 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.0,
-    "days_active": 1,
+    "days_active": 0,
     "n_historical": 80,
     "broker_offset_h": 0.0,
+    "identity_drift": [
+      "code_hash",
+      "cost_hash"
+    ],
+    "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-07T01:19:09+00:00"
-    },
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 71.0->3.0000000000000004 spread per lot; round-trip charge 46.6795->4.3568 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "90d805db8e4cf11467b6",
-    "last_attempt_at": "2026-12-07T01:19:09+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
-    "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
-    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
-    "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "forward_t": 0.0,
-    "e_value": "UNMEASURED",
-    "e_crossed_at": null,
-    "e_crossed_stamp": null,
-    "e_n": 0,
-    "e_alpha": 0.01,
-    "e_threshold": 100.0,
-    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
-    "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
+      "at": "2026-12-06T01:06:54+00:00"
+    }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_rank', 'spread', 240]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 2,
@@ -154369,60 +154189,32 @@
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 2,
-    "cum_r": -1.5228788130942592,
-    "max_dd_r": -0.4593986784141275,
-    "first_entry": "2026-12-03 01:00:00+00:00",
-    "last_entry": "2026-12-04 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "2 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.295785+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "n_historical": 78,
     "broker_offset_h": 0.0,
-    "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-07T01:17:58+00:00"
-    },
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 71.0->3.0000000000000004 spread per lot; round-trip charge 46.6795->4.3568 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "d7df3262786b141bcb66",
-    "last_attempt_at": "2026-12-07T01:17:58+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
-    "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
-    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": -0.7614394065471296,
-    "sum_r2": 1.342037142587918,
-    "r_tail": [
-      [
-        "2026-12-03 01:00",
-        -1.0635
-      ],
-      [
-        "2026-12-04 01:00",
-        -0.4594
-      ]
+    "identity_drift": [
+      "code_hash",
+      "cost_hash"
     ],
-    "entry_hours": {
-      "1": 2
-    },
-    "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 4,
-    "forward_t": -2.521,
-    "e_value": "UNMEASURED",
-    "e_crossed_at": null,
-    "e_crossed_stamp": null,
-    "e_n": 2,
-    "e_alpha": 0.01,
-    "e_threshold": 100.0,
-    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
-    "e_kill_supported": false,
-    "e_status": "UNMEASURED: 2/20 trades",
-    "promoted_instant": true
+    "identity_reason": "code_hash, cost_hash changed after the clock froze",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
+      "at": "2026-12-06T01:06:28+00:00"
+    }
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -155764,11 +155556,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 80 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-06T00:52:08+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
@@ -155793,35 +155586,19 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.0,
-    "days_active": 1,
+    "days_active": 0,
     "n_historical": 80,
     "broker_offset_h": 0.0,
+    "identity_drift": [
+      "code_hash",
+      "cost_hash"
+    ],
+    "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-07T01:15:31+00:00"
-    },
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 71.0->3.0000000000000004 spread per lot; round-trip charge 46.6795->4.3568 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "c838212490833ba434e3",
-    "last_attempt_at": "2026-12-07T01:15:31+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
-    "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
-    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
-    "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "forward_t": 0.0,
-    "e_value": "UNMEASURED",
-    "e_crossed_at": null,
-    "e_crossed_stamp": null,
-    "e_n": 0,
-    "e_alpha": 0.01,
-    "e_threshold": 100.0,
-    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
-    "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
+      "at": "2026-12-06T00:52:20+00:00"
+    }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -168929,60 +168706,32 @@
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 2,
-    "cum_r": -1.3356541434907352,
-    "max_dd_r": -0.2721740088106035,
-    "first_entry": "2026-12-03 01:00:00+00:00",
-    "last_entry": "2026-12-04 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "2 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNMEASURED): no independent replication under this spec yet -- no written specification in the spec book for family 'formula'",
     "forward_start": "2026-12-03T00:57:34.296879+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "n_historical": 78,
     "broker_offset_h": 0.0,
-    "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-07T01:19:36+00:00"
-    },
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 71.0->3.0000000000000004 spread per lot; round-trip charge 46.6795->4.3568 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "3d76291603f5b3a00d6e",
-    "last_attempt_at": "2026-12-07T01:19:35+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
-    "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
-    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": -0.6678270717453676,
-    "sum_r2": 1.2050686879313057,
-    "r_tail": [
-      [
-        "2026-12-03 01:00",
-        -1.0635
-      ],
-      [
-        "2026-12-04 01:00",
-        -0.2722
-      ]
+    "identity_drift": [
+      "code_hash",
+      "cost_hash"
     ],
-    "entry_hours": {
-      "1": 2
-    },
-    "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 4,
-    "forward_t": -1.688,
-    "e_value": "UNMEASURED",
-    "e_crossed_at": null,
-    "e_crossed_stamp": null,
-    "e_n": 2,
-    "e_alpha": 0.01,
-    "e_threshold": 100.0,
-    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
-    "e_kill_supported": false,
-    "e_status": "UNMEASURED: 2/20 trades",
-    "promoted_instant": true
+    "identity_reason": "code_hash, cost_hash changed after the clock froze",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
+      "at": "2026-12-06T01:06:57+00:00"
+    }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 2,
@@ -172870,11 +172619,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 80 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNMEASURED): no independent replication under this spec yet -- no written specification in the spec book for family 'formula'",
     "forward_start": "2026-12-06T01:06:42+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
@@ -172899,35 +172649,19 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.0,
-    "days_active": 1,
+    "days_active": 0,
     "n_historical": 80,
     "broker_offset_h": 0.0,
+    "identity_drift": [
+      "code_hash",
+      "cost_hash"
+    ],
+    "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-07T01:18:45+00:00"
-    },
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 71.0->3.0000000000000004 spread per lot; round-trip charge 46.6795->4.3568 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "f8221349d7b5241de4e0",
-    "last_attempt_at": "2026-12-07T01:18:45+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
-    "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
-    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
-    "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "forward_t": 0.0,
-    "e_value": "UNMEASURED",
-    "e_crossed_at": null,
-    "e_crossed_stamp": null,
-    "e_n": 0,
-    "e_alpha": 0.01,
-    "e_threshold": 100.0,
-    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
-    "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
+      "at": "2026-12-06T01:06:46+00:00"
+    }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -181608,11 +181342,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 80 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-06T00:52:30+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
@@ -181637,35 +181372,19 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.0,
-    "days_active": 1,
+    "days_active": 0,
     "n_historical": 80,
     "broker_offset_h": 0.0,
+    "identity_drift": [
+      "code_hash",
+      "cost_hash"
+    ],
+    "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-07T01:16:28+00:00"
-    },
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 71.0->3.0000000000000004 spread per lot; round-trip charge 46.6795->4.3568 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "b4722309a2a9dc405789",
-    "last_attempt_at": "2026-12-07T01:16:28+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
-    "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
-    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
-    "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "forward_t": 0.0,
-    "e_value": "UNMEASURED",
-    "e_crossed_at": null,
-    "e_crossed_stamp": null,
-    "e_n": 0,
-    "e_alpha": 0.01,
-    "e_threshold": 100.0,
-    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
-    "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
+      "at": "2026-12-06T00:52:39+00:00"
+    }
   },
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -188720,11 +188439,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 80 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNMEASURED): no independent replication under this spec yet -- no written specification in the spec book for family 'formula'",
     "forward_start": "2026-12-06T01:06:58+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
@@ -188749,35 +188469,19 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.0,
-    "days_active": 1,
+    "days_active": 0,
     "n_historical": 80,
     "broker_offset_h": 0.0,
+    "identity_drift": [
+      "code_hash",
+      "cost_hash"
+    ],
+    "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-07T01:19:50+00:00"
-    },
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 71.0->3.0000000000000004 spread per lot; round-trip charge 46.6795->4.3568 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "609f6ae200365ab925d0",
-    "last_attempt_at": "2026-12-07T01:19:50+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
-    "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
-    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
-    "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "forward_t": 0.0,
-    "e_value": "UNMEASURED",
-    "e_crossed_at": null,
-    "e_crossed_stamp": null,
-    "e_n": 0,
-    "e_alpha": 0.01,
-    "e_threshold": 100.0,
-    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
-    "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
+      "at": "2026-12-06T01:07:02+00:00"
+    }
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -192790,7 +192494,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "CADJPY.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
     "n": 0,
@@ -204008,11 +203713,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 80 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-06T00:52:48+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
@@ -204037,35 +203743,19 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.0,
-    "days_active": 1,
+    "days_active": 0,
     "n_historical": 80,
     "broker_offset_h": 0.0,
+    "identity_drift": [
+      "code_hash",
+      "cost_hash"
+    ],
+    "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-07T01:16:50+00:00"
-    },
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 71.0->3.0000000000000004 spread per lot; round-trip charge 46.6795->4.3568 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "e1a4e81ae777f7e3cffc",
-    "last_attempt_at": "2026-12-07T01:16:50+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
-    "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
-    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
-    "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "forward_t": 0.0,
-    "e_value": "UNMEASURED",
-    "e_crossed_at": null,
-    "e_crossed_stamp": null,
-    "e_n": 0,
-    "e_alpha": 0.01,
-    "e_threshold": 100.0,
-    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
-    "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
+      "at": "2026-12-06T00:52:57+00:00"
+    }
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -204668,60 +204358,32 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze"
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 2,
-    "cum_r": -1.5228788130942592,
-    "max_dd_r": -0.4593986784141275,
-    "first_entry": "2026-12-03 01:00:00+00:00",
-    "last_entry": "2026-12-04 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "2 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.300980+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "n_historical": 78,
     "broker_offset_h": 0.0,
-    "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-07T01:16:43+00:00"
-    },
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 71.0->3.0000000000000004 spread per lot; round-trip charge 46.6795->4.3568 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "fbd5f7c07a62d9b1e3f3",
-    "last_attempt_at": "2026-12-07T01:16:42+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
-    "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
-    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": -0.7614394065471296,
-    "sum_r2": 1.342037142587918,
-    "r_tail": [
-      [
-        "2026-12-03 01:00",
-        -1.0635
-      ],
-      [
-        "2026-12-04 01:00",
-        -0.4594
-      ]
+    "identity_drift": [
+      "code_hash",
+      "cost_hash"
     ],
-    "entry_hours": {
-      "1": 2
-    },
-    "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 4,
-    "forward_t": -2.521,
-    "e_value": "UNMEASURED",
-    "e_crossed_at": null,
-    "e_crossed_stamp": null,
-    "e_n": 2,
-    "e_alpha": 0.01,
-    "e_threshold": 100.0,
-    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
-    "e_kill_supported": false,
-    "e_status": "UNMEASURED: 2/20 trades",
-    "promoted_instant": true
+    "identity_reason": "code_hash, cost_hash changed after the clock froze",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
+      "at": "2026-12-06T00:52:46+00:00"
+    }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -211382,7 +211044,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -212172,7 +211835,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 2/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', 'spread', 240], 48]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -219121,7 +218785,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 2/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -219508,7 +219173,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 8]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -227395,60 +227061,32 @@
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 2,
-    "cum_r": -1.3356541434907352,
-    "max_dd_r": -0.2721740088106035,
-    "first_entry": "2026-12-03 01:00:00+00:00",
-    "last_entry": "2026-12-04 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "2 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.303453+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "n_historical": 78,
     "broker_offset_h": 0.0,
-    "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-07T01:15:46+00:00"
-    },
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 71.0->3.0000000000000004 spread per lot; round-trip charge 46.6795->4.3568 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "0c1943486d2db737bc54",
-    "last_attempt_at": "2026-12-07T01:15:46+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
-    "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
-    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": -0.6678270717453676,
-    "sum_r2": 1.2050686879313057,
-    "r_tail": [
-      [
-        "2026-12-03 01:00",
-        -1.0635
-      ],
-      [
-        "2026-12-04 01:00",
-        -0.2722
-      ]
+    "identity_drift": [
+      "code_hash",
+      "cost_hash"
     ],
-    "entry_hours": {
-      "1": 2
-    },
-    "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 4,
-    "forward_t": -1.688,
-    "e_value": "UNMEASURED",
-    "e_crossed_at": null,
-    "e_crossed_stamp": null,
-    "e_n": 2,
-    "e_alpha": 0.01,
-    "e_threshold": 100.0,
-    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
-    "e_kill_supported": false,
-    "e_status": "UNMEASURED: 2/20 trades",
-    "promoted_instant": true
+    "identity_reason": "code_hash, cost_hash changed after the clock froze",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
+      "at": "2026-12-06T00:52:26+00:00"
+    }
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -243240,60 +242878,32 @@
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 2,
-    "cum_r": -0.5230123066197628,
-    "max_dd_r": -0.21710792951545665,
-    "first_entry": "2026-12-03 01:00:00+00:00",
-    "last_entry": "2026-12-04 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "2 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.307585+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "n_historical": 78,
     "broker_offset_h": 0.0,
-    "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-07T01:18:54+00:00"
-    },
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 71.0->3.0000000000000004 spread per lot; round-trip charge 46.6795->4.3568 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "8c374115724384f53852",
-    "last_attempt_at": "2026-12-07T01:18:54+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
-    "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
-    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": -0.2615061533098814,
-    "sum_r2": 0.14071334099006208,
-    "r_tail": [
-      [
-        "2026-12-03 01:00",
-        -0.3059
-      ],
-      [
-        "2026-12-04 01:00",
-        -0.2171
-      ]
+    "identity_drift": [
+      "code_hash",
+      "cost_hash"
     ],
-    "entry_hours": {
-      "1": 2
-    },
-    "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 4,
-    "forward_t": -5.89,
-    "e_value": "UNMEASURED",
-    "e_crossed_at": null,
-    "e_crossed_stamp": null,
-    "e_n": 2,
-    "e_alpha": 0.01,
-    "e_threshold": 100.0,
-    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
-    "e_kill_supported": false,
-    "e_status": "UNMEASURED: 2/20 trades",
-    "promoted_instant": true
+    "identity_reason": "code_hash, cost_hash changed after the clock froze",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
+      "at": "2026-12-06T01:06:48+00:00"
+    }
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -272081,7 +271691,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -280899,11 +280510,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 80 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNMEASURED): no independent replication under this spec yet -- no written specification in the spec book for family 'formula'",
     "forward_start": "2026-12-06T01:06:00+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
@@ -280928,35 +280540,19 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.0,
-    "days_active": 1,
+    "days_active": 0,
     "n_historical": 80,
     "broker_offset_h": 0.0,
+    "identity_drift": [
+      "code_hash",
+      "cost_hash"
+    ],
+    "identity_reason": "code_hash, cost_hash changed after the clock froze",
     "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-07T01:17:19+00:00"
-    },
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 71.0->3.0000000000000004 spread per lot; round-trip charge 46.6795->4.3568 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "24b716ebefb0d0eb42ae",
-    "last_attempt_at": "2026-12-07T01:17:19+00:00",
-    "bar_source": "CACHE:NZDCAD_H1.parquet",
-    "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
-    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
-    "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "forward_t": 0.0,
-    "e_value": "UNMEASURED",
-    "e_crossed_at": null,
-    "e_crossed_stamp": null,
-    "e_n": 0,
-    "e_alpha": 0.01,
-    "e_threshold": 100.0,
-    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
-    "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
+      "at": "2026-12-06T01:06:11+00:00"
+    }
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,

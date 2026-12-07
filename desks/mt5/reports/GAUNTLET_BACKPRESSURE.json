@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T23:47:59+00:00",
+ "at": "2026-12-07T01:31:34+00:00",
  "windows": {
   "24h": {
    "hours": 24.0,
@@ -10649,7 +10649,7 @@
   },
   "measured": {
    "swept_at": "2026-12-06T23:43:52.921769+00:00",
-   "age_h": 0.07,
+   "age_h": 1.79,
    "n_cells": 29815,
    "n_judged": 1901,
    "n_unmeasured": 27914,
@@ -10775,16 +10775,16 @@
   "why": "report published before the registry write"
  },
  "core": {
-  "at": "2026-12-06T23:47:59+00:00",
+  "at": "2026-12-07T01:31:34+00:00",
   "inputs": {},
   "testing_24h": {
    "status": "MEASURED",
-   "verdicts": 154602,
-   "cells_judged": 154593,
-   "per_hour": 6441.375,
+   "verdicts": 142675,
+   "cells_judged": 142668,
+   "per_hour": 5944.5,
    "passed": 117,
    "ledger": "READ",
-   "measured_at": "2026-12-06T23:47:59+00:00",
+   "measured_at": "2026-12-07T01:31:34+00:00",
    "source": "build_core"
   },
   "re_measured": [
@@ -10792,8 +10792,8 @@
    "core.testing_24h"
   ],
   "carried_from_full_at": "2026-11-23T19:13:14+00:00",
-  "carried_age_h": 316.58,
+  "carried_age_h": 318.31,
   "why": "every block other than `capacity` and `core.testing_24h` is the last FULL build's, stamped `full_at`, and unchanged; a reader that needs a fresh window must check `full_at`, never `at` -- and `full_age_h` is that gap in hours, so it never has to be derived to be noticed"
  },
- "full_age_h": 316.58
+ "full_age_h": 318.31
 }
