@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T09:59:07+00:00",
-  "configured_sleeves": 2745,
-  "represented_sleeves": 2745,
+  "updated_at": "2026-12-08T10:16:12+00:00",
+  "configured_sleeves": 2757,
+  "represented_sleeves": 2757,
   "certified_sleeves_total": 6623,
   "certified_canon_total": 13948,
   "certified_excluded": {
@@ -12,18 +12,18 @@
   },
   "certified_non_exotic_total": 6623,
   "clock_rotation": {
-    "at": "2026-12-08T09:22:12+00:00",
+    "at": "2026-12-08T10:13:44+00:00",
     "n_clocks": 6308,
-    "reached_this_pass": 26,
-    "rows_reached": 26,
+    "reached_this_pass": 59,
+    "rows_reached": 59,
     "pass_complete": false,
     "never_evaluated": 0,
     "budget_s": 600.0,
-    "elapsed_s": 603.7,
-    "est_passes_per_full_rotation": 243,
-    "oldest_age_h": 26.074,
-    "median_age_h": 23.256,
-    "next_cursor_symbol": "AUDNZD",
+    "elapsed_s": 705.3,
+    "est_passes_per_full_rotation": 107,
+    "oldest_age_h": 26.933,
+    "median_age_h": 24.115,
+    "next_cursor_symbol": "EURCHF",
     "priority_source": "FORWARD_SLOT_RANKER.json at 2026-12-08T04:41:27.185357+00:00 (0 ranked clocks)",
     "excluded": {
       "exotic": {
@@ -34,7 +34,7 @@
     "rule": "stalest symbol first, never-evaluated first of all, ties by forward_slot_ranker rank; `last_attempt_at` is the cursor, so successive budgeted passes cover every clock; a clock deploys no capital and no gate is touched"
   },
   "clock_coverage": {
-    "at": "2026-12-08T08:02:10+00:00",
+    "at": "2026-12-08T10:09:58+00:00",
     "status": "RED",
     "n_certified": 13948,
     "n_owed": 6623,
@@ -44,27 +44,27 @@
       "ENROL-GAP": 1
     }
   },
-  "forward_clocks_total": 2745,
+  "forward_clocks_total": 2757,
   "certificate_basis": "reports/UNIVERSAL_SURVIVORS.json exact ten-gate policy",
-  "n_distinct_param_hashes": 1284,
+  "n_distinct_param_hashes": 1290,
   "n_mechanisms": 22,
   "retired_shadow_sleeves": 177,
   "quarantined_uncertified_candidates": 0,
-  "sleeves_with_forward_trades": 1243,
+  "sleeves_with_forward_trades": 1245,
   "zero_trade_clocks": {
-    "count": 1502,
+    "count": 1512,
     "by_status": {
-      "BLOCKED_NO_BARS": 17,
+      "BLOCKED_NO_BARS": 13,
       "IDENTITY_BROKEN": 494,
-      "PROMOTION CANDIDATE": 985,
+      "PROMOTION CANDIDATE": 999,
       "REFUSED_BY_UNIVERSE_POLICY": 6
     },
-    "age_measured": 1502,
-    "median_age_days": 5.67,
+    "age_measured": 1512,
+    "median_age_days": 5.682,
     "mature_14d_without_trade": 76,
-    "fresh_attempts": 13,
+    "fresh_attempts": 26,
     "naturally_inactive": 0,
-    "suppressed_or_unproven": 1502,
+    "suppressed_or_unproven": 1512,
     "suppressed_examples": [
       "UNKNOWN",
       "UNKNOWN",
@@ -109,81 +109,107 @@
     ],
     "rule": "zero trades is not automatically a plumbing failure: blocked statuses name a repair; only ACTIVE + fresh attempt + valid bar source + no current error is natural inactivity. An ACTIVE clock older than 14 days is a low-frequency/selection finding routed to forward exploitation; no synthetic or backdated trade is ever created"
   },
-  "evidence_blocked_sleeves": 1502,
+  "evidence_blocked_sleeves": 1512,
   "missing_sleeves": [
-    "3701 certified sleeve(s)"
+    "3689 certified sleeve(s)"
   ],
   "errors": {},
-  "seconds": 2930.334,
+  "seconds": 944.752,
   "stage_seconds": {
     "scalp_bar_refresh": 0.0,
-    "external_state_reconcile": 3.6,
-    "legacy_shadow": 711.4,
-    "scalp_shadow": 8.5,
-    "qquant_shadow": 2.5,
-    "exotic_archive": 49.5,
-    "promoter": 2145.7
+    "external_state_reconcile": 2.9,
+    "legacy_shadow": 804.7,
+    "scalp_shadow": 54.7,
+    "qquant_shadow": 5.1,
+    "exotic_archive": 70.2,
+    "promoter": 0.0
   },
   "engine_profile": {
-    "seconds": 310.1,
-    "rows_timed": 9,
+    "seconds": 251.7,
+    "rows_timed": 24,
     "phase_seconds": {
-      "backtest": 0.7,
-      "fetch": 4.3,
-      "resolve": 2.2,
-      "signals": 7.5
+      "backtest": 0.1,
+      "fetch": 0.8,
+      "resolve": 0.1,
+      "signals": 4.2
     },
     "phase_calls": {
-      "backtest": 9,
+      "backtest": 11,
       "fetch": 2,
-      "resolve": 9,
-      "signals": 9
+      "resolve": 24,
+      "signals": 24
     },
     "reused": {},
     "family_seconds": {
-      "formula": 103.3,
-      "cross_asset_residual": 88.8
+      "formula": 118.3,
+      "mass_screen_clock": 41.6,
+      "spread_state": 27.2,
+      "mass_screen_cond": 3.7
     },
     "chart_seconds": {
-      "M15": 175.2,
-      "M5": 16.9
+      "H1": 161.4,
+      "M15": 29.4
     },
     "slowest_rows": [
       {
-        "key": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-        "seconds": 42.98
+        "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 16.19
       },
       {
-        "key": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-        "seconds": 25.92
+        "key": "EURCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_regime=low_vol_stop_atr=2.5_thr=0.0_weekday=4",
+        "seconds": 15.07
       },
       {
-        "key": "AUDCHF.cross_asset_residual.asia@M15#factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_session=asia_side_mode=revert_ttl_bars=96",
-        "seconds": 23.52
+        "key": "EURCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_regime=month_end_stop_atr=2.5_thr=0.0_weekday=4",
+        "seconds": 14.81
       },
       {
-        "key": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=128",
-        "seconds": 22.88
+        "key": "EURCHF.spread_state.asia#hold_bars=4_min_move_atr=0.5_mode=spike_reversion_session=asia_spike_pct=0.98",
+        "seconds": 13.84
       },
       {
-        "key": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=9",
-        "seconds": 22.47
+        "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 13.7
       },
       {
-        "key": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=576",
-        "seconds": 19.93
+        "key": "EURCHF.spread_state.asia#session=asia",
+        "seconds": 13.39
       },
       {
-        "key": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-        "seconds": 17.5
+        "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+        "seconds": 13.0
       },
       {
-        "key": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=16_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0",
-        "seconds": 9.58
+        "key": "EURCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_stop_atr=1.0_thr=0.0_weekday=4",
+        "seconds": 11.68
       },
       {
-        "key": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 2]_hold_bars=24_norm=240_regime=low_vol_rr=1.5_side_mode=fade_stop_atr=2.0",
-        "seconds": 7.3
+        "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 8.2
+      },
+      {
+        "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 7.85
+      },
+      {
+        "key": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_rank', 'spread', 240]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 6.68
+      },
+      {
+        "key": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 6.1
+      },
+      {
+        "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 5.76
+      },
+      {
+        "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 5.64
+      },
+      {
+        "key": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+        "seconds": 5.33
       }
     ]
   },
