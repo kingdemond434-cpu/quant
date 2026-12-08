@@ -1,14 +1,47 @@
 {
- "at": "2026-12-08T04:02:44.487668+00:00",
+ "at": "2026-12-08T04:08:19.363061+00:00",
  "partial": true,
- "phase": "panels",
+ "phase": "donated",
  "dry_run": false,
- "elapsed_s": 208.21,
+ "elapsed_s": 543.09,
  "objects": {
-  "admitted": 0
+  "admitted": 10
  },
  "donation": {
-  "status": "NOT_YET: the pass is past its panels"
+  "donated": 3,
+  "path": "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\mathlab\\discoveries_20261208_0406.json",
+  "refused_untradeable": 5,
+  "refusal_classes": {
+   "NON_BAR_SERIES": 5
+  },
+  "offered_rows": 3,
+  "refusals": [],
+  "already_donated_in_a_previous_pass": 2,
+  "ledger": {
+   "ledger": "v2"
+  },
+  "source": "mathlab",
+  "refused_unstamped": 0,
+  "refused_wrong_lane": 0,
+  "lane_refusals": [],
+  "blinded": {
+   "rows": 3,
+   "violations": 3,
+   "fields_stripped": 9
+  },
+  "prereg": {
+   "preregistered": 3,
+   "failed": 0,
+   "already": 0,
+   "reasons": {},
+   "failures": []
+  },
+  "registry_seconds": 96.143,
+  "registry_rows_per_s": 0.0,
+  "by_tradition": {
+   "control_theory": 3
+  },
+  "status": "DONATED"
  },
  "completed_at": "2026-12-08T03:09:29.478601+00:00"
 }
