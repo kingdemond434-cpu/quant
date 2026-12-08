@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-07T22:36:58+00:00",
+ "generated_utc": "2026-12-07T23:35:52+00:00",
  "idea_queue_row": 13,
  "report_only": true,
  "inputs": {
-  "gold_price": 3781.04,
-  "atr_h1_now": 20.509,
+  "gold_price": 3781.02,
+  "atr_h1_now": 19.741,
   "stop_dist_median_recent": 39.845,
   "stop_dist_p10_recent": 26.35,
   "recent_days": 60,
-  "eurusd": 1.08714,
-  "audchf": 0.56142,
-  "eurchf": 0.92706,
+  "eurusd": 1.08659,
+  "audchf": 0.56033,
+  "eurchf": 0.92543,
   "legs": 2,
   "e8_risk_per_leg": 0.006,
   "ftmo_risk_per_leg": 0.009,
@@ -20,8 +20,8 @@
   "flash_crash": {
    "atr_mult": 17.556758255423894,
    "at": "2021-08-09T01:00:00+00:00",
-   "p999_atr_mult": 5.83508919917545,
-   "n_bars": 43006
+   "p999_atr_mult": 5.835060824310788,
+   "n_bars": 43007
   },
   "weekend_gap": {
    "pct": 0.02391509063799724,
@@ -36,7 +36,7 @@
   "snb_basis": "EXTERNAL (repo bars start 2018)",
   "xau_bars": [
    "2018-01-02T00:00:00+00:00",
-   "2026-12-07T22:00:00+00:00"
+   "2026-12-07T23:00:00+00:00"
   ]
  },
  "accounts": {
@@ -59,7 +59,7 @@
    "currency": "EUR",
    "daily_limit_frac_of_start": 0.1,
    "max_room_frac_of_start": 0.9999,
-   "state_basis": "MEASURED account_state.json updated_at=2026-12-07T22:30:08+00:00"
+   "state_basis": "MEASURED account_state.json updated_at=2026-12-07T23:30:14+00:00"
   }
  },
  "scenarios": {
@@ -82,7 +82,7 @@
      "verdict_vs_current_room": "UNMEASURED"
     },
     "Fusion": {
-     "loss_frac_of_start": 0.01082,
+     "loss_frac_of_start": 0.01083,
      "pct_of_daily_limit": 10.8,
      "pct_of_max_room": 1.1,
      "verdict_vs_full_room": "SURVIVES_FULL_ROOM",
@@ -109,8 +109,8 @@
      "verdict_vs_current_room": "UNMEASURED"
     },
     "Fusion": {
-     "loss_frac_of_start": 0.02194,
-     "pct_of_daily_limit": 21.9,
+     "loss_frac_of_start": 0.02196,
+     "pct_of_daily_limit": 22.0,
      "pct_of_max_room": 2.2,
      "verdict_vs_full_room": "SURVIVES_FULL_ROOM",
      "verdict_vs_current_room": "SURVIVES_FULL_ROOM"
@@ -118,26 +118,26 @@
    }
   },
   "flash_crash": {
-   "adverse_points_per_leg": 384.2,
+   "adverse_points_per_leg": 370.72,
    "legs": 2,
    "accounts": {
     "E8": {
-     "loss_frac_of_start": 0.11571,
-     "pct_of_daily_limit": 462.8,
-     "pct_of_max_room": 115.7,
+     "loss_frac_of_start": 0.11165,
+     "pct_of_daily_limit": 446.6,
+     "pct_of_max_room": 111.6,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "UNMEASURED"
     },
     "FTMO": {
-     "loss_frac_of_start": 0.17356,
-     "pct_of_daily_limit": 347.1,
-     "pct_of_max_room": 173.6,
+     "loss_frac_of_start": 0.16747,
+     "pct_of_daily_limit": 334.9,
+     "pct_of_max_room": 167.5,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "UNMEASURED"
     },
     "Fusion": {
-     "loss_frac_of_start": 0.00702,
-     "pct_of_daily_limit": 7.0,
+     "loss_frac_of_start": 0.00678,
+     "pct_of_daily_limit": 6.8,
      "pct_of_max_room": 0.7,
      "verdict_vs_full_room": "SURVIVES_FULL_ROOM",
      "verdict_vs_current_room": "SURVIVES_FULL_ROOM"
@@ -163,7 +163,7 @@
      "verdict_vs_current_room": "UNMEASURED"
     },
     "Fusion": {
-     "loss_frac_of_start": 0.00209,
+     "loss_frac_of_start": 0.0021,
      "pct_of_daily_limit": 2.1,
      "pct_of_max_room": 0.2,
      "verdict_vs_full_room": "SURVIVES_FULL_ROOM",
@@ -219,7 +219,7 @@
      "verdict_vs_current_room": "UNMEASURED"
     },
     "Fusion": {
-     "loss_frac_of_start": 0.00123,
+     "loss_frac_of_start": 0.00124,
      "pct_of_daily_limit": 1.2,
      "pct_of_max_room": 0.1,
      "verdict_vs_full_room": "SURVIVES_FULL_ROOM",
@@ -240,9 +240,9 @@
    "as_pct_of_price_to_daily": 2.927
   },
   "Fusion": {
-   "adverse_points_per_leg_to_daily": 5469.67,
-   "adverse_points_per_leg_to_max": 54691.3,
-   "as_pct_of_price_to_daily": 144.661
+   "adverse_points_per_leg_to_daily": 5464.36,
+   "adverse_points_per_leg_to_max": 54638.16,
+   "as_pct_of_price_to_daily": 144.521
   }
  },
  "replay_summary": {
