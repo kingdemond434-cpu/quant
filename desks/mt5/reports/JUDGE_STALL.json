@@ -1,60 +1,63 @@
 {
- "at": "2026-12-08T16:16:05+00:00",
+ "at": "2026-12-08T16:31:46+00:00",
  "incidents": {
   "no_verdict": {
    "open": false,
-   "hours": 5.48,
-   "why": "no new verdict for 5.5h (last 2026-12-08T10:47:26+00:00, gate_verdict_ledger.jsonl); limit 6h"
+   "hours": 5.74,
+   "why": "no new verdict for 5.7h (last 2026-12-08T10:47:26+00:00, gate_verdict_ledger.jsonl); limit 6h"
   },
   "first_verdicts_low": {
    "open": true,
-   "first_verdicts_24h": 37804,
+   "first_verdicts_24h": 37567,
    "floor": 100000,
-   "age_h": 5.66,
-   "why": "37,804 cells got their first verdict in the last 24h (floor 100,000)"
+   "age_h": 0.23,
+   "why": "37,567 cells got their first verdict in the last 24h (floor 100,000)"
   },
   "sweep_heartbeat_stale": {
    "open": false,
-   "why": "sweep heartbeat status FAILED: not running"
+   "pid": 18632,
+   "hours": 0.0,
+   "phase": "plan",
+   "why": "sweep pid 18632 heartbeat 0.0h old in phase plan (last 2026-12-08T16:31:46+00:00); limit 1h"
   },
   "cores_idle": {
    "open": false,
    "low": true,
    "floor": 4.0,
-   "docket_depth": 1959913,
-   "busy_judge_cores": 0.0,
-   "busy_other_cores": 14.63,
-   "why": "judge tree at 0.00 cores (others 14.63) with a docket pending (resident SWEEPING, queue depth 1959913); floor 4; under the floor on every reading for 0.2h (limit 1h)",
+   "docket_depth": 1952603,
+   "busy_judge_cores": 0.87,
+   "busy_other_cores": 14.87,
+   "why": "judge tree at 0.87 cores (others 14.87) with a docket pending (resident SWEEPING, queue depth 1952603); floor 4; under the floor on every reading for 0.4h (limit 1h)",
    "low_since": "2026-12-08T16:06:43+00:00",
-   "hours": 0.16
+   "hours": 0.43
   },
   "resident_dead": {
    "open": false,
-   "heartbeat_age_min": 0.5,
+   "heartbeat_age_min": 0.1,
    "pid_alive": true,
-   "why": "resident SWEEPING pid 5612: heartbeat 0.5 min old (limit 10), pid alive"
+   "why": "resident SWEEPING pid 5612: heartbeat 0.1 min old (limit 10), pid alive"
   },
   "sweep_overdue": {
    "open": false,
-   "hours": 1.26,
+   "hours": 0.26,
    "limit_h": 25.59,
-   "why": "1.3h since the last sweep ended (None), status SWEEPING; limit 25.59h"
+   "why": "0.3h since the last sweep ended (2026-12-08T16:16:12+00:00), status SWEEPING; limit 25.59h"
   },
   "zero_judged_sweep": {
    "open": false,
-   "why": "no completed sweep since this resident started"
+   "why": "last sweep rc 1: not a completed sweep"
   },
   "sweep_dead": {
-   "open": true,
-   "pid": 17884,
-   "why": "sweep child pid 17884 NOT ALIVE"
+   "open": false,
+   "pid": 18632,
+   "why": "sweep child pid 18632 alive"
   },
   "phase_overrun": {
    "open": false,
-   "phase": "collect_and_cut",
-   "hours": 0.06,
+   "phase": "plan",
+   "hours": 0.25,
    "known_phase": true,
-   "why": "sweep phase collect_and_cut has run 0.1h since 2026-12-08T16:12:38+00:00 (limit 1h)"
+   "why": "sweep phase plan has run 0.2h since 2026-12-08T16:16:52+00:00 (limit 4.5h)"
   },
   "host_unreadable": {
    "open": false,
@@ -75,11 +78,11 @@
    "collect_and_cut": 1.0,
    "rule_shards": 1.0,
    "merge_and_publish": 3.0,
-   "prewarm": 3.84,
+   "prewarm": 2.71,
    "plan_handoff": 1.0,
    "done": 1.0
   },
-  "prewarm_budget_s": 8111.699999999999,
+  "prewarm_budget_s": 5407.799999999999,
   "prewarm_budget_source": "JUDGING_THROUGHPUT.json decision.fresh_budget_s",
   "unknown_phase_limit_h": 18.0,
   "sweep_overdue_h": 25.59,
@@ -101,24 +104,18 @@
  "resident": {
   "status": "SWEEPING",
   "pid": 5612,
-  "heartbeat_utc": "2026-12-08T16:15:36+00:00",
-  "last_sweep_ended_utc": null,
-  "last_rc": null
+  "heartbeat_utc": "2026-12-08T16:31:39+00:00",
+  "last_sweep_ended_utc": "2026-12-08T16:16:12+00:00",
+  "last_rc": 1
  },
  "host": "trading box",
  "page": {
-  "sent": true,
+  "sent": false,
   "open": [
-   "first_verdicts_low",
-   "sweep_dead"
+   "first_verdicts_low"
   ],
-  "opened": [
-   "sweep_dead"
-  ],
+  "opened": [],
   "reminded": [],
-  "resolved": [],
-  "title": "JUDGE STALLED: first_verdicts_low, sweep_dead",
-  "armed": 0,
-  "delivered": 0
+  "resolved": []
  }
 }
