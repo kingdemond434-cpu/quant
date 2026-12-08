@@ -17,7 +17,7 @@
  "uptime_s": 59250.4,
  "last_sweep_ended_utc": "2026-12-08T06:28:34+00:00",
  "backoff_s": 15,
- "heartbeat_utc": "2026-12-08T06:35:25+00:00",
+ "heartbeat_utc": "2026-12-08T06:49:56+00:00",
  "sweep_phase": {
   "pid": 23012,
   "sweep_started_utc": "2026-12-08T06:30:01+00:00",
@@ -26,60 +26,64 @@
   "phase_started_utc": "2026-12-08T06:30:01+00:00",
   "plan_steps": {
    "lane_and_docket": 129.7,
-   "docket_grouping": 117.9
+   "docket_grouping": 117.9,
+   "gate0": 159.3,
+   "preflight": 245.4,
+   "cache_prune": 53.7
   },
-  "plan_step": "gate0",
-  "plan_step_started_utc": "2026-12-08T06:34:08+00:00",
+  "plan_step": "order",
+  "plan_step_started_utc": "2026-12-08T06:41:47+00:00",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 31,
+     "samples": 114,
      "top": [
       {
-       "stack": "external_gauntlet.py:refill:3922 < external_gauntlet.py:iter_json_array:3956 < external_gauntlet.py:main:4051 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269 < run_sharded_gauntlet.py:_sweep_once:4048",
-       "n": 5,
-       "share": 0.161
+       "stack": "__init__.py:open:776 < __init__.py:read_text:792 < family_policy.py:banned_families:86 < family_policy.py:family_banned:102 < external_gauntlet.py:main:4244 < external_gauntlet.py:run_sharded:5859",
+       "n": 12,
+       "share": 0.105
       },
       {
        "stack": "__init__.py:exists:676 < external_gauntlet.py:symbol_is_tradeable:953 < external_gauntlet.py:partition_at_economic_prior:999 < external_gauntlet.py:main:4107 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269",
-       "n": 4,
-       "share": 0.129
+       "n": 10,
+       "share": 0.088
       },
       {
-       "stack": "decoder.py:raw_decode:361 < external_gauntlet.py:iter_json_array:3952 < external_gauntlet.py:main:3999 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269 < run_sharded_gauntlet.py:_sweep_once:4048",
-       "n": 4,
-       "share": 0.129
+       "stack": "__init__.py:read_text:793 < family_policy.py:banned_families:86 < family_policy.py:family_banned:102 < external_gauntlet.py:main:4244 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269",
+       "n": 8,
+       "share": 0.07
       },
       {
-       "stack": "encoder.py:iterencode:261 < encoder.py:encode:200 < __init__.py:dumps:238 < external_gauntlet.py:main:4062 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269",
-       "n": 4,
-       "share": 0.129
+       "stack": "__init__.py:unlink:1047 < external_gauntlet.py:_bounded_cache_prune:2302 < external_gauntlet.py:main:4149 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269 < run_sharded_gauntlet.py:_sweep_once:4048",
+       "n": 6,
+       "share": 0.053
       },
       {
-       "stack": "decoder.py:raw_decode:361 < external_gauntlet.py:iter_json_array:3952 < external_gauntlet.py:main:4051 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269 < run_sharded_gauntlet.py:_sweep_once:4048",
-       "n": 2,
-       "share": 0.065
+       "stack": "__init__.py:read_text:792 < family_policy.py:banned_families:86 < family_policy.py:family_banned:102 < external_gauntlet.py:main:4244 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269",
+       "n": 5,
+       "share": 0.044
       }
      ],
      "process": {
-      "cpu_s": 208.4,
-      "page_faults": 7646607.0,
-      "read_bytes": 6277580591.0,
-      "write_bytes": 83072.0,
-      "sampled_s": 300.0,
-      "rss_mb_max": 3787.0,
-      "cpu_share_of_wall": 0.695
+      "cpu_s": 917.3,
+      "page_faults": 11333123.0,
+      "read_bytes": 9220959614.0,
+      "write_bytes": 73592653.0,
+      "sampled_s": 1130.0,
+      "rss_mb_max": 8325.8,
+      "cpu_share_of_wall": 0.812
      }
     }
    }
   },
   "plan_counts": {
    "docket_rows": 1963764,
-   "unique_cells": 1962783
+   "unique_cells": 1962783,
+   "gate0_advance": 1962525
   },
-  "plan_last_marker": "Unique cells to evaluate: 1962783"
+  "plan_last_marker": "  breadth: 50 chart x session bucket(s) judged so far; least covered ('H1', 'afternoon') (1), most ('H1', 'all') (109057)"
  }
 }
