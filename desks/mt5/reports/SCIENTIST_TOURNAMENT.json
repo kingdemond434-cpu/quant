@@ -1,11 +1,11 @@
 {
- "at": "2026-12-07T00:30:05+00:00",
+ "at": "2026-12-08T00:30:41+00:00",
  "status": "OK",
- "n_critics_answered": 8,
+ "n_critics_answered": 7,
  "n_subjects_with_a_panel": 1,
  "n_subjects": 1,
  "calls_made": 14,
- "free_budget_left_after": 875,
+ "free_budget_left_after": 840,
  "roles": [
   "causal_critic",
   "statistician",
@@ -69,7 +69,6 @@
   },
   "why": "each role is handed ONLY the evidence its question needs and is DENIED the rest: the statistician never sees the mechanism story, the causal critic never sees the p-value, and the leakage hunter never learns whether it made money -- because knowing a strategy was profitable is the strongest prior against finding its leak.",
   "vendors_seated": [
-   "baidu",
    "google",
    "liquid",
    "nvidia",
@@ -78,94 +77,83 @@
    "scaledown",
    "~recursive"
   ],
-  "n_vendors": 8,
-  "priors_caveat": "roles were dealt round-robin across 8 free VENDOR(s): baidu, google, liquid, nvidia, particle-ai, recursive, scaledown, ~recursive. Every verdict records the model that produced it, so a reader can check whether an agreement is corroboration or duplication."
+  "n_vendors": 7,
+  "priors_caveat": "roles were dealt round-robin across 7 free VENDOR(s): google, liquid, nvidia, particle-ai, recursive, scaledown, ~recursive. Every verdict records the model that produced it, so a reader can check whether an agreement is corroboration or duplication."
  },
  "results": [
   {
    "subject": {
-    "key": "external.NZDCAD@M15.formula.p=0cc378163117addf",
-    "symbol": "NZDCAD",
-    "family": "formula",
+    "key": "external.CADJPY@M15.clock_transition.p=c726e17c77a7edec",
+    "symbol": "CADJPY",
+    "family": "clock_transition",
     "params": {
-     "atr_n": 20,
-     "entry_z": 1.5,
-     "expr": [
-      "neg",
-      [
-       "decay",
-       "spread",
-       48
-      ]
-     ],
-     "hold_bars": 4,
-     "norm": 240,
-     "rr": 1.5,
-     "side_mode": "fade",
-     "stop_atr": 2.0,
-     "timeframe": "M15",
-     "session": "london_am"
+     "hold_bars": 16,
+     "label": "cme_fx_close",
+     "lead_bars": 2,
+     "mode": "into",
+     "stamp_hour": 1,
+     "timeframe": "M15"
     },
     "selector": "asia",
-    "gated_at": "2026-12-06T22:36:57.207864+00:00",
-    "days": 384,
+    "gated_at": "2026-12-07T23:28:13.189877+00:00",
+    "days": 500,
     "gates": {
      "economic_prior": {
       "passed": true,
-      "message": "edge transfer of NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0 (STANDBY) to session london_am; judged on its own OOS with that window's measured costs",
+      "message": "named registered family",
       "mechanism_status": "NAMED"
      },
      "in_sample_screen": {
       "passed": true,
-      "sharpe": 0.24
+      "sharpe": 0.2027
      },
      "deflated_sharpe": {
       "passed": true,
-      "dsr": 0.9985,
+      "dsr": 0.9934,
       "sr0": 0.0873,
       "n_trials": 1670983236,
       "campaign_trials": 109,
-      "lifetime_basis": "lifetime union trials 1670983236 (family formula: 980259; campaign 109)",
+      "lifetime_basis": "lifetime union trials 1670983236 (family clock_transition: 472855; campaign 109)",
       "variance_of_sharpes": 0.0002,
       "variance_basis": "fixed_variance_of_sharpes(0.0002)",
-      "variance_measured_this_sweep": 2.971019
+      "variance_measured_this_sweep": 0.281583
      },
      "pbo": {
       "passed": true,
-      "pbo": 0.003
+      "pbo": 0.0005
      },
      "reality_check_spa": {
       "passed": true,
-      "p_value": 0.019
+      "p_value": 0.0
      },
      "cpcv": {
       "passed": true,
-      "mean_oos_sharpe": 0.2421,
+      "mean_oos_sharpe": 0.2148,
       "folds": 15
      },
      "walk_forward": {
       "passed": true,
-      "oos_sharpe": 0.3062,
+      "oos_sharpe": 0.3597,
       "stability": 1.0
      },
      "stress_costs": {
       "passed": true,
-      "exp_x3": 0.1919
+      "exp_x3": 0.1637
      },
      "lockbox": {
       "passed": true,
-      "lockbox_sharpe": 0.2607,
-      "n_days": 97,
+      "lockbox_sharpe": 0.1087,
+      "n_days": 125,
       "hurdle_sr0": 0.0873,
-      "tail_sharpe": 0.264,
-      "half_degradation_z": 0.4471,
+      "tail_sharpe": 0.2448,
+      "half_degradation_z": -1.6736,
       "basis": "reserved_final_calendar_fraction_carved_before_program_matrix; held, recent-tail and half-split reads all clear the cell's deflated hurdle sr0 (v4)",
-      "cut": "2026-06-29 00:00:00",
+      "cut": "2026-06-16 00:00:00",
       "cut_basis": "cell_own_tail (history begins after the campaign cut)"
      },
      "expected_value": {
       "passed": true,
-      "ev": 0.2643
+      "ev": 0.1477
      },
      "swap_cost": {
       "passed": true,
@@ -186,23 +174,16 @@
    "verdicts": [
     {
      "role": "causal_critic",
-     "status": "OK",
-     "model": "baidu/ernie-5.5-flash-preview:free",
+     "status": "ERROR",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI ",
      "saw": [
       "mechanism"
-     ],
-     "verdict": "CANNOT_JUDGE",
-     "text": "**(1) Payer.** I can name none, plainly. NZDCAD is a free-floating cross of two liquid \"commodity\" currencies. Both central banks float; no peg forces convertibility. Commercial hedgers exist (NZ dairy exporters, Canadian energy traders), but they transact on price-sensitive commercial motives \u2014 not \"regardless of price\" \u2014 and sit on offsetting sides. Without a captive, price-insensitive payer, there is no forced flow to harvest.\n\n**(2) Required structure.** A formula edge surviving on hourly bars needs durable friction: inelastic order flow, sticky inventory, a managed corridor, or audited band flows. NZDCAD offers the opposite \u2014 deep liquidity, tight spreads, continuous arbitrage. Hourly horizons are dominated by microstructure noise rather than structural mispricing. Persistence would require a persistent, un-arbitraged flow imbalance, which is not stated.\n\n**(3) Direction.** No direction or edge is actually specified; \"formula\" is only a family tag. There is no claim attached to test, so I cannot assess whether the mechanism could produce one. I won't speculate on construction, costs, or numbers.\n\nThe honest limit: a liquid FX cross with no identifiable payer gives a persistence claim little to stand on, but the central question \u2014 can it produce the claimed direction \u2014 has no claim to evaluate.\n\nVERDICT: CANNOT_JUDGE",
-     "intake": {
-      "verdict": "NOT_A_RECOMMENDATION",
-      "matched": null,
-      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
-     }
+     ]
     },
     {
      "role": "statistician",
      "status": "ERROR",
-     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI ",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"liquid/lfm-3-1.7b:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Liquid\",\"is_by",
      "saw": [
       "numbers"
      ]
@@ -210,12 +191,12 @@
     {
      "role": "leakage_hunter",
      "status": "OK",
-     "model": "liquid/lfm-3-1.7b:free",
+     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
      "saw": [
       "construction"
      ],
      "verdict": "UNPARSED",
-     "text": "",
+     "text": "**Leakage vectors in this construction:**\n\n1. **Hourly-bar timestamp convention**: \"CLOSED hourly bars\" with M15 timeframe implies resampling. If hourly bars are *close-time stamped* (e.g., 10:00 bar covers 09:00\u201310:00, stamped 10:00), the bar is only known *at* 10:00. Entry at \"next bar's open\" on M15 means the 10:00 M15 open \u2014 same timestamp. Fill price (10:00 open) \u2260 hourly close (09:45\u201310:00 last tick) unless the 10:00 open prints exactly at the 10:00 close. In practice, a gap exists; using the hourly close as signal proxy while filling at 10:00 open assumes zero slippage at the turn.\n\n2. **`stamp_hour=1` + `label=\"cme_fx_close\"` timezone ambiguity**: CME FX daily close is 17:00 CT (22:00 UTC), reopen 18:00 CT. `stamp_hour=1` could mean 01:00 UTC (Asian open), 01:00 CT, or 01:00 exchange time. If the transition \"",
      "intake": {
       "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
@@ -224,34 +205,19 @@
     },
     {
      "role": "data_pit_critic",
-     "status": "OK",
-     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-     "saw": [
-      "pit"
-     ],
-     "verdict": "CANNOT_JUDGE",
-     "text": "The audit shows 0% coverage with all five money paths uncertified: universe_bars, macro_events, cost_surface, carry_state, live_ledger. But it does not enumerate which specific time-fact (e.g., bar_close_ts, event_effective_ts, cost_asof_ts, carry_reset_ts, ledger_post_ts) is absent from which path. Without knowing the missing field and its path, I cannot identify the single fact that most endangers a live decision or quantify the cost of a wrong answer.\n\nVERDICT: CANNOT_JUDGE",
-     "intake": {
-      "verdict": "NOT_A_RECOMMENDATION",
-      "matched": null,
-      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
-     }
-    },
-    {
-     "role": "execution_critic",
      "status": "ERROR",
      "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"particle-ai/particle-1:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Particle ",
      "saw": [
-      "construction",
-      "costs"
+      "pit"
      ]
     },
     {
-     "role": "portfolio_critic",
+     "role": "execution_critic",
      "status": "OK",
      "model": "recursive/flint-v1.1:free",
      "saw": [
-      "portfolio"
+      "construction",
+      "costs"
      ],
      "verdict": "UNPARSED",
      "text": "",
@@ -262,24 +228,23 @@
      }
     },
     {
-     "role": "novelty_critic",
+     "role": "portfolio_critic",
      "status": "ERROR",
      "why": "HTTP 400: {\"error\":{\"message\":\"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice\",\"code\":400,\"metadata\":{\"provider_name\":\"ScaleDown\"}},\"user_id\":\"user_3GNQ3av363TbrI2bc5pw6swFaim\"}",
      "saw": [
-      "mechanism",
-      "known_families"
+      "portfolio"
      ]
     },
     {
-     "role": "alternative_explanation",
+     "role": "novelty_critic",
      "status": "OK",
      "model": "~recursive/flint-latest:free",
      "saw": [
       "mechanism",
-      "numbers"
+      "known_families"
      ],
      "verdict": "UNPARSED",
-     "text": "",
+     "text": "The mechanism declares family clock_transition. clock_transition is already in KNOWN_FAMILIES, so the desk already funds that family. CADJPY, external_discoveries, asia selector, and hourly bars are instance details, not a new family.",
      "intake": {
       "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
@@ -287,15 +252,24 @@
      }
     },
     {
+     "role": "alternative_explanation",
+     "status": "ERROR",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI ",
+     "saw": [
+      "mechanism",
+      "numbers"
+     ]
+    },
+    {
      "role": "red_team",
      "status": "OK",
-     "model": "baidu/ernie-5.5-flash-preview:free",
+     "model": "liquid/lfm-3-1.7b:free",
      "saw": [
       "mechanism",
       "construction"
      ],
-     "verdict": "UNDERMINES",
-     "text": "Failure: it fades NZDCAD spread decay, not price, with a 48-bar decay, London-AM session, and a four-bar hold against a two-ATR stop; it also signals on closed hourly bars while parameters say M15. Worst condition: RBNZ/BoC/CPI or US event risk, London-AM illiquidity, quarter-end, or a macro shock that makes spreads jump and stay wide. The fade triggers as spreads compress, then price/spreads gap through the stop; a trend or liquidity regime, not mean reversion, kills it. Recognition is immediate at the quote level: a market maker sees repeated spread-fade flow and identifies the formula after a few fills, no waiting. An informed counterparty would widen and requote, delay fills, internalize the flow, and trade against the desk by pushing spreads into the stop, then fading back. The failure is spread-decay fading with no liquidity/regime filter.\n\nVERDICT: UNDERMINES",
+     "verdict": "UNPARSED",
+     "text": "",
      "intake": {
       "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
@@ -304,19 +278,42 @@
     },
     {
      "role": "forward_critic",
-     "status": "ERROR",
-     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI ",
+     "status": "OK",
+     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
      "saw": [
       "forward"
-     ]
+     ],
+     "verdict": "CANNOT_JUDGE",
+     "text": "The forward lane promoted **zero** candidates: `n_eligible = 0`, `n_passing = 0`, `observed_pass_rate = null`. With no promotions, the forward record establishes **nothing** about signal\u2014it cannot measure a true-positive rate, a false-positive rate, or any lift over noise. The 41,747 forward trades reported are irrelevant to the rule because none survived the eligibility filter.\n\nWhat the record *does* show: the rule (or its pre-filters) is so restrictive that it admits no candidates at all in 6,346 clocks. That is a design fact, not an evidence fact.\n\nFor a forward pass to be informative, **at least one candidate must be eligible and at least one must pass**. Concretely: `n_eligible > 0` and `n_passing > 0`, yielding a measurable `observed_pass_rate` that can be compared against the null promotion rate at the lane\u2019s measured dispersion. Without promotions, there is no forward evidence to judge.\n\nVERDICT: CANNOT_JUDGE",
+     "intake": {
+      "verdict": "UNCLASSIFIED",
+      "matched": null,
+      "why": "neither additive nor reductive on its face. Ranked, not auto-accepted: it reaches the CEO docket for a human-grade read."
+     }
     },
     {
      "role": "generation",
      "status": "OK",
-     "model": "liquid/lfm-3-1.7b:free",
+     "model": "particle-ai/particle-1:free",
      "saw": [
       "mechanism",
       "frontier"
+     ],
+     "verdict": "CANNOT_JUDGE",
+     "text": "Rival mechanism: **Tokyo 09:00 JST fix fade**. Payer: corporates/hedgers crossing the Tokyo 9am fix. Constraint: only when CADJPY\u2019s prior 3-hour return exceeds \u00b10.4% and no BoJ/CPI event within 24h; enter opposite at 09:00 JST, exit 12:00 JST. Instrument: CADJPY hourly. Horizon: 3 hours. This is a clock-transition rule with a different payer and exit clock from the subject, and is testable on hourly bars.\n\nBecause QD_FRONTIER.json is absent, I cannot verify that this occupies an empty region or that it would beat the subject. The proposal is concrete, but the frontier claim is unmeasured.\n\nVERDICT: CANNOT_JUDGE",
+     "intake": {
+      "verdict": "UNCLASSIFIED",
+      "matched": null,
+      "why": "neither additive nor reductive on its face. Ranked, not auto-accepted: it reaches the CEO docket for a human-grade read."
+     }
+    },
+    {
+     "role": "simulation",
+     "status": "OK",
+     "model": "recursive/flint-v1.1:free",
+     "saw": [
+      "construction",
+      "worlds"
      ],
      "verdict": "UNPARSED",
      "text": "",
@@ -325,39 +322,23 @@
       "matched": null,
       "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
      }
-    },
-    {
-     "role": "simulation",
-     "status": "OK",
-     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-     "saw": [
-      "construction",
-      "worlds"
-     ],
-     "verdict": "UNDERMINES",
-     "text": "The construction breaks first in the **intraday momentum persistence regime** (strong directional flow lasting 2\u20136 hours during London AM).\n\n**Failure mode**: The signal engine reads a *closed hourly bar* and computes `neg(decay(spread,48))` \u2014 a mean-reversion cue that the hourly spread has stretched and should snap back. But execution occurs on the *next M15 open*. In a momentum regime, the hourly bar closes *after* the move has already extended 8\u201316 M15 bars; the fade entry arrives at the moment of maximum adverse excursion. The 2 ATR stop (M15) is hit before the hourly reversion materializes. The 4-bar TTL (1 hour) is too short for hourly-scale reversion. Result: a string of \u22122R stops clustered at session open, each hourly signal \"correct\" on its timeframe but systematically late on the execution timeframe.\n\n**Single regime to settle it**: **Multi-timeframe confirmation regime** \u2014 require M15-scale exhaustion (e.g., M15 RSI > 80 / < 20, or M15 ATR expansion stall) *before* the hourly fade signal is allowed to trigger. This aligns entry timing with the execution horizon.\n\nVERDICT: UNDERMINES",
-     "intake": {
-      "verdict": "UNCLASSIFIED",
-      "matched": null,
-      "why": "neither additive nor reductive on its face. Ranked, not auto-accepted: it reaches the CEO docket for a human-grade read."
-     }
     }
    ],
    "tally": {
     "supports": 0,
-    "undermines": 2,
+    "undermines": 0,
     "cannot_judge": 2,
-    "errors": 4
+    "errors": 5
    },
    "dissent_pairs": [],
    "n_dissent_pairs": 0,
    "review": {
     "status": "OK",
-    "text": ""
+    "text": "AGREEMENTS:\n- forward_critic and generation both return CANNOT_JUDGE (though on different lanes: forward promotions vs. frontier rivalry).\n- leakage_hunter, execution_critic, red_team, simulation all return UNPARSED on construction-related evidence (three with empty text).\n\nDISSENTS:\n- novelty_critic says the mechanism belongs to existing family clock_transition (KNOWN_FAMILIES); generation proposes a rival clock-transition rule (Tokyo 09:00 JST fix fade) as a distinct, testable mechanism \u2014 inconsistent on whether the mechanism is novel or a known-family instance.\n- forward_critic says forward record establishes nothing (n_eligible=0); generation says a rival rule is testable on hourly bars \u2014 inconsistent on whether forward evidence exists to judge clock-transition rules on this instrument/horizon.\n\nVERDICT: CANNOT_JUDGE"
    },
    "meta_review": {
     "status": "OK",
-    "text": "No review text was provided in the input \u2014 only eight verdicts (not ten) and a withheld-items list. Without the review to audit, I cannot identify dropped disagreements or unsupported conclusions.\n\nVERDICT: CANNOT_JUDGE"
+    "text": "The review invents two \"DISSENTS\" that do not exist in the verdicts.\n\n1. **Novelty vs. generation**: novelty_critic (UNPARSED) states the mechanism belongs to the known family `clock_transition`. Generation (CANNOT_JUDGE) proposes a *rival* Tokyo 09:00 JST fix-fade rule and explicitly says \"the frontier claim is unmeasured\" because QD_FRONTIER.json is absent. Generation does not claim the subject mechanism is novel or a new family; it offers a concrete but unvalidated alternative. No inconsistency.\n\n2. **Forward_critic vs. generation**: forward_critic (CANNOT_JUDGE) says the forward record for the *subject* rule has zero eligible promotions and therefore establishes nothing. Generation says a *rival* rule is \"testable on hourly bars\" in principle. They address different rules and different questions; no conflict.\n\nThe review also miscounts: four verdicts are UNPARSED (leakage_hunter, execution_critic, red_team, simulation), three of which have empty text \u2014 not \"three with empty text\" as a subset of four.\n\nNo genuine disagreement is dropped, because none exists. The review fabricates dissents and misstates the UNPARSED count.\n\nVERDICT: UNDERMINES"
    },
    "refused_by_standing_order": []
   }
@@ -368,7 +349,7 @@
   "path": "C:\\opt\\quant\\desks\\mt5\\data\\scientist_tournament_ledger.jsonl"
  },
  "ledger_note": "tournament verdicts are recorded in data/scientist_tournament_ledger.jsonl and are deliberately NOT written to blind_review_ledger.jsonl: that ledger vetoes live promotion and adding a veto is refused under the never-reduce-aggressiveness standing order",
- "headline": "8 critic(s) answered and none contradicted another. Read that carefully: consensus among critics is nearly free to manufacture and carries little information, especially where the free catalogue seats them on one vendor.",
+ "headline": "7 critic(s) answered and none contradicted another. Read that carefully: consensus among critics is nearly free to manufacture and carries little information, especially where the free catalogue seats them on one vendor.",
  "boundary": "NOTHING HERE CERTIFIES, SIZES OR PROMOTES. Verdicts are opinions with an audit trail. Every recommendation passes audit_intake first: anything touching the 20% heat floor and anything proposing a smaller book is REFUSED on sight and the refusal kept on the record. A critic may be timid; the desk may not act on it.",
  "why": "consensus among critics is nearly free to manufacture -- a shared brief and a shared model produce it by construction -- and carries almost no information. Two independent readers of different evidence reaching OPPOSITE verdicts have located the exact place where the desk's belief is unsupported."
 }

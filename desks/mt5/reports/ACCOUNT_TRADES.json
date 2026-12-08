@@ -1,23 +1,23 @@
 {
- "generated_utc": "2026-12-08T00:31:26+00:00",
- "at": "2026-12-08T00:31:26+00:00",
+ "generated_utc": "2026-12-08T00:51:32+00:00",
+ "at": "2026-12-08T00:51:32+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
   "e8": {
    "status": "MEASURED",
-   "deals_24h": 6,
-   "deals_7d": 9,
-   "deals_30d": 9,
-   "last_deal_utc": "2026-12-07T22:36:42+00:00",
+   "deals_24h": 7,
+   "deals_7d": 10,
+   "deals_30d": 10,
+   "last_deal_utc": "2026-12-08T00:37:01+00:00",
    "last_deal": {
-    "symbol": "NZDCAD",
+    "symbol": "AUDNZD",
     "lane": "e8_sleeve",
     "side": "buy",
     "volume": 0.02,
-    "r_multiple": -1.0086
+    "r_multiple": -1.048
    },
-   "days_since_last_deal": 0.08,
+   "days_since_last_deal": 0.01,
    "symbols_30d": [
     "AUDNZD",
     "EURAUD",
@@ -37,31 +37,33 @@
     "e8_sleeve:NZDCAD:buy",
     "e8_sleeve:NZDJPY:buy"
    ],
-   "r_measured_30d": 8,
-   "r_sum_30d": 0.8129
+   "r_measured_30d": 9,
+   "r_sum_30d": -0.2351
   },
   "ftmo": {
    "status": "MEASURED",
-   "deals_24h": 3,
-   "deals_7d": 6,
-   "deals_30d": 13,
-   "last_deal_utc": "2026-12-08T01:21:28+00:00",
+   "deals_24h": 4,
+   "deals_7d": 7,
+   "deals_30d": 14,
+   "last_deal_utc": "2026-12-08T02:30:37+00:00",
    "last_deal": {
-    "symbol": "XAUAUD",
+    "symbol": "AUDNZD",
     "lane": "ftmo_executor",
-    "side": "sell",
-    "volume": 0.01,
-    "r_multiple": -1.001
+    "side": "buy",
+    "volume": 0.02,
+    "r_multiple": -1.0075
    },
-   "days_since_last_deal": -0.03,
+   "days_since_last_deal": -0.07,
    "symbols_30d": [
+    "AUDNZD",
     "EURGBP",
     "NZDJPY",
     "XAUAUD",
     "XAUUSD"
    ],
-   "edges_30d": 7,
+   "edges_30d": 8,
    "edge_keys_30d": [
+    "ftmo_executor:AUDNZD:buy",
     "ftmo_executor:EURGBP:buy",
     "ftmo_executor:NZDJPY:buy",
     "ftmo_executor:XAUAUD:sell",
@@ -70,30 +72,30 @@
     "ftmo_gold:XAUUSD:buy",
     "ftmo_gold:XAUUSD:sell"
    ],
-   "r_measured_30d": 13,
-   "r_sum_30d": -0.0577
+   "r_measured_30d": 14,
+   "r_sum_30d": -1.0652
   }
  },
  "accounts": {
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-08T00:31:26+00:00",
+   "measured_at": "2026-12-08T00:51:32+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
-   "last_deal_utc": "2026-12-07T22:36:42+00:00",
-   "deals_24h": 6,
-   "deals_7d": 9,
-   "deals_30d": 9
+   "last_deal_utc": "2026-12-08T00:37:01+00:00",
+   "deals_24h": 7,
+   "deals_7d": 10,
+   "deals_30d": 10
   },
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-08T00:31:26+00:00",
+   "measured_at": "2026-12-08T00:51:32+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
-   "last_deal_utc": "2026-12-08T01:21:28+00:00",
-   "deals_24h": 3,
-   "deals_7d": 6,
-   "deals_30d": 13
+   "last_deal_utc": "2026-12-08T02:30:37+00:00",
+   "deals_24h": 4,
+   "deals_7d": 7,
+   "deals_30d": 14
   }
  }
 }
