@@ -3,7 +3,7 @@
  "idea_row": 225,
  "report_only": true,
  "veto_wired": false,
- "generated_at_utc": "2026-12-07T21:51:07+00:00",
+ "generated_at_utc": "2026-12-08T04:44:10+00:00",
  "bar_clock": "broker (NY+7)",
  "bar_clock_note": "bar and leg timestamps are broker wall-clock (NY+7), not UTC",
  "login_fence": "libs.ops.login_fence.is_login_key",
@@ -25,30 +25,30 @@
   "XAUUSD": {
    "symbol": "XAUUSD",
    "clock": "broker (NY+7)",
-   "first_bar_broker": "2026-08-26T19:49",
-   "last_bar_broker": "2026-12-07T23:32",
-   "n_bars": 100446,
+   "first_bar_broker": "2026-08-27T03:47",
+   "last_bar_broker": "2026-12-08T06:32",
+   "n_bars": 100388,
    "rows_truncated_to_budget": false,
-   "n_z": 72870,
-   "scale_floor_share": 0.1706,
+   "n_z": 72812,
+   "scale_floor_share": 0.1681,
    "spread_points_median": 4.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 72075,
-    "spearman_z_vs_range": 0.1304,
+    "n_pairs": 72017,
+    "spearman_z_vs_range": 0.1303,
     "by_z_bucket": {
      "z<1": {
-      "n": 59977,
-      "mean_range_bps": 20.591
+      "n": 59965,
+      "mean_range_bps": 20.649
      },
      "1<=z<2": {
-      "n": 6017,
-      "mean_range_bps": 23.207
+      "n": 6036,
+      "mean_range_bps": 23.324
      },
      "z>=2": {
-      "n": 6081,
-      "mean_range_bps": 22.842
+      "n": 6016,
+      "mean_range_bps": 22.962
      }
     },
     "min_bucket": 30
@@ -58,25 +58,25 @@
    "symbol": "EURUSD",
    "clock": "broker (NY+7)",
    "first_bar_broker": "2026-09-01T05:24",
-   "last_bar_broker": "2026-12-07T23:31",
-   "n_bars": 100011,
+   "last_bar_broker": "2026-12-08T06:31",
+   "n_bars": 100424,
    "rows_truncated_to_budget": false,
-   "n_z": 71255,
+   "n_z": 71668,
    "scale_floor_share": 0.9973,
    "spread_points_median": 0.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 69586,
-    "spearman_z_vs_range": -0.0067,
+    "n_pairs": 69968,
+    "spearman_z_vs_range": -0.007,
     "by_z_bucket": {
      "z<1": {
-      "n": 69499,
-      "mean_range_bps": 5.124
+      "n": 69880,
+      "mean_range_bps": 5.115
      },
      "1<=z<2": {
-      "n": 38,
-      "mean_range_bps": 3.028
+      "n": 39,
+      "mean_range_bps": 3.003
      },
      "z>=2": {
       "n": 49,
@@ -89,30 +89,30 @@
   "USDJPY": {
    "symbol": "USDJPY",
    "clock": "broker (NY+7)",
-   "first_bar_broker": "2026-08-27T18:03",
-   "last_bar_broker": "2026-12-07T23:32",
-   "n_bars": 103545,
+   "first_bar_broker": "2026-09-01T05:50",
+   "last_bar_broker": "2026-12-08T06:32",
+   "n_bars": 100391,
    "rows_truncated_to_budget": false,
-   "n_z": 74789,
-   "scale_floor_share": 0.9621,
+   "n_z": 71635,
+   "scale_floor_share": 0.962,
    "spread_points_median": 0.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 73370,
-    "spearman_z_vs_range": -0.0084,
+    "n_pairs": 70265,
+    "spearman_z_vs_range": -0.0066,
     "by_z_bucket": {
      "z<1": {
-      "n": 72331,
-      "mean_range_bps": 5.564
+      "n": 69310,
+      "mean_range_bps": 5.44
      },
      "1<=z<2": {
-      "n": 689,
-      "mean_range_bps": 4.234
+      "n": 640,
+      "mean_range_bps": 4.256
      },
      "z>=2": {
-      "n": 350,
-      "mean_range_bps": 3.946
+      "n": 315,
+      "mean_range_bps": 3.867
      }
     },
     "min_bucket": 30
@@ -122,21 +122,21 @@
    "symbol": "GBPUSD",
    "clock": "broker (NY+7)",
    "first_bar_broker": "2026-09-01T06:01",
-   "last_bar_broker": "2026-12-07T23:31",
-   "n_bars": 100029,
+   "last_bar_broker": "2026-12-08T06:31",
+   "n_bars": 100447,
    "rows_truncated_to_budget": false,
-   "n_z": 71273,
-   "scale_floor_share": 0.9736,
+   "n_z": 71691,
+   "scale_floor_share": 0.9731,
    "spread_points_median": 0.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 69885,
-    "spearman_z_vs_range": 0.0446,
+    "n_pairs": 70288,
+    "spearman_z_vs_range": 0.0471,
     "by_z_bucket": {
      "z<1": {
-      "n": 69409,
-      "mean_range_bps": 4.929
+      "n": 69812,
+      "mean_range_bps": 4.92
      },
      "1<=z<2": {
       "n": 302,
@@ -213,5 +213,5 @@
   "spearman_zpre_vs_r": "UNMEASURED"
  },
  "status": "PARTIAL",
- "elapsed_s": 92.232
+ "elapsed_s": 68.069
 }
