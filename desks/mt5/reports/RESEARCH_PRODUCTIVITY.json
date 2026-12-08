@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-07T21:00:13.586074+00:00",
+ "generated_utc": "2026-12-08T04:00:51.112595+00:00",
  "stages": {
   "intake": {
-   "files": 72340,
-   "files_7d": 7224,
+   "files": 73016,
+   "files_7d": 7791,
    "rows_recent_files": 3016
   },
   "proposers": {
@@ -29,49 +29,49 @@
    }
   },
   "compiled": {
-   "candidates": 131938
+   "candidates": 103529
   },
   "deepening": {
-   "queued": 2130,
+   "queued": 1055,
    "decided_total": 75286,
    "backlog": 0
   },
   "judged": {
-   "cells": 685813,
-   "unmeasured": 22997
+   "cells": 686027,
+   "unmeasured": 20752
   },
   "certified": {
-   "cells": 13807,
+   "cells": 13606,
    "last_certified": "2026-12-07",
-   "certified_last_30d": 11612
+   "certified_last_30d": 10820
   },
   "forward": {
    "source": "reports/shadow/*_state.json + reports/FORWARD_ENROLMENT.json",
-   "certificates": 13807,
+   "certificates": 13606,
    "banned_family_certificates": 0,
-   "forward_eligible_certificates": 13807,
+   "forward_eligible_certificates": 13606,
    "moat_backup_ledgers": 60,
    "moat_backup_ledgers_updated_7d": 0,
-   "clock_rows": 6445,
-   "clocks_ticked_24h": 6215,
-   "clocks_ticked_7d": 6254,
-   "last_tick": "2026-12-07T20:53:22+00:00",
-   "engine_silent_hours": 0.1,
-   "n_certificates": 6482,
-   "n_enrolled": 6482,
-   "n_accruing": 114,
-   "n_blocked": 4377,
-   "n_missing": 0,
-   "n_overdue": 0,
+   "clock_rows": 6492,
+   "clocks_ticked_24h": 6318,
+   "clocks_ticked_7d": 6373,
+   "last_tick": "2026-12-08T04:00:13+00:00",
+   "engine_silent_hours": 0.0,
+   "n_certificates": 6587,
+   "n_enrolled": 6586,
+   "n_accruing": 0,
+   "n_blocked": 4437,
+   "n_missing": 1,
+   "n_overdue": 1,
    "n_dropped_at_admission": 0,
    "blocked_by_status": {
     "BLOCKED_NO_BARS": 1230,
-    "HELD_REVIVED_UNCERTIFIED": 37,
-    "IDENTITY_BROKEN": 2988,
-    "ENGINE_SILENT": 57,
-    "BLOCKED_SLEEVE_ERROR": 65
+    "HELD_REVIVED_UNCERTIFIED": 32,
+    "IDENTITY_BROKEN": 2912,
+    "BLOCKED_SLEEVE_ERROR": 39,
+    "REFUSED_BY_UNIVERSE_POLICY": 224
    },
-   "census_at": "2026-12-07T20:29:42+00:00"
+   "census_at": "2026-12-08T02:15:30+00:00"
   },
   "recommendations": {
    "total": 784,
@@ -83,23 +83,23 @@
    "sweep_report": "universal_gates_external.json",
    "lease_source": "scripts/check_judge_coverage.STALE_H",
    "stale_after_hours": 6.0,
-   "newest_ledger_verdict_at": "2026-12-07T20:29:24+00:00",
-   "sweep_n_judged": 6679,
-   "sweep_report_mtime": "2026-12-07T20:29:51.285087+00:00",
+   "newest_ledger_verdict_at": "2026-12-08T03:24:04+00:00",
+   "sweep_n_judged": 8903,
+   "sweep_report_mtime": "2026-12-08T03:24:18.586259+00:00",
    "status": "MEASURED",
-   "newest_verdict_at": "2026-12-07T20:29:51.285087+00:00",
-   "age_hours": 0.5,
+   "newest_verdict_at": "2026-12-08T03:24:18.586259+00:00",
+   "age_hours": 0.6,
    "silent": false
   }
  },
  "conversion": {
-  "intake_to_compiled": 43.746,
-  "judged_to_certified": 0.0201,
-  "certified_to_forward": 0.0083,
-  "certified_to_clock": 0.4695
+  "intake_to_compiled": 34.3266,
+  "judged_to_certified": 0.0198,
+  "certified_to_forward": 0.0,
+  "certified_to_clock": 0.4841
  },
  "bottleneck": "none obvious",
  "bottleneck_detail": {
-  "judge_age_hours": 0.5
+  "judge_age_hours": 0.6
  }
 }
