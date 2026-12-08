@@ -1,6 +1,6 @@
 {
  "schema": "judge_prescreen/1.3",
- "generated_at": "2026-12-07T23:16:05+00:00",
+ "generated_at": "2026-12-08T18:48:07+00:00",
  "producer": "desks/mt5/research/judge_prescreen.py (hourly leg judge_prescreen)",
  "mode": "SHADOW",
  "canon_switch": "the code constant judge_prescreen.CANON (a reviewed commit flips it)",
@@ -42,22 +42,22 @@
  },
  "sibling_dead": {
   "status": "MEASURED",
-  "ledger_rows": 2269382,
-  "series_judgements": 2262338,
-  "cells_replayed": 2095532,
+  "ledger_rows": 2311826,
+  "series_judgements": 2304782,
+  "cells_replayed": 2137879,
   "population_by_tier": {
-   "unknown": 1098949,
-   "in_sample_fail": 873790,
-   "cleared_in_sample": 108751,
-   "true_survivor": 14042
+   "unknown": 1117990,
+   "in_sample_fail": 895478,
+   "cleared_in_sample": 110322,
+   "true_survivor": 14089
   },
-  "true_survivors_unprotected": 3567,
+  "true_survivors_unprotected": 3568,
   "true_survivors_reached_by_k": {
    "5": {
-    "reached": 3016,
+    "reached": 3017,
     "reached_by_half": {
      "select": 1508,
-     "confirm": 1508
+     "confirm": 1509
     },
     "exposed_uncleared": 46,
     "floor_met": true
@@ -103,25 +103,25 @@
   "by_k": {
    "5": {
     "k": 5,
-    "killed": 568898,
-    "kill_rate": 0.271481,
+    "killed": 582455,
+    "kill_rate": 0.272445,
     "killed_by_tier": {
-     "unknown": 232528,
-     "in_sample_fail": 333559,
-     "cleared_in_sample": 2765,
+     "unknown": 238336,
+     "in_sample_fail": 341260,
+     "cleared_in_sample": 2813,
      "true_survivor": 46
     },
     "false_kill_rate_by_tier": {
-     "unknown": 0.211591,
-     "in_sample_fail": 0.381738,
-     "cleared_in_sample": 0.025425,
-     "true_survivor": 0.003276
+     "unknown": 0.213183,
+     "in_sample_fail": 0.381093,
+     "cleared_in_sample": 0.025498,
+     "true_survivor": 0.003265
     },
     "true_survivors_reached": {
-     "reached": 3016,
+     "reached": 3017,
      "reached_by_half": {
       "select": 1508,
-      "confirm": 1508
+      "confirm": 1509
      },
      "exposed_uncleared": 46,
      "floor_met": true
@@ -133,9 +133,9 @@
      "true_survivor": 21
     },
     "killed_by_tier_confirm_half": {
-     "unknown": 129594,
-     "in_sample_fail": 106896,
-     "cleared_in_sample": 663,
+     "unknown": 135402,
+     "in_sample_fail": 114597,
+     "cleared_in_sample": 711,
      "true_survivor": 25
     },
     "sample_false_kills_cleared_or_better": [
@@ -163,19 +163,19 @@
    },
    "10": {
     "k": 10,
-    "killed": 448577,
-    "kill_rate": 0.214064,
+    "killed": 459470,
+    "kill_rate": 0.214919,
     "killed_by_tier": {
-     "unknown": 177828,
-     "in_sample_fail": 269236,
-     "cleared_in_sample": 1487,
+     "unknown": 182315,
+     "in_sample_fail": 275611,
+     "cleared_in_sample": 1518,
      "true_survivor": 26
     },
     "false_kill_rate_by_tier": {
-     "unknown": 0.161816,
-     "in_sample_fail": 0.308124,
-     "cleared_in_sample": 0.013673,
-     "true_survivor": 0.001852
+     "unknown": 0.163074,
+     "in_sample_fail": 0.307781,
+     "cleared_in_sample": 0.01376,
+     "true_survivor": 0.001845
     },
     "true_survivors_reached": {
      "reached": 2665,
@@ -193,9 +193,9 @@
      "true_survivor": 12
     },
     "killed_by_tier_confirm_half": {
-     "unknown": 102737,
-     "in_sample_fail": 90565,
-     "cleared_in_sample": 439,
+     "unknown": 107224,
+     "in_sample_fail": 96940,
+     "cleared_in_sample": 470,
      "true_survivor": 14
     },
     "sample_false_kills_cleared_or_better": [
@@ -223,19 +223,19 @@
    },
    "20": {
     "k": 20,
-    "killed": 325297,
-    "kill_rate": 0.155234,
+    "killed": 332561,
+    "kill_rate": 0.155557,
     "killed_by_tier": {
-     "unknown": 128889,
-     "in_sample_fail": 195803,
-     "cleared_in_sample": 593,
+     "unknown": 131826,
+     "in_sample_fail": 200123,
+     "cleared_in_sample": 600,
      "true_survivor": 12
     },
     "false_kill_rate_by_tier": {
-     "unknown": 0.117284,
-     "in_sample_fail": 0.224085,
-     "cleared_in_sample": 0.005453,
-     "true_survivor": 0.000855
+     "unknown": 0.117913,
+     "in_sample_fail": 0.223482,
+     "cleared_in_sample": 0.005439,
+     "true_survivor": 0.000852
     },
     "true_survivors_reached": {
      "reached": 2221,
@@ -253,9 +253,9 @@
      "true_survivor": 8
     },
     "killed_by_tier_confirm_half": {
-     "unknown": 76550,
-     "in_sample_fail": 69584,
-     "cleared_in_sample": 206,
+     "unknown": 79487,
+     "in_sample_fail": 73904,
+     "cleared_in_sample": 213,
      "true_survivor": 4
     },
     "sample_false_kills_cleared_or_better": [
@@ -283,19 +283,19 @@
    },
    "40": {
     "k": 40,
-    "killed": 227290,
-    "kill_rate": 0.108464,
+    "killed": 232055,
+    "kill_rate": 0.108544,
     "killed_by_tier": {
-     "unknown": 87035,
-     "in_sample_fail": 140008,
-     "cleared_in_sample": 241,
+     "unknown": 89125,
+     "in_sample_fail": 142680,
+     "cleared_in_sample": 244,
      "true_survivor": 6
     },
     "false_kill_rate_by_tier": {
-     "unknown": 0.079198,
-     "in_sample_fail": 0.160231,
-     "cleared_in_sample": 0.002216,
-     "true_survivor": 0.000427
+     "unknown": 0.079719,
+     "in_sample_fail": 0.159334,
+     "cleared_in_sample": 0.002212,
+     "true_survivor": 0.000426
     },
     "true_survivors_reached": {
      "reached": 1554,
@@ -313,9 +313,9 @@
      "true_survivor": 5
     },
     "killed_by_tier_confirm_half": {
-     "unknown": 53244,
-     "in_sample_fail": 49550,
-     "cleared_in_sample": 85,
+     "unknown": 55334,
+     "in_sample_fail": 52222,
+     "cleared_in_sample": 88,
      "true_survivor": 1
     },
     "sample_false_kills_cleared_or_better": [
@@ -343,19 +343,19 @@
    },
    "80": {
     "k": 80,
-    "killed": 149580,
-    "kill_rate": 0.07138,
+    "killed": 152425,
+    "kill_rate": 0.071297,
     "killed_by_tier": {
-     "unknown": 47843,
-     "in_sample_fail": 101619,
+     "unknown": 49018,
+     "in_sample_fail": 103289,
      "cleared_in_sample": 114,
      "true_survivor": 4
     },
     "false_kill_rate_by_tier": {
-     "unknown": 0.043535,
-     "in_sample_fail": 0.116297,
-     "cleared_in_sample": 0.001048,
-     "true_survivor": 0.000285
+     "unknown": 0.043845,
+     "in_sample_fail": 0.115345,
+     "cleared_in_sample": 0.001033,
+     "true_survivor": 0.000284
     },
     "true_survivors_reached": {
      "reached": 1277,
@@ -373,8 +373,8 @@
      "true_survivor": 4
     },
     "killed_by_tier_confirm_half": {
-     "unknown": 23823,
-     "in_sample_fail": 30746,
+     "unknown": 24998,
+     "in_sample_fail": 32416,
      "cleared_in_sample": 33,
      "true_survivor": 0
     },
@@ -404,52 +404,52 @@
   },
   "by_k_any_judged_basis_report_only": {
    "5": {
-    "killed": 1051512,
-    "kill_rate": 0.501788,
+    "killed": 1070490,
+    "kill_rate": 0.500725,
     "killed_by_tier": {
-     "unknown": 661851,
-     "in_sample_fail": 384934,
-     "cleared_in_sample": 4649,
+     "unknown": 672402,
+     "in_sample_fail": 393299,
+     "cleared_in_sample": 4711,
      "true_survivor": 78
     }
    },
    "10": {
-    "killed": 880757,
-    "kill_rate": 0.420302,
+    "killed": 898040,
+    "kill_rate": 0.420061,
     "killed_by_tier": {
-     "unknown": 545004,
-     "in_sample_fail": 332548,
-     "cleared_in_sample": 3147,
+     "unknown": 554370,
+     "in_sample_fail": 340411,
+     "cleared_in_sample": 3201,
      "true_survivor": 58
     }
    },
    "20": {
-    "killed": 652966,
-    "kill_rate": 0.311599,
+    "killed": 667214,
+    "kill_rate": 0.312092,
     "killed_by_tier": {
-     "unknown": 393122,
-     "in_sample_fail": 257904,
-     "cleared_in_sample": 1898,
+     "unknown": 400603,
+     "in_sample_fail": 264629,
+     "cleared_in_sample": 1940,
      "true_survivor": 42
     }
    },
    "40": {
-    "killed": 432579,
-    "kill_rate": 0.206429,
+    "killed": 440510,
+    "kill_rate": 0.20605,
     "killed_by_tier": {
-     "unknown": 245797,
-     "in_sample_fail": 185660,
-     "cleared_in_sample": 1105,
+     "unknown": 249819,
+     "in_sample_fail": 189561,
+     "cleared_in_sample": 1113,
      "true_survivor": 17
     }
    },
    "80": {
-    "killed": 297066,
-    "kill_rate": 0.141762,
+    "killed": 301898,
+    "kill_rate": 0.141214,
     "killed_by_tier": {
-     "unknown": 158916,
-     "in_sample_fail": 137401,
-     "cleared_in_sample": 739,
+     "unknown": 161455,
+     "in_sample_fail": 139691,
+     "cleared_in_sample": 742,
      "true_survivor": 10
     }
    }
@@ -460,27 +460,27 @@
   "canon_eligible_in_code": false,
   "canon_rule": "per K, only the true survivors that K REACHED count (>= K named siblings at their first verdict, no protection dated before it); split them at their time-ordered median, require >= 20 in each half, pick the smallest K with zero survivor kills on the earlier half and confirm zero on the later. A survivor no K could reach proves nothing, so a world of fresh-bucket survivors reads None. Even when ready, the rule acts only if RULES['sibling_dead']['canon_eligible'] is set True by a reviewed commit.",
   "holdout": "1 in 20 would-kills (sha256 of the cell id) still reach the judge in canon, so false kills stay in the gate ledger this replay reads",
-  "buckets": 82072
+  "buckets": 84924
  },
  "survivor_spec_audit": {
-  "specs_audited": 760,
+  "specs_audited": 764,
   "provable_rule_fired_on_certified": 0,
   "fired": []
  },
  "ledger": {
   "path": "C:\\opt\\quant\\desks\\mt5\\data\\hypotheses\\gate_verdict_ledger.jsonl",
   "present": true,
-  "bytes": 730497764
+  "bytes": 744665302
  },
  "timing_s": {
-  "charts": 34.655,
-  "replay": 54.404,
-  "total": 191.173
+  "charts": 108.317,
+  "replay": 235.138,
+  "total": 473.619
  },
  "priority": {
-  "applied": true,
+  "applied": false,
   "requested": "16384",
-  "observed": "16384",
+  "observed": "32",
   "how": "psutil"
  },
  "trials": {
@@ -489,21 +489,21 @@
   "sources": {
    "status": "PARTIAL",
    "provisional": true,
-   "cells": 2099808,
+   "cells": 2140991,
    "both": 0,
    "gate_ruled_not_graph_counted": 33703,
    "graph_counted_not_gate_ruled": 0,
    "neither": 2361,
-   "pending_graph_read": 2063744,
+   "pending_graph_read": 2104927,
    "cells_without_graph_id": 36064,
-   "graph_ids_found": 1719826,
-   "graph_ids_wanted": 2063743,
+   "graph_ids_found": 1720954,
+   "graph_ids_wanted": 2104926,
    "coverage": {
-    "gate_bytes_read": 729959589,
-    "gate_bytes": 729959589,
-    "graph_bytes_read": 6864841606,
-    "graph_bytes": 14408551850,
-    "backfill_ids_waiting": 291259,
+    "gate_bytes_read": 744665302,
+    "gate_bytes": 744665302,
+    "graph_bytes_read": 6913543188,
+    "graph_bytes": 15943710659,
+    "backfill_ids_waiting": 331335,
     "backfill_cursor": 0,
     "backfill_end": 5725818447,
     "reset_this_pass": [],
@@ -524,13 +524,13 @@
    ],
    "sample_graph_only": [],
    "charge_joins_on": "the hypothesis graph (the source experiment_ledger counts)",
-   "seconds": 98.764
+   "seconds": 114.713
   }
  },
  "missed_growth": [
   {
-   "day": "2026-12-07",
-   "at": "2026-12-07T23:16:05+00:00",
+   "day": "2026-12-08",
+   "at": "2026-12-08T18:48:07+00:00",
    "rail": "judge_prescreen",
    "side": "cost",
    "kind": "opportunity_cost",
@@ -545,13 +545,13 @@
    "would_act_sibling_dead": {
     "k": 5,
     "true_survivors_killed": 46,
-    "cleared_in_sample_killed": 2765,
+    "cleared_in_sample_killed": 2813,
     "basis": "MEASURED by the look-ahead-free ledger replay"
    }
   },
   {
-   "day": "2026-12-07",
-   "at": "2026-12-07T23:16:05+00:00",
+   "day": "2026-12-08",
+   "at": "2026-12-08T18:48:07+00:00",
    "rail": "judge_prescreen",
    "side": "gain",
    "kind": "compute_freed",
