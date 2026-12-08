@@ -114,7 +114,7 @@
     "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "last_run": "2026-12-08",
-  "updated_at": "2026-12-08T01:18:09+00:00",
+  "updated_at": "2026-12-08T01:34:41+00:00",
   "configured_sleeves": 6274,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -46388,97 +46388,94 @@
     "bar_file_present": true
   },
   "engine_pass": {
-    "started_at": "2026-12-08T01:06:12+00:00",
-    "rows_reached": 35,
+    "started_at": "2026-12-08T01:25:55+00:00",
+    "rows_reached": 15,
     "rows": 6274,
     "complete": false,
-    "budget_s": 600.0,
-    "budget_exhausted": true,
-    "finished_at": "2026-12-08T01:18:09+00:00",
     "profile": {
-      "seconds": 1274.9,
-      "rows_timed": 35,
+      "seconds": 567.4,
+      "rows_timed": 15,
       "phase_seconds": {
-        "backtest": 2.1,
+        "backtest": 3.1,
         "fetch": 0.6,
-        "resolve": 0.0,
-        "signals": 5.3
+        "resolve": 0.1,
+        "signals": 1.8
       },
       "phase_calls": {
-        "backtest": 35,
+        "backtest": 15,
         "fetch": 2,
-        "resolve": 35,
-        "signals": 35
+        "resolve": 15,
+        "signals": 15
       },
       "reused": {},
       "family_seconds": {
-        "formula": 693.0,
-        "entry_conditioned": 19.7
+        "formula": 504.0,
+        "entry_conditioned": 18.6
       },
       "chart_seconds": {
-        "H1": 527.4,
-        "M30": 185.4
+        "M30": 477.2,
+        "H1": 45.4
       },
       "slowest_rows": [
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 121.51
+          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 253.4
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 87.27
-        },
-        {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 47.12
-        },
-        {
-          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 45.21
-        },
-        {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 44.66
-        },
-        {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 37.18
-        },
-        {
-          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 25.71
+          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 49.08
         },
         {
           "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 22.95
-        },
-        {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 21.88
-        },
-        {
-          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 18.49
+          "seconds": 46.22
         },
         {
           "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 17.58
-        },
-        {
-          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 15.69
-        },
-        {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 14.6
-        },
-        {
-          "key": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=CADCHF",
-          "seconds": 13.3
+          "seconds": 39.36
         },
         {
           "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 12.76
+          "seconds": 26.43
+        },
+        {
+          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 21.12
+        },
+        {
+          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 19.05
+        },
+        {
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', ['abs', 'spread'], 12], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 13.69
+        },
+        {
+          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', ['abs', 'spread'], 12], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 13.08
+        },
+        {
+          "key": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=CADCHF",
+          "seconds": 9.75
+        },
+        {
+          "key": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPMXN",
+          "seconds": 8.84
+        },
+        {
+          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 6.2
+        },
+        {
+          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 5.85
+        },
+        {
+          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 5.79
+        },
+        {
+          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 4.73
         }
       ]
     }
@@ -67563,7 +67560,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-08T01:06:55+00:00"
+      "at": "2026-12-08T01:26:55+00:00"
     },
     "last_attempt_at": "2026-12-07T07:19:58.231309+00:00",
     "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
@@ -86030,7 +86027,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-08T01:08:50+00:00"
+      "at": "2026-12-08T01:33:48+00:00"
     },
     "last_attempt_at": "2026-12-07T07:19:58.372421+00:00",
     "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
@@ -110690,7 +110687,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-08T01:09:35+00:00"
+      "at": "2026-12-08T01:34:20+00:00"
     },
     "last_attempt_at": "2026-12-07T07:19:58.473576+00:00",
     "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
@@ -136157,7 +136154,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-08T01:06:46+00:00"
+      "at": "2026-12-08T01:26:44+00:00"
     },
     "last_attempt_at": "2026-12-07T07:19:57.204505+00:00",
     "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
@@ -145095,7 +145092,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-08T01:06:30+00:00"
+      "at": "2026-12-08T01:26:08+00:00"
     },
     "certificate_drift": true,
     "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
@@ -156193,7 +156190,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-08T01:06:36+00:00"
+      "at": "2026-12-08T01:26:17+00:00"
     },
     "certificate_drift": true,
     "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
@@ -163898,7 +163895,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-08T01:07:54+00:00"
+      "at": "2026-12-08T01:32:49+00:00"
     },
     "last_attempt_at": "2026-12-07T07:19:58.291337+00:00",
     "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
@@ -165376,7 +165373,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-08T01:09:23+00:00"
+      "at": "2026-12-08T01:33:53+00:00"
     },
     "last_attempt_at": "2026-12-07T07:19:58.375964+00:00",
     "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
@@ -218670,7 +218667,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-08T01:08:12+00:00"
+      "at": "2026-12-08T01:33:26+00:00"
     },
     "last_attempt_at": "2026-12-07T07:19:58.333697+00:00",
     "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
@@ -241352,7 +241349,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-08T01:07:21+00:00"
+      "at": "2026-12-08T01:27:47+00:00"
     },
     "last_attempt_at": "2026-12-07T07:19:58.282196+00:00",
     "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
@@ -262287,7 +262284,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-08T01:06:41+00:00"
+      "at": "2026-12-08T01:26:30+00:00"
     },
     "last_attempt_at": "2026-12-07T07:19:57.193174+00:00",
     "last_error": "no H1 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
@@ -281423,7 +281420,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-08T01:07:00+00:00"
+      "at": "2026-12-08T01:27:00+00:00"
     },
     "last_attempt_at": "2026-12-07T07:19:58.268760+00:00",
     "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
@@ -301326,7 +301323,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-08T01:09:51+00:00"
+      "at": "2026-12-08T01:34:41+00:00"
     },
     "last_attempt_at": "2026-12-07T07:19:58.479501+00:00",
     "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
@@ -308559,7 +308556,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-08T01:07:42+00:00"
+      "at": "2026-12-08T01:31:09+00:00"
     },
     "last_attempt_at": "2026-12-07T07:19:58.288601+00:00",
     "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",
@@ -321964,7 +321961,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-08T01:06:51+00:00"
+      "at": "2026-12-08T01:26:50+00:00"
     },
     "last_attempt_at": "2026-12-07T07:19:58.228889+00:00",
     "last_error": "no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16",

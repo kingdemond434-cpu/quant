@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T00:15:37+00:00",
+ "generated_at": "2026-12-08T01:14:23+00:00",
  "budget_s": 420.0,
  "dry_run": false,
  "family": "formula",
@@ -9,171 +9,115 @@
    "seat": "gplearn_factory",
    "symbols": [
     {
-     "symbol": "NZDJPY",
+     "symbol": "US30",
+     "found": 2,
+     "donated": 2,
+     "programs_evaluated": 1500,
+     "episodes": null,
+     "rows": 2000
+    },
+    {
+     "symbol": "US500",
+     "found": 5,
+     "donated": 5,
+     "programs_evaluated": 1500,
+     "episodes": null,
+     "rows": 2000
+    },
+    {
+     "symbol": "USCOCOA",
+     "found": 5,
+     "donated": 5,
+     "programs_evaluated": 1500,
+     "episodes": null,
+     "rows": 2000
+    },
+    {
+     "symbol": "USDCAD",
      "found": 8,
      "donated": 8,
-     "programs_evaluated": 1500,
+     "programs_evaluated": 1200,
      "episodes": null,
      "rows": 2000
     },
     {
-     "symbol": "NZDUSD",
-     "found": 2,
-     "donated": 2,
-     "programs_evaluated": 1500,
-     "episodes": null,
-     "rows": 2000
-    },
-    {
-     "symbol": "SOLUSD",
+     "symbol": "USDCHF",
      "found": 3,
      "donated": 3,
-     "programs_evaluated": 1500,
+     "programs_evaluated": 1200,
      "episodes": null,
      "rows": 2000
     },
     {
-     "symbol": "SOYBEAN",
-     "found": 4,
-     "donated": 4,
-     "programs_evaluated": 1500,
-     "episodes": null,
-     "rows": 2000
-    },
-    {
-     "symbol": "SUGAR",
-     "found": 5,
-     "donated": 5,
-     "programs_evaluated": 1500,
-     "episodes": null,
-     "rows": 2000
-    },
-    {
-     "symbol": "SUGARRAW",
-     "found": 2,
-     "donated": 2,
-     "programs_evaluated": 1500,
-     "episodes": null,
-     "rows": 2000
-    },
-    {
-     "symbol": "UK100",
-     "found": 5,
-     "donated": 5,
-     "programs_evaluated": 1500,
-     "episodes": null,
-     "rows": 2000
-    },
-    {
-     "symbol": "UKCOCOA",
-     "found": 7,
+     "symbol": "USDJPY",
+     "found": 8,
      "donated": 7,
-     "programs_evaluated": 1500,
-     "episodes": null,
-     "rows": 2000
-    },
-    {
-     "symbol": "UKGILT",
-     "found": 5,
-     "donated": 5,
-     "programs_evaluated": 1500,
-     "episodes": null,
-     "rows": 2000
-    },
-    {
-     "symbol": "US2000",
-     "found": 3,
-     "donated": 3,
-     "programs_evaluated": 900,
+     "programs_evaluated": 300,
      "episodes": null,
      "rows": 2000
     }
    ],
-   "cells": 44,
-   "trials": 44,
+   "cells": 30,
+   "trials": 30,
    "status": "RAN"
   },
   "alphagen": {
    "seat": "alphagen_factory",
    "symbols": [
     {
-     "symbol": "FRA40",
+     "symbol": "LNKUSD",
      "found": 10,
      "donated": 10,
      "programs_evaluated": null,
-     "episodes": 66,
+     "episodes": 67,
      "rows": null
     },
     {
-     "symbol": "GBPAUD",
+     "symbol": "LTCUSD",
      "found": 10,
      "donated": 10,
      "programs_evaluated": null,
-     "episodes": 51,
+     "episodes": 62,
      "rows": null
     },
     {
-     "symbol": "GBPCAD",
+     "symbol": "MATICUSD",
      "found": 10,
-     "donated": 7,
+     "donated": 10,
      "programs_evaluated": null,
-     "episodes": 54,
+     "episodes": 57,
      "rows": null
     },
     {
-     "symbol": "GBPCHF",
+     "symbol": "NAS100",
      "found": 10,
-     "donated": 4,
+     "donated": 10,
      "programs_evaluated": null,
-     "episodes": 55,
+     "episodes": 57,
      "rows": null
     },
     {
-     "symbol": "GBPJPY",
+     "symbol": "NETH25",
      "found": 10,
-     "donated": 4,
+     "donated": 10,
      "programs_evaluated": null,
-     "episodes": 70,
+     "episodes": 68,
      "rows": null
     },
     {
-     "symbol": "GBPNZD",
+     "symbol": "NZDCAD",
      "found": 10,
      "donated": 6,
-     "programs_evaluated": null,
-     "episodes": 42,
-     "rows": null
-    },
-    {
-     "symbol": "GBPUSD",
-     "found": 10,
-     "donated": 7,
      "programs_evaluated": null,
      "episodes": 53,
      "rows": null
     },
     {
-     "symbol": "GER40",
-     "found": 10,
-     "donated": 7,
+     "symbol": "NZDCHF",
+     "found": 4,
+     "donated": 1,
      "programs_evaluated": null,
-     "episodes": 66,
-     "rows": null
-    },
-    {
-     "symbol": "HK50",
-     "found": 10,
-     "donated": 2,
-     "programs_evaluated": null,
-     "episodes": 28,
-     "rows": null
-    },
-    {
-     "symbol": "JPN225",
-     "found": 6,
-     "donated": 0,
-     "programs_evaluated": null,
-     "episodes": 8,
+     "episodes": 6,
      "rows": null
     }
    ],
@@ -230,66 +174,66 @@
   "alpha101_alpha054",
   "alpha101_alpha101"
  ],
- "horizon": 24,
+ "horizon": 8,
  "alphagen_policy": {
-  "baseline": -0.024124,
-  "episodes": 305558,
+  "baseline": -0.000316,
+  "episodes": 315592,
   "top_tokens": [
    [
-    "op:sub",
+    "leaf:activity",
     8.0
    ],
    [
-    "leaf:high",
-    7.934158273450001
+    "op:LEAF",
+    7.9770650529237805
    ],
    [
-    "op:LEAF",
-    7.710474037281392
+    "op:sub",
+    7.916591622627566
    ],
    [
     "leaf:flow",
-    7.573477523173608
+    7.889793898454981
    ],
    [
-    "leaf:activity",
-    7.150545021066051
+    "leaf:high",
+    7.524479677411297
    ],
    [
     "op:div",
-    6.989665352434063
+    7.290838618396077
    ],
    [
     "leaf:lib:alpha101_alpha006",
-    1.153241135466177
+    0.8656066770536875
    ],
    [
     "leaf:lib:alpha158_WVMA20",
-    0.703692825246549
+    0.7889452809195083
    ],
    [
     "op:corr",
-    0.6504117392231833
+    0.6136439807164903
    ],
    [
     "leaf:lib:alpha101_alpha012",
-    0.41388528809876346
+    0.4147920243047755
    ],
    [
     "op:mul",
-    0.3134779559845601
+    0.3929085434995498
    ],
    [
     "leaf:lib:alpha158_CORD20",
-    0.2944258075626834
+    0.3059186186412071
    ]
   ]
  },
  "alphalens": {
-  "tearsheets": 140,
-  "median_abs_ic_h8": 0.05694,
+  "tearsheets": 95,
+  "median_abs_ic_h8": 0.06164,
   "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen"
  },
- "cells_total": 101,
- "seconds": 415.8
+ "cells_total": 87,
+ "seconds": 418.8
 }

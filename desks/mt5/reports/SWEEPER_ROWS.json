@@ -1,12 +1,12 @@
 {
- "at": "2026-12-08T01:19:22+00:00",
+ "at": "2026-12-08T01:34:22+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=647/1010, swarm=17/60, judge=59/100, allocator=17/32, execution=52/72, data=50/80, risk=10/27",
+   "why": "components with at least one measured scoreboard row: miners=647/1010, swarm=16/60, judge=57/100, allocator=16/32, execution=52/72, data=50/80, risk=10/27",
    "gap": null
   },
   {
@@ -24,38 +24,38 @@
   {
    "metric": "sweeper.component.swarm",
    "value": {
-    "ok": 17,
-    "below": 42,
+    "ok": 16,
+    "below": 43,
     "unmeasured": 1
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.hcnsec; swarm.provider.huggingface; swarm.provider.mistral; swarm.provider.modelscope",
-   "gap": 0.7
+   "gap": 0.7167
   },
   {
    "metric": "sweeper.component.judge",
    "value": {
-    "ok": 59,
-    "below": 34,
+    "ok": 57,
+    "below": 36,
     "unmeasured": 7
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "convert.cell_types_unsupported; verdicts_first_terminal.1h; judge.build_core_utilisation; convert.untestable_in; judge.testable_share; candidates_created.24h",
-   "gap": 0.34
+   "why": "convert.cell_types_unsupported; verdicts_first_terminal.1h; judge.testable_share; judge.build_core_utilisation; convert.untestable_in; judge.idle_seconds_between_builds",
+   "gap": 0.36
   },
   {
    "metric": "sweeper.component.allocator",
    "value": {
-    "ok": 17,
-    "below": 11,
+    "ok": 16,
+    "below": 12,
     "unmeasured": 4
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "allocator.evolution; allocator.loss_learning; component.e8-allocator; component.ftmo-allocator; component.fusion-allocator; component.task.MT5-AllocatorFast",
-   "gap": 0.3438
+   "gap": 0.375
   },
   {
    "metric": "sweeper.component.execution",
@@ -23205,7 +23205,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 9.1,
+   "value": 24.1,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
