@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T21:33:45.622249+00:00",
+ "generated_utc": "2026-12-08T22:42:31.819853+00:00",
  "rows": {
   "external.AUDCHF.overnight_gap_decay.p=44136fa355b3678a": {
    "verdict": "CHALLENGED",
@@ -153900,6 +153900,171 @@
     "confidence": 0.1053,
     "sd": 0.0491,
     "status": "REFUTED"
+   }
+  },
+  "external.AUDCHF@M30.clock_transition.p=21470def2401fa12": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 13,
+    "confidence": 0.1707,
+    "sd": 0.0581,
+    "status": "REFUTED"
+   }
+  },
+  "external.AUDJPY@M30.clock_transition.p=14ed8640ebe3a394": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 13,
+    "confidence": 0.1707,
+    "sd": 0.0581,
+    "status": "REFUTED"
+   }
+  },
+  "external.AUDNZD@M30.clock_transition.p=60f6f0023bf755cb": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 13,
+    "confidence": 0.1707,
+    "sd": 0.0581,
+    "status": "REFUTED"
+   }
+  },
+  "external.CADCHF@M30.formula.p=66b29e3f6b00550a": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.EURCHF@M30.formula.p=a1b4f4d8e16eca7e": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.GBPCHF@M30.formula.p=c0a59e5ba03bec30": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.NZDCAD@M30.clock_transition.p=60f6f0023bf755cb": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 13,
+    "confidence": 0.1707,
+    "sd": 0.0581,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCHF@M30.formula.p=2bd916b1962cea41": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.EURCHF@M30.formula.p=baea65cfd0875785": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.EURCHF@M30.formula.p=3b1d821935309dac": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.GBPCHF@M30.formula.p=a53473823aaab21a": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.GBPCHF@M30.formula.p=d65acc50b7fff255": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.GBPCHF@M30.formula.p=f6a5ed7c34f8be40": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.NZDCHF@M30.clock_transition.p=95aab5b6c86358d7": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 13,
+    "confidence": 0.1707,
+    "sd": 0.0581,
+    "status": "REFUTED"
+   }
+  },
+  "external.XAUUSD@M15.exogenous_conditioner.p=40acf528c315f8f1": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "exogenous_conditioner",
+   "theory": {
+    "n_oos": 1,
+    "confidence": 0.8,
+    "sd": 0.1633,
+    "status": "UNMEASURED"
    }
   }
  },
