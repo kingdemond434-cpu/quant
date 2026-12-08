@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-08T07:31:37+00:00",
- "at": "2026-12-08T07:31:37+00:00",
+ "generated_utc": "2026-12-08T07:46:33+00:00",
+ "at": "2026-12-08T07:46:33+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
@@ -17,7 +17,7 @@
     "volume": 0.01,
     "r_multiple": -0.8534
    },
-   "days_since_last_deal": 0.26,
+   "days_since_last_deal": 0.27,
    "symbols_30d": [
     "AUDNZD",
     "EURAUD",
@@ -42,18 +42,18 @@
   },
   "ftmo": {
    "status": "MEASURED",
-   "deals_24h": 5,
-   "deals_7d": 8,
-   "deals_30d": 15,
-   "last_deal_utc": "2026-12-08T03:00:30+00:00",
+   "deals_24h": 6,
+   "deals_7d": 9,
+   "deals_30d": 16,
+   "last_deal_utc": "2026-12-08T09:44:50+00:00",
    "last_deal": {
     "symbol": "AUDCHF",
     "lane": "ftmo_executor",
     "side": "buy",
     "volume": 0.04,
-    "r_multiple": -0.9936
+    "r_multiple": 1.5417
    },
-   "days_since_last_deal": 0.19,
+   "days_since_last_deal": -0.08,
    "symbols_30d": [
     "AUDCHF",
     "AUDNZD",
@@ -74,15 +74,15 @@
     "ftmo_gold:XAUUSD:buy",
     "ftmo_gold:XAUUSD:sell"
    ],
-   "r_measured_30d": 15,
-   "r_sum_30d": -2.0588
+   "r_measured_30d": 16,
+   "r_sum_30d": -0.5171
   }
  },
  "accounts": {
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-08T07:31:37+00:00",
+   "measured_at": "2026-12-08T07:46:33+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-08T01:11:26+00:00",
    "deals_24h": 8,
@@ -92,12 +92,12 @@
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-08T07:31:37+00:00",
+   "measured_at": "2026-12-08T07:46:33+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
-   "last_deal_utc": "2026-12-08T03:00:30+00:00",
-   "deals_24h": 5,
-   "deals_7d": 8,
-   "deals_30d": 15
+   "last_deal_utc": "2026-12-08T09:44:50+00:00",
+   "deals_24h": 6,
+   "deals_7d": 9,
+   "deals_30d": 16
   }
  }
 }
