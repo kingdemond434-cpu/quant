@@ -114,7 +114,7 @@
     "retire_reason": null
   },
   "last_run": "2026-12-08",
-  "updated_at": "2026-12-08T08:49:29+00:00",
+  "updated_at": "2026-12-08T08:54:58+00:00",
   "configured_sleeves": 6308,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -8371,36 +8371,36 @@
     "bar_file_present": true
   },
   "AUDCHF.overnight_gap_decay.asia#session=asia": {
-    "n": 15,
-    "cum_r": 6.014459909282807,
+    "n": 16,
+    "cum_r": 6.510243598910667,
     "max_dd_r": -0.7480958358002141,
     "first_entry": "2026-10-08 01:00:00+00:00",
-    "last_entry": "2026-11-17 01:00:00+00:00",
-    "status": "BLOCKED_NO_BARS",
+    "last_entry": "2026-12-04 01:00:00+00:00",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-09-26T22:20:35+00:00",
     "n_historical": 20,
-    "evidence_note": "15 forward observation(s) since the clock froze; 20 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "16 forward observation(s) since the clock froze; 20 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:21:14+00:00",
-    "sleeve_id": "e102625e6f4310f54cf5",
-    "last_attempt_at": "2026-12-07T08:14:42.487251+00:00",
-    "bar_source": "CACHE:AUDCHF_H1.parquet",
+    "sleeve_id": "1ebf05e5422f9297fb4f",
+    "last_attempt_at": "2026-12-08T08:53:45+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "order_authority": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.4009639939521871,
-    "days_active": 56,
-    "forward_t": 2.64,
+    "exp_r": 0.4068902249319167,
+    "days_active": 61,
+    "forward_t": 2.861,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 15,
+    "e_n": 16,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 15/20 trades",
+    "e_status": "UNMEASURED: 16/20 trades",
     "promotion_authority": false,
     "last_error_seen_at": null,
     "last_error_cleared": "no H1 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
@@ -8438,15 +8438,31 @@
         "legacy_ledger_may_be_shared": true,
         "archived_ledger": "C:\\opt\\quant\\desks\\mt5\\reports\\shadow\\archived_runtime_windows\\ledger_AUDCHF_overnight_gap_decay_asia.b7867eacf8e8.pre_session-6b08b9bfc3f81de2.json",
         "ended_at": "2026-10-07T12:21:14+00:00"
+      },
+      {
+        "version": "session-6b08b9bfc3f81de2",
+        "summary": {
+          "n": 15,
+          "cum_r": 6.014459909282807,
+          "exp_r": 0.4009639939521871,
+          "max_dd_r": -0.7480958358002141,
+          "first_entry": "2026-10-08 01:00:00+00:00",
+          "last_entry": "2026-11-17 01:00:00+00:00",
+          "forward_start": "2026-10-07T12:21:14+00:00",
+          "days_active": 56,
+          "status": "BLOCKED_NO_BARS"
+        },
+        "legacy_ledger_may_be_shared": true,
+        "archived_ledger": "C:\\opt\\quant\\desks\\mt5\\reports\\shadow\\archived_runtime_windows\\ledger_AUDCHF_overnight_gap_decay_asia#session=asia.b7867eacf8e8.pre_session-6b08b9bfc3f81de2.json",
+        "ended_at": "2026-10-07T12:21:14+00:00"
       }
     ],
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
-    "runtime_contract": "contract-867e49655ae7786d",
+    "runtime_contract": "contract-d65ab4faccecc78a",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T08:14:42+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-08T08:53:45+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -8455,7 +8471,7 @@
     "certificate_at_revival": null,
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 6.0->3.0000000000000004 spread per lot; round-trip charge 10.6241->7.4368 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
+    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 3.0000000000000004->3.0000000000000004 spread per lot; round-trip charge 7.4368->7.4368 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
@@ -8465,34 +8481,105 @@
       "symbol": "AUDCHF",
       "timeframe": "H1"
     },
-    "bar_file_present": true
+    "bar_file_present": true,
+    "sum_r2": 7.502677936004475,
+    "r_tail": [
+      [
+        "2026-10-08 01:00",
+        -0.4885
+      ],
+      [
+        "2026-10-09 01:00",
+        0.2093
+      ],
+      [
+        "2026-10-12 01:00",
+        0.0655
+      ],
+      [
+        "2026-10-13 01:00",
+        -0.23
+      ],
+      [
+        "2026-10-14 01:00",
+        1.1816
+      ],
+      [
+        "2026-10-19 01:00",
+        -0.7481
+      ],
+      [
+        "2026-10-20 01:00",
+        0.5221
+      ],
+      [
+        "2026-10-26 01:00",
+        0.2945
+      ],
+      [
+        "2026-10-27 01:00",
+        0.651
+      ],
+      [
+        "2026-10-28 01:00",
+        0.56
+      ],
+      [
+        "2026-10-29 01:00",
+        0.3487
+      ],
+      [
+        "2026-11-02 01:00",
+        1.356
+      ],
+      [
+        "2026-11-05 01:00",
+        0.4554
+      ],
+      [
+        "2026-11-09 01:00",
+        0.9882
+      ],
+      [
+        "2026-11-17 01:00",
+        0.8487
+      ],
+      [
+        "2026-12-04 01:00",
+        0.4958
+      ]
+    ],
+    "entry_hours": {
+      "1": 16
+    },
+    "entry_hours_venue": "MT5:FusionMarkets-Live"
   },
   "AUDCHF.overnight_gap_decay.asia": {
-    "n": 21,
-    "cum_r": 6.559100565109025,
+    "n": 22,
+    "cum_r": 7.043618379835856,
     "max_dd_r": -1.2286924449732848,
     "first_entry": "2026-09-21 01:00:00+00:00",
-    "last_entry": "2026-11-17 01:00:00+00:00",
-    "status": "BLOCKED_NO_BARS",
+    "last_entry": "2026-12-04 01:00:00+00:00",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-09-26T22:20:37+00:00",
     "n_historical": 14,
-    "evidence_note": "21 forward observation(s) since the clock froze; 14 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "22 forward observation(s) since the clock froze; 14 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-17T22:57:31.928261+00:00",
-    "sleeve_id": "06553e9296ebe0dbc828",
-    "last_attempt_at": "2026-12-07T08:14:42.489153+00:00",
-    "bar_source": "CACHE:AUDCHF_H1.parquet",
+    "sleeve_id": "0f41dc2fae30a522d9ee",
+    "last_attempt_at": "2026-12-08T08:54:58+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "order_authority": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.31233812214804885,
-    "days_active": 75,
-    "forward_t": 2.259,
-    "e_value": 0.1521,
+    "exp_r": 0.3201644718107207,
+    "days_active": 81,
+    "forward_t": 2.424,
+    "e_value": 0.1387,
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 21,
+    "e_n": 22,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
@@ -8502,9 +8589,8 @@
     "last_error_seen_at": null,
     "last_error_cleared": "no H1 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T08:14:42+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-08T08:54:58+00:00"
     },
     "cost_rebased_why": "cost model corrected after the clock froze (3.5->3.5 commission, 80.0->3.0000000000000004 spread per lot; round-trip charge 92.1220->10.5887 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "revived_from": "RETIRED_ORPHAN",
@@ -8518,12 +8604,101 @@
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "last_error": "no H1 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "AUDCHF",
-      "timeframe": "H1"
+    "sum_r2": 10.315581616804272,
+    "r_tail": [
+      [
+        "2026-09-21 01:00",
+        -0.0239
+      ],
+      [
+        "2026-09-22 01:00",
+        0.3129
+      ],
+      [
+        "2026-09-24 01:00",
+        -1.2287
+      ],
+      [
+        "2026-09-28 01:00",
+        1.0675
+      ],
+      [
+        "2026-10-05 01:00",
+        0.1664
+      ],
+      [
+        "2026-10-07 01:00",
+        0.5861
+      ],
+      [
+        "2026-10-08 01:00",
+        -0.5074
+      ],
+      [
+        "2026-10-09 01:00",
+        0.1882
+      ],
+      [
+        "2026-10-12 01:00",
+        0.054
+      ],
+      [
+        "2026-10-13 01:00",
+        -0.2631
+      ],
+      [
+        "2026-10-14 01:00",
+        1.1323
+      ],
+      [
+        "2026-10-19 01:00",
+        -0.7706
+      ],
+      [
+        "2026-10-20 01:00",
+        0.5029
+      ],
+      [
+        "2026-10-26 01:00",
+        0.2826
+      ],
+      [
+        "2026-10-27 01:00",
+        0.6314
+      ],
+      [
+        "2026-10-28 01:00",
+        0.5316
+      ],
+      [
+        "2026-10-29 01:00",
+        0.3252
+      ],
+      [
+        "2026-11-02 01:00",
+        1.3359
+      ],
+      [
+        "2026-11-05 01:00",
+        0.4401
+      ],
+      [
+        "2026-11-09 01:00",
+        0.9714
+      ],
+      [
+        "2026-11-17 01:00",
+        0.8244
+      ],
+      [
+        "2026-12-04 01:00",
+        0.4845
+      ]
+    ],
+    "entry_hours": {
+      "1": 22
     },
-    "bar_file_present": true
+    "entry_hours_venue": "MT5:FusionMarkets-Live"
   },
   "AUDJPY.clock_transition.asia@M30#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_side=1_stamp_hour=0": {
     "n": 50,
@@ -46388,97 +46563,54 @@
     "bar_file_present": true
   },
   "engine_pass": {
-    "started_at": "2026-12-08T08:03:23+00:00",
-    "rows_reached": 49,
+    "started_at": "2026-12-08T08:49:29+00:00",
+    "rows_reached": 5,
     "rows": 6308,
     "complete": false,
-    "budget_s": 600.0,
-    "budget_exhausted": true,
-    "finished_at": "2026-12-08T08:13:51+00:00",
     "profile": {
-      "seconds": 789.5,
-      "rows_timed": 49,
+      "seconds": 2056.7,
+      "rows_timed": 5,
       "phase_seconds": {
-        "backtest": 2.3,
-        "fetch": 0.6,
+        "backtest": 1.0,
+        "fetch": 0.3,
         "resolve": 0.0,
-        "signals": 7.1
+        "signals": 0.5
       },
       "phase_calls": {
-        "backtest": 48,
-        "fetch": 3,
-        "resolve": 49,
-        "signals": 49
+        "backtest": 5,
+        "fetch": 2,
+        "resolve": 5,
+        "signals": 5
       },
       "reused": {},
       "family_seconds": {
-        "formula": 609.3,
-        "entry_conditioned": 15.3
+        "overnight_gap_decay": 316.5,
+        "entry_conditioned": 3.3
       },
       "chart_seconds": {
-        "H1": 567.7,
-        "M30": 56.9
+        "H1": 316.5,
+        "M15": 3.3
       },
       "slowest_rows": [
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', 'activity']_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 80.71
+          "key": "AUDCHF.overnight_gap_decay.asia#session=asia",
+          "seconds": 120.15
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', 'activity']_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 66.87
+          "key": "AUDCHF.overnight_gap_decay.asia#selector=asia",
+          "seconds": 108.74
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', 'spread']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 29.74
+          "key": "AUDCHF.overnight_gap_decay.asia",
+          "seconds": 69.96
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 19.14
+          "key": "AUDCHF.overnight_gap_decay.asia#selector=asia_session=asia",
+          "seconds": 17.6
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=3_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 18.77
-        },
-        {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 18.07
-        },
-        {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 15.66
-        },
-        {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 15.12
-        },
-        {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 15.02
-        },
-        {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 14.25
-        },
-        {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 14.21
-        },
-        {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 13.55
-        },
-        {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 13.41
-        },
-        {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 13.32
-        },
-        {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 13.22
+          "key": "AUDCHF.entry_conditioned.asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=asia_symbol=NZDSGD",
+          "seconds": 3.31
         }
       ]
     }
@@ -47627,16 +47759,16 @@
     "bar_file_present": true
   },
   "AUDCHF.overnight_gap_decay.asia#selector=asia_session=asia": {
-    "n": 4,
-    "cum_r": 3.6506261150875163,
+    "n": 5,
+    "cum_r": 4.146732370036041,
     "max_dd_r": 0.0,
     "first_entry": "2026-11-02 01:00:00+00:00",
-    "last_entry": "2026-11-17 01:00:00+00:00",
-    "status": "BLOCKED_NO_BARS",
+    "last_entry": "2026-12-04 01:00:00+00:00",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-29T15:50:49+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "4 forward observation(s) since the clock froze; 31 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "5 forward observation(s) since the clock froze; 31 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "runtime_windows_before": [
       {
         "version": "legacy-unfiltered",
@@ -47651,36 +47783,52 @@
         "legacy_ledger_may_be_shared": true,
         "archived_ledger": "C:\\opt\\quant\\desks\\mt5\\reports\\shadow\\archived_runtime_windows\\ledger_AUDCHF_overnight_gap_decay_asia.ee311f44701c.pre_session-6b08b9bfc3f81de2.json",
         "ended_at": "2026-10-29T15:51:16+00:00"
+      },
+      {
+        "version": "session-6b08b9bfc3f81de2",
+        "summary": {
+          "n": 4,
+          "cum_r": 3.6506261150875163,
+          "exp_r": 0.9126565287718791,
+          "max_dd_r": 0.0,
+          "first_entry": "2026-11-02 01:00:00+00:00",
+          "last_entry": "2026-11-17 01:00:00+00:00",
+          "forward_start": "2026-10-29T15:51:16+00:00",
+          "days_active": 34,
+          "status": "BLOCKED_NO_BARS"
+        },
+        "legacy_ledger_may_be_shared": true,
+        "archived_ledger": "C:\\opt\\quant\\desks\\mt5\\reports\\shadow\\archived_runtime_windows\\ledger_AUDCHF_overnight_gap_decay_asia#selector=asia_session=asia.ee311f44701c.pre_session-6b08b9bfc3f81de2.json",
+        "ended_at": "2026-10-29T15:51:16+00:00"
       }
     ],
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
-    "runtime_contract": "contract-867e49655ae7786d",
+    "runtime_contract": "contract-d65ab4faccecc78a",
     "forward_start": "2026-10-29T15:51:16+00:00",
-    "exp_r": 0.9126565287718791,
-    "days_active": 34,
+    "exp_r": 0.8293464740072082,
+    "days_active": 39,
     "n_historical": 31,
     "broker_offset_h": 0.0,
     "sleeve_id": "9bc30911ea41794a6f87",
-    "last_attempt_at": "2026-12-07T08:14:42.480952+00:00",
-    "bar_source": "CACHE:AUDCHF_H1.parquet",
+    "last_attempt_at": "2026-12-08T08:49:59+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "forward_t": 4.905,
+    "forward_t": 4.982,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 4,
+    "e_n": 5,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 4/20 trades",
+    "e_status": "UNMEASURED: 5/20 trades",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T08:14:42+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-08T08:49:59+00:00"
     },
     "last_error_seen_at": null,
     "last_error_cleared": "no H1 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
@@ -47701,7 +47849,34 @@
       "symbol": "AUDCHF",
       "timeframe": "H1"
     },
-    "bar_file_present": true
+    "bar_file_present": true,
+    "sum_r2": 3.9934117485944243,
+    "r_tail": [
+      [
+        "2026-11-02 01:00",
+        1.3566
+      ],
+      [
+        "2026-11-05 01:00",
+        0.4559
+      ],
+      [
+        "2026-11-09 01:00",
+        0.9887
+      ],
+      [
+        "2026-11-17 01:00",
+        0.8494
+      ],
+      [
+        "2026-12-04 01:00",
+        0.4961
+      ]
+    ],
+    "entry_hours": {
+      "1": 5
+    },
+    "entry_hours_venue": "MT5:FusionMarkets-Live"
   },
   "AUDNZD.overnight_gap_decay.asia#regime=low_vol_session=asia": {
     "n": 3,
@@ -47780,41 +47955,40 @@
     "bar_file_present": true
   },
   "AUDCHF.overnight_gap_decay.asia#selector=asia": {
-    "n": 4,
-    "cum_r": 3.6506261150875163,
+    "n": 5,
+    "cum_r": 4.146732370036041,
     "max_dd_r": 0.0,
     "first_entry": "2026-11-02 01:00:00+00:00",
-    "last_entry": "2026-11-17 01:00:00+00:00",
-    "status": "BLOCKED_NO_BARS",
+    "last_entry": "2026-12-04 01:00:00+00:00",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-10-29T15:50:49+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "4 forward observation(s) since the clock froze; 31 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "5 forward observation(s) since the clock froze; 31 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "n_historical": 31,
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-29T15:51:20.211331+00:00",
     "sleeve_id": "208485e4024730ff2f88",
-    "last_attempt_at": "2026-12-07T08:14:42.484404+00:00",
-    "bar_source": "CACHE:AUDCHF_H1.parquet",
+    "last_attempt_at": "2026-12-08T08:51:46+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.9126565287718791,
-    "days_active": 34,
-    "forward_t": 4.905,
+    "exp_r": 0.8293464740072082,
+    "days_active": 39,
+    "forward_t": 4.982,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 4,
+    "e_n": 5,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 4/20 trades",
+    "e_status": "UNMEASURED: 5/20 trades",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T08:14:42+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-08T08:51:46+00:00"
     },
     "last_error_seen_at": null,
     "last_error_cleared": "no H1 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
@@ -47830,12 +48004,33 @@
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "last_error": "no H1 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "AUDCHF",
-      "timeframe": "H1"
+    "sum_r2": 3.9934117485944243,
+    "r_tail": [
+      [
+        "2026-11-02 01:00",
+        1.3566
+      ],
+      [
+        "2026-11-05 01:00",
+        0.4559
+      ],
+      [
+        "2026-11-09 01:00",
+        0.9887
+      ],
+      [
+        "2026-11-17 01:00",
+        0.8494
+      ],
+      [
+        "2026-12-04 01:00",
+        0.4961
+      ]
+    ],
+    "entry_hours": {
+      "1": 5
     },
-    "bar_file_present": true
+    "entry_hours_venue": "MT5:FusionMarkets-Live"
   },
   "NZDCAD.overnight_gap_decay.asia#selector=asia_session=asia": {
     "n": 5,
@@ -383400,11 +383595,11 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-05T21:34:58+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 71 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "3 forward observation(s) since the clock froze; 71 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-06T13:19:32+00:00",
     "spread_basis": "fill_hour_01",
@@ -383432,13 +383627,13 @@
     "exp_r": 0.0,
     "days_active": 0,
     "n_historical": 71,
-    "last_error": "no M15 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
-    "last_error_at": "2026-12-06T13:19:36+00:00",
-    "last_attempt_at": "2026-12-07T08:14:42.429390+00:00",
+    "last_error": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_AUDCHF_entry_conditioned_asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#hafd9c12b7ec30239.json\"",
+    "last_error_at": "2026-12-08T08:49:41+00:00",
+    "last_attempt_at": "2026-12-08T08:49:41+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no M15 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T08:14:42+00:00"
+      "why": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_AUDCHF_entry_conditioned_asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#hafd9c12b7ec30239.json\"",
+      "at": "2026-12-08T08:49:41+00:00"
     },
     "bars_wanted": {
       "symbol": "AUDCHF",

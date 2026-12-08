@@ -1,12 +1,12 @@
 {
- "at": "2026-12-08T08:49:23+00:00",
+ "at": "2026-12-08T09:04:23+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=621/1011, swarm=28/66, judge=58/100, allocator=23/32, execution=58/72, data=51/80, risk=12/27",
+   "why": "components with at least one measured scoreboard row: miners=621/1011, swarm=23/60, judge=58/100, allocator=23/32, execution=58/72, data=51/80, risk=12/27",
    "gap": null
   },
   {
@@ -24,14 +24,14 @@
   {
    "metric": "sweeper.component.swarm",
    "value": {
-    "ok": 28,
-    "below": 38,
-    "unmeasured": 0
+    "ok": 23,
+    "below": 36,
+    "unmeasured": 1
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.modelscope; swarm.provider.nvidia; swarm.provider.zhipu; swarm.ideas_built",
-   "gap": 0.5758
+   "gap": 0.6
   },
   {
    "metric": "sweeper.component.judge",
@@ -42,7 +42,7 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "convert.cell_types_unsupported; verdicts_first_terminal.1h; judge.testable_share; convert.untestable_in; judge.build_core_utilisation; verdicts_first_terminal.24h",
+   "why": "convert.cell_types_unsupported; verdicts_first_terminal.1h; convert.untestable_in; judge.testable_share; judge.build_core_utilisation; verdicts_first_terminal.24h",
    "gap": 0.35
   },
   {
@@ -23220,7 +23220,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 32.5,
+   "value": 47.5,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -23231,7 +23231,7 @@
    "value": 23,
    "target": ">= 8",
    "status": "OK",
-   "why": "top precision: coverage=1.0, asks=1.0, regime=1.0, tier1=1.0, provider=0.999",
+   "why": "top precision: provider=1.0, coverage=1.0, asks=1.0, regime=1.0, tier1=1.0",
    "gap": null
   },
   {
