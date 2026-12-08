@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T18:05:29+00:00",
+ "at": "2026-12-08T18:20:27+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
@@ -23204,7 +23204,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 6.6,
+   "value": 21.6,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -23244,7 +23244,7 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 1.1,
+   "value": 0.9,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",

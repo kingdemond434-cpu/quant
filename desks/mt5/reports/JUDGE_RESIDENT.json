@@ -17,7 +17,7 @@
  "uptime_s": 8024.2,
  "last_sweep_ended_utc": "2026-12-08T17:14:00+00:00",
  "backoff_s": 60,
- "heartbeat_utc": "2026-12-08T18:06:20+00:00",
+ "heartbeat_utc": "2026-12-08T18:20:54+00:00",
  "sweep_phase": {
   "pid": 26116,
   "sweep_started_utc": "2026-12-08T17:15:38+00:00",
@@ -91,27 +91,27 @@
      }
     },
     "build_shards": {
-     "samples": 162,
+     "samples": 246,
      "top": [
       {
        "stack": "threading.py:wait:373 < threading.py:wait:669 < _base.py:wait:299 < run_sharded_gauntlet.py:_admitted_wave:282 < run_sharded_gauntlet.py:dispatch:1468 < run_sharded_gauntlet.py:_timed_dispatch:4254",
-       "n": 161,
-       "share": 0.994
+       "n": 245,
+       "share": 0.996
       },
       {
        "stack": "_pswindows.py:virtual_memory:187 < __init__.py:virtual_memory:2049 < run_sharded_gauntlet.py:_available_mb:74 < run_sharded_gauntlet.py:_admission_for:242 < run_sharded_gauntlet.py:dispatch:1459 < run_sharded_gauntlet.py:_timed_dispatch:4254",
        "n": 1,
-       "share": 0.006
+       "share": 0.004
       }
      ],
      "process": {
-      "cpu_s": 82.0,
-      "page_faults": 4187897.0,
-      "read_bytes": 62287.0,
-      "write_bytes": 158912.0,
-      "sampled_s": 1610.0,
+      "cpu_s": 127.8,
+      "page_faults": 6438974.0,
+      "read_bytes": 73589.0,
+      "write_bytes": 276449.0,
+      "sampled_s": 2450.0,
       "rss_mb_max": 5211.2,
-      "cpu_share_of_wall": 0.051
+      "cpu_share_of_wall": 0.052
      }
     }
    }
@@ -119,15 +119,15 @@
   "shards": {
    "phase": "build",
    "total": 15,
-   "started": 8,
-   "done_ok": 0,
+   "started": 14,
+   "done_ok": 6,
    "failed": 0,
    "retries": 0,
    "running": 8,
-   "last_finish_epoch": null,
-   "last_finish_utc": null,
-   "longest_shard_s": null,
-   "seconds_since_last_finish": null,
+   "last_finish_epoch": 1796753837.8716707,
+   "last_finish_utc": "2026-12-08T18:17:17+00:00",
+   "longest_shard_s": 2286.1,
+   "seconds_since_last_finish": 216.4,
    "stalled_hint": false,
    "stalled_hint_authority": "report_only"
   }
