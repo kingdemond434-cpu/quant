@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T05:49:49+00:00",
+ "at": "2026-12-08T06:04:26+00:00",
  "legs": {
   "alpha_evolution": {
    "leg": "alpha_evolution",
@@ -9,9 +9,9 @@
     "combine_survivors",
     "new_mechanism"
    ],
-   "at": "2026-12-08T03:24:00+00:00",
+   "at": "2026-12-08T06:04:02+00:00",
    "bandit_at": "2026-12-06T16:15:04.416103+00:00",
-   "hour": "2026-12-08T03",
+   "hour": "2026-12-08T06",
    "arm": "none",
    "wanted_s": 480,
    "floor_s": 240,
@@ -21,14 +21,14 @@
    "surplus_s": 0.0,
    "surplus_why": "department 'discovery' measured spare 0s/hour",
    "contract": {
-    "n_treated": 19,
+    "n_treated": 18,
     "n_control": 9,
     "mean_treated": 0.0,
     "mean_control": 0.0,
     "delta": 0.0,
     "t": 0.0,
     "verdict": "UNDECIDED",
-    "why": "Welch t=0.0 over 19 treated vs 9 held-out leg-runs in the last 14 days",
+    "why": "Welch t=0.0 over 18 treated vs 9 held-out leg-runs in the last 14 days",
     "window_d": 14.0
    },
    "trial": false,
@@ -171,7 +171,7 @@
    "leg": "hypgen_neat_evolver",
    "base_s": 180.0,
    "arms": [],
-   "at": "2026-12-08T02:34:58+00:00",
+   "at": "2026-12-08T06:00:00+00:00",
    "bandit_at": "2026-12-06T16:15:04.416103+00:00",
    "applied_s": 180,
    "factor": 1.0,
@@ -190,7 +190,7 @@
    "leg": "hypgen_ge_builder",
    "base_s": 180.0,
    "arms": [],
-   "at": "2026-12-08T02:38:54+00:00",
+   "at": "2026-12-08T06:00:00+00:00",
    "bandit_at": "2026-12-06T16:15:04.416103+00:00",
    "applied_s": 180,
    "factor": 1.0,
@@ -209,7 +209,7 @@
    "leg": "hypgen_gbm_learner",
    "base_s": 180.0,
    "arms": [],
-   "at": "2026-12-08T02:43:17+00:00",
+   "at": "2026-12-08T06:00:00+00:00",
    "bandit_at": "2026-12-06T16:15:04.416103+00:00",
    "applied_s": 180,
    "factor": 1.0,
@@ -238,14 +238,14 @@
   "admitted": 0.0,
   "legs": {
    "alpha_evolution": {
-    "n_treated": 19,
+    "n_treated": 18,
     "n_control": 9,
     "mean_treated": 0.0,
     "mean_control": 0.0,
     "delta": 0.0,
     "t": 0.0,
     "verdict": "UNDECIDED",
-    "why": "Welch t=0.0 over 19 treated vs 9 held-out leg-runs in the last 14 days",
+    "why": "Welch t=0.0 over 18 treated vs 9 held-out leg-runs in the last 14 days",
     "window_d": 14.0
    },
    "deepen": {
