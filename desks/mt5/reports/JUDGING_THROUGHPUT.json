@@ -1,21 +1,21 @@
 {
- "at": "2026-12-08T10:00:37+00:00",
+ "at": "2026-12-08T10:36:44+00:00",
  "status": "MEASURED",
  "box": {
   "cores": 18,
   "market_closed": false,
   "source": "GlobalMemoryStatusEx",
   "total_phys_mb": 98297,
-  "free_phys_mb": 45904,
+  "free_phys_mb": 56581,
   "commit_limit_mb": 262137,
-  "commit_free_mb": 110636,
+  "commit_free_mb": 101092,
   "cpu_source": "psutil",
-  "busy_other_cores": 11.31,
-  "busy_judge_cores": 0.92,
+  "busy_other_cores": 13.34,
+  "busy_judge_cores": 0.89,
   "cpu_sample_s": 1.0,
   "terminal_running": true,
   "gateway_running": true,
-  "n_python": 139,
+  "n_python": 140,
   "terminal_source": "psutil",
   "is_judging_box": true
  },
@@ -45,9 +45,9 @@
   "judge_env_torn_frames": 0,
   "judge_env_source": "GAUNTLET_PASSES.json",
   "source_at": "2026-12-08T08:54:01.976084+00:00",
-  "source_age_seconds": 3994.309943,
+  "source_age_seconds": 6157.7468,
   "file_at": "2026-12-08T09:47:15+00:00",
-  "file_age_seconds": 801.28605,
+  "file_age_seconds": 2964.722907,
   "discovered": 1962783,
   "depth_scope": "sweep",
   "judged_last_sweep": 2870,
@@ -74,7 +74,7 @@
   "shards_why": "the judge's fail-closed SHARD_PROTOCOL=2 partitions cell-local work across the measured worker allocation and computes program-level gates once on the union",
   "limiting_resource": "judge_value_at_risk",
   "stood_down": false,
-  "why": "cores 15 (reserved 3), memory 29, commit 72 at 768MB a worker; the binding one is judge_value_at_risk",
+  "why": "cores 15 (reserved 3), memory 36, commit 65 at 768MB a worker; the binding one is judge_value_at_risk",
   "baseline": {
    "workers": 10,
    "memory_budget_mb": 8192.0,
@@ -161,12 +161,12 @@
   "task_time_limit_basis": "schtasks"
  },
  "floor": {
-  "at": "2026-12-08T10:00:37+00:00",
+  "at": "2026-12-08T10:36:44+00:00",
   "status": "BELOW",
   "floor_first_verdicts_per_day": 100000,
-  "first_verdicts_last_24h": 31754,
-  "gap_per_day": 68246,
-  "share_of_floor": 0.3175,
+  "first_verdicts_last_24h": 37804,
+  "gap_per_day": 62196,
+  "share_of_floor": 0.378,
   "streak_met_days": 0,
   "ratchet_after_days": 7,
   "ratchet_factor": 1.25,
@@ -226,7 +226,7 @@
    "status": "FAILED",
    "minutes": 1,
    "task": "MT5-Gauntlet",
-   "next_run_before": "12/8/2026 11:01:00 AM",
+   "next_run_before": "12/8/2026 11:37:00 AM",
    "attempts": [
     "attempt 1: TimeoutExpired",
     "attempt 2: TimeoutExpired"
@@ -242,38 +242,38 @@
  "alarms": [],
  "rule": "throughput is raised from OUTSIDE the sealed gauntlet, never by editing it; the plan is floored at the sealed baseline so this organ can never throttle the judge; the live terminal always wins and standing down means returning to that baseline, not below it",
  "rate": {
-  "at": "2026-12-08T10:00:36+00:00",
+  "at": "2026-12-08T10:36:39+00:00",
   "status": "MEASURED",
   "verdicts": {
    "status": "MEASURED",
-   "rows_total": 2298184,
+   "rows_total": 2307299,
    "rows_unstamped": 0,
-   "last_verdict_at": "2026-12-08T08:58:26+00:00",
+   "last_verdict_at": "2026-12-08T10:35:31+00:00",
    "counts": {
-    "1h": 0,
-    "24h": 76128,
-    "7d": 404534,
-    "build_step_lo": 76128,
-    "build_step_hi": 0
+    "1h": 9115,
+    "24h": 85243,
+    "7d": 413649,
+    "build_step_lo": 85243,
+    "build_step_hi": 9115
    },
    "count_basis": "changed verdict events; unchanged retests do not append",
    "first_terminal_counts": {
-    "1h": 0,
-    "24h": 31754,
-    "7d": 140711,
-    "build_step_lo": 31754,
-    "build_step_hi": 0
+    "1h": 6050,
+    "24h": 37804,
+    "7d": 146761,
+    "build_step_lo": 37804,
+    "build_step_hi": 6050
    },
-   "first_terminal_cells": 1011245,
+   "first_terminal_cells": 1017295,
    "first_terminal_per_hour": {
-    "1h": 0.0,
-    "24h": 1323.083,
-    "7d": 837.565
+    "1h": 6050.0,
+    "24h": 1575.167,
+    "7d": 873.577
    },
    "per_hour": {
-    "1h": 0.0,
-    "24h": 3172.0,
-    "7d": 2407.94
+    "1h": 9115.0,
+    "24h": 3551.792,
+    "7d": 2462.196
    },
    "resumed_from_row": 2298184,
    "checkpoint": "saved"
@@ -281,31 +281,31 @@
   "created": {
    "status": "MEASURED",
    "counts": {
-    "24h": 37294,
-    "7d": 362174
+    "24h": 37787,
+    "7d": 363842
    },
    "per_hour": {
-    "24h": 1553.917,
-    "7d": 2155.798
+    "24h": 1574.458,
+    "7d": 2165.726
    }
   },
-  "verdicts_per_hour": 3172.0,
-  "verdicts_per_day": 76128.0,
+  "verdicts_per_hour": 3551.792,
+  "verdicts_per_day": 85243.0,
   "verdict_rate_basis": "changed verdict events, not total completed tests",
-  "first_judged_per_day": 31754.0,
+  "first_judged_per_day": 37804.0,
   "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
   "coverage_backlog_fresh": false,
-  "created_per_day": 37294.0,
+  "created_per_day": 37787.0,
   "backlog": "UNMEASURED",
   "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
   "eta_to_drain": {
    "status": "UNMEASURED",
-   "why": "JUDGE_COVERAGE.json: stale: 22.3h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
+   "why": "JUDGE_COVERAGE.json: stale: 22.9h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
    "missing_inputs": [
     "JUDGE_COVERAGE.json",
     "GAUNTLET_BACKPRESSURE.json"
    ],
-   "unmeasured_readings": 21,
+   "unmeasured_readings": 22,
    "unmeasured_since": "2026-12-07T14:59:53+00:00"
   },
   "workers_planned": 15,
@@ -313,8 +313,8 @@
   "cores_basis": "fixed_reservation",
   "attempt": {
    "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-   "started_at": "2026-12-08T10:00:13+00:00",
-   "pid": 2788
+   "started_at": "2026-12-08T10:36:12+00:00",
+   "pid": 19488
   }
  },
  "blas_single_thread": {
@@ -353,11 +353,11 @@
    "cpu": "AMD64 AMD64 Family 23 Model 1 Stepping 2, AuthenticAMD"
   }
  },
- "measure_seconds": 24.2,
+ "measure_seconds": 33.1,
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-08T10:00:13+00:00",
-  "pid": 2788
+  "started_at": "2026-12-08T10:36:12+00:00",
+  "pid": 19488
  },
- "seconds": 114.5
+ "seconds": 123.4
 }

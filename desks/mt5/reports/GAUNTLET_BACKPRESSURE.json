@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T09:47:15+00:00",
+ "at": "2026-12-08T10:49:12+00:00",
  "windows": {
   "24h": {
    "hours": 24.0,
@@ -10648,11 +10648,11 @@
    "why": "seconds of FIRST-TIME cell building one sweep may spend; cached cells are free and are always all loaded"
   },
   "measured": {
-   "swept_at": "2026-12-08T08:54:01.976084+00:00",
-   "age_h": 0.89,
-   "n_cells": 29487,
-   "n_judged": 2870,
-   "n_unmeasured": 26617,
+   "swept_at": "2026-12-08T10:44:00.786313+00:00",
+   "age_h": 0.09,
+   "n_cells": 29966,
+   "n_judged": 10180,
+   "n_unmeasured": 19786,
    "n_cells_discovered": 1962783,
    "n_cells_deferred_build_budget": 0,
    "n_cells_deferred_memory_budget": 0,
@@ -10775,16 +10775,16 @@
   "why": "report published before the registry write"
  },
  "core": {
-  "at": "2026-12-08T09:47:15+00:00",
+  "at": "2026-12-08T10:49:12+00:00",
   "inputs": {},
   "testing_24h": {
    "status": "MEASURED",
-   "verdicts": 76128,
-   "cells_judged": 76022,
-   "per_hour": 3167.583,
+   "verdicts": 89770,
+   "cells_judged": 89651,
+   "per_hour": 3735.458,
    "passed": 148,
    "ledger": "READ",
-   "measured_at": "2026-12-08T09:47:15+00:00",
+   "measured_at": "2026-12-08T10:49:12+00:00",
    "source": "build_core"
   },
   "re_measured": [
@@ -10792,8 +10792,8 @@
    "core.testing_24h"
   ],
   "carried_from_full_at": "2026-11-23T19:13:14+00:00",
-  "carried_age_h": 350.57,
+  "carried_age_h": 351.6,
   "why": "every block other than `capacity` and `core.testing_24h` is the last FULL build's, stamped `full_at`, and unchanged; a reader that needs a fresh window must check `full_at`, never `at` -- and `full_age_h` is that gap in hours, so it never has to be derived to be noticed"
  },
- "full_age_h": 350.57
+ "full_age_h": 351.6
 }

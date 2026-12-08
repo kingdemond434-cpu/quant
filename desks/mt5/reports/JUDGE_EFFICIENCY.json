@@ -1,26 +1,26 @@
 {
- "at": "2026-12-08T10:02:08+00:00",
+ "at": "2026-12-08T10:38:15+00:00",
  "ladder": {
   "counts": "first terminal verdicts (JUDGING_RATE verdicts.first_terminal_counts.24h)",
   "floor_now": 100000,
   "next_floor": 200000,
-  "measured_rate_24h": 31754.0,
-  "per_core": 5292.3,
+  "measured_rate_24h": 37804.0,
+  "per_core": 6300.7,
   "per_core_basis": "first verdicts / day / reserved judge core",
   "met": false,
   "raised_this_pass": false,
-  "gap_per_day": 68246.0,
+  "gap_per_day": 62196.0,
   "judged_cells_per_day": null,
   "required_per_hour": 4166.7,
   "required_per_hour_per_core_at_ceiling": 320.5,
   "rule": "floor_now rises to next_floor when measured_rate_24h >= floor_now; 100k -> 200k -> 300k -> +100k; floors never fall"
  },
  "before": {
-  "first_verdicts_24h": 31754.0,
-  "first_verdicts_per_day_7d": 20101.6,
-  "changed_verdicts_24h": 76128.0,
-  "created_24h": 37294.0,
-  "created_per_day_7d": 51739.1,
+  "first_verdicts_24h": 37804.0,
+  "first_verdicts_per_day_7d": 20965.9,
+  "changed_verdicts_24h": 85243.0,
+  "created_24h": 37787.0,
+  "created_per_day_7d": 51977.4,
   "judged_cells_last_sweep": null,
   "last_sweep_s": 2852.4,
   "judged_cells_per_day": null,
@@ -30,28 +30,31 @@
   "cores": {
    "n_cpus": 18.0,
    "reserved": 6,
-   "judge_busy_sampled": 0.91,
-   "others_busy_sampled": 12.59,
-   "idle_sampled": 4.5,
-   "judge_tree_avg_this_sweep": 0.83,
+   "judge_busy_sampled": 0.9,
+   "others_busy_sampled": 13.25,
+   "idle_sampled": 3.85,
+   "judge_tree_avg_this_sweep": 0.79,
    "samples": "JUDGING_THROUGHPUT.box and JUDGE_STALL.cores_idle: two 1-s instants; judge_tree_avg = GAUNTLET_HEARTBEAT tree.cpu_s / run wall"
   },
-  "reservation_utilisation": 0.151,
+  "reservation_utilisation": 0.15,
   "time_split": {
-   "plan_s": null,
+   "plan_s": 1403.1,
    "cache_prune_s": 63.7,
-   "cache_prune_share_of_plan": null,
+   "cache_prune_share_of_plan": 0.045,
    "plan_stat_share": 0,
-   "plan_unlink_share": 0.07,
+   "plan_unlink_share": 0,
    "plan_steps": {
     "lane_and_docket": 89.2,
     "docket_grouping": 138.0,
     "gate0": 140.0,
     "preflight": 263.3,
-    "cache_prune": 63.7
+    "cache_prune": 63.7,
+    "order": 641.3,
+    "yield_allocation": 67.6,
+    "prewarm": 0.5
    },
-   "phase_now": "plan",
-   "phase_now_elapsed_s": 802.5,
+   "phase_now": "merge_and_publish",
+   "phase_now_elapsed_s": 1192.6,
    "prewarm_main_thread_waiting_share": null,
    "prewarm_write_bytes": null,
    "build_vs_evaluate": "UNMEASURED",
@@ -67,17 +70,23 @@
   },
   "never_judged_in_sweep_docket": null,
   "per_core": {
-   "first_verdicts_per_day_per_reserved_core": 5292.3,
-   "first_verdicts_per_day_per_busy_core": 35087.3,
+   "first_verdicts_per_day_per_reserved_core": 6300.7,
+   "first_verdicts_per_day_per_busy_core": 42004.4,
    "judged_cells_per_day_per_reserved_core": null,
    "judged_cells_per_day_per_busy_core": null
   },
   "elastic": "UNMEASURED"
  },
  "after_estimate": {
+  "prune_scandir": {
+   "saved_s_per_sweep": 0.0,
+   "sweep_speedup": 1.0,
+   "method": "plan_s x the plan's wall-profile share in external_gauntlet main's stat() (the per-file stat DirEntry.stat removes; unlink stays)",
+   "where": "SEAL_CLEAR patch (external_gauntlet.py is sealed)"
+  },
   "elastic_cores": {
    "granted_cores_at_sample": 6,
-   "usable_cores": 0.91,
+   "usable_cores": 0.9,
    "speedup": 1.0,
    "method": "granted = clamp(n - 2 live reserve - others busy, 6, floor(0.75 n)); usable = granted x measured reservation fill (judge busy / 6); speedup = usable / judge busy, on the two sampled instants",
    "full_borrow_speedup_bound": 2.167
@@ -86,7 +95,7 @@
   "combined_speedup": 1.0,
   "first_verdicts_per_day_after": {
    "compute_bound": null,
-   "supply_bound_steady_state": 37294.0,
+   "supply_bound_steady_state": 37787.0,
    "backlog_unjudged": 1440229,
    "estimate": null,
    "method": "without the reorder and with today's docket: measured first verdicts x the combined speedup. With the reorder applied and a docket whose never-judged tier is as deep as the sweep's reach, first verdicts approach the compute bound until the coverage backlog drains, then the creation rate"
