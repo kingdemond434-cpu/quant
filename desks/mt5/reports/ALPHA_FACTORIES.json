@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:04:55+00:00",
+ "generated_at": "2026-12-08T23:06:50+00:00",
  "window_h": 24.0,
  "stale_after_h": 26.0,
  "generators": {
@@ -83,16 +83,16 @@
    "name": "AlphaGen RL formula generator",
    "carrier": "research/alpha_factories.py",
    "status": "LIVE",
-   "cells_24h": 528,
+   "cells_24h": 535,
    "judged_24h": 1,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-08T20:15:43+00:00",
+   "last_run": "2026-12-08T23:06:49+00:00",
    "last_status": "RAN",
-   "last_cells": 20,
+   "last_cells": 7,
    "pass_status": "RAN",
-   "trials_charged": 20,
-   "symbols_this_pass": 2
+   "trials_charged": 7,
+   "symbols_this_pass": 1
   },
   "alphalens": {
    "name": "alphalens factor tearsheets",
@@ -102,15 +102,15 @@
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-08T20:15:44+00:00",
+   "last_run": "2026-12-08T23:06:50+00:00",
    "last_status": "RAN",
    "last_cells": 0,
    "pass_status": "RAN",
    "trials_charged": null,
    "symbols_this_pass": 0,
    "not_a_generator": true,
-   "tearsheets": 31,
-   "median_abs_ic_h8": 0.03798,
+   "tearsheets": 18,
+   "median_abs_ic_h8": 0.06243,
    "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen",
    "why_native": "alphalens-reloaded 0.5.1 not installed: its dry run adds 28 packages incl. a wrapt 2.6.0 pre-release to the trading box's interpreter"
   },
@@ -129,7 +129,12 @@
   }
  },
  "verdict_scan": {
-  "status": "SKIPPED"
+  "status": "OK",
+  "bytes_read": 0,
+  "offset": 756557753,
+  "size": 756557753,
+  "caught_up": true,
+  "ledger_last_verdict_at": "2026-12-08T22:01:17+00:00"
  },
  "rule": "written by the generator legs themselves at the end of each pass; survivors credited only through the exact graph_id of a donated cell"
 }
