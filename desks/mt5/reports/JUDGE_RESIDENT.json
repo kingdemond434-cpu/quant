@@ -17,7 +17,7 @@
  "uptime_s": 35941.9,
  "last_sweep_ended_utc": "2026-12-08T00:00:05+00:00",
  "backoff_s": 15,
- "heartbeat_utc": "2026-12-08T00:05:18+00:00",
+ "heartbeat_utc": "2026-12-08T00:19:48+00:00",
  "sweep_phase": {
   "pid": 18564,
   "sweep_started_utc": "2026-12-08T00:00:45+00:00",
@@ -26,57 +26,61 @@
   "phase_started_utc": "2026-12-08T00:00:45+00:00",
   "plan_steps": {
    "lane_and_docket": 81.3,
-   "docket_grouping": 117.3
+   "docket_grouping": 117.3,
+   "gate0": 138.1,
+   "preflight": 230.8,
+   "cache_prune": 6.3
   },
-  "plan_step": "gate0",
-  "plan_step_started_utc": "2026-12-08T00:04:04+00:00",
+  "plan_step": "order",
+  "plan_step_started_utc": "2026-12-08T00:10:19+00:00",
   "plan_counts": {
    "docket_rows": 1963764,
-   "unique_cells": 1962783
+   "unique_cells": 1962783,
+   "gate0_advance": 1962525
   },
-  "plan_last_marker": "Unique cells to evaluate: 1962783",
+  "plan_last_marker": "  breadth: 50 chart x session bucket(s) judged so far; least covered ('H1', 'afternoon') (1), most ('H1', 'all') (109057)",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 23,
+     "samples": 103,
      "top": [
       {
-       "stack": "encoder.py:iterencode:261 < encoder.py:encode:200 < __init__.py:dumps:238 < external_gauntlet.py:main:4062 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269",
-       "n": 4,
-       "share": 0.174
-      },
-      {
-       "stack": "external_gauntlet.py:refill:3922 < external_gauntlet.py:iter_json_array:3956 < external_gauntlet.py:main:3999 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269 < run_sharded_gauntlet.py:_sweep_once:4048",
-       "n": 4,
-       "share": 0.174
-      },
-      {
-       "stack": "decoder.py:__init__:32 < decoder.py:raw_decode:361 < external_gauntlet.py:iter_json_array:3952 < external_gauntlet.py:main:4051 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269",
-       "n": 2,
-       "share": 0.087
-      },
-      {
-       "stack": "job_lock.py:_median_free:571 < job_lock.py:exclusive_job:592 < contextlib.py:__enter__:141 < external_gauntlet.py:run_sharded:5848 < run_sharded_gauntlet.py:_sweep_logged:4269 < run_sharded_gauntlet.py:_sweep_once:4048",
-       "n": 2,
-       "share": 0.087
+       "stack": "__init__.py:open:776 < __init__.py:read_text:792 < family_policy.py:banned_families:86 < family_policy.py:family_banned:102 < external_gauntlet.py:main:4244 < external_gauntlet.py:run_sharded:5859",
+       "n": 12,
+       "share": 0.117
       },
       {
        "stack": "__init__.py:exists:676 < external_gauntlet.py:symbol_is_tradeable:953 < external_gauntlet.py:partition_at_economic_prior:999 < external_gauntlet.py:main:4107 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269",
-       "n": 1,
-       "share": 0.043
+       "n": 10,
+       "share": 0.097
+      },
+      {
+       "stack": "__init__.py:read_text:793 < family_policy.py:banned_families:86 < family_policy.py:family_banned:102 < external_gauntlet.py:main:4244 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269",
+       "n": 6,
+       "share": 0.058
+      },
+      {
+       "stack": "novelty_gate.py:<genexpr>:294 < novelty_gate.py:_member:294 < novelty_gate.py:load:533 < novelty_gate.py:screen:718 < external_gauntlet.py:main:4378 < external_gauntlet.py:run_sharded:5859",
+       "n": 5,
+       "share": 0.049
+      },
+      {
+       "stack": "<string>:__init__:3 < novelty_gate.py:_member:303 < novelty_gate.py:load:533 < novelty_gate.py:screen:718 < external_gauntlet.py:main:4378 < external_gauntlet.py:run_sharded:5859",
+       "n": 4,
+       "share": 0.039
       }
      ],
      "process": {
-      "cpu_s": 182.5,
-      "page_faults": 7266859.0,
-      "read_bytes": 6075221940.0,
-      "write_bytes": 52365.0,
-      "sampled_s": 220.0,
-      "rss_mb_max": 3758.1,
-      "cpu_share_of_wall": 0.829
+      "cpu_s": 960.4,
+      "page_faults": 11572323.0,
+      "read_bytes": 9218802450.0,
+      "write_bytes": 72771615.0,
+      "sampled_s": 1020.0,
+      "rss_mb_max": 8978.6,
+      "cpu_share_of_wall": 0.942
      }
     }
    }
