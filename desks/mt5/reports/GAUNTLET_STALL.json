@@ -1,52 +1,33 @@
 {
  "status": "STALLED",
  "reason": "died_unrecorded",
- "detail": "sweep pid 13848 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 177s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it could record why",
- "stalled_utc": "2026-12-08T15:00:48+00:00",
- "pid": 13848,
+ "detail": "sweep pid 5576 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 108s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it could record why",
+ "stalled_utc": "2026-12-08T17:15:39+00:00",
+ "pid": 5576,
  "phase": "plan",
  "shard": null,
  "last_progress": {
-  "beat_utc": "2026-12-08T14:57:51+00:00",
+  "beat_utc": "2026-12-08T17:13:51+00:00",
   "phase": "plan",
-  "phase_elapsed_s": 145.5,
+  "phase_elapsed_s": 949.4,
   "shards": {},
   "tree": {
    "procs": 1,
-   "rss_mb": 2161.5,
-   "cpu_s": 124.6
+   "rss_mb": 8949.5,
+   "cpu_s": 839.0
   },
-  "last_progress_utc": "2026-12-08T14:57:51+00:00",
+  "last_progress_utc": "2026-12-08T17:13:51+00:00",
   "idle_s": 0.0
  },
  "wall_profile": null,
  "counts_toward_widening": false,
- "lost_s": 151.0,
+ "lost_s": 963.0,
  "kill": null,
  "restored_from_merge_snapshot": [],
  "lock": "LOCKED",
  "unlocked_writes": 0,
  "consecutive": 0,
  "history": [
-  {
-   "kind": "SLOW",
-   "reason": "phase_deadline:collect_and_cut",
-   "detail": "phase collect_and_cut ran 7382s, past its 5848s SLOW threshold (3x the longest measured wall); the tree is progressing (last 0s ago): left running",
-   "slow_utc": "2026-11-05T13:04:20+00:00",
-   "pid": 31752,
-   "phase": "collect_and_cut",
-   "shard": null,
-   "progress": {
-    "beat_utc": "2026-11-05T13:04:14+00:00",
-    "tree": {
-     "procs": 1,
-     "rss_mb": 2478.8,
-     "cpu_s": 2060.6
-    },
-    "last_progress_utc": "2026-11-05T13:04:14+00:00",
-    "idle_s": 0.0
-   }
-  },
   {
    "status": "STALLED",
    "reason": "died_unrecorded",
@@ -668,6 +649,33 @@
    "lost_s": 151.0,
    "kill": null,
    "restored_from_merge_snapshot": []
+  },
+  {
+   "status": "STALLED",
+   "reason": "died_unrecorded",
+   "detail": "sweep pid 5576 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 108s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it could record why",
+   "stalled_utc": "2026-12-08T17:15:39+00:00",
+   "pid": 5576,
+   "phase": "plan",
+   "shard": null,
+   "last_progress": {
+    "beat_utc": "2026-12-08T17:13:51+00:00",
+    "phase": "plan",
+    "phase_elapsed_s": 949.4,
+    "shards": {},
+    "tree": {
+     "procs": 1,
+     "rss_mb": 8949.5,
+     "cpu_s": 839.0
+    },
+    "last_progress_utc": "2026-12-08T17:13:51+00:00",
+    "idle_s": 0.0
+   },
+   "wall_profile": null,
+   "counts_toward_widening": false,
+   "lost_s": 963.0,
+   "kill": null,
+   "restored_from_merge_snapshot": []
   }
  ],
  "missed_growth": [
@@ -898,6 +906,18 @@
    "reason": "died_unrecorded",
    "lost_s": 151.0,
    "why": "sweep pid 13848 died_unrecorded: sweep pid 13848 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 177s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it . Every unfinished shard is re-planned by the next sweep, so this wall bought no verdict; its E[log W] price is not measured"
+  },
+  {
+   "day": "2026-12-08",
+   "at": "2026-12-08T17:15:39+00:00",
+   "rail": "gauntlet_watchdog",
+   "kind": "opportunity_cost",
+   "value": null,
+   "verdict": "UNMEASURED",
+   "units": "judge wall-seconds discarded",
+   "reason": "died_unrecorded",
+   "lost_s": 963.0,
+   "why": "sweep pid 5576 died_unrecorded: sweep pid 5576 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 108s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it c. Every unfinished shard is re-planned by the next sweep, so this wall bought no verdict; its E[log W] price is not measured"
   }
  ],
  "last_clear_utc": "2026-12-08T10:49:05+00:00",

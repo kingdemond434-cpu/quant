@@ -1,23 +1,23 @@
 {
- "generated_utc": "2026-12-08T17:01:27+00:00",
- "at": "2026-12-08T17:01:27+00:00",
+ "generated_utc": "2026-12-08T17:16:22+00:00",
+ "at": "2026-12-08T17:16:22+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
   "e8": {
    "status": "MEASURED",
-   "deals_24h": 13,
-   "deals_7d": 17,
-   "deals_30d": 17,
-   "last_deal_utc": "2026-12-08T15:56:23+00:00",
+   "deals_24h": 14,
+   "deals_7d": 18,
+   "deals_30d": 18,
+   "last_deal_utc": "2026-12-08T17:11:18+00:00",
    "last_deal": {
-    "symbol": "AUDNZD",
+    "symbol": "NZDJPY",
     "lane": "e8_sleeve",
     "side": "buy",
     "volume": 0.01,
-    "r_multiple": null
+    "r_multiple": 1.9928
    },
-   "days_since_last_deal": 0.05,
+   "days_since_last_deal": 0.0,
    "symbols_30d": [
     "AUDNZD",
     "CADCHF",
@@ -44,8 +44,8 @@
     "e8_sleeve:NZDCAD:buy",
     "e8_sleeve:NZDJPY:buy"
    ],
-   "r_measured_30d": 12,
-   "r_sum_30d": -2.0818
+   "r_measured_30d": 13,
+   "r_sum_30d": -0.089
   },
   "ftmo": {
    "status": "MEASURED",
@@ -60,7 +60,7 @@
     "volume": 0.01,
     "r_multiple": -1.002
    },
-   "days_since_last_deal": 0.02,
+   "days_since_last_deal": 0.03,
    "symbols_30d": [
     "AUDCHF",
     "AUDJPY",
@@ -104,17 +104,17 @@
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-08T17:01:27+00:00",
+   "measured_at": "2026-12-08T17:16:22+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
-   "last_deal_utc": "2026-12-08T15:56:23+00:00",
-   "deals_24h": 13,
-   "deals_7d": 17,
-   "deals_30d": 17
+   "last_deal_utc": "2026-12-08T17:11:18+00:00",
+   "deals_24h": 14,
+   "deals_7d": 18,
+   "deals_30d": 18
   },
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-08T17:01:27+00:00",
+   "measured_at": "2026-12-08T17:16:22+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-08T16:36:36+00:00",
    "deals_24h": 14,
