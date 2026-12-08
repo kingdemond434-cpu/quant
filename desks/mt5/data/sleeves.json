@@ -181609,6 +181609,42 @@
       "exec": "family_market",
       "admit_streak": 0,
       "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDCHF.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_stamp_hour=1",
+      "symbol": "AUDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": 0.0,
+        "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'joint_genome', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-08T23:24:51+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDCHF.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_stamp_hour=1",
+      "sleeve_id": "3360619734ca5af89ebe",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 1024,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "stamp_hour": 1,
+        "timeframe": "M30",
+        "regime": "month_end"
+      },
+      "exec": "family_market"
     }
   ]
 }
