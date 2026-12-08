@@ -1,97 +1,97 @@
 {
- "at": "2026-12-08T15:04:23+00:00",
+ "at": "2026-12-08T15:20:24+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=567/993, swarm=8/31, judge=46/98, allocator=18/32, execution=33/71, data=39/71, risk=4/25",
+   "why": "components with at least one measured scoreboard row: miners=601/993, swarm=25/64, judge=57/98, allocator=22/32, execution=56/71, data=51/73, risk=11/25",
    "gap": null
   },
   {
    "metric": "sweeper.component.miners",
    "value": {
-    "ok": 567,
-    "below": 369,
+    "ok": 601,
+    "below": 335,
     "unmeasured": 57
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "component.task.MT5-MoatFence; producers.producing_share; producers.healthy_pct; component.task.MT5-DashboardFence; component.task.MT5-Dept-Execution; component.task.MT5-Dept-Intel",
-   "gap": 0.3716
+   "why": "producers.producing_share; producers.healthy_pct; component.vps-research-box; producers.idle_count; producer.MT5-Dept-Mathlab (expression factory); producer.MT5-FrontierAudit (budget market)",
+   "gap": 0.3374
   },
   {
    "metric": "sweeper.component.swarm",
    "value": {
-    "ok": 8,
-    "below": 21,
-    "unmeasured": 2
+    "ok": 25,
+    "below": 38,
+    "unmeasured": 1
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "swarm.ideas_built; swarm.topics_covered_today; component.task.MT5-ConvertSwarm; component.task.Quant-SwarmSupervisor; component.seat.agentrouter; component.seat.cerebras",
-   "gap": 0.6774
+   "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.modelscope; swarm.provider.nvidia; swarm.provider.zhipu; swarm.ideas_built",
+   "gap": 0.5938
   },
   {
    "metric": "sweeper.component.judge",
    "value": {
-    "ok": 46,
-    "below": 40,
+    "ok": 57,
+    "below": 29,
     "unmeasured": 12
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "convert.cell_types_unsupported; judge.cost_unmeasured_fails; judge.idle_seconds_between_builds; convert.untestable_in; judge.build_core_utilisation; component.task.MT5-GateAttest",
-   "gap": 0.4082
+   "why": "convert.cell_types_unsupported; judge.cost_unmeasured_fails; judge.idle_seconds_between_builds; convert.untestable_in; judge.build_core_utilisation; judge.testable_share",
+   "gap": 0.2959
   },
   {
    "metric": "sweeper.component.allocator",
    "value": {
-    "ok": 18,
-    "below": 10,
+    "ok": 22,
+    "below": 6,
     "unmeasured": 4
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "allocator.evolution; allocator.world_sanity; component.e8-allocator; component.fusion-allocator; component.task.MT5-E8-AllocatorQuick; component.task.MT5-FTMO-AllocatorQuick",
-   "gap": 0.3125
+   "why": "allocator.world_sanity; component.e8-allocator; component.fusion-allocator; producer.MT5-AllocatorFast; producer.allocator_join; producer.kelly_survival",
+   "gap": 0.1875
   },
   {
    "metric": "sweeper.component.execution",
    "value": {
-    "ok": 33,
-    "below": 27,
+    "ok": 56,
+    "below": 4,
     "unmeasured": 11
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "book_fresh.fusion; executor.e8; executor.ftmo; edges_live.e8; book_fresh.e8; crowd.book_fresh",
-   "gap": 0.3803
+   "why": "book_fresh.fusion; book_fresh.e8; component.deploy-live; producer.release_identity",
+   "gap": 0.0563
   },
   {
    "metric": "sweeper.component.data",
    "value": {
-    "ok": 39,
-    "below": 29,
-    "unmeasured": 3
+    "ok": 51,
+    "below": 18,
+    "unmeasured": 4
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "tick.capture; component.task.MT5-CacheWarm; component.task.MT5-DataAxis; component.task.MT5-Dept-Data; component.task.MT5-Dept-Macro; component.task.MT5-Forest-GlobalData",
-   "gap": 0.4085
+   "why": "tick.capture; producer.MT5-Dept-Macro (signal combiner); producer.MT5-Hourly (tick features); producer.archive_tape; producer.auto_acquire_data; producer.auto_data_vitals",
+   "gap": 0.2466
   },
   {
    "metric": "sweeper.component.risk",
    "value": {
-    "ok": 4,
-    "below": 15,
+    "ok": 11,
+    "below": 8,
     "unmeasured": 6
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "box.disk_queue; disk.free_pct; component.task.MT5-MoatRecorder-Watchdog; component.task.MT5-PlumbingWatchdog; component.task.MT5-RiskUnitsFence; component.task.MT5-SshGuard",
-   "gap": 0.6
+   "why": "box.disk_queue; disk.free_pct; producer.auto_disk_census; producer.auto_drawdown_alpha; producer.drawdown_alpha_miner; producer.plumbing_watchdog",
+   "gap": 0.32
   },
   {
    "metric": "sweeper.swarm.providers_live",
@@ -21979,7 +21979,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 7.7,
+   "value": 23.7,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -21995,11 +21995,11 @@
   },
   {
    "metric": "live_coverage.slots_covered",
-   "value": "0/168",
+   "value": "168/168",
    "target": ">= 165/168 (rising)",
-   "status": "BELOW",
-   "why": "by asset class: {'fx': 0, 'metals': 0, 'energy': 0, 'indices': 0, 'softs': 0, 'crypto': 0, 'equity': 0}; books {}",
-   "gap": 1.0
+   "status": "OK",
+   "why": "by asset class: {'fx': 119, 'metals': 119, 'energy': 0, 'indices': 119, 'softs': 0, 'crypto': 168, 'equity': 0}; books {'e8': 142, 'ftmo': 133}",
+   "gap": null
   },
   {
    "metric": "live_coverage.slots_traded_28d",
@@ -22011,15 +22011,15 @@
   },
   {
    "metric": "live_coverage.thin_slots",
-   "value": 119,
+   "value": 0,
    "target": "0",
-   "status": "BELOW",
+   "status": "OK",
    "why": "open-market slots with < 2 independent live clusters (reports/LIVE_COVERAGE.json thin_labels)",
-   "gap": 0.7083
+   "gap": null
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 0.0,
+   "value": 1.0,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",
