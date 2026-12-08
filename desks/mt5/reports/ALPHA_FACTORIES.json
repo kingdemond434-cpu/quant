@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:15:44+00:00",
+ "generated_at": "2026-12-08T21:14:27+00:00",
  "window_h": 24.0,
  "stale_after_h": 26.0,
  "generators": {
@@ -11,7 +11,7 @@
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-08T20:07:19+00:00",
+   "last_run": "2026-12-08T21:08:03+00:00",
    "last_status": "RAN",
    "last_cells": 0,
    "formulas_testable": 100,
@@ -26,7 +26,7 @@
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-08T20:07:19+00:00",
+   "last_run": "2026-12-08T21:08:03+00:00",
    "last_status": "RAN",
    "last_cells": 0,
    "formulas_testable": 140,
@@ -41,7 +41,7 @@
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-08T20:07:19+00:00",
+   "last_run": "2026-12-08T21:08:03+00:00",
    "last_status": "RAN",
    "last_cells": 0,
    "formulas_testable": 157,
@@ -56,7 +56,7 @@
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-08T20:07:19+00:00",
+   "last_run": "2026-12-08T21:08:03+00:00",
    "last_status": "RAN",
    "last_cells": 0,
    "formulas_testable": 300,
@@ -68,22 +68,22 @@
    "name": "gplearn genetic factor mining",
    "carrier": "research/alpha_factories.py",
    "status": "LIVE",
-   "cells_24h": 292,
+   "cells_24h": 269,
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-08T20:12:21+00:00",
+   "last_run": "2026-12-08T21:14:27+00:00",
    "last_status": "RAN",
-   "last_cells": 10,
+   "last_cells": 13,
    "pass_status": "RAN",
-   "trials_charged": 10,
-   "symbols_this_pass": 2
+   "trials_charged": 13,
+   "symbols_this_pass": 4
   },
   "alphagen": {
    "name": "AlphaGen RL formula generator",
    "carrier": "research/alpha_factories.py",
    "status": "LIVE",
-   "cells_24h": 595,
+   "cells_24h": 538,
    "judged_24h": 1,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
@@ -129,12 +129,7 @@
   }
  },
  "verdict_scan": {
-  "status": "OK",
-  "bytes_read": 0,
-  "offset": 751284103,
-  "size": 751284103,
-  "caught_up": true,
-  "ledger_last_verdict_at": "2026-12-08T19:35:14+00:00"
+  "status": "SKIPPED"
  },
  "rule": "written by the generator legs themselves at the end of each pass; survivors credited only through the exact graph_id of a donated cell"
 }
