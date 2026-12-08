@@ -1,16 +1,16 @@
 {
  "schema": "task-failure-digest/1",
- "generated_utc": "2026-12-07T06:45:21.882445+00:00",
+ "generated_utc": "2026-12-08T04:39:42.471451+00:00",
  "source": "desks/mt5/reports/process_health.json",
  "status": "ATTENTION",
- "health_at": "2026-12-07T06:32:08+00:00",
+ "health_at": "2026-12-08T04:31:54+00:00",
  "health_host": "withheld (host names are not published)",
  "box_clock_note": "last_run is the box's local clock (no zone); last_run_lag_min compares it only to the newest last_run in the same snapshot",
- "newest_box_start": "2026-12-07T07:34:31",
+ "newest_box_start": "2026-12-08T05:32:22",
  "counts": {
   "NOT_SCHEDULED": 1,
-  "FAILING": 19,
-  "STALE": 29,
+  "FAILING": 12,
+  "STALE": 25,
   "DISABLED": 17
  },
  "unexpected_disabled": [
@@ -36,10 +36,11 @@
  ],
  "not_in_manifest": [
   "MT5-DeepenUniverse",
+  "MT5-IndependenceIntake",
+  "MT5-MergeDocket",
   "MT5-PushBacklog",
   "MemecoinAutonomousDevelopment",
   "MemecoinCpuVerification",
-  "MemecoinPhantomCompact",
   "Quant-ClaudeFix",
   "Quant-DailyBrain",
   "Quant-FTMOSundayOpen",
@@ -48,7 +49,6 @@
   "Quant-ReleaseAuthority",
   "Quant-SixHourBuilder",
   "Quant-SwarmSupervisor",
-  "QuantForge-CI",
   "QuantGuard-GuardRefresh",
   "QuantGuard-ProbeSwitch",
   "QuantGuard-RunAs"
@@ -58,19 +58,11 @@
    "kind": "same_error_text",
    "key": "rc=1",
    "tasks": [
-    "MT5-ContractTerms",
-    "MT5-Convert",
-    "MT5-Deepening",
     "MT5-Fences",
     "MT5-GateAttest",
     "MT5-LawGate",
     "MT5-MoatFence",
-    "MT5-MoatRecorder",
-    "MT5-MoatRecorder-Watchdog",
     "MT5-PushBacklog",
-    "MT5-Replication",
-    "MT5-TapeRecord",
-    "MemecoinPhantomCompact",
     "Quant-SignTrain",
     "Quant-SwarmSupervisor",
     "Quant-Tier1GapMap"
@@ -81,17 +73,11 @@
    "kind": "same_error_text",
    "key": "rc=2147946720",
    "tasks": [
-    "MT5-TickRecorder",
-    "QuantForge-CI"
-   ],
-   "strength": "STRONG (identical specific error)"
-  },
-  {
-   "kind": "same_error_text",
-   "key": "rc=0",
-   "tasks": [
+    "MT5-AllocatorFast",
     "MT5-ConvertSwarm",
-    "MT5-GatewayResident"
+    "MT5-LocalConvert",
+    "MT5-ResearchSupervisor",
+    "MT5-TickIntegrity"
    ],
    "strength": "STRONG (identical specific error)"
   },
@@ -106,16 +92,16 @@
   },
   {
    "kind": "same_start_minute_box_clock",
-   "key": "2026-12-07 07:00",
+   "key": "2026-12-08 05:00",
    "tasks": [
-    "MT5-ContractTerms",
-    "MT5-GateAttest"
+    "MT5-GateAttest",
+    "MT5-TickIntegrity"
    ],
    "strength": "MODERATE (co-scheduled)"
   },
   {
    "kind": "same_start_minute_box_clock",
-   "key": "2026-12-07 07:17",
+   "key": "2026-12-08 05:17",
    "tasks": [
     "MT5-MoatFence",
     "Quant-Tier1GapMap"
@@ -124,16 +110,7 @@
   },
   {
    "kind": "same_start_minute_box_clock",
-   "key": "2026-12-07 07:20",
-   "tasks": [
-    "MT5-Deepening",
-    "MT5-MoatRecorder"
-   ],
-   "strength": "MODERATE (co-scheduled)"
-  },
-  {
-   "kind": "same_start_minute_box_clock",
-   "key": "2026-12-07 07:30",
+   "key": "2026-12-08 05:30",
    "tasks": [
     "Claude-Bridge-Watchdog",
     "Quant-SignTrain",
@@ -143,20 +120,20 @@
   },
   {
    "kind": "same_start_minute_box_clock",
-   "key": "2026-12-07 07:32",
+   "key": "2026-12-08 05:31",
    "tasks": [
-    "MT5-GatewayResident",
-    "MT5-TickRecorder"
+    "MT5-AllocatorFast",
+    "Quant-SwarmSupervisor"
    ],
    "strength": "MODERATE (co-scheduled)"
   },
   {
    "kind": "same_start_minute_box_clock",
-   "key": "2026-12-07 07:34",
+   "key": "2026-12-08 05:32",
    "tasks": [
-    "MT5-AllocatorFast",
     "MT5-ConvertSwarm",
-    "Quant-SwarmSupervisor"
+    "MT5-LocalConvert",
+    "MT5-ResearchSupervisor"
    ],
    "strength": "MODERATE (co-scheduled)"
   }
@@ -169,8 +146,8 @@
    "why": "this organ has a contract but no scheduled task on this box -- it cannot run at all",
    "last_run_box_local": "UNMEASURED",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 68.4,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 15.6,
     "contract_max_age_min": 1560,
     "last_run_lag_min": "UNMEASURED"
    },
@@ -208,12 +185,12 @@
    "verdict": "FAILING",
    "state": "Enabled",
    "why": "exit code 4",
-   "last_run_box_local": "12/7/2026 7:30:01 AM",
+   "last_run_box_local": "12/8/2026 5:30:01 AM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 4.5
+    "last_run_lag_min": 2.4
    },
    "last_rc": 4,
    "error_text": "rc=4",
@@ -238,126 +215,16 @@
    "purpose": null
   },
   {
-   "name": "MT5-ContractTerms",
-   "verdict": "FAILING",
-   "state": "Enabled",
-   "why": "generic failure (the script itself returned 1)",
-   "last_run_box_local": "12/7/2026 7:00:01 AM",
-   "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": "UNMEASURED",
-    "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 34.5
-   },
-   "last_rc": 1,
-   "error_text": "rc=1",
-   "produces": {
-    "contracted_artifact": "UNMEASURED",
-    "manifest": [
-     {
-      "runs": "UNKNOWN",
-      "installer": "desks/mt5/scripts/install_contract_terms_task.ps1",
-      "trigger": "every 1 hour",
-      "lane": "data"
-     }
-    ],
-    "installers_naming_it": [
-     "desks/mt5/scripts/install_contract_terms_task.ps1"
-    ],
-    "artifacts": "UNMEASURED",
-    "artifacts_note": "process_health's contracted artifact plus output-named constants in the run script or installer",
-    "referenced_paths": [],
-    "referenced_note": "other artifact paths named in that text; may be inputs"
-   },
-   "purpose": null
-  },
-  {
-   "name": "MT5-Convert",
-   "verdict": "FAILING",
-   "state": "Enabled",
-   "why": "generic failure (the script itself returned 1)",
-   "last_run_box_local": "12/7/2026 6:43:01 AM",
-   "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": "UNMEASURED",
-    "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 51.5
-   },
-   "last_rc": 1,
-   "error_text": "rc=1",
-   "produces": {
-    "contracted_artifact": "UNMEASURED",
-    "manifest": [
-     {
-      "runs": "desks/mt5/research/hourly_cycle.py",
-      "installer": "desks/mt5/scripts/install_lane_tasks.ps1",
-      "trigger": "every 1 hour, at :43",
-      "lane": "research"
-     }
-    ],
-    "installers_naming_it": [
-     "desks/mt5/scripts/install_lane_tasks.ps1"
-    ],
-    "artifacts": "UNMEASURED",
-    "artifacts_note": "process_health's contracted artifact plus output-named constants in the run script or installer",
-    "referenced_paths": [
-     "desks/mt5/data/producer_heartbeat.json",
-     "desks/mt5/reports/ARCH_HEALTH.json",
-     "desks/mt5/reports/BOX_STATE_FLOW.json",
-     "desks/mt5/reports/GATE_VERDICT_DIGEST.json",
-     "desks/mt5/reports/TIER5_ACCEPTANCE.json"
-    ],
-    "referenced_note": "other artifact paths named in that text; may be inputs"
-   },
-   "purpose": null
-  },
-  {
-   "name": "MT5-Deepening",
-   "verdict": "FAILING",
-   "state": "Enabled",
-   "why": "generic failure (the script itself returned 1)",
-   "last_run_box_local": "12/7/2026 7:20:01 AM",
-   "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": "UNMEASURED",
-    "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 14.5
-   },
-   "last_rc": 1,
-   "error_text": "rc=1",
-   "produces": {
-    "contracted_artifact": "UNMEASURED",
-    "manifest": [
-     {
-      "runs": "desks/mt5/research/deepening_worker.py",
-      "installer": "desks/mt5/scripts/install_deepening_task.ps1",
-      "trigger": "every 1 hour",
-      "lane": "research"
-     }
-    ],
-    "installers_naming_it": [
-     "desks/mt5/scripts/install_deepening_task.ps1"
-    ],
-    "artifacts": "UNMEASURED",
-    "artifacts_note": "process_health's contracted artifact plus output-named constants in the run script or installer",
-    "referenced_paths": [
-     "data/secrets/llm_panel_free.json"
-    ],
-    "referenced_note": "other artifact paths named in that text; may be inputs"
-   },
-   "purpose": null
-  },
-  {
    "name": "MT5-Fences",
    "verdict": "FAILING",
    "state": "Enabled",
    "why": "generic failure (the script itself returned 1)",
-   "last_run_box_local": "12/7/2026 6:52:01 AM",
+   "last_run_box_local": "12/8/2026 4:52:02 AM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 42.5
+    "last_run_lag_min": 40.3
    },
    "last_rc": 1,
    "error_text": "rc=1",
@@ -392,12 +259,12 @@
    "verdict": "FAILING",
    "state": "Enabled",
    "why": "generic failure (the script itself returned 1)",
-   "last_run_box_local": "12/7/2026 7:00:01 AM",
+   "last_run_box_local": "12/8/2026 5:00:01 AM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 34.5
+    "last_run_lag_min": 32.4
    },
    "last_rc": 1,
    "error_text": "rc=1",
@@ -422,16 +289,43 @@
    "purpose": null
   },
   {
+   "name": "MT5-IndependenceIntake",
+   "verdict": "FAILING",
+   "state": "Enabled",
+   "why": "exit code 15",
+   "last_run_box_local": "12/8/2026 5:27:02 AM",
+   "age": {
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": "UNMEASURED",
+    "contract_max_age_min": "UNMEASURED",
+    "last_run_lag_min": 5.3
+   },
+   "last_rc": 15,
+   "error_text": "rc=15",
+   "produces": {
+    "contracted_artifact": "UNMEASURED",
+    "manifest": "NOT_IN_MANIFEST",
+    "installers_naming_it": [
+     "desks/mt5/scripts/install_independence_intake_task.ps1"
+    ],
+    "artifacts": "UNMEASURED",
+    "artifacts_note": "process_health's contracted artifact plus output-named constants in the run script or installer",
+    "referenced_paths": [],
+    "referenced_note": "other artifact paths named in that text; may be inputs"
+   },
+   "purpose": null
+  },
+  {
    "name": "MT5-LawGate",
    "verdict": "FAILING",
    "state": "Enabled",
    "why": "generic failure (the script itself returned 1)",
-   "last_run_box_local": "12/7/2026 6:40:01 AM",
+   "last_run_box_local": "12/8/2026 4:40:01 AM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 54.5
+    "last_run_lag_min": 52.4
    },
    "last_rc": 1,
    "error_text": "rc=1",
@@ -456,16 +350,41 @@
    "purpose": null
   },
   {
+   "name": "MT5-MergeDocket",
+   "verdict": "FAILING",
+   "state": "Enabled",
+   "why": "exit code 75",
+   "last_run_box_local": "12/8/2026 5:14:01 AM",
+   "age": {
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": "UNMEASURED",
+    "contract_max_age_min": "UNMEASURED",
+    "last_run_lag_min": 18.4
+   },
+   "last_rc": 75,
+   "error_text": "rc=75",
+   "produces": {
+    "contracted_artifact": "UNMEASURED",
+    "manifest": "NOT_IN_MANIFEST",
+    "installers_naming_it": [],
+    "artifacts": "UNMEASURED",
+    "artifacts_note": "process_health's contracted artifact plus output-named constants in the run script or installer",
+    "referenced_paths": [],
+    "referenced_note": "other artifact paths named in that text; may be inputs"
+   },
+   "purpose": null
+  },
+  {
    "name": "MT5-MoatFence",
    "verdict": "FAILING",
    "state": "Enabled",
    "why": "generic failure (the script itself returned 1)",
-   "last_run_box_local": "12/7/2026 7:17:01 AM",
+   "last_run_box_local": "12/8/2026 5:17:01 AM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 17.5
+    "last_run_lag_min": 15.3
    },
    "last_rc": 1,
    "error_text": "rc=1",
@@ -488,187 +407,16 @@
    "purpose": null
   },
   {
-   "name": "MT5-MoatRecorder",
-   "verdict": "FAILING",
-   "state": "Enabled",
-   "why": "generic failure (the script itself returned 1)",
-   "last_run_box_local": "12/7/2026 7:20:17 AM",
-   "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 19.1,
-    "contract_max_age_min": 180,
-    "last_run_lag_min": 14.2
-   },
-   "last_rc": 1,
-   "error_text": "rc=1",
-   "produces": {
-    "contracted_artifact": "desks/mt5/data/moat_coverage.json",
-    "manifest": [
-     {
-      "runs": "desks/mt5/moat/moat_recorder.py",
-      "installer": "NONE",
-      "trigger": "every 30 minutes, at :10",
-      "lane": "data"
-     }
-    ],
-    "installers_naming_it": [],
-    "artifacts": [
-     "desks/mt5/data/moat_coverage.json"
-    ],
-    "artifacts_note": "process_health's contracted artifact plus output-named constants in the run script or installer",
-    "referenced_paths": [],
-    "referenced_note": "other artifact paths named in that text; may be inputs"
-   },
-   "purpose": "moat capture coverage"
-  },
-  {
-   "name": "MT5-MoatRecorder-Watchdog",
-   "verdict": "FAILING",
-   "state": "Enabled",
-   "why": "generic failure (the script itself returned 1)",
-   "last_run_box_local": "12/7/2026 7:26:01 AM",
-   "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": "UNMEASURED",
-    "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 8.5
-   },
-   "last_rc": 1,
-   "error_text": "rc=1",
-   "produces": {
-    "contracted_artifact": "UNMEASURED",
-    "manifest": [
-     {
-      "runs": "desks/mt5/moat/moat_recorder.py",
-      "installer": "NONE",
-      "trigger": "every 30 minutes",
-      "lane": "data"
-     }
-    ],
-    "installers_naming_it": [],
-    "artifacts": "UNMEASURED",
-    "artifacts_note": "process_health's contracted artifact plus output-named constants in the run script or installer",
-    "referenced_paths": [],
-    "referenced_note": "other artifact paths named in that text; may be inputs"
-   },
-   "purpose": null
-  },
-  {
    "name": "MT5-PushBacklog",
    "verdict": "FAILING",
    "state": "Enabled",
    "why": "generic failure (the script itself returned 1)",
-   "last_run_box_local": "12/7/2026 6:11:51 AM",
+   "last_run_box_local": "12/7/2026 7:41:12 PM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 82.7
-   },
-   "last_rc": 1,
-   "error_text": "rc=1",
-   "produces": {
-    "contracted_artifact": "UNMEASURED",
-    "manifest": "NOT_IN_MANIFEST",
-    "installers_naming_it": [],
-    "artifacts": "UNMEASURED",
-    "artifacts_note": "process_health's contracted artifact plus output-named constants in the run script or installer",
-    "referenced_paths": [],
-    "referenced_note": "other artifact paths named in that text; may be inputs"
-   },
-   "purpose": null
-  },
-  {
-   "name": "MT5-Replication",
-   "verdict": "FAILING",
-   "state": "Enabled",
-   "why": "generic failure (the script itself returned 1)",
-   "last_run_box_local": "12/7/2026 6:48:02 AM",
-   "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": "UNMEASURED",
-    "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 46.5
-   },
-   "last_rc": 1,
-   "error_text": "rc=1",
-   "produces": {
-    "contracted_artifact": "UNMEASURED",
-    "manifest": [
-     {
-      "runs": "desks/mt5/research/hourly_cycle.py",
-      "installer": "desks/mt5/scripts/install_lane_tasks.ps1",
-      "trigger": "every 1 hour, at :48",
-      "lane": "research"
-     }
-    ],
-    "installers_naming_it": [
-     "desks/mt5/scripts/install_lane_tasks.ps1"
-    ],
-    "artifacts": "UNMEASURED",
-    "artifacts_note": "process_health's contracted artifact plus output-named constants in the run script or installer",
-    "referenced_paths": [
-     "desks/mt5/data/producer_heartbeat.json",
-     "desks/mt5/reports/ARCH_HEALTH.json",
-     "desks/mt5/reports/BOX_STATE_FLOW.json",
-     "desks/mt5/reports/GATE_VERDICT_DIGEST.json",
-     "desks/mt5/reports/TIER5_ACCEPTANCE.json"
-    ],
-    "referenced_note": "other artifact paths named in that text; may be inputs"
-   },
-   "purpose": null
-  },
-  {
-   "name": "MT5-TapeRecord",
-   "verdict": "FAILING",
-   "state": "Enabled",
-   "why": "generic failure (the script itself returned 1)",
-   "last_run_box_local": "12/7/2026 7:08:02 AM",
-   "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": "UNMEASURED",
-    "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 26.5
-   },
-   "last_rc": 1,
-   "error_text": "rc=1",
-   "produces": {
-    "contracted_artifact": "UNMEASURED",
-    "manifest": [
-     {
-      "runs": "desks/mt5/research/hourly_cycle.py",
-      "installer": "desks/mt5/scripts/install_lane_tasks.ps1",
-      "trigger": "every 1 hour, at :08",
-      "lane": "data"
-     }
-    ],
-    "installers_naming_it": [
-     "desks/mt5/scripts/install_lane_tasks.ps1"
-    ],
-    "artifacts": "UNMEASURED",
-    "artifacts_note": "process_health's contracted artifact plus output-named constants in the run script or installer",
-    "referenced_paths": [
-     "desks/mt5/data/producer_heartbeat.json",
-     "desks/mt5/reports/ARCH_HEALTH.json",
-     "desks/mt5/reports/BOX_STATE_FLOW.json",
-     "desks/mt5/reports/GATE_VERDICT_DIGEST.json",
-     "desks/mt5/reports/TIER5_ACCEPTANCE.json"
-    ],
-    "referenced_note": "other artifact paths named in that text; may be inputs"
-   },
-   "purpose": null
-  },
-  {
-   "name": "MemecoinPhantomCompact",
-   "verdict": "FAILING",
-   "state": "Enabled",
-   "why": "generic failure (the script itself returned 1)",
-   "last_run_box_local": "12/7/2026 6:35:20 AM",
-   "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": "UNMEASURED",
-    "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 59.2
+    "last_run_lag_min": 591.2
    },
    "last_rc": 1,
    "error_text": "rc=1",
@@ -688,12 +436,12 @@
    "verdict": "FAILING",
    "state": "Enabled",
    "why": "generic failure (the script itself returned 1)",
-   "last_run_box_local": "12/7/2026 7:30:01 AM",
+   "last_run_box_local": "12/8/2026 5:30:01 AM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 4.5
+    "last_run_lag_min": 2.4
    },
    "last_rc": 1,
    "error_text": "rc=1",
@@ -725,12 +473,12 @@
    "verdict": "FAILING",
    "state": "Enabled",
    "why": "generic failure (the script itself returned 1)",
-   "last_run_box_local": "12/7/2026 7:34:19 AM",
+   "last_run_box_local": "12/8/2026 5:31:53 AM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 0.2
+    "last_run_lag_min": 0.5
    },
    "last_rc": 1,
    "error_text": "rc=1",
@@ -750,12 +498,12 @@
    "verdict": "FAILING",
    "state": "Enabled",
    "why": "generic failure (the script itself returned 1)",
-   "last_run_box_local": "12/7/2026 7:17:01 AM",
+   "last_run_box_local": "12/8/2026 5:17:01 AM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 17.5
+    "last_run_lag_min": 15.3
    },
    "last_rc": 1,
    "error_text": "rc=1",
@@ -786,12 +534,12 @@
    "verdict": "FAILING",
    "state": "Enabled",
    "why": "exit code 3",
-   "last_run_box_local": "12/7/2026 7:30:01 AM",
+   "last_run_box_local": "12/8/2026 5:30:03 AM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 4.5
+    "last_run_lag_min": 2.3
    },
    "last_rc": 3,
    "error_text": "rc=3",
@@ -821,44 +569,19 @@
    "purpose": null
   },
   {
-   "name": "QuantForge-CI",
-   "verdict": "FAILING",
-   "state": "Enabled",
-   "why": "the operator or administrator refused the request (task stopped or refused)",
-   "last_run_box_local": "12/7/2026 7:33:45 AM",
-   "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": "UNMEASURED",
-    "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 0.8
-   },
-   "last_rc": 2147946720,
-   "error_text": "rc=2147946720",
-   "produces": {
-    "contracted_artifact": "UNMEASURED",
-    "manifest": "NOT_IN_MANIFEST",
-    "installers_naming_it": [],
-    "artifacts": "UNMEASURED",
-    "artifacts_note": "process_health's contracted artifact plus output-named constants in the run script or installer",
-    "referenced_paths": [],
-    "referenced_note": "other artifact paths named in that text; may be inputs"
-   },
-   "purpose": null
-  },
-  {
    "name": "MT5-AllocatorFast",
    "verdict": "STALE",
    "state": "Enabled",
-   "why": "2950 min old against a 90 min contract",
-   "last_run_box_local": "12/7/2026 7:34:21 AM",
+   "why": "4266 min old against a 90 min contract",
+   "last_run_box_local": "12/8/2026 5:31:21 AM",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 2949.9,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 4266.4,
     "contract_max_age_min": 90,
-    "last_run_lag_min": 0.2
+    "last_run_lag_min": 1.0
    },
-   "last_rc": 267009,
-   "error_text": "rc=267009",
+   "last_rc": 2147946720,
+   "error_text": "rc=2147946720",
    "produces": {
     "contracted_artifact": "desks/mt5/reports/pf_allocation.json",
     "manifest": [
@@ -883,16 +606,16 @@
    "name": "MT5-ConvertSwarm",
    "verdict": "STALE",
    "state": "Enabled",
-   "why": "1020 min old against a 360 min contract",
-   "last_run_box_local": "12/7/2026 7:34:01 AM",
+   "why": "2337 min old against a 360 min contract",
+   "last_run_box_local": "12/8/2026 5:32:01 AM",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 1020.1,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 2336.6,
     "contract_max_age_min": 360,
-    "last_run_lag_min": 0.5
+    "last_run_lag_min": 0.3
    },
-   "last_rc": 0,
-   "error_text": "rc=0",
+   "last_rc": 2147946720,
+   "error_text": "rc=2147946720",
    "produces": {
     "contracted_artifact": "desks/mt5/reports/CONVERT_SWARM.json",
     "manifest": [
@@ -917,11 +640,11 @@
    "name": "MT5-Dept-Macro (signal combiner)",
    "verdict": "STALE",
    "state": "COMPONENT",
-   "why": "555 min old against a 360 min contract",
+   "why": "589 min old against a 360 min contract",
    "last_run_box_local": "UNMEASURED",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 555.0,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 588.7,
     "contract_max_age_min": 360,
     "last_run_lag_min": "UNMEASURED"
    },
@@ -948,50 +671,48 @@
    "purpose": "weak signals stacked walk-forward per (symbol, session), purged, embargoed and shrunk toward 1/N, entered above cost, donated to the judge; trials charged once each"
   },
   {
-   "name": "MT5-FrontierAudit (adversary evolution)",
+   "name": "MT5-Dept-Mathlab (coevolution)",
    "verdict": "STALE",
    "state": "COMPONENT",
-   "why": "6722 min old against a 1560 min contract",
+   "why": "668 min old against a 360 min contract",
    "last_run_box_local": "UNMEASURED",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 6721.8,
-    "contract_max_age_min": 1560,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 667.6,
+    "contract_max_age_min": 360,
     "last_run_lag_min": "UNMEASURED"
    },
    "last_rc": "UNMEASURED",
    "error_text": "",
    "produces": {
-    "contracted_artifact": "desks/mt5/reports/ADVERSARY_EVOLUTION.json",
+    "contracted_artifact": "desks/mt5/reports/COEVOLUTION.json",
     "manifest": [
      {
-      "runs": "ops/run_frontier_audit.cmd",
-      "installer": "desks/mt5/scripts/install_frontier_audit_task.ps1",
-      "trigger": "daily 05:10",
+      "runs": "desks/mt5/research/department_resident.py",
+      "installer": "NONE",
+      "trigger": "at startup + every 10 minutes (keep-alive of a 24/7 resident)",
       "lane": "research"
      }
     ],
-    "installers_naming_it": [
-     "desks/mt5/scripts/install_frontier_audit_task.ps1"
-    ],
+    "installers_naming_it": [],
     "artifacts": [
-     "desks/mt5/reports/ADVERSARY_EVOLUTION.json"
+     "desks/mt5/reports/COEVOLUTION.json"
     ],
     "artifacts_note": "process_health's contracted artifact plus output-named constants in the run script or installer",
     "referenced_paths": [],
     "referenced_note": "other artifact paths named in that text; may be inputs"
    },
-   "purpose": "a PERSISTENT population of parameterised attacks judged by the real ten gates, each declaring the verdict it ought to receive -- so a breach is a breach and a clean edge refused is the gates' other error"
+   "purpose": "factor x model co-evolution: pairings bred, survivors enqueued, the closure"
   },
   {
    "name": "MT5-FrontierAudit (budget market)",
    "verdict": "STALE",
    "state": "COMPONENT",
-   "why": "6729 min old against a 1560 min contract",
+   "why": "8045 min old against a 1560 min contract",
    "last_run_box_local": "UNMEASURED",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 6728.8,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 8045.3,
     "contract_max_age_min": 1560,
     "last_run_lag_min": "UNMEASURED"
    },
@@ -1023,11 +744,11 @@
    "name": "MT5-FrontierAudit (capacity frontier)",
    "verdict": "STALE",
    "state": "COMPONENT",
-   "why": "22795 min old against a 1560 min contract",
+   "why": "24112 min old against a 1560 min contract",
    "last_run_box_local": "UNMEASURED",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 22795.3,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 24111.7,
     "contract_max_age_min": 1560,
     "last_run_lag_min": "UNMEASURED"
    },
@@ -1059,11 +780,11 @@
    "name": "MT5-FrontierAudit (evidence vault)",
    "verdict": "STALE",
    "state": "COMPONENT",
-   "why": "6725 min old against a 1560 min contract",
+   "why": "8042 min old against a 1560 min contract",
    "last_run_box_local": "UNMEASURED",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 6725.2,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 8041.7,
     "contract_max_age_min": 1560,
     "last_run_lag_min": "UNMEASURED"
    },
@@ -1092,50 +813,14 @@
    "purpose": "sealed holdout tiers with irreversible reveal counters, a dependency fingerprint over the judge and the cost model, and the certificates minted under a lower multiple-testing charge than the one in force"
   },
   {
-   "name": "MT5-FrontierAudit (formal invariants)",
-   "verdict": "STALE",
-   "state": "COMPONENT",
-   "why": "6721 min old against a 1560 min contract",
-   "last_run_box_local": "UNMEASURED",
-   "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 6720.6,
-    "contract_max_age_min": 1560,
-    "last_run_lag_min": "UNMEASURED"
-   },
-   "last_rc": "UNMEASURED",
-   "error_text": "",
-   "produces": {
-    "contracted_artifact": "desks/mt5/reports/FORMAL_INVARIANTS.json",
-    "manifest": [
-     {
-      "runs": "ops/run_frontier_audit.cmd",
-      "installer": "desks/mt5/scripts/install_frontier_audit_task.ps1",
-      "trigger": "daily 05:10",
-      "lane": "research"
-     }
-    ],
-    "installers_naming_it": [
-     "desks/mt5/scripts/install_frontier_audit_task.ps1"
-    ],
-    "artifacts": [
-     "desks/mt5/reports/FORMAL_INVARIANTS.json"
-    ],
-    "artifacts_note": "process_health's contracted artifact plus output-named constants in the run script or installer",
-    "referenced_paths": [],
-    "referenced_note": "other artifact paths named in that text; may be inputs"
-   },
-   "purpose": "seven structural invariants, each PROVEN by exhaustion, ENFORCED by a complete static enumeration, or carried as a named OBLIGATION -- never as a weaker check reported as the same thing"
-  },
-  {
    "name": "MT5-FrontierAudit (independent verifier)",
    "verdict": "STALE",
    "state": "COMPONENT",
-   "why": "6716 min old against a 1560 min contract",
+   "why": "8032 min old against a 1560 min contract",
    "last_run_box_local": "UNMEASURED",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 6715.8,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 8032.3,
     "contract_max_age_min": 1560,
     "last_run_lag_min": "UNMEASURED"
    },
@@ -1167,11 +852,11 @@
    "name": "MT5-FrontierAudit (information value)",
    "verdict": "STALE",
    "state": "COMPONENT",
-   "why": "6726 min old against a 1560 min contract",
+   "why": "8043 min old against a 1560 min contract",
    "last_run_box_local": "UNMEASURED",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 6726.4,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 8042.9,
     "contract_max_age_min": 1560,
     "last_run_lag_min": "UNMEASURED"
    },
@@ -1203,11 +888,11 @@
    "name": "MT5-FrontierAudit (missed growth)",
    "verdict": "STALE",
    "state": "COMPONENT",
-   "why": "6722 min old against a 1560 min contract",
+   "why": "8038 min old against a 1560 min contract",
    "last_run_box_local": "UNMEASURED",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 6721.6,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 8038.1,
     "contract_max_age_min": 1560,
     "last_run_lag_min": "UNMEASURED"
    },
@@ -1239,11 +924,11 @@
    "name": "MT5-FrontierAudit (modifier counterfactuals)",
    "verdict": "STALE",
    "state": "COMPONENT",
-   "why": "6721 min old against a 1560 min contract",
+   "why": "8038 min old against a 1560 min contract",
    "last_run_box_local": "UNMEASURED",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 6721.4,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 8037.9,
     "contract_max_age_min": 1560,
     "last_run_lag_min": "UNMEASURED"
    },
@@ -1275,11 +960,11 @@
    "name": "MT5-FrontierAudit (sub-hour replay)",
    "verdict": "STALE",
    "state": "COMPONENT",
-   "why": "6726 min old against a 1560 min contract",
+   "why": "8043 min old against a 1560 min contract",
    "last_run_box_local": "UNMEASURED",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 6726.2,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 8042.7,
     "contract_max_age_min": 1560,
     "last_run_lag_min": "UNMEASURED"
    },
@@ -1308,122 +993,14 @@
    "purpose": "counterfactuals for the sub-H1 sleeves action_counterfactuals skips, at the resolution they actually trade, plus the error the H1 approximation was making"
   },
   {
-   "name": "MT5-GatewayResident",
-   "verdict": "STALE",
-   "state": "Enabled",
-   "why": "3245 min old against a 10 min contract",
-   "last_run_box_local": "12/7/2026 7:32:09 AM",
-   "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 3244.6,
-    "contract_max_age_min": 10,
-    "last_run_lag_min": 2.4
-   },
-   "last_rc": 0,
-   "error_text": "rc=0",
-   "produces": {
-    "contracted_artifact": "desks/mt5/data/gateway_state.json",
-    "manifest": [
-     {
-      "runs": "desks/mt5/research/gateway_resident.py",
-      "installer": "NONE",
-      "trigger": "every 10 minutes",
-      "lane": "ops"
-     }
-    ],
-    "installers_naming_it": [],
-    "artifacts": [
-     "desks/mt5/data/gateway_state.json"
-    ],
-    "artifacts_note": "process_health's contracted artifact plus output-named constants in the run script or installer",
-    "referenced_paths": [
-     "desks/mt5/data/GATEWAY_LOADED.json"
-    ],
-    "referenced_note": "other artifact paths named in that text; may be inputs"
-   },
-   "purpose": "the pass state the executor writes every loop"
-  },
-  {
-   "name": "MT5-Hourly (source breadth floor)",
-   "verdict": "STALE",
-   "state": "COMPONENT",
-   "why": "423 min old against a 360 min contract",
-   "last_run_box_local": "UNMEASURED",
-   "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 423.4,
-    "contract_max_age_min": 360,
-    "last_run_lag_min": "UNMEASURED"
-   },
-   "last_rc": "UNMEASURED",
-   "error_text": "",
-   "produces": {
-    "contracted_artifact": "desks/mt5/reports/SOURCE_BREADTH_FLOOR.json",
-    "manifest": [
-     {
-      "runs": "desks/mt5/research/department_resident.py",
-      "installer": "desks/mt5/scripts/MT5Hourly.cmd",
-      "trigger": "every 1 hour (keep-alive of the 24/7 discovery resident)",
-      "lane": "research"
-     }
-    ],
-    "installers_naming_it": [
-     "desks/mt5/scripts/MT5Hourly.cmd"
-    ],
-    "artifacts": [
-     "desks/mt5/reports/SOURCE_BREADTH_FLOOR.json"
-    ],
-    "artifacts_note": "process_health's contracted artifact plus output-named constants in the run script or installer",
-    "referenced_paths": [],
-    "referenced_note": "other artifact paths named in that text; may be inputs"
-   },
-   "purpose": "the rising count-of-sources floor; written by the source_discovery_lane leg"
-  },
-  {
-   "name": "MT5-Hourly (swarm producer)",
-   "verdict": "STALE",
-   "state": "COMPONENT",
-   "why": "366 min old against a 360 min contract",
-   "last_run_box_local": "UNMEASURED",
-   "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 365.5,
-    "contract_max_age_min": 360,
-    "last_run_lag_min": "UNMEASURED"
-   },
-   "last_rc": "UNMEASURED",
-   "error_text": "",
-   "produces": {
-    "contracted_artifact": "desks/mt5/reports/SWARM_PRODUCER.json",
-    "manifest": [
-     {
-      "runs": "desks/mt5/research/department_resident.py",
-      "installer": "desks/mt5/scripts/MT5Hourly.cmd",
-      "trigger": "every 1 hour (keep-alive of the 24/7 discovery resident)",
-      "lane": "research"
-     }
-    ],
-    "installers_naming_it": [
-     "desks/mt5/scripts/MT5Hourly.cmd"
-    ],
-    "artifacts": [
-     "desks/mt5/reports/SWARM_PRODUCER.json"
-    ],
-    "artifacts_note": "process_health's contracted artifact plus output-named constants in the run script or installer",
-    "referenced_paths": [],
-    "referenced_note": "other artifact paths named in that text; may be inputs"
-   },
-   "purpose": "the free-LLM swarm's per-tuple calls, ideas, refusals, cooldowns and floor; UNMEASURED when its state is unreadable"
-  },
-  {
    "name": "MT5-Hourly (tick features)",
    "verdict": "STALE",
    "state": "COMPONENT",
-   "why": "2177 min old against a 360 min contract",
+   "why": "3493 min old against a 360 min contract",
    "last_run_box_local": "UNMEASURED",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 2176.9,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 3493.4,
     "contract_max_age_min": 360,
     "last_run_lag_min": "UNMEASURED"
    },
@@ -1455,11 +1032,11 @@
    "name": "MT5-HourlyCore (effective breadth)",
    "verdict": "STALE",
    "state": "COMPONENT",
-   "why": "3267 min old against a 180 min contract",
+   "why": "4583 min old against a 180 min contract",
    "last_run_box_local": "UNMEASURED",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 3266.8,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 4583.2,
     "contract_max_age_min": 180,
     "last_run_lag_min": "UNMEASURED"
    },
@@ -1495,11 +1072,11 @@
    "name": "MT5-HourlyCore (forward session mix)",
    "verdict": "STALE",
    "state": "COMPONENT",
-   "why": "519 min old against a 180 min contract",
+   "why": "450 min old against a 180 min contract",
    "last_run_box_local": "UNMEASURED",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 519.4,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 450.3,
     "contract_max_age_min": 180,
     "last_run_lag_min": "UNMEASURED"
    },
@@ -1535,11 +1112,11 @@
    "name": "MT5-HourlyCore (free model routes)",
    "verdict": "STALE",
    "state": "COMPONENT",
-   "why": "2641 min old against a 180 min contract",
+   "why": "3957 min old against a 180 min contract",
    "last_run_box_local": "UNMEASURED",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 2641.0,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 3957.4,
     "contract_max_age_min": 180,
     "last_run_lag_min": "UNMEASURED"
    },
@@ -1572,54 +1149,14 @@
    "purpose": "every LLM key on the box LIT / DARK / CAPPED in the one shared free chain, with its calls and successes per job over 24h (written by leg conversion_lanes)"
   },
   {
-   "name": "MT5-HourlyCore (funnel)",
-   "verdict": "STALE",
-   "state": "COMPONENT",
-   "why": "459 min old against a 180 min contract",
-   "last_run_box_local": "UNMEASURED",
-   "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 459.3,
-    "contract_max_age_min": 180,
-    "last_run_lag_min": "UNMEASURED"
-   },
-   "last_rc": "UNMEASURED",
-   "error_text": "",
-   "produces": {
-    "contracted_artifact": "desks/mt5/reports/FUNNEL.json",
-    "manifest": [
-     {
-      "runs": "desks/mt5/research/hourly_cycle.py",
-      "installer": "NONE",
-      "trigger": "every 1 hour, at :36",
-      "lane": "research"
-     }
-    ],
-    "installers_naming_it": [],
-    "artifacts": [
-     "desks/mt5/reports/FUNNEL.json"
-    ],
-    "artifacts_note": "process_health's contracted artifact plus output-named constants in the run script or installer",
-    "referenced_paths": [
-     "desks/mt5/data/producer_heartbeat.json",
-     "desks/mt5/reports/ARCH_HEALTH.json",
-     "desks/mt5/reports/BOX_STATE_FLOW.json",
-     "desks/mt5/reports/GATE_VERDICT_DIGEST.json",
-     "desks/mt5/reports/TIER5_ACCEPTANCE.json"
-    ],
-    "referenced_note": "other artifact paths named in that text; may be inputs"
-   },
-   "purpose": "every conversion from raw info to live profit per producer, class and family, with depth, the weakest stage, the desk's attack order and ratcheting floors"
-  },
-  {
    "name": "MT5-HourlyCore (judge calibration)",
    "verdict": "STALE",
    "state": "COMPONENT",
-   "why": "467 min old against a 180 min contract",
+   "why": "334 min old against a 180 min contract",
    "last_run_box_local": "UNMEASURED",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 466.8,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 334.5,
     "contract_max_age_min": 180,
     "last_run_lag_min": "UNMEASURED"
    },
@@ -1655,11 +1192,11 @@
    "name": "MT5-HourlyCore (judge reach)",
    "verdict": "STALE",
    "state": "COMPONENT",
-   "why": "512 min old against a 180 min contract",
+   "why": "1829 min old against a 180 min contract",
    "last_run_box_local": "UNMEASURED",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 512.5,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 1829.0,
     "contract_max_age_min": 180,
     "last_run_lag_min": "UNMEASURED"
    },
@@ -1695,11 +1232,11 @@
    "name": "MT5-HourlyCore (missed moves)",
    "verdict": "STALE",
    "state": "COMPONENT",
-   "why": "516 min old against a 180 min contract",
+   "why": "203 min old against a 180 min contract",
    "last_run_box_local": "UNMEASURED",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 516.0,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 203.4,
     "contract_max_age_min": 180,
     "last_run_lag_min": "UNMEASURED"
    },
@@ -1735,11 +1272,11 @@
    "name": "MT5-HourlyCore (non-exotic supply)",
    "verdict": "STALE",
    "state": "COMPONENT",
-   "why": "566 min old against a 180 min contract",
+   "why": "258 min old against a 180 min contract",
    "last_run_box_local": "UNMEASURED",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 566.2,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 257.6,
     "contract_max_age_min": 180,
     "last_run_lag_min": "UNMEASURED"
    },
@@ -1775,11 +1312,11 @@
    "name": "MT5-HourlyCore (pr blockers)",
    "verdict": "STALE",
    "state": "COMPONENT",
-   "why": "553 min old against a 180 min contract",
+   "why": "188 min old against a 180 min contract",
    "last_run_box_local": "UNMEASURED",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 553.0,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 188.3,
     "contract_max_age_min": 180,
     "last_run_lag_min": "UNMEASURED"
    },
@@ -1812,54 +1349,14 @@
    "purpose": "one named blocker for every open PR into LIVE, so no PR waits unexplained"
   },
   {
-   "name": "MT5-HourlyCore (producer loop)",
-   "verdict": "STALE",
-   "state": "COMPONENT",
-   "why": "463 min old against a 180 min contract",
-   "last_run_box_local": "UNMEASURED",
-   "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 463.1,
-    "contract_max_age_min": 180,
-    "last_run_lag_min": "UNMEASURED"
-   },
-   "last_rc": "UNMEASURED",
-   "error_text": "",
-   "produces": {
-    "contracted_artifact": "desks/mt5/reports/PRODUCER_LOOP.json",
-    "manifest": [
-     {
-      "runs": "desks/mt5/research/hourly_cycle.py",
-      "installer": "NONE",
-      "trigger": "every 1 hour, at :36",
-      "lane": "research"
-     }
-    ],
-    "installers_naming_it": [],
-    "artifacts": [
-     "desks/mt5/reports/PRODUCER_LOOP.json"
-    ],
-    "artifacts_note": "process_health's contracted artifact plus output-named constants in the run script or installer",
-    "referenced_paths": [
-     "desks/mt5/data/producer_heartbeat.json",
-     "desks/mt5/reports/ARCH_HEALTH.json",
-     "desks/mt5/reports/BOX_STATE_FLOW.json",
-     "desks/mt5/reports/GATE_VERDICT_DIGEST.json",
-     "desks/mt5/reports/TIER5_ACCEPTANCE.json"
-    ],
-    "referenced_note": "other artifact paths named in that text; may be inputs"
-   },
-   "purpose": "every producer's funnel, the stage it dies at, its remedy and two-sided compute weight; refreshed every pass, its diagnosis daily"
-  },
-  {
    "name": "MT5-HourlyCore (registry cost fill)",
    "verdict": "STALE",
    "state": "COMPONENT",
-   "why": "474 min old against a 180 min contract",
+   "why": "335 min old against a 180 min contract",
    "last_run_box_local": "UNMEASURED",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 473.9,
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 335.4,
     "contract_max_age_min": 180,
     "last_run_lag_min": "UNMEASURED"
    },
@@ -1892,26 +1389,98 @@
    "purpose": "registry cost fields failing the promoter's predicate, per symbol and field: before, after and the measured source, or UNMEASURED with why, and the symbols still failing"
   },
   {
-   "name": "MT5-TickRecorder",
+   "name": "MT5-LocalConvert",
    "verdict": "STALE",
    "state": "Enabled",
-   "why": "3244 min old against a 120 min contract",
-   "last_run_box_local": "12/7/2026 7:32:28 AM",
+   "why": "312 min old against a 180 min contract",
+   "last_run_box_local": "12/8/2026 5:32:01 AM",
    "age": {
-    "snapshot_age_min": 13.2,
-    "artifact_age_min": 3244.5,
-    "contract_max_age_min": 120,
-    "last_run_lag_min": 2.0
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 312.2,
+    "contract_max_age_min": 180,
+    "last_run_lag_min": 0.3
    },
    "last_rc": 2147946720,
    "error_text": "rc=2147946720",
    "produces": {
-    "contracted_artifact": "desks/mt5/reports/TAPE_RECORDER.json",
+    "contracted_artifact": "desks/mt5/data/hypotheses/local_candidates.json",
     "manifest": [
      {
-      "runs": "ops/run_tick_recorder.cmd",
+      "runs": "ops/run_local_convert.cmd",
+      "installer": "NONE",
+      "trigger": "every 1 hour, at :12",
+      "lane": "research"
+     }
+    ],
+    "installers_naming_it": [],
+    "artifacts": [
+     "desks/mt5/data/hypotheses/local_candidates.json"
+    ],
+    "artifacts_note": "process_health's contracted artifact plus output-named constants in the run script or installer",
+    "referenced_paths": [],
+    "referenced_note": "other artifact paths named in that text; may be inputs"
+   },
+   "purpose": "deterministic row -> candidate conversion"
+  },
+  {
+   "name": "MT5-ResearchSupervisor",
+   "verdict": "STALE",
+   "state": "Enabled",
+   "why": "139 min old against a 60 min contract",
+   "last_run_box_local": "12/8/2026 5:32:01 AM",
+   "age": {
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 138.6,
+    "contract_max_age_min": 60,
+    "last_run_lag_min": 0.3
+   },
+   "last_rc": 2147946720,
+   "error_text": "rc=2147946720",
+   "produces": {
+    "contracted_artifact": "desks/mt5/logs/supervisor.log",
+    "manifest": [
+     {
+      "runs": "desks/mt5/research/research_supervisor.py",
+      "installer": "desks/mt5/scripts/Install-QuantWindows.ps1",
+      "trigger": "every 5 minutes (repeating, IgnoreNew; persistent worker, 72h limit)",
+      "lane": "research"
+     }
+    ],
+    "installers_naming_it": [
+     "desks/mt5/scripts/Install-QuantWindows.ps1"
+    ],
+    "artifacts": [
+     "desks/mt5/logs/supervisor.log"
+    ],
+    "artifacts_note": "process_health's contracted artifact plus output-named constants in the run script or installer",
+    "referenced_paths": [
+     "desks/mt5/reports/REBOOT_DRILL.json"
+    ],
+    "referenced_note": "other artifact paths named in that text; may be inputs"
+   },
+   "purpose": "the research watchdog's log, appended on every five-minute pass"
+  },
+  {
+   "name": "MT5-TickIntegrity",
+   "verdict": "STALE",
+   "state": "Enabled",
+   "why": "637 min old against a 360 min contract",
+   "last_run_box_local": "12/8/2026 5:00:01 AM",
+   "age": {
+    "snapshot_age_min": 7.8,
+    "artifact_age_min": 637.4,
+    "contract_max_age_min": 360,
+    "last_run_lag_min": 32.4
+   },
+   "last_rc": 2147946720,
+   "error_text": "rc=2147946720",
+   "produces": {
+    "contracted_artifact": "desks/mt5/reports/TICK_INTEGRITY.json",
+    "manifest": [
+     {
+      "runs": "desks/mt5/recorders/tick_integrity.py",
       "installer": "desks/mt5/recorders/install_tape_tasks.ps1",
-      "trigger": "at logon + every 10 minutes (keep-alive of a 24/7 resident)",
+      "trigger": "every 1 hour, at :20",
       "lane": "data"
      }
     ],
@@ -1919,13 +1488,15 @@
      "desks/mt5/recorders/install_tape_tasks.ps1"
     ],
     "artifacts": [
-     "desks/mt5/reports/TAPE_RECORDER.json"
+     "desks/mt5/reports/TICK_INTEGRITY.json"
     ],
     "artifacts_note": "process_health's contracted artifact plus output-named constants in the run script or installer",
-    "referenced_paths": [],
+    "referenced_paths": [
+     "desks/mt5/reports/TAPE_RECORDER.json"
+    ],
     "referenced_note": "other artifact paths named in that text; may be inputs"
    },
-   "purpose": "the bronze tick tape; age is its newest tick, true UTC"
+   "purpose": "the tick tape's integrity audit (gaps, duplicates, clock drift)"
   },
   {
    "name": "MT5-AdoptRelease",
@@ -1934,10 +1505,10 @@
    "why": "EXPECTED (since 2026-10-21): disabled on purpose by the principal: the box does not self-adopt until the release path is resumed",
    "last_run_box_local": "12/2/2026 5:35:29 PM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 6599.0
+    "last_run_lag_min": 7916.9
    },
    "last_rc": 8,
    "error_text": "rc=8",
@@ -1974,10 +1545,10 @@
    "why": "the scheduler will never start this",
    "last_run_box_local": "11/19/2026 10:02:02 PM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 25052.5
+    "last_run_lag_min": 26370.3
    },
    "last_rc": 0,
    "error_text": "rc=0",
@@ -2010,10 +1581,10 @@
    "why": "the scheduler will never start this",
    "last_run_box_local": "12/3/2026 1:47:02 AM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 6107.5
+    "last_run_lag_min": 7425.3
    },
    "last_rc": 1,
    "error_text": "rc=1",
@@ -2037,10 +1608,10 @@
    "why": "the scheduler will never start this",
    "last_run_box_local": "10/23/2026 12:20:01 AM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 65234.5
+    "last_run_lag_min": 66552.4
    },
    "last_rc": 0,
    "error_text": "rc=0",
@@ -2075,10 +1646,10 @@
    "why": "the scheduler will never start this",
    "last_run_box_local": "9/30/2026 4:52:01 AM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 98082.5
+    "last_run_lag_min": 99400.4
    },
    "last_rc": 0,
    "error_text": "rc=0",
@@ -2109,10 +1680,10 @@
    "why": "the scheduler will never start this",
    "last_run_box_local": "11/4/2026 12:13:29 AM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 47961.0
+    "last_run_lag_min": 49278.9
    },
    "last_rc": 267014,
    "error_text": "rc=267014",
@@ -2136,10 +1707,10 @@
    "why": "the scheduler will never start this",
    "last_run_box_local": "10/31/2026 1:06:07 AM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 53668.4
+    "last_run_lag_min": 54986.2
    },
    "last_rc": 1,
    "error_text": "rc=1",
@@ -2163,10 +1734,10 @@
    "why": "the scheduler will never start this",
    "last_run_box_local": "12/5/2026 12:45:58 PM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 2568.6
+    "last_run_lag_min": 3886.4
    },
    "last_rc": 267014,
    "error_text": "rc=267014",
@@ -2186,14 +1757,14 @@
   {
    "name": "Quant-DailyBrain",
    "verdict": "DISABLED",
-   "state": "Enabled",
+   "state": "Disabled",
    "why": "the scheduler will never start this",
    "last_run_box_local": "12/5/2026 7:21:01 AM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 2893.5
+    "last_run_lag_min": 4211.4
    },
    "last_rc": 0,
    "error_text": "rc=0",
@@ -2217,10 +1788,10 @@
    "why": "the scheduler will never start this",
    "last_run_box_local": "12/5/2026 5:58:34 AM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 2975.9
+    "last_run_lag_min": 4293.8
    },
    "last_rc": 0,
    "error_text": "rc=0",
@@ -2244,10 +1815,10 @@
    "why": "the scheduler will never start this",
    "last_run_box_local": "12/5/2026 9:00:36 AM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 2793.9
+    "last_run_lag_min": 4111.8
    },
    "last_rc": 0,
    "error_text": "rc=0",
@@ -2271,10 +1842,10 @@
    "why": "the scheduler will never start this",
    "last_run_box_local": "12/5/2026 9:00:46 AM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 2793.8
+    "last_run_lag_min": 4111.6
    },
    "last_rc": 0,
    "error_text": "rc=0",
@@ -2298,10 +1869,10 @@
    "why": "the scheduler will never start this",
    "last_run_box_local": "12/4/2026 11:51:21 PM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 3343.2
+    "last_run_lag_min": 4661.0
    },
    "last_rc": 267014,
    "error_text": "rc=267014",
@@ -2323,12 +1894,12 @@
    "verdict": "DISABLED",
    "state": "Disabled",
    "why": "the scheduler will never start this",
-   "last_run_box_local": "12/6/2026 5:39:09 PM",
+   "last_run_box_local": "12/8/2026 1:54:24 AM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 835.4
+    "last_run_lag_min": 218.0
    },
    "last_rc": 267014,
    "error_text": "rc=267014",
@@ -2352,10 +1923,10 @@
    "why": "the scheduler will never start this",
    "last_run_box_local": "12/1/2026 9:31:20 PM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 7803.2
+    "last_run_lag_min": 9121.0
    },
    "last_rc": 0,
    "error_text": "rc=0",
@@ -2379,10 +1950,10 @@
    "why": "the scheduler will never start this",
    "last_run_box_local": "12/3/2026 2:00:54 AM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 6093.6
+    "last_run_lag_min": 7411.5
    },
    "last_rc": 0,
    "error_text": "rc=0",
@@ -2406,10 +1977,10 @@
    "why": "the scheduler will never start this",
    "last_run_box_local": "12/4/2026 11:56:42 PM",
    "age": {
-    "snapshot_age_min": 13.2,
+    "snapshot_age_min": 7.8,
     "artifact_age_min": "UNMEASURED",
     "contract_max_age_min": "UNMEASURED",
-    "last_run_lag_min": 3337.8
+    "last_run_lag_min": 4655.7
    },
    "last_rc": 267014,
    "error_text": "rc=267014",
