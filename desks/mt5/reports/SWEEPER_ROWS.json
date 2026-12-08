@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T02:34:23+00:00",
+ "at": "2026-12-08T02:50:23+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
@@ -25,13 +25,13 @@
    "metric": "sweeper.component.swarm",
    "value": {
     "ok": 11,
-    "below": 21,
-    "unmeasured": 1
+    "below": 20,
+    "unmeasured": 2
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "swarm.ideas_built; swarm.topics_covered_today; watcher.Quant-SwarmSupervisor; llm_swarm.free_quota_used; component.seat.agentrouter; component.seat.cerebras",
-   "gap": 0.6364
+   "why": "swarm.ideas_built; swarm.topics_covered_today; watcher.Quant-SwarmSupervisor; component.seat.agentrouter; component.seat.cerebras; component.seat.cloudflare",
+   "gap": 0.6061
   },
   {
    "metric": "sweeper.component.judge",
@@ -23205,7 +23205,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 20.4,
+   "value": 36.4,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -23245,7 +23245,7 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 0.0,
+   "value": 1.2,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",
