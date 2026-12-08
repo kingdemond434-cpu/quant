@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-08T17:31:37+00:00",
- "at": "2026-12-08T17:31:37+00:00",
+ "generated_utc": "2026-12-08T17:46:41+00:00",
+ "at": "2026-12-08T17:46:41+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
@@ -17,7 +17,7 @@
     "volume": 0.01,
     "r_multiple": 1.9928
    },
-   "days_since_last_deal": 0.01,
+   "days_since_last_deal": 0.02,
    "symbols_30d": [
     "AUDNZD",
     "CADCHF",
@@ -49,24 +49,25 @@
   },
   "ftmo": {
    "status": "MEASURED",
-   "deals_24h": 14,
-   "deals_7d": 17,
-   "deals_30d": 24,
-   "last_deal_utc": "2026-12-08T16:36:36+00:00",
+   "deals_24h": 15,
+   "deals_7d": 18,
+   "deals_30d": 25,
+   "last_deal_utc": "2026-12-08T19:40:47+00:00",
    "last_deal": {
-    "symbol": "XAUUSD",
+    "symbol": "EURCHF",
     "lane": "ftmo_executor",
-    "side": "sell",
-    "volume": 0.01,
-    "r_multiple": -1.002
+    "side": "buy",
+    "volume": 0.61,
+    "r_multiple": 1.4412
    },
-   "days_since_last_deal": 0.04,
+   "days_since_last_deal": -0.08,
    "symbols_30d": [
     "AUDCHF",
     "AUDJPY",
     "AUDNZD",
     "CADJPY",
     "EURCAD",
+    "EURCHF",
     "EURGBP",
     "GBPCAD",
     "NZDCAD",
@@ -76,13 +77,14 @@
     "XAUEUR",
     "XAUUSD"
    ],
-   "edges_30d": 17,
+   "edges_30d": 18,
    "edge_keys_30d": [
     "ftmo_executor:AUDCHF:buy",
     "ftmo_executor:AUDJPY:buy",
     "ftmo_executor:AUDNZD:buy",
     "ftmo_executor:CADJPY:buy",
     "ftmo_executor:EURCAD:sell",
+    "ftmo_executor:EURCHF:buy",
     "ftmo_executor:EURGBP:buy",
     "ftmo_executor:GBPCAD:buy",
     "ftmo_executor:NZDCAD:buy",
@@ -96,15 +98,15 @@
     "ftmo_gold:XAUUSD:buy",
     "ftmo_gold:XAUUSD:sell"
    ],
-   "r_measured_30d": 24,
-   "r_sum_30d": 5.9373
+   "r_measured_30d": 25,
+   "r_sum_30d": 7.3785
   }
  },
  "accounts": {
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-08T17:31:37+00:00",
+   "measured_at": "2026-12-08T17:46:41+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-08T17:11:18+00:00",
    "deals_24h": 14,
@@ -114,12 +116,12 @@
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-08T17:31:37+00:00",
+   "measured_at": "2026-12-08T17:46:41+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
-   "last_deal_utc": "2026-12-08T16:36:36+00:00",
-   "deals_24h": 14,
-   "deals_7d": 17,
-   "deals_30d": 24
+   "last_deal_utc": "2026-12-08T19:40:47+00:00",
+   "deals_24h": 15,
+   "deals_7d": 18,
+   "deals_30d": 25
   }
  }
 }
