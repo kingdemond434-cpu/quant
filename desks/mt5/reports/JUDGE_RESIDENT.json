@@ -17,15 +17,73 @@
  "uptime_s": 25370.1,
  "last_sweep_ended_utc": "2026-12-08T22:03:06+00:00",
  "backoff_s": 15,
- "heartbeat_utc": "2026-12-08T22:04:53+00:00",
+ "heartbeat_utc": "2026-12-08T22:19:55+00:00",
  "sweep_phase": {
   "pid": 4564,
   "sweep_started_utc": "2026-12-08T22:03:39+00:00",
   "phases": {},
   "phase": "plan",
   "phase_started_utc": "2026-12-08T22:03:39+00:00",
-  "plan_steps": {},
-  "plan_step": "lane_and_docket",
-  "plan_step_started_utc": "2026-12-08T22:03:39+00:00"
+  "plan_steps": {
+   "lane_and_docket": 74.3,
+   "docket_grouping": 105.2,
+   "gate0": 175.1,
+   "preflight": 202.4,
+   "cache_prune": 77.1
+  },
+  "plan_step": "order",
+  "plan_step_started_utc": "2026-12-08T22:14:13+00:00",
+  "plan_counts": {
+   "docket_rows": 1963764,
+   "unique_cells": 1962783,
+   "gate0_advance": 1962525
+  },
+  "plan_last_marker": "  breadth: 55 chart x session bucket(s) judged so far; least covered ('H1', 'afternoon') (1), most ('H1', 'all') (109587)",
+  "wall_profile": {
+   "every_s": 10.0,
+   "depth": 6,
+   "authority": "report_only",
+   "phases": {
+    "plan": {
+     "samples": 91,
+     "top": [
+      {
+       "stack": "__init__.py:exists:676 < external_gauntlet.py:symbol_is_tradeable:985 < external_gauntlet.py:partition_at_economic_prior:1031 < external_gauntlet.py:main:4144 < external_gauntlet.py:run_sharded:5900 < run_sharded_gauntlet.py:_sweep_logged:4269",
+       "n": 14,
+       "share": 0.154
+      },
+      {
+       "stack": "__init__.py:unlink:1047 < external_gauntlet.py:_bounded_cache_prune:2339 < external_gauntlet.py:main:4186 < external_gauntlet.py:run_sharded:5900 < run_sharded_gauntlet.py:_sweep_logged:4269 < run_sharded_gauntlet.py:_sweep_once:4048",
+       "n": 7,
+       "share": 0.077
+      },
+      {
+       "stack": "external_gauntlet.py:refill:3959 < external_gauntlet.py:iter_json_array:3993 < external_gauntlet.py:main:4088 < external_gauntlet.py:run_sharded:5900 < run_sharded_gauntlet.py:_sweep_logged:4269 < run_sharded_gauntlet.py:_sweep_once:4048",
+       "n": 7,
+       "share": 0.077
+      },
+      {
+       "stack": "novelty_gate.py:<genexpr>:294 < novelty_gate.py:_member:294 < novelty_gate.py:load:533 < novelty_gate.py:screen:718 < external_gauntlet.py:main:4415 < external_gauntlet.py:run_sharded:5900",
+       "n": 6,
+       "share": 0.066
+      },
+      {
+       "stack": "decoder.py:decode:346 < __init__.py:loads:346 < novelty_gate.py:_jsonl:226 < novelty_gate.py:load:528 < novelty_gate.py:screen:718 < external_gauntlet.py:main:4415",
+       "n": 4,
+       "share": 0.044
+      }
+     ],
+     "process": {
+      "cpu_s": 782.6,
+      "page_faults": 11676013.0,
+      "read_bytes": 8509034830.0,
+      "write_bytes": 75489064.0,
+      "sampled_s": 900.0,
+      "rss_mb_max": 9112.6,
+      "cpu_share_of_wall": 0.87
+     }
+    }
+   }
+  }
  }
 }
