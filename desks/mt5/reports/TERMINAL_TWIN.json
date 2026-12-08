@@ -1,22 +1,17 @@
 ﻿{
-    "at":  "2026-12-08T15:20:15.7589434Z",
-    "verdict":  "ESCALATED",
+    "at":  "2026-12-08T15:30:24.7189095Z",
+    "verdict":  "CLEAR",
     "watchdog_session":  1,
     "gateway_terminal":  [
                              {
-                                 "pid":  10664,
+                                 "pid":  18552,
                                  "session":  1,
                                  "owner":  "VMI3571445\\Administrator"
                              }
                          ],
     "twins":  [
-                  {
-                      "pid":  4964,
-                      "session":  0,
-                      "owner":  "VMI3571445\\Administrator",
-                      "started_utc":  "2026-12-08T15:07:13.6157378Z"
-                  }
+
               ],
-    "note":  "gateway terminal pid 10664 in session 1; twin left running for an operator",
+    "note":  "one Fusion terminal",
     "action":  "report and escalate only; the watchdog never ends a terminal"
 }
