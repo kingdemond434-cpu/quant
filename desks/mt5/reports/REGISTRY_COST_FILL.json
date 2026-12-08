@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-07T22:57:34+00:00",
+ "generated_at": "2026-12-08T16:40:47+00:00",
  "dry_run": false,
  "registry": "data/universe/universe.json",
  "writer": "mt5desk.universe_registry.merge",
  "status": "OK",
  "write_error": null,
  "predicate": "promoter.cost_basis_of",
- "terms": "14 of 14 contract-terms file(s) read",
+ "terms": "13 of 14 contract-terms file(s) read",
  "sources": {
   "median_spread_pts": [
    "fusion_tick_tape",
@@ -31,13 +31,14 @@
  },
  "totals": {
   "registry_symbols": 251,
-  "failing_before": 98,
+  "failing_before": 103,
   "failing_after": 98,
-  "fixed": 0,
+  "fixed": 5,
   "fields_by_status": {
+   "FILLED": 5,
    "UNMEASURED": 9
   },
-  "registry_written": false
+  "registry_written": true
  },
  "still_failing": [
   "Accenture",
@@ -182,6 +183,37 @@
   }
  ],
  "symbols": {
+  "AUDUSD": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "FILLED",
+     "after": 0.1439,
+     "source": "fusion_tick_tape_mean",
+     "evidence": {
+      "value": 0.0,
+      "mean": 0.1439,
+      "n": 488501,
+      "days": [
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04",
+       "2026-12-07",
+       "2026-12-08"
+      ],
+      "files_read": 10,
+      "point": 1e-05,
+      "point_source": "contract_terms point (2026-12-07T23:08:07+00:00)",
+      "why": "tape median 0; mean of the same ticks written"
+     }
+    }
+   },
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
+  },
   "Accenture": {
    "failing_before": [],
    "fields": {},
@@ -439,6 +471,91 @@
    "fields": {},
    "failing_after": [],
    "promoter_predicate_passes_after": false
+  },
+  "EURAUD": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "FILLED",
+     "after": 4.0,
+     "source": "fusion_tick_tape",
+     "evidence": {
+      "value": 4.0,
+      "mean": 4.8775,
+      "n": 1567050,
+      "days": [
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04",
+       "2026-12-07",
+       "2026-12-08"
+      ],
+      "files_read": 10,
+      "point": 1e-05,
+      "point_source": "contract_terms point (2026-12-07T23:08:07+00:00)"
+     }
+    }
+   },
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
+  },
+  "EURGBP": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "FILLED",
+     "after": 2.4554,
+     "source": "fusion_tick_tape_mean",
+     "evidence": {
+      "value": 0.0,
+      "mean": 2.4554,
+      "n": 623443,
+      "days": [
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04",
+       "2026-12-07",
+       "2026-12-08"
+      ],
+      "files_read": 10,
+      "point": 1e-05,
+      "point_source": "contract_terms point (2026-12-07T23:08:07+00:00)",
+      "why": "tape median 0; mean of the same ticks written"
+     }
+    }
+   },
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
+  },
+  "EURRUB": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "FILLED",
+     "after": 1397460.0,
+     "source": "contract_terms_spread",
+     "evidence": {
+      "value": 1397460.0,
+      "n": 495,
+      "first": "2026-11-24T00:00:07+00:00",
+      "last": "2026-12-07T23:08:07+00:00"
+     },
+     "not_used": [
+      "tick tape: no tick tape for EURRUB on this host"
+     ]
+    }
+   },
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
   },
   "ElectronicArts": {
    "failing_before": [],
@@ -751,6 +868,37 @@
    "fields": {},
    "failing_after": [],
    "promoter_predicate_passes_after": false
+  },
+  "USDCHF": {
+   "failing_before": [
+    "median_spread_pts"
+   ],
+   "fields": {
+    "median_spread_pts": {
+     "before": 0.0,
+     "status": "FILLED",
+     "after": 1.5046,
+     "source": "fusion_tick_tape_mean",
+     "evidence": {
+      "value": 0.0,
+      "mean": 1.5046,
+      "n": 655804,
+      "days": [
+       "2026-12-02",
+       "2026-12-03",
+       "2026-12-04",
+       "2026-12-07",
+       "2026-12-08"
+      ],
+      "files_read": 10,
+      "point": 1e-05,
+      "point_source": "contract_terms point (2026-12-07T23:08:07+00:00)",
+      "why": "tape median 0; mean of the same ticks written"
+     }
+    }
+   },
+   "failing_after": [],
+   "promoter_predicate_passes_after": true
   },
   "Uber": {
    "failing_before": [],
