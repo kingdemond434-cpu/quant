@@ -1,24 +1,24 @@
 {
- "generated_utc": "2026-12-08T16:25:02+00:00",
+ "generated_utc": "2026-12-08T17:24:53+00:00",
  "fence": "judge_alive",
  "verdict": "FAIL",
  "state": "FAIL",
- "why": "the judge STALLED (died_unrecorded) at 2026-12-08T15:00:48+00:00 in phase plan, 0 consecutive; no sweep has finished since: sweep pid 13848 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 177s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it ",
+ "why": "the judge STALLED (died_unrecorded) at 2026-12-08T17:15:39+00:00 in phase plan, 0 consecutive; no sweep has finished since: sweep pid 5576 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 108s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it c",
  "checks": [
   {
    "metric": "judge_alive",
    "state": "FAIL",
    "stall": {
     "reason": "died_unrecorded",
-    "detail": "sweep pid 13848 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 177s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it could record why",
-    "stalled_utc": "2026-12-08T15:00:48+00:00",
+    "detail": "sweep pid 5576 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 108s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it could record why",
+    "stalled_utc": "2026-12-08T17:15:39+00:00",
     "phase": "plan",
     "shard": null,
     "consecutive": 0,
-    "pid": 13848,
-    "lost_s": 151.0
+    "pid": 5576,
+    "lost_s": 963.0
    },
-   "why": "the judge STALLED (died_unrecorded) at 2026-12-08T15:00:48+00:00 in phase plan, 0 consecutive; no sweep has finished since: sweep pid 13848 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 177s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it "
+   "why": "the judge STALLED (died_unrecorded) at 2026-12-08T17:15:39+00:00 in phase plan, 0 consecutive; no sweep has finished since: sweep pid 5576 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 108s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it c"
   },
   {
    "metric": "judge_stop",
