@@ -1,25 +1,25 @@
 {
- "at": "2026-12-08T03:34:23+00:00",
+ "at": "2026-12-08T03:49:23+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=641/1010, swarm=11/33, judge=57/100, allocator=19/32, execution=55/72, data=50/78, risk=12/27",
+   "why": "components with at least one measured scoreboard row: miners=634/1010, swarm=11/33, judge=54/100, allocator=16/32, execution=52/72, data=46/78, risk=10/27",
    "gap": null
   },
   {
    "metric": "sweeper.component.miners",
    "value": {
-    "ok": 641,
-    "below": 314,
+    "ok": 634,
+    "below": 321,
     "unmeasured": 55
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "compiler.forest_unprocessed; producers.producing_share; component.vps-research-box; generator.worldquant_alpha101_rank_alphas_as_their; producers.healthy_pct; producers.idle_count",
-   "gap": 0.3109
+   "why": "compiler.forest_unprocessed; component.task.MT5-MoatFence; producers.producing_share; component.task.MT5-Dept-Intel; component.task.MT5-Dept-Regions; component.task.MT5-Forest-Africa",
+   "gap": 0.3178
   },
   {
    "metric": "sweeper.component.swarm",
@@ -30,68 +30,68 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "swarm.ideas_built; swarm.topics_covered_today; watcher.Quant-SwarmSupervisor; component.seat.agentrouter; component.seat.cerebras; component.seat.cloudflare",
+   "why": "swarm.ideas_built; swarm.topics_covered_today; component.task.Quant-SwarmSupervisor; component.seat.agentrouter; component.seat.cerebras; component.seat.cloudflare",
    "gap": 0.6061
   },
   {
    "metric": "sweeper.component.judge",
    "value": {
-    "ok": 57,
-    "below": 36,
+    "ok": 54,
+    "below": 39,
     "unmeasured": 7
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "convert.cell_types_unsupported; verdicts_first_terminal.1h; convert.untestable_in; judge.build_core_utilisation; verdicts_first_terminal.24h; judge.first_verdicts_24h",
-   "gap": 0.36
+   "why": "convert.cell_types_unsupported; judge.cost_unmeasured_fails; verdicts_first_terminal.1h; convert.untestable_in; judge.build_core_utilisation; judge.idle_seconds_between_builds",
+   "gap": 0.39
   },
   {
    "metric": "sweeper.component.allocator",
    "value": {
-    "ok": 19,
-    "below": 9,
+    "ok": 16,
+    "below": 12,
     "unmeasured": 4
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "allocator.evolution; allocator.loss_learning; component.e8-allocator; component.ftmo-allocator; component.fusion-allocator; allocator.world_sanity",
-   "gap": 0.2812
+   "why": "allocator.evolution; allocator.loss_learning; component.e8-allocator; component.ftmo-allocator; component.fusion-allocator; component.task.MT5-AllocatorFast",
+   "gap": 0.375
   },
   {
    "metric": "sweeper.component.execution",
    "value": {
-    "ok": 55,
-    "below": 6,
+    "ok": 52,
+    "below": 9,
     "unmeasured": 11
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "book_fresh.fusion; book_fresh.e8; book_fresh.ftmo; component.deploy-live; producer.release_identity; log_growth.ftmo.today",
-   "gap": 0.0833
+   "why": "book_fresh.fusion; book_fresh.e8; book_fresh.ftmo; component.deploy-live; component.task.MT5-E8WindowGuard; component.task.MT5-FTMO-Follower",
+   "gap": 0.125
   },
   {
    "metric": "sweeper.component.data",
    "value": {
-    "ok": 50,
-    "below": 25,
+    "ok": 46,
+    "below": 29,
     "unmeasured": 3
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "generator.calendar_and_seasonal_anomalies_turn_of_; generator.money_flow_factors_from_signed_tick_volu; generator.sakata_candlestick_patterns_as_systemati; producer.MT5-Dept-Macro (signal combiner); producer.MT5-Hourly (tick features); producer.MT5-TickIntegrity",
-   "gap": 0.3205
+   "why": "component.task.MT5-TapeRecord; component.task.MT5-Dept-Data; component.task.MT5-Dept-Macro; component.task.MT5-StateVector; generator.calendar_and_seasonal_anomalies_turn_of_; generator.money_flow_factors_from_signed_tick_volu",
+   "gap": 0.3718
   },
   {
    "metric": "sweeper.component.risk",
    "value": {
-    "ok": 12,
-    "below": 9,
+    "ok": 10,
+    "below": 11,
     "unmeasured": 6
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "box.disk_queue; disk.free_pct; optflow.fx_risk_reversal; box.disk_headroom; producer.auto_disk_census; producer.auto_drawdown_alpha",
-   "gap": 0.3333
+   "why": "box.disk_queue; disk.free_pct; component.task.Quant-RiskEngine; component.task.Quant-Watchdog; optflow.fx_risk_reversal; box.disk_headroom",
+   "gap": 0.4074
   },
   {
    "metric": "sweeper.swarm.providers_live",
@@ -23157,7 +23157,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 21.6,
+   "value": 36.6,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
