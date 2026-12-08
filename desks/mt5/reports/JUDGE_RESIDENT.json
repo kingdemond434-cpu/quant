@@ -17,7 +17,7 @@
  "uptime_s": 45101.8,
  "last_sweep_ended_utc": "2026-12-08T02:32:45+00:00",
  "backoff_s": 15,
- "heartbeat_utc": "2026-12-08T03:05:02+00:00",
+ "heartbeat_utc": "2026-12-08T03:20:03+00:00",
  "sweep_phase": {
   "pid": 14264,
   "sweep_started_utc": "2026-12-08T02:33:29+00:00",
@@ -186,32 +186,42 @@
      }
     },
     "merge_and_publish": {
-     "samples": 11,
+     "samples": 84,
      "top": [
+      {
+       "stack": "threading.py:join:1132 < external_gauntlet.py:drain:5670 < external_gauntlet.py:_run_shards:5815 < external_gauntlet.py:main:4488 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269",
+       "n": 70,
+       "share": 0.833
+      },
       {
        "stack": "shutil.py:_copyfileobj_readinto:239 < shutil.py:copyfile:341 < run_sharded_gauntlet.py:snapshot_merge_outputs:1138 < run_sharded_gauntlet.py:_timed_dispatch:4266 < external_gauntlet.py:_run_shards:5811 < external_gauntlet.py:main:4488",
        "n": 7,
-       "share": 0.636
+       "share": 0.083
       },
       {
        "stack": "shutil.py:_copyfileobj_readinto:247 < shutil.py:copyfile:341 < run_sharded_gauntlet.py:snapshot_merge_outputs:1138 < run_sharded_gauntlet.py:_timed_dispatch:4266 < external_gauntlet.py:_run_shards:5811 < external_gauntlet.py:main:4488",
        "n": 2,
-       "share": 0.182
+       "share": 0.024
       },
       {
-       "stack": "threading.py:join:1132 < external_gauntlet.py:drain:5670 < external_gauntlet.py:_run_shards:5815 < external_gauntlet.py:main:4488 < external_gauntlet.py:run_sharded:5859 < run_sharded_gauntlet.py:_sweep_logged:4269",
-       "n": 2,
-       "share": 0.182
+       "stack": "__init__.py:write_text:815 < external_gauntlet.py:_save_gate_index:1957 < external_gauntlet.py:drain:5676 < external_gauntlet.py:_run_shards:5815 < external_gauntlet.py:main:4488 < external_gauntlet.py:run_sharded:5859",
+       "n": 1,
+       "share": 0.012
+      },
+      {
+       "stack": "base.py:_simple_new:671 < datetimes.py:_new_DatetimeIndex:95 < external_gauntlet.py:_unpickle:5308 < external_gauntlet.py:_shard_collect:5475 < external_gauntlet.py:_run_shards:5821 < external_gauntlet.py:main:4488",
+       "n": 1,
+       "share": 0.012
       }
      ],
      "process": {
-      "cpu_s": 115.6,
-      "page_faults": 235548.0,
-      "read_bytes": 462023757.0,
-      "write_bytes": 459618083.0,
-      "sampled_s": 100.0,
-      "rss_mb_max": 7018.0,
-      "cpu_share_of_wall": 1.156
+      "cpu_s": 923.2,
+      "page_faults": 9523262.0,
+      "read_bytes": 3567051340.0,
+      "write_bytes": 2913551923.0,
+      "sampled_s": 830.0,
+      "rss_mb_max": 7408.7,
+      "cpu_share_of_wall": 1.112
      }
     }
    }
