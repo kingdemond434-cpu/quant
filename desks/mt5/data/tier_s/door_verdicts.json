@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T18:20:18.451239+00:00",
+ "generated_utc": "2026-12-08T20:42:20.618781+00:00",
  "rows": {
   "external.AUDCHF.overnight_gap_decay.p=44136fa355b3678a": {
    "verdict": "CHALLENGED",
@@ -153357,6 +153357,541 @@
    }
   },
   "external.CHFJPY@M15.entry_conditioned.p=efc290f1780d6477": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.AUDCAD@M30.entry_conditioned.p=d8bb590b0de4531c": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.AUDCAD@M30.entry_conditioned.p=1802371538598673": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.AUDCHF@M30.entry_conditioned.p=d8bb590b0de4531c": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.AUDCHF@M30.entry_conditioned.p=1802371538598673": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.AUDCHF@M30.entry_conditioned.p=c2972b8a47a6e7c8": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.AUDCHF@M30.formula.p=ae9572520d798eb0": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.AUDJPY@M30.entry_conditioned.p=c2972b8a47a6e7c8": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.AUDNZD@M30.clock_transition.p=b1839b3beba56f0d": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 13,
+    "confidence": 0.1707,
+    "sd": 0.0581,
+    "status": "REFUTED"
+   }
+  },
+  "external.CADCHF@M30.entry_conditioned.p=c2972b8a47a6e7c8": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCAD@M30.entry_conditioned.p=c2972b8a47a6e7c8": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCAD@M30.formula.p=5a94adafdc30ee51": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.EURCAD@M30.formula.p=5e5c55fd7cd2baf6": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.EURCAD@M30.formula.p=5eda43e89f92b6f5": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.EURCHF@M30.entry_conditioned.p=c2972b8a47a6e7c8": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.GBPAUD@M30.formula.p=452a75a51f7a8e9c": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.GBPAUD@M30.formula.p=93b46ed886f467f9": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.GBPCAD@M30.clock_transition.p=967450f96e345dfd": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 13,
+    "confidence": 0.1707,
+    "sd": 0.0581,
+    "status": "REFUTED"
+   }
+  },
+  "external.GBPCAD@M30.ensemble.p=ac42a745a1ef2961": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "ensemble",
+   "theory": {
+    "status": "UNMEASURED",
+    "n_oos": 0
+   }
+  },
+  "external.GBPCAD@M30.entry_conditioned.p=c2972b8a47a6e7c8": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.GBPCHF@M30.entry_conditioned.p=c2972b8a47a6e7c8": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.GBPJPY@M30.entry_conditioned.p=47aeeddee95d36e6": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.GBPJPY@M30.entry_conditioned.p=c2972b8a47a6e7c8": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.XAGEUR@M30.entry_conditioned.p=c2972b8a47a6e7c8": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURGBP@M30.entry_conditioned.p=c2972b8a47a6e7c8": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURNZD@M30.formula.p=5a94adafdc30ee51": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.EURNZD@M30.formula.p=4dc485050839e6da": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.XAGUSD@M30.entry_conditioned.p=c2972b8a47a6e7c8": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCAD@M30.entry_conditioned.p=27c35e3dc6462967": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCAD@M30.formula.p=d42bb54f0840a700": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.EURCAD@M30.formula.p=ff7a2fcdc99a5ad2": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.EURCAD@M30.formula.p=2bd916b1962cea41": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.EURCAD@M30.formula.p=f4ead29bc8664d09": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.EURCHF@M30.entry_conditioned.p=27c35e3dc6462967": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.GBPCHF@M30.dav_range_filter_adx.p=bcb3b07fb606bd76": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "dav_range_filter_adx",
+   "theory": {
+    "status": "UNMEASURED",
+    "n_oos": 0
+   }
+  },
+  "external.GBPCHF@M30.entry_conditioned.p=27c35e3dc6462967": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.NZDCHF@M30.formula.p=4fb91e7199451387": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.NZDCHF@M30.formula.p=b7beffd2d7024cdb": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.NZDCHF@M30.lead_lag.p=e5aa966e3d54b928": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "lead_lag",
+   "theory": {
+    "n_oos": 1,
+    "confidence": 0.2,
+    "sd": 0.1633,
+    "status": "UNMEASURED"
+   }
+  },
+  "external.EURAUD@M30.formula.p=18fd7aab4cf84285": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.EURAUD@M30.formula.p=4c770fd7f60b28f4": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.EURAUD@M30.formula.p=56b3cc210879f0d0": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.EURGBP@M30.entry_conditioned.p=27c35e3dc6462967": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURGBP@M30.formula.p=1133d26daf200344": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.EURNZD@M30.formula.p=95c14dba54b7fcbf": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 25,
+    "confidence": 0.322,
+    "sd": 0.0603,
+    "status": "CONTESTED"
+   }
+  },
+  "external.EURCAD@M15.entry_conditioned.p=efc290f1780d6477": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.EURCHF@M15.entry_conditioned.p=efc290f1780d6477": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.GBPCHF@M15.entry_conditioned.p=efc290f1780d6477": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.NZDCAD@M15.entry_conditioned.p=efc290f1780d6477": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "entry_conditioned",
+   "theory": {
+    "n_oos": 12,
+    "confidence": 0.1053,
+    "sd": 0.0491,
+    "status": "REFUTED"
+   }
+  },
+  "external.NZDCHF@M15.entry_conditioned.p=efc290f1780d6477": {
    "verdict": "FAILED",
    "review_failed": [],
    "family": "entry_conditioned",

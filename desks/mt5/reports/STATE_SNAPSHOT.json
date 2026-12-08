@@ -1,13 +1,13 @@
 {
- "at": "2026-12-08T18:49:22+00:00",
+ "at": "2026-12-08T21:04:23+00:00",
  "schema": 1,
  "scoreboard": {
-  "at": "2026-12-08T18:45:53+00:00",
+  "at": "2026-12-08T20:59:52+00:00",
   "counts": {
-   "BELOW": 636,
-   "UNMEASURED": 393,
-   "PARKED": 4,
-   "OK": 858
+   "BELOW": 628,
+   "UNMEASURED": 387,
+   "PARKED": 2,
+   "OK": 839
   },
   "money_and_judge": [
    {
@@ -26,28 +26,16 @@
     "why": "cost gate failed closed on an unpriced symbol (registry gap), latest sweep report"
    },
    {
-    "metric": "verdicts_first_terminal.1h",
-    "value": 0,
-    "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 25 min old; floor 100k/day +25%/wk from 11-26"
-   },
-   {
     "metric": "judge.build_core_utilisation",
-    "value": 0.1925,
+    "value": 0.2246,
     "status": "BELOW",
     "why": "share of the last 24 h a build wave was running"
    },
    {
     "metric": "candidates_created.24h",
-    "value": 31350,
+    "value": 32322,
     "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 25 min old; floor 100k/day +25%/wk from 11-26"
-   },
-   {
-    "metric": "verdicts_first_terminal.24h",
-    "value": 32331,
-    "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 25 min old; floor 100k/day +25%/wk from 11-26"
+    "why": "JUDGING_THROUGHPUT.json 58 min old; floor 100k/day +25%/wk from 11-26"
    },
    {
     "metric": "judge.idle_seconds_between_builds",
@@ -56,7 +44,6 @@
      "idle_now_s": null,
      "building_now": true,
      "recent_gaps_s": [
-      1311.1,
       2948.2,
       1496.7,
       3422.8,
@@ -75,7 +62,8 @@
       1559.7,
       18714.4,
       1667.3,
-      2601.4
+      2601.4,
+      4128.2
      ],
      "alert_no_build_over_5min": false
     },
@@ -83,19 +71,36 @@
     "why": "gap between one build wave's end and the next one's start"
    },
    {
+    "metric": "verdicts_first_terminal.24h",
+    "value": 39862,
+    "status": "BELOW",
+    "why": "JUDGING_THROUGHPUT.json 58 min old; floor 100k/day +25%/wk from 11-26"
+   },
+   {
+    "metric": "judge.testable_share",
+    "value": {
+     "share": 0.2754,
+     "built": 29445,
+     "gated": 8110,
+     "set_aside": 18998
+    },
+    "status": "BELOW",
+    "why": "share of a sweep's built cells that reach the gates (>= 60 days)"
+   },
+   {
     "metric": "judge.first_verdicts_24h",
-    "value": 32331,
+    "value": 39862,
     "status": "BELOW",
     "why": "100k floor (zuck 2026-12-04)"
    },
    {
     "metric": "judge.first_verdicts_per_day_vs_100k",
     "value": {
-     "24h": 32331,
-     "1h_x24": 0,
+     "24h": 39862,
+     "1h_x24": 194640,
      "before_24h": 473,
      "before_at": "2026-12-04T22:40Z",
-     "pct_of_target": 32.33,
+     "pct_of_target": 39.86,
      "ladder": [
       100000,
       200000,
@@ -105,7 +110,7 @@
      "next_rung": 100000
     },
     "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 25 min old; flat 100k target (zuck 2026-12-04)"
+    "why": "JUDGING_THROUGHPUT.json 58 min old; flat 100k target (zuck 2026-12-04)"
    },
    {
     "metric": "producers.producing_share",
@@ -114,23 +119,12 @@
     "why": "788 of 1952 clocked organs produced; 708 clocked-but-silent; 246 reach the pipeline"
    },
    {
-    "metric": "judge.testable_share",
-    "value": {
-     "share": 0.3397,
-     "built": 29966,
-     "gated": 10180,
-     "set_aside": 23724
-    },
-    "status": "BELOW",
-    "why": "share of a sweep's built cells that reach the gates (>= 60 days)"
-   },
-   {
     "metric": "judge.alarms",
     "value": [
      "JUDGE_SWEEP_STALE"
     ],
     "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 25 min old"
+    "why": "JUDGING_THROUGHPUT.json 58 min old"
    },
    {
     "metric": "judge.fix1_never_judged_first_cache_continuous",
@@ -186,49 +180,32 @@
     "why": "(symbol, chart) shard partition + tick tape resampled once per symbol/chart + bar_clock memo; families are still scored cell by cell (no vectorised family pass)"
    },
    {
-    "metric": "disk.free_pct",
-    "value": 7.62,
-    "status": "BELOW",
-    "why": "98 GB free of 1288 GB; PERMANENT disk guard 85%"
-   },
-   {
     "metric": "producers.healthy_pct",
-    "value": 56.86,
+    "value": 55.33,
     "status": "BELOW",
-    "why": "634 healthy of 1115 producers; idle STALE=76, DEAD=119, TIMEOUT=143, SILENT=23, ERROR=45"
-   },
-   {
-    "metric": "producers.idle_count",
-    "value": 406,
-    "status": "BELOW",
-    "why": "STALE=76, DEAD=119, TIMEOUT=143, SILENT=23, ERROR=45 (STALE/DEAD/TIMEOUT/SILENT/ERROR of 1115)"
+    "why": "618 healthy of 1117 producers; idle STALE=96, DEAD=120, TIMEOUT=139, SILENT=22, ERROR=47"
    },
    {
     "metric": "judge.gate_verdict_digest_fresh_h",
     "value": {
-     "age_h": 7.9,
-     "ledger_newer_than_digest": false,
+     "age_h": 10.14,
+     "ledger_newer_than_digest": true,
      "ledger_rows": 2311826
     },
     "status": "BELOW",
     "why": "regenerated after every sweep merge and hourly; stale since 11-24 until 12-05"
    },
    {
+    "metric": "producers.idle_count",
+    "value": 424,
+    "status": "BELOW",
+    "why": "STALE=96, DEAD=120, TIMEOUT=139, SILENT=22, ERROR=47 (STALE/DEAD/TIMEOUT/SILENT/ERROR of 1117)"
+   },
+   {
     "metric": "judge.regime_conditional_survivors",
     "value": null,
     "status": "UNMEASURED",
     "why": "UNMEASURED: no verdict row carries a regime label -- the judge does not yet re-judge failures per decision-time regime (judge stream); until it does the evolution loop retires nothing"
-   },
-   {
-    "metric": "heat.fusion",
-    "value": {
-     "resolved": 0.313558,
-     "free_optimum": 0.746027,
-     "hard_ceiling": 0.425,
-     "n_eff": 2.722
-    },
-    "status": "UNMEASURED",
-    "why": "age 5119 min"
    },
    {
     "metric": "log_growth.e8.30d",
@@ -279,12 +256,6 @@
     "why": "NOT_BUILT: effect not yet measured; measured 287 of 2,156 series (13%) exact duplicates on the same symbol; the build that produces them is already paid and gates cost ~0.01 s/cell, so dedupe saves seconds per sweep"
    },
    {
-    "metric": "book_fresh.fusion",
-    "value": 5119.1,
-    "status": "PARKED",
-    "why": "age in minutes; PARKED while GATEWAY_PAUSED (principal withdrew the money)"
-   },
-   {
     "metric": "edges_live.fusion",
     "value": 21,
     "status": "PARKED",
@@ -298,13 +269,19 @@
    },
    {
     "metric": "book_fresh.e8",
-    "value": 2.4,
+    "value": 3.2,
     "status": "OK",
     "why": "age in minutes"
    },
    {
     "metric": "book_fresh.ftmo",
-    "value": 0.5,
+    "value": 0.6,
+    "status": "OK",
+    "why": "age in minutes"
+   },
+   {
+    "metric": "book_fresh.fusion",
+    "value": 30.5,
     "status": "OK",
     "why": "age in minutes"
    },
@@ -312,7 +289,7 @@
     "metric": "executor.e8",
     "value": "OK",
     "status": "OK",
-    "why": " (report 2 min old)"
+    "why": " (report 1 min old)"
    },
    {
     "metric": "executor.ftmo",
@@ -324,7 +301,7 @@
     "metric": "executor.ftmo_gold",
     "value": "OK",
     "status": "OK",
-    "why": " (report 5 min old)"
+    "why": " (report 4 min old)"
    },
    {
     "metric": "executor.fusion_gateway",
@@ -345,26 +322,49 @@
     "why": "book keys ['AUDCAD_cross_asset_residual_asia', 'AUDCAD_dav_supertrend_trail_asia', 'AUDCAD_entry_conditioned_asia', 'AUDCAD_exit_operated_asia', 'AUDCAD_formula_asia', 'AUDCAD_mass_screen_clock_asia']"
    },
    {
+    "metric": "heat.fusion",
+    "value": {
+     "resolved": 0.436656,
+     "free_optimum": 0.827712,
+     "hard_ceiling": 0.5,
+     "n_eff": 2.806
+    },
+    "status": "OK",
+    "why": "age 31 min"
+   },
+   {
     "metric": "log_growth.e8.today",
-    "value": 0.0007,
+    "value": 0.000698,
     "status": "OK",
     "why": "vs today's day-start equity"
    },
    {
     "metric": "log_growth.ftmo.today",
-    "value": 0.001949,
+    "value": 0.002338,
     "status": "OK",
     "why": "vs today's day-start equity"
    },
    {
+    "metric": "disk.free_pct",
+    "value": 15.4,
+    "status": "OK",
+    "why": "198 GB free of 1288 GB; PERMANENT disk guard 85%"
+   },
+   {
     "metric": "judge.first_verdicts_per_build_hour",
-    "value": 151125.8,
+    "value": 6004.7,
     "status": "OK",
     "why": "cells of this sweep that reached the gates (>= 60 days) per hour of build_shards; the slice is never-judged first"
    },
    {
+    "metric": "verdicts_first_terminal.1h",
+    "value": 8110,
+    "status": "OK",
+    "why": "JUDGING_THROUGHPUT.json 58 min old; floor 100k/day +25%/wk from 11-26"
+   },
+   {
     "metric": "judge.compiler_docket_fresh_h",
-    "value": 1.0,
+    "value": 0.9,
     "status": "OK",
     "why": "miner_candidates.json: the only door from data/intelligence/** to the judge's docket"
    },
@@ -372,69 +372,76 @@
     "metric": "producers.retired_without_successor",
     "value": 0,
     "status": "OK",
-    "why": "8 retired, every cell held by a live successor"
+    "why": "9 retired, every cell held by a live successor"
    }
   ]
  },
  "judge": {
-  "tests_24h": 67457,
-  "last_verdict": "2026-12-08T10:47:26+00:00",
+  "tests_24h": 71193,
+  "last_verdict": "2026-12-08T19:35:14+00:00",
   "top_kill_gates": [
    {
     "family": "formula",
-    "kills": 95343,
-    "passed": 2067,
+    "kills": 97312,
+    "passed": 2086,
     "main_gate": "in_sample_screen",
     "main_gate_share": 0.542
    },
    {
     "family": "exogenous_conditioner",
-    "kills": 88757,
+    "kills": 92283,
     "passed": 0,
     "main_gate": "UNKNOWN",
-    "main_gate_share": 0.697
+    "main_gate_share": 0.704
    },
    {
     "family": "clock_transition",
-    "kills": 45850,
-    "passed": 361,
+    "kills": 46109,
+    "passed": 363,
     "main_gate": "in_sample_screen",
-    "main_gate_share": 0.499
+    "main_gate_share": 0.498
    },
    {
     "family": "session_range_breakout",
-    "kills": 18887,
+    "kills": 19075,
     "passed": 18,
     "main_gate": "UNKNOWN",
-    "main_gate_share": 0.872
+    "main_gate_share": 0.869
    },
    {
     "family": "cross_asset_residual",
-    "kills": 11992,
+    "kills": 13028,
     "passed": 29,
     "main_gate": "in_sample_screen",
-    "main_gate_share": 0.558
+    "main_gate_share": 0.567
    },
    {
     "family": "vol_transition",
-    "kills": 11326,
+    "kills": 11610,
     "passed": 0,
     "main_gate": "in_sample_screen",
-    "main_gate_share": 0.604
+    "main_gate_share": 0.591
    },
    {
     "family": "entry_conditioned",
-    "kills": 10893,
-    "passed": 103,
+    "kills": 11110,
+    "passed": 128,
     "main_gate": "UNKNOWN",
-    "main_gate_share": 0.728
+    "main_gate_share": 0.722
    },
    {
     "family": "session_handoff",
-    "kills": 9846,
+    "kills": 10268,
     "passed": 0,
     "main_gate": "UNKNOWN",
-    "main_gate_share": 0.81
+    "main_gate_share": 0.795
+   },
+   {
+    "family": "relative_value",
+    "kills": 8124,
+    "passed": 2,
+    "main_gate": "in_sample_screen",
+    "main_gate_share": 0.79
    },
    {
     "family": "gotobi_tokyo_fix",
@@ -444,25 +451,18 @@
     "main_gate_share": 0.875
    },
    {
-    "family": "relative_value",
-    "kills": 7764,
-    "passed": 2,
-    "main_gate": "in_sample_screen",
-    "main_gate_share": 0.785
-   },
-   {
     "family": "momentum_volgate",
-    "kills": 6351,
+    "kills": 6997,
     "passed": 0,
     "main_gate": "UNKNOWN",
-    "main_gate_share": 0.634
+    "main_gate_share": 0.608
    },
    {
-    "family": "london_close_momentum",
-    "kills": 5643,
+    "family": "calendar_month",
+    "kills": 6049,
     "passed": 0,
     "main_gate": "UNKNOWN",
-    "main_gate_share": 0.689
+    "main_gate_share": 1.0
    }
   ]
  },
@@ -711,25 +711,37 @@
   {
    "key": "row:box.disk_queue",
    "component": "risk",
-   "what": "box.disk_queue = {\"now\": 59.4271, \"mean_5m\": 42.188, \"p95_5m\": 86.3338, \"max_1h\": 115.907, \"sec_per_xfer_5m\": 0.023, \"xfers_per_s_5m\": 18 (target <= 4.0 (5-min ",
+   "what": "box.disk_queue = {\"now\": 43.1154, \"mean_5m\": 218.848, \"p95_5m\": 2099.0117, \"max_1h\": 2837.357, \"sec_per_xfer_5m\": 0.2, \"xfers_per_s_5m\":  (target <= 4.0 (5-min ",
    "elog_bp_day": 24.95
+  },
+  {
+   "key": "row:box.reserved_cores_busy_pct",
+   "component": "allocator",
+   "what": "box.reserved_cores_busy_pct = {\"reserved\": [0, 1], \"busy_pct_5m\": 99.5, \"allocator_cores_busy_pct_5m\": 100.0, \"enabled\": true} (target < 80.0% (5-min mean))",
+   "elog_bp_day": 19.46
+  },
+  {
+   "key": "task:QuantDeploy-Live",
+   "component": "execution",
+   "what": "QuantDeploy-Live last result 1",
+   "elog_bp_day": 17.84
   },
   {
    "key": "row:alloc.overlaps",
    "component": "execution",
-   "what": "alloc.overlaps = {\"overlap_passes_1h\": 153, \"cores_mean_1h\": 1.79, \"cores_max_1h\": 1.99} (target 0 FTMO+E8 overlapping passes/h)",
-   "elog_bp_day": 19.09
+   "what": "alloc.overlaps = {\"overlap_passes_1h\": 135, \"cores_mean_1h\": 1.55, \"cores_max_1h\": 1.92} (target 0 FTMO+E8 overlapping passes/h)",
+   "elog_bp_day": 16.84
   },
   {
    "key": "row:alloc.full_solve_last",
    "component": "execution",
-   "what": "alloc.full_solve_last = {\"at\": {\"ftmo\": \"2026-12-08T06:19:43+00:00\", \"e8\": \"2026-12-06T21:26:44+00:00\"}, \"age_s\": {\"ftmo\": 44557, \"e8\": 162936}} (target one nig",
+   "what": "alloc.full_solve_last = {\"at\": {\"ftmo\": \"2026-12-08T06:19:43+00:00\", \"e8\": \"2026-12-06T21:26:44+00:00\"}, \"age_s\": {\"ftmo\": 52813, \"e8\": 171192}} (target one nig",
    "elog_bp_day": 14.97
   },
   {
    "key": "row:convert.cell_types_unsupported",
    "component": "judge",
-   "what": "convert.cell_types_unsupported = {\"types\": 69, \"by_kind\": {\"no_named_mechanism\": 1, \"history_short_everywhere\": 46, \"no_tradeable_analogue\": 10, \"new_fam (targe",
+   "what": "convert.cell_types_unsupported = {\"types\": 79, \"by_kind\": {\"no_named_mechanism\": 1, \"history_short_everywhere\": 56, \"no_tradeable_analogue\": 10, \"new_fam (targe",
    "elog_bp_day": 14.97
   },
   {
@@ -739,69 +751,81 @@
    "elog_bp_day": 14.97
   },
   {
-   "key": "disk:free",
-   "component": "risk",
-   "what": "disk free 7.62% < 15%",
-   "elog_bp_day": 14.94
-  },
-  {
    "key": "cadence:DEEPENING_MEMORY_GUARD.json",
    "component": "risk",
-   "what": "DEEPENING_MEMORY_GUARD.json 51.0 h old against a learned 80-min rhythm",
+   "what": "DEEPENING_MEMORY_GUARD.json 54.0 h old against a learned 80-min rhythm",
    "elog_bp_day": 12.45
+  },
+  {
+   "key": "row:deploy.landing_latency",
+   "component": "execution",
+   "what": "deploy.landing_latency = {\"last_min\": 0.9, \"p50_24h_min\": 2.1, \"max_24h_min\": 6.6, \"landed_24h\": 27, \"pending\": [{\"sha\": \"445191ca349a\", \"pushed\" (target <= 10.",
+   "elog_bp_day": 12.28
   },
   {
    "key": "row:judge.build_core_utilisation",
    "component": "judge",
-   "what": "judge.build_core_utilisation = 0.1898 (target 0.95)",
-   "elog_bp_day": 11.98
+   "what": "judge.build_core_utilisation = 0.2246 (target 0.95)",
+   "elog_bp_day": 11.43
+  },
+  {
+   "key": "pass_job:J09",
+   "component": "risk",
+   "what": "retired-pass job J09 stamp lint + dashboard check FAILING",
+   "elog_bp_day": 11.18
   },
   {
    "key": "row:candidates_created.24h",
    "component": "judge",
-   "what": "candidates_created.24h = 31350 (target 125000)",
-   "elog_bp_day": 11.22
+   "what": "candidates_created.24h = 32322 (target 125000)",
+   "elog_bp_day": 11.1
   },
   {
    "key": "row:judge.idle_seconds_between_builds",
    "component": "judge",
-   "what": "judge.idle_seconds_between_builds = {\"median_gap_s\": 2601.4, \"idle_now_s\": null, \"building_now\": true, \"recent_gaps_s\": [1311.1, 2948.2, 1496.7, 3422.8, 133 (ta",
+   "what": "judge.idle_seconds_between_builds = {\"median_gap_s\": 2601.4, \"idle_now_s\": null, \"building_now\": true, \"recent_gaps_s\": [2948.2, 1496.7, 3422.8, 1332.2, 152 (ta",
    "elog_bp_day": 10.82
-  },
-  {
-   "key": "row:judge.first_verdicts_24h",
-   "component": "judge",
-   "what": "judge.first_verdicts_24h = 32331 (target 100000)",
-   "elog_bp_day": 10.13
-  },
-  {
-   "key": "row:judge.first_verdicts_per_day_vs_100k",
-   "component": "judge",
-   "what": "judge.first_verdicts_per_day_vs_100k = {\"24h\": 32331, \"1h_x24\": 0, \"before_24h\": 473, \"before_at\": \"2026-12-04T22:40Z\", \"pct_of_target\": 32.33, \"ladder\": [1000 ",
-   "elog_bp_day": 10.13
   },
   {
    "key": "row:convert.untestable_in",
    "component": "judge",
-   "what": "convert.untestable_in = {\"cells\": 20044, \"by_reason\": {\"untradeable_symbol\": 258, \"no_signals\": 8290, \"short_history_after_cut\": 4833, \"lockbox_ (target 0)",
-   "elog_bp_day": 10.0
+   "what": "convert.untestable_in = {\"cells\": 21593, \"by_reason\": {\"untradeable_symbol\": 258, \"no_signals\": 8856, \"short_history_after_cut\": 6834, \"lockbox_ (target 0)",
+   "elog_bp_day": 10.78
   },
   {
    "key": "row:regime.conditional_live",
    "component": "allocator",
-   "what": "regime.conditional_live = {\"model_live\": false, \"on_now\": 121, \"idle_now\": 33} (target the ex-ante regime-conditional model live (beats the allocator OOS))",
+   "what": "regime.conditional_live = {\"model_live\": false, \"on_now\": 120, \"idle_now\": 27} (target the ex-ante regime-conditional model live (beats the allocator OOS))",
    "elog_bp_day": 9.98
   },
   {
-   "key": "cadence:pf_allocation.json",
+   "key": "cadence:KEYED_SOURCES_ALLOCATION_INTEL.json",
    "component": "allocator",
-   "what": "pf_allocation.json 84.5 h old against a learned 126-min rhythm",
+   "what": "KEYED_SOURCES_ALLOCATION_INTEL.json 22.7 h old against a learned 439-min rhythm",
    "elog_bp_day": 9.96
+  },
+  {
+   "key": "row:judge.testable_share",
+   "component": "judge",
+   "what": "judge.testable_share = {\"share\": 0.2754, \"built\": 29445, \"gated\": 8110, \"set_aside\": 18998} (target 0.8)",
+   "elog_bp_day": 9.82
   },
   {
    "key": "judge:no_regime_rejudge",
    "component": "judge",
    "what": "failures are not re-judged per regime (vol, trend/range, risk-on/off, rates, session, macro state)",
+   "elog_bp_day": 9.0
+  },
+  {
+   "key": "row:judge.first_verdicts_24h",
+   "component": "judge",
+   "what": "judge.first_verdicts_24h = 39862 (target 100000)",
+   "elog_bp_day": 9.0
+  },
+  {
+   "key": "row:judge.first_verdicts_per_day_vs_100k",
+   "component": "judge",
+   "what": "judge.first_verdicts_per_day_vs_100k = {\"24h\": 39862, \"1h_x24\": 194640, \"before_24h\": 473, \"before_at\": \"2026-12-04T22:40Z\", \"pct_of_target\": 39.86, \"ladder\":  ",
    "elog_bp_day": 9.0
   },
   {
@@ -829,82 +853,24 @@
    "elog_bp_day": 8.92
   },
   {
-   "key": "task:MT5-MergeDocket",
+   "key": "task:MT5-ShadowSync",
    "component": "judge",
-   "what": "MT5-MergeDocket last result 75",
+   "what": "MT5-ShadowSync last result 1",
    "elog_bp_day": 8.92
-  },
-  {
-   "key": "row:judge.testable_share",
-   "component": "judge",
-   "what": "judge.testable_share = {\"share\": 0.3397, \"built\": 29966, \"gated\": 10180, \"set_aside\": 23724} (target 0.8)",
-   "elog_bp_day": 8.61
-  },
-  {
-   "key": "plan:a149895b69",
-   "component": "risk",
-   "what": "plan floor missed: - v4 box switches: commit the wanted file to desks/mt5/data/box_state_desired/<NAME> and get an auditor CLEAR;",
-   "elog_bp_day": 7.49
-  },
-  {
-   "key": "plan:ff500b5391",
-   "component": "risk",
-   "what": "plan floor missed: **11-25 additions:** PREVENTION.tsv means every fault carries a box-native prevention and closes only at BOX (",
-   "elog_bp_day": 7.49
-  },
-  {
-   "key": "row:component.promoter",
-   "component": "judge",
-   "what": "component.promoter = {\"state\": \"idle\", \"last_output\": \"2026-12-08T18:25:44+00:00\"} (target producing)",
-   "elog_bp_day": 7.49
   }
  ],
  "evolution": {
-  "round": 92,
+  "round": 95,
   "families": 12,
   "variants": 218,
   "retired_total": 0,
   "retired": []
  },
  "lenses": {
-  "active": 1161,
+  "active": 1219,
   "retired_now": [],
   "bred_now": [],
-  "added_now": [
-   "ext_cross_listed_equity_index_cl",
-   "ext_index_rebalance_and_expiry_c",
-   "ext_free_energy_and_weather_shoc",
-   "ext_cross_asset_lead_lag_after_a",
-   "ext_options_implied_event_premiu",
-   "ext_liquidity_vacuum_reversal_af",
-   "ext_settlement_gap_edge_index_cf",
-   "ext_cross_asset_yield_spillover_",
-   "ext_month_end_inventory_plumbing",
-   "ext_regulatory_window_fade_ftse_",
-   "ext_spread_compression_momentum_",
-   "ext_holiday_publication_deadline",
-   "ext_settlement_day_funding_and_r",
-   "ext_cross_market_settlement_mism",
-   "ext_geomagnetic_storm_volatility",
-   "ext_retail_crowd_positioning_fad",
-   "ext_central_bank_speech_nlp_filt",
-   "ext_baltic_dry_divergence_for_oi",
-   "ext_settlement_day_funding_disco",
-   "ext_policy_plumbing_pass_through",
-   "ext_cross_market_cash_close_pric",
-   "ext_options_implied_tail_demand_",
-   "ext_dealer_hedging_around_fixing",
-   "ext_calendar_shock_convexity_aft",
-   "ext_commodity_to_currency_terms_",
-   "ext_cross_asset_funding_and_coll",
-   "ext_options_implied_versus_reali",
-   "ext_weather_and_disaster_supply_",
-   "ext_full_moon_gold_atr_mean_reve",
-   "ext_recession_google_trends_nasd",
-   "ext_cot_non_commercial_z_score_c",
-   "ext_ecb_press_conference_eurusd_",
-   "ext_post_federal_holiday_us30_br"
-  ],
+  "added_now": [],
   "edge_types_with_lens": [
    "alt_data",
    "copy_trade",
@@ -919,9 +885,9 @@
   ]
  },
  "plans": {
-  "total": 2348,
-  "probed": 246,
-  "meeting_floor": 215
+  "total": 2359,
+  "probed": 250,
+  "meeting_floor": 211
  },
  "drill_down": {
   "scoreboard": "desks/mt5/reports/SCOREBOARD.json",

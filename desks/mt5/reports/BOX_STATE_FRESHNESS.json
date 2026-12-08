@@ -1,10 +1,10 @@
 {
   "schema": "box_state_freshness/1",
-  "measured_at": "2026-12-08T18:24:30+00:00",
+  "measured_at": "2026-12-08T20:05:20+00:00",
   "threshold_h": 6.0,
   "box_author": "Contabo",
-  "age_h": 472.61,
-  "box_state_age_hours": 472.61,
+  "age_h": 474.29,
+  "box_state_age_hours": 474.29,
   "box_state_flow": null,
   "alerts": null,
   "box_state_flow_local": {
@@ -17,7 +17,7 @@
   },
   "stall_watch_alerts": {
     "status": "MEASURED",
-    "checked_at": "2026-12-08T17:55:59.8703685Z",
+    "checked_at": "2026-12-08T19:52:52.7480263Z",
     "state_flow": "STALLED",
     "state_flow_watch": "METER_SILENT",
     "alerts_armed": 0,
@@ -33,7 +33,6 @@
   "stamps_inside_state": {
     "desks/mt5/reports/DSR_INPUTS.json": "2026-11-10T07:41:56+00:00",
     "desks/mt5/reports/LOCKBOX_RECERT.json": "2026-11-19T01:47:53+00:00",
-    "desks/mt5/data/stall_watch.json": "2026-09-16T16:30:39+00:00",
     "desks/mt5/reports/EFFECTIVE_BREADTH.json": "2026-11-07T18:42:22+00:00",
     "desks/mt5/reports/BOX_BACKLOG.json": "2026-11-18T22:23:35+00:00"
   },
@@ -104,6 +103,6 @@
   "newest_stamp_inside_state": "2026-11-19T01:47:53+00:00",
   "basis": "stamp_inside_state",
   "verdict": "STALE",
-  "why": "the box's newest state on refs/remotes/origin/claude/llm-auto-upgrade-verify-gcjac3 is 472.6h old (threshold 6h): every reader off the box is measuring a frozen copy. On the box: BOX_STATE_FLOW.json and desks\\mt5\\logs\\sync_shadow_to_git.log name why.",
+  "why": "the box's newest state on refs/remotes/origin/claude/llm-auto-upgrade-verify-gcjac3 is 474.3h old (threshold 6h): every reader off the box is measuring a frozen copy. On the box: BOX_STATE_FLOW.json and desks\\mt5\\logs\\sync_shadow_to_git.log name why.",
   "alerts_line": "ALERTS NOT ARMED: STALLED pages reach no one"
 }
