@@ -1,69 +1,63 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-MoatRecorder could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-Universe could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is 0.0h old but origin\u0027s newest box-published state is 456.0h old -- delivery is broken, the desk is not idle | unpushed local commits: 2015 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-08T06:10:34.7714136+01:00 SKIP: another state-sync pass held Global\\MT5-StateSync-v1 for the full 2 min; this pass yields",
                     "ALERTS NOT ARMED: STALLED pages reach no one"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "shadow_cycle.tree2.28200":  {
-                                                   "cpu":  108.65625,
-                                                   "at":  "2026-12-08T06:50:12.0207992+01:00"
-                                               }
+                  "shadow_cycle.tree2.8412":  {
+                                                  "cpu":  1.671875,
+                                                  "at":  "2026-12-08T07:20:09.7774907+01:00"
+                                              }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  89.8,
+    "free_gb":  85.8,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  49437,
+                   "free_phys_mb":  51983,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  27548,
-                                          "name":  "python.exe",
-                                          "commit_mb":  14226,
-                                          "rss_mb":  443
-                                      },
-                                      {
                                           "pid":  8248,
                                           "name":  "breadth_sweep.py",
-                                          "commit_mb":  9122,
-                                          "rss_mb":  151
+                                          "commit_mb":  9129,
+                                          "rss_mb":  153
                                       },
                                       {
                                           "pid":  19232,
                                           "name":  "alpha_breadth.py",
-                                          "commit_mb":  8690,
-                                          "rss_mb":  183
-                                      },
-                                      {
-                                          "pid":  28284,
-                                          "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  8437,
-                                          "rss_mb":  6408
+                                          "commit_mb":  8692,
+                                          "rss_mb":  471
                                       },
                                       {
                                           "pid":  2316,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  6453,
-                                          "rss_mb":  5235
+                                          "commit_mb":  7203,
+                                          "rss_mb":  5983
                                       },
                                       {
                                           "pid":  7388,
                                           "name":  "msedge.exe",
-                                          "commit_mb":  6426,
-                                          "rss_mb":  6348
+                                          "commit_mb":  6386,
+                                          "rss_mb":  6311
+                                      },
+                                      {
+                                          "pid":  10856,
+                                          "name":  "warm_gauntlet_cache.py",
+                                          "commit_mb":  5900,
+                                          "rss_mb":  4634
+                                      },
+                                      {
+                                          "pid":  31812,
+                                          "name":  "math_lab.py",
+                                          "commit_mb":  5346,
+                                          "rss_mb":  4682
                                       }
                                   ],
-                   "free_commit_mb":  104826
+                   "free_commit_mb":  132025
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-08T05:55:41.9784000Z"
+    "checked_at":  "2026-12-08T06:21:25.5899456Z"
 }
