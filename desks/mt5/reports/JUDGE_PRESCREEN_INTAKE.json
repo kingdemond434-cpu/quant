@@ -1,16 +1,16 @@
 {
  "schema": "judge_prescreen/1.3",
- "generated_at": "2026-12-09T19:24:18+00:00",
+ "generated_at": "2026-12-09T22:18:20+00:00",
  "mode": "SHADOW",
- "rows": 1570882,
- "rows_already_ruled_not_screened": 828702,
+ "rows": 1878899,
+ "rows_already_ruled_not_screened": 829076,
  "would_kill": {
-  "needs_data": 105,
+  "needs_data": 96,
   "chart_short": 0,
-  "sibling_dead": 211311
+  "sibling_dead": 292598
  },
- "would_kill_total": 211416,
- "would_kill_share": 0.134584,
+ "would_kill_total": 292694,
+ "would_kill_share": 0.15578,
  "removed_from_docket": 0,
  "holdout_sent_to_judge": 0,
  "rule_acts": {
@@ -21,25 +21,45 @@
  "sibling_k": 5,
  "sibling_canon_k": null,
  "sibling_would_kill_by_k": {
-  "5": 211311,
-  "10": 180934,
-  "20": 128964,
-  "40": 85202,
-  "80": 60343
+  "5": 292598,
+  "10": 254414,
+  "20": 187674,
+  "40": 131059,
+  "80": 87682
  },
- "ms_per_row": 0.40241,
- "seconds": 632.133,
+ "ms_per_row": 0.33205,
+ "seconds": 623.884,
  "samples": {
   "needs_data": [
+   {
+    "cell": "ADAUSD@M1.cot_positioning.p=051cbadb0b509566",
+    "missing_input": "cot_series:ADAUSD",
+    "why": "orthogonal_sweep._cot_frame('ADAUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+   },
    {
     "cell": "UK100@M30.cot_positioning.p=45d4f17b5d5fff12",
     "missing_input": "cot_series:UK100",
     "why": "orthogonal_sweep._cot_frame('UK100') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
+    "cell": "CHINAH@H4.cot_positioning.p=9b4b82fdb82f5834",
+    "missing_input": "cot_series:CHINAH",
+    "why": "orthogonal_sweep._cot_frame('CHINAH') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+   },
+   {
     "cell": "MATICUSD@H4.cot_positioning.p=9b4b82fdb82f5834",
     "missing_input": "cot_series:MATICUSD",
     "why": "orthogonal_sweep._cot_frame('MATICUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+   },
+   {
+    "cell": "EUSTX50@H4.cot_positioning.p=9b4b82fdb82f5834",
+    "missing_input": "cot_series:EUSTX50",
+    "why": "orthogonal_sweep._cot_frame('EUSTX50') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+   },
+   {
+    "cell": "AVAXUSD.cot_positioning.p=9887b09394cff192",
+    "missing_input": "cot_series:AVAXUSD",
+    "why": "orthogonal_sweep._cot_frame('AVAXUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
     "cell": "UK100@H4.cot_positioning.p=9b4b82fdb82f5834",
@@ -52,39 +72,14 @@
     "why": "orthogonal_sweep._cot_frame('CHINAH') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "SOLUSD@M1.cot_positioning.p=bfba9b894ef53525",
-    "missing_input": "cot_series:SOLUSD",
-    "why": "orthogonal_sweep._cot_frame('SOLUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "LNKUSD@H4.cot_positioning.p=9b4b82fdb82f5834",
+    "missing_input": "cot_series:LNKUSD",
+    "why": "orthogonal_sweep._cot_frame('LNKUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
-    "cell": "DOGEUSD@D1.cot_positioning.p=6c7f1c086527cd57",
-    "missing_input": "cot_series:DOGEUSD",
-    "why": "orthogonal_sweep._cot_frame('DOGEUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
-   },
-   {
-    "cell": "MATICUSD@M15.cot_positioning.p=ad6c16902f70c93a",
-    "missing_input": "cot_series:MATICUSD",
-    "why": "orthogonal_sweep._cot_frame('MATICUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
-   },
-   {
-    "cell": "SOLUSD@M5.cot_positioning.p=08bcd667ecb4f1cb",
-    "missing_input": "cot_series:SOLUSD",
-    "why": "orthogonal_sweep._cot_frame('SOLUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
-   },
-   {
-    "cell": "EUSTX50@M30.cot_positioning.p=f709104742e024ac",
-    "missing_input": "cot_series:EUSTX50",
-    "why": "orthogonal_sweep._cot_frame('EUSTX50') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
-   },
-   {
-    "cell": "LTCUSD.cot_positioning.p=911ab30193efef48",
-    "missing_input": "cot_series:LTCUSD",
-    "why": "orthogonal_sweep._cot_frame('LTCUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
-   },
-   {
-    "cell": "COFROB.cot_positioning.p=7fcc6daa7adf0887",
-    "missing_input": "cot_series:COFROB",
-    "why": "orthogonal_sweep._cot_frame('COFROB') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+    "cell": "XLMUSD@H4.cot_positioning.p=9b4b82fdb82f5834",
+    "missing_input": "cot_series:XLMUSD",
+    "why": "orthogonal_sweep._cot_frame('XLMUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
     "cell": "CHINAH@M30.cot_positioning.p=6c593827f292fca0",
@@ -95,6 +90,21 @@
     "cell": "E35.cot_positioning.p=4e3e7963cfc9ce12",
     "missing_input": "cot_series:E35",
     "why": "orthogonal_sweep._cot_frame('E35') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+   },
+   {
+    "cell": "NETH25.cot_positioning.p=f129905fad3b0725",
+    "missing_input": "cot_series:NETH25",
+    "why": "orthogonal_sweep._cot_frame('NETH25') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+   },
+   {
+    "cell": "DOTUSD.cot_positioning.p=1185fed40960ffe6",
+    "missing_input": "cot_series:DOTUSD",
+    "why": "orthogonal_sweep._cot_frame('DOTUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+   },
+   {
+    "cell": "NETH25.cot_positioning.p=761b129015e7ce2a",
+    "missing_input": "cot_series:NETH25",
+    "why": "orthogonal_sweep._cot_frame('NETH25') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
     "cell": "LTCUSD@M30.cot_positioning.p=6c593827f292fca0",
@@ -145,192 +155,182 @@
     "cell": "AVAXUSD@H4.cot_positioning.p=109e57df4ea5a5e1",
     "missing_input": "cot_series:AVAXUSD",
     "why": "orthogonal_sweep._cot_frame('AVAXUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
-   },
-   {
-    "cell": "HK50@H4.cot_positioning.p=dacecd7b2667b709",
-    "missing_input": "cot_series:HK50",
-    "why": "orthogonal_sweep._cot_frame('HK50') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
-   },
-   {
-    "cell": "GER40@H4.cot_positioning.p=dacecd7b2667b709",
-    "missing_input": "cot_series:GER40",
-    "why": "orthogonal_sweep._cot_frame('GER40') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    }
   ],
   "chart_short": [],
   "sibling_dead": [
    {
-    "cell": "EURCHF@H4.formula.p=9f6513a14a818c04",
-    "bucket": "EURCHF|H4|formula",
-    "named_cells": 20,
+    "cell": "NZDUSD@M5.cross_asset_residual.p=ecbf7c37eb892a29",
+    "bucket": "NZDUSD|M5|cross_asset_residual",
+    "named_cells": 81,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "EURCHF@H4.formula.p=c2155539104b3ba1",
-    "bucket": "EURCHF|H4|formula",
-    "named_cells": 20,
+    "cell": "NZDUSD@M30.cross_asset_residual.p=826796b0d1e2bd79",
+    "bucket": "NZDUSD|M30|cross_asset_residual",
+    "named_cells": 64,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "EURCHF@D1.formula.p=81f47acfa030c2a4",
-    "bucket": "EURCHF|D1|formula",
-    "named_cells": 15,
+    "cell": "NZDUSD@M30.cross_asset_residual.p=7609caaac5c36ada",
+    "bucket": "NZDUSD|M30|cross_asset_residual",
+    "named_cells": 64,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "XPBUSD@M5.formula.p=fa18a09277fc8e4e",
-    "bucket": "XPBUSD|M5|formula",
-    "named_cells": 765,
+    "cell": "NZDUSD@M5.cross_asset_residual.p=a2d2d43004402f9e",
+    "bucket": "NZDUSD|M5|cross_asset_residual",
+    "named_cells": 81,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "USDX@M5.formula.p=c25f5250915f8319",
-    "bucket": "USDX|M5|formula",
-    "named_cells": 209,
+    "cell": "NZDUSD@M5.cross_asset_residual.p=5c4eae0e92e37e2e",
+    "bucket": "NZDUSD|M5|cross_asset_residual",
+    "named_cells": 81,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDCHF@H4.formula.p=e563d32d3414c0d3",
-    "bucket": "AUDCHF|H4|formula",
-    "named_cells": 117,
+    "cell": "NZDUSD@M5.cross_asset_residual.p=6875de682fb3913a",
+    "bucket": "NZDUSD|M5|cross_asset_residual",
+    "named_cells": 81,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDCHF@H4.formula.p=a00f222b60a2742b",
-    "bucket": "AUDCHF|H4|formula",
-    "named_cells": 117,
+    "cell": "NZDUSD@M30.cross_asset_residual.p=f421ebbb48b2a526",
+    "bucket": "NZDUSD|M30|cross_asset_residual",
+    "named_cells": 64,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDCHF@H4.formula.p=c2155539104b3ba1",
-    "bucket": "AUDCHF|H4|formula",
-    "named_cells": 117,
+    "cell": "US2000@M30.cross_asset_residual.p=25ad6b44733dbd86",
+    "bucket": "US2000|M30|cross_asset_residual",
+    "named_cells": 79,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDCHF@H4.formula.p=8156716c8ccf1a52",
-    "bucket": "AUDCHF|H4|formula",
-    "named_cells": 117,
+    "cell": "USDX@M15.cross_asset_residual.p=5937977a4a5e6a6e",
+    "bucket": "USDX|M15|cross_asset_residual",
+    "named_cells": 76,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "XLMUSD@M5.formula.p=fa18a09277fc8e4e",
-    "bucket": "XLMUSD|M5|formula",
-    "named_cells": 751,
+    "cell": "USDX@M5.cross_asset_residual.p=9aed15588ce463eb",
+    "bucket": "USDX|M5|cross_asset_residual",
+    "named_cells": 72,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "XPBUSD@M15.exogenous_conditioner.p=674103a90d361586",
-    "bucket": "XPBUSD|M15|exogenous_conditioner",
-    "named_cells": 59,
+    "cell": "MATICUSD.cross_asset_residual.p=2d18078aedfc563e",
+    "bucket": "MATICUSD|H1|cross_asset_residual",
+    "named_cells": 64,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "XCUUSD@M5.exogenous_conditioner.p=c2d195cc13a21d09",
-    "bucket": "XCUUSD|M5|exogenous_conditioner",
-    "named_cells": 60,
+    "cell": "USDX@M15.cross_asset_residual.p=b56f57395011b63d",
+    "bucket": "USDX|M15|cross_asset_residual",
+    "named_cells": 76,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "XZNUSD@M30.exogenous_conditioner.p=0d14fde4300c6919",
-    "bucket": "XZNUSD|M30|exogenous_conditioner",
-    "named_cells": 37,
+    "cell": "USDX@M15.cross_asset_residual.p=c6add9c69a9b4983",
+    "bucket": "USDX|M15|cross_asset_residual",
+    "named_cells": 76,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "BNBUSD.exogenous_conditioner.p=32bb150eecc2fe78",
-    "bucket": "BNBUSD|H1|exogenous_conditioner",
-    "named_cells": 135,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "EURAUD@M30.exogenous_conditioner.p=231e04ecc69af576",
-    "bucket": "EURAUD|M30|exogenous_conditioner",
-    "named_cells": 47,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "EURCHF.exogenous_conditioner.p=1ac07dca4258aea2",
-    "bucket": "EURCHF|H1|exogenous_conditioner",
-    "named_cells": 153,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "LTCUSD@M15.exogenous_conditioner.p=d2eef9df76737329",
-    "bucket": "LTCUSD|M15|exogenous_conditioner",
-    "named_cells": 74,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "US2000.exogenous_conditioner.p=22b0563501da967f",
-    "bucket": "US2000|H1|exogenous_conditioner",
-    "named_cells": 170,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "WHEAT.exogenous_conditioner.p=244ac771c079e93b",
-    "bucket": "WHEAT|H1|exogenous_conditioner",
-    "named_cells": 266,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "XZNUSD@M30.exogenous_conditioner.p=87c17149a095062d",
-    "bucket": "XZNUSD|M30|exogenous_conditioner",
-    "named_cells": 37,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "BCHUSD.exogenous_conditioner.p=d2e69bbe6ea6f16a",
-    "bucket": "BCHUSD|H1|exogenous_conditioner",
-    "named_cells": 136,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "DOTUSD@M30.exogenous_conditioner.p=09dee2c3dd388161",
-    "bucket": "DOTUSD|M30|exogenous_conditioner",
+    "cell": "MATICUSD@M15.cross_asset_residual.p=a9f61ee9b4fc041c",
+    "bucket": "MATICUSD|M15|cross_asset_residual",
     "named_cells": 50,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "EURCHF.exogenous_conditioner.p=b96de5c858050563",
-    "bucket": "EURCHF|H1|exogenous_conditioner",
-    "named_cells": 153,
+    "cell": "MATICUSD@M15.cross_asset_residual.p=c4c2b78962cccbfd",
+    "bucket": "MATICUSD|M15|cross_asset_residual",
+    "named_cells": 50,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "EUSTX50.exogenous_conditioner.p=573d0f6a81d380b8",
-    "bucket": "EUSTX50|H1|exogenous_conditioner",
-    "named_cells": 157,
+    "cell": "USDX@M15.cross_asset_residual.p=2ed84cb68a6e7356",
+    "bucket": "USDX|M15|cross_asset_residual",
+    "named_cells": 76,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "HK50@M15.exogenous_conditioner.p=225f17406f7c7134",
-    "bucket": "HK50|M15|exogenous_conditioner",
-    "named_cells": 94,
+    "cell": "USDX@M5.cross_asset_residual.p=5524240ff5d4e629",
+    "bucket": "USDX|M5|cross_asset_residual",
+    "named_cells": 72,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "USDX@M5.cross_asset_residual.p=75dc4e7ac5781b91",
+    "bucket": "USDX|M5|cross_asset_residual",
+    "named_cells": 72,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "MATICUSD@M5.cross_asset_residual.p=58f36292833dfd47",
+    "bucket": "MATICUSD|M5|cross_asset_residual",
+    "named_cells": 59,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "US2000@M5.cross_asset_residual.p=e967a06f642dcd26",
+    "bucket": "US2000|M5|cross_asset_residual",
+    "named_cells": 75,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "USDX@M5.cross_asset_residual.p=f040e9eb8beebf6c",
+    "bucket": "USDX|M5|cross_asset_residual",
+    "named_cells": 72,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "MATICUSD@M5.cross_asset_residual.p=40786ee840144df9",
+    "bucket": "MATICUSD|M5|cross_asset_residual",
+    "named_cells": 59,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "US2000@M15.cross_asset_residual.p=69fd8037e7282e0f",
+    "bucket": "US2000|M15|cross_asset_residual",
+    "named_cells": 108,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "SUGARRAW@M15.cross_asset_residual.p=bf4c15ccfa3d88cc",
+    "bucket": "SUGARRAW|M15|cross_asset_residual",
+    "named_cells": 82,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "MATICUSD@M5.cross_asset_residual.p=ecbe82a8b2af51cf",
+    "bucket": "MATICUSD|M5|cross_asset_residual",
+    "named_cells": 59,
     "cleared_cells": 0,
     "k": 5
    }
@@ -339,7 +339,7 @@
  "missed_growth": [
   {
    "day": "2026-12-09",
-   "at": "2026-12-09T19:24:18+00:00",
+   "at": "2026-12-09T22:18:20+00:00",
    "rail": "judge_prescreen",
    "side": "cost",
    "kind": "opportunity_cost",
@@ -360,7 +360,7 @@
   },
   {
    "day": "2026-12-09",
-   "at": "2026-12-09T19:24:18+00:00",
+   "at": "2026-12-09T22:18:20+00:00",
    "rail": "judge_prescreen",
    "side": "gain",
    "kind": "compute_freed",
@@ -368,8 +368,8 @@
    "verdict": "MEASURED",
    "units": "judge build seconds freed (rows removed x measured judge seconds per cell)",
    "rows_removed": 0,
-   "seconds_per_cell": 0.07437709185570844,
-   "would_free_seconds_if_all_rules_acted": 15724.5
+   "seconds_per_cell": 0.07400707178685963,
+   "would_free_seconds_if_all_rules_acted": 21661.4
   }
  ],
  "note": "SHADOW records what each rule WOULD remove and removes nothing; every row still reaches the sealed judge. CANON (a code constant) removes only rules marked rule_acts, minus a 1-in-20 holdout, and only after a durable KILL."
