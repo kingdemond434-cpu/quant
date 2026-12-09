@@ -1,12 +1,12 @@
 {
- "at": "2026-12-09T03:22:31+00:00",
+ "at": "2026-12-09T03:34:53+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=540/1004, swarm=13/35, judge=55/98, allocator=21/32, execution=56/73, data=45/87, risk=13/25",
+   "why": "components with at least one measured scoreboard row: miners=540/1004, swarm=13/35, judge=54/98, allocator=21/32, execution=57/73, data=45/87, risk=13/25",
    "gap": null
   },
   {
@@ -36,14 +36,14 @@
   {
    "metric": "sweeper.component.judge",
    "value": {
-    "ok": 55,
-    "below": 36,
+    "ok": 54,
+    "below": 37,
     "unmeasured": 7
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "convert.cell_types_unsupported; judge.testable_share; verdicts_first_terminal.1h; convert.untestable_in; judge.idle_seconds_between_builds; judge.first_verdicts_per_build_hour",
-   "gap": 0.3673
+   "gap": 0.3776
   },
   {
    "metric": "sweeper.component.allocator",
@@ -60,14 +60,14 @@
   {
    "metric": "sweeper.component.execution",
    "value": {
-    "ok": 56,
-    "below": 6,
+    "ok": 57,
+    "below": 5,
     "unmeasured": 11
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "crowd.book_fresh; edges_live.e8; deploy.landing_latency; producer.release_identity; log_growth.ftmo.today; log_growth.e8.today",
-   "gap": 0.0822
+   "why": "deploy.release_accepted; crowd.book_fresh; producer.release_identity; log_growth.ftmo.today; log_growth.e8.today",
+   "gap": 0.0685
   },
   {
    "metric": "sweeper.component.data",
@@ -23714,7 +23714,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 18.6,
+   "value": 31.0,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -23754,7 +23754,7 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 3.1,
+   "value": 2.8,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",
