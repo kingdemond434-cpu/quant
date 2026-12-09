@@ -1,61 +1,61 @@
 {
- "at": "2026-12-09T17:49:22+00:00",
+ "at": "2026-12-09T18:19:22+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=587/1050, swarm=14/35, judge=60/102, allocator=23/33, execution=66/81, data=48/97, risk=12/27",
+   "why": "components with at least one measured scoreboard row: miners=591/1050, swarm=12/35, judge=58/102, allocator=22/33, execution=66/81, data=49/97, risk=12/27",
    "gap": null
   },
   {
    "metric": "sweeper.component.miners",
    "value": {
-    "ok": 587,
-    "below": 408,
+    "ok": 591,
+    "below": 404,
     "unmeasured": 55
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "compiler.forest_unprocessed; coverage_map.cross_asset.forests; coverage_map.discretionary.forests; coverage_map.flow.forests; coverage_map.microstructure.forests; coverage_map.seasonal.forests",
-   "gap": 0.3886
+   "gap": 0.3848
   },
   {
    "metric": "sweeper.component.swarm",
    "value": {
-    "ok": 14,
-    "below": 19,
+    "ok": 12,
+    "below": 21,
     "unmeasured": 2
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "coverage_map.macro.swarm; swarm.topics_covered_today; component.seat.agentrouter; component.seat.cerebras; component.seat.cohere; component.seat.gemini",
-   "gap": 0.5429
+   "why": "coverage_map.macro.swarm; swarm.topics_covered_today; watcher.Quant-SwarmSupervisor; component.task.Quant-SwarmSupervisor; component.seat.agentrouter; component.seat.cerebras",
+   "gap": 0.6
   },
   {
    "metric": "sweeper.component.judge",
    "value": {
-    "ok": 60,
-    "below": 35,
+    "ok": 58,
+    "below": 37,
     "unmeasured": 7
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "judge.testable_share; judge.idle_seconds_between_builds; judge.gate_verdict_digest_fresh_h; convert.untestable_in; convert.cell_types_unsupported; verdicts_first_terminal.1h",
-   "gap": 0.3431
+   "why": "verdicts_first_terminal.1h; judge.testable_share; judge.gate_verdict_digest_fresh_h; convert.untestable_in; convert.cell_types_unsupported; component.task.MT5-Convert",
+   "gap": 0.3627
   },
   {
    "metric": "sweeper.component.allocator",
    "value": {
-    "ok": 23,
-    "below": 7,
+    "ok": 22,
+    "below": 8,
     "unmeasured": 3
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "component.task.MT5-AllocatorFast; producer.allocator_join; producer.auto_research_allocator; producer.auto_run_allocation; producer.auto_run_allocator; producer.kelly_survival",
-   "gap": 0.2121
+   "why": "allocator.evolution; component.task.MT5-AllocatorFast; producer.allocator_join; producer.auto_research_allocator; producer.auto_run_allocation; producer.auto_run_allocator",
+   "gap": 0.2424
   },
   {
    "metric": "sweeper.component.execution",
@@ -72,14 +72,14 @@
   {
    "metric": "sweeper.component.data",
    "value": {
-    "ok": 48,
-    "below": 46,
+    "ok": 49,
+    "below": 45,
     "unmeasured": 3
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "coverage_map.alt_data.books; coverage_map.alt_data.copy_trade; coverage_map.alt_data.forests; coverage_map.alt_data.forums; coverage_map.alt_data.leaderboards; coverage_map.alt_data.papers",
-   "gap": 0.4742
+   "gap": 0.4639
   },
   {
    "metric": "sweeper.component.risk",
@@ -24501,7 +24501,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 26.4,
+   "value": 24.2,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -24520,16 +24520,16 @@
    "value": "168/168",
    "target": ">= 165/168 (rising)",
    "status": "OK",
-   "why": "by asset class: {'fx': 119, 'metals': 119, 'energy': 35, 'indices': 119, 'softs': 0, 'crypto': 168, 'equity': 0}; books {'e8': 143, 'ftmo': 68}",
+   "why": "by asset class: {'fx': 119, 'metals': 119, 'energy': 35, 'indices': 119, 'softs': 0, 'crypto': 168, 'equity': 0}; books {'e8': 102, 'ftmo': 72}",
    "gap": null
   },
   {
    "metric": "live_coverage.slots_traded_28d",
-   "value": "36/168",
+   "value": "37/168",
    "target": ">= 36/168 (rising)",
-   "status": "BELOW",
+   "status": "OK",
    "why": "slots with a realised live/prop trade entered in the last 28 d -- 'covered' above counts ARMED sleeves (an H1 scanner is armed every hour), this counts what actually traded",
-   "gap": 0.7857
+   "gap": null
   },
   {
    "metric": "live_coverage.thin_slots",
@@ -24541,7 +24541,7 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 2.0,
+   "value": 4.0,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",
