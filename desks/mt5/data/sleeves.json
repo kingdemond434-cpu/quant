@@ -283077,7 +283077,186 @@
       "cell_id_how": "unresolved: no certificate in the survivor store answers to this row",
       "canonical_identity": "xauusd|session_range_breakout|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+    },
+    {
+      "name": "XAUAUD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=asia_side_mode=revert_ttl_bars=8",
+      "symbol": "XAUAUD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 1.9h old and its admission scan 27.2h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T21:35:28+00:00",
+      "shadow_exp": -0.30766905141811707,
+      "family": "cross_asset_residual",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "XAUAUD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=asia_side_mode=revert_ttl_bars=8",
+      "sleeve_id": "4a81170fcc23fcad372b",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "beta_win": 240,
+        "entry_z": 2.5,
+        "factor_symbols": [
+          "USDZAR",
+          "USDJPY"
+        ],
+        "lookback": 240,
+        "session": "asia",
+        "side_mode": "revert",
+        "timeframe": "M15",
+        "ttl_bars": 8
+      },
+      "exec": "family_market",
+      "current_standby_reason": "no fresh dE[log W] measurement: the allocation is 1.9h old and its admission scan 27.2h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides.",
+      "current_standby_reason_at": "2026-12-09T21:35:42+00:00",
+      "cell_id": "XAUAUD@M15.cross_asset_residual.p=456c4c3c1308e75a",
+      "cert_key": "external.XAUAUD@M15.cross_asset_residual.p=456c4c3c1308e75a",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "XAUAUD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
+      "symbol": "XAUAUD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 1.9h old and its admission scan 27.2h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T21:35:29+00:00",
+      "shadow_exp": -0.3610942863224469,
+      "family": "cross_asset_residual",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "XAUAUD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
+      "sleeve_id": "24bdd298ab4e9a60270b",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "beta_win": 240,
+        "entry_z": 2.5,
+        "factor_symbols": [
+          "USDZAR",
+          "USDJPY"
+        ],
+        "lookback": 240,
+        "session": "ny",
+        "side_mode": "revert",
+        "timeframe": "M15",
+        "ttl_bars": 8
+      },
+      "exec": "family_market",
+      "current_standby_reason": "no fresh dE[log W] measurement: the allocation is 1.9h old and its admission scan 27.2h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides.",
+      "current_standby_reason_at": "2026-12-09T21:35:42+00:00",
+      "cell_id": "XAUAUD@M15.cross_asset_residual.p=0cc427ddfd20f447",
+      "cert_key": "external.XAUAUD@M15.cross_asset_residual.p=0cc427ddfd20f447",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "XAUAUD.cross_asset_residual.asia@M30#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
+      "symbol": "XAUAUD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 1.9h old and its admission scan 27.2h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T21:35:29+00:00",
+      "shadow_exp": -0.2248313145559433,
+      "family": "cross_asset_residual",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "XAUAUD.cross_asset_residual.asia@M30#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
+      "sleeve_id": "749c0d91a73427ec580d",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "beta_win": 240,
+        "entry_z": 2.0,
+        "factor_symbols": [
+          "NZDUSD",
+          "USDHUF"
+        ],
+        "lookback": 240,
+        "session": "ny",
+        "side_mode": "revert",
+        "timeframe": "M30",
+        "ttl_bars": 8
+      },
+      "exec": "family_market",
+      "current_standby_reason": "no fresh dE[log W] measurement: the allocation is 1.9h old and its admission scan 27.2h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides.",
+      "current_standby_reason_at": "2026-12-09T21:35:42+00:00",
+      "cell_id": "XAUAUD@M30.cross_asset_residual.p=994638ee9bb08b37",
+      "cert_key": "external.XAUAUD@M30.cross_asset_residual.p=994638ee9bb08b37",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "XAUAUD.cross_asset_residual.asia@M30#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
+      "symbol": "XAUAUD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "",
+        "why": "no fresh dE[log W] measurement: the allocation is 1.9h old and its admission scan 27.2h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T21:35:32+00:00",
+      "shadow_exp": -0.24088993990269328,
+      "family": "cross_asset_residual",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "XAUAUD.cross_asset_residual.asia@M30#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
+      "sleeve_id": "405a4940997fca6ace48",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "beta_win": 240,
+        "entry_z": 2.5,
+        "factor_symbols": [
+          "USDZAR",
+          "USDJPY"
+        ],
+        "lookback": 240,
+        "session": "ny",
+        "side_mode": "revert",
+        "timeframe": "M30",
+        "ttl_bars": 8
+      },
+      "exec": "family_market",
+      "current_standby_reason": "no fresh dE[log W] measurement: the allocation is 1.9h old and its admission scan 27.2h old (max 26h): it describes a book that no longer exists, so it may not price capital. Nothing is added and nothing is removed -- the row and its clock stand and the next allocator pass decides.",
+      "current_standby_reason_at": "2026-12-09T21:35:42+00:00",
+      "cell_id": "XAUAUD@M30.cross_asset_residual.p=6f7e685b11cb2ccf",
+      "cert_key": "external.XAUAUD@M30.cross_asset_residual.p=6f7e685b11cb2ccf",
+      "cell_id_how": "forward clock key"
     }
-  ],
-  "identity_stamped_at": "2026-12-09T21:30:15+00:00"
+  ]
 }
