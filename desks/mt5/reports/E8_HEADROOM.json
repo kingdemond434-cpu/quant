@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-09T00:33:00.842232+00:00",
+ "generated_utc": "2026-12-09T02:41:18.207617+00:00",
  "report_only": true,
  "rule": "RED when any scenario's worst case exceeds E8's daily drawdown; UNMEASURED (never GREEN) while any scenario is UNMEASURED; nothing here sizes, vetoes or places an order, and no execution code reads this file",
  "flag": "UNMEASURED",
@@ -70,7 +70,7 @@
    "status": "ARTIFACT_PROXY",
    "mean_slip_r": 0.0017761923526437616,
    "n_matched": 255,
-   "at": "2026-12-08T01:07:15+00:00",
+   "at": "2026-12-09T00:58:27+00:00",
    "why": "markout.json mean_slip_r is a unit artifact (markout.py:344-349 divides a price slip by account-money risk; 96% of it from a single fill; true ~+0.006R per trade, reports/markout_2026-10-20/README.md). Shown for reference only; never counted"
   }
  },
