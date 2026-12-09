@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T03:49:34+00:00",
+ "at": "2026-12-09T03:56:46+00:00",
  "schema": 1,
  "scoreboard": {
   "at": "2026-12-09T03:42:28+00:00",
@@ -698,21 +698,27 @@
  ],
  "errors_and_stale": [
   {
+   "key": "row:deploy.release_accepted",
+   "component": "execution",
+   "what": "deploy.release_accepted = false (target True)",
+   "elog_bp_day": 29.94
+  },
+  {
    "key": "row:box.disk_queue",
    "component": "risk",
-   "what": "box.disk_queue = {\"now\": 169.0353, \"mean_5m\": 50.064, \"p95_5m\": 148.9635, \"max_1h\": 2286.092, \"sec_per_xfer_5m\": 0.045, \"xfers_per_s_5m\": (target <= 4.0 (5-min ",
+   "what": "box.disk_queue = {\"now\": 31.5936, \"mean_5m\": 38.541, \"p95_5m\": 80.4205, \"max_1h\": 2286.092, \"sec_per_xfer_5m\": 0.045, \"xfers_per_s_5m\": 8 (target <= 4.0 (5-min ",
    "elog_bp_day": 24.95
   },
   {
    "key": "row:box.reserved_cores_busy_pct",
    "component": "allocator",
-   "what": "box.reserved_cores_busy_pct = {\"reserved\": [0, 1], \"busy_pct_5m\": 99.2, \"allocator_cores_busy_pct_5m\": 100.0, \"enabled\": true} (target < 80.0% (5-min mean))",
-   "elog_bp_day": 19.16
+   "what": "box.reserved_cores_busy_pct = {\"reserved\": [0, 1], \"busy_pct_5m\": 100.0, \"allocator_cores_busy_pct_5m\": 100.0, \"enabled\": true} (target < 80.0% (5-min mean))",
+   "elog_bp_day": 19.96
   },
   {
    "key": "row:crowd.book_fresh",
    "component": "execution",
-   "what": "crowd.book_fresh = \"304 min\" (target < 2 h)",
+   "what": "crowd.book_fresh = \"313 min\" (target < 2 h)",
    "elog_bp_day": 17.96
   },
   {
@@ -724,7 +730,7 @@
   {
    "key": "disk:free",
    "component": "risk",
-   "what": "disk free 10.77% < 15%",
+   "what": "disk free 10.73% < 15%",
    "elog_bp_day": 14.94
   },
   {
@@ -772,8 +778,8 @@
   {
    "key": "row:judge.build_core_utilisation",
    "component": "judge",
-   "what": "judge.build_core_utilisation = 0.3026 (target 0.95)",
-   "elog_bp_day": 10.2
+   "what": "judge.build_core_utilisation = 0.3095 (target 0.95)",
+   "elog_bp_day": 10.09
   },
   {
    "key": "row:allocator.world_sanity",
@@ -839,12 +845,6 @@
    "key": "task:MT5-Convert",
    "component": "judge",
    "what": "MT5-Convert last result 1",
-   "elog_bp_day": 8.91
-  },
-  {
-   "key": "task:MT5-MergeDocket",
-   "component": "judge",
-   "what": "MT5-MergeDocket last result 75",
    "elog_bp_day": 8.91
   }
  ],

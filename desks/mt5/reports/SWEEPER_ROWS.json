@@ -1,12 +1,12 @@
 {
- "at": "2026-12-09T03:51:48+00:00",
+ "at": "2026-12-09T03:58:48+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=539/1004, swarm=13/35, judge=55/98, allocator=21/32, execution=57/73, data=45/87, risk=13/25",
+   "why": "components with at least one measured scoreboard row: miners=539/1004, swarm=13/35, judge=55/98, allocator=22/32, execution=58/73, data=45/87, risk=13/25",
    "gap": null
   },
   {
@@ -48,9 +48,9 @@
   {
    "metric": "sweeper.component.allocator",
    "value": {
-    "ok": 21,
+    "ok": 22,
     "below": 7,
-    "unmeasured": 4
+    "unmeasured": 3
    },
    "target": "0 below",
    "status": "BELOW",
@@ -60,14 +60,14 @@
   {
    "metric": "sweeper.component.execution",
    "value": {
-    "ok": 57,
-    "below": 5,
+    "ok": 58,
+    "below": 4,
     "unmeasured": 11
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "deploy.release_accepted; crowd.book_fresh; producer.release_identity; log_growth.ftmo.today; log_growth.e8.today",
-   "gap": 0.0685
+   "why": "crowd.book_fresh; producer.release_identity; log_growth.ftmo.today; log_growth.e8.today",
+   "gap": 0.0548
   },
   {
    "metric": "sweeper.component.data",
@@ -23714,7 +23714,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 47.9,
+   "value": 54.9,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -23733,7 +23733,7 @@
    "value": "168/168",
    "target": ">= 165/168 (rising)",
    "status": "OK",
-   "why": "by asset class: {'fx': 119, 'metals': 119, 'energy': 0, 'indices': 119, 'softs': 0, 'crypto': 168, 'equity': 0}; books {'e8': 90, 'ftmo': 104}",
+   "why": "by asset class: {'fx': 119, 'metals': 119, 'energy': 0, 'indices': 119, 'softs': 0, 'crypto': 168, 'equity': 0}; books {'e8': 90, 'ftmo': 98}",
    "gap": null
   },
   {
@@ -23754,7 +23754,7 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 2.2,
+   "value": 2.0,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",
