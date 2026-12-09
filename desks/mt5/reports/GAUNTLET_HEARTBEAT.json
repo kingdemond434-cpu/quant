@@ -3,47 +3,63 @@
  "create_time": 1796840856.3309922,
  "status": "RUNNING",
  "started_utc": "2026-12-09T18:27:39+00:00",
- "beat_utc": "2026-12-09T19:37:31+00:00",
- "beats": 138,
+ "beat_utc": "2026-12-09T19:50:09+00:00",
+ "beats": 163,
  "beat_every_s": 30.0,
- "phase": "build_shards",
- "phase_started_utc": "2026-12-09T18:41:00+00:00",
- "phase_elapsed_s": 3390.2,
+ "phase": "rule_shards",
+ "phase_started_utc": "2026-12-09T19:49:56+00:00",
+ "phase_elapsed_s": 12.3,
  "phases_done": {
   "plan": 771.8,
-  "prewarm": 0.5
+  "prewarm": 0.5,
+  "build_shards": 4089.5,
+  "collect_and_cut": 46.4
  },
  "deadlines": {
   "kind": "SLOW thresholds (amber, never a kill); only no_progress_s kills",
   "run_s": 64800.0,
   "run_deadline_utc": "2026-12-10T12:27:39+00:00",
-  "phase_s": 64800.0,
-  "phase_deadline_utc": "2026-12-10T12:41:00+00:00",
+  "phase_s": 3600.0,
+  "phase_deadline_utc": "2026-12-09T20:49:56+00:00",
   "no_progress_s": 1800.0,
   "consecutive_stalls": 0
  },
  "run_deadline_utc": "2026-12-10T12:27:39+00:00",
  "slow": [],
  "shards": {
-  "phase": "build",
+  "phase": "rule",
   "total": 15,
-  "done": 11,
+  "done": 0,
   "failed": 0,
-  "running": 4,
+  "running": 2,
   "stalled": 0,
   "slow": 0,
   "retrying": 0,
-  "shard_slow_s": 42781.5,
+  "shard_slow_s": 1800.0,
   "shard_idle_kill_s": 1800.0,
-  "wave_started_utc": "2026-12-09T18:41:02+00:00"
+  "wave_started_utc": "2026-12-09T19:49:57+00:00",
+  "admission": {
+   "floor": 5,
+   "widest": 5,
+   "last": {
+    "running": 5,
+    "available_mb": 26352.8,
+    "wave_rss_mb": 9655.7,
+    "estimate_mb": 4716.8,
+    "estimate_basis": "this_wave_peak_x_margin",
+    "room_mb": -15875.8,
+    "reserve_mb": 9829.8,
+    "admitted": false
+   }
+  }
  },
  "tree": {
-  "procs": 20,
-  "rss_mb": 16501.3,
-  "cpu_s": 4543.6
+  "procs": 16,
+  "rss_mb": 9574.1,
+  "cpu_s": 2159.7
  },
  "progress": "MEASURED",
- "last_progress_utc": "2026-12-09T19:37:31+00:00",
+ "last_progress_utc": "2026-12-09T19:50:09+00:00",
  "idle_s": 0.0,
  "progress_gaps": 0
 }
