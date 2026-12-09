@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:16:56.212447+00:00",
+ "updated": "2026-12-09T02:16:40.852900+00:00",
  "cadence": {
   "interval_s": 3600,
   "max_age_h": 6.0,
@@ -14,12 +14,12 @@
     "route": "bls",
     "native": "CES0000000001",
     "publisher": "US BLS (CES)",
-    "status": "UNMEASURED",
-    "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt answered HTML (text/html)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
+    "status": "BLOCKED_AUTH",
+    "reason": "BLOCKED_AUTH:BLS_API_KEY (no value under any registered name)",
     "fetched_at": null
    },
-   "status": "UNMEASURED",
-   "reason": "UNMEASURED: robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt answered HTML (text/html)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass"
+   "status": "BLOCKED_AUTH",
+   "reason": "BLOCKED_AUTH: BLOCKED_AUTH:BLS_API_KEY (no value under any registered name)"
   },
   "UNRATE": {
    "series": "UNRATE",
@@ -28,12 +28,12 @@
     "route": "bls",
     "native": "LNS14000000",
     "publisher": "US BLS (CPS)",
-    "status": "UNMEASURED",
-    "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt answered HTML (text/html)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
+    "status": "BLOCKED_AUTH",
+    "reason": "BLOCKED_AUTH:BLS_API_KEY (no value under any registered name)",
     "fetched_at": null
    },
-   "status": "UNMEASURED",
-   "reason": "UNMEASURED: robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt answered HTML (text/html)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass"
+   "status": "BLOCKED_AUTH",
+   "reason": "BLOCKED_AUTH: BLOCKED_AUTH:BLS_API_KEY (no value under any registered name)"
   },
   "INDPRO": {
    "series": "INDPRO",
@@ -84,12 +84,12 @@
     "route": "bls",
     "native": "CUSR0000SA0",
     "publisher": "US BLS (CPI-U SA)",
-    "status": "UNMEASURED",
-    "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt answered HTML (text/html)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
+    "status": "BLOCKED_AUTH",
+    "reason": "BLOCKED_AUTH:BLS_API_KEY (no value under any registered name)",
     "fetched_at": null
    },
-   "status": "UNMEASURED",
-   "reason": "UNMEASURED: robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt answered HTML (text/html)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass"
+   "status": "BLOCKED_AUTH",
+   "reason": "BLOCKED_AUTH: BLOCKED_AUTH:BLS_API_KEY (no value under any registered name)"
   },
   "CPILFESL": {
    "series": "CPILFESL",
@@ -98,12 +98,12 @@
     "route": "bls",
     "native": "CUSR0000SA0L1E",
     "publisher": "US BLS (CPI-U core SA)",
-    "status": "UNMEASURED",
-    "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt answered HTML (text/html)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
+    "status": "BLOCKED_AUTH",
+    "reason": "BLOCKED_AUTH:BLS_API_KEY (no value under any registered name)",
     "fetched_at": null
    },
-   "status": "UNMEASURED",
-   "reason": "UNMEASURED: robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt answered HTML (text/html)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass"
+   "status": "BLOCKED_AUTH",
+   "reason": "BLOCKED_AUTH: BLOCKED_AUTH:BLS_API_KEY (no value under any registered name)"
   },
   "T10YIE": {
    "series": "T10YIE",
@@ -450,8 +450,8 @@
  },
  "sources": {
   "bls": {
-   "status": "UNMEASURED",
-   "reason": "robots: robots.txt unreadable (ROBOTS_UNREAD: robots.txt answered HTML (text/html)) -- UNMEASURED, and unread robots are not permission: not fetched this pass, asked again next pass",
+   "status": "BLOCKED_AUTH",
+   "reason": "BLOCKED_AUTH:BLS_API_KEY (no value under any registered name)",
    "fetched_at": null,
    "series": [
     "PAYEMS",

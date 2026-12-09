@@ -1,23 +1,23 @@
 {
- "at": "2026-12-09T02:00:29+00:00",
- "heavy": true,
+ "at": "2026-12-09T02:19:22+00:00",
+ "heavy": false,
  "components": {
   "miners": {
    "total": 1004,
-   "ok": 546,
-   "below": 404,
-   "unmeasured": 54
+   "ok": 536,
+   "below": 413,
+   "unmeasured": 55
   },
   "swarm": {
    "total": 35,
-   "ok": 10,
-   "below": 22,
+   "ok": 11,
+   "below": 21,
    "unmeasured": 3
   },
   "judge": {
    "total": 98,
-   "ok": 56,
-   "below": 35,
+   "ok": 51,
+   "below": 40,
    "unmeasured": 7
   },
   "allocator": {
@@ -28,27 +28,27 @@
   },
   "execution": {
    "total": 73,
-   "ok": 55,
-   "below": 7,
+   "ok": 50,
+   "below": 12,
    "unmeasured": 11
   },
   "data": {
    "total": 87,
-   "ok": 44,
-   "below": 40,
+   "ok": 42,
+   "below": 42,
    "unmeasured": 3
   },
   "risk": {
    "total": 26,
-   "ok": 11,
-   "below": 9,
+   "ok": 10,
+   "below": 10,
    "unmeasured": 6
   },
   "ops": {
-   "total": 674,
-   "ok": 217,
-   "below": 159,
-   "unmeasured": 298
+   "total": 675,
+   "ok": 211,
+   "below": 164,
+   "unmeasured": 300
   }
  },
  "providers": {
@@ -206,1033 +206,6 @@
    "repair": "kept disabled on terms"
   }
  },
- "coverage_map": {
-  "cells": {
-   "stat": {
-    "books": {
-     "candidates_day": 58,
-     "tests_day": 72.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "OK"
-    },
-    "forums": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "youtube": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "papers": {
-     "candidates_day": 47,
-     "tests_day": 161.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "OK"
-    },
-    "leaderboards": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "forests": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "copy_trade": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "swarm": {
-     "candidates_day": 515,
-     "tests_day": 2139.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "OK"
-    }
-   },
-   "macro": {
-    "books": {
-     "candidates_day": 26,
-     "tests_day": 54.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "OK"
-    },
-    "forums": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "youtube": {
-     "candidates_day": 4800,
-     "tests_day": 2270.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "OK"
-    },
-    "papers": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "leaderboards": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "forests": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "copy_trade": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "swarm": {
-     "candidates_day": 1,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    }
-   },
-   "flow": {
-    "books": {
-     "candidates_day": 18,
-     "tests_day": 5.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "OK"
-    },
-    "forums": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "youtube": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "papers": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "leaderboards": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "forests": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "copy_trade": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "swarm": {
-     "candidates_day": 138,
-     "tests_day": 424.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "OK"
-    }
-   },
-   "seasonal": {
-    "books": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "forums": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "youtube": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "papers": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "leaderboards": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "forests": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "copy_trade": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "swarm": {
-     "candidates_day": 901,
-     "tests_day": 2444.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "OK"
-    }
-   },
-   "cross_asset": {
-    "books": {
-     "candidates_day": 42,
-     "tests_day": 489.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "OK"
-    },
-    "forums": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "youtube": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "papers": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "leaderboards": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "forests": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "copy_trade": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "swarm": {
-     "candidates_day": 202,
-     "tests_day": 197.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "OK"
-    }
-   },
-   "microstructure": {
-    "books": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "forums": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "youtube": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "papers": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "leaderboards": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "forests": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "copy_trade": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "swarm": {
-     "candidates_day": 192,
-     "tests_day": 584.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "OK"
-    }
-   },
-   "alt_data": {
-    "books": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "forums": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "youtube": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "papers": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "leaderboards": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "forests": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "copy_trade": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "swarm": {
-     "candidates_day": 46,
-     "tests_day": 456.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "OK"
-    }
-   },
-   "discretionary": {
-    "books": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "forums": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "youtube": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "papers": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "leaderboards": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "forests": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "copy_trade": {
-     "candidates_day": 0,
-     "tests_day": 0.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "BELOW"
-    },
-    "swarm": {
-     "candidates_day": 216,
-     "tests_day": 902.0,
-     "floor": {
-      "candidates_day": 1,
-      "tests_day": 1
-     },
-     "status": "OK"
-    }
-   }
-  },
-  "below": [
-   {
-    "edge": "stat",
-    "source": "forums"
-   },
-   {
-    "edge": "stat",
-    "source": "youtube"
-   },
-   {
-    "edge": "stat",
-    "source": "leaderboards"
-   },
-   {
-    "edge": "stat",
-    "source": "forests"
-   },
-   {
-    "edge": "stat",
-    "source": "copy_trade"
-   },
-   {
-    "edge": "macro",
-    "source": "forums"
-   },
-   {
-    "edge": "macro",
-    "source": "papers"
-   },
-   {
-    "edge": "macro",
-    "source": "leaderboards"
-   },
-   {
-    "edge": "macro",
-    "source": "forests"
-   },
-   {
-    "edge": "macro",
-    "source": "copy_trade"
-   },
-   {
-    "edge": "macro",
-    "source": "swarm"
-   },
-   {
-    "edge": "flow",
-    "source": "forums"
-   },
-   {
-    "edge": "flow",
-    "source": "youtube"
-   },
-   {
-    "edge": "flow",
-    "source": "papers"
-   },
-   {
-    "edge": "flow",
-    "source": "leaderboards"
-   },
-   {
-    "edge": "flow",
-    "source": "forests"
-   },
-   {
-    "edge": "flow",
-    "source": "copy_trade"
-   },
-   {
-    "edge": "seasonal",
-    "source": "books"
-   },
-   {
-    "edge": "seasonal",
-    "source": "forums"
-   },
-   {
-    "edge": "seasonal",
-    "source": "youtube"
-   },
-   {
-    "edge": "seasonal",
-    "source": "papers"
-   },
-   {
-    "edge": "seasonal",
-    "source": "leaderboards"
-   },
-   {
-    "edge": "seasonal",
-    "source": "forests"
-   },
-   {
-    "edge": "seasonal",
-    "source": "copy_trade"
-   },
-   {
-    "edge": "cross_asset",
-    "source": "forums"
-   },
-   {
-    "edge": "cross_asset",
-    "source": "youtube"
-   },
-   {
-    "edge": "cross_asset",
-    "source": "papers"
-   },
-   {
-    "edge": "cross_asset",
-    "source": "leaderboards"
-   },
-   {
-    "edge": "cross_asset",
-    "source": "forests"
-   },
-   {
-    "edge": "cross_asset",
-    "source": "copy_trade"
-   },
-   {
-    "edge": "microstructure",
-    "source": "books"
-   },
-   {
-    "edge": "microstructure",
-    "source": "forums"
-   },
-   {
-    "edge": "microstructure",
-    "source": "youtube"
-   },
-   {
-    "edge": "microstructure",
-    "source": "papers"
-   },
-   {
-    "edge": "microstructure",
-    "source": "leaderboards"
-   },
-   {
-    "edge": "microstructure",
-    "source": "forests"
-   },
-   {
-    "edge": "microstructure",
-    "source": "copy_trade"
-   },
-   {
-    "edge": "alt_data",
-    "source": "books"
-   },
-   {
-    "edge": "alt_data",
-    "source": "forums"
-   },
-   {
-    "edge": "alt_data",
-    "source": "youtube"
-   },
-   {
-    "edge": "alt_data",
-    "source": "papers"
-   },
-   {
-    "edge": "alt_data",
-    "source": "leaderboards"
-   },
-   {
-    "edge": "alt_data",
-    "source": "forests"
-   },
-   {
-    "edge": "alt_data",
-    "source": "copy_trade"
-   },
-   {
-    "edge": "discretionary",
-    "source": "books"
-   },
-   {
-    "edge": "discretionary",
-    "source": "forums"
-   },
-   {
-    "edge": "discretionary",
-    "source": "youtube"
-   },
-   {
-    "edge": "discretionary",
-    "source": "papers"
-   },
-   {
-    "edge": "discretionary",
-    "source": "leaderboards"
-   },
-   {
-    "edge": "discretionary",
-    "source": "forests"
-   },
-   {
-    "edge": "discretionary",
-    "source": "copy_trade"
-   }
-  ],
-  "unattributed_tests": 70075,
-  "unmapped_candidates": 40622
- },
- "producers": {
-  "producers": 1116,
-  "counts": {
-   "OK": 589,
-   "STALE": 120,
-   "DEAD": 121,
-   "ERROR": 44,
-   "TIMEOUT": 135,
-   "SILENT": 23,
-   "NO_INPUT": 1,
-   "RETIRED": 9,
-   "NO_CONTRACT": 74
-  },
-  "started_now": 2,
-  "census_missing": 0,
-  "heartbeat_at": "2026-12-09T01:54:46+00:00"
- },
- "coverage": {
-  "stat": {
-   "sources_live": 18,
-   "sources": [
-    "alpha_evolution",
-    "alphagen_factory",
-    "card_explosion",
-    "descendants",
-    "evolution",
-    "factor_residual",
-    "formula_library",
-    "gplearn_factory",
-    "joint_evolution",
-    "mathlab",
-    "physics_lab",
-    "quantconnect"
-   ],
-   "ideas_24h": 542,
-   "tests_24h": 22687,
-   "lenses": 11,
-   "empty_cells": []
-  },
-  "macro": {
-   "sources_live": 10,
-   "sources": [
-    "bis_speeches",
-    "central_banks",
-    "earnings",
-    "event_graph",
-    "event_response_atlas",
-    "event_surprise",
-    "ff_calendar_vintage",
-    "macro_state_engine",
-    "sec_edgar",
-    "world"
-   ],
-   "ideas_24h": 1,
-   "tests_24h": 4351,
-   "lenses": 42,
-   "empty_cells": []
-  },
-  "flow": {
-   "sources_live": 4,
-   "sources": [
-    "broker_swaps",
-    "cot",
-    "options_flow",
-    "plumbing"
-   ],
-   "ideas_24h": 140,
-   "tests_24h": 3777,
-   "lenses": 28,
-   "empty_cells": []
-  },
-  "seasonal": {
-   "sources_live": 3,
-   "sources": [
-    "feed_clock_lab",
-    "seasonality",
-    "session_structure"
-   ],
-   "ideas_24h": 947,
-   "tests_24h": 6162,
-   "lenses": 62,
-   "empty_cells": []
-  },
-  "cross_asset": {
-   "sources_live": 3,
-   "sources": [
-    "asia_endpoints",
-    "correlations",
-    "index_discovery"
-   ],
-   "ideas_24h": 202,
-   "tests_24h": 8480,
-   "lenses": 74,
-   "empty_cells": []
-  },
-  "microstructure": {
-   "sources_live": 2,
-   "sources": [
-    "dislocation_lab",
-    "microstructure"
-   ],
-   "ideas_24h": 202,
-   "tests_24h": 3029,
-   "lenses": 89,
-   "empty_cells": []
-  },
-  "alt_data": {
-   "sources_live": 14,
-   "sources": [
-    "aaii",
-    "academic",
-    "arxiv_qfin",
-    "asia",
-    "asia_markets",
-    "china",
-    "fear_greed",
-    "github",
-    "github_topics",
-    "google_trends",
-    "investing",
-    "korea"
-   ],
-   "ideas_24h": 53,
-   "tests_24h": 11553,
-   "lenses": 35,
-   "empty_cells": []
-  },
-  "discretionary_ict": {
-   "sources_live": 13,
-   "sources": [
-    "forexfactory",
-    "forexpeacearmy",
-    "forextsd_cdx",
-    "fund_playbook",
-    "mql5",
-    "mql_code_github",
-    "quant_se",
-    "reddit",
-    "tradingview",
-    "tradingview_scripts",
-    "understanding_seat",
-    "video_anchor_exit"
-   ],
-   "ideas_24h": 230,
-   "tests_24h": 14926,
-   "lenses": 5,
-   "empty_cells": []
-  },
-  "copy_trade": {
-   "sources_live": 8,
-   "sources": [
-    "collective2",
-    "darwinex",
-    "fxblue",
-    "mql5_signals",
-    "mql5_survivors",
-    "myfxbook_outlook",
-    "propfirm_boards",
-    "regional_survivors"
-   ],
-   "ideas_24h": 0,
-   "tests_24h": 0,
-   "lenses": 8,
-   "empty_cells": [
-    "ideas_24h",
-    "tests_24h"
-   ]
-  },
-  "onion": {
-   "sources_live": 0,
-   "sources": [],
-   "ideas_24h": 0,
-   "tests_24h": 0,
-   "lenses": 1,
-   "empty_cells": [
-    "sources_live",
-    "ideas_24h",
-    "tests_24h"
-   ]
-  }
- },
- "evolution": {
-  "round": 100,
-  "families": 12,
-  "variants": 216,
-  "retired_total": 0,
-  "retired": []
- },
- "lenses": {
-  "active": 1300,
-  "retired_now": [],
-  "bred_now": [],
-  "added_now": [],
-  "edge_types_with_lens": [
-   "alt_data",
-   "copy_trade",
-   "cross_asset",
-   "discretionary_ict",
-   "flow",
-   "macro",
-   "microstructure",
-   "onion",
-   "seasonal",
-   "stat"
-  ]
- },
- "plans": {
-  "total": 2388,
-  "probed": 253,
-  "meeting_floor": 212
- },
- "focus": [
-  "copy_trade",
-  "onion",
-  "stat",
-  "macro",
-  "flow",
-  "seasonal",
-  "cross_asset",
-  "microstructure",
-  "alt_data",
-  "discretionary_ict"
- ],
  "fixers": {
   "coverage_pct": 100.0,
   "covered": 59,
@@ -1241,7 +214,6 @@
    "alloc.overlaps",
    "code.cim",
    "data.feeds",
-   "deploy.live",
    "deploy.resign_livelock",
    "disk.c",
    "judge.compiler",
@@ -1255,26 +227,27 @@
    "producers.source_civ",
    "producers.swarm",
    "relay.rebase",
+   "session.main",
    "tasks.failing",
    "tasks.hung"
   ],
-  "unknown_failures_24h": 501
+  "unknown_failures_24h": 500
  },
  "digest_top": [
   {
    "key": "row:box.disk_queue",
    "component": "risk",
-   "what": "box.disk_queue = {\"now\": 73.9269, \"mean_5m\": 87.459, \"p95_5m\": 222.1101, \"max_1h\": 319.87, \"sec_per_xfer_5m\": 0.056, \"xfers_per_s_5m\": 16 (target <= 4.0 (5-min ",
-   "why": "ALARM: queue 87.459 > 4.0",
+   "what": "box.disk_queue = {\"now\": 86.1506, \"mean_5m\": 79.65, \"p95_5m\": 251.5673, \"max_1h\": 528.977, \"sec_per_xfer_5m\": 0.095, \"xfers_per_s_5m\": 82 (target <= 4.0 (5-min ",
+   "why": "ALARM: queue 79.65 > 4.0",
    "repair": "Claude fix runs: 5",
    "elog_bp_day": 24.95,
    "detector": "watchdog:row",
-   "first_seen": "2026-12-08T21:15:53+00:00"
+   "first_seen": "2026-12-09T02:10:58+00:00"
   },
   {
    "key": "row:decay.columns_covered",
    "component": "execution",
-   "what": "decay.columns_covered = {\"prop\": 61, \"prop_live\": 164, \"fusion_decay_monitor\": 1232} (target every live prop column)",
+   "what": "decay.columns_covered = {\"prop\": 61, \"prop_live\": 164, \"fusion_decay_monitor\": 1234} (target every live prop column)",
    "why": "uncovered: ['AUDCAD_formula_asia', 'AUDUSD_entry_conditioned_asia', 'BTCUSD_cross_asset_residual_asia', 'CHFJPY_overnight_gap_decay_asia', 'EURCHF_entry_conditioned_asia', 'EURCHF_formula_asia']",
    "repair": "watchdog restarts exhausted or not applicable",
    "elog_bp_day": 18.8,
@@ -1284,22 +257,12 @@
   {
    "key": "row:crowd.book_fresh",
    "component": "execution",
-   "what": "crowd.book_fresh = \"202 min\" (target < 2 h)",
+   "what": "crowd.book_fresh = \"220 min\" (target < 2 h)",
    "why": "MT5-Crowd stalled",
    "repair": "watchdog restarts exhausted or not applicable",
    "elog_bp_day": 17.96,
    "detector": "watchdog:row",
    "first_seen": "2026-12-09T00:47:52+00:00"
-  },
-  {
-   "key": "task:QuantDeploy-Live",
-   "component": "execution",
-   "what": "QuantDeploy-Live last result 1",
-   "why": "excluded from automatic restarts (terminal/deploy/retired); needs a code or config fix",
-   "repair": "watchdog restarts exhausted or not applicable",
-   "elog_bp_day": 17.82,
-   "detector": "watchdog:task",
-   "first_seen": "2026-12-09T01:48:53+00:00"
   },
   {
    "key": "row:convert.cell_types_unsupported",
@@ -1314,7 +277,7 @@
   {
    "key": "disk:free",
    "component": "risk",
-   "what": "disk free 10.89% < 15%",
+   "what": "disk free 10.76% < 15%",
    "why": "safe cleanup ran 3+ times and the disk is still below the guard: find what is growing (never evidence)",
    "repair": "watchdog restarts exhausted or not applicable",
    "elog_bp_day": 14.94,
@@ -1342,6 +305,16 @@
    "first_seen": "2026-12-08T16:09:52+00:00"
   },
   {
+   "key": "row:judge.idle_seconds_between_builds",
+   "component": "judge",
+   "what": "judge.idle_seconds_between_builds = {\"median_gap_s\": 3108.4, \"idle_now_s\": null, \"building_now\": true, \"recent_gaps_s\": [1514.9, 3108.4, 1431.1, 3441.7, 146 (ta",
+   "why": "gap between one build wave's end and the next one's start",
+   "repair": "watchdog restarts exhausted or not applicable",
+   "elog_bp_day": 12.93,
+   "detector": "watchdog:row",
+   "first_seen": "2026-12-05T13:38:53+00:00"
+  },
+  {
    "key": "cadence:DEEPENING_MEMORY_GUARD.json",
    "component": "risk",
    "what": "DEEPENING_MEMORY_GUARD.json 59.1 h old against a learned 80-min rhythm",
@@ -1365,7 +338,7 @@
  "detectors": {
   "provider": {
    "found": 27,
-   "confirmed": 64669,
+   "confirmed": 64838,
    "cleared": 14,
    "precision": 1.0,
    "stick_rate": 0.519
@@ -1379,49 +352,49 @@
   },
   "coverage": {
    "found": 2,
-   "confirmed": 6853,
+   "confirmed": 6866,
    "cleared": 1,
    "precision": 1.0,
    "stick_rate": 0.5
   },
   "plan": {
    "found": 101,
-   "confirmed": 78739,
+   "confirmed": 78934,
    "cleared": 86,
    "precision": 0.999,
    "stick_rate": 0.851
   },
   "watchdog:row": {
-   "found": 5833,
-   "confirmed": 3163476,
-   "cleared": 5196,
+   "found": 5861,
+   "confirmed": 3171871,
+   "cleared": 5212,
    "precision": 0.998,
-   "stick_rate": 0.891
+   "stick_rate": 0.889
   },
   "watchdog:task": {
-   "found": 606,
-   "confirmed": 62550,
-   "cleared": 594,
+   "found": 608,
+   "confirmed": 62704,
+   "cleared": 596,
    "precision": 0.99,
    "stick_rate": 0.98
   },
   "watchdog:disk": {
    "found": 19,
-   "confirmed": 5014,
+   "confirmed": 5027,
    "cleared": 18,
    "precision": 0.996,
    "stick_rate": 0.947
   },
   "logsig": {
    "found": 174,
-   "confirmed": 30605,
+   "confirmed": 30657,
    "cleared": 170,
    "precision": 0.994,
    "stick_rate": 0.977
   },
   "asks": {
    "found": 5,
-   "confirmed": 26265,
+   "confirmed": 26330,
    "cleared": 0,
    "precision": 1.0,
    "stick_rate": 0.0
@@ -1449,24 +422,24 @@
   },
   "regime": {
    "found": 1,
-   "confirmed": 5244,
+   "confirmed": 5257,
    "cleared": 0,
    "precision": 1.0,
    "stick_rate": 0.0
   },
   "tier1": {
    "found": 6,
-   "confirmed": 15579,
+   "confirmed": 15618,
    "cleared": 3,
    "precision": 1.0,
    "stick_rate": 0.5
   },
   "watchdog:component": {
-   "found": 3496,
-   "confirmed": 26912,
-   "cleared": 3470,
+   "found": 3534,
+   "confirmed": 27130,
+   "cleared": 3498,
    "precision": 0.885,
-   "stick_rate": 0.993
+   "stick_rate": 0.99
   },
   "docket": {
    "found": 2,
@@ -1491,14 +464,14 @@
   },
   "cadence": {
    "found": 410,
-   "confirmed": 101737,
+   "confirmed": 102582,
    "cleared": 345,
    "precision": 0.996,
    "stick_rate": 0.841
   },
   "producer": {
    "found": 7,
-   "confirmed": 7957,
+   "confirmed": 7970,
    "cleared": 6,
    "precision": 0.999,
    "stick_rate": 0.857
@@ -1512,7 +485,7 @@
   },
   "paperclip": {
    "found": 1,
-   "confirmed": 3826,
+   "confirmed": 3839,
    "cleared": 0,
    "precision": 1.0,
    "stick_rate": 0.0
@@ -1531,44 +504,44 @@
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=546/1004, swarm=10/35, judge=56/98, allocator=19/32, execution=55/73, data=44/87, risk=11/26",
+   "why": "components with at least one measured scoreboard row: miners=536/1004, swarm=11/35, judge=51/98, allocator=19/32, execution=50/73, data=42/87, risk=10/26",
    "gap": null
   },
   {
    "metric": "sweeper.component.miners",
    "value": {
-    "ok": 546,
-    "below": 404,
-    "unmeasured": 54
+    "ok": 536,
+    "below": 413,
+    "unmeasured": 55
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "coverage_map.cross_asset.forests; coverage_map.discretionary.forests; coverage_map.flow.forests; coverage_map.microstructure.forests; coverage_map.seasonal.forests; coverage_map.stat.forests",
-   "gap": 0.4024
+   "why": "compiler.forest_unprocessed; coverage_map.cross_asset.forests; coverage_map.discretionary.forests; coverage_map.flow.forests; coverage_map.microstructure.forests; coverage_map.seasonal.forests",
+   "gap": 0.4114
   },
   {
    "metric": "sweeper.component.swarm",
    "value": {
-    "ok": 10,
-    "below": 22,
+    "ok": 11,
+    "below": 21,
     "unmeasured": 3
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "coverage_map.macro.swarm; llm_swarm.free_quota_used; component.task.MT5-ConvertSwarm; component.task.Quant-SwarmSupervisor; component.seat.-; component.seat.agentrouter",
-   "gap": 0.6286
+   "why": "coverage_map.macro.swarm; llm_swarm.free_quota_used; component.task.Quant-SwarmSupervisor; component.seat.-; component.seat.agentrouter; component.seat.cerebras",
+   "gap": 0.6
   },
   {
    "metric": "sweeper.component.judge",
    "value": {
-    "ok": 56,
-    "below": 35,
+    "ok": 51,
+    "below": 40,
     "unmeasured": 7
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "convert.cell_types_unsupported; judge.testable_share; convert.untestable_in; judge.idle_seconds_between_builds; candidates_created.24h; verdicts_first_terminal.24h",
-   "gap": 0.3571
+   "why": "convert.cell_types_unsupported; judge.testable_share; convert.untestable_in; judge.idle_seconds_between_builds; candidates_created.24h; judge.build_core_utilisation",
+   "gap": 0.4082
   },
   {
    "metric": "sweeper.component.allocator",
@@ -1579,44 +552,44 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "allocator.world_sanity; component.task.MT5-AllocatorFast; component.task.MT5-E8-AllocatorQuick; producer.MT5-AllocatorFast; producer.allocator_join; producer.auto_run_allocation",
+   "why": "allocator.world_sanity; component.task.MT5-AllocatorFast; component.task.MT5-FTMO-AllocatorQuick; producer.MT5-AllocatorFast; producer.allocator_join; producer.auto_run_allocation",
    "gap": 0.2812
   },
   {
    "metric": "sweeper.component.execution",
    "value": {
-    "ok": 55,
-    "below": 7,
+    "ok": 50,
+    "below": 12,
     "unmeasured": 11
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "component.task.QuantDeploy-Live; crowd.book_fresh; component.task.MT5-E8WindowGuard; component.task.MT5-FTMO-Follower; component.task.MT5-Gateway; deploy.landing_latency",
-   "gap": 0.0959
+   "why": "crowd.book_fresh; component.task.E8-Executor; component.task.E8-Gold; component.task.MT5-E8WindowGuard; component.task.MT5-FTMO-Executor; component.task.MT5-FTMO-Follower",
+   "gap": 0.1644
   },
   {
    "metric": "sweeper.component.data",
    "value": {
-    "ok": 44,
-    "below": 40,
+    "ok": 42,
+    "below": 42,
     "unmeasured": 3
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "coverage_map.alt_data.books; coverage_map.alt_data.copy_trade; coverage_map.alt_data.forests; coverage_map.alt_data.forums; coverage_map.alt_data.leaderboards; coverage_map.alt_data.papers",
-   "gap": 0.4598
+   "gap": 0.4828
   },
   {
    "metric": "sweeper.component.risk",
    "value": {
-    "ok": 11,
-    "below": 9,
+    "ok": 10,
+    "below": 10,
     "unmeasured": 6
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "box.disk_queue; component.task.Quant-RiskEngine; component.task.Quant-Watchdog; optflow.fx_risk_reversal; disk.free_pct; producer.auto_disk_census",
-   "gap": 0.3462
+   "why": "box.disk_queue; component.task.MT5-SshGuard; component.task.Quant-RiskEngine; component.task.Quant-Watchdog; optflow.fx_risk_reversal; disk.free_pct",
+   "gap": 0.3846
   },
   {
    "metric": "sweeper.swarm.providers_live",
@@ -25421,7 +24394,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 61.6,
+   "value": 14.4,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -25461,12 +24434,12 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 0.0,
+   "value": 4.0,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",
    "gap": null
   }
  ],
- "elapsed_s": 304.69
+ "elapsed_s": 16.76
 }
