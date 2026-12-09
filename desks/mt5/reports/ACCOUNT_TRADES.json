@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-09T19:16:50+00:00",
- "at": "2026-12-09T19:16:50+00:00",
+ "generated_utc": "2026-12-09T19:36:53+00:00",
+ "at": "2026-12-09T19:36:53+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
@@ -17,7 +17,7 @@
     "volume": 0.01,
     "r_multiple": 1.9836
    },
-   "days_since_last_deal": 0.0,
+   "days_since_last_deal": 0.01,
    "symbols_30d": [
     "AUDCAD",
     "AUDCHF",
@@ -67,16 +67,16 @@
   },
   "ftmo": {
    "status": "MEASURED",
-   "deals_24h": 30,
-   "deals_7d": 47,
-   "deals_30d": 54,
-   "last_deal_utc": "2026-12-09T21:05:23+00:00",
+   "deals_24h": 31,
+   "deals_7d": 48,
+   "deals_30d": 55,
+   "last_deal_utc": "2026-12-09T21:32:54+00:00",
    "last_deal": {
     "symbol": "XAUUSD",
     "lane": "ftmo_executor",
     "side": "sell",
     "volume": 0.01,
-    "r_multiple": 2.0955
+    "r_multiple": -1.0025
    },
    "days_since_last_deal": -0.08,
    "symbols_30d": [
@@ -126,15 +126,15 @@
     "ftmo_gold:XAUUSD:buy",
     "ftmo_gold:XAUUSD:sell"
    ],
-   "r_measured_30d": 54,
-   "r_sum_30d": 3.9355
+   "r_measured_30d": 55,
+   "r_sum_30d": 2.933
   }
  },
  "accounts": {
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-09T19:16:50+00:00",
+   "measured_at": "2026-12-09T19:36:53+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-09T19:16:49+00:00",
    "deals_24h": 23,
@@ -144,12 +144,12 @@
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-09T19:16:50+00:00",
+   "measured_at": "2026-12-09T19:36:53+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
-   "last_deal_utc": "2026-12-09T21:05:23+00:00",
-   "deals_24h": 30,
-   "deals_7d": 47,
-   "deals_30d": 54
+   "last_deal_utc": "2026-12-09T21:32:54+00:00",
+   "deals_24h": 31,
+   "deals_7d": 48,
+   "deals_30d": 55
   }
  }
 }
