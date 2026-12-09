@@ -1,6 +1,6 @@
 {
   "last_run": "2026-12-08",
-  "updated_at": "2026-12-09T00:50:28+00:00",
+  "updated_at": "2026-12-09T00:52:38+00:00",
   "configured_sleeves": 6562,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -45520,44 +45520,68 @@
   },
   "engine_pass": {
     "started_at": "2026-12-09T00:49:22+00:00",
-    "rows_reached": 6,
+    "rows_reached": 16,
     "rows": 6562,
     "complete": false,
     "profile": {
-      "seconds": 95.4,
-      "rows_timed": 6,
+      "seconds": 225.0,
+      "rows_timed": 16,
       "phase_seconds": {
-        "backtest": 0.0,
-        "fetch": 1.9,
+        "backtest": 0.4,
+        "fetch": 3.5,
         "resolve": 0.0,
-        "signals": 0.2
+        "signals": 32.8
       },
       "phase_calls": {
-        "backtest": 6,
-        "fetch": 1,
-        "resolve": 6,
-        "signals": 6
+        "backtest": 16,
+        "fetch": 4,
+        "resolve": 16,
+        "signals": 15
       },
-      "reused": {},
+      "reused": {
+        "signals": 1
+      },
       "family_seconds": {
-        "overnight_gap_decay": 52.4,
-        "clock_transition": 12.1
+        "overnight_gap_decay": 104.5,
+        "carry": 50.1,
+        "clock_transition": 39.5
       },
       "chart_seconds": {
-        "H1": 64.5
+        "H1": 116.6,
+        "M15": 77.5
       },
       "slowest_rows": [
         {
+          "key": "AUDCHF.carry.asia@M15#input_symbol=AUDCHF_require_quiet=True_session=asia",
+          "seconds": 39.94
+        },
+        {
           "key": "AUDCAD.overnight_gap_decay.asia#representation=macro_session=asia",
           "seconds": 15.91
+        },
+        {
+          "key": "AUDCAD.overnight_gap_decay.asia#session=overlap",
+          "seconds": 14.0
+        },
+        {
+          "key": "AUDCAD.overnight_gap_decay.asia",
+          "seconds": 13.99
         },
         {
           "key": "AUDCAD.clock_transition.asia#entry_timing=delayed_execution_style=market_label=broker_rollover_stamp_hour=23",
           "seconds": 12.06
         },
         {
+          "key": "AUDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=london_am_stamp_hour=1",
+          "seconds": 12.0
+        },
+        {
           "key": "AUDCAD.overnight_gap_decay.asia#representation=price_only_session=overlap",
-          "seconds": 10.19
+          "seconds": 10.91
+        },
+        {
+          "key": "AUDCHF.carry.asia@M15#input_symbol=CHFNOK_require_quiet=True_session=asia",
+          "seconds": 10.14
         },
         {
           "key": "AUDCAD.overnight_gap_decay.asia#regime=low_vol_representation=price_only",
@@ -45568,8 +45592,24 @@
           "seconds": 9.03
         },
         {
+          "key": "AUDCAD.overnight_gap_decay.asia#session=asia",
+          "seconds": 8.67
+        },
+        {
+          "key": "AUDCAD.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_side=1_stamp_hour=1",
+          "seconds": 8.43
+        },
+        {
+          "key": "AUDCHF.overnight_gap_decay.asia#session=overlap",
+          "seconds": 8.41
+        },
+        {
           "key": "AUDCAD.overnight_gap_decay.asia#representation=macro",
           "seconds": 7.9
+        },
+        {
+          "key": "AUDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=ny_open_stamp_hour=1",
+          "seconds": 6.98
         }
       ]
     }
@@ -411368,17 +411408,87 @@
     }
   },
   "AUDCAD.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_side=1_stamp_hour=1": {
-    "n": 0,
-    "cum_r": 0.0,
-    "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
-    "status": "ACTIVE",
+    "n": 4,
+    "cum_r": -0.7797725481716737,
+    "max_dd_r": -0.8983139990114257,
+    "first_entry": "2026-12-07 00:45:00+00:00",
+    "last_entry": "2026-12-08 01:30:00+00:00",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-09T00:48:39+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass"
+    "evidence_note": "4 forward observation(s) since the clock froze; 162 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "spread_basis": "fill_hour_01",
+    "spread_pts_charged": 4.0,
+    "runtime_windows_before": [
+      {
+        "version": "legacy-unfiltered",
+        "summary": {
+          "n": 0,
+          "cum_r": 0.0,
+          "max_dd_r": 0.0,
+          "first_entry": null,
+          "last_entry": null,
+          "status": "ACTIVE"
+        },
+        "legacy_ledger_may_be_shared": true,
+        "archived_ledger": "C:\\opt\\quant\\desks\\mt5\\reports\\shadow\\archived_runtime_windows\\ledger_AUDCAD_clock_transition_asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_side=1_stamp_hour=1.02a31ad7d379.pre_session-6b08b9bfc3f81de2.json",
+        "ended_at": "2026-12-06T11:49:11+00:00"
+      }
+    ],
+    "identity": "session-6b08b9bfc3f81de2",
+    "runtime_version": "session-6b08b9bfc3f81de2",
+    "runtime_contract": "contract-d65ab4faccecc78a",
+    "forward_start": "2026-12-06T11:49:11+00:00",
+    "exp_r": -0.19494313704291844,
+    "days_active": 2,
+    "n_historical": 162,
+    "broker_offset_h": 0.0,
+    "sleeve_id": "8bdf579b972c0e45e285",
+    "last_attempt_at": "2026-12-09T00:51:14+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "sum_r2": 3.1362927665087836,
+    "r_tail": [
+      [
+        "2026-12-07 00:45",
+        -1.0951
+      ],
+      [
+        "2026-12-07 01:00",
+        1.2137
+      ],
+      [
+        "2026-12-08 00:45",
+        -0.2752
+      ],
+      [
+        "2026-12-08 01:30",
+        -0.6231
+      ]
+    ],
+    "entry_hours": {
+      "0": 2,
+      "1": 2
+    },
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "forward_t": -0.391,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 4,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 4/20 trades",
+    "promoted_instant": true,
+    "forward_evidence": {
+      "status": "MEASURED",
+      "at": "2026-12-09T00:51:14+00:00"
+    }
   },
   "AUDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=london_am_stamp_hour=1": {
     "n": 0,
@@ -411386,12 +411496,43 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-09T00:48:39+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass"
+    "evidence_note": "0 forward observation(s) since the clock froze; 56 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "spread_basis": "fill_hour_01",
+    "spread_pts_charged": 4.0,
+    "n_historical": 56,
+    "broker_offset_h": 0.0,
+    "forward_start": "2026-12-09T00:51:17.229045+00:00",
+    "sleeve_id": "3a1995442496862aa22f",
+    "last_attempt_at": "2026-12-09T00:51:20+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "exp_r": 0.0,
+    "sum_r2": 0.0,
+    "r_tail": [],
+    "entry_hours": {},
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "days_active": 0,
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 0,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 0/20 trades",
+    "promoted_instant": true,
+    "forward_evidence": {
+      "status": "MEASURED",
+      "at": "2026-12-09T00:51:26+00:00"
+    }
   },
   "AUDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=ny_open_stamp_hour=1": {
     "n": 0,
@@ -411399,12 +411540,43 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-09T00:48:39+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass"
+    "evidence_note": "0 forward observation(s) since the clock froze; 56 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "spread_basis": "fill_hour_01",
+    "spread_pts_charged": 4.0,
+    "n_historical": 56,
+    "broker_offset_h": 0.0,
+    "forward_start": "2026-12-09T00:51:29.534357+00:00",
+    "sleeve_id": "96cde56ec9f1955c56fc",
+    "last_attempt_at": "2026-12-09T00:51:32+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "exp_r": 0.0,
+    "sum_r2": 0.0,
+    "r_tail": [],
+    "entry_hours": {},
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "days_active": 0,
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 0,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 0/20 trades",
+    "promoted_instant": true,
+    "forward_evidence": {
+      "status": "MEASURED",
+      "at": "2026-12-09T00:51:33+00:00"
+    }
   },
   "AUDCAD.overnight_gap_decay.asia": {
     "n": 0,
@@ -411412,11 +411584,44 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-09T00:48:39+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "0 forward observation(s) since the clock froze; 8 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "spread_basis": "fill_hour_01",
+    "spread_pts_charged": 4.0,
+    "n_historical": 8,
+    "broker_offset_h": 0.0,
+    "forward_start": "2026-12-09T00:50:54.842836+00:00",
+    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 2.0->4.0 spread per lot; round-trip charge 3.8265->5.1020 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
+    "sleeve_id": "9eae1d793c7123e80bda",
+    "last_attempt_at": "2026-12-09T00:51:05+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "exp_r": 0.0,
+    "sum_r2": 0.0,
+    "r_tail": [],
+    "entry_hours": {},
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "days_active": 0,
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 0,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 0/20 trades",
+    "promoted_instant": true,
+    "forward_evidence": {
+      "status": "MEASURED",
+      "at": "2026-12-09T00:51:06+00:00"
+    }
   },
   "AUDCAD.overnight_gap_decay.asia#regime=high_vol_representation=price_only": {
     "n": 0,
@@ -411668,11 +411873,63 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-09T00:48:39+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "0 forward observation(s) since the clock froze; 8 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "spread_basis": "fill_hour_01",
+    "spread_pts_charged": 4.0,
+    "runtime_windows_before": [
+      {
+        "version": "legacy-unfiltered",
+        "summary": {
+          "n": 0,
+          "cum_r": 0.0,
+          "max_dd_r": 0.0,
+          "first_entry": null,
+          "last_entry": null,
+          "status": "ACTIVE"
+        },
+        "legacy_ledger_may_be_shared": true,
+        "archived_ledger": "C:\\opt\\quant\\desks\\mt5\\reports\\shadow\\archived_runtime_windows\\ledger_AUDCAD_overnight_gap_decay_asia#session=asia.20ee43ac5ebc.pre_session-6b08b9bfc3f81de2.json",
+        "ended_at": "2026-10-29T11:59:49+00:00"
+      }
+    ],
+    "identity": "session-6b08b9bfc3f81de2",
+    "runtime_version": "session-6b08b9bfc3f81de2",
+    "runtime_contract": "contract-d65ab4faccecc78a",
+    "forward_start": "2026-10-29T11:59:49+00:00",
+    "exp_r": 0.0,
+    "days_active": 40,
+    "n_historical": 8,
+    "broker_offset_h": 0.0,
+    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 2.0->4.0 spread per lot; round-trip charge 3.8265->5.1020 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
+    "sleeve_id": "5497e812567dcc743be8",
+    "last_attempt_at": "2026-12-09T00:50:37+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "sum_r2": 0.0,
+    "r_tail": [],
+    "entry_hours": {},
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 0,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 0/20 trades",
+    "promoted_instant": true,
+    "forward_evidence": {
+      "status": "MEASURED",
+      "at": "2026-12-09T00:50:38+00:00"
+    }
   },
   "AUDCAD.overnight_gap_decay.asia#session=overlap": {
     "n": 0,
@@ -411680,35 +411937,494 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-09T00:48:39+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "0 forward observation(s) since the clock froze; 8 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "spread_basis": "fill_hour_01",
+    "spread_pts_charged": 4.0,
+    "n_historical": 8,
+    "broker_offset_h": 0.0,
+    "forward_start": "2026-12-09T00:50:41.209588+00:00",
+    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 2.0->4.0 spread per lot; round-trip charge 3.8265->5.1020 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
+    "sleeve_id": "b4583cbcdfcc1c5111ce",
+    "last_attempt_at": "2026-12-09T00:50:47+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "exp_r": 0.0,
+    "sum_r2": 0.0,
+    "r_tail": [],
+    "entry_hours": {},
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "days_active": 0,
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 0,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 0/20 trades",
+    "promoted_instant": true,
+    "forward_evidence": {
+      "status": "MEASURED",
+      "at": "2026-12-09T00:50:52+00:00"
+    }
   },
   "AUDCHF.carry.asia@M15#input_symbol=AUDCHF_require_quiet=True_session=asia": {
-    "n": 0,
-    "cum_r": 0.0,
-    "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
-    "status": "ACTIVE",
+    "n": 16,
+    "cum_r": -39.43508060249611,
+    "max_dd_r": -35.00348898823998,
+    "first_entry": "2026-12-03 00:15:00+00:00",
+    "last_entry": "2026-12-09 00:15:00+00:00",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-09T00:48:39+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "16 forward observation(s) since the clock froze; 212 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "spread_basis": "fill_hour_07",
+    "spread_pts_charged": 160.0,
+    "runtime_windows_before": [
+      {
+        "version": "legacy-unfiltered",
+        "summary": {
+          "n": 0,
+          "cum_r": 0.0,
+          "max_dd_r": 0.0,
+          "first_entry": null,
+          "last_entry": null,
+          "status": "ACTIVE"
+        },
+        "legacy_ledger_may_be_shared": true,
+        "archived_ledger": "C:\\opt\\quant\\desks\\mt5\\reports\\shadow\\archived_runtime_windows\\ledger_AUDCHF_carry_asia@M15#input_symbol=AUDCHF_require_quiet=True_session=asia.f6d43fa0d258.pre_session-6b08b9bfc3f81de2.json",
+        "ended_at": "2026-12-02T17:35:55+00:00"
+      }
+    ],
+    "identity": "session-6b08b9bfc3f81de2",
+    "runtime_version": "session-6b08b9bfc3f81de2",
+    "runtime_contract": "contract-d65ab4faccecc78a",
+    "forward_start": "2026-12-02T17:35:55+00:00",
+    "exp_r": -2.4646925376560067,
+    "days_active": 6,
+    "n_historical": 212,
+    "broker_offset_h": 0.0,
+    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 2.0->160.0 spread per lot; round-trip charge 6.5095->177.9263 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
+    "sleeve_id": "63771831817f9adf2e6a",
+    "last_attempt_at": "2026-12-09T00:52:28+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "sum_r2": 117.75869011357584,
+    "r_tail": [
+      [
+        "2026-12-03 00:15",
+        -4.4316
+      ],
+      [
+        "2026-12-03 00:30",
+        -1.5653
+      ],
+      [
+        "2026-12-03 01:15",
+        -3.6487
+      ],
+      [
+        "2026-12-03 02:00",
+        -0.9767
+      ],
+      [
+        "2026-12-03 04:30",
+        -2.714
+      ],
+      [
+        "2026-12-04 00:15",
+        -0.7941
+      ],
+      [
+        "2026-12-04 01:15",
+        -2.7773
+      ],
+      [
+        "2026-12-04 06:15",
+        -2.6618
+      ],
+      [
+        "2026-12-07 00:15",
+        -3.0932
+      ],
+      [
+        "2026-12-07 00:45",
+        -2.7015
+      ],
+      [
+        "2026-12-07 01:00",
+        0.1541
+      ],
+      [
+        "2026-12-07 01:30",
+        -2.3297
+      ],
+      [
+        "2026-12-07 06:00",
+        -2.2748
+      ],
+      [
+        "2026-12-08 00:15",
+        -3.5496
+      ],
+      [
+        "2026-12-08 00:45",
+        -3.2454
+      ],
+      [
+        "2026-12-09 00:15",
+        -2.8255
+      ]
+    ],
+    "entry_hours": {
+      "0": 8,
+      "1": 4,
+      "2": 1,
+      "4": 1,
+      "6": 2
+    },
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "forward_t": -8.42,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 16,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 16/20 trades",
+    "promoted_instant": true,
+    "forward_evidence": {
+      "status": "MEASURED",
+      "at": "2026-12-09T00:52:28+00:00"
+    }
   },
   "AUDCHF.carry.asia@M15#input_symbol=CHFNOK_require_quiet=True_session=asia": {
-    "n": 0,
-    "cum_r": 0.0,
-    "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
-    "status": "ACTIVE",
+    "n": 64,
+    "cum_r": -133.01123676524642,
+    "max_dd_r": -130.8784785645544,
+    "first_entry": "2026-11-06 06:30:00+00:00",
+    "last_entry": "2026-12-09 00:15:00+00:00",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-09T00:48:39+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "64 forward observation(s) since the clock froze; 164 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "spread_basis": "fill_hour_07",
+    "spread_pts_charged": 160.0,
+    "runtime_windows_before": [
+      {
+        "version": "legacy-unfiltered",
+        "summary": {
+          "n": 0,
+          "cum_r": 0.0,
+          "max_dd_r": 0.0,
+          "first_entry": null,
+          "last_entry": null,
+          "status": "ACTIVE"
+        },
+        "legacy_ledger_may_be_shared": true,
+        "archived_ledger": "C:\\opt\\quant\\desks\\mt5\\reports\\shadow\\archived_runtime_windows\\ledger_AUDCHF_carry_asia@M15#input_symbol=CHFNOK_require_quiet=True_session=asia.378850f92fbe.pre_session-6b08b9bfc3f81de2.json",
+        "ended_at": "2026-11-05T18:55:32+00:00"
+      }
+    ],
+    "identity": "session-6b08b9bfc3f81de2",
+    "runtime_version": "session-6b08b9bfc3f81de2",
+    "runtime_contract": "contract-d65ab4faccecc78a",
+    "forward_start": "2026-11-05T18:55:32+00:00",
+    "exp_r": -2.0783005744569754,
+    "days_active": 33,
+    "n_historical": 164,
+    "broker_offset_h": 0.0,
+    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 2.0->160.0 spread per lot; round-trip charge 6.5154->178.0886 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
+    "sleeve_id": "4ba90886268dc14c980d",
+    "last_attempt_at": "2026-12-09T00:52:38+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "sum_r2": 392.54724361104644,
+    "r_tail": [
+      [
+        "2026-11-10 00:15",
+        -1.1231
+      ],
+      [
+        "2026-11-10 02:15",
+        -3.1175
+      ],
+      [
+        "2026-11-11 00:15",
+        -4.1001
+      ],
+      [
+        "2026-11-11 00:45",
+        -1.3674
+      ],
+      [
+        "2026-11-11 02:45",
+        -0.954
+      ],
+      [
+        "2026-11-11 03:45",
+        -0.6623
+      ],
+      [
+        "2026-11-12 00:15",
+        -4.5739
+      ],
+      [
+        "2026-11-12 00:30",
+        -4.3819
+      ],
+      [
+        "2026-11-12 07:15",
+        -3.2149
+      ],
+      [
+        "2026-11-13 00:15",
+        -3.8319
+      ],
+      [
+        "2026-11-13 00:45",
+        -1.0338
+      ],
+      [
+        "2026-11-13 01:15",
+        -3.0615
+      ],
+      [
+        "2026-11-13 07:45",
+        -3.4142
+      ],
+      [
+        "2026-11-16 00:15",
+        -3.4914
+      ],
+      [
+        "2026-11-16 01:00",
+        -0.5511
+      ],
+      [
+        "2026-11-17 00:15",
+        -0.8757
+      ],
+      [
+        "2026-11-17 02:45",
+        -2.8945
+      ],
+      [
+        "2026-11-18 00:15",
+        -0.8185
+      ],
+      [
+        "2026-11-18 01:15",
+        -2.7676
+      ],
+      [
+        "2026-11-19 00:15",
+        -0.835
+      ],
+      [
+        "2026-11-19 01:45",
+        -3.1175
+      ],
+      [
+        "2026-11-20 01:30",
+        -2.48
+      ],
+      [
+        "2026-11-23 00:15",
+        0.5181
+      ],
+      [
+        "2026-11-23 06:15",
+        -2.1767
+      ],
+      [
+        "2026-11-24 00:15",
+        -2.9348
+      ],
+      [
+        "2026-11-24 05:30",
+        -0.0619
+      ],
+      [
+        "2026-11-25 00:15",
+        -3.4321
+      ],
+      [
+        "2026-11-25 00:30",
+        -1.0661
+      ],
+      [
+        "2026-11-25 02:45",
+        -2.5486
+      ],
+      [
+        "2026-11-26 00:15",
+        -0.1303
+      ],
+      [
+        "2026-11-26 02:30",
+        -0.2676
+      ],
+      [
+        "2026-11-26 04:30",
+        0.1214
+      ],
+      [
+        "2026-11-27 03:15",
+        -0.2111
+      ],
+      [
+        "2026-11-30 00:15",
+        -3.751
+      ],
+      [
+        "2026-11-30 01:00",
+        -0.6533
+      ],
+      [
+        "2026-11-30 01:30",
+        -2.7987
+      ],
+      [
+        "2026-11-30 06:15",
+        -2.6336
+      ],
+      [
+        "2026-11-30 07:15",
+        -2.7212
+      ],
+      [
+        "2026-12-01 00:15",
+        -3.3688
+      ],
+      [
+        "2026-12-01 01:00",
+        -0.6844
+      ],
+      [
+        "2026-12-01 04:00",
+        -0.2734
+      ],
+      [
+        "2026-12-02 00:15",
+        -1.3554
+      ],
+      [
+        "2026-12-02 01:15",
+        -3.0851
+      ],
+      [
+        "2026-12-02 08:00",
+        -2.7176
+      ],
+      [
+        "2026-12-03 00:15",
+        -4.4315
+      ],
+      [
+        "2026-12-03 00:30",
+        -1.5652
+      ],
+      [
+        "2026-12-03 01:15",
+        -3.6486
+      ],
+      [
+        "2026-12-03 02:00",
+        -0.9767
+      ],
+      [
+        "2026-12-03 04:30",
+        -2.714
+      ],
+      [
+        "2026-12-04 00:15",
+        -0.7941
+      ],
+      [
+        "2026-12-04 01:15",
+        -2.7772
+      ],
+      [
+        "2026-12-04 06:15",
+        -2.6618
+      ],
+      [
+        "2026-12-07 00:15",
+        -3.0931
+      ],
+      [
+        "2026-12-07 00:45",
+        -2.7015
+      ],
+      [
+        "2026-12-07 01:00",
+        0.1542
+      ],
+      [
+        "2026-12-07 01:30",
+        -2.3297
+      ],
+      [
+        "2026-12-07 06:00",
+        -2.2748
+      ],
+      [
+        "2026-12-08 00:15",
+        -3.5496
+      ],
+      [
+        "2026-12-08 00:45",
+        -3.2453
+      ],
+      [
+        "2026-12-09 00:15",
+        -2.8255
+      ]
+    ],
+    "entry_hours": {
+      "0": 28,
+      "1": 14,
+      "2": 6,
+      "3": 3,
+      "4": 3,
+      "5": 1,
+      "6": 5,
+      "7": 3,
+      "8": 1
+    },
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "forward_t": -12.247,
+    "e_value": 1788638337491.2883,
+    "e_crossed_at": 20,
+    "e_crossed_stamp": "2026-11-17 00:15:00+00:00",
+    "e_n": 64,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": true,
+    "e_status": "MEASURED",
+    "promoted_instant": true,
+    "forward_evidence": {
+      "status": "MEASURED",
+      "at": "2026-12-09T00:52:38+00:00"
+    }
   },
   "AUDCHF.carry.asia@M15#input_symbol=CHFNOK_session=asia": {
     "n": 0,
@@ -411919,11 +412635,44 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-09T00:48:39+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "0 forward observation(s) since the clock froze; 36 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "spread_basis": "fill_hour_01",
+    "spread_pts_charged": 3.0,
+    "n_historical": 36,
+    "broker_offset_h": 0.0,
+    "forward_start": "2026-12-09T00:51:35.435177+00:00",
+    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->3.0000000000000004 spread per lot; round-trip charge 5.4295->7.6013 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
+    "sleeve_id": "e82756481247f4672274",
+    "last_attempt_at": "2026-12-09T00:51:39+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "exp_r": 0.0,
+    "sum_r2": 0.0,
+    "r_tail": [],
+    "entry_hours": {},
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "days_active": 0,
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 0,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 0/20 trades",
+    "promoted_instant": true,
+    "forward_evidence": {
+      "status": "MEASURED",
+      "at": "2026-12-09T00:51:39+00:00"
+    }
   },
   "AUDCHF.overnight_gap_decay.asia#session=overlap": {
     "n": 0,
@@ -411931,11 +412680,44 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-09T00:48:39+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "0 forward observation(s) since the clock froze; 36 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "spread_basis": "fill_hour_01",
+    "spread_pts_charged": 3.0,
+    "n_historical": 36,
+    "broker_offset_h": 0.0,
+    "forward_start": "2026-12-09T00:51:40.863511+00:00",
+    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->3.0000000000000004 spread per lot; round-trip charge 5.4295->7.6013 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
+    "sleeve_id": "70c0a4b9c3e2bf3241dd",
+    "last_attempt_at": "2026-12-09T00:51:48+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "exp_r": 0.0,
+    "sum_r2": 0.0,
+    "r_tail": [],
+    "entry_hours": {},
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "days_active": 0,
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 0,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 0/20 trades",
+    "promoted_instant": true,
+    "forward_evidence": {
+      "status": "MEASURED",
+      "at": "2026-12-09T00:51:48+00:00"
+    }
   },
   "AUDJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1": {
     "n": 0,

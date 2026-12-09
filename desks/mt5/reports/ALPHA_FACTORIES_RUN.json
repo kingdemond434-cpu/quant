@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T22:58:24+00:00",
+ "generated_at": "2026-12-09T00:50:11+00:00",
  "budget_s": 420.0,
  "dry_run": false,
  "family": "formula",
@@ -9,32 +9,40 @@
    "seat": "gplearn_factory",
    "symbols": [
     {
-     "symbol": "COTTON",
+     "symbol": "DOGEUSD",
+     "found": 4,
+     "donated": 4,
+     "programs_evaluated": 1500,
+     "episodes": null,
+     "rows": 2000
+    },
+    {
+     "symbol": "DOTUSD",
      "found": 8,
-     "donated": 8,
+     "donated": 7,
      "programs_evaluated": 300,
      "episodes": null,
      "rows": 2000
     }
    ],
-   "cells": 8,
-   "trials": 8,
+   "cells": 11,
+   "trials": 11,
    "status": "RAN"
   },
   "alphagen": {
    "seat": "alphagen_factory",
    "symbols": [
     {
-     "symbol": "EOSUSD",
+     "symbol": "ETHUSD",
      "found": 10,
-     "donated": 7,
+     "donated": 5,
      "programs_evaluated": null,
-     "episodes": 25,
+     "episodes": 67,
      "rows": null
     }
    ],
-   "cells": 7,
-   "trials": 7,
+   "cells": 5,
+   "trials": 5,
    "status": "RAN"
   }
  },
@@ -86,17 +94,17 @@
   "alpha101_alpha054",
   "alpha101_alpha101"
  ],
- "horizon": 8,
+ "horizon": 24,
  "alphagen_policy": {
-  "baseline": -0.000429,
-  "episodes": 401478,
+  "baseline": -0.012664,
+  "episodes": 403146,
   "top_tokens": [
    [
-    "op:LEAF",
+    "op:div",
     8.0
    ],
    [
-    "op:sub",
+    "op:LEAF",
     8.0
    ],
    [
@@ -104,48 +112,48 @@
     8.0
    ],
    [
-    "leaf:flow",
-    7.994651920255451
-   ],
-   [
-    "op:div",
-    7.346011931180594
-   ],
-   [
     "leaf:activity",
-    7.113224627543299
+    7.613738588987203
+   ],
+   [
+    "op:sub",
+    7.462022009077621
+   ],
+   [
+    "leaf:flow",
+    7.211194298116099
    ],
    [
     "op:mul",
-    0.8529869041556857
+    0.8531718414742261
    ],
    [
     "leaf:lib:alpha101_alpha006",
-    0.837440227504037
+    0.8446951866501642
    ],
    [
     "leaf:lib:alpha158_WVMA20",
-    0.7328643031970804
+    0.7472476828146037
    ],
    [
     "op:corr",
-    0.6530458141530926
+    0.6633381391498543
    ],
    [
     "leaf:lib:alpha158_CORR20",
-    0.15160174284241712
+    0.16413811775800202
    ],
    [
     "leaf:lib:alpha101_alpha012",
-    0.1467245671001408
+    0.15109707483216456
    ]
   ]
  },
  "alphalens": {
-  "tearsheets": 18,
-  "median_abs_ic_h8": 0.06243,
+  "tearsheets": 22,
+  "median_abs_ic_h8": 0.02909,
   "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen"
  },
- "cells_total": 15,
- "seconds": 505.9
+ "cells_total": 16,
+ "seconds": 457.5
 }
