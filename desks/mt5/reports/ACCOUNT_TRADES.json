@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-09T18:46:38+00:00",
- "at": "2026-12-09T18:46:38+00:00",
+ "generated_utc": "2026-12-09T19:01:48+00:00",
+ "at": "2026-12-09T19:01:48+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
   "e8": {
    "status": "MEASURED",
-   "deals_24h": 22,
+   "deals_24h": 21,
    "deals_7d": 41,
    "deals_30d": 41,
    "last_deal_utc": "2026-12-09T15:16:32+00:00",
@@ -17,7 +17,7 @@
     "volume": 0.01,
     "r_multiple": -1.3057
    },
-   "days_since_last_deal": 0.15,
+   "days_since_last_deal": 0.16,
    "symbols_30d": [
     "AUDCAD",
     "AUDCHF",
@@ -65,18 +65,18 @@
   },
   "ftmo": {
    "status": "MEASURED",
-   "deals_24h": 28,
-   "deals_7d": 45,
-   "deals_30d": 52,
-   "last_deal_utc": "2026-12-09T20:05:32+00:00",
+   "deals_24h": 29,
+   "deals_7d": 46,
+   "deals_30d": 53,
+   "last_deal_utc": "2026-12-09T21:00:01+00:00",
    "last_deal": {
-    "symbol": "XAUUSD",
+    "symbol": "AUDJPY",
     "lane": "ftmo_executor",
-    "side": "sell",
+    "side": "buy",
     "volume": 0.01,
-    "r_multiple": 0.1054
+    "r_multiple": 0.0997
    },
-   "days_since_last_deal": -0.05,
+   "days_since_last_deal": -0.08,
    "symbols_30d": [
     "AUDCHF",
     "AUDJPY",
@@ -124,30 +124,30 @@
     "ftmo_gold:XAUUSD:buy",
     "ftmo_gold:XAUUSD:sell"
    ],
-   "r_measured_30d": 52,
-   "r_sum_30d": 1.7403
+   "r_measured_30d": 53,
+   "r_sum_30d": 1.84
   }
  },
  "accounts": {
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-09T18:46:38+00:00",
+   "measured_at": "2026-12-09T19:01:48+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-09T15:16:32+00:00",
-   "deals_24h": 22,
+   "deals_24h": 21,
    "deals_7d": 41,
    "deals_30d": 41
   },
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-09T18:46:38+00:00",
+   "measured_at": "2026-12-09T19:01:48+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
-   "last_deal_utc": "2026-12-09T20:05:32+00:00",
-   "deals_24h": 28,
-   "deals_7d": 45,
-   "deals_30d": 52
+   "last_deal_utc": "2026-12-09T21:00:01+00:00",
+   "deals_24h": 29,
+   "deals_7d": 46,
+   "deals_30d": 53
   }
  }
 }

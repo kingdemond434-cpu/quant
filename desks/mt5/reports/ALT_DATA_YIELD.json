@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-09T18:44:50+00:00",
- "generated_at": "2026-12-09T18:44:50+00:00",
+ "generated_utc": "2026-12-09T18:52:53+00:00",
+ "generated_at": "2026-12-09T18:52:53+00:00",
  "summary": {
   "platforms": 14,
   "platforms_yielding": 9,
   "vectors_named": 8081,
-  "vectors_attempted_this_week": 202,
-  "vectors_never_attempted": 7879,
+  "vectors_attempted_this_week": 221,
+  "vectors_never_attempted": 7860,
   "vectors_by_outcome": {
-   "NAMED_ONLY": 7879,
-   "BLOCKED": 91,
-   "EMPTY": 107,
+   "NAMED_ONLY": 7860,
+   "BLOCKED": 97,
+   "EMPTY": 120,
    "YIELDED": 4
   }
  },
@@ -240,28 +240,28 @@
  "vectors": {
   "named": 8081,
   "by_outcome": {
-   "NAMED_ONLY": 7879,
-   "BLOCKED": 91,
-   "EMPTY": 107,
+   "NAMED_ONLY": 7860,
+   "BLOCKED": 97,
+   "EMPTY": 120,
    "YIELDED": 4
   },
-  "never_attempted": 7879,
+  "never_attempted": 7860,
   "empty_vectors_extract_funnel": {
-   "chars": 2784222,
-   "sentences": 25293,
-   "in_length": 16273,
-   "has_quantity": 3203,
-   "has_direction": 1264,
-   "has_horizon": 1845,
-   "all_three": 152,
-   "mapped": 113,
-   "claims": 95,
-   "pages": 760,
+   "chars": 2581766,
+   "sentences": 23064,
+   "in_length": 14909,
+   "has_quantity": 3090,
+   "has_direction": 1270,
+   "has_horizon": 1616,
+   "all_three": 129,
+   "mapped": 90,
+   "claims": 80,
+   "pages": 734,
    "dropped_unmappable": 37,
    "dropped_impossible_metric": 0
   },
-  "attempted_this_week": 202,
-  "attempted_this_week_share": 0.025,
+  "attempted_this_week": 221,
+  "attempted_this_week_share": 0.0273,
   "rows_by_vector": {
    "36氪 量化与AI (search)": {
     "outcome": "NAMED_ONLY",
@@ -643,8 +643,8 @@
     "region": "au"
    },
    "Accounting anomalies and corporate events": {
-    "outcome": "EMPTY",
-    "attempts": 1,
+    "outcome": "NAMED_ONLY",
+    "attempts": 0,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -668,7 +668,7 @@
     "findings_total": 0,
     "datasets": 0,
     "last_error": "bing: ENGINE_TRIPPED: 3 straight failures; skipped for 900s; duckduckgo: ENGINE_TRIPPED: 3 straight failures; skipped for 900s",
-    "last_attempt": "2026-12-09T18:43:01.054680+00:00",
+    "last_attempt": "",
     "language": "en",
     "region": "institutional"
    },
@@ -1083,7 +1083,7 @@
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 1,
+    "attempts_7d": 2,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
@@ -1283,32 +1283,32 @@
     "region": "cl"
    },
    "BCEAO (Burkina Faso)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
-     "chars": 26740,
-     "sentences": 83,
-     "in_length": 30,
-     "has_quantity": 8,
+     "chars": 12037,
+     "sentences": 27,
+     "in_length": 8,
+     "has_quantity": 2,
      "has_direction": 0,
      "has_horizon": 0,
      "all_three": 0,
      "mapped": 0,
      "claims": 0,
-     "pages": 3,
+     "pages": 1,
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 1,
+    "attempts_7d": 2,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:48:18.638477+00:00",
     "language": "fr",
     "region": "bf"
    },
@@ -1465,28 +1465,28 @@
    "BEAC (Congo)": {
     "outcome": "NAMED_ONLY",
     "attempts": 0,
-    "successes": 1,
-    "last_output_at": "2026-12-09T16:54:13+00:00",
+    "successes": 2,
+    "last_output_at": "2026-12-09T18:50:44+00:00",
     "extract_funnel": {
-     "chars": 83843,
-     "sentences": 86,
-     "in_length": 41,
-     "has_quantity": 17,
+     "chars": 64994,
+     "sentences": 41,
+     "in_length": 7,
+     "has_quantity": 0,
      "has_direction": 0,
      "has_horizon": 0,
      "all_three": 0,
      "mapped": 0,
      "claims": 0,
-     "pages": 2,
+     "pages": 1,
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 1,
-    "successes_7d": 1,
+    "attempts_7d": 2,
+    "successes_7d": 2,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 2,
+    "datasets": 3,
     "last_error": "",
     "last_attempt": "",
     "language": "fr",
@@ -1570,8 +1570,8 @@
     "region": "institutional"
    },
    "BIS working papers": {
-    "outcome": "EMPTY",
-    "attempts": 1,
+    "outcome": "NAMED_ONLY",
+    "attempts": 0,
     "successes": 1,
     "last_output_at": "2026-12-09T18:41:50+00:00",
     "extract_funnel": {
@@ -1595,7 +1595,7 @@
     "findings_total": 0,
     "datasets": 2,
     "last_error": "",
-    "last_attempt": "2026-12-09T18:41:49.554193+00:00",
+    "last_attempt": "",
     "language": "en",
     "region": "institutional"
    },
@@ -2262,7 +2262,7 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 2,
+    "attempts_7d": 3,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
@@ -2713,10 +2713,10 @@
     "region": "er"
    },
    "Bank of Ghana (Ghana)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
-    "successes": 2,
-    "last_output_at": "2026-12-09T18:04:03+00:00",
+    "outcome": "EMPTY",
+    "attempts": 1,
+    "successes": 3,
+    "last_output_at": "2026-12-09T18:48:38+00:00",
     "extract_funnel": {
      "chars": 6597,
      "sentences": 49,
@@ -2731,14 +2731,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 2,
-    "successes_7d": 2,
+    "attempts_7d": 3,
+    "successes_7d": 3,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 2,
+    "datasets": 3,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:48:31.535853+00:00",
     "language": "en",
     "region": "gh"
    },
@@ -2948,8 +2948,8 @@
     "region": "mu"
    },
    "Bank of Mongolia (Mongolia)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -2966,14 +2966,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 2,
+    "attempts_7d": 3,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:49:24.444924+00:00",
     "language": "en",
     "region": "mn"
    },
@@ -3707,8 +3707,8 @@
     "region": "bm"
    },
    "BigQuant 社区": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -3725,14 +3725,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 3,
+    "attempts_7d": 4,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:49:29.807955+00:00",
     "language": "zh",
     "region": "cn"
    },
@@ -4726,8 +4726,8 @@
     "region": "institutional"
    },
    "CMoney 筆記": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -4744,14 +4744,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 3,
+    "attempts_7d": 4,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:49:28.233553+00:00",
     "language": "zh-Hant",
     "region": "tw"
    },
@@ -4803,8 +4803,8 @@
     "region": "cz"
    },
    "CNB press releases": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 1,
     "last_output_at": "2026-12-09T17:35:26+00:00",
     "extract_funnel": {
@@ -4828,7 +4828,7 @@
     "findings_total": 0,
     "datasets": 2,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:50:48.030162+00:00",
     "language": "en",
     "region": "cz"
    },
@@ -7094,8 +7094,8 @@
     "region": "bd"
    },
    "DSEC Macao (Macao)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -7112,14 +7112,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 2,
+    "attempts_7d": 3,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:48:43.710886+00:00",
     "language": "en",
     "region": "mo"
    },
@@ -7141,8 +7141,8 @@
     "region": "nl"
    },
    "Da Afghanistan Bank (Afghanistan)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -7166,7 +7166,7 @@
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:52:34.211726+00:00",
     "language": "en",
     "region": "af"
    },
@@ -7351,7 +7351,7 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 1,
+    "attempts_7d": 2,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
@@ -7461,19 +7461,19 @@
     "region": "global"
    },
    "Direction Generale de la Statistique (Gabon)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 1,
+    "attempts_7d": 2,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "BLOCKED",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:48:26.757631+00:00",
     "language": "fr",
     "region": "ga"
    },
@@ -7653,8 +7653,8 @@
     "region": "institutional"
    },
    "ECB statistical data warehouse": {
-    "outcome": "EMPTY",
-    "attempts": 1,
+    "outcome": "NAMED_ONLY",
+    "attempts": 0,
     "successes": 1,
     "last_output_at": "2026-12-09T18:44:36+00:00",
     "extract_funnel": {
@@ -7678,13 +7678,13 @@
     "findings_total": 0,
     "datasets": 5,
     "last_error": "",
-    "last_attempt": "2026-12-09T18:44:35.717968+00:00",
+    "last_attempt": "",
     "language": "en",
     "region": "institutional"
    },
    "ECB working papers": {
-    "outcome": "EMPTY",
-    "attempts": 1,
+    "outcome": "NAMED_ONLY",
+    "attempts": 0,
     "successes": 2,
     "last_output_at": "2026-12-09T18:43:34+00:00",
     "extract_funnel": {
@@ -7708,7 +7708,7 @@
     "findings_total": 0,
     "datasets": 14,
     "last_error": "",
-    "last_attempt": "2026-12-09T18:43:32.122152+00:00",
+    "last_attempt": "",
     "language": "en",
     "region": "institutional"
    },
@@ -8255,8 +8255,8 @@
     "region": "global"
    },
    "F319": {
-    "outcome": "BLOCKED",
-    "attempts": 1,
+    "outcome": "NAMED_ONLY",
+    "attempts": 0,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
@@ -8267,7 +8267,7 @@
     "findings_total": 0,
     "datasets": 0,
     "last_error": "BLOCKED",
-    "last_attempt": "2026-12-09T18:42:55.937103+00:00",
+    "last_attempt": "",
     "language": "vi",
     "region": "vn"
    },
@@ -8691,10 +8691,10 @@
     "region": "ru"
    },
    "Financial Services Bureau Macao (Macao)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
-    "successes": 2,
-    "last_output_at": "2026-12-09T17:40:06+00:00",
+    "outcome": "EMPTY",
+    "attempts": 1,
+    "successes": 3,
+    "last_output_at": "2026-12-09T18:49:29+00:00",
     "extract_funnel": {
      "chars": 1398,
      "sentences": 1,
@@ -8709,14 +8709,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 2,
-    "successes_7d": 2,
+    "attempts_7d": 3,
+    "successes_7d": 3,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 2,
+    "datasets": 3,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:49:27.731769+00:00",
     "language": "en",
     "region": "mo"
    },
@@ -8960,8 +8960,8 @@
     "region": "sa"
    },
    "GDELT": {
-    "outcome": "EMPTY",
-    "attempts": 1,
+    "outcome": "NAMED_ONLY",
+    "attempts": 0,
     "successes": 2,
     "last_output_at": "2026-12-09T18:42:29+00:00",
     "extract_funnel": {
@@ -8985,7 +8985,7 @@
     "findings_total": 0,
     "datasets": 2,
     "last_error": "",
-    "last_attempt": "2026-12-09T18:42:21.810617+00:00",
+    "last_attempt": "",
     "language": "en",
     "region": "institutional"
    },
@@ -9161,8 +9161,8 @@
     "region": "gh"
    },
    "Ghana Statistical Service (Ghana)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -9179,14 +9179,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 2,
+    "attempts_7d": 3,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:49:22.321419+00:00",
     "language": "en",
     "region": "gh"
    },
@@ -9486,8 +9486,8 @@
     "region": "ru"
    },
    "GitHub topics algorithmic-trading": {
-    "outcome": "EMPTY",
-    "attempts": 1,
+    "outcome": "NAMED_ONLY",
+    "attempts": 0,
     "successes": 3,
     "last_output_at": "2026-12-09T18:41:19+00:00",
     "extract_funnel": {
@@ -9511,7 +9511,7 @@
     "findings_total": 0,
     "datasets": 36,
     "last_error": "",
-    "last_attempt": "2026-12-09T18:41:18.261391+00:00",
+    "last_attempt": "",
     "language": "en",
     "region": "global"
    },
@@ -10237,8 +10237,8 @@
     "region": "fo"
    },
    "HardwareZone Money Mind": {
-    "outcome": "BLOCKED",
-    "attempts": 1,
+    "outcome": "NAMED_ONLY",
+    "attempts": 0,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
@@ -10249,7 +10249,7 @@
     "findings_total": 0,
     "datasets": 0,
     "last_error": "BLOCKED",
-    "last_attempt": "2026-12-09T18:40:39.050957+00:00",
+    "last_attempt": "",
     "language": "en",
     "region": "sg"
    },
@@ -10697,8 +10697,8 @@
     "region": "es"
    },
    "INE Angola (Angola)": {
-    "outcome": "BLOCKED",
-    "attempts": 1,
+    "outcome": "NAMED_ONLY",
+    "attempts": 0,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
@@ -10709,7 +10709,7 @@
     "findings_total": 0,
     "datasets": 0,
     "last_error": "BLOCKED",
-    "last_attempt": "2026-12-09T18:40:46.252757+00:00",
+    "last_attempt": "",
     "language": "pt",
     "region": "ao"
    },
@@ -11089,8 +11089,8 @@
     "region": "cm"
    },
    "INS Congo (Congo)": {
-    "outcome": "EMPTY",
-    "attempts": 1,
+    "outcome": "NAMED_ONLY",
+    "attempts": 0,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -11114,7 +11114,7 @@
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "2026-12-09T18:41:45.514191+00:00",
+    "last_attempt": "",
     "language": "fr",
     "region": "cg"
    },
@@ -11230,10 +11230,10 @@
     "region": "tn"
    },
    "INSD Burkina Faso (Burkina Faso)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
-    "successes": 2,
-    "last_output_at": "2026-12-09T17:12:33+00:00",
+    "outcome": "EMPTY",
+    "attempts": 1,
+    "successes": 3,
+    "last_output_at": "2026-12-09T18:48:16+00:00",
     "extract_funnel": {
      "chars": 5564,
      "sentences": 9,
@@ -11248,14 +11248,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 2,
-    "successes_7d": 2,
+    "attempts_7d": 3,
+    "successes_7d": 3,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 2,
+    "datasets": 3,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:48:09.554289+00:00",
     "language": "fr",
     "region": "bf"
    },
@@ -12671,19 +12671,32 @@
     "region": "lu"
    },
    "MAS monetary policy statements": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
-    "extract_funnel": "UNMEASURED",
-    "attempts_7d": 0,
+    "extract_funnel": {
+     "chars": 653,
+     "sentences": 9,
+     "in_length": 7,
+     "has_quantity": 0,
+     "has_direction": 1,
+     "has_horizon": 0,
+     "all_three": 0,
+     "mapped": 0,
+     "claims": 0,
+     "pages": 1,
+     "dropped_unmappable": 0,
+     "dropped_impossible_metric": 0
+    },
+    "attempts_7d": 1,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:46:04.327338+00:00",
     "language": "en",
     "region": "sg"
    },
@@ -13268,19 +13281,19 @@
     "region": "ua"
    },
    "Ministere de l'Economie (Gabon)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 1,
+    "attempts_7d": 2,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "BLOCKED",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:48:28.317299+00:00",
     "language": "fr",
     "region": "ga"
    },
@@ -13302,8 +13315,8 @@
     "region": "bj"
    },
    "Ministere de l'Economie et des Finances (Burkina Faso)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -13320,14 +13333,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 2,
+    "attempts_7d": 3,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:46:07.565055+00:00",
     "language": "fr",
     "region": "bf"
    },
@@ -13549,8 +13562,8 @@
     "region": "km"
    },
    "Ministere des Finances (Congo)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -13567,14 +13580,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 1,
+    "attempts_7d": 2,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:47:37.363374+00:00",
     "language": "fr",
     "region": "cg"
    },
@@ -13741,8 +13754,8 @@
     "region": "mz"
    },
    "Ministerio das Financas (Angola)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -13759,14 +13772,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 2,
+    "attempts_7d": 3,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:47:02.841138+00:00",
     "language": "pt",
     "region": "ao"
    },
@@ -14309,7 +14322,7 @@
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 1,
+    "attempts_7d": 2,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
@@ -14662,8 +14675,8 @@
     "region": "ge"
    },
    "Ministry of Finance (Ghana)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -14680,14 +14693,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 2,
+    "attempts_7d": 3,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:49:26.340361+00:00",
     "language": "en",
     "region": "gh"
    },
@@ -15033,19 +15046,19 @@
     "region": "md"
    },
    "Ministry of Finance (Mongolia)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 2,
+    "attempts_7d": 3,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "BLOCKED",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:49:28.916592+00:00",
     "language": "en",
     "region": "mn"
    },
@@ -15834,8 +15847,8 @@
     "region": "mc"
    },
    "Monetary Authority of Macao (Macao)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -15852,14 +15865,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 2,
+    "attempts_7d": 3,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:48:43.242991+00:00",
     "language": "en",
     "region": "mo"
    },
@@ -15915,19 +15928,19 @@
     "region": "za"
    },
    "Mongolian Stock Exchange (Mongolia)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 1,
+    "attempts_7d": 2,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "BLOCKED",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:48:41.321319+00:00",
     "language": "en",
     "region": "mn"
    },
@@ -16047,19 +16060,19 @@
     "region": "za"
    },
    "NBER working papers": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 1,
+    "attempts_7d": 2,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "BLOCKED",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:45:51.324406+00:00",
     "language": "en",
     "region": "institutional"
    },
@@ -16252,7 +16265,7 @@
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 1,
+    "attempts_7d": 2,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
@@ -16313,8 +16326,8 @@
    "NY Fed staff reports": {
     "outcome": "NAMED_ONLY",
     "attempts": 0,
-    "successes": 1,
-    "last_output_at": "2026-12-09T16:40:45+00:00",
+    "successes": 2,
+    "last_output_at": "2026-12-09T18:45:19+00:00",
     "extract_funnel": {
      "chars": 44068,
      "sentences": 235,
@@ -16329,12 +16342,12 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 1,
-    "successes_7d": 1,
+    "attempts_7d": 2,
+    "successes_7d": 2,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 5,
+    "datasets": 10,
     "last_error": "",
     "last_attempt": "",
     "language": "en",
@@ -16610,8 +16623,8 @@
     "region": "be"
    },
    "National Bank of Cambodia (Cambodia)": {
-    "outcome": "BLOCKED",
-    "attempts": 1,
+    "outcome": "NAMED_ONLY",
+    "attempts": 0,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
@@ -16622,7 +16635,7 @@
     "findings_total": 0,
     "datasets": 0,
     "last_error": "BLOCKED",
-    "last_attempt": "2026-12-09T18:44:16.521851+00:00",
+    "last_attempt": "",
     "language": "en",
     "region": "kh"
    },
@@ -16909,8 +16922,8 @@
     "region": "md"
    },
    "National Bureau of Statistics (Tanzania, United Republic of)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 1,
     "last_output_at": "2026-12-09T17:17:00+00:00",
     "extract_funnel": {
@@ -16934,7 +16947,7 @@
     "findings_total": 0,
     "datasets": 1,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:52:22.696972+00:00",
     "language": "en",
     "region": "tz"
    },
@@ -17165,8 +17178,8 @@
     "region": "mt"
    },
    "National Statistics Office Mongolia (Mongolia)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -17183,14 +17196,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 2,
+    "attempts_7d": 3,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:48:42.551950+00:00",
     "language": "en",
     "region": "mn"
    },
@@ -18207,13 +18220,13 @@
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 0,
+    "attempts_7d": 1,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
-    "last_error": "",
+    "last_error": "BLOCKED",
     "last_attempt": "",
     "language": "th",
     "region": "th"
@@ -18238,8 +18251,8 @@
    "Physical commodities power gas and emissions": {
     "outcome": "NAMED_ONLY",
     "attempts": 0,
-    "successes": 4,
-    "last_output_at": "2026-12-09T18:35:37+00:00",
+    "successes": 5,
+    "last_output_at": "2026-12-09T18:52:23+00:00",
     "extract_funnel": {
      "chars": 58226,
      "sentences": 1122,
@@ -18254,13 +18267,13 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 4,
-    "successes_7d": 4,
+    "attempts_7d": 5,
+    "successes_7d": 5,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 24,
-    "last_error": "bing: ENGINE_TRIPPED: 3 straight failures; skipped for 900s; duckduckgo: ENGINE_TRIPPED: 3 straight failures; skipped for 900s",
+    "datasets": 30,
+    "last_error": "bing: bing returned no parseable results (92796 bytes -- an anti-bot shell or a layout change, not an empty forest); duckduckgo: OSError: URLError:TimeoutError: <urlopen error timed out>",
     "last_attempt": "",
     "language": "en",
     "region": "global"
@@ -19508,8 +19521,8 @@
     "region": "nl"
    },
    "Royal Monetary Authority of Bhutan (Bhutan)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
@@ -19520,7 +19533,7 @@
     "findings_total": 0,
     "datasets": 0,
     "last_error": "BLOCKED",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:51:52.626562+00:00",
     "language": "en",
     "region": "bt"
    },
@@ -20538,8 +20551,8 @@
     "region": "sk"
    },
    "Statistics Austria (Austria)": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -20563,7 +20576,7 @@
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:44:06.615605+00:00",
     "language": "en",
     "region": "at"
    },
@@ -21456,19 +21469,19 @@
     "region": "fi"
    },
    "Tinh te tài chính": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
-    "successes": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
+    "successes": "UNMEASURED",
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 0,
-    "successes_7d": 0,
-    "rows_7d": 0,
-    "rows": 0,
+    "attempts_7d": "UNMEASURED",
+    "successes_7d": "UNMEASURED",
+    "rows_7d": "UNMEASURED",
+    "rows": "UNMEASURED",
     "findings_total": 0,
-    "datasets": 0,
-    "last_error": "",
-    "last_attempt": "",
+    "datasets": "UNMEASURED",
+    "last_error": "BLOCKED",
+    "last_attempt": "2026-12-09T18:52:26.257030+00:00",
     "language": "vi",
     "region": "vn"
    },
@@ -141372,19 +141385,19 @@
     "region": "cn"
    },
    "中央銀行 新聞稿": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 2,
+    "attempts_7d": 3,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "BLOCKED",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:49:24.736386+00:00",
     "language": "zh-Hant",
     "region": "tw"
    },
@@ -141553,8 +141566,8 @@
    "台灣證交所 統計": {
     "outcome": "NAMED_ONLY",
     "attempts": 0,
-    "successes": 3,
-    "last_output_at": "2026-12-09T18:15:08+00:00",
+    "successes": 4,
+    "last_output_at": "2026-12-09T18:50:45+00:00",
     "extract_funnel": {
      "chars": 121,
      "sentences": 2,
@@ -141569,12 +141582,12 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 3,
-    "successes_7d": 3,
+    "attempts_7d": 4,
+    "successes_7d": 4,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
-    "datasets": 3,
+    "datasets": 4,
     "last_error": "",
     "last_attempt": "",
     "language": "zh-Hant",
@@ -141731,7 +141744,7 @@
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 3,
+    "attempts_7d": 4,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
@@ -141743,8 +141756,8 @@
     "region": "cn"
    },
    "掘金量化 myquant 论坛": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "EMPTY",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -141761,14 +141774,14 @@
      "dropped_unmappable": 0,
      "dropped_impossible_metric": 0
     },
-    "attempts_7d": 3,
+    "attempts_7d": 4,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:49:24.051392+00:00",
     "language": "zh",
     "region": "cn"
    },
@@ -142029,19 +142042,19 @@
     "region": "cn"
    },
    "玩股網": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 2,
+    "attempts_7d": 3,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "BLOCKED",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:49:30.014864+00:00",
     "language": "zh-Hant",
     "region": "tw"
    },
@@ -142144,19 +142157,19 @@
     "region": "cn"
    },
    "米筐 RiceQuant 社区": {
-    "outcome": "NAMED_ONLY",
-    "attempts": 0,
+    "outcome": "BLOCKED",
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 3,
+    "attempts_7d": 4,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
     "findings_total": 0,
     "datasets": 0,
     "last_error": "JS_SHELL_UNRENDERED: 6 chars of script shell and no rendered page (renderer absent, refused or failed on this host)",
-    "last_attempt": "",
+    "last_attempt": "2026-12-09T18:48:43.480663+00:00",
     "language": "zh",
     "region": "cn"
    },
@@ -142337,7 +142350,7 @@
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
-    "attempts_7d": 3,
+    "attempts_7d": 4,
     "successes_7d": 0,
     "rows_7d": 0,
     "rows": 0,
@@ -142615,7 +142628,7 @@
    },
    "매일경제 / 연합인포맥스 시장": {
     "outcome": "BLOCKED",
-    "attempts": 2,
+    "attempts": 1,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": "UNMEASURED",
@@ -142626,13 +142639,13 @@
     "findings_total": 0,
     "datasets": 0,
     "last_error": "bing: ENGINE_TRIPPED: 3 straight failures; skipped for 900s; duckduckgo: OSError: URLError:TimeoutError: <urlopen error timed out>",
-    "last_attempt": "2026-12-09T18:40:55.924397+00:00",
+    "last_attempt": "2026-12-09T18:05:05.543994+00:00",
     "language": "ko",
     "region": "kr"
    },
    "슈퍼개미 / 트레이더 인터뷰 (search)": {
-    "outcome": "EMPTY",
-    "attempts": 1,
+    "outcome": "NAMED_ONLY",
+    "attempts": 0,
     "successes": 0,
     "last_output_at": "",
     "extract_funnel": {
@@ -142656,7 +142669,7 @@
     "findings_total": 0,
     "datasets": 0,
     "last_error": "bing: bing returned no parseable results (92989 bytes -- an anti-bot shell or a layout change, not an empty forest); duckduckgo: OSError: URLError:TimeoutError: <urlopen error timed out>",
-    "last_attempt": "2026-12-09T18:42:09.347151+00:00",
+    "last_attempt": "",
     "language": "ko",
     "region": "kr"
    },
@@ -142828,8 +142841,8 @@
    "last_run": "2026-12-09T18:12:19+00:00",
    "fetches_per_s": 0.4699,
    "success_rate": 0.6765,
-   "wall_s_24h": 25644.7,
-   "cpu_s_24h": 1763.0
+   "wall_s_24h": 24513.4,
+   "cpu_s_24h": 1546.4
   },
   "forest_asean": {
    "runs": 89,
@@ -142874,16 +142887,16 @@
    "cpu_s_24h": 1948.2
   },
   "forest_global_academic_code": {
-   "runs": 54,
-   "fetches": 21775,
-   "ok": 17789,
-   "http_errors": 2885,
-   "transport_errors": 1101,
-   "seconds": 37138.4,
-   "rows": 5833,
-   "last_run": "2026-12-09T15:53:59+00:00",
-   "fetches_per_s": 0.5863,
-   "success_rate": 0.8169,
+   "runs": 55,
+   "fetches": 22314,
+   "ok": 18254,
+   "http_errors": 2931,
+   "transport_errors": 1129,
+   "seconds": 38440.1,
+   "rows": 5952,
+   "last_run": "2026-12-09T18:52:33+00:00",
+   "fetches_per_s": 0.5805,
+   "success_rate": 0.8181,
    "wall_s_24h": 13334.4,
    "cpu_s_24h": 1036.9
   },
@@ -142954,8 +142967,8 @@
    "last_run": "2026-12-09T07:24:58+00:00",
    "fetches_per_s": 0.3385,
    "success_rate": 0.7976,
-   "wall_s_24h": 12882.8,
-   "cpu_s_24h": 1006.4
+   "wall_s_24h": 12105.1,
+   "cpu_s_24h": 890.5
   },
   "forest_korea": {
    "runs": 99,
@@ -142968,8 +142981,8 @@
    "last_run": "2026-12-09T18:44:39+00:00",
    "fetches_per_s": 0.2847,
    "success_rate": 0.798,
-   "wall_s_24h": 25266.3,
-   "cpu_s_24h": 1750.3
+   "wall_s_24h": 25179.3,
+   "cpu_s_24h": 1674.0
   },
   "forest_latam": {
    "runs": 84,
@@ -143010,8 +143023,8 @@
    "last_run": "2026-12-09T16:49:39+00:00",
    "fetches_per_s": 0.4781,
    "success_rate": 0.6968,
-   "wall_s_24h": 20242.3,
-   "cpu_s_24h": 1899.2
+   "wall_s_24h": 21931.6,
+   "cpu_s_24h": 2000.1
   },
   "forest_oceania": {
    "runs": 91,
@@ -143060,8 +143073,8 @@
    "last_run": "2026-12-09T07:49:25+00:00",
    "fetches_per_s": 0.2474,
    "success_rate": 0.7749,
-   "wall_s_24h": 26060.7,
-   "cpu_s_24h": 2270.2
+   "wall_s_24h": 24814.2,
+   "cpu_s_24h": 2035.2
   }
  },
  "sources": {
