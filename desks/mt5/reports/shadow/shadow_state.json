@@ -114,7 +114,7 @@
     "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "last_run": "2026-12-08",
-  "updated_at": "2026-12-09T00:02:51+00:00",
+  "updated_at": "2026-12-09T00:00:29+00:00",
   "configured_sleeves": 6385,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -46563,51 +46563,43 @@
   },
   "engine_pass": {
     "started_at": "2026-12-08T23:54:30+00:00",
-    "rows_reached": 39,
+    "rows_reached": 36,
     "rows": 6385,
     "complete": false,
     "profile": {
-      "seconds": 700.8,
-      "rows_timed": 39,
+      "seconds": 559.0,
+      "rows_timed": 36,
       "phase_seconds": {
         "backtest": 1.0,
         "fetch": 11.8,
         "resolve": 0.2,
-        "signals": 5.5
+        "signals": 5.3
       },
       "phase_calls": {
-        "backtest": 27,
+        "backtest": 26,
         "fetch": 14,
-        "resolve": 39,
-        "signals": 39
+        "resolve": 36,
+        "signals": 36
       },
       "reused": {},
       "family_seconds": {
-        "formula": 352.0,
+        "formula": 210.2,
         "clock_transition": 138.7,
         "exogenous_conditioner": 3.2
       },
       "chart_seconds": {
         "M30": 296.2,
-        "H1": 194.5,
+        "H1": 52.7,
         "M15": 3.2
       },
       "slowest_rows": [
         {
-          "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 80.41
+          "key": "EURCHF.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
+          "seconds": 28.99
         },
         {
           "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 41.07
-        },
-        {
-          "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 40.59
-        },
-        {
-          "key": "EURCHF.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
-          "seconds": 28.99
+          "seconds": 28.01
         },
         {
           "key": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -46652,6 +46644,14 @@
         {
           "key": "AUDCHF.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1",
           "seconds": 10.53
+        },
+        {
+          "key": "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=24_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 10.38
+        },
+        {
+          "key": "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=16_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 10.22
         }
       ]
     }
@@ -198338,7 +198338,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 8/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -200737,7 +200738,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 8/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -266963,70 +266965,30 @@
     "bar_file_present": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 4,
-    "cum_r": -1.1326601347056477,
-    "max_dd_r": -0.5911914683588966,
-    "first_entry": "2026-12-03 01:00:00+00:00",
-    "last_entry": "2026-12-08 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "BLOCKED_NO_BARS",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "4 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "clock enrolled; forward replay pending",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.302604+00:00",
-    "last_attempt_at": "2026-12-09T00:01:30+00:00",
+    "last_attempt_at": "2026-12-07T10:06:50.821019+00:00",
+    "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
+    "bars_wanted": {
+      "symbol": "GBPJPY",
+      "timeframe": "H1"
+    },
+    "bar_file_present": true,
     "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-09T00:01:30+00:00"
-    },
-    "spread_basis": "fill_hour_01",
-    "spread_pts_charged": 4.0,
-    "n_historical": 78,
-    "broker_offset_h": 0.0,
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 12700.0->400.0 spread per lot; round-trip charge 68.8291->2.1888 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "5cf33f3034d0ea186332",
-    "last_error_seen_at": null,
-    "last_error_cleared": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
-    "bar_source": "MT5:FusionMarkets-Live",
-    "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": false,
-    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": -0.28316503367641194,
-    "sum_r2": 1.8431405922648594,
-    "r_tail": [
-      [
-        "2026-12-03 01:00",
-        -1.0256
-      ],
-      [
-        "2026-12-04 01:00",
-        -0.5912
-      ],
-      [
-        "2026-12-07 01:00",
-        0.6449
-      ],
-      [
-        "2026-12-08 01:00",
-        -0.1608
-      ]
-    ],
-    "entry_hours": {
-      "1": 4
-    },
-    "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 5,
-    "forward_t": -0.795,
-    "e_value": "UNMEASURED",
-    "e_crossed_at": null,
-    "e_crossed_stamp": null,
-    "e_n": 4,
-    "e_alpha": 0.01,
-    "e_threshold": 100.0,
-    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
-    "e_kill_supported": false,
-    "e_status": "UNMEASURED: 4/20 trades",
-    "promoted_instant": true
+      "status": "UNMEASURED",
+      "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T10:06:50+00:00"
+    }
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -329801,15 +329763,15 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "BLOCKED_NO_BARS",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.311277+00:00",
-    "last_attempt_at": "2026-12-09T00:02:48+00:00",
-    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_attempt_at": "2026-12-07T10:06:50.822321+00:00",
+    "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
       "timeframe": "H1"
@@ -329817,12 +329779,9 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-09T00:02:48+00:00"
-    },
-    "spread_basis": "fill_hour_01",
-    "spread_pts_charged": 4.0,
-    "last_error_at": "2026-12-09T00:02:48+00:00"
+      "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T10:06:50+00:00"
+    }
   },
   "CADJPY.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
     "n": 0,
@@ -339471,15 +339430,15 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "BLOCKED_NO_BARS",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.312009+00:00",
-    "last_attempt_at": "2026-12-09T00:00:50+00:00",
-    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_attempt_at": "2026-12-07T10:06:50.819357+00:00",
+    "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
       "timeframe": "H1"
@@ -339487,12 +339446,9 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-09T00:00:50+00:00"
-    },
-    "spread_basis": "fill_hour_01",
-    "spread_pts_charged": 4.0,
-    "last_error_at": "2026-12-09T00:00:50+00:00"
+      "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
+      "at": "2026-12-07T10:06:50+00:00"
+    }
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -416740,7 +416696,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-08T23:59:36+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -416784,7 +416741,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-08T23:58:35+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -416896,7 +416854,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-08T23:59:26+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=32_norm=240_regime=month_end_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -416940,7 +416899,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-08T23:57:18+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['decay', ['neg', 'spread'], 12]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -417120,7 +417080,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-08T23:59:00+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=16_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -417251,7 +417212,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-08T23:58:27+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -417295,7 +417257,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-08T23:58:17+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "EURCHF.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1": {
     "n": 0,
@@ -417339,7 +417302,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-08T23:56:22+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "AUDCHF.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1": {
     "n": 0,
@@ -417446,7 +417410,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-08T23:56:43+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "NZDJPY.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1": {
     "n": 0,
@@ -417490,7 +417455,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-08T23:59:33+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "EURCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -417534,7 +417500,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-08T23:56:10+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "NZDCAD.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1": {
     "n": 0,
@@ -417578,7 +417545,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-08T23:58:54+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "NZDCHF.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1": {
     "n": 0,
@@ -417641,7 +417609,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-08T23:59:15+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -417773,7 +417742,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-08T23:59:19+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -417817,7 +417787,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-08T23:58:09+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "CADJPY.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1": {
     "n": 0,
@@ -417861,7 +417832,8 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-08T23:55:50+00:00"
-    }
+    },
+    "certificate_drift": true
   },
   "AUDCAD.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1": {
     "n": 0,
