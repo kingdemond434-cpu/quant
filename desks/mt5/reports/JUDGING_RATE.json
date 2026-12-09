@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T17:43:56+00:00",
+ "at": "2026-12-09T18:04:47+00:00",
  "status": "MEASURED",
  "verdicts": {
   "status": "MEASURED",
@@ -7,24 +7,24 @@
   "rows_unstamped": 0,
   "last_verdict_at": "2026-12-09T17:02:08+00:00",
   "counts": {
-   "1h": 3283,
+   "1h": 0,
    "24h": 120483,
    "7d": 532810
   },
   "count_basis": "changed verdict events; unchanged retests do not append",
   "first_terminal_counts": {
-   "1h": 1953,
+   "1h": 0,
    "24h": 50817,
    "7d": 199150
   },
   "first_terminal_cells": 1071408,
   "first_terminal_per_hour": {
-   "1h": 1953.0,
+   "1h": 0.0,
    "24h": 2117.375,
    "7d": 1185.417
   },
   "per_hour": {
-   "1h": 3283.0,
+   "1h": 0.0,
    "24h": 5020.125,
    "7d": 3171.488
   },
@@ -34,12 +34,12 @@
  "created": {
   "status": "MEASURED",
   "counts": {
-   "24h": 58221,
-   "7d": 413339
+   "24h": 58976,
+   "7d": 413478
   },
   "per_hour": {
-   "24h": 2425.875,
-   "7d": 2460.351
+   "24h": 2457.333,
+   "7d": 2461.179
   }
  },
  "verdicts_per_hour": 5020.125,
@@ -48,25 +48,25 @@
  "first_judged_per_day": 50817.0,
  "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
  "coverage_backlog_fresh": false,
- "created_per_day": 58221.0,
+ "created_per_day": 58976.0,
  "backlog": "UNMEASURED",
  "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
  "eta_to_drain": {
   "status": "UNMEASURED",
-  "why": "JUDGE_COVERAGE.json: stale: 9.6h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
+  "why": "JUDGE_COVERAGE.json: stale: 9.9h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
   "missing_inputs": [
    "JUDGE_COVERAGE.json",
    "GAUNTLET_BACKPRESSURE.json"
   ],
-  "unmeasured_readings": 4,
+  "unmeasured_readings": 5,
   "unmeasured_since": "2026-12-09T16:03:19+00:00"
  },
- "workers_planned": 11,
+ "workers_planned": 15,
  "workers_last_sweep": "UNMEASURED",
  "cores_basis": "fixed_reservation",
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-09T17:42:29+00:00",
-  "pid": 55904
+  "started_at": "2026-12-09T18:04:18+00:00",
+  "pid": 5188
  }
 }
