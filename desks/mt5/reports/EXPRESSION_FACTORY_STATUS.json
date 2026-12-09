@@ -2,29 +2,15 @@
  "requested_budget_s": 600.0,
  "leg_cap_s": "2880",
  "search_budget_s": 600.0,
- "started_at": "2026-12-09T07:27:44+00:00",
+ "started_at": "2026-12-09T08:43:37+00:00",
  "source": "expression_factory",
- "phase": "DONE",
+ "phase": "CRASHED",
  "phases": {
-  "STARTED": "2026-12-09T07:27:44+00:00",
-  "SEARCHED": "2026-12-09T07:58:53+00:00",
-  "REGISTRY_WRITTEN": "2026-12-09T08:07:19+00:00",
-  "DONE": "2026-12-09T08:07:45+00:00"
+  "STARTED": "2026-12-09T08:43:37+00:00",
+  "CRASHED": "2026-12-09T08:43:55+00:00"
  },
- "at": "2026-12-09T08:07:45+00:00",
- "pid": 53548,
- "search_seconds": 1583.6,
- "rows_to_write": 0,
- "seconds": 1583.1,
- "registry": {
-  "cells": 0,
-  "queued": 0,
-  "queued_existing": 0,
-  "blocked": 0,
-  "error": null
- },
- "registry_errors": [],
- "status": "RAN",
- "why": "",
- "cells_to_judge": 0
+ "at": "2026-12-09T08:43:55+00:00",
+ "pid": 64260,
+ "error": "MemoryError: ",
+ "traceback_tail": "Traceback (most recent call last):\n  File \"C:\\opt\\quant\\desks\\mt5\\research\\expression_factory.py\", line 2627, in main\n    fac = Factory(seed=a.seed, dry_run=a.dry_run)\n  File \"C:\\opt\\quant\\desks\\mt5\\research\\expression_factory.py\", line 1438, in __init__\n    self.lake = lake or Lake(paths)\n                        ~~~~^^^^^^^\n  File \"C:\\opt\\quant\\desks\\mt5\\research\\expression_factory.py\", line 558, in __init__\n    self.catalogue = catalogue or dsl.FieldCatalogue(paths.axes_dir, paths.repr_dir)\n                                  ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\opt\\quant\\libs\\research\\alpha_dsl.py\", line 233, in __init__\n    fields += list(axis_fields(axes_dir))\n                   ~~~~~~~~~~~^^^^^^^^^^\n  File \"C:\\opt\\quant\\libs\\research\\alpha_dsl.py\", line 133, in axis_fields\n    doc = _read_json(path)\n  File \"C:\\opt\\quant\\libs\\research\\alpha_dsl.py\", line 112, in _read_json\n    return json.loads(path.read_text(\"utf-8\"))\n                      ~~~~~~~~~~~~~~^^^^^^^^^\n  File \"C:\\Program Files\\Python314\\Lib\\pathlib\\__init__.py\", line 793, in read_text\n    return f.read()\n           ~~~~~~^^\nMemoryError\n"
 }

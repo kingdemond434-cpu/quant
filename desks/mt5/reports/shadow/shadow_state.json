@@ -1,6 +1,6 @@
 {
   "last_run": "2026-12-09",
-  "updated_at": "2026-12-09T07:59:51+00:00",
+  "updated_at": "2026-12-09T08:52:02+00:00",
   "configured_sleeves": 6388,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -20896,31 +20896,31 @@
     "missed_growth_risk_frac": 0.0
   },
   "NAS100.pca_residual.asia@M15#factor_symbols=['ETHUSD', 'BTCUSD', 'EURCHF', 'EURJPY', 'GBPUSD', 'USDCAD', 'EURUSD', 'GBPAUD']": {
-    "n": 44,
-    "cum_r": -3.9286077584566295,
-    "max_dd_r": -9.305102372922557,
+    "n": 47,
+    "cum_r": -2.4487513402911527,
+    "max_dd_r": -9.302108527782236,
     "first_entry": "2026-09-28 17:15:00+00:00",
-    "last_entry": "2026-11-24 06:45:00+00:00",
-    "status": "BLOCKED_NO_BARS",
+    "last_entry": "2026-12-07 18:15:00+00:00",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-09-26T22:59:41+00:00",
-    "n_historical": 38,
-    "evidence_note": "44 forward observation(s) since the clock froze; 38 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "n_historical": 42,
+    "evidence_note": "47 forward observation(s) since the clock froze; 42 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-28T02:09:03.711206+00:00",
     "sleeve_id": "9497808f2259eae55a5c",
-    "last_attempt_at": "2026-12-07T11:46:06.521745+00:00",
-    "bar_source": "CACHE:NAS100_M15.parquet",
+    "last_attempt_at": "2026-12-09T08:51:57+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "order_authority": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": -0.0892865399649234,
-    "days_active": 69,
-    "forward_t": -0.5,
-    "e_value": 0.6013,
+    "exp_r": -0.05210109234662027,
+    "days_active": 72,
+    "forward_t": -0.301,
+    "e_value": 0.4815,
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 44,
+    "e_n": 47,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
@@ -20930,9 +20930,8 @@
     "last_error_seen_at": null,
     "last_error_cleared": "no M15 bars from any source for NAS100 covering SHADOW_START 2026-08-16",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no M15 bars from any source for NAS100 covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T11:46:06+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-09T08:52:02+00:00"
     },
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 0.8->0.8 spread per lot; round-trip charge 4.1867->4.1867 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "revived_from": "RETIRED_ORPHAN",
@@ -20942,7 +20941,7 @@
     "certificate_at_revival": null,
     "spread_basis": "fill_hour_19",
     "spread_pts_charged": 80.0,
-    "sum_r2": 60.70128583335887,
+    "sum_r2": 65.0302875980256,
     "r_tail": [
       [
         "2026-09-28 17:15",
@@ -21033,8 +21032,8 @@
         -1.048
       ],
       [
-        "2026-10-30 18:15",
-        -1.0381
+        "2026-10-30 17:30",
+        -1.0435
       ],
       [
         "2026-10-30 20:00",
@@ -21049,8 +21048,8 @@
         0.7915
       ],
       [
-        "2026-11-05 18:00",
-        -1.0353
+        "2026-11-05 19:30",
+        -1.027
       ],
       [
         "2026-11-05 23:15",
@@ -21097,20 +21096,20 @@
         1.4658
       ],
       [
-        "2026-11-20 09:15",
-        -1.0351
+        "2026-11-20 08:30",
+        -1.033
       ],
       [
         "2026-11-20 11:45",
         -1.0352
       ],
       [
-        "2026-11-23 16:15",
-        -1.0203
+        "2026-11-20 16:00",
+        1.4665
       ],
       [
-        "2026-11-23 17:00",
-        -1.0148
+        "2026-11-23 16:15",
+        -1.0203
       ],
       [
         "2026-11-23 17:30",
@@ -21119,22 +21118,36 @@
       [
         "2026-11-24 06:45",
         1.4696
+      ],
+      [
+        "2026-12-07 04:15",
+        -1.0272
+      ],
+      [
+        "2026-12-07 06:30",
+        -1.0298
+      ],
+      [
+        "2026-12-07 18:15",
+        1.0503
       ]
     ],
     "entry_hours": {
       "1": 4,
+      "4": 1,
       "5": 4,
-      "6": 2,
+      "6": 3,
       "7": 1,
-      "8": 1,
-      "9": 2,
+      "8": 2,
+      "9": 1,
       "10": 2,
       "11": 3,
       "12": 1,
       "14": 1,
-      "16": 3,
+      "16": 4,
       "17": 6,
-      "18": 6,
+      "18": 5,
+      "19": 1,
       "20": 3,
       "21": 3,
       "23": 2
@@ -21143,14 +21156,7 @@
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
-    "missed_growth_risk_frac": 0.0,
-    "integrity_hold": "HELD_UNREPLICATED (UNMEASURED): no independent replication under this spec yet -- no written specification in the spec book for family 'pca_residual'",
-    "last_error": "no M15 bars from any source for NAS100 covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "NAS100",
-      "timeframe": "M15"
-    },
-    "bar_file_present": true
+    "missed_growth_risk_frac": 0.0
   },
   "NAS100.cross_asset_residual.asia@M30#beta_win=240_entry_z=2.0_factor_symbols=['USDX', 'UST10Y']_lookback=240_side_mode=revert_ttl_bars=72": {
     "n": 0,
@@ -45537,42 +45543,36 @@
     "bar_file_present": true
   },
   "engine_pass": {
-    "started_at": "2026-12-09T07:50:42+00:00",
-    "rows_reached": 2,
+    "started_at": "2026-12-09T08:50:07+00:00",
+    "rows_reached": 1,
     "rows": 6388,
     "complete": false,
     "profile": {
-      "seconds": 1368.3,
-      "rows_timed": 2,
+      "seconds": 1597.4,
+      "rows_timed": 1,
       "phase_seconds": {
-        "backtest": 0.3,
-        "fetch": 6.8,
-        "resolve": 55.6,
-        "signals": 52.9
+        "backtest": 0.2,
+        "fetch": 22.8,
+        "resolve": 17.9,
+        "signals": 42.3
       },
       "phase_calls": {
-        "backtest": 2,
-        "fetch": 2,
-        "resolve": 2,
-        "signals": 2
+        "backtest": 1,
+        "fetch": 1,
+        "resolve": 1,
+        "signals": 1
       },
       "reused": {},
       "family_seconds": {
-        "pca_residual": 190.5,
-        "cross_asset_residual": 181.3
+        "pca_residual": 101.9
       },
       "chart_seconds": {
-        "M15": 190.5,
-        "M30": 181.3
+        "M15": 101.9
       },
       "slowest_rows": [
         {
-          "key": "NAS100.pca_residual.asia@M15#factor_symbols=['ETHUSD', 'BTCUSD', 'EURCHF', 'EURJPY', 'GBPUSD', 'USDCAD', 'EURUSD', 'GBPAUD']_session=ny",
-          "seconds": 190.52
-        },
-        {
-          "key": "NAS100.cross_asset_residual.asia@M30#beta_win=240_entry_z=2.0_factor_symbols=['USDX', 'UST10Y']_lookback=240_side_mode=revert_ttl_bars=72",
-          "seconds": 181.3
+          "key": "NAS100.pca_residual.asia@M15#factor_symbols=['ETHUSD', 'BTCUSD', 'EURCHF', 'EURJPY', 'GBPUSD', 'USDCAD', 'EURUSD', 'GBPAUD']",
+          "seconds": 101.95
         }
       ]
     }
