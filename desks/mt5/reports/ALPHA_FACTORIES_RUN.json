@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T03:11:48+00:00",
+ "generated_at": "2026-12-09T05:08:59+00:00",
  "budget_s": 420.0,
  "dry_run": false,
  "family": "formula",
@@ -9,79 +9,47 @@
    "seat": "gplearn_factory",
    "symbols": [
     {
-     "symbol": "E35",
-     "found": 6,
-     "donated": 6,
-     "programs_evaluated": 900,
-     "episodes": null,
-     "rows": 2000
-    },
-    {
-     "symbol": "EOSUSD",
+     "symbol": "ETHUSD",
      "found": 5,
      "donated": 5,
-     "programs_evaluated": 1200,
+     "programs_evaluated": 900,
      "episodes": null,
      "rows": 2000
     }
    ],
-   "cells": 11,
-   "trials": 11,
+   "cells": 5,
+   "trials": 5,
    "status": "RAN"
   },
   "alphagen": {
    "seat": "alphagen_factory",
    "symbols": [
     {
-     "symbol": "EURAUD",
+     "symbol": "EURNZD",
      "found": 10,
-     "donated": 7,
+     "donated": 5,
      "programs_evaluated": null,
-     "episodes": 72,
+     "episodes": 59,
      "rows": null
     },
     {
-     "symbol": "EURCAD",
+     "symbol": "EURUSD",
      "found": 10,
-     "donated": 7,
+     "donated": 5,
      "programs_evaluated": null,
-     "episodes": 50,
-     "rows": null
-    },
-    {
-     "symbol": "EURCHF",
-     "found": 10,
-     "donated": 4,
-     "programs_evaluated": null,
-     "episodes": 58,
-     "rows": null
-    },
-    {
-     "symbol": "EURGBP",
-     "found": 10,
-     "donated": 7,
-     "programs_evaluated": null,
-     "episodes": 63,
-     "rows": null
-    },
-    {
-     "symbol": "EURJPY",
-     "found": 10,
-     "donated": 10,
-     "programs_evaluated": null,
-     "episodes": 23,
+     "episodes": 20,
      "rows": null
     }
    ],
-   "cells": 35,
-   "trials": 35,
+   "cells": 10,
+   "trials": 10,
    "status": "RAN"
   }
  },
  "scope": {
-  "n_symbols": 86,
+  "n_symbols": 87,
   "excluded": {
-   "lane:event": 104,
+   "lane:event": 103,
    "lane:hypothesis": 58
   },
   "rule": "universe_policy.may_hypothesise(symbol, 'formula'): every hypothesis-discovery class; share CFDs only in the cross-sectional families, which formula is not"
@@ -126,17 +94,13 @@
   "alpha101_alpha054",
   "alpha101_alpha101"
  ],
- "horizon": 8,
+ "horizon": 24,
  "alphagen_policy": {
-  "baseline": -0.001451,
-  "episodes": 410177,
+  "baseline": -0.0,
+  "episodes": 412321,
   "top_tokens": [
    [
     "op:LEAF",
-    8.0
-   ],
-   [
-    "op:sub",
     8.0
    ],
    [
@@ -144,48 +108,52 @@
     8.0
    ],
    [
+    "op:sub",
+    7.931111331072359
+   ],
+   [
     "leaf:high",
-    7.231670711081659
+    7.739690977440117
    ],
    [
     "leaf:flow",
-    6.757909795212552
+    7.303395251881242
    ],
    [
     "op:div",
-    6.3193791867363895
+    7.086657483873234
    ],
    [
     "op:mul",
-    0.861339624876112
+    0.8862659802955872
    ],
    [
     "leaf:lib:alpha101_alpha006",
-    0.7838231237673338
+    0.8083118279918645
    ],
    [
     "op:corr",
-    0.6485222202630099
+    0.6793552149064389
    ],
    [
     "leaf:lib:alpha158_WVMA20",
-    0.58038196138527
+    0.5815044592492169
    ],
    [
     "leaf:lib:alpha158_CORR20",
-    0.17213698394246604
+    0.20723154357509654
    ],
    [
     "leaf:lib:alpha101_alpha012",
-    0.14346027609981624
+    0.11230148726987677
    ]
   ]
  },
  "alphalens": {
-  "tearsheets": 61,
-  "median_abs_ic_h8": 0.06816,
+  "tearsheets": 25,
+  "median_abs_ic_h8": 0.02938,
   "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen"
  },
- "cells_total": 46,
- "seconds": 484.0
+ "cells_total": 15,
+ "seconds": 500.3
 }
