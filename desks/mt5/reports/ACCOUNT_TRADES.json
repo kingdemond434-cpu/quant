@@ -1,23 +1,23 @@
 {
- "generated_utc": "2026-12-09T07:52:44+00:00",
- "at": "2026-12-09T07:52:44+00:00",
+ "generated_utc": "2026-12-09T08:07:16+00:00",
+ "at": "2026-12-09T08:07:16+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
   "e8": {
    "status": "MEASURED",
-   "deals_24h": 23,
-   "deals_7d": 34,
-   "deals_30d": 34,
-   "last_deal_utc": "2026-12-09T06:01:42+00:00",
+   "deals_24h": 24,
+   "deals_7d": 35,
+   "deals_30d": 35,
+   "last_deal_utc": "2026-12-09T07:57:24+00:00",
    "last_deal": {
     "symbol": "GBPJPY",
     "lane": "e8_sleeve",
-    "side": "sell",
+    "side": "buy",
     "volume": 0.01,
-    "r_multiple": -0.9871
+    "r_multiple": 1.8162
    },
-   "days_since_last_deal": 0.08,
+   "days_since_last_deal": 0.01,
    "symbols_30d": [
     "AUDCAD",
     "AUDCHF",
@@ -59,8 +59,8 @@
     "e8_sleeve:NZDCAD:buy",
     "e8_sleeve:NZDJPY:buy"
    ],
-   "r_measured_30d": 34,
-   "r_sum_30d": -4.3135
+   "r_measured_30d": 35,
+   "r_sum_30d": -2.4973
   },
   "ftmo": {
    "status": "MEASURED",
@@ -75,7 +75,7 @@
     "volume": 0.04,
     "r_multiple": 1.4628
    },
-   "days_since_last_deal": -0.08,
+   "days_since_last_deal": -0.07,
    "symbols_30d": [
     "AUDCHF",
     "AUDJPY",
@@ -124,17 +124,17 @@
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-09T07:52:44+00:00",
+   "measured_at": "2026-12-09T08:07:16+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
-   "last_deal_utc": "2026-12-09T06:01:42+00:00",
-   "deals_24h": 23,
-   "deals_7d": 34,
-   "deals_30d": 34
+   "last_deal_utc": "2026-12-09T07:57:24+00:00",
+   "deals_24h": 24,
+   "deals_7d": 35,
+   "deals_30d": 35
   },
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-09T07:52:44+00:00",
+   "measured_at": "2026-12-09T08:07:16+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-09T09:47:14+00:00",
    "deals_24h": 22,
