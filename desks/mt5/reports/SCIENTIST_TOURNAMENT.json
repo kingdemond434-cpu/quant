@@ -1,11 +1,11 @@
 {
- "at": "2026-12-08T00:30:41+00:00",
+ "at": "2026-12-09T00:30:31+00:00",
  "status": "OK",
- "n_critics_answered": 7,
+ "n_critics_answered": 6,
  "n_subjects_with_a_panel": 1,
  "n_subjects": 1,
  "calls_made": 14,
- "free_budget_left_after": 840,
+ "free_budget_left_after": 889,
  "roles": [
   "causal_critic",
   "statistician",
@@ -71,56 +71,58 @@
   "vendors_seated": [
    "google",
    "liquid",
+   "meta",
    "nvidia",
    "particle-ai",
    "recursive",
    "scaledown",
    "~recursive"
   ],
-  "n_vendors": 7,
-  "priors_caveat": "roles were dealt round-robin across 7 free VENDOR(s): google, liquid, nvidia, particle-ai, recursive, scaledown, ~recursive. Every verdict records the model that produced it, so a reader can check whether an agreement is corroboration or duplication."
+  "n_vendors": 8,
+  "priors_caveat": "roles were dealt round-robin across 8 free VENDOR(s): google, liquid, meta, nvidia, particle-ai, recursive, scaledown, ~recursive. Every verdict records the model that produced it, so a reader can check whether an agreement is corroboration or duplication."
  },
  "results": [
   {
    "subject": {
-    "key": "external.CADJPY@M15.clock_transition.p=c726e17c77a7edec",
-    "symbol": "CADJPY",
+    "key": "external.NZDJPY@M30.clock_transition.p=4170ac3ce12053b7",
+    "symbol": "NZDJPY",
     "family": "clock_transition",
     "params": {
-     "hold_bars": 16,
+     "hold_bars": 512,
      "label": "cme_fx_close",
-     "lead_bars": 2,
+     "lead_bars": 1,
      "mode": "into",
      "stamp_hour": 1,
-     "timeframe": "M15"
+     "timeframe": "M30",
+     "regime": "low_vol"
     },
     "selector": "asia",
-    "gated_at": "2026-12-07T23:28:13.189877+00:00",
-    "days": 500,
+    "gated_at": "2026-12-08T23:42:57.467718+00:00",
+    "days": 254,
     "gates": {
      "economic_prior": {
       "passed": true,
-      "message": "named registered family",
+      "message": "session_handover: inherited unchanged from a CERTIFIED root; this cell moves ONE axis (session) -- the same rule, no session window",
       "mechanism_status": "NAMED"
      },
      "in_sample_screen": {
       "passed": true,
-      "sharpe": 0.2027
+      "sharpe": 0.3127
      },
      "deflated_sharpe": {
       "passed": true,
-      "dsr": 0.9934,
+      "dsr": 0.9996,
       "sr0": 0.0873,
       "n_trials": 1670983236,
       "campaign_trials": 109,
       "lifetime_basis": "lifetime union trials 1670983236 (family clock_transition: 472855; campaign 109)",
       "variance_of_sharpes": 0.0002,
       "variance_basis": "fixed_variance_of_sharpes(0.0002)",
-      "variance_measured_this_sweep": 0.281583
+      "variance_measured_this_sweep": 0.23762
      },
      "pbo": {
       "passed": true,
-      "pbo": 0.0005
+      "pbo": 0.0009
      },
      "reality_check_spa": {
       "passed": true,
@@ -128,32 +130,32 @@
      },
      "cpcv": {
       "passed": true,
-      "mean_oos_sharpe": 0.2148,
+      "mean_oos_sharpe": 0.3163,
       "folds": 15
      },
      "walk_forward": {
       "passed": true,
-      "oos_sharpe": 0.3597,
+      "oos_sharpe": 0.4257,
       "stability": 1.0
      },
      "stress_costs": {
       "passed": true,
-      "exp_x3": 0.1637
+      "exp_x3": 0.1201
      },
      "lockbox": {
       "passed": true,
-      "lockbox_sharpe": 0.1087,
-      "n_days": 125,
+      "lockbox_sharpe": 1.0045,
+      "n_days": 198,
       "hurdle_sr0": 0.0873,
-      "tail_sharpe": 0.2448,
-      "half_degradation_z": -1.6736,
+      "tail_sharpe": 0.8993,
+      "half_degradation_z": -7.948,
       "basis": "reserved_final_calendar_fraction_carved_before_program_matrix; held, recent-tail and half-split reads all clear the cell's deflated hurdle sr0 (v4)",
-      "cut": "2026-06-16 00:00:00",
-      "cut_basis": "cell_own_tail (history begins after the campaign cut)"
+      "cut": "2025-06-22 00:00:00",
+      "cut_basis": "campaign"
      },
      "expected_value": {
       "passed": true,
-      "ev": 0.1477
+      "ev": 0.1201
      },
      "swap_cost": {
       "passed": true,
@@ -190,37 +192,21 @@
     },
     {
      "role": "leakage_hunter",
-     "status": "OK",
-     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+     "status": "ERROR",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"meta/muse-ember-1.1:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google\",\"is_",
      "saw": [
       "construction"
-     ],
-     "verdict": "UNPARSED",
-     "text": "**Leakage vectors in this construction:**\n\n1. **Hourly-bar timestamp convention**: \"CLOSED hourly bars\" with M15 timeframe implies resampling. If hourly bars are *close-time stamped* (e.g., 10:00 bar covers 09:00\u201310:00, stamped 10:00), the bar is only known *at* 10:00. Entry at \"next bar's open\" on M15 means the 10:00 M15 open \u2014 same timestamp. Fill price (10:00 open) \u2260 hourly close (09:45\u201310:00 last tick) unless the 10:00 open prints exactly at the 10:00 close. In practice, a gap exists; using the hourly close as signal proxy while filling at 10:00 open assumes zero slippage at the turn.\n\n2. **`stamp_hour=1` + `label=\"cme_fx_close\"` timezone ambiguity**: CME FX daily close is 17:00 CT (22:00 UTC), reopen 18:00 CT. `stamp_hour=1` could mean 01:00 UTC (Asian open), 01:00 CT, or 01:00 exchange time. If the transition \"",
-     "intake": {
-      "verdict": "NOT_A_RECOMMENDATION",
-      "matched": null,
-      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
-     }
+     ]
     },
     {
      "role": "data_pit_critic",
-     "status": "ERROR",
-     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"particle-ai/particle-1:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Particle ",
+     "status": "OK",
+     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
      "saw": [
       "pit"
-     ]
-    },
-    {
-     "role": "execution_critic",
-     "status": "OK",
-     "model": "recursive/flint-v1.1:free",
-     "saw": [
-      "construction",
-      "costs"
      ],
-     "verdict": "UNPARSED",
-     "text": "",
+     "verdict": "SUPPORTS",
+     "text": "The single missing time fact that most endangers a live decision is the **live_ledger** timestamp \u2014 the point-in-time certification of your actual positions, cash, and unsettled flows at decision instant.\n\n**Field:** `live_ledger`  \n**Path:** `money_path_uncertified \u2192 live_ledger`\n\nA wrong answer here means you do not know what you own *right now*. Cost: uncontrolled leverage, double-filled orders, missed margin calls, regulatory breach, or catastrophic loss on a position you thought you closed. Every downstream decision (sizing, hedging, risk limits) compounds the error.\n\nVERDICT: SUPPORTS",
      "intake": {
       "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
@@ -228,45 +214,45 @@
      }
     },
     {
-     "role": "portfolio_critic",
+     "role": "execution_critic",
      "status": "ERROR",
-     "why": "HTTP 400: {\"error\":{\"message\":\"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice\",\"code\":400,\"metadata\":{\"provider_name\":\"ScaleDown\"}},\"user_id\":\"user_3GNQ3av363TbrI2bc5pw6swFaim\"}",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"particle-ai/particle-1:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Particle ",
      "saw": [
-      "portfolio"
+      "construction",
+      "costs"
      ]
     },
     {
+     "role": "portfolio_critic",
+     "status": "OK",
+     "model": "recursive/flint-v1.1:free",
+     "saw": [
+      "portfolio"
+     ],
+     "verdict": "CANNOT_JUDGE",
+     "text": "The book shows n_eff_linear = 3.04 against n_symbols = 5, so measured breadth is below symbol count. Tail metrics are null: n_eff_tail is null and hidden_dependence is null, so tail dependence cannot be assessed. I have no information about the withheld addition\u2014construction, costs, forward, frontier, known families, mechanism, numbers, pit, or worlds\u2014so I cannot tell whether it would add a new independent positive-expectancy bet inside the same heat or duplicate a bet the book already holds. Without that, the required E[log W] implication is undetermined.\n\nVERDICT: CANNOT_JUDGE",
+     "intake": {
+      "verdict": "ADMIT",
+      "matched": "add , independent, breadth",
+      "why": "names a bottleneck, a wiring gap or an additive capability -- the class of recommendation that can be implemented into the system."
+     }
+    },
+    {
      "role": "novelty_critic",
+     "status": "ERROR",
+     "why": "HTTP 400: {\"error\":{\"message\":\"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice\",\"code\":400,\"metadata\":{\"provider_name\":\"ScaleDown\"}},\"user_id\":\"user_3GNQ3av363TbrI2bc5pw6swFaim\"}",
+     "saw": [
+      "mechanism",
+      "known_families"
+     ]
+    },
+    {
+     "role": "alternative_explanation",
      "status": "OK",
      "model": "~recursive/flint-latest:free",
      "saw": [
       "mechanism",
-      "known_families"
-     ],
-     "verdict": "UNPARSED",
-     "text": "The mechanism declares family clock_transition. clock_transition is already in KNOWN_FAMILIES, so the desk already funds that family. CADJPY, external_discoveries, asia selector, and hourly bars are instance details, not a new family.",
-     "intake": {
-      "verdict": "NOT_A_RECOMMENDATION",
-      "matched": null,
-      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
-     }
-    },
-    {
-     "role": "alternative_explanation",
-     "status": "ERROR",
-     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI ",
-     "saw": [
-      "mechanism",
       "numbers"
-     ]
-    },
-    {
-     "role": "red_team",
-     "status": "OK",
-     "model": "liquid/lfm-3-1.7b:free",
-     "saw": [
-      "mechanism",
-      "construction"
      ],
      "verdict": "UNPARSED",
      "text": "",
@@ -277,46 +263,55 @@
      }
     },
     {
+     "role": "red_team",
+     "status": "ERROR",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI ",
+     "saw": [
+      "mechanism",
+      "construction"
+     ]
+    },
+    {
      "role": "forward_critic",
      "status": "OK",
-     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+     "model": "liquid/lfm-3-1.7b:free",
      "saw": [
       "forward"
      ],
-     "verdict": "CANNOT_JUDGE",
-     "text": "The forward lane promoted **zero** candidates: `n_eligible = 0`, `n_passing = 0`, `observed_pass_rate = null`. With no promotions, the forward record establishes **nothing** about signal\u2014it cannot measure a true-positive rate, a false-positive rate, or any lift over noise. The 41,747 forward trades reported are irrelevant to the rule because none survived the eligibility filter.\n\nWhat the record *does* show: the rule (or its pre-filters) is so restrictive that it admits no candidates at all in 6,346 clocks. That is a design fact, not an evidence fact.\n\nFor a forward pass to be informative, **at least one candidate must be eligible and at least one must pass**. Concretely: `n_eligible > 0` and `n_passing > 0`, yielding a measurable `observed_pass_rate` that can be compared against the null promotion rate at the lane\u2019s measured dispersion. Without promotions, there is no forward evidence to judge.\n\nVERDICT: CANNOT_JUDGE",
+     "verdict": "UNPARSED",
+     "text": "The forward lane reports 6 active clocks, 1,402 trades with trades, 5,132 zero\u2011trade slots, and 44,267 reported forward trades, yet it gives no pass results (passing\u202f=\u202f0, observed_pass_rate\u202f=\u202fnull). It also lacks the pure\u2011noise share or measured dispersion needed to compute how much white\u2011noise the forward path would inject at its own variance. Without knowing the noise floor or the distribution of the 44,267 trades versus the 1,034 inactive/zero\u2011trade slots, we cannot determine whether the forward pass merely adds pure noise or carries real signal. To become informative we would need the noise level, per\u2011",
      "intake": {
-      "verdict": "UNCLASSIFIED",
+      "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
-      "why": "neither additive nor reductive on its face. Ranked, not auto-accepted: it reaches the CEO docket for a human-grade read."
+      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
      }
     },
     {
      "role": "generation",
      "status": "OK",
-     "model": "particle-ai/particle-1:free",
+     "model": "meta/muse-ember-1.1:free",
      "saw": [
       "mechanism",
       "frontier"
      ],
-     "verdict": "CANNOT_JUDGE",
-     "text": "Rival mechanism: **Tokyo 09:00 JST fix fade**. Payer: corporates/hedgers crossing the Tokyo 9am fix. Constraint: only when CADJPY\u2019s prior 3-hour return exceeds \u00b10.4% and no BoJ/CPI event within 24h; enter opposite at 09:00 JST, exit 12:00 JST. Instrument: CADJPY hourly. Horizon: 3 hours. This is a clock-transition rule with a different payer and exit clock from the subject, and is testable on hourly bars.\n\nBecause QD_FRONTIER.json is absent, I cannot verify that this occupies an empty region or that it would beat the subject. The proposal is concrete, but the frontier claim is unmeasured.\n\nVERDICT: CANNOT_JUDGE",
+     "verdict": "UNPARSED",
+     "text": "",
      "intake": {
-      "verdict": "UNCLASSIFIED",
+      "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
-      "why": "neither additive nor reductive on its face. Ranked, not auto-accepted: it reaches the CEO docket for a human-grade read."
+      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
      }
     },
     {
      "role": "simulation",
      "status": "OK",
-     "model": "recursive/flint-v1.1:free",
+     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
      "saw": [
       "construction",
       "worlds"
      ],
-     "verdict": "UNPARSED",
-     "text": "",
+     "verdict": "UNDERMINES",
+     "text": "The construction breaks first in the **clock_alignment** synthetic world.\n\n**Failure:** The `stamp_hour: 1` parameter (interpreted as 01:00 UTC) does not correspond to the CME FX close at 17:00 ET (21:00/22:00 UTC). The strategy triggers its \"into\" transition 20+ hours before the actual liquidity event, then holds for 512 M30 bars (~10.6 days) through multiple unrelated sessions. The signal generation uses hourly bars while the timeframe is M30, creating a bar-alignment mismatch that compounds the timestamp error. In this world, the strategy systematically misses the intended microstructure transition and instead captures noise.\n\n**Settling regime:** `cme_fx_close_aligned` \u2014 a generated regime that enforces `stamp_hour: 21` (or 22 UTC/DST-aware) and forces signal timeframe = execution timeframe (H1), collapsing the clock and bar mismatches simultaneously.\n\nVERDICT: UNDERMINES",
      "intake": {
       "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
@@ -325,31 +320,36 @@
     }
    ],
    "tally": {
-    "supports": 0,
-    "undermines": 0,
-    "cannot_judge": 2,
-    "errors": 5
+    "supports": 1,
+    "undermines": 1,
+    "cannot_judge": 1,
+    "errors": 6
    },
-   "dissent_pairs": [],
-   "n_dissent_pairs": 0,
+   "dissent_pairs": [
+    {
+     "supports": "data_pit_critic",
+     "undermines": "simulation"
+    }
+   ],
+   "n_dissent_pairs": 1,
    "review": {
     "status": "OK",
-    "text": "AGREEMENTS:\n- forward_critic and generation both return CANNOT_JUDGE (though on different lanes: forward promotions vs. frontier rivalry).\n- leakage_hunter, execution_critic, red_team, simulation all return UNPARSED on construction-related evidence (three with empty text).\n\nDISSENTS:\n- novelty_critic says the mechanism belongs to existing family clock_transition (KNOWN_FAMILIES); generation proposes a rival clock-transition rule (Tokyo 09:00 JST fix fade) as a distinct, testable mechanism \u2014 inconsistent on whether the mechanism is novel or a known-family instance.\n- forward_critic says forward record establishes nothing (n_eligible=0); generation says a rival rule is testable on hourly bars \u2014 inconsistent on whether forward evidence exists to judge clock-transition rules on this instrument/horizon.\n\nVERDICT: CANNOT_JUDGE"
+    "text": "AGREEMENTS: None. Each critic addressed a distinct evidentiary domain (pit, portfolio, forward, construction/worlds, mechanism/numbers, mechanism/frontier) with no overlapping points raised by multiple critics in parseable form.\n\nDISSENTS: None. No single point was contested between two critics with conflicting parseable verdicts. The simulation critic (UNDERMINES) and data_pit_critic (SUPPORTS) speak to different failure modes (clock alignment vs. live ledger timestamp); the portfolio critic (CANNOT_JUDGE) and forward critic (UNPARSED) evaluate separate metrics.\n\nVERDICT: CANNOT_JUDGE"
    },
    "meta_review": {
     "status": "OK",
-    "text": "The review invents two \"DISSENTS\" that do not exist in the verdicts.\n\n1. **Novelty vs. generation**: novelty_critic (UNPARSED) states the mechanism belongs to the known family `clock_transition`. Generation (CANNOT_JUDGE) proposes a *rival* Tokyo 09:00 JST fix-fade rule and explicitly says \"the frontier claim is unmeasured\" because QD_FRONTIER.json is absent. Generation does not claim the subject mechanism is novel or a new family; it offers a concrete but unvalidated alternative. No inconsistency.\n\n2. **Forward_critic vs. generation**: forward_critic (CANNOT_JUDGE) says the forward record for the *subject* rule has zero eligible promotions and therefore establishes nothing. Generation says a *rival* rule is \"testable on hourly bars\" in principle. They address different rules and different questions; no conflict.\n\nThe review also miscounts: four verdicts are UNPARSED (leakage_hunter, execution_critic, red_team, simulation), three of which have empty text \u2014 not \"three with empty text\" as a subset of four.\n\nNo genuine disagreement is dropped, because none exists. The review fabricates dissents and misstates the UNPARSED count.\n\nVERDICT: UNDERMINES"
+    "text": "The review claims \"DISSENTS: None\" because critics address different domains, but this ignores that the verdicts themselves conflict: data_pit_critic says SUPPORTS, simulation says UNDERMINES, portfolio_critic says CANNOT_JUDGE. These are opposing assessments of the overall case, not merely separate domain observations. The review's final verdict of CANNOT_JUDGE is not jointly supported \u2014 the verdicts split three ways (SUPPORTS, UNDERMINES, CANNOT_JUDGE) with three UNPARSED, so no consensus exists. The review also fails to note that SUPPORTS and UNDERMINES are direct contradictions on the case's viability, even if rooted in different mechanisms.\n\nVERDICT: UNDERMINES"
    },
    "refused_by_standing_order": []
   }
  ],
- "n_dissent_pairs": 0,
+ "n_dissent_pairs": 1,
  "ledger": {
   "appended": 1,
   "path": "C:\\opt\\quant\\desks\\mt5\\data\\scientist_tournament_ledger.jsonl"
  },
  "ledger_note": "tournament verdicts are recorded in data/scientist_tournament_ledger.jsonl and are deliberately NOT written to blind_review_ledger.jsonl: that ledger vetoes live promotion and adding a veto is refused under the never-reduce-aggressiveness standing order",
- "headline": "7 critic(s) answered and none contradicted another. Read that carefully: consensus among critics is nearly free to manufacture and carries little information, especially where the free catalogue seats them on one vendor.",
+ "headline": "1 dissent pair(s) across 1 seated panel(s) -- each a place where two critics reading DIFFERENT evidence reached opposite verdicts, which is the only place a new experiment is worth running.",
  "boundary": "NOTHING HERE CERTIFIES, SIZES OR PROMOTES. Verdicts are opinions with an audit trail. Every recommendation passes audit_intake first: anything touching the 20% heat floor and anything proposing a smaller book is REFUSED on sight and the refusal kept on the record. A critic may be timid; the desk may not act on it.",
  "why": "consensus among critics is nearly free to manufacture -- a shared brief and a shared model produce it by construction -- and carries almost no information. Two independent readers of different evidence reaching OPPOSITE verdicts have located the exact place where the desk's belief is unsupported."
 }
