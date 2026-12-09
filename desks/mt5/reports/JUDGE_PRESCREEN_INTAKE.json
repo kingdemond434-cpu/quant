@@ -1,16 +1,16 @@
 {
  "schema": "judge_prescreen/1.3",
- "generated_at": "2026-12-09T07:01:58+00:00",
+ "generated_at": "2026-12-09T08:29:06+00:00",
  "mode": "SHADOW",
- "rows": 1356555,
- "rows_already_ruled_not_screened": 821763,
+ "rows": 1366544,
+ "rows_already_ruled_not_screened": 812076,
  "would_kill": {
-  "needs_data": 184,
+  "needs_data": 182,
   "chart_short": 0,
-  "sibling_dead": 123642
+  "sibling_dead": 132834
  },
- "would_kill_total": 123826,
- "would_kill_share": 0.09128,
+ "would_kill_total": 133016,
+ "would_kill_share": 0.097338,
  "removed_from_docket": 0,
  "holdout_sent_to_judge": 0,
  "rule_acts": {
@@ -21,14 +21,14 @@
  "sibling_k": 5,
  "sibling_canon_k": null,
  "sibling_would_kill_by_k": {
-  "5": 123642,
-  "10": 109468,
-  "20": 80146,
-  "40": 58864,
-  "80": 46496
+  "5": 132834,
+  "10": 115836,
+  "20": 84350,
+  "40": 60994,
+  "80": 47475
  },
- "ms_per_row": 0.80997,
- "seconds": 1098.771,
+ "ms_per_row": 0.56961,
+ "seconds": 778.401,
  "samples": {
   "needs_data": [
    {
@@ -160,6 +160,69 @@
   "chart_short": [],
   "sibling_dead": [
    {
+    "cell": "EURCHF@H4.formula.p=9f6513a14a818c04",
+    "bucket": "EURCHF|H4|formula",
+    "named_cells": 20,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "EURCHF@D1.formula.p=81f47acfa030c2a4",
+    "bucket": "EURCHF|D1|formula",
+    "named_cells": 15,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "XPBUSD@M5.formula.p=fa18a09277fc8e4e",
+    "bucket": "XPBUSD|M5|formula",
+    "named_cells": 765,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "USDX@M5.formula.p=c25f5250915f8319",
+    "bucket": "USDX|M5|formula",
+    "named_cells": 209,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "AUDCHF@H4.formula.p=e563d32d3414c0d3",
+    "bucket": "AUDCHF|H4|formula",
+    "named_cells": 117,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "AUDCHF@H4.formula.p=a00f222b60a2742b",
+    "bucket": "AUDCHF|H4|formula",
+    "named_cells": 117,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "AUDCHF@M1.formula.p=9fde96c0d851b170",
+    "bucket": "AUDCHF|M1|formula",
+    "named_cells": 364,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "AUDCHF@M1.formula.p=5a7de5aa2ba78d71",
+    "bucket": "AUDCHF|M1|formula",
+    "named_cells": 364,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "XLMUSD@M5.formula.p=fa18a09277fc8e4e",
+    "bucket": "XLMUSD|M5|formula",
+    "named_cells": 751,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
     "cell": "AUDCHF@H4.formula.p=b11da510f3bd3ca7",
     "bucket": "AUDCHF|H4|formula",
     "named_cells": 117,
@@ -170,6 +233,13 @@
     "cell": "AUDCHF@H4.formula.p=26b2bb005e5df763",
     "bucket": "AUDCHF|H4|formula",
     "named_cells": 117,
+    "cleared_cells": 0,
+    "k": 5
+   },
+   {
+    "cell": "USDX@M5.formula.p=592ac6205cf0dc0c",
+    "bucket": "USDX|M5|formula",
+    "named_cells": 209,
     "cleared_cells": 0,
     "k": 5
    },
@@ -244,93 +314,23 @@
     "k": 5
    },
    {
-    "cell": "GER40@M5.cross_asset_residual.p=1b32efb4fa90248d",
-    "bucket": "GER40|M5|cross_asset_residual",
-    "named_cells": 77,
+    "cell": "USDX@M5.formula.p=9db97191033a2927",
+    "bucket": "USDX|M5|formula",
+    "named_cells": 209,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "GER40@M5.cross_asset_residual.p=63d706bab00a7be3",
-    "bucket": "GER40|M5|cross_asset_residual",
-    "named_cells": 77,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "ADAUSD@M5.cross_asset_residual.p=2f7a30ac7761e19f",
-    "bucket": "ADAUSD|M5|cross_asset_residual",
-    "named_cells": 147,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "ADAUSD@M5.cross_asset_residual.p=83aa6ae2e0ab9c84",
-    "bucket": "ADAUSD|M5|cross_asset_residual",
-    "named_cells": 147,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "ADAUSD.cross_asset_residual.p=a3fc36be2873fcbd",
-    "bucket": "ADAUSD|H1|cross_asset_residual",
-    "named_cells": 183,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "LNKUSD.cross_asset_residual.p=fd92b113e7c95b46",
-    "bucket": "LNKUSD|H1|cross_asset_residual",
+    "cell": "AUDCHF@H4.formula.p=38318eaa7350b1d1",
+    "bucket": "AUDCHF|H4|formula",
     "named_cells": 117,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "GER40@M5.cross_asset_residual.p=398c6b187fb3f0bd",
-    "bucket": "GER40|M5|cross_asset_residual",
-    "named_cells": 77,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "LNKUSD@M30.cross_asset_residual.p=83d05642a2f82f90",
-    "bucket": "LNKUSD|M30|cross_asset_residual",
-    "named_cells": 116,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "GER40@M5.cross_asset_residual.p=3a7e49e65d3bfa17",
-    "bucket": "GER40|M5|cross_asset_residual",
-    "named_cells": 77,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "GER40@M5.cross_asset_residual.p=d62154a8851d661f",
-    "bucket": "GER40|M5|cross_asset_residual",
-    "named_cells": 77,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "GER40@M5.cross_asset_residual.p=ee38495143d41d21",
-    "bucket": "GER40|M5|cross_asset_residual",
-    "named_cells": 77,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "ADAUSD@M30.cross_asset_residual.p=addefaa6bc2c4f38",
-    "bucket": "ADAUSD|M30|cross_asset_residual",
-    "named_cells": 145,
-    "cleared_cells": 0,
-    "k": 5
-   },
-   {
-    "cell": "ADAUSD@M30.cross_asset_residual.p=c8d72380d081a0a5",
-    "bucket": "ADAUSD|M30|cross_asset_residual",
-    "named_cells": 145,
+    "cell": "AUDCHF@H4.formula.p=027717eba9ef93ba",
+    "bucket": "AUDCHF|H4|formula",
+    "named_cells": 117,
     "cleared_cells": 0,
     "k": 5
    }
@@ -339,7 +339,7 @@
  "missed_growth": [
   {
    "day": "2026-12-09",
-   "at": "2026-12-09T07:01:58+00:00",
+   "at": "2026-12-09T08:29:06+00:00",
    "rail": "judge_prescreen",
    "side": "cost",
    "kind": "opportunity_cost",
@@ -360,7 +360,7 @@
   },
   {
    "day": "2026-12-09",
-   "at": "2026-12-09T07:01:58+00:00",
+   "at": "2026-12-09T08:29:06+00:00",
    "rail": "judge_prescreen",
    "side": "gain",
    "kind": "compute_freed",
@@ -368,8 +368,8 @@
    "verdict": "MEASURED",
    "units": "judge build seconds freed (rows removed x measured judge seconds per cell)",
    "rows_removed": 0,
-   "seconds_per_cell": 0.07655339599370561,
-   "would_free_seconds_if_all_rules_acted": 9479.3
+   "seconds_per_cell": 0.0763423530409704,
+   "would_free_seconds_if_all_rules_acted": 10154.8
   }
  ],
  "note": "SHADOW records what each rule WOULD remove and removes nothing; every row still reaches the sealed judge. CANON (a code constant) removes only rules marked rule_acts, minus a 1-in-20 holdout, and only after a durable KILL."
