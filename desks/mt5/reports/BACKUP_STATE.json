@@ -1,25 +1,25 @@
 {
  "schema": "backup_state/1",
- "at": "2026-12-09T08:50:38+00:00",
+ "at": "2026-12-09T15:32:03+00:00",
  "host": "vmi3571445",
- "last_backup_at": null,
- "last_restore_drill_at": null,
+ "last_backup_at": "2026-12-09T13:03:00+00:00",
+ "last_restore_drill_at": "2026-12-09T13:03:00+00:00",
  "restore_drill": {
-  "state": "UNMEASURED",
-  "why": "no restore drill on record: a backup never restored is a hope, not a backup",
-  "at": null,
-  "verdict": "UNMEASURED",
-  "age_days": null,
+  "state": "FAILED",
+  "why": "last restore drill verdict FAIL",
+  "at": "2026-12-09T13:03:00+00:00",
+  "verdict": "FAIL",
+  "age_days": 0.1,
   "max_age_days": 8.0
  },
  "offsite": {
   "job": "MT5-OffsiteBackup",
-  "state": "FAIL",
+  "state": "PARTIAL",
   "verdict": "UNMEASURED",
-  "at": "2026-12-08T23:43:08+00:00",
-  "last_success_at": null,
-  "last_check_at": null,
-  "last_check_ok": null,
+  "at": "2026-12-09T13:03:00+00:00",
+  "last_success_at": "2026-12-09T13:03:00+00:00",
+  "last_check_at": "2026-12-09T11:26:30+00:00",
+  "last_check_ok": true,
   "last_prune_at": null,
   "encrypted": true,
   "key_escrowed_off_box": false,
@@ -56,9 +56,10 @@
   "matches": true,
   "box_local": true
  },
- "status": "UNMEASURED",
+ "status": "ATTENTION",
  "page": {
   "sent": false,
-  "reason": "deduplicated"
+  "reason": "undelivered, re-sent later",
+  "delivered": 0
  }
 }

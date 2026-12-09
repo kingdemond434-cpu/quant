@@ -1,10 +1,10 @@
 {
   "schema": "box_state_freshness/1",
-  "measured_at": "2026-12-09T08:10:02+00:00",
+  "measured_at": "2026-12-09T15:27:26+00:00",
   "threshold_h": 6.0,
   "box_author": "Contabo",
-  "age_h": 486.37,
-  "box_state_age_hours": 486.37,
+  "age_h": 6.59,
+  "box_state_age_hours": 6.59,
   "box_state_flow": null,
   "alerts": null,
   "box_state_flow_local": {
@@ -17,14 +17,14 @@
   },
   "stall_watch_alerts": {
     "status": "MEASURED",
-    "checked_at": "2026-12-09T07:54:49.0133439Z",
+    "checked_at": "2026-12-09T15:21:23.2645417Z",
     "state_flow": "STALLED",
     "state_flow_watch": "METER_SILENT",
     "alerts_armed": 0,
     "alerts_line": "ALERTS NOT ARMED: STALLED pages reach no one"
   },
   "ref": "refs/remotes/origin/claude/llm-auto-upgrade-verify-gcjac3",
-  "published_paths": 157,
+  "published_paths": 158,
   "newest_box_commit": {
     "sha": "a301e334c2",
     "author": "quant-box",
@@ -35,7 +35,9 @@
     "desks/mt5/reports/LOCKBOX_RECERT.json": "2026-11-19T01:47:53+00:00",
     "desks/mt5/data/stall_watch.json": "2026-09-16T16:30:39+00:00",
     "desks/mt5/reports/EFFECTIVE_BREADTH.json": "2026-11-07T18:42:22+00:00",
-    "desks/mt5/reports/BOX_BACKLOG.json": "2026-11-18T22:23:35+00:00"
+    "desks/mt5/reports/BOX_BACKLOG.json": "2026-11-18T22:23:35+00:00",
+    "desks/mt5/reports/LOSS_LEARNER.json": "2026-12-02T18:01:11+00:00",
+    "desks/mt5/reports/ACCOUNT_TRADES.json": "2026-12-09T08:51:48+00:00"
   },
   "stamps_ignored_not_box_written": {
     "desks/mt5/reports/shadow/shadow_health.json": "quant-publisher",
@@ -98,12 +100,11 @@
     "desks/mt5/reports/RESEARCH_PRODUCTIVITY.json": "quant-publisher",
     "desks/mt5/data/cost_surface.json": "quant-publisher",
     "desks/mt5/data/cost_truth_quotes.json": "quant-publisher",
-    "desks/mt5/reports/LOGIN_FENCE.json": "quant-publisher",
-    "desks/mt5/data/tape/tape_state.json": "quant-publisher"
+    "desks/mt5/reports/LOGIN_FENCE.json": "quant-publisher"
   },
-  "newest_stamp_inside_state": "2026-11-19T01:47:53+00:00",
+  "newest_stamp_inside_state": "2026-12-09T08:51:48+00:00",
   "basis": "stamp_inside_state",
   "verdict": "STALE",
-  "why": "the box's newest state on refs/remotes/origin/claude/llm-auto-upgrade-verify-gcjac3 is 486.4h old (threshold 6h): every reader off the box is measuring a frozen copy. On the box: BOX_STATE_FLOW.json and desks\\mt5\\logs\\sync_shadow_to_git.log name why.",
+  "why": "the box's newest state on refs/remotes/origin/claude/llm-auto-upgrade-verify-gcjac3 is 6.6h old (threshold 6h): every reader off the box is measuring a frozen copy. On the box: BOX_STATE_FLOW.json and desks\\mt5\\logs\\sync_shadow_to_git.log name why.",
   "alerts_line": "ALERTS NOT ARMED: STALLED pages reach no one"
 }
