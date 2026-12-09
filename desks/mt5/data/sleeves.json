@@ -186066,6 +186066,41 @@
       "exec": "family_market",
       "admit_streak": 0,
       "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "GBPNZD.overnight_gap_decay.asia@M15#entry_timing=delayed_execution_style=market_gap_atr=1.0_session=asia_ttl_bars=128",
+      "symbol": "GBPNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpnzd|overnight_gap_decay|asia' (zeroed by this solve)",
+        "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T05:52:47+00:00",
+      "shadow_exp": 0.0,
+      "family": "overnight_gap_decay",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPNZD.overnight_gap_decay.asia@M15#entry_timing=delayed_execution_style=market_gap_atr=1.0_session=asia_ttl_bars=128",
+      "sleeve_id": "1e03649137a9297ccb91",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "entry_timing": "delayed",
+        "execution_style": "market",
+        "gap_atr": 1.0,
+        "session": "asia",
+        "timeframe": "M15",
+        "ttl_bars": 128
+      },
+      "exec": "family_market"
     }
   ]
 }
