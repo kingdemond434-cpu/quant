@@ -1,10 +1,10 @@
 {
   "schema": "box_state_freshness/1",
-  "measured_at": "2026-12-09T16:11:15+00:00",
+  "measured_at": "2026-12-09T16:59:02+00:00",
   "threshold_h": 6.0,
   "box_author": "Contabo",
-  "age_h": 7.31,
-  "box_state_age_hours": 7.31,
+  "age_h": 0.21,
+  "box_state_age_hours": 0.21,
   "box_state_flow": {
     "verdict": "STALLED",
     "why": "local state is -0.0h old but origin's newest box-published state is 474.1h old -- delivery is broken, the desk is not idle",
@@ -28,7 +28,7 @@
   },
   "stall_watch_alerts": {
     "status": "MEASURED",
-    "checked_at": "2026-12-09T15:51:32.9131261Z",
+    "checked_at": "2026-12-09T16:51:23.7200878Z",
     "state_flow": "STALLED",
     "state_flow_watch": "STALLED",
     "alerts_armed": 0,
@@ -106,15 +106,15 @@
     "desks/mt5/reports/RESEARCH_PRODUCTIVITY.json": "2026-12-08T04:00:51+00:00",
     "desks/mt5/reports/BOX_BACKLOG.json": "2026-12-08T18:14:27+00:00",
     "desks/mt5/reports/LOSS_LEARNER.json": "2026-12-02T18:01:11+00:00",
-    "desks/mt5/reports/ACCOUNT_TRADES.json": "2026-12-09T08:51:48+00:00"
+    "desks/mt5/reports/ACCOUNT_TRADES.json": "2026-12-09T16:46:34+00:00"
   },
   "stamps_ignored_not_box_written": {
     "desks/mt5/data/RELEASE.json": "box-ci",
     "desks/mt5/reports/BREADTH_MANDATE.json": "quant-publisher"
   },
-  "newest_stamp_inside_state": "2026-12-09T08:52:33+00:00",
+  "newest_stamp_inside_state": "2026-12-09T16:46:34+00:00",
   "basis": "stamp_inside_state",
-  "verdict": "STALE",
-  "why": "the box's newest state on refs/remotes/origin/claude/llm-auto-upgrade-verify-gcjac3 is 7.3h old (threshold 6h): every reader off the box is measuring a frozen copy. On the box: BOX_STATE_FLOW.json and desks\\mt5\\logs\\sync_shadow_to_git.log name why.",
+  "verdict": "FRESH",
+  "why": "box state on refs/remotes/origin/claude/llm-auto-upgrade-verify-gcjac3 is 0.2h old",
   "alerts_line": "ALERTS NOT ARMED: STALLED pages reach no one"
 }
