@@ -17,64 +17,88 @@
  "uptime_s": 105382.2,
  "last_sweep_ended_utc": "2026-12-09T20:16:37+00:00",
  "backoff_s": 15,
- "heartbeat_utc": "2026-12-09T20:35:11+00:00",
+ "heartbeat_utc": "2026-12-09T21:05:16+00:00",
  "sweep_phase": {
   "pid": 69584,
   "sweep_started_utc": "2026-12-09T20:18:09+00:00",
-  "phases": {},
-  "phase": "plan",
-  "phase_started_utc": "2026-12-09T20:18:09+00:00",
+  "phases": {
+   "plan": 1099.2,
+   "prewarm": 0.6
+  },
+  "phase": "build_shards",
+  "phase_started_utc": "2026-12-09T20:36:29+00:00",
   "plan_steps": {
    "lane_and_docket": 130.5,
    "docket_grouping": 85.6,
    "gate0": 124.2,
    "preflight": 338.5,
-   "order": 318.3
+   "order": 318.3,
+   "yield_allocation": 102.1,
+   "prewarm": 0.6
   },
-  "plan_step": "yield_allocation",
-  "plan_step_started_utc": "2026-12-09T20:34:46+00:00",
+  "plan_step": "dispatch",
+  "plan_step_started_utc": "2026-12-09T20:36:29+00:00",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 91,
+     "samples": 106,
      "top": [
       {
        "stack": "__init__.py:exists:676 < risk_regime.py:available:166 < cell_modifiers.py:refusal:192 < external_gauntlet.py:modifier_preflight:1037 < external_gauntlet.py:main:4503 < external_gauntlet.py:run_sharded:6330",
        "n": 14,
-       "share": 0.154
+       "share": 0.132
       },
       {
        "stack": "__init__.py:unlink:1047 < external_gauntlet.py:_bounded_cache_prune:2646 < external_gauntlet.py:main:4532 < external_gauntlet.py:run_sharded:6330 < run_sharded_gauntlet.py:_sweep_logged:4509 < run_sharded_gauntlet.py:_sweep_once:4288",
        "n": 7,
-       "share": 0.077
+       "share": 0.066
       },
       {
        "stack": "<string>:__init__:3 < novelty_gate.py:_member:304 < novelty_gate.py:load:593 < novelty_gate.py:screen:780 < external_gauntlet.py:main:4813 < external_gauntlet.py:run_sharded:6330",
        "n": 4,
-       "share": 0.044
+       "share": 0.038
       },
       {
        "stack": "__init__.py:exists:676 < external_gauntlet.py:_h1_parquet_exists:1092 < external_gauntlet.py:symbol_is_tradeable:1116 < external_gauntlet.py:partition_at_economic_prior:1162 < external_gauntlet.py:main:4490 < external_gauntlet.py:run_sharded:6330",
        "n": 4,
-       "share": 0.044
+       "share": 0.038
       },
       {
        "stack": "external_gauntlet.py:refill:4278 < external_gauntlet.py:iter_json_array:4312 < external_gauntlet.py:main:4459 < external_gauntlet.py:run_sharded:6330 < run_sharded_gauntlet.py:_sweep_logged:4509 < run_sharded_gauntlet.py:_sweep_once:4288",
        "n": 4,
-       "share": 0.044
+       "share": 0.038
       }
      ],
      "process": {
-      "cpu_s": 698.5,
-      "page_faults": 11280776.0,
-      "read_bytes": 7209344003.0,
-      "write_bytes": 126228502.0,
-      "sampled_s": 900.0,
-      "rss_mb_max": 8429.6,
-      "cpu_share_of_wall": 0.776
+      "cpu_s": 848.8,
+      "page_faults": 11873937.0,
+      "read_bytes": 7636376304.0,
+      "write_bytes": 128242185.0,
+      "sampled_s": 1050.0,
+      "rss_mb_max": 8450.5,
+      "cpu_share_of_wall": 0.808
+     }
+    },
+    "build_shards": {
+     "samples": 165,
+     "top": [
+      {
+       "stack": "threading.py:wait:373 < threading.py:wait:669 < _base.py:wait:299 < run_sharded_gauntlet.py:_admitted_wave:311 < run_sharded_gauntlet.py:dispatch:1586 < run_sharded_gauntlet.py:_timed_dispatch:4494",
+       "n": 165,
+       "share": 1.0
+      }
+     ],
+     "process": {
+      "cpu_s": 40.1,
+      "page_faults": 1587700.0,
+      "read_bytes": 213204.0,
+      "write_bytes": 161726.0,
+      "sampled_s": 1640.0,
+      "rss_mb_max": 4680.7,
+      "cpu_share_of_wall": 0.024
      }
     }
    }
@@ -82,8 +106,24 @@
   "plan_counts": {
    "docket_rows": 1570882,
    "unique_cells": 1569740,
-   "gate0_advance": 1569740
+   "gate0_advance": 1569740,
+   "planned_cells": 30000
   },
-  "plan_last_marker": "  novelty: 1 of 1500 screened cell(s) set aside as REDUNDANT (twins named) -> NOVELTY_SET_ASIDE.json"
+  "plan_last_marker": "SHARDED SWEEP: 30000 planned cell(s) across 15 shard(s)",
+  "shards": {
+   "phase": "build",
+   "total": 15,
+   "started": 2,
+   "done_ok": 0,
+   "failed": 0,
+   "retries": 0,
+   "running": 2,
+   "last_finish_epoch": null,
+   "last_finish_utc": null,
+   "longest_shard_s": null,
+   "seconds_since_last_finish": null,
+   "stalled_hint": false,
+   "stalled_hint_authority": "report_only"
+  }
  }
 }
