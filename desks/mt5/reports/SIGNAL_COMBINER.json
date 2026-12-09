@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T23:12:55.222268+00:00",
+ "generated_at": "2026-12-09T23:45:59.120289+00:00",
  "source": "signal_combiner",
  "status": "OK",
  "n_targets": 70,
@@ -37,58 +37,58 @@
   "population": 24,
   "top_configs": [
    {
+    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
+    "n": 295,
+    "score": 0.82266,
+    "g_inner_sum": -252.930283,
+    "selected": 15
+   },
+   {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 148.4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 290,
-    "score": 0.83075,
-    "g_inner_sum": -132.084258,
+    "n": 295,
+    "score": 0.80643,
+    "g_inner_sum": -130.6703,
     "selected": 5
    },
    {
     "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 290,
-    "score": 0.80896,
-    "g_inner_sum": -40.398946,
+    "n": 295,
+    "score": 0.78802,
+    "g_inner_sum": -40.303387,
     "selected": 8
    },
    {
-    "key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
-    "n": 290,
-    "score": 0.76925,
-    "g_inner_sum": -33.52114,
-    "selected": 27
-   },
-   {
-    "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 290,
-    "score": 0.73697,
-    "g_inner_sum": -6957.083686,
-    "selected": 5
-   },
-   {
-    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 290,
-    "score": 0.7356,
-    "g_inner_sum": -260.378147,
-    "selected": 13
-   },
-   {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 115.6, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 290,
-    "score": 0.69924,
-    "g_inner_sum": -117.958436
-   },
-   {
-    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 290,
-    "score": 0.69012,
-    "g_inner_sum": -97.37922
+    "n": 295,
+    "score": 0.72279,
+    "g_inner_sum": -115.989221
    },
    {
     "key": "{\"comb\": \"enet\", \"hold\": 12, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.03, \"m\": 1.5, \"tilt\": 0.0}",
-    "n": 290,
-    "score": 0.6848,
-    "g_inner_sum": -100.06987,
+    "n": 295,
+    "score": 0.71954,
+    "g_inner_sum": -97.707922,
     "selected": 3
+   },
+   {
+    "key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
+    "n": 295,
+    "score": 0.71633,
+    "g_inner_sum": -35.241992,
+    "selected": 27
+   },
+   {
+    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 295,
+    "score": 0.71129,
+    "g_inner_sum": -95.971392
+   },
+   {
+    "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 295,
+    "score": 0.6304,
+    "g_inner_sum": -6965.13295,
+    "selected": 5
    }
   ],
   "last_evolution": {
@@ -9651,7 +9651,7 @@
    "symbol": "AUDCHF",
    "n_members_offered": 48,
    "n_members_built": 18,
-   "cost_frac": 0.00013694843093079774,
+   "cost_frac": 0.00013705297542962648,
    "cell": "AUDCHF.ensemble.ny",
    "session": "ny",
    "train_hours": [
@@ -9661,9 +9661,9 @@
    "trade_hours": "all (the ensemble family has no hour gate)",
    "lockbox_frac": 0.2,
    "embargo_bars": 24,
-   "dev_end": "2025-07-01 04:00:00+00:00",
+   "dev_end": "2025-07-01 07:00:00+00:00",
    "cost_surface": {
-    "base": 0.00013694843093079774,
+    "base": 0.00013705297542962648,
     "fusion_hour_ratio_max": 1.0,
     "ftmo_refused_hours": 1,
     "ftmo_hours_lifted": 23,
@@ -9683,8 +9683,8 @@
    "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
    "g_inner": 0.0,
    "g_full": 0.0,
-   "g_best_member": -1.090387,
-   "d_elogw": 1.090387,
+   "g_best_member": -1.090853,
+   "d_elogw": 1.090853,
    "n_full": 0,
    "t_full": 0.0,
    "t_deflated": -1.98,
@@ -9698,7 +9698,7 @@
     -0.0002936371
    ],
    "hold_bars": 12,
-   "threshold": 0.0891284,
+   "threshold": 0.08919644,
    "combiner": {
     "comb": "ridge_1n",
     "hold": 12,
@@ -20384,33 +20384,33 @@
   "members_total": 2701
  },
  "library": {
-  "pool_cells": 22130,
+  "pool_cells": 22180,
   "by_class": {
-   "failed_positive": 19630,
-   "certified": 304,
-   "near_miss": 2196
+   "failed_positive": 19652,
+   "certified": 321,
+   "near_miss": 2207
   },
-  "params_indexed": 11262,
-  "params_wanted": 10880,
+  "params_indexed": 11264,
+  "params_wanted": 10918,
   "docket_scan": {
    "status": "BUDGET_EXHAUSTED",
-   "found": 12,
-   "rows": 69120,
-   "vintage": "1796813474:2078071057",
-   "offset": 110403459
+   "found": 2,
+   "rows": 45056,
+   "vintage": "1796855979:3093242384",
+   "offset": 72111035
   },
-  "ledger_cursor": 800799681,
-  "ledger_size": 800799681,
-  "seconds": 1790.0
+  "ledger_cursor": 800907361,
+  "ledger_size": 800907361,
+  "seconds": 318.6
  },
  "resident": {
   "pid": 82128,
   "started_at": "2026-12-09T22:25:30.838100+00:00",
-  "steps": 1,
+  "steps": 2,
   "proposed_this_process": 0,
   "priority": "BELOW_NORMAL",
   "duty": {
-   "busy_s": 2829.2,
+   "busy_s": 4409.8,
    "idle_s": 0.0,
    "duty_lifetime": 1.0,
    "duty_last_hour": 1.0,

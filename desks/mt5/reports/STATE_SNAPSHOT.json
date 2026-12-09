@@ -1,20 +1,20 @@
 {
- "at": "2026-12-09T23:35:22+00:00",
+ "at": "2026-12-09T23:45:32+00:00",
  "schema": 1,
  "scoreboard": {
-  "at": "2026-12-09T23:33:53+00:00",
+  "at": "2026-12-09T23:43:54+00:00",
   "counts": {
-   "BELOW": 753,
+   "BELOW": 751,
    "UNMEASURED": 388,
    "PARKED": 5,
-   "OK": 1071,
+   "OK": 1073,
    "PAUSED": 2
   },
   "money_and_judge": [
    {
     "metric": "judge.gate_verdict_digest_fresh_h",
     "value": {
-     "age_h": 24.5,
+     "age_h": 24.66,
      "ledger_newer_than_digest": true,
      "ledger_rows": 2344345
     },
@@ -25,7 +25,7 @@
     "metric": "verdicts_first_terminal.1h",
     "value": 336,
     "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 7 min old; floor 100k/day +25%/wk from 11-26"
+    "why": "JUDGING_THROUGHPUT.json 17 min old; floor 100k/day +25%/wk from 11-26"
    },
    {
     "metric": "judge.idle_seconds_between_builds",
@@ -74,13 +74,13 @@
     "metric": "verdicts_first_terminal.24h",
     "value": 47394,
     "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 7 min old; floor 100k/day +25%/wk from 11-26"
+    "why": "JUDGING_THROUGHPUT.json 17 min old; floor 100k/day +25%/wk from 11-26"
    },
    {
     "metric": "disk.free_pct",
-    "value": 5.82,
+    "value": 6.13,
     "status": "BELOW",
-    "why": "75 GB free of 1288 GB; PERMANENT disk guard 85%"
+    "why": "79 GB free of 1288 GB; PERMANENT disk guard 85%"
    },
    {
     "metric": "producers.producing_share",
@@ -111,7 +111,7 @@
      "next_rung": 100000
     },
     "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 7 min old; flat 100k target (zuck 2026-12-04)"
+    "why": "JUDGING_THROUGHPUT.json 17 min old; flat 100k target (zuck 2026-12-04)"
    },
    {
     "metric": "judge.alarms",
@@ -119,7 +119,7 @@
      "BACKPRESSURE_STALE"
     ],
     "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 7 min old"
+    "why": "JUDGING_THROUGHPUT.json 17 min old"
    },
    {
     "metric": "judge.fix1_never_judged_first_cache_continuous",
@@ -188,13 +188,13 @@
    },
    {
     "metric": "judge.build_core_utilisation",
-    "value": 0.5778,
+    "value": 0.5848,
     "status": "BELOW",
     "why": "share of the last 24 h a build wave was running"
    },
    {
     "metric": "log_growth.ftmo.today",
-    "value": -0.000795,
+    "value": -0.000147,
     "status": "BELOW",
     "why": "vs today's day-start equity"
    },
@@ -213,7 +213,7 @@
      "n_eff": 3.838
     },
     "status": "UNMEASURED",
-    "why": "age 230 min"
+    "why": "age 240 min"
    },
    {
     "metric": "log_growth.e8.30d",
@@ -255,7 +255,7 @@
     "metric": "candidates_created.24h",
     "value": null,
     "status": "UNMEASURED",
-    "why": "JUDGING_THROUGHPUT.json 7 min old; value absent"
+    "why": "JUDGING_THROUGHPUT.json 17 min old; value absent"
    },
    {
     "metric": "judge.fix3_cheap_first_cascade",
@@ -271,7 +271,7 @@
    },
    {
     "metric": "book_fresh.fusion",
-    "value": 230.0,
+    "value": 240.0,
     "status": "PARKED",
     "why": "age in minutes; PARKED while GATEWAY_PAUSED (principal withdrew the money)"
    },
@@ -289,13 +289,13 @@
    },
    {
     "metric": "book_fresh.e8",
-    "value": 4.2,
+    "value": 0.8,
     "status": "OK",
     "why": "age in minutes"
    },
    {
     "metric": "book_fresh.ftmo",
-    "value": 0.3,
+    "value": 2.5,
     "status": "OK",
     "why": "age in minutes"
    },
@@ -303,7 +303,7 @@
     "metric": "executor.e8",
     "value": "OK",
     "status": "OK",
-    "why": " (report 0 min old)"
+    "why": " (report 1 min old)"
    },
    {
     "metric": "executor.ftmo",
@@ -331,13 +331,13 @@
    },
    {
     "metric": "edges_live.ftmo",
-    "value": 71,
+    "value": 68,
     "status": "OK",
     "why": "book keys ['AUDCAD_overnight_gap_decay_asia', 'AUDCHF_cross_asset_residual_asia', 'AUDCHF_entry_conditioned_asia', 'AUDCHF_formula_asia', 'AUDCHF_lead_lag_asia', 'AUDCHF_overnight_gap_decay_asia']"
    },
    {
     "metric": "log_growth.e8.today",
-    "value": 5.3e-05,
+    "value": 4.7e-05,
     "status": "OK",
     "why": "vs today's day-start equity"
    },
@@ -699,25 +699,25 @@
   {
    "key": "row:box.disk_queue",
    "component": "risk",
-   "what": "box.disk_queue = {\"now\": 61.519, \"mean_5m\": 150.353, \"p95_5m\": 471.2843, \"max_1h\": 5130.119, \"sec_per_xfer_5m\": 0.066, \"xfers_per_s_5m\":  (target <= 4.0 (5-min ",
+   "what": "box.disk_queue = {\"now\": 16.4858, \"mean_5m\": 20.472, \"p95_5m\": 44.4383, \"max_1h\": 5130.119, \"sec_per_xfer_5m\": 0.014, \"xfers_per_s_5m\": 1 (target <= 4.0 (5-min ",
    "elog_bp_day": 24.95
   },
   {
    "key": "row:box.trading_reserve",
    "component": "risk",
-   "what": "box.trading_reserve = {\"cpu_ready_pct_p95\": 62.6, \"cpu_max_stall_ms_p95\": 64.88, \"disk_write_fsync_ms_p95\": 1583.472, \"pdh_sec_per_write_ms_p9 (target every bou",
+   "what": "box.trading_reserve = {\"cpu_ready_pct_p95\": 59.73, \"cpu_max_stall_ms_p95\": 70.77, \"disk_write_fsync_ms_p95\": 1583.472, \"pdh_sec_per_write_ms_p (target every bou",
    "elog_bp_day": 19.96
   },
   {
    "key": "row:alloc.full_solve_last",
    "component": "execution",
-   "what": "alloc.full_solve_last = {\"at\": {\"ftmo\": \"2026-12-08T06:19:43+00:00\", \"e8\": \"2026-12-08T23:56:44+00:00\"}, \"age_s\": {\"ftmo\": 148454, \"e8\": 85033}} (target one nig",
+   "what": "alloc.full_solve_last = {\"at\": {\"ftmo\": \"2026-12-08T06:19:43+00:00\", \"e8\": \"2026-12-08T23:56:44+00:00\"}, \"age_s\": {\"ftmo\": 149055, \"e8\": 85634}} (target one nig",
    "elog_bp_day": 14.97
   },
   {
    "key": "row:judge.gate_verdict_digest_fresh_h",
    "component": "judge",
-   "what": "judge.gate_verdict_digest_fresh_h = {\"age_h\": 24.5, \"ledger_newer_than_digest\": true, \"ledger_rows\": 2344345} (target 6.0)",
+   "what": "judge.gate_verdict_digest_fresh_h = {\"age_h\": 24.66, \"ledger_newer_than_digest\": true, \"ledger_rows\": 2344345} (target 6.0)",
    "elog_bp_day": 14.97
   },
   {
@@ -729,7 +729,7 @@
   {
    "key": "disk:free",
    "component": "risk",
-   "what": "disk free 5.82% < 15%",
+   "what": "disk free 6.13% < 15%",
    "elog_bp_day": 14.94
   },
   {
@@ -769,12 +769,6 @@
    "elog_bp_day": 11.1
   },
   {
-   "key": "row:box.disk_headroom",
-   "component": "risk",
-   "what": "box.disk_headroom = {\"free_gb\": 75.7, \"floor_gb\": 128.8, \"total_gb\": 1288.1} (target >= 128.8 GB free)",
-   "elog_bp_day": 10.29
-  },
-  {
    "key": "cadence:ALLOCATOR_LIVENESS.json",
    "component": "allocator",
    "what": "ALLOCATOR_LIVENESS.json 27.7 h old against a learned 403-min rhythm",
@@ -791,6 +785,12 @@
    "component": "allocator",
    "what": "YIELD_ALLOCATION.json 58.1 h old against a learned 735-min rhythm",
    "elog_bp_day": 9.97
+  },
+  {
+   "key": "row:box.disk_headroom",
+   "component": "risk",
+   "what": "box.disk_headroom = {\"free_gb\": 78.9, \"floor_gb\": 128.8, \"total_gb\": 1288.1} (target >= 128.8 GB free)",
+   "elog_bp_day": 9.67
   },
   {
    "key": "judge:no_regime_rejudge",
