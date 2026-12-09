@@ -186103,6 +186103,44 @@
       "exec": "family_market",
       "admit_streak": 0,
       "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "XAUUSD.asia#session=asia_vol_filter=high",
+      "symbol": "XAUUSD",
+      "lot": 0.01,
+      "risk_frac": 0.00541,
+      "risk_frac_source": "probe_tier",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['xauusd.asia#session=asia_vol_filter=high', 'xauusd|session_range_breakout|asia', 'xauusd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['xauusd.asia#session=asia_vol_filter=high', 'xauusd|session_range_breakout|asia', 'xauusd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "LIVE",
+      "promoted_at": "2026-12-09T07:18:31+00:00",
+      "shadow_exp": 0.48816402937909936,
+      "family": "session_range_breakout",
+      "side": "LONG",
+      "certificate": "XAUUSD.asia#session=asia_vol_filter=high",
+      "sleeve_id": "64944941088bbedfdfad",
+      "probe": true,
+      "probe_status": "LIVE",
+      "probe_n": 11,
+      "probe_shrink": 0.180328,
+      "probe_admitted_at": "2026-12-09T07:18:02+00:00",
+      "missed_growth_risk_frac": 0.02459,
+      "window": "asia",
+      "state": null,
+      "cost_hash": "e37fbba9dc9d12e0",
+      "cost_basis_source": "clock identity XAUUSD.asia#session=asia_vol_filter=high",
+      "artifact": {
+        "version_hash": "613a51184fdbd40c",
+        "ok": true,
+        "problems": []
+      }
     }
   ]
 }

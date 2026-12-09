@@ -1,6 +1,6 @@
 {
   "last_run": "2026-12-09",
-  "updated_at": "2026-12-09T05:50:50+00:00",
+  "updated_at": "2026-12-09T07:15:10+00:00",
   "configured_sleeves": 6388,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -29463,7 +29463,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-09-26T23:32:27+00:00",
     "n_historical": 0,
     "evidence_note": "0 forward observation(s) since the clock froze; 0 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -29477,7 +29477,7 @@
     "order_authority": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "exp_r": 0.0,
-    "days_active": 56,
+    "days_active": 0,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
@@ -29525,22 +29525,39 @@
         "legacy_ledger_may_be_shared": true,
         "archived_ledger": "C:\\opt\\quant\\desks\\mt5\\reports\\shadow\\archived_runtime_windows\\ledger_XAUAUD_cross_asset_residual_asia.fe01e27de472.pre_session-6b08b9bfc3f81de2.json",
         "ended_at": "2026-10-07T12:03:03+00:00"
+      },
+      {
+        "version": "session-6b08b9bfc3f81de2",
+        "summary": {
+          "n": 0,
+          "cum_r": 0.0,
+          "exp_r": 0.0,
+          "max_dd_r": 0.0,
+          "first_entry": null,
+          "last_entry": null,
+          "forward_start": "2026-10-07T12:03:03+00:00",
+          "days_active": 56,
+          "status": "BLOCKED_NO_BARS"
+        },
+        "legacy_ledger_may_be_shared": true,
+        "archived_ledger": null,
+        "ended_at": "2026-10-07T12:03:03+00:00"
       }
     ],
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
-    "runtime_contract": "contract-867e49655ae7786d",
+    "runtime_contract": "contract-d65ab4faccecc78a",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no M5 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T11:11:57+00:00"
+      "why": "IDENTITY_BROKEN: code_hash, cost_hash changed after the clock froze",
+      "at": "2026-12-09T07:14:10+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
     "revived_at": "2026-11-20T18:48:04+00:00",
     "revived_by": "heal_orphaned_clocks",
     "certificate_at_revival": null,
-    "spread_basis": "fill_hour_15",
+    "spread_basis": "fill_hour_10",
     "spread_pts_charged": 11.0,
     "last_error": "no M5 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-12-06T08:50:35+00:00",
@@ -29548,7 +29565,12 @@
       "symbol": "XAUAUD",
       "timeframe": "M5"
     },
-    "bar_file_present": true
+    "bar_file_present": true,
+    "identity_drift": [
+      "code_hash",
+      "cost_hash"
+    ],
+    "identity_reason": "code_hash, cost_hash changed after the clock froze"
   },
   "XAUAUD.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['USDX', 'UST10Y']_lookback=240_session=ny_side_mode=revert_ttl_bars=72": {
     "n": 0,
@@ -32448,21 +32470,21 @@
     "max_dd_r": -8.28249712979345,
     "first_entry": "2026-10-09 04:15:00+00:00",
     "last_entry": "2026-12-02 04:15:00+00:00",
-    "status": "BLOCKED_NO_BARS",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-09-26T23:37:48+00:00",
     "n_historical": 31,
     "evidence_note": "41 forward observation(s) since the clock froze; 31 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:15:41+00:00",
     "sleeve_id": "e545c1be5acb4efab4ea",
-    "last_attempt_at": "2026-12-07T10:24:52.586945+00:00",
-    "bar_source": "CACHE:XAUUSD_M15.parquet",
+    "last_attempt_at": "2026-12-09T07:12:54+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "order_authority": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "exp_r": -0.10973273502779353,
-    "days_active": 60,
+    "days_active": 62,
     "forward_t": -0.737,
     "e_value": 0.7724,
     "e_crossed_at": null,
@@ -32533,9 +32555,8 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no M15 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T10:24:52+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-09T07:12:55+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -32725,14 +32746,7 @@
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
-    "missed_growth_risk_frac": 0.0,
-    "integrity_hold": "HELD_REPLICATION_MISMATCH: an independent rebuild from the written spec disagrees with the desk's implementation (Sharpe SIGN disagrees: recorded +0.407, rebuilt -0.106)",
-    "last_error": "no M15 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "XAUUSD",
-      "timeframe": "M15"
-    },
-    "bar_file_present": true
+    "missed_growth_risk_frac": 0.0
   },
   "XAUUSD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8": {
     "n": 49,
@@ -33361,36 +33375,36 @@
     "certificate_drift": true
   },
   "XAUUSD.cross_asset_residual.asia@M30#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8": {
-    "n": 18,
-    "cum_r": -1.2792230132179552,
-    "max_dd_r": -3.4498199486343117,
+    "n": 19,
+    "cum_r": -2.3072701143322427,
+    "max_dd_r": -3.831346167337414,
     "first_entry": "2026-10-09 17:00:00+00:00",
-    "last_entry": "2026-12-03 19:00:00+00:00",
-    "status": "BLOCKED_NO_BARS",
+    "last_entry": "2026-12-04 21:30:00+00:00",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-09-26T23:39:01+00:00",
     "n_historical": 20,
-    "evidence_note": "18 forward observation(s) since the clock froze; 20 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "19 forward observation(s) since the clock froze; 20 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:15:51+00:00",
-    "sleeve_id": "a3c3509f074941e03b2e",
-    "last_attempt_at": "2026-12-07T10:26:51.521677+00:00",
-    "bar_source": "CACHE:XAUUSD_M30.parquet",
+    "sleeve_id": "09c0b95cab4416ddfae2",
+    "last_attempt_at": "2026-12-09T07:13:00+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "order_authority": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": -0.0710679451787753,
-    "days_active": 60,
-    "forward_t": -0.404,
+    "exp_r": -0.1214352691753812,
+    "days_active": 62,
+    "forward_t": -0.698,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 18,
+    "e_n": 19,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 18/20 trades",
+    "e_status": "UNMEASURED: 19/20 trades",
     "promotion_authority": false,
     "last_error_seen_at": null,
     "last_error_cleared": "no M30 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
@@ -33451,23 +33465,22 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no M30 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T10:26:51+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-09T07:13:01+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
     "revived_at": "2026-11-20T18:48:04+00:00",
     "revived_by": "heal_orphaned_clocks",
     "certificate_at_revival": null,
-    "spread_basis": "fill_hour_18",
+    "spread_basis": "fill_hour_19",
     "spread_pts_charged": 4.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 4.0->4.0 spread per lot; round-trip charge 6.9058->6.9058 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sum_r2": 9.553293419104127,
+    "sum_r2": 10.618439921317528,
     "r_tail": [
       [
         "2026-10-09 17:00",
-        -0.3095
+        -0.3091
       ],
       [
         "2026-10-22 15:00",
@@ -33475,15 +33488,15 @@
       ],
       [
         "2026-10-22 19:30",
-        -1.0241
+        -1.0238
       ],
       [
         "2026-10-23 17:30",
-        1.0271
+        1.0274
       ],
       [
         "2026-10-27 18:00",
-        -0.2353
+        -0.235
       ],
       [
         "2026-10-28 14:30",
@@ -33491,7 +33504,7 @@
       ],
       [
         "2026-10-30 20:30",
-        0.2331
+        0.2338
       ],
       [
         "2026-11-05 14:30",
@@ -33499,7 +33512,7 @@
       ],
       [
         "2026-11-05 18:30",
-        0.3623
+        0.3626
       ],
       [
         "2026-11-12 15:00",
@@ -33515,11 +33528,11 @@
       ],
       [
         "2026-11-12 17:30",
-        0.5616
+        0.5618
       ],
       [
         "2026-11-19 18:00",
-        -0.2331
+        -0.2328
       ],
       [
         "2026-11-20 15:30",
@@ -33527,7 +33540,7 @@
       ],
       [
         "2026-11-20 20:00",
-        0.8161
+        0.8167
       ],
       [
         "2026-12-03 14:30",
@@ -33535,7 +33548,11 @@
       ],
       [
         "2026-12-03 19:00",
-        -0.1078
+        -0.1076
+      ],
+      [
+        "2026-12-04 21:30",
+        -1.0315
       ]
     ],
     "entry_hours": {
@@ -33545,20 +33562,14 @@
       "17": 3,
       "18": 3,
       "19": 2,
-      "20": 2
+      "20": 2,
+      "21": 1
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
-    "missed_growth_risk_frac": 0.0,
-    "integrity_hold": "HELD_REPLICATION_MISMATCH: an independent rebuild from the written spec disagrees with the desk's implementation (Sharpe SIGN disagrees: recorded +0.415, rebuilt -0.084)",
-    "last_error": "no M30 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "XAUUSD",
-      "timeframe": "M30"
-    },
-    "bar_file_present": true
+    "missed_growth_risk_frac": 0.0
   },
   "XAUUSD.cross_asset_residual.asia@M30#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_side_mode=revert_ttl_bars=8": {
     "n": 64,
@@ -33889,7 +33900,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-10-07T12:16:07+00:00",
     "sleeve_id": "c0368c2b0353190f83f7",
-    "last_attempt_at": "2026-12-07T10:26:57.129167+00:00",
+    "last_attempt_at": "2026-12-09T07:13:07.525530+00:00",
     "bar_source": "CACHE:XAUUSD_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -33952,7 +33963,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M5 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T10:26:57+00:00"
+      "at": "2026-12-09T07:13:07+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -45522,97 +45533,102 @@
     "bar_file_present": true
   },
   "engine_pass": {
-    "started_at": "2026-12-09T05:42:17+00:00",
-    "rows_reached": 24,
+    "started_at": "2026-12-09T07:05:09+00:00",
+    "rows_reached": 18,
     "rows": 6388,
     "complete": false,
+    "budget_s": 600.0,
+    "budget_exhausted": true,
+    "finished_at": "2026-12-09T07:15:10+00:00",
     "profile": {
-      "seconds": 819.9,
-      "rows_timed": 24,
+      "seconds": 1482.6,
+      "rows_timed": 18,
       "phase_seconds": {
-        "backtest": 0.7,
-        "fetch": 2.2,
-        "resolve": 0.6,
-        "signals": 7.9
+        "backtest": 1.1,
+        "fetch": 58.5,
+        "resolve": 0.3,
+        "signals": 5.7
       },
       "phase_calls": {
-        "backtest": 15,
-        "fetch": 4,
-        "resolve": 24,
-        "signals": 24
+        "backtest": 11,
+        "fetch": 7,
+        "resolve": 12,
+        "signals": 12
       },
       "reused": {},
       "family_seconds": {
-        "formula": 452.9,
-        "overnight_gap_decay": 35.1,
-        "clock_transition": 16.7,
-        "cross_asset_residual": 5.3
+        "clock_transition": 309.8,
+        "session_range_breakout": 103.6,
+        "cross_asset_residual": 73.0,
+        "formula": 22.8,
+        "mass_screen_clock": 19.3
       },
       "chart_seconds": {
-        "M30": 452.9,
-        "M15": 35.1,
-        "H1": 22.0
+        "H1": 426.6,
+        "M5": 70.1,
+        "M30": 28.9,
+        "M15": 2.8
       },
       "slowest_rows": [
         {
-          "key": "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 81.73
+          "key": "XAUUSD.clock_transition.asia#hold_bars=2_label=cash_equity_close_lead_bars=2_mode=out_of_stamp_hour=23",
+          "seconds": 204.82
         },
         {
-          "key": "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 81.19
+          "key": "XAUAUD.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['USDX', 'UST10Y']_lookback=240_session=london_side_mode=revert_ttl_bars=72",
+          "seconds": 64.03
         },
         {
-          "key": "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 38.09
+          "key": "XAUUSD.clock_transition.asia#label=broker_rollover_stamp_hour=23",
+          "seconds": 54.89
         },
         {
-          "key": "GBPNZD.overnight_gap_decay.asia@M15#entry_timing=delayed_execution_style=market_gap_atr=1.0_session=asia_ttl_bars=128",
-          "seconds": 35.09
+          "key": "XAUUSD.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_side=1_stamp_hour=1",
+          "seconds": 50.11
         },
         {
-          "key": "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 30.09
+          "key": "XAUUSD.asia#rr=2.5_session=asia_vol_filter=high",
+          "seconds": 36.5
         },
         {
-          "key": "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 29.13
+          "key": "XAUAUD.asia#session=asia_ttl_bars=24",
+          "seconds": 35.75
         },
         {
-          "key": "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', ['decay', 'spread', 3], 3]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 25.11
+          "key": "XAUAUD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['div', ['min', ['min', 'activity', 3], 24], 'vol']_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 22.75
         },
         {
-          "key": "XAUUSD.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_stamp_hour=23",
-          "seconds": 16.72
+          "key": "XAUUSD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=2_hour=23_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
+          "seconds": 19.29
         },
         {
-          "key": "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 16.21
+          "key": "XAUUSD.asia#session=asia_vol_filter=high",
+          "seconds": 17.83
         },
         {
-          "key": "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 16.14
+          "key": "XAUUSD.asia#rr=1.5_session=asia_vol_filter=high",
+          "seconds": 7.41
         },
         {
-          "key": "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=32_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-          "seconds": 15.47
+          "key": "XAUUSD.cross_asset_residual.asia@M30#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
+          "seconds": 6.16
         },
         {
-          "key": "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 14.51
+          "key": "XAUUSD.afternoon@M5#session=london",
+          "seconds": 6.04
         },
         {
-          "key": "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-          "seconds": 14.29
+          "key": "XAUUSD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=asia_side_mode=revert_ttl_bars=8",
+          "seconds": 2.82
         },
         {
-          "key": "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 13.49
+          "key": "XAUUSD.afternoon@M5#ttl_bars=24",
+          "seconds": 0.05
         },
         {
-          "key": "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 11.01
+          "key": "XAUUSD.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['USDX', 'UST10Y']_lookback=240_session=ny_side_mode=revert_ttl_bars=72",
+          "seconds": 0.01
         }
       ]
     }
@@ -47906,16 +47922,16 @@
     "bar_file_present": true
   },
   "XAUAUD.asia#session=asia_ttl_bars=24": {
-    "n": 12,
-    "cum_r": 0.6580350680765727,
-    "max_dd_r": -3.017235768617921,
+    "n": 13,
+    "cum_r": -0.21344144288581132,
+    "max_dd_r": -3.0287299689746585,
     "first_entry": "2026-11-05 18:00:00+00:00",
-    "last_entry": "2026-12-04 13:00:00+00:00",
-    "status": "BLOCKED_NO_BARS",
+    "last_entry": "2026-12-08 16:00:00+00:00",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-11-05T14:55:07+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "12 forward observation(s) since the clock froze; 37 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "13 forward observation(s) since the clock froze; 37 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "runtime_windows_before": [
       {
         "version": "legacy-unfiltered",
@@ -47953,30 +47969,29 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "forward_start": "2026-11-05T14:55:16+00:00",
-    "exp_r": 0.05483625567304773,
-    "days_active": 30,
+    "exp_r": -0.016418572529677794,
+    "days_active": 33,
     "n_historical": 37,
     "broker_offset_h": 0.0,
-    "sleeve_id": "e49fca957dd86496a75f",
-    "last_attempt_at": "2026-12-07T11:11:57.674370+00:00",
-    "bar_source": "CACHE:XAUAUD_H1.parquet",
+    "sleeve_id": "479a1db45c867365cfa2",
+    "last_attempt_at": "2026-12-09T07:14:36+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
+    "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "forward_t": 0.2,
+    "forward_t": -0.062,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 12,
+    "e_n": 13,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 12/20 trades",
+    "e_status": "UNMEASURED: 13/20 trades",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T11:11:57+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-09T07:14:47+00:00"
     },
     "last_error_seen_at": null,
     "last_error_cleared": "no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
@@ -47988,15 +48003,15 @@
     "spread_basis": "fill_hour_19",
     "spread_pts_charged": 11.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 11.0->11.0 spread per lot; round-trip charge 9.3984->9.3984 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sum_r2": 9.939669226993463,
+    "sum_r2": 10.999231241502324,
     "r_tail": [
       [
         "2026-11-05 18:00",
-        0.0422
+        0.0415
       ],
       [
         "2026-11-10 10:00",
-        0.5525
+        0.5511
       ],
       [
         "2026-11-12 09:00",
@@ -48008,68 +48023,67 @@
       ],
       [
         "2026-11-17 08:00",
-        -1.0231
+        -1.0249
       ],
       [
         "2026-11-18 08:00",
-        0.4635
+        0.4612
       ],
       [
         "2026-11-23 09:00",
-        0.0436
+        0.0428
       ],
       [
         "2026-11-25 13:00",
-        -1.0355
+        -1.0387
       ],
       [
         "2026-11-27 08:00",
-        0.5509
+        0.5486
       ],
       [
         "2026-12-01 08:00",
-        -1.0135
+        -1.0145
       ],
       [
         "2026-12-02 10:00",
-        0.9769
+        0.973
       ],
       [
-        "2026-12-04 13:00",
-        0.1051
+        "2026-12-04 17:00",
+        0.2549
+      ],
+      [
+        "2026-12-08 16:00",
+        -1.0037
       ]
     ],
     "entry_hours": {
       "8": 4,
       "9": 2,
       "10": 2,
-      "13": 2,
-      "16": 1,
+      "13": 1,
+      "16": 2,
+      "17": 1,
       "18": 1
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
-    "missed_growth_risk_frac": 0.0,
-    "last_error": "no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "XAUAUD",
-      "timeframe": "H1"
-    },
-    "bar_file_present": true
+    "missed_growth_risk_frac": 0.0
   },
   "XAUUSD.asia#session=asia_vol_filter=high": {
-    "n": 10,
-    "cum_r": 5.472447941564863,
+    "n": 11,
+    "cum_r": 5.369804323170093,
     "max_dd_r": 0.0,
     "first_entry": "2026-11-06 15:00:00+00:00",
-    "last_entry": "2026-12-04 15:00:00+00:00",
-    "status": "BLOCKED_NO_BARS",
+    "last_entry": "2026-12-07 08:00:00+00:00",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-11-05T14:55:07+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "10 forward observation(s) since the clock froze; 24 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "11 forward observation(s) since the clock froze; 24 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "runtime_windows_before": [
       {
         "version": "legacy-unfiltered",
@@ -48107,35 +48121,32 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "forward_start": "2026-11-05T14:56:38+00:00",
-    "exp_r": 0.5472447941564863,
-    "days_active": 31,
+    "exp_r": 0.48816402937909936,
+    "days_active": 33,
     "n_historical": 24,
     "broker_offset_h": 0.0,
-    "sleeve_id": "57631f504358cc9c63b5",
-    "last_attempt_at": "2026-12-07T10:24:52.585248+00:00",
-    "bar_source": "CACHE:XAUUSD_H1.parquet",
+    "sleeve_id": "bc5686b26c477a546422",
+    "last_attempt_at": "2026-12-09T07:12:15+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
+    "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "forward_t": 1.902,
+    "forward_t": 1.838,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 10,
+    "e_n": 11,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 10/20 trades",
+    "e_status": "UNMEASURED: 11/20 trades",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T10:24:52+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-09T07:12:15+00:00"
     },
-    "last_error_seen_at": null,
+    "last_error_seen_at": "2026-11-20T17:37:12+00:00",
     "last_error_cleared": "no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-    "last_error": "no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-    "last_error_at": "2026-11-20T17:37:12+00:00",
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
     "revived_at": "2026-11-20T18:48:04+00:00",
@@ -48144,15 +48155,15 @@
     "spread_basis": "fill_hour_19",
     "spread_pts_charged": 4.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 4.0->4.0 spread per lot; round-trip charge 6.9058->6.9058 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sum_r2": 10.449146668412435,
+    "sum_r2": 10.382451799265562,
     "r_tail": [
       [
         "2026-11-06 15:00",
-        -1.0244
+        -1.0241
       ],
       [
         "2026-11-13 15:00",
-        0.0381
+        0.0385
       ],
       [
         "2026-11-16 08:00",
@@ -48164,11 +48175,11 @@
       ],
       [
         "2026-11-19 17:00",
-        1.9908
+        1.9909
       ],
       [
         "2026-11-23 09:00",
-        0.2484
+        0.2485
       ],
       [
         "2026-11-24 08:00",
@@ -48180,42 +48191,42 @@
       ],
       [
         "2026-11-30 10:00",
-        0.3318
+        0.3319
       ],
       [
-        "2026-12-04 15:00",
-        0.2984
+        "2026-12-04 18:00",
+        0.1386
+      ],
+      [
+        "2026-12-07 08:00",
+        0.0561
       ]
     ],
     "entry_hours": {
-      "8": 3,
+      "8": 4,
       "9": 1,
       "10": 2,
-      "15": 3,
-      "17": 1
+      "15": 2,
+      "17": 1,
+      "18": 1
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
-    "missed_growth_risk_frac": 0.0,
-    "bars_wanted": {
-      "symbol": "XAUUSD",
-      "timeframe": "H1"
-    },
-    "bar_file_present": true
+    "missed_growth_risk_frac": 0.0
   },
   "XAUUSD.asia#rr=2.5_session=asia_vol_filter=high": {
-    "n": 10,
-    "cum_r": 6.47244794156486,
+    "n": 11,
+    "cum_r": 6.369804323170089,
     "max_dd_r": 0.0,
     "first_entry": "2026-11-06 15:00:00+00:00",
-    "last_entry": "2026-12-04 15:00:00+00:00",
-    "status": "BLOCKED_NO_BARS",
+    "last_entry": "2026-12-07 08:00:00+00:00",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-11-05T14:55:07+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "10 forward observation(s) since the clock froze; 24 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "11 forward observation(s) since the clock froze; 24 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "runtime_windows_before": [
       {
         "version": "legacy-unfiltered",
@@ -48253,30 +48264,29 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "forward_start": "2026-11-05T14:56:41+00:00",
-    "exp_r": 0.647244794156486,
-    "days_active": 31,
+    "exp_r": 0.5790731202881899,
+    "days_active": 33,
     "n_historical": 24,
     "broker_offset_h": 0.0,
-    "sleeve_id": "9f41ce3ce2dd7b73da22",
-    "last_attempt_at": "2026-12-07T10:24:52.585925+00:00",
-    "bar_source": "CACHE:XAUUSD_H1.parquet",
+    "sleeve_id": "ebdcca7af925fbacc01c",
+    "last_attempt_at": "2026-12-09T07:12:33+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
+    "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "forward_t": 1.873,
+    "forward_t": 1.816,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 10,
+    "e_n": 11,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 10/20 trades",
+    "e_status": "UNMEASURED: 11/20 trades",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T10:24:52+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-09T07:12:51+00:00"
     },
     "last_error_seen_at": null,
     "last_error_cleared": "no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
@@ -48288,15 +48298,15 @@
     "spread_basis": "fill_hour_19",
     "spread_pts_charged": 4.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 4.0->4.0 spread per lot; round-trip charge 6.9058->6.9058 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sum_r2": 14.938836220284793,
+    "sum_r2": 14.87224925926186,
     "r_tail": [
       [
         "2026-11-06 15:00",
-        -1.0244
+        -1.0241
       ],
       [
         "2026-11-13 15:00",
-        0.0381
+        0.0385
       ],
       [
         "2026-11-16 08:00",
@@ -48308,11 +48318,11 @@
       ],
       [
         "2026-11-19 17:00",
-        2.4908
+        2.4909
       ],
       [
         "2026-11-23 09:00",
-        0.2484
+        0.2485
       ],
       [
         "2026-11-24 08:00",
@@ -48324,43 +48334,42 @@
       ],
       [
         "2026-11-30 10:00",
-        0.3318
+        0.3319
       ],
       [
-        "2026-12-04 15:00",
-        0.2984
+        "2026-12-04 18:00",
+        0.1386
+      ],
+      [
+        "2026-12-07 08:00",
+        0.0561
       ]
     ],
     "entry_hours": {
-      "8": 3,
+      "8": 4,
       "9": 1,
       "10": 2,
-      "15": 3,
-      "17": 1
+      "15": 2,
+      "17": 1,
+      "18": 1
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
-    "missed_growth_risk_frac": 0.0,
-    "last_error": "no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "XAUUSD",
-      "timeframe": "H1"
-    },
-    "bar_file_present": true
+    "missed_growth_risk_frac": 0.0
   },
   "XAUUSD.asia#rr=1.5_session=asia_vol_filter=high": {
-    "n": 10,
-    "cum_r": 4.472447941564867,
+    "n": 11,
+    "cum_r": 4.369804323170096,
     "max_dd_r": 0.0,
     "first_entry": "2026-11-06 15:00:00+00:00",
-    "last_entry": "2026-12-04 15:00:00+00:00",
-    "status": "BLOCKED_NO_BARS",
+    "last_entry": "2026-12-07 08:00:00+00:00",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-11-05T14:55:07+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "10 forward observation(s) since the clock froze; 24 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "11 forward observation(s) since the clock froze; 24 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "runtime_windows_before": [
       {
         "version": "legacy-unfiltered",
@@ -48398,30 +48407,29 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "forward_start": "2026-11-05T14:56:32+00:00",
-    "exp_r": 0.44724479415648666,
-    "days_active": 31,
+    "exp_r": 0.39725493847000876,
+    "days_active": 33,
     "n_historical": 24,
     "broker_offset_h": 0.0,
-    "sleeve_id": "ba7b7d4f809bd9ff6574",
-    "last_attempt_at": "2026-12-07T10:24:52.584488+00:00",
-    "bar_source": "CACHE:XAUUSD_H1.parquet",
+    "sleeve_id": "33f46397966d42dfe79e",
+    "last_attempt_at": "2026-12-09T07:11:58+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
+    "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "forward_t": 1.905,
+    "forward_t": 1.835,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 10,
+    "e_n": 11,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 10/20 trades",
+    "e_status": "UNMEASURED: 11/20 trades",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T10:24:52+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-09T07:11:58+00:00"
     },
     "last_error_seen_at": null,
     "last_error_cleared": "no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
@@ -48433,15 +48441,15 @@
     "spread_basis": "fill_hour_19",
     "spread_pts_charged": 4.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 4.0->4.0 spread per lot; round-trip charge 6.9058->6.9058 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sum_r2": 6.95945711654007,
+    "sum_r2": 6.8926543392692565,
     "r_tail": [
       [
         "2026-11-06 15:00",
-        -1.0244
+        -1.0241
       ],
       [
         "2026-11-13 15:00",
-        0.0381
+        0.0385
       ],
       [
         "2026-11-16 08:00",
@@ -48453,11 +48461,11 @@
       ],
       [
         "2026-11-19 17:00",
-        1.4908
+        1.4909
       ],
       [
         "2026-11-23 09:00",
-        0.2484
+        0.2485
       ],
       [
         "2026-11-24 08:00",
@@ -48469,31 +48477,30 @@
       ],
       [
         "2026-11-30 10:00",
-        0.3318
+        0.3319
       ],
       [
-        "2026-12-04 15:00",
-        0.2984
+        "2026-12-04 18:00",
+        0.1386
+      ],
+      [
+        "2026-12-07 08:00",
+        0.0561
       ]
     ],
     "entry_hours": {
-      "8": 3,
+      "8": 4,
       "9": 1,
       "10": 2,
-      "15": 3,
-      "17": 1
+      "15": 2,
+      "17": 1,
+      "18": 1
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
-    "missed_growth_risk_frac": 0.0,
-    "last_error": "no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "XAUUSD",
-      "timeframe": "H1"
-    },
-    "bar_file_present": true
+    "missed_growth_risk_frac": 0.0
   },
   "GBPAUD.asia#rr=1.5_session=asia": {
     "n": 17,
@@ -63257,30 +63264,30 @@
     "bar_file_present": true
   },
   "XAUUSD.clock_transition.asia#hold_bars=2_label=cash_equity_close_lead_bars=2_mode=out_of_stamp_hour=23": {
-    "n": 2,
-    "cum_r": -0.519966978808865,
-    "max_dd_r": 0.0,
+    "n": 5,
+    "cum_r": -0.8118720762123137,
+    "max_dd_r": -0.47570497056268574,
     "first_entry": "2026-12-03 01:00:00+00:00",
-    "last_entry": "2026-12-04 01:00:00+00:00",
-    "status": "BLOCKED_NO_BARS",
+    "last_entry": "2026-12-09 01:00:00+00:00",
+    "status": "HELD_SPREAD_UNMEASURED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "2 forward observation(s) since the clock froze; 75 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "5 forward observation(s) since the clock froze; 75 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-03T00:57:34.286688+00:00",
     "spread_basis": "pooled_median",
     "spread_pts_charged": null,
     "n_historical": 75,
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 24.0->24.0 spread per lot; round-trip charge 24.1704->24.1704 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "b4023bafcbe153245fb8",
-    "last_attempt_at": "2026-12-07T10:24:52.576251+00:00",
-    "bar_source": "CACHE:XAUUSD_H1.parquet",
+    "sleeve_id": "9c2824665b741d474e84",
+    "last_attempt_at": "2026-12-09T07:08:00+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
+    "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": -0.2599834894044325,
-    "sum_r2": 0.4273648835407155,
+    "exp_r": -0.16237441524246274,
+    "sum_r2": 0.6731588411896127,
     "r_tail": [
       [
         "2026-12-03 01:00",
@@ -63289,39 +63296,45 @@
       [
         "2026-12-04 01:00",
         0.1222
+      ],
+      [
+        "2026-12-07 01:00",
+        0.128
+      ],
+      [
+        "2026-12-08 01:00",
+        -0.4757
+      ],
+      [
+        "2026-12-09 01:00",
+        0.0558
       ]
     ],
     "entry_hours": {
-      "1": 2
+      "1": 5
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 3,
-    "forward_t": -0.68,
+    "days_active": 6,
+    "forward_t": -0.987,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 2,
+    "e_n": 5,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 2/20 trades",
+    "e_status": "UNMEASURED: 5/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T10:24:52+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-09T07:08:19+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "integrity_hold": "HELD_UNREPLICATED (UNMEASURED): no independent replication under this spec yet -- no written specification in the spec book for family 'clock_transition'",
-    "last_error": "no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "XAUUSD",
-      "timeframe": "H1"
-    },
-    "bar_file_present": true
+    "last_error_seen_at": null,
+    "last_error_cleared": "no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16"
   },
   "GBPJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 5], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -65100,7 +65113,7 @@
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_REPLICATION_MISMATCH: an independent rebuild from the written spec disagrees with the desk's implementation (Sharpe SIGN disagrees: recorded +0.286, rebuilt -0.107)",
     "forward_start": "2026-12-03T00:57:34.286794+00:00",
-    "last_attempt_at": "2026-12-07T10:26:54.917625+00:00",
+    "last_attempt_at": "2026-12-09T07:13:07.464945+00:00",
     "last_error": "no M5 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "XAUUSD",
@@ -65110,7 +65123,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M5 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T10:26:54+00:00"
+      "at": "2026-12-09T07:13:07+00:00"
     }
   },
   "AUDCAD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=4": {
@@ -84678,7 +84691,7 @@
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_REPLICATION_MISMATCH: an independent rebuild from the written spec disagrees with the desk's implementation (Sharpe SIGN disagrees: recorded +0.217, rebuilt -0.062)",
     "forward_start": "2026-12-03T00:57:34.287916+00:00",
-    "last_attempt_at": "2026-12-07T10:26:54.916160+00:00",
+    "last_attempt_at": "2026-12-09T07:13:07.464149+00:00",
     "last_error": "no M5 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "XAUUSD",
@@ -84688,7 +84701,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M5 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T10:26:54+00:00"
+      "at": "2026-12-09T07:13:07+00:00"
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -96671,7 +96684,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -96679,13 +96692,13 @@
     "forward_start": "2026-12-03T00:57:34.288827+00:00",
     "spread_basis": "fill_hour_05",
     "spread_pts_charged": 11.0,
-    "last_error": "no M30 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
-    "last_error_at": "2026-12-06T17:57:05+00:00",
-    "last_attempt_at": "2026-12-07T11:12:54.595574+00:00",
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-09T07:15:10+00:00",
+    "last_attempt_at": "2026-12-09T07:15:10+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no M30 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T11:12:54+00:00"
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-09T07:15:10+00:00"
     },
     "bars_wanted": {
       "symbol": "XAUAUD",
@@ -114531,30 +114544,30 @@
     "bar_file_present": true
   },
   "XAUUSD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=2_hour=23_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1": {
-    "n": 2,
-    "cum_r": -0.42281101588193437,
-    "max_dd_r": 0.0,
+    "n": 5,
+    "cum_r": -0.6498965494460502,
+    "max_dd_r": -0.3714110358252988,
     "first_entry": "2026-12-03 01:00:00+00:00",
-    "last_entry": "2026-12-04 01:00:00+00:00",
-    "status": "BLOCKED_NO_BARS",
+    "last_entry": "2026-12-09 01:00:00+00:00",
+    "status": "HELD_SPREAD_UNMEASURED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "2 forward observation(s) since the clock froze; 75 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "5 forward observation(s) since the clock froze; 75 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-03T00:57:34.290130+00:00",
     "spread_basis": "pooled_median",
     "spread_pts_charged": null,
     "n_historical": 75,
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 24.0->24.0 spread per lot; round-trip charge 24.1704->24.1704 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "064d79401f01a7395f03",
-    "last_attempt_at": "2026-12-07T10:24:52.583566+00:00",
-    "bar_source": "CACHE:XAUUSD_H1.parquet",
+    "sleeve_id": "87dedc559a085a095209",
+    "last_attempt_at": "2026-12-09T07:11:50+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
+    "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": -0.21140550794096719,
-    "sum_r2": 0.2813863406681875,
+    "exp_r": -0.12997930988921005,
+    "sum_r2": 0.43120796850385545,
     "r_tail": [
       [
         "2026-12-03 01:00",
@@ -114563,39 +114576,45 @@
       [
         "2026-12-04 01:00",
         0.0984
+      ],
+      [
+        "2026-12-07 01:00",
+        0.0992
+      ],
+      [
+        "2026-12-08 01:00",
+        -0.3714
+      ],
+      [
+        "2026-12-09 01:00",
+        0.0451
       ]
     ],
     "entry_hours": {
-      "1": 2
+      "1": 5
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 3,
-    "forward_t": -0.682,
+    "days_active": 6,
+    "forward_t": -0.987,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 2,
+    "e_n": 5,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 2/20 trades",
+    "e_status": "UNMEASURED: 5/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T10:24:52+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-09T07:11:50+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "last_error": "no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "XAUUSD",
-      "timeframe": "H1"
-    },
-    "bar_file_present": true
+    "last_error_seen_at": null,
+    "last_error_cleared": "no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16"
   },
   "AUDJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
     "n": 0,
@@ -121249,7 +121268,7 @@
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_REPLICATION_MISMATCH: an independent rebuild from the written spec disagrees with the desk's implementation (Sharpe SIGN disagrees: recorded +0.284, rebuilt -0.107)",
     "forward_start": "2026-12-03T00:57:34.290963+00:00",
-    "last_attempt_at": "2026-12-07T10:26:54.914296+00:00",
+    "last_attempt_at": "2026-12-09T07:13:07.462793+00:00",
     "last_error": "no M5 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "XAUUSD",
@@ -121259,7 +121278,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M5 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T10:26:54+00:00"
+      "at": "2026-12-09T07:13:07+00:00"
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -127819,30 +127838,30 @@
     "bar_file_present": true
   },
   "XAUUSD.clock_transition.asia#label=broker_rollover_stamp_hour=23": {
-    "n": 2,
-    "cum_r": -0.415679927820463,
-    "max_dd_r": -0.6965233748686369,
+    "n": 5,
+    "cum_r": -0.93762313476498,
+    "max_dd_r": -1.218466581813154,
     "first_entry": "2026-12-03 01:00:00+00:00",
-    "last_entry": "2026-12-04 01:00:00+00:00",
-    "status": "BLOCKED_NO_BARS",
+    "last_entry": "2026-12-09 01:00:00+00:00",
+    "status": "HELD_SPREAD_UNMEASURED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "2 forward observation(s) since the clock froze; 75 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "5 forward observation(s) since the clock froze; 75 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-03T00:57:34.291536+00:00",
     "spread_basis": "pooled_median",
     "spread_pts_charged": null,
     "n_historical": 75,
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 24.0->24.0 spread per lot; round-trip charge 24.1704->24.1704 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "8867148404f63a9e0253",
-    "last_attempt_at": "2026-12-07T10:24:52.581202+00:00",
-    "bar_source": "CACHE:XAUUSD_H1.parquet",
+    "sleeve_id": "e7df2715472f63f530b4",
+    "last_attempt_at": "2026-12-09T07:11:29+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
+    "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": -0.2078399639102315,
-    "sum_r2": 0.5640178534882961,
+    "exp_r": -0.18752462695299602,
+    "sum_r2": 0.7695755530080713,
     "r_tail": [
       [
         "2026-12-03 01:00",
@@ -127851,39 +127870,45 @@
       [
         "2026-12-04 01:00",
         -0.6965
+      ],
+      [
+        "2026-12-07 01:00",
+        -0.3707
+      ],
+      [
+        "2026-12-08 01:00",
+        0.0928
+      ],
+      [
+        "2026-12-09 01:00",
+        -0.2441
       ]
     ],
     "entry_hours": {
-      "1": 2
+      "1": 5
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 3,
-    "forward_t": -0.425,
+    "days_active": 6,
+    "forward_t": -1.088,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 2,
+    "e_n": 5,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 2/20 trades",
+    "e_status": "UNMEASURED: 5/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T10:24:52+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-09T07:11:30+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "integrity_hold": "HELD_UNREPLICATED (UNMEASURED): no independent replication under this spec yet -- no written specification in the spec book for family 'clock_transition'",
-    "last_error": "no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "XAUUSD",
-      "timeframe": "H1"
-    },
-    "bar_file_present": true
+    "last_error_seen_at": null,
+    "last_error_cleared": "no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16"
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -167077,7 +167102,7 @@
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_REPLICATION_MISMATCH: an independent rebuild from the written spec disagrees with the desk's implementation (Sharpe SIGN disagrees: recorded +0.212, rebuilt -0.062)",
     "forward_start": "2026-12-03T00:57:34.294564+00:00",
-    "last_attempt_at": "2026-12-07T10:26:54.912377+00:00",
+    "last_attempt_at": "2026-12-09T07:13:07.456662+00:00",
     "last_error": "no M5 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "XAUUSD",
@@ -167087,7 +167112,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M5 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T10:26:54+00:00"
+      "at": "2026-12-09T07:13:07+00:00"
     }
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -262205,30 +262230,30 @@
     "bar_file_present": true
   },
   "XAUUSD.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_side=1_stamp_hour=1": {
-    "n": 2,
-    "cum_r": -0.7505242202289757,
-    "max_dd_r": -0.13166824801080956,
+    "n": 5,
+    "cum_r": -0.4475843141892247,
+    "max_dd_r": -0.2549484462969263,
     "first_entry": "2026-12-03 01:00:00+00:00",
-    "last_entry": "2026-12-04 01:00:00+00:00",
-    "status": "BLOCKED_NO_BARS",
+    "last_entry": "2026-12-09 01:00:00+00:00",
+    "status": "HELD_SPREAD_UNMEASURED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "2 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "5 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-03T00:57:34.301954+00:00",
     "spread_basis": "pooled_median",
     "spread_pts_charged": null,
     "n_historical": 78,
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 24.0->24.0 spread per lot; round-trip charge 24.1704->24.1704 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "sleeve_id": "dcc4505d82bc51907c33",
-    "last_attempt_at": "2026-12-07T10:24:52.577206+00:00",
-    "bar_source": "CACHE:XAUUSD_H1.parquet",
+    "sleeve_id": "02ef025a78439e12d7a1",
+    "last_attempt_at": "2026-12-09T07:10:36+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
-    "bar_source_stale": true,
+    "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": -0.37526211011448785,
-    "sum_r2": 0.40031924188432766,
+    "exp_r": -0.08951686283784493,
+    "sum_r2": 0.7596797373761885,
     "r_tail": [
       [
         "2026-12-03 01:00",
@@ -262237,39 +262262,45 @@
       [
         "2026-12-04 01:00",
         -0.1317
+      ],
+      [
+        "2026-12-07 01:00",
+        0.5423
+      ],
+      [
+        "2026-12-08 01:00",
+        0.0156
+      ],
+      [
+        "2026-12-09 01:00",
+        -0.2549
       ]
     ],
     "entry_hours": {
-      "1": 2
+      "1": 5
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 3,
-    "forward_t": -1.541,
+    "days_active": 6,
+    "forward_t": -0.472,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 2,
+    "e_n": 5,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 2/20 trades",
+    "e_status": "UNMEASURED: 5/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T10:24:52+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-09T07:10:36+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "integrity_hold": "HELD_UNREPLICATED (UNMEASURED): no independent replication under this spec yet -- no written specification in the spec book for family 'clock_transition'",
-    "last_error": "no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "XAUUSD",
-      "timeframe": "H1"
-    },
-    "bar_file_present": true
+    "last_error_seen_at": null,
+    "last_error_cleared": "no H1 bars from any source for XAUUSD covering SHADOW_START 2026-08-16"
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -309511,7 +309542,7 @@
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_REPLICATION_MISMATCH: an independent rebuild from the written spec disagrees with the desk's implementation (Sharpe SIGN disagrees: recorded +0.280, rebuilt -0.107)",
     "forward_start": "2026-12-03T00:57:34.309356+00:00",
-    "last_attempt_at": "2026-12-07T10:26:57.127883+00:00",
+    "last_attempt_at": "2026-12-09T07:13:07.465707+00:00",
     "last_error": "no M5 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "XAUUSD",
@@ -309521,7 +309552,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "BLOCKED_NO_BARS: no M5 bars from any source for XAUUSD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T10:26:57+00:00"
+      "at": "2026-12-09T07:13:07+00:00"
     }
   },
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
