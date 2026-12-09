@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T10:05:58+00:00",
+ "generated_utc": "2026-12-09T18:47:19+00:00",
  "trees": [
   "desks/mt5/research",
   "desks/mt5/mt5desk",
@@ -30,7 +30,7 @@
   "wgc_goldhub",
   "xauusd_scalp_bars"
  ],
- "readers": 79,
+ "readers": 80,
  "routed": {
   "desks/mt5/research/alt_proxies.py": [
    "gdelt",
@@ -39,6 +39,9 @@
   "desks/mt5/research/causal_lab.py": [
    "cot",
    "gdelt"
+  ],
+  "desks/mt5/research/data_acquisition_scientist.py": [
+   "shfe_gold"
   ],
   "desks/mt5/research/dislocation_lab.py": [
    "cot"
@@ -163,9 +166,6 @@
    "desks/mt5/research/countries/za/pack.py": [
     "cot"
    ],
-   "desks/mt5/research/data_acquisition_scientist.py": [
-    "shfe_gold"
-   ],
    "desks/mt5/research/data_axis_miner.py": [
     "cot_fx"
    ],
@@ -182,6 +182,9 @@
     "event_calendar"
    ],
    "desks/mt5/research/fund_playbook.py": [
+    "event_calendar"
+   ],
+   "desks/mt5/research/generator_census.py": [
     "event_calendar"
    ],
    "desks/mt5/research/global_coverage_tensor.py": [
@@ -393,14 +396,14 @@
   ]
  },
  "accounting": {
-  "readers": 79,
-  "joining": 21,
-  "joining_routed": 21,
+  "readers": 80,
+  "joining": 22,
+  "joining_routed": 22,
   "no_join_routed_in_code": 41,
   "no_join_declared": 15,
   "undeclared": 2,
   "offenders": 0,
-  "routed_or_declared": 77
+  "routed_or_declared": 78
  },
  "floor": [],
  "arrived": [],
