@@ -1,13 +1,13 @@
 {
- "generated_utc": "2026-12-09T04:43:37.731321+00:00",
- "live_sha": "7cf98a6bcbf0efdc6d0bb42861abb8c4a0c0a821",
- "code_sha": "7cf98a6bcbf0efdc6d0bb42861abb8c4a0c0a821",
- "parent_sha": "7f60d6861d99eadd060d6a0d504ee724d76c8575",
- "tree_sha": "193942fca0e8a5ab4b4fadc5f42efa4cf992a732",
+ "generated_utc": "2026-12-09T05:04:03.821663+00:00",
+ "live_sha": "7a97e21e8ea1c1828bdfd1fc81811ee157e1764d",
+ "code_sha": "7a97e21e8ea1c1828bdfd1fc81811ee157e1764d",
+ "parent_sha": "457330415e73a6fc3ae37b2ae2ad61bd8e7522b0",
+ "tree_sha": "cead3e456cca596bc1b3431d52c8ab23a97b6ba3",
  "config_hash": "e0d1bfe75cb0d2c3",
  "survivor_registry_hash": "d3f308039b71e195",
- "allocator_hash": "b35e9b0a260f9921",
- "money_path_hash": "8e71b945e714aba7",
+ "allocator_hash": "11a065b7b6e1bb6e",
+ "money_path_hash": "83146c877f09f66f",
  "data_schema_version": "pit-1;features-2026-09-04.1",
  "money_path": [
   "desks/mt5/mt5desk/gateway.py",
@@ -34,7 +34,7 @@
   "libs/portfolio/capital_modifiers.py"
  ],
  "money_path_files": {
-  "desks/mt5/mt5desk/gateway.py": "afedbca2107f7b88",
+  "desks/mt5/mt5desk/gateway.py": "f9c777840b928c26",
   "desks/mt5/mt5desk/decision_core.py": "25fcc6aabd3e4b76",
   "desks/mt5/mt5desk/sizing.py": "1b00a8466361c3d6",
   "desks/mt5/mt5desk/gateway_config_fallback.py": "510a350593f45297",
@@ -45,7 +45,7 @@
   "desks/mt5/mt5desk/execution_policy.py": "1f6d594c98bf6dcf",
   "desks/mt5/mt5desk/execution_registry.py": "d808fd311311cd16",
   "desks/mt5/mt5desk/families.py": "b598696e82f43bde",
-  "desks/mt5/research/pf_allocator.py": "46179a583cf8501e",
+  "desks/mt5/research/pf_allocator.py": "9da6a6fa776ca634",
   "desks/mt5/research/heat_policy.py": "09ec45796cd4f34a",
   "desks/mt5/research/promoter.py": "575996349f6d5979",
   "desks/mt5/research/shadow_forward.py": "1b9f75ca2fed0fee",
@@ -60,8 +60,8 @@
  "money_path_absent": [],
  "canon_sha256": "355aa79b27c15a1ef43273f5278fadf18fedea571f0704d4c32bf78a866c1e81",
  "immutable_manifest": {
-  "sha256_16": "29eb2afd018227dc",
-  "signed_utc": "2026-12-09T03:15:42.430783+00:00",
+  "sha256_16": "a9be18fc3091a608",
+  "signed_utc": "2026-12-09T04:59:42.742708+00:00",
   "signed_by": "Deploy-Live (zuck 2026-12-02 instant live)",
   "n_files": 22
  },
@@ -125,17 +125,17 @@
   "desks/mt5/reports/shadow/shadow_state.json",
   "desks/mt5/reports/tier_s/ONLINE_FDR_ROWS.json"
  ],
- "immutable_hash": "29eb2afd018227dc",
- "release_id": "70b65dac4ec6",
+ "immutable_hash": "a9be18fc3091a608",
+ "release_id": "06f4e19acad6",
  "sealed": true,
- "sealed_at": "2026-12-09T04:43:37.731321+00:00",
+ "sealed_at": "2026-12-09T05:04:03.821663+00:00",
  "sealed_by": "Deploy-Live",
  "ci_run_id": null,
  "tested_sha": null,
  "worktree_dirty": [],
  "worktree_dirty_scope": "release_code_paths",
- "previous_code_sha": "f899c812f7b2d7b5950eba51ad19164db7027047",
- "previous_release_id": "d1124abd3252",
+ "previous_code_sha": "c044c9de53d21140b2b220f1750ce1428fda3316",
+ "previous_release_id": "42c1d86cf1db",
  "signature_algo": "hmac-sha256-v1",
- "signature": "18056e4286347238072d01111ded5b1fa06e9476715c48e70f775ff8722e4f43"
+ "signature": "2f50c8938264d0b4ef026f5eaf70f0fe0ae7570be3fd92a8957f00a742e43583"
 }
