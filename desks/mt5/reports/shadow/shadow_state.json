@@ -1,7 +1,7 @@
 {
   "last_run": "2026-12-09",
-  "updated_at": "2026-12-09T22:13:14+00:00",
-  "configured_sleeves": 7438,
+  "updated_at": "2026-12-09T22:31:39+00:00",
+  "configured_sleeves": 7232,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
     "AUDCAD.discovered.asia#band=[0.75, 0.9]_feature=dd_24_horizon=3_side=-1": {
@@ -59695,104 +59695,103 @@
     "bar_file_present": true
   },
   "engine_pass": {
-    "started_at": "2026-12-09T22:03:14+00:00",
-    "rows_reached": 174,
-    "rows": 7438,
+    "started_at": "2026-12-09T22:21:39+00:00",
+    "rows_reached": 115,
+    "rows": 7232,
     "complete": false,
     "budget_s": 600.0,
     "budget_exhausted": true,
-    "finished_at": "2026-12-09T22:13:14+00:00",
+    "finished_at": "2026-12-09T22:31:39+00:00",
     "profile": {
-      "seconds": 746.5,
-      "rows_timed": 174,
+      "seconds": 645.9,
+      "rows_timed": 115,
       "phase_seconds": {
-        "backtest": 11.3,
-        "fetch": 8.5,
-        "resolve": 0.4,
-        "signals": 20.7
+        "backtest": 22.0,
+        "fetch": 7.5,
+        "resolve": 0.1,
+        "signals": 102.8
       },
       "phase_calls": {
-        "backtest": 174,
-        "fetch": 26,
-        "resolve": 174,
-        "signals": 174
+        "backtest": 90,
+        "fetch": 12,
+        "resolve": 115,
+        "signals": 115
       },
       "reused": {},
       "family_seconds": {
-        "clock_transition": 253.0,
-        "formula": 247.6,
-        "overnight_gap_decay": 52.2,
-        "mass_screen_clock": 25.5,
-        "macro_conditional": 10.3,
-        "jump": 6.4,
-        "spread_state": 2.2
+        "formula": 561.9,
+        "carry": 20.0,
+        "entry_conditioned": 4.0,
+        "turn_of_month": 3.2,
+        "mass_screen_clock": 1.8,
+        "lead_lag": 0.8
       },
       "chart_seconds": {
-        "M15": 272.2,
-        "H1": 232.9,
-        "M30": 81.8,
-        "M5": 10.3
+        "H1": 158.0,
+        "M30": 152.4,
+        "M5": 149.0,
+        "M15": 132.3
       },
       "slowest_rows": [
         {
-          "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=4_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
-          "seconds": 39.16
+          "key": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=48_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+          "seconds": 82.76
         },
         {
-          "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=4_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
-          "seconds": 21.32
+          "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 2]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 52.49
         },
         {
-          "key": "CADJPY.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
-          "seconds": 15.47
+          "key": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 2]_hold_bars=24_norm=240_regime=low_vol_rr=1.5_side_mode=fade_stop_atr=2.0",
+          "seconds": 43.1
         },
         {
-          "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
-          "seconds": 14.76
+          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 37.81
         },
         {
-          "key": "NZDCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
-          "seconds": 14.42
+          "key": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+          "seconds": 37.73
         },
         {
-          "key": "GBPJPY.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_label=broker_rollover_stamp_hour=0",
-          "seconds": 13.23
+          "key": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_side_mode=fade_stop_atr=2.0",
+          "seconds": 32.09
         },
         {
-          "key": "XAUEUR.macro_conditional.asia@M5#side_in_high=-1",
-          "seconds": 10.27
+          "key": "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 28.32
         },
         {
-          "key": "NZDCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1",
-          "seconds": 10.0
+          "key": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=3_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+          "seconds": 25.43
         },
         {
-          "key": "CADJPY.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1",
-          "seconds": 9.89
+          "key": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+          "seconds": 22.15
         },
         {
-          "key": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
-          "seconds": 9.62
+          "key": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 20.73
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=6_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
-          "seconds": 9.59
+          "key": "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+          "seconds": 19.21
         },
         {
-          "key": "NZDCAD.overnight_gap_decay.asia#regime=low_vol_representation=macro",
-          "seconds": 9.46
+          "key": "AUDCHF.carry.asia@M15#input_symbol=AUDCHF_session=asia",
+          "seconds": 16.0
         },
         {
-          "key": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
-          "seconds": 9.28
+          "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 12.78
         },
         {
-          "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0",
-          "seconds": 8.56
+          "key": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 11.26
         },
         {
-          "key": "CADJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
-          "seconds": 7.64
+          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['delta', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 9.55
         }
       ]
     }
@@ -63202,7 +63201,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-09T21:24:20+00:00"
+      "at": "2026-12-09T22:28:57+00:00"
     },
     "last_error_seen_at": null,
     "last_error_cleared": "no M15 bars from any source for EURCHF covering SHADOW_START 2026-08-16",
@@ -64270,7 +64269,7 @@
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "forward_start": "2026-12-03T00:57:34.285790+00:00",
-    "last_attempt_at": "2026-12-08T22:04:48+00:00",
+    "last_attempt_at": "2026-12-09T22:22:00+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -64280,11 +64279,15 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-08T22:04:48+00:00"
+      "at": "2026-12-09T22:22:00+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
-    "last_error_at": "2026-12-08T22:04:48+00:00"
+    "last_error_at": "2026-12-09T22:22:00+00:00",
+    "certificate_test_id": "external.GBPJPY.formula.p=ffe6e28ded06cd4e",
+    "certificate_test_ids": [
+      "external.GBPJPY.formula.p=ffe6e28ded06cd4e"
+    ]
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -76729,16 +76732,16 @@
     "bar_file_present": true
   },
   "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['mean', 'spread', 3], 3]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-    "n": 6,
-    "cum_r": 3.2874917380758593,
+    "n": 7,
+    "cum_r": 3.237439564162823,
     "max_dd_r": -2.122120101466554,
     "first_entry": "2026-12-02 23:15:00+00:00",
-    "last_entry": "2026-12-08 23:15:00+00:00",
+    "last_entry": "2026-12-09 23:10:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "6 forward observation(s) since the clock froze; 94 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "7 forward observation(s) since the clock froze; 94 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "spread_basis": "fill_hour_23",
     "spread_pts_charged": 1.0,
     "n_historical": 94,
@@ -76746,26 +76749,26 @@
     "forward_start": "2026-12-02T17:52:11.434863+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->1.0 spread per lot; round-trip charge 39.0570->5.4246 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "1ce3b23c0bcccfb22ac2",
-    "last_attempt_at": "2026-12-09T21:23:42+00:00",
+    "last_attempt_at": "2026-12-09T22:23:32+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.5479152896793099,
+    "exp_r": 0.4624913663089747,
     "days_active": 7,
-    "forward_t": 1.072,
+    "forward_t": 1.05,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 6,
+    "e_n": 7,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 6/20 trades",
+    "e_status": "UNMEASURED: 7/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:42+00:00"
+      "at": "2026-12-09T22:23:32+00:00"
     },
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -76780,7 +76783,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 100,
-      "appended": 0,
+      "appended": 1,
       "drift": 95,
       "drift_fields": {
         "r_multiple": 95,
@@ -76792,7 +76795,7 @@
       "recorded_not_derived": 0,
       "unordered": 0
     },
-    "sum_r2": 9.64081095231101,
+    "sum_r2": 9.64331617242443,
     "r_tail": [
       [
         "2026-12-02 23:15",
@@ -76817,11 +76820,15 @@
       [
         "2026-12-08 23:15",
         1.2635
+      ],
+      [
+        "2026-12-09 23:10",
+        -0.0501
       ]
     ],
     "entry_hours": {
       "1": 1,
-      "23": 5
+      "23": 6
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "promoted_instant": true
@@ -77023,7 +77030,7 @@
     "forward_start": "2026-12-02T17:50:45.943572+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->1.0 spread per lot; round-trip charge 39.0570->5.4246 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "0714b9471121e9ce45e4",
-    "last_attempt_at": "2026-12-09T21:23:32+00:00",
+    "last_attempt_at": "2026-12-09T22:23:17+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -77042,7 +77049,7 @@
     "e_status": "UNMEASURED: 6/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:32+00:00"
+      "at": "2026-12-09T22:23:17+00:00"
     },
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -81322,7 +81329,7 @@
     "forward_start": "2026-12-02T17:52:08.355882+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 2.0->1.0 spread per lot; round-trip charge 6.4518->5.3765 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "4c4b2410c705a5b17550",
-    "last_attempt_at": "2026-12-09T21:23:48+00:00",
+    "last_attempt_at": "2026-12-09T22:24:18+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -81341,7 +81348,7 @@
     "e_status": "UNMEASURED: 6/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:49+00:00"
+      "at": "2026-12-09T22:24:18+00:00"
     },
     "promoted_instant": true,
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
@@ -91730,7 +91737,7 @@
     "n_historical": 123,
     "broker_offset_h": 0.0,
     "forward_start": "2026-12-02T17:50:49.525715+00:00",
-    "last_attempt_at": "2026-12-09T21:23:33+00:00",
+    "last_attempt_at": "2026-12-09T22:23:17+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -91749,7 +91756,7 @@
     "e_status": "UNMEASURED: 10/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:33+00:00"
+      "at": "2026-12-09T22:23:17+00:00"
     },
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -93616,7 +93623,7 @@
     "forward_start": "2026-12-02T17:51:16.519388+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 2.0->1.0 spread per lot; round-trip charge 6.4518->5.3765 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "775296fda4125e974f72",
-    "last_attempt_at": "2026-12-09T21:23:47+00:00",
+    "last_attempt_at": "2026-12-09T22:23:39+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -93635,7 +93642,7 @@
     "e_status": "UNMEASURED: 6/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:47+00:00"
+      "at": "2026-12-09T22:23:39+00:00"
     },
     "promoted_instant": true,
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
@@ -93939,9 +93946,9 @@
     "broker_offset_h": 0.0,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:06+00:00"
+      "at": "2026-12-09T22:29:20+00:00"
     },
-    "last_attempt_at": "2026-12-09T21:25:06+00:00",
+    "last_attempt_at": "2026-12-09T22:29:19+00:00",
     "last_error": "no H1 bars from any source for EURCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "EURCHF",
@@ -94420,10 +94427,10 @@
     "spread_pts_charged": 3.0,
     "last_error": "no M30 bars from any source for EURCHF covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-12-04T22:49:54+00:00",
-    "last_attempt_at": "2026-12-09T21:25:19+00:00",
+    "last_attempt_at": "2026-12-09T22:30:40+00:00",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:19+00:00"
+      "at": "2026-12-09T22:30:40+00:00"
     },
     "runtime_windows_before": [
       {
@@ -94446,7 +94453,7 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.41679521344615206,
-    "days_active": 2,
+    "days_active": 3,
     "n_historical": 113,
     "broker_offset_h": 0.0,
     "bars_wanted": {
@@ -94705,7 +94712,7 @@
     "forward_start": "2026-12-02T17:50:38.646391+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->1.0 spread per lot; round-trip charge 39.0570->5.4246 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "a183541853f114ee2dc6",
-    "last_attempt_at": "2026-12-09T21:23:28+00:00",
+    "last_attempt_at": "2026-12-09T22:23:16+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -94724,7 +94731,7 @@
     "e_status": "UNMEASURED: 6/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:28+00:00"
+      "at": "2026-12-09T22:23:16+00:00"
     },
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -96692,7 +96699,7 @@
     "forward_start": "2026-12-02T17:50:56.985780+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->1.0 spread per lot; round-trip charge 39.0570->5.4246 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "c618094b1b841bec27ba",
-    "last_attempt_at": "2026-12-09T21:23:33+00:00",
+    "last_attempt_at": "2026-12-09T22:23:19+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -96711,7 +96718,7 @@
     "e_status": "UNMEASURED: 6/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:33+00:00"
+      "at": "2026-12-09T22:23:19+00:00"
     },
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -98400,7 +98407,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-09T21:25:30+00:00"
+      "at": "2026-12-09T22:30:49+00:00"
     },
     "runtime_windows_before": [
       {
@@ -98463,8 +98470,8 @@
       "appended": 0,
       "drift": 80,
       "drift_fields": {
-        "r_multiple": 80,
-        "bar_source": 80
+        "bar_source": 80,
+        "r_multiple": 80
       },
       "derived_not_recorded": 0,
       "recorded_not_derived": 0,
@@ -109344,7 +109351,7 @@
     "forward_start": "2026-12-02T17:42:00.738878+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->1.0 spread per lot; round-trip charge 39.0570->5.4246 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "cdb62fa923d57b562b66",
-    "last_attempt_at": "2026-12-09T21:23:58+00:00",
+    "last_attempt_at": "2026-12-09T22:28:47+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -109363,7 +109370,7 @@
     "e_status": "UNMEASURED: 5/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:58+00:00"
+      "at": "2026-12-09T22:28:47+00:00"
     },
     "last_error": "no M15 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -109381,8 +109388,8 @@
       "appended": 0,
       "drift": 122,
       "drift_fields": {
-        "r_multiple": 122,
         "bar_source": 122,
+        "r_multiple": 122,
         "exit": 73
       },
       "derived_not_recorded": 0,
@@ -109577,10 +109584,10 @@
     "spread_pts_charged": 3.0,
     "last_error": "no M30 bars from any source for EURCHF covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-12-04T22:49:49+00:00",
-    "last_attempt_at": "2026-12-09T21:25:14+00:00",
+    "last_attempt_at": "2026-12-09T22:29:43+00:00",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:14+00:00"
+      "at": "2026-12-09T22:29:43+00:00"
     },
     "runtime_windows_before": [
       {
@@ -109603,7 +109610,7 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.06279280264792886,
-    "days_active": 2,
+    "days_active": 3,
     "n_historical": 192,
     "broker_offset_h": 0.0,
     "bars_wanted": {
@@ -113589,7 +113596,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-09T21:25:30+00:00"
+      "at": "2026-12-09T22:30:47+00:00"
     },
     "runtime_windows_before": [
       {
@@ -113652,8 +113659,8 @@
       "appended": 0,
       "drift": 160,
       "drift_fields": {
-        "r_multiple": 160,
-        "bar_source": 160
+        "bar_source": 160,
+        "r_multiple": 160
       },
       "derived_not_recorded": 0,
       "recorded_not_derived": 0,
@@ -114820,7 +114827,7 @@
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.288674+00:00",
-    "last_attempt_at": "2026-12-08T21:22:50+00:00",
+    "last_attempt_at": "2026-12-09T22:21:52+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -114830,11 +114837,15 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-08T21:22:50+00:00"
+      "at": "2026-12-09T22:21:52+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
-    "last_error_at": "2026-12-08T21:22:50+00:00"
+    "last_error_at": "2026-12-09T22:21:52+00:00",
+    "certificate_test_id": "external.GBPJPY.formula.p=19473f19bb8bac5f",
+    "certificate_test_ids": [
+      "external.GBPJPY.formula.p=19473f19bb8bac5f"
+    ]
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 3,
@@ -117968,9 +117979,8 @@
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.288834+00:00",
-    "last_attempt_at": "2026-12-08T22:03:49+00:00",
+    "last_attempt_at": "2026-12-09T22:21:55+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -117980,11 +117990,15 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-08T22:03:49+00:00"
+      "at": "2026-12-09T22:21:55+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
-    "last_error_at": "2026-12-08T22:03:49+00:00"
+    "last_error_at": "2026-12-09T22:21:55+00:00",
+    "certificate_test_id": "external.GBPJPY.formula.p=78bbdf66914101f7",
+    "certificate_test_ids": [
+      "external.GBPJPY.formula.p=78bbdf66914101f7"
+    ]
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -118611,7 +118625,7 @@
     "forward_start": "2026-12-02T17:47:13.384701+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->2.0 spread per lot; round-trip charge 39.0570->6.5095 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "35390f55858bc6573e82",
-    "last_attempt_at": "2026-12-09T21:24:09+00:00",
+    "last_attempt_at": "2026-12-09T22:28:52+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -118630,7 +118644,7 @@
     "e_status": "UNMEASURED: 5/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:24:09+00:00"
+      "at": "2026-12-09T22:28:52+00:00"
     },
     "last_error": "no M30 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -118648,8 +118662,8 @@
       "appended": 0,
       "drift": 84,
       "drift_fields": {
-        "r_multiple": 84,
-        "bar_source": 84
+        "bar_source": 84,
+        "r_multiple": 84
       },
       "derived_not_recorded": 0,
       "recorded_not_derived": 0,
@@ -122916,7 +122930,7 @@
     "spread_pts_charged": 3.0,
     "n_historical": 82,
     "broker_offset_h": 0.0,
-    "last_attempt_at": "2026-12-09T21:25:17+00:00",
+    "last_attempt_at": "2026-12-09T22:30:36+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -122969,7 +122983,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:17+00:00"
+      "at": "2026-12-09T22:30:36+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
@@ -123130,7 +123144,7 @@
     "forward_start": "2026-12-02T17:41:51.480412+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->2.0 spread per lot; round-trip charge 39.0570->6.5095 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "b5c8d0553b7709dffb4d",
-    "last_attempt_at": "2026-12-09T21:23:56+00:00",
+    "last_attempt_at": "2026-12-09T22:28:41+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -123149,7 +123163,7 @@
     "e_status": "UNMEASURED: 9/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:56+00:00"
+      "at": "2026-12-09T22:28:41+00:00"
     },
     "last_error": "no M15 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -123167,8 +123181,8 @@
       "appended": 0,
       "drift": 106,
       "drift_fields": {
-        "r_multiple": 106,
-        "bar_source": 106
+        "bar_source": 106,
+        "r_multiple": 106
       },
       "derived_not_recorded": 0,
       "recorded_not_derived": 0,
@@ -129189,7 +129203,7 @@
     "forward_start": "2026-12-02T17:42:04.007915+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->1.0 spread per lot; round-trip charge 39.0570->5.4246 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "55563479a4a37c4672eb",
-    "last_attempt_at": "2026-12-09T21:23:59+00:00",
+    "last_attempt_at": "2026-12-09T22:28:48+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -129208,7 +129222,7 @@
     "e_status": "UNMEASURED: 5/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:24:00+00:00"
+      "at": "2026-12-09T22:28:48+00:00"
     },
     "last_error": "no M15 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -129226,8 +129240,8 @@
       "appended": 0,
       "drift": 99,
       "drift_fields": {
-        "r_multiple": 99,
         "bar_source": 99,
+        "r_multiple": 99,
         "exit": 75,
         "exit_time": 1,
         "reason": 1
@@ -129404,16 +129418,16 @@
     "bar_file_present": true
   },
   "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-    "n": 6,
-    "cum_r": 0.43826591592726905,
+    "n": 7,
+    "cum_r": 0.3882137420142329,
     "max_dd_r": -2.122120101466554,
     "first_entry": "2026-12-02 23:10:00+00:00",
-    "last_entry": "2026-12-08 23:10:00+00:00",
+    "last_entry": "2026-12-09 23:10:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "6 forward observation(s) since the clock froze; 91 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "7 forward observation(s) since the clock froze; 91 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "spread_basis": "fill_hour_23",
     "spread_pts_charged": 1.0,
     "n_historical": 91,
@@ -129421,26 +129435,26 @@
     "forward_start": "2026-12-02T17:51:44.116094+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->1.0 spread per lot; round-trip charge 39.0570->5.4246 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "1f4f134c4691df2e8863",
-    "last_attempt_at": "2026-12-09T21:23:36+00:00",
+    "last_attempt_at": "2026-12-09T22:23:24+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.07304431932121151,
+    "exp_r": 0.05545910600203328,
     "days_active": 7,
-    "forward_t": 0.139,
+    "forward_t": 0.125,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 6,
+    "e_n": 7,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 6/20 trades",
+    "e_status": "UNMEASURED: 7/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:36+00:00"
+      "at": "2026-12-09T22:23:24+00:00"
     },
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -129455,7 +129469,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 97,
-      "appended": 0,
+      "appended": 1,
       "drift": 92,
       "drift_fields": {
         "r_multiple": 92,
@@ -129467,7 +129481,7 @@
       "recorded_not_derived": 0,
       "unordered": 0
     },
-    "sum_r2": 8.328218367081153,
+    "sum_r2": 8.330723587194573,
     "r_tail": [
       [
         "2026-12-02 23:10",
@@ -129492,11 +129506,15 @@
       [
         "2026-12-08 23:10",
         1.1993
+      ],
+      [
+        "2026-12-09 23:10",
+        -0.0501
       ]
     ],
     "entry_hours": {
       "1": 1,
-      "23": 5
+      "23": 6
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "promoted_instant": true
@@ -134887,7 +134905,7 @@
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "forward_start": "2026-12-03T00:57:34.289830+00:00",
-    "last_attempt_at": "2026-12-08T22:05:00+00:00",
+    "last_attempt_at": "2026-12-09T22:22:54+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -134897,11 +134915,15 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-08T22:05:00+00:00"
+      "at": "2026-12-09T22:22:54+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
-    "last_error_at": "2026-12-08T22:05:00+00:00"
+    "last_error_at": "2026-12-09T22:22:54+00:00",
+    "certificate_test_id": "external.GBPJPY.formula.p=800a35a35c0d08d1",
+    "certificate_test_ids": [
+      "external.GBPJPY.formula.p=800a35a35c0d08d1"
+    ]
   },
   "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -139688,7 +139710,7 @@
     "forward_start": "2026-12-02T17:50:35.511195+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->1.0 spread per lot; round-trip charge 39.0570->5.4246 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "a72452905ca5a1065da5",
-    "last_attempt_at": "2026-12-09T21:24:14+00:00",
+    "last_attempt_at": "2026-12-09T22:28:53+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -139707,7 +139729,7 @@
     "e_status": "UNMEASURED: 6/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:24:14+00:00"
+      "at": "2026-12-09T22:28:53+00:00"
     },
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -139932,7 +139954,7 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->2.0 spread per lot; round-trip charge 39.0570->6.5095 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "b89fabcdd9e86452b18c",
-    "last_attempt_at": "2026-12-09T21:24:06+00:00",
+    "last_attempt_at": "2026-12-09T22:28:52+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -139950,7 +139972,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-09T21:24:06+00:00"
+      "at": "2026-12-09T22:28:52+00:00"
     },
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
@@ -140023,7 +140045,7 @@
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "promoted_instant": true,
-    "last_error_at": "2026-12-09T21:24:06+00:00"
+    "last_error_at": "2026-12-09T22:28:52+00:00"
   },
   "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -142204,14 +142226,14 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.27025548099374247,
-    "days_active": 4,
+    "days_active": 5,
     "n_historical": 76,
     "broker_offset_h": 0.0,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:09+00:00"
+      "at": "2026-12-09T22:29:35+00:00"
     },
-    "last_attempt_at": "2026-12-09T21:25:08+00:00",
+    "last_attempt_at": "2026-12-09T22:29:35+00:00",
     "last_error": "no H1 bars from any source for EURCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "EURCHF",
@@ -147281,9 +147303,8 @@
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.291001+00:00",
-    "last_attempt_at": "2026-12-08T22:04:20+00:00",
+    "last_attempt_at": "2026-12-09T22:21:57+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -147293,11 +147314,15 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-08T22:04:20+00:00"
+      "at": "2026-12-09T22:21:57+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
-    "last_error_at": "2026-12-08T22:04:20+00:00"
+    "last_error_at": "2026-12-09T22:21:57+00:00",
+    "certificate_test_id": "external.GBPJPY.formula.p=fd82acbbbee85f26",
+    "certificate_test_ids": [
+      "external.GBPJPY.formula.p=fd82acbbbee85f26"
+    ]
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -147867,16 +147892,16 @@
     "promoted_instant": true
   },
   "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=48_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-    "n": 5,
-    "cum_r": 1.4742767581344784,
+    "n": 6,
+    "cum_r": 1.4242245842214423,
     "max_dd_r": -1.0861092592593449,
     "first_entry": "2026-12-02 23:10:00+00:00",
-    "last_entry": "2026-12-08 23:10:00+00:00",
+    "last_entry": "2026-12-09 23:10:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "5 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "6 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "spread_basis": "fill_hour_23",
     "spread_pts_charged": 1.0,
     "n_historical": 78,
@@ -147884,26 +147909,26 @@
     "forward_start": "2026-12-02T17:51:46.393082+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->1.0 spread per lot; round-trip charge 39.0570->5.4246 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "eebec7f4ab6e09a09ec1",
-    "last_attempt_at": "2026-12-09T21:23:38+00:00",
+    "last_attempt_at": "2026-12-09T22:23:26+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.2948553516268957,
+    "exp_r": 0.23737076403690704,
     "days_active": 7,
-    "forward_t": 0.505,
+    "forward_t": 0.494,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 5,
+    "e_n": 6,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 5/20 trades",
+    "e_status": "UNMEASURED: 6/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:38+00:00"
+      "at": "2026-12-09T22:23:26+00:00"
     },
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -147918,7 +147943,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 83,
-      "appended": 0,
+      "appended": 1,
       "drift": 79,
       "drift_fields": {
         "r_multiple": 79,
@@ -147930,7 +147955,7 @@
       "recorded_not_derived": 0,
       "unordered": 0
     },
-    "sum_r2": 7.254899901910261,
+    "sum_r2": 7.257405122023682,
     "r_tail": [
       [
         "2026-12-02 23:10",
@@ -147951,10 +147976,14 @@
       [
         "2026-12-08 23:10",
         1.1993
+      ],
+      [
+        "2026-12-09 23:10",
+        -0.0501
       ]
     ],
     "entry_hours": {
-      "23": 5
+      "23": 6
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "promoted_instant": true
@@ -150350,7 +150379,7 @@
     "forward_start": "2026-12-02T17:44:21.493818+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 2.0->1.0 spread per lot; round-trip charge 6.4518->5.3765 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "046d84e2e71e30ada0c6",
-    "last_attempt_at": "2026-12-09T21:23:46+00:00",
+    "last_attempt_at": "2026-12-09T22:23:35+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -150369,7 +150398,7 @@
     "e_status": "UNMEASURED: 5/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:46+00:00"
+      "at": "2026-12-09T22:23:35+00:00"
     },
     "promoted_instant": true,
     "last_error": "no M30 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
@@ -150388,8 +150417,8 @@
       "appended": 0,
       "drift": 53,
       "drift_fields": {
-        "r_multiple": 53,
         "bar_source": 53,
+        "r_multiple": 53,
         "exit": 29
       },
       "derived_not_recorded": 0,
@@ -150763,7 +150792,7 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->2.0 spread per lot; round-trip charge 39.0570->6.5095 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "3428a1920d1b2654ab6d",
-    "last_attempt_at": "2026-12-09T21:23:56+00:00",
+    "last_attempt_at": "2026-12-09T22:28:37+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -150781,7 +150810,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-09T21:23:56+00:00"
+      "at": "2026-12-09T22:28:37+00:00"
     },
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
@@ -150858,7 +150887,7 @@
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "promoted_instant": true,
-    "last_error_at": "2026-12-09T21:23:56+00:00"
+    "last_error_at": "2026-12-09T22:28:37+00:00"
   },
   "AUDJPY.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
     "n": 0,
@@ -164481,16 +164510,16 @@
     "bar_file_present": true
   },
   "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 5], 3]_hold_bars=48_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-    "n": 5,
-    "cum_r": 4.081945442371313,
+    "n": 6,
+    "cum_r": 4.031893268458277,
     "max_dd_r": -1.0861092592593449,
     "first_entry": "2026-12-02 23:15:00+00:00",
-    "last_entry": "2026-12-08 23:15:00+00:00",
+    "last_entry": "2026-12-09 23:10:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "5 forward observation(s) since the clock froze; 77 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "6 forward observation(s) since the clock froze; 77 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "spread_basis": "fill_hour_23",
     "spread_pts_charged": 1.0,
     "n_historical": 77,
@@ -164498,26 +164527,26 @@
     "forward_start": "2026-12-02T17:52:01.850028+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->1.0 spread per lot; round-trip charge 39.0570->5.4246 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "ae6607a7a9b258bc4d25",
-    "last_attempt_at": "2026-12-09T21:23:41+00:00",
+    "last_attempt_at": "2026-12-09T22:23:28+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.8163890884742626,
+    "exp_r": 0.6719822114097128,
     "days_active": 7,
-    "forward_t": 1.714,
+    "forward_t": 1.62,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 5,
+    "e_n": 6,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 5/20 trades",
+    "e_status": "UNMEASURED: 6/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:41+00:00"
+      "at": "2026-12-09T22:23:28+00:00"
     },
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -164532,7 +164561,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 82,
-      "appended": 0,
+      "appended": 1,
       "drift": 78,
       "drift_fields": {
         "r_multiple": 78,
@@ -164544,7 +164573,7 @@
       "recorded_not_derived": 0,
       "unordered": 0
     },
-    "sum_r2": 7.868450028926808,
+    "sum_r2": 7.870955249040229,
     "r_tail": [
       [
         "2026-12-02 23:15",
@@ -164565,10 +164594,14 @@
       [
         "2026-12-08 23:15",
         1.2635
+      ],
+      [
+        "2026-12-09 23:10",
+        -0.0501
       ]
     ],
     "entry_hours": {
-      "23": 5
+      "23": 6
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "promoted_instant": true
@@ -166134,9 +166167,9 @@
     "broker_offset_h": 0.0,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:12+00:00"
+      "at": "2026-12-09T22:29:42+00:00"
     },
-    "last_attempt_at": "2026-12-09T21:25:11+00:00",
+    "last_attempt_at": "2026-12-09T22:29:42+00:00",
     "last_error": "no H1 bars from any source for EURCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "EURCHF",
@@ -167115,9 +167148,9 @@
     "broker_offset_h": 0.0,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:08+00:00"
+      "at": "2026-12-09T22:29:28+00:00"
     },
-    "last_attempt_at": "2026-12-09T21:25:08+00:00",
+    "last_attempt_at": "2026-12-09T22:29:26+00:00",
     "last_error": "no H1 bars from any source for EURCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "EURCHF",
@@ -177029,7 +177062,7 @@
     "forward_start": "2026-12-02T17:35:07.438884+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 2.0->1.0 spread per lot; round-trip charge 6.4518->5.3765 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "52ebd2f0aff38fc5ec1e",
-    "last_attempt_at": "2026-12-09T21:23:46+00:00",
+    "last_attempt_at": "2026-12-09T22:23:35+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -177048,7 +177081,7 @@
     "e_status": "UNMEASURED: 1/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:46+00:00"
+      "at": "2026-12-09T22:23:35+00:00"
     },
     "promoted_instant": true,
     "last_error": "no H1 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
@@ -177067,8 +177100,8 @@
       "appended": 0,
       "drift": 15,
       "drift_fields": {
-        "r_multiple": 15,
-        "bar_source": 15
+        "bar_source": 15,
+        "r_multiple": 15
       },
       "derived_not_recorded": 0,
       "recorded_not_derived": 0,
@@ -177773,14 +177806,14 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.27025548099374247,
-    "days_active": 4,
+    "days_active": 5,
     "n_historical": 76,
     "broker_offset_h": 0.0,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:08+00:00"
+      "at": "2026-12-09T22:29:25+00:00"
     },
-    "last_attempt_at": "2026-12-09T21:25:07+00:00",
+    "last_attempt_at": "2026-12-09T22:29:22+00:00",
     "last_error": "no H1 bars from any source for EURCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "EURCHF",
@@ -179237,10 +179270,10 @@
     "spread_pts_charged": 3.0,
     "last_error": "no M30 bars from any source for EURCHF covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-12-04T22:49:50+00:00",
-    "last_attempt_at": "2026-12-09T21:25:15+00:00",
+    "last_attempt_at": "2026-12-09T22:30:24+00:00",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:15+00:00"
+      "at": "2026-12-09T22:30:29+00:00"
     },
     "runtime_windows_before": [
       {
@@ -179263,7 +179296,7 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.41679521344615206,
-    "days_active": 2,
+    "days_active": 3,
     "n_historical": 113,
     "broker_offset_h": 0.0,
     "bars_wanted": {
@@ -180059,9 +180092,8 @@
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.293450+00:00",
-    "last_attempt_at": "2026-12-08T22:03:47+00:00",
+    "last_attempt_at": "2026-12-09T22:21:55+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -180071,11 +180103,15 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-08T22:03:47+00:00"
+      "at": "2026-12-09T22:21:55+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
-    "last_error_at": "2026-12-08T22:03:47+00:00"
+    "last_error_at": "2026-12-09T22:21:55+00:00",
+    "certificate_test_id": "external.GBPJPY.formula.p=dd57fc33acd404d2",
+    "certificate_test_ids": [
+      "external.GBPJPY.formula.p=dd57fc33acd404d2"
+    ]
   },
   "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1": {
     "n": 1,
@@ -185293,7 +185329,7 @@
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.293796+00:00",
-    "last_attempt_at": "2026-12-08T22:04:56+00:00",
+    "last_attempt_at": "2026-12-09T22:22:47+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -185303,11 +185339,15 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-08T22:04:56+00:00"
+      "at": "2026-12-09T22:22:47+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
-    "last_error_at": "2026-12-08T22:04:56+00:00"
+    "last_error_at": "2026-12-09T22:22:47+00:00",
+    "certificate_test_id": "external.GBPJPY.formula.p=a8f93449101b8c63",
+    "certificate_test_ids": [
+      "external.GBPJPY.formula.p=a8f93449101b8c63"
+    ]
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -187464,7 +187504,7 @@
     "spread_pts_charged": 3.0,
     "n_historical": 187,
     "broker_offset_h": 0.0,
-    "last_attempt_at": "2026-12-09T21:25:14+00:00",
+    "last_attempt_at": "2026-12-09T22:29:54+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -187545,7 +187585,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:14+00:00"
+      "at": "2026-12-09T22:30:05+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
@@ -192085,16 +192125,16 @@
     }
   },
   "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=48_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-    "n": 5,
-    "cum_r": 1.4742767581344784,
+    "n": 6,
+    "cum_r": 1.4242245842214423,
     "max_dd_r": -1.0861092592593449,
     "first_entry": "2026-12-02 23:10:00+00:00",
-    "last_entry": "2026-12-08 23:10:00+00:00",
+    "last_entry": "2026-12-09 23:10:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "5 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "6 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "spread_basis": "fill_hour_23",
     "spread_pts_charged": 1.0,
     "n_historical": 78,
@@ -192102,26 +192142,26 @@
     "forward_start": "2026-12-02T17:51:56.713128+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->1.0 spread per lot; round-trip charge 39.0570->5.4246 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "a103cd448070c441f491",
-    "last_attempt_at": "2026-12-09T21:23:39+00:00",
+    "last_attempt_at": "2026-12-09T22:23:27+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.2948553516268957,
+    "exp_r": 0.23737076403690704,
     "days_active": 7,
-    "forward_t": 0.505,
+    "forward_t": 0.494,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 5,
+    "e_n": 6,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 5/20 trades",
+    "e_status": "UNMEASURED: 6/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:39+00:00"
+      "at": "2026-12-09T22:23:27+00:00"
     },
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -192136,7 +192176,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 83,
-      "appended": 0,
+      "appended": 1,
       "drift": 79,
       "drift_fields": {
         "r_multiple": 79,
@@ -192148,7 +192188,7 @@
       "recorded_not_derived": 0,
       "unordered": 0
     },
-    "sum_r2": 7.254899901910261,
+    "sum_r2": 7.257405122023682,
     "r_tail": [
       [
         "2026-12-02 23:10",
@@ -192169,10 +192209,14 @@
       [
         "2026-12-08 23:10",
         1.1993
+      ],
+      [
+        "2026-12-09 23:10",
+        -0.0501
       ]
     ],
     "entry_hours": {
-      "23": 5
+      "23": 6
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "promoted_instant": true
@@ -196807,7 +196851,7 @@
     "forward_start": "2026-12-02T17:51:33.548765+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 2.0->1.0 spread per lot; round-trip charge 6.4518->5.3765 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "ecca15e4ad335c7aea47",
-    "last_attempt_at": "2026-12-09T21:23:48+00:00",
+    "last_attempt_at": "2026-12-09T22:23:40+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -196826,7 +196870,7 @@
     "e_status": "UNMEASURED: 7/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:48+00:00"
+      "at": "2026-12-09T22:23:40+00:00"
     },
     "promoted_instant": true,
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
@@ -196944,9 +196988,9 @@
     "broker_offset_h": 0.0,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:07+00:00"
+      "at": "2026-12-09T22:29:22+00:00"
     },
-    "last_attempt_at": "2026-12-09T21:25:07+00:00",
+    "last_attempt_at": "2026-12-09T22:29:22+00:00",
     "last_error": "no H1 bars from any source for EURCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "EURCHF",
@@ -198862,16 +198906,16 @@
     "bar_file_present": true
   },
   "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 2]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-    "n": 6,
-    "cum_r": 0.43826591592726905,
+    "n": 7,
+    "cum_r": 0.3882137420142329,
     "max_dd_r": -2.122120101466554,
     "first_entry": "2026-12-02 23:10:00+00:00",
-    "last_entry": "2026-12-08 23:10:00+00:00",
+    "last_entry": "2026-12-09 23:10:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "6 forward observation(s) since the clock froze; 91 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "7 forward observation(s) since the clock froze; 91 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "spread_basis": "fill_hour_23",
     "spread_pts_charged": 1.0,
     "n_historical": 91,
@@ -198879,26 +198923,26 @@
     "forward_start": "2026-12-02T17:51:38.241036+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->1.0 spread per lot; round-trip charge 39.0570->5.4246 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "37456ff2ad91909495ed",
-    "last_attempt_at": "2026-12-09T21:23:35+00:00",
+    "last_attempt_at": "2026-12-09T22:23:21+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.07304431932121151,
+    "exp_r": 0.05545910600203328,
     "days_active": 7,
-    "forward_t": 0.139,
+    "forward_t": 0.125,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 6,
+    "e_n": 7,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 6/20 trades",
+    "e_status": "UNMEASURED: 7/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:35+00:00"
+      "at": "2026-12-09T22:23:21+00:00"
     },
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -198913,7 +198957,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 97,
-      "appended": 0,
+      "appended": 1,
       "drift": 92,
       "drift_fields": {
         "r_multiple": 92,
@@ -198925,7 +198969,7 @@
       "recorded_not_derived": 0,
       "unordered": 0
     },
-    "sum_r2": 8.328218367081153,
+    "sum_r2": 8.330723587194573,
     "r_tail": [
       [
         "2026-12-02 23:10",
@@ -198950,11 +198994,15 @@
       [
         "2026-12-08 23:10",
         1.1993
+      ],
+      [
+        "2026-12-09 23:10",
+        -0.0501
       ]
     ],
     "entry_hours": {
       "1": 1,
-      "23": 5
+      "23": 6
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "promoted_instant": true
@@ -205424,7 +205472,7 @@
     "n_historical": 105,
     "broker_offset_h": 0.0,
     "forward_start": "2026-12-02T17:48:12.505931+00:00",
-    "last_attempt_at": "2026-12-09T21:24:11+00:00",
+    "last_attempt_at": "2026-12-09T22:28:52+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -205443,7 +205491,7 @@
     "e_status": "UNMEASURED: 8/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:24:13+00:00"
+      "at": "2026-12-09T22:28:52+00:00"
     },
     "last_error": "no M30 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -205461,8 +205509,8 @@
       "appended": 0,
       "drift": 105,
       "drift_fields": {
-        "r_multiple": 105,
-        "bar_source": 105
+        "bar_source": 105,
+        "r_multiple": 105
       },
       "derived_not_recorded": 0,
       "recorded_not_derived": 0,
@@ -212216,9 +212264,9 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-09T21:23:53+00:00"
+      "at": "2026-12-09T22:28:06+00:00"
     },
-    "last_attempt_at": "2026-12-09T21:23:53+00:00",
+    "last_attempt_at": "2026-12-09T22:28:06+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "AUDCHF",
@@ -212305,7 +212353,7 @@
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 8/20 trades",
     "promoted_instant": true,
-    "last_error_at": "2026-12-09T21:23:53+00:00"
+    "last_error_at": "2026-12-09T22:28:06+00:00"
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -214516,9 +214564,9 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-09T21:23:53+00:00"
+      "at": "2026-12-09T22:28:21+00:00"
     },
-    "last_attempt_at": "2026-12-09T21:23:53+00:00",
+    "last_attempt_at": "2026-12-09T22:28:21+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "AUDCHF",
@@ -214591,7 +214639,7 @@
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 5/20 trades",
     "promoted_instant": true,
-    "last_error_at": "2026-12-09T21:23:53+00:00"
+    "last_error_at": "2026-12-09T22:28:21+00:00"
   },
   "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -218308,9 +218356,9 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-09T21:23:55+00:00"
+      "at": "2026-12-09T22:28:37+00:00"
     },
-    "last_attempt_at": "2026-12-09T21:23:55+00:00",
+    "last_attempt_at": "2026-12-09T22:28:37+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "AUDCHF",
@@ -218397,7 +218445,7 @@
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 8/20 trades",
     "promoted_instant": true,
-    "last_error_at": "2026-12-09T21:23:55+00:00"
+    "last_error_at": "2026-12-09T22:28:37+00:00"
   },
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -228358,14 +228406,14 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.17631878969155493,
-    "days_active": 4,
+    "days_active": 5,
     "n_historical": 158,
     "broker_offset_h": 0.0,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:24:58+00:00"
+      "at": "2026-12-09T22:29:12+00:00"
     },
-    "last_attempt_at": "2026-12-09T21:24:57+00:00",
+    "last_attempt_at": "2026-12-09T22:29:12+00:00",
     "last_error": "no H1 bars from any source for EURCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "EURCHF",
@@ -229265,7 +229313,7 @@
     "forward_start": "2026-12-02T17:44:36.099453+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->1.0 spread per lot; round-trip charge 39.0570->5.4246 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "6ce1ac0cbba655e6447f",
-    "last_attempt_at": "2026-12-09T21:24:01+00:00",
+    "last_attempt_at": "2026-12-09T22:28:49+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -229284,7 +229332,7 @@
     "e_status": "UNMEASURED: 3/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:24:01+00:00"
+      "at": "2026-12-09T22:28:49+00:00"
     },
     "last_error": "no M30 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -229302,8 +229350,8 @@
       "appended": 0,
       "drift": 46,
       "drift_fields": {
-        "r_multiple": 46,
         "bar_source": 46,
+        "r_multiple": 46,
         "exit": 41,
         "exit_time": 1
       },
@@ -233299,7 +233347,7 @@
     "spread_pts_charged": 50.0,
     "n_historical": 156,
     "broker_offset_h": 0.0,
-    "last_attempt_at": "2026-12-09T21:25:10+00:00",
+    "last_attempt_at": "2026-12-09T22:29:41+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -233367,7 +233415,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:11+00:00"
+      "at": "2026-12-09T22:29:41+00:00"
     },
     "certificate_drift": true,
     "last_error": "no H1 bars from any source for EURCHF covering SHADOW_START 2026-08-16",
@@ -235044,7 +235092,7 @@
     "forward_start": "2026-12-02T17:52:05.556431+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->1.0 spread per lot; round-trip charge 39.0570->5.4246 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "55c1e83cb151ee86be22",
-    "last_attempt_at": "2026-12-09T21:23:41+00:00",
+    "last_attempt_at": "2026-12-09T22:23:31+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -235063,7 +235111,7 @@
     "e_status": "UNMEASURED: 10/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:41+00:00"
+      "at": "2026-12-09T22:23:31+00:00"
     },
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -237712,7 +237760,7 @@
     "spread_pts_charged": 3.0,
     "n_historical": 187,
     "broker_offset_h": 0.0,
-    "last_attempt_at": "2026-12-09T21:25:18+00:00",
+    "last_attempt_at": "2026-12-09T22:30:38+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -237793,7 +237841,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:19+00:00"
+      "at": "2026-12-09T22:30:39+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
@@ -241294,7 +241342,7 @@
     "spread_pts_charged": 3.0,
     "n_historical": 110,
     "broker_offset_h": 0.0,
-    "last_attempt_at": "2026-12-09T21:25:19+00:00",
+    "last_attempt_at": "2026-12-09T22:30:40+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -241355,7 +241403,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:19+00:00"
+      "at": "2026-12-09T22:30:40+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
@@ -243701,7 +243749,7 @@
     "forward_start": "2026-12-02T17:45:50.437348+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->2.0 spread per lot; round-trip charge 39.0570->6.5095 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "aab4e60d79da59d8276d",
-    "last_attempt_at": "2026-12-09T21:24:05+00:00",
+    "last_attempt_at": "2026-12-09T22:28:51+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -243720,7 +243768,7 @@
     "e_status": "UNMEASURED: 5/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:24:05+00:00"
+      "at": "2026-12-09T22:28:51+00:00"
     },
     "last_error": "no M30 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -243738,8 +243786,8 @@
       "appended": 0,
       "drift": 84,
       "drift_fields": {
-        "r_multiple": 84,
-        "bar_source": 84
+        "bar_source": 84,
+        "r_multiple": 84
       },
       "derived_not_recorded": 0,
       "recorded_not_derived": 0,
@@ -244624,7 +244672,7 @@
     "days_active": 7,
     "n_historical": 187,
     "broker_offset_h": 0.0,
-    "last_attempt_at": "2026-12-09T21:23:55+00:00",
+    "last_attempt_at": "2026-12-09T22:28:36+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -244642,7 +244690,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-09T21:23:55+00:00"
+      "at": "2026-12-09T22:28:36+00:00"
     },
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
@@ -244728,7 +244776,7 @@
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "promoted_instant": true,
-    "last_error_at": "2026-12-09T21:23:55+00:00"
+    "last_error_at": "2026-12-09T22:28:36+00:00"
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 2,
@@ -251512,16 +251560,16 @@
     "bar_file_present": true
   },
   "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 2]_hold_bars=48_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-    "n": 5,
-    "cum_r": 1.4742767581344784,
+    "n": 6,
+    "cum_r": 1.4242245842214423,
     "max_dd_r": -1.0861092592593449,
     "first_entry": "2026-12-02 23:10:00+00:00",
-    "last_entry": "2026-12-08 23:10:00+00:00",
+    "last_entry": "2026-12-09 23:10:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "5 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "6 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "spread_basis": "fill_hour_23",
     "spread_pts_charged": 1.0,
     "n_historical": 78,
@@ -251529,26 +251577,26 @@
     "forward_start": "2026-12-02T17:51:40.722613+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->1.0 spread per lot; round-trip charge 39.0570->5.4246 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "30525136436028634879",
-    "last_attempt_at": "2026-12-09T21:23:36+00:00",
+    "last_attempt_at": "2026-12-09T22:23:22+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.2948553516268957,
+    "exp_r": 0.23737076403690704,
     "days_active": 7,
-    "forward_t": 0.505,
+    "forward_t": 0.494,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 5,
+    "e_n": 6,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 5/20 trades",
+    "e_status": "UNMEASURED: 6/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:36+00:00"
+      "at": "2026-12-09T22:23:22+00:00"
     },
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -251563,7 +251611,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 83,
-      "appended": 0,
+      "appended": 1,
       "drift": 79,
       "drift_fields": {
         "r_multiple": 79,
@@ -251575,7 +251623,7 @@
       "recorded_not_derived": 0,
       "unordered": 0
     },
-    "sum_r2": 7.254899901910261,
+    "sum_r2": 7.257405122023682,
     "r_tail": [
       [
         "2026-12-02 23:10",
@@ -251596,10 +251644,14 @@
       [
         "2026-12-08 23:10",
         1.1993
+      ],
+      [
+        "2026-12-09 23:10",
+        -0.0501
       ]
     ],
     "entry_hours": {
-      "23": 5
+      "23": 6
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "promoted_instant": true
@@ -259503,16 +259555,16 @@
     "last_error_at": "2026-12-09T18:35:18+00:00"
   },
   "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-    "n": 6,
-    "cum_r": 0.43826591592726905,
+    "n": 7,
+    "cum_r": 0.3882137420142329,
     "max_dd_r": -2.122120101466554,
     "first_entry": "2026-12-02 23:10:00+00:00",
-    "last_entry": "2026-12-08 23:10:00+00:00",
+    "last_entry": "2026-12-09 23:10:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "6 forward observation(s) since the clock froze; 91 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "7 forward observation(s) since the clock froze; 91 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "spread_basis": "fill_hour_23",
     "spread_pts_charged": 1.0,
     "n_historical": 91,
@@ -259520,26 +259572,26 @@
     "forward_start": "2026-12-02T17:51:53.684614+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->1.0 spread per lot; round-trip charge 39.0570->5.4246 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "865ca498944547f4f3c0",
-    "last_attempt_at": "2026-12-09T21:23:39+00:00",
+    "last_attempt_at": "2026-12-09T22:23:26+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.07304431932121151,
+    "exp_r": 0.05545910600203328,
     "days_active": 7,
-    "forward_t": 0.139,
+    "forward_t": 0.125,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 6,
+    "e_n": 7,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 6/20 trades",
+    "e_status": "UNMEASURED: 7/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:39+00:00"
+      "at": "2026-12-09T22:23:26+00:00"
     },
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -259554,7 +259606,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 97,
-      "appended": 0,
+      "appended": 1,
       "drift": 92,
       "drift_fields": {
         "r_multiple": 92,
@@ -259566,7 +259618,7 @@
       "recorded_not_derived": 0,
       "unordered": 0
     },
-    "sum_r2": 8.328218367081153,
+    "sum_r2": 8.330723587194573,
     "r_tail": [
       [
         "2026-12-02 23:10",
@@ -259591,11 +259643,15 @@
       [
         "2026-12-08 23:10",
         1.1993
+      ],
+      [
+        "2026-12-09 23:10",
+        -0.0501
       ]
     ],
     "entry_hours": {
       "1": 1,
-      "23": 5
+      "23": 6
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "promoted_instant": true
@@ -270904,7 +270960,7 @@
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.299733+00:00",
-    "last_attempt_at": "2026-12-08T22:04:14+00:00",
+    "last_attempt_at": "2026-12-09T22:21:57+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -270914,11 +270970,15 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-08T22:04:14+00:00"
+      "at": "2026-12-09T22:21:57+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
-    "last_error_at": "2026-12-08T22:04:14+00:00"
+    "last_error_at": "2026-12-09T22:21:57+00:00",
+    "certificate_test_id": "external.GBPJPY.formula.p=771778724c43bf35",
+    "certificate_test_ids": [
+      "external.GBPJPY.formula.p=771778724c43bf35"
+    ]
   },
   "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=48_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -271882,7 +271942,7 @@
     "forward_start": "2026-12-02T17:50:50.600765+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->1.0 spread per lot; round-trip charge 39.0570->5.4246 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "9a63fd665e2f4e1def1f",
-    "last_attempt_at": "2026-12-09T21:23:33+00:00",
+    "last_attempt_at": "2026-12-09T22:23:17+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -271901,7 +271961,7 @@
     "e_status": "UNMEASURED: 6/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:33+00:00"
+      "at": "2026-12-09T22:23:17+00:00"
     },
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -273835,7 +273895,7 @@
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_REPLICATION_MISMATCH: an independent rebuild from the written spec disagrees with the desk's implementation (Sharpe MAGNITUDE disagrees: rebuilt/recorded = 0.40 outside [0.5, 2])",
     "forward_start": "2026-12-03T00:57:34.299854+00:00",
-    "last_attempt_at": "2026-12-08T21:23:00+00:00",
+    "last_attempt_at": "2026-12-09T22:21:53+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -273845,11 +273905,15 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-08T21:23:00+00:00"
+      "at": "2026-12-09T22:21:53+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
-    "last_error_at": "2026-12-08T21:23:00+00:00"
+    "last_error_at": "2026-12-09T22:21:53+00:00",
+    "certificate_test_id": "external.GBPJPY.formula.p=97a3eefc4e6c79c3",
+    "certificate_test_ids": [
+      "external.GBPJPY.formula.p=97a3eefc4e6c79c3"
+    ]
   },
   "NZDCAD.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1": {
     "n": 2,
@@ -273948,7 +274012,7 @@
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "forward_start": "2026-12-03T00:57:34.299863+00:00",
-    "last_attempt_at": "2026-12-08T22:04:52+00:00",
+    "last_attempt_at": "2026-12-09T22:22:01+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -273958,11 +274022,15 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-08T22:04:52+00:00"
+      "at": "2026-12-09T22:22:01+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
-    "last_error_at": "2026-12-08T22:04:52+00:00"
+    "last_error_at": "2026-12-09T22:22:01+00:00",
+    "certificate_test_id": "external.GBPJPY.formula.p=f514d56d653f3cf3",
+    "certificate_test_ids": [
+      "external.GBPJPY.formula.p=f514d56d653f3cf3"
+    ]
   },
   "EURCHF.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
     "n": 0,
@@ -275603,7 +275671,7 @@
     "forward_start": "2026-12-02T17:45:32.122014+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->2.0 spread per lot; round-trip charge 39.0570->6.5095 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "a36b0498a7ab022a87b3",
-    "last_attempt_at": "2026-12-09T21:24:04+00:00",
+    "last_attempt_at": "2026-12-09T22:28:50+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -275622,7 +275690,7 @@
     "e_status": "UNMEASURED: 8/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:24:04+00:00"
+      "at": "2026-12-09T22:28:50+00:00"
     },
     "last_error": "no M30 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -275640,8 +275708,8 @@
       "appended": 0,
       "drift": 105,
       "drift_fields": {
-        "r_multiple": 105,
-        "bar_source": 105
+        "bar_source": 105,
+        "r_multiple": 105
       },
       "derived_not_recorded": 0,
       "recorded_not_derived": 0,
@@ -286720,7 +286788,7 @@
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.300675+00:00",
-    "last_attempt_at": "2026-12-08T22:04:25+00:00",
+    "last_attempt_at": "2026-12-09T22:21:59+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -286730,11 +286798,15 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-08T22:04:25+00:00"
+      "at": "2026-12-09T22:21:59+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
-    "last_error_at": "2026-12-08T22:04:25+00:00"
+    "last_error_at": "2026-12-09T22:21:59+00:00",
+    "certificate_test_id": "external.GBPJPY.formula.p=11845fa5765b5e9a",
+    "certificate_test_ids": [
+      "external.GBPJPY.formula.p=11845fa5765b5e9a"
+    ]
   },
   "GBPAUD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 2,
@@ -291436,10 +291508,10 @@
     "spread_pts_charged": 3.0,
     "last_error": "no M30 bars from any source for EURCHF covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-12-04T22:49:53+00:00",
-    "last_attempt_at": "2026-12-09T21:25:18+00:00",
+    "last_attempt_at": "2026-12-09T22:30:37+00:00",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:18+00:00"
+      "at": "2026-12-09T22:30:37+00:00"
     },
     "runtime_windows_before": [
       {
@@ -291462,7 +291534,7 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.06279280264792886,
-    "days_active": 2,
+    "days_active": 3,
     "n_historical": 192,
     "broker_offset_h": 0.0,
     "bars_wanted": {
@@ -300302,7 +300374,7 @@
     "forward_start": "2026-12-02T17:51:35.728281+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->1.0 spread per lot; round-trip charge 39.0570->5.4246 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "19bd1f7058dfa46bca75",
-    "last_attempt_at": "2026-12-09T21:23:34+00:00",
+    "last_attempt_at": "2026-12-09T22:23:20+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -300321,7 +300393,7 @@
     "e_status": "UNMEASURED: 6/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:34+00:00"
+      "at": "2026-12-09T22:23:20+00:00"
     },
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -304166,7 +304238,7 @@
     "forward_start": "2026-12-02T17:50:54.321922+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 2.0->1.0 spread per lot; round-trip charge 6.4518->5.3765 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "687c62a4406a96008d3f",
-    "last_attempt_at": "2026-12-09T21:23:47+00:00",
+    "last_attempt_at": "2026-12-09T22:23:38+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -304185,7 +304257,7 @@
     "e_status": "UNMEASURED: 11/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:47+00:00"
+      "at": "2026-12-09T22:23:38+00:00"
     },
     "promoted_instant": true,
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
@@ -306641,16 +306713,16 @@
     }
   },
   "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['mean', 'spread', 3], 3]_hold_bars=48_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-    "n": 5,
-    "cum_r": 4.323502580283068,
+    "n": 6,
+    "cum_r": 4.273450406370032,
     "max_dd_r": -1.0861092592593449,
     "first_entry": "2026-12-02 23:15:00+00:00",
-    "last_entry": "2026-12-08 23:15:00+00:00",
+    "last_entry": "2026-12-09 23:10:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "5 forward observation(s) since the clock froze; 77 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "6 forward observation(s) since the clock froze; 77 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "spread_basis": "fill_hour_23",
     "spread_pts_charged": 1.0,
     "n_historical": 77,
@@ -306658,26 +306730,26 @@
     "forward_start": "2026-12-02T17:52:13.338347+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->32.0 spread per lot; round-trip charge 39.0570->39.0570 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "5a54971e3516767e53ec",
-    "last_attempt_at": "2026-12-09T21:23:42+00:00",
+    "last_attempt_at": "2026-12-09T22:23:33+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.8647005160566137,
+    "exp_r": 0.7122417343950054,
     "days_active": 7,
-    "forward_t": 1.76,
+    "forward_t": 1.659,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 5,
+    "e_n": 6,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 5/20 trades",
+    "e_status": "UNMEASURED: 6/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:42+00:00"
+      "at": "2026-12-09T22:23:33+00:00"
     },
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -306692,7 +306764,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 82,
-      "appended": 0,
+      "appended": 1,
       "drift": 78,
       "drift_fields": {
         "r_multiple": 78,
@@ -306704,7 +306776,7 @@
       "recorded_not_derived": 0,
       "unordered": 0
     },
-    "sum_r2": 8.56749248714012,
+    "sum_r2": 8.56999770725354,
     "r_tail": [
       [
         "2026-12-02 23:15",
@@ -306725,10 +306797,14 @@
       [
         "2026-12-08 23:15",
         1.2635
+      ],
+      [
+        "2026-12-09 23:10",
+        -0.0501
       ]
     ],
     "entry_hours": {
-      "23": 5
+      "23": 6
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "promoted_instant": true
@@ -308184,9 +308260,9 @@
     "broker_offset_h": 0.0,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:09+00:00"
+      "at": "2026-12-09T22:29:38+00:00"
     },
-    "last_attempt_at": "2026-12-09T21:25:09+00:00",
+    "last_attempt_at": "2026-12-09T22:29:38+00:00",
     "last_error": "no H1 bars from any source for EURCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "EURCHF",
@@ -310119,7 +310195,7 @@
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.301973+00:00",
-    "last_attempt_at": "2026-12-08T22:03:37+00:00",
+    "last_attempt_at": "2026-12-09T22:21:54+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -310129,11 +310205,15 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-08T22:03:37+00:00"
+      "at": "2026-12-09T22:21:54+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
-    "last_error_at": "2026-12-08T22:03:37+00:00"
+    "last_error_at": "2026-12-09T22:21:54+00:00",
+    "certificate_test_id": "external.GBPJPY.formula.p=910e9e01653b2214",
+    "certificate_test_ids": [
+      "external.GBPJPY.formula.p=910e9e01653b2214"
+    ]
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=64_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -310454,14 +310534,14 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": -0.06059295289753905,
-    "days_active": 4,
+    "days_active": 5,
     "n_historical": 160,
     "broker_offset_h": 0.0,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:02+00:00"
+      "at": "2026-12-09T22:29:19+00:00"
     },
-    "last_attempt_at": "2026-12-09T21:25:01+00:00",
+    "last_attempt_at": "2026-12-09T22:29:18+00:00",
     "last_error": "no H1 bars from any source for EURCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "EURCHF",
@@ -317216,9 +317296,9 @@
     "broker_offset_h": 0.0,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:01+00:00"
+      "at": "2026-12-09T22:29:13+00:00"
     },
-    "last_attempt_at": "2026-12-09T21:24:59+00:00",
+    "last_attempt_at": "2026-12-09T22:29:13+00:00",
     "last_error": "no H1 bars from any source for EURCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "EURCHF",
@@ -318100,7 +318180,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-09T21:25:24+00:00"
+      "at": "2026-12-09T22:30:46+00:00"
     },
     "certificate_drift": true,
     "last_error": "no M15 bars from any source for GBPCAD covering SHADOW_START 2026-08-16",
@@ -318119,8 +318199,8 @@
       "appended": 0,
       "drift": 35,
       "drift_fields": {
-        "r_multiple": 35,
-        "bar_source": 35
+        "bar_source": 35,
+        "r_multiple": 35
       },
       "derived_not_recorded": 0,
       "recorded_not_derived": 0,
@@ -325002,10 +325082,10 @@
     "spread_pts_charged": 3.0,
     "last_error": "no M30 bars from any source for EURCHF covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-12-04T22:49:51+00:00",
-    "last_attempt_at": "2026-12-09T21:25:17+00:00",
+    "last_attempt_at": "2026-12-09T22:30:36+00:00",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:17+00:00"
+      "at": "2026-12-09T22:30:36+00:00"
     },
     "runtime_windows_before": [
       {
@@ -325028,7 +325108,7 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.5594048712094529,
-    "days_active": 2,
+    "days_active": 3,
     "n_historical": 84,
     "broker_offset_h": 0.0,
     "bars_wanted": {
@@ -327148,7 +327228,7 @@
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.303717+00:00",
-    "last_attempt_at": "2026-12-08T22:03:43+00:00",
+    "last_attempt_at": "2026-12-09T22:21:55+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -327158,11 +327238,15 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-08T22:03:43+00:00"
+      "at": "2026-12-09T22:21:55+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
-    "last_error_at": "2026-12-08T22:03:43+00:00"
+    "last_error_at": "2026-12-09T22:21:55+00:00",
+    "certificate_test_id": "external.GBPJPY.formula.p=6b9fa180270907ca",
+    "certificate_test_ids": [
+      "external.GBPJPY.formula.p=6b9fa180270907ca"
+    ]
   },
   "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_regime=low_vol_stop_atr=2.5_thr=0.0_weekday=4": {
     "n": 0,
@@ -330264,10 +330348,10 @@
     "spread_pts_charged": 3.0,
     "last_error": "no M30 bars from any source for EURCHF covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-12-04T22:49:49+00:00",
-    "last_attempt_at": "2026-12-09T21:25:13+00:00",
+    "last_attempt_at": "2026-12-09T22:29:42+00:00",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:13+00:00"
+      "at": "2026-12-09T22:29:42+00:00"
     },
     "runtime_windows_before": [
       {
@@ -330290,7 +330374,7 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.4456804303281599,
-    "days_active": 2,
+    "days_active": 3,
     "n_historical": 160,
     "broker_offset_h": 0.0,
     "bars_wanted": {
@@ -331638,7 +331722,7 @@
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "forward_start": "2026-12-03T00:57:34.304555+00:00",
-    "last_attempt_at": "2026-12-08T22:05:11+00:00",
+    "last_attempt_at": "2026-12-09T22:22:55+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -331648,11 +331732,15 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-08T22:05:11+00:00"
+      "at": "2026-12-09T22:22:55+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
-    "last_error_at": "2026-12-08T22:05:11+00:00"
+    "last_error_at": "2026-12-09T22:22:55+00:00",
+    "certificate_test_id": "external.GBPJPY.formula.p=8d1a8b38d70f859e",
+    "certificate_test_ids": [
+      "external.GBPJPY.formula.p=8d1a8b38d70f859e"
+    ]
   },
   "AUDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -348551,16 +348639,16 @@
     "identity_reason": "code_hash, cost_hash changed after the clock froze"
   },
   "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 5], 3]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-    "n": 6,
-    "cum_r": 3.045934600164104,
+    "n": 7,
+    "cum_r": 2.9958824262510677,
     "max_dd_r": -2.122120101466554,
     "first_entry": "2026-12-02 23:15:00+00:00",
-    "last_entry": "2026-12-08 23:15:00+00:00",
+    "last_entry": "2026-12-09 23:10:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "6 forward observation(s) since the clock froze; 101 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "7 forward observation(s) since the clock froze; 101 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "spread_basis": "fill_hour_23",
     "spread_pts_charged": 1.0,
     "n_historical": 101,
@@ -348568,26 +348656,26 @@
     "forward_start": "2026-12-02T17:51:59.234230+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->1.0 spread per lot; round-trip charge 39.0570->5.4246 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "2dc8f98c57d00098eb05",
-    "last_attempt_at": "2026-12-09T21:23:40+00:00",
+    "last_attempt_at": "2026-12-09T22:23:27+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.5076557666940174,
+    "exp_r": 0.42798320375015253,
     "days_active": 7,
-    "forward_t": 1.022,
+    "forward_t": 1.002,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 6,
+    "e_n": 7,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 6/20 trades",
+    "e_status": "UNMEASURED: 7/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:40+00:00"
+      "at": "2026-12-09T22:23:28+00:00"
     },
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -348602,7 +348690,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 107,
-      "appended": 0,
+      "appended": 1,
       "drift": 102,
       "drift_fields": {
         "r_multiple": 102,
@@ -348614,7 +348702,7 @@
       "recorded_not_derived": 0,
       "unordered": 0
     },
-    "sum_r2": 8.9417684940977,
+    "sum_r2": 8.94427371421112,
     "r_tail": [
       [
         "2026-12-02 23:15",
@@ -348639,11 +348727,15 @@
       [
         "2026-12-08 23:15",
         1.2635
+      ],
+      [
+        "2026-12-09 23:10",
+        -0.0501
       ]
     ],
     "entry_hours": {
       "1": 1,
-      "23": 5
+      "23": 6
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "promoted_instant": true
@@ -354410,7 +354502,7 @@
     "forward_start": "2026-12-02T17:51:12.592810+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->1.0 spread per lot; round-trip charge 39.0570->5.4246 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "5a1dc046bf64c0f682b1",
-    "last_attempt_at": "2026-12-09T21:23:34+00:00",
+    "last_attempt_at": "2026-12-09T22:23:19+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -354429,7 +354521,7 @@
     "e_status": "UNMEASURED: 6/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:34+00:00"
+      "at": "2026-12-09T22:23:19+00:00"
     },
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -356699,7 +356791,7 @@
     "forward_start": "2026-12-02T17:50:43.034062+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 32.0->1.0 spread per lot; round-trip charge 39.0570->5.4246 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "56a041f76153f32621f0",
-    "last_attempt_at": "2026-12-09T21:23:29+00:00",
+    "last_attempt_at": "2026-12-09T22:23:16+00:00",
     "bar_source": "CACHE:AUDCHF_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -356718,7 +356810,7 @@
     "e_status": "UNMEASURED: 6/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:29+00:00"
+      "at": "2026-12-09T22:23:16+00:00"
     },
     "last_error": "no M5 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -364636,7 +364728,7 @@
     "forward_start": "2026-12-02T17:35:02.613107+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 2.0->1.0 spread per lot; round-trip charge 6.4518->5.3765 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "79896c4614f6bd64bf13",
-    "last_attempt_at": "2026-12-09T21:23:46+00:00",
+    "last_attempt_at": "2026-12-09T22:23:33+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -364655,7 +364747,7 @@
     "e_status": "UNMEASURED: 5/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:46+00:00"
+      "at": "2026-12-09T22:23:33+00:00"
     },
     "promoted_instant": true,
     "last_error": "no H1 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
@@ -364674,8 +364766,8 @@
       "appended": 0,
       "drift": 77,
       "drift_fields": {
-        "r_multiple": 77,
-        "bar_source": 77
+        "bar_source": 77,
+        "r_multiple": 77
       },
       "derived_not_recorded": 0,
       "recorded_not_derived": 0,
@@ -379988,7 +380080,7 @@
     "spread_pts_charged": 3.0,
     "n_historical": 157,
     "broker_offset_h": 0.0,
-    "last_attempt_at": "2026-12-09T21:25:14+00:00",
+    "last_attempt_at": "2026-12-09T22:29:43+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -380053,7 +380145,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:14+00:00"
+      "at": "2026-12-09T22:29:43+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
@@ -390287,7 +390379,7 @@
     "spread_pts_charged": 3.0,
     "n_historical": 110,
     "broker_offset_h": 0.0,
-    "last_attempt_at": "2026-12-09T21:25:16+00:00",
+    "last_attempt_at": "2026-12-09T22:30:35+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -390348,7 +390440,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:16+00:00"
+      "at": "2026-12-09T22:30:35+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
@@ -394248,7 +394340,7 @@
     "forward_start": "2026-12-02T17:47:02.203884+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 2.0->2.0 spread per lot; round-trip charge 6.4518->6.4518 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "f92be35b1d12571f299f",
-    "last_attempt_at": "2026-12-09T21:23:46+00:00",
+    "last_attempt_at": "2026-12-09T22:23:36+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -394267,7 +394359,7 @@
     "e_status": "UNMEASURED: 8/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:46+00:00"
+      "at": "2026-12-09T22:23:36+00:00"
     },
     "promoted_instant": true,
     "last_error": "no M30 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
@@ -394286,8 +394378,8 @@
       "appended": 0,
       "drift": 105,
       "drift_fields": {
-        "r_multiple": 105,
-        "bar_source": 105
+        "bar_source": 105,
+        "r_multiple": 105
       },
       "derived_not_recorded": 0,
       "recorded_not_derived": 0,
@@ -398935,7 +399027,7 @@
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "forward_start": "2026-12-03T00:57:34.311992+00:00",
-    "last_attempt_at": "2026-12-08T22:05:27+00:00",
+    "last_attempt_at": "2026-12-09T22:22:55+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -398945,11 +399037,15 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-08T22:05:27+00:00"
+      "at": "2026-12-09T22:22:55+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
-    "last_error_at": "2026-12-08T22:05:27+00:00"
+    "last_error_at": "2026-12-09T22:22:55+00:00",
+    "certificate_test_id": "external.GBPJPY.formula.p=be2dd5f7e6c5e2c7",
+    "certificate_test_ids": [
+      "external.GBPJPY.formula.p=be2dd5f7e6c5e2c7"
+    ]
   },
   "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 5], 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -399065,7 +399161,7 @@
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-03T00:57:34.312000+00:00",
-    "last_attempt_at": "2026-12-08T22:03:52+00:00",
+    "last_attempt_at": "2026-12-09T22:21:56+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -399075,11 +399171,15 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-08T22:03:52+00:00"
+      "at": "2026-12-09T22:21:56+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
-    "last_error_at": "2026-12-08T22:03:52+00:00"
+    "last_error_at": "2026-12-09T22:21:56+00:00",
+    "certificate_test_id": "external.GBPJPY.formula.p=e27cc5a3e7af0c77",
+    "certificate_test_ids": [
+      "external.GBPJPY.formula.p=e27cc5a3e7af0c77"
+    ]
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -402466,9 +402566,9 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-09T21:23:54+00:00"
+      "at": "2026-12-09T22:28:26+00:00"
     },
-    "last_attempt_at": "2026-12-09T21:23:54+00:00",
+    "last_attempt_at": "2026-12-09T22:28:26+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "AUDCHF",
@@ -402541,7 +402641,7 @@
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 5/20 trades",
     "promoted_instant": true,
-    "last_error_at": "2026-12-09T21:23:54+00:00"
+    "last_error_at": "2026-12-09T22:28:26+00:00"
   },
   "NZDCAD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21": {
     "n": 1,
@@ -403140,14 +403240,14 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": -0.11661605144386404,
-    "days_active": 4,
+    "days_active": 5,
     "n_historical": 160,
     "broker_offset_h": 0.0,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:06+00:00"
+      "at": "2026-12-09T22:29:20+00:00"
     },
-    "last_attempt_at": "2026-12-09T21:25:06+00:00",
+    "last_attempt_at": "2026-12-09T22:29:20+00:00",
     "last_error": "no H1 bars from any source for EURCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "EURCHF",
@@ -446511,7 +446611,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-09T21:22:59+00:00"
+      "at": "2026-12-09T22:22:56+00:00"
     },
     "certificate_drift": true,
     "last_error": "no M15 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
@@ -446530,8 +446630,8 @@
       "appended": 0,
       "drift": 92,
       "drift_fields": {
-        "r_multiple": 92,
-        "bar_source": 92
+        "bar_source": 92,
+        "r_multiple": 92
       },
       "derived_not_recorded": 0,
       "recorded_not_derived": 0,
@@ -446583,9 +446683,9 @@
     "broker_offset_h": 0.0,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:52+00:00"
+      "at": "2026-12-09T22:28:05+00:00"
     },
-    "last_attempt_at": "2026-12-09T21:23:52+00:00",
+    "last_attempt_at": "2026-12-09T22:28:05+00:00",
     "last_error": "no M15 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "AUDCHF",
@@ -446602,8 +446702,8 @@
       "appended": 0,
       "drift": 68,
       "drift_fields": {
-        "r_multiple": 68,
-        "bar_source": 68
+        "bar_source": 68,
+        "r_multiple": 68
       },
       "derived_not_recorded": 0,
       "recorded_not_derived": 0,
@@ -453203,7 +453303,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-09T21:23:26+00:00"
+      "at": "2026-12-09T22:23:15+00:00"
     },
     "certificate_drift": true,
     "last_error": "no M15 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
@@ -453229,8 +453329,8 @@
       "appended": 0,
       "drift": 220,
       "drift_fields": {
-        "r_multiple": 220,
-        "bar_source": 220
+        "bar_source": 220,
+        "r_multiple": 220
       },
       "derived_not_recorded": 0,
       "recorded_not_derived": 0,
@@ -453706,7 +453806,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-09T21:23:02+00:00"
+      "at": "2026-12-09T22:22:58+00:00"
     },
     "last_error": "no M15 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -453724,8 +453824,8 @@
       "appended": 0,
       "drift": 68,
       "drift_fields": {
-        "r_multiple": 68,
-        "bar_source": 68
+        "bar_source": 68,
+        "r_multiple": 68
       },
       "derived_not_recorded": 0,
       "recorded_not_derived": 0,
@@ -454112,7 +454212,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-09T21:23:00+00:00"
+      "at": "2026-12-09T22:22:57+00:00"
     },
     "last_error": "no M15 bars from any source for AUDCHF covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -454130,8 +454230,8 @@
       "appended": 0,
       "drift": 65,
       "drift_fields": {
-        "r_multiple": 65,
-        "bar_source": 65
+        "bar_source": 65,
+        "r_multiple": 65
       },
       "derived_not_recorded": 0,
       "recorded_not_derived": 0,
@@ -457863,10 +457963,10 @@
     "promotion_authority": true,
     "order_authority": false,
     "evidence_note": "2 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
-    "last_attempt_at": "2026-12-09T21:23:50+00:00",
+    "last_attempt_at": "2026-12-09T22:26:36+00:00",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:50+00:00"
+      "at": "2026-12-09T22:26:40+00:00"
     },
     "forward_start": "2026-12-07T03:24:28.510499+00:00",
     "spread_basis": "fill_hour_23",
@@ -459465,7 +459565,7 @@
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "last_attempt_at": "2026-12-09T21:23:52+00:00",
+    "last_attempt_at": "2026-12-09T22:27:58+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "AUDCHF",
@@ -459475,12 +459575,12 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-09T21:23:52+00:00"
+      "at": "2026-12-09T22:27:58+00:00"
     },
     "forward_start": "2026-12-07T09:13:53.384423+00:00",
     "spread_basis": "fill_hour_02",
     "spread_pts_charged": 2.0,
-    "last_error_at": "2026-12-09T21:23:52+00:00",
+    "last_error_at": "2026-12-09T22:27:58+00:00",
     "certificate_test_id": "external.AUDCHF@M15.formula.p=601d90ae575c5082",
     "certificate_test_ids": [
       "external.AUDCHF@M15.formula.p=601d90ae575c5082"
@@ -461797,7 +461897,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-09T21:24:26+00:00"
+      "at": "2026-12-09T22:28:58+00:00"
     },
     "forward_start": "2026-12-08T10:26:30+00:00",
     "spread_basis": "fill_hour_02",
@@ -461889,7 +461989,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-09T21:24:32+00:00"
+      "at": "2026-12-09T22:29:00+00:00"
     },
     "forward_start": "2026-12-08T10:26:41+00:00",
     "spread_basis": "fill_hour_02",
@@ -461981,7 +462081,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-09T21:24:52+00:00"
+      "at": "2026-12-09T22:29:09+00:00"
     },
     "forward_start": "2026-12-08T10:26:52+00:00",
     "spread_basis": "fill_hour_02",
@@ -463607,7 +463707,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-09T21:25:35+00:00"
+      "at": "2026-12-09T22:31:39+00:00"
     },
     "certificate_test_id": "external.GBPCAD@M30.formula.p=f414abd5011238f6",
     "certificate_test_ids": [
@@ -464808,7 +464908,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-09T21:25:33+00:00"
+      "at": "2026-12-09T22:31:36+00:00"
     },
     "certificate_test_id": "external.GBPCAD@M30.formula.p=8d911f5f36f3605e",
     "certificate_test_ids": [
@@ -465563,7 +465663,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-09T21:23:04+00:00"
+      "at": "2026-12-09T22:22:58+00:00"
     },
     "certificate_drift": true,
     "certificate_test_id": "external.AUDCHF@M30.lead_lag.p=e5aa966e3d54b928",
@@ -466536,7 +466636,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-09T21:25:31+00:00"
+      "at": "2026-12-09T22:30:50+00:00"
     },
     "certificate_test_id": "external.GBPCAD@M30.formula.p=86e1c126b116f95f",
     "certificate_test_ids": [
@@ -468205,7 +468305,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-09T21:25:32+00:00"
+      "at": "2026-12-09T22:31:00+00:00"
     },
     "certificate_test_id": "external.GBPCAD@M30.formula.p=eff756a2e51be6c7",
     "certificate_test_ids": [
@@ -469364,7 +469464,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-12-08T03:38:56.533528+00:00",
     "sleeve_id": "3b11e0e6a12da9f0e5d2",
-    "last_attempt_at": "2026-12-09T21:23:50+00:00",
+    "last_attempt_at": "2026-12-09T22:25:57+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -469388,7 +469488,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:50+00:00"
+      "at": "2026-12-09T22:26:01+00:00"
     },
     "certificate_drift": true,
     "certificate_test_id": "external.AUDCHF@M15.formula.p=4a8aa35d8c5da689",
@@ -469402,8 +469502,8 @@
       "drift": 67,
       "drift_fields": {
         "r_multiple": 67,
-        "exit": 1,
-        "exit_time": 1
+        "exit_time": 1,
+        "exit": 1
       },
       "derived_not_recorded": 0,
       "recorded_not_derived": 0,
@@ -469723,7 +469823,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-12-08T03:36:56.069877+00:00",
     "sleeve_id": "10524c86622bbf2de573",
-    "last_attempt_at": "2026-12-09T21:23:49+00:00",
+    "last_attempt_at": "2026-12-09T22:25:23+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -469754,7 +469854,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:49+00:00"
+      "at": "2026-12-09T22:25:29+00:00"
     },
     "certificate_drift": true,
     "certificate_test_id": "external.AUDCHF@M15.formula.p=998259358f2df0e6",
@@ -472138,20 +472238,24 @@
     "enrolled_at": "2026-12-08T19:56:01+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 33 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 33 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 6.0,
     "n_historical": 33,
     "last_error": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_XAGEUR_entry_conditioned_asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#h00c9f36c95d00822.json\"",
-    "last_error_at": "2026-12-08T21:22:44+00:00",
-    "last_attempt_at": "2026-12-08T21:22:44+00:00",
+    "last_error_at": "2026-12-09T22:21:50+00:00",
+    "last_attempt_at": "2026-12-09T22:21:50+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_XAGEUR_entry_conditioned_asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#h00c9f36c95d00822.json\"",
-      "at": "2026-12-08T21:22:44+00:00"
+      "at": "2026-12-09T22:21:50+00:00"
     },
-    "forward_start": "2026-12-08T21:56:57.722363+00:00"
+    "forward_start": "2026-12-08T21:56:57.722363+00:00",
+    "certificate_test_id": "external.XAGEUR@M30.entry_conditioned.p=c2972b8a47a6e7c8",
+    "certificate_test_ids": [
+      "external.XAGEUR@M30.entry_conditioned.p=c2972b8a47a6e7c8"
+    ]
   },
   "XAGUSD.entry_conditioned.asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=NZDSGD": {
     "n": 0,
@@ -472163,20 +472267,24 @@
     "enrolled_at": "2026-12-08T19:56:01+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 34 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 34 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 7.0,
     "n_historical": 34,
     "last_error": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_XAGUSD_entry_conditioned_asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#h1c349c4235e866bf.json\"",
-    "last_error_at": "2026-12-08T21:22:46+00:00",
-    "last_attempt_at": "2026-12-08T21:22:46+00:00",
+    "last_error_at": "2026-12-09T22:21:52+00:00",
+    "last_attempt_at": "2026-12-09T22:21:52+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_XAGUSD_entry_conditioned_asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#h1c349c4235e866bf.json\"",
-      "at": "2026-12-08T21:22:46+00:00"
+      "at": "2026-12-09T22:21:52+00:00"
     },
-    "forward_start": "2026-12-08T21:56:57.722365+00:00"
+    "forward_start": "2026-12-08T21:56:57.722365+00:00",
+    "certificate_test_id": "external.XAGUSD@M30.entry_conditioned.p=c2972b8a47a6e7c8",
+    "certificate_test_ids": [
+      "external.XAGUSD@M30.entry_conditioned.p=c2972b8a47a6e7c8"
+    ]
   },
   "AUDCHF.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_stamp_hour=1": {
     "n": 0,
@@ -472590,12 +472698,12 @@
     "spread_basis": "fill_hour_02",
     "spread_pts_charged": 3.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-09T21:25:21+00:00",
-    "last_attempt_at": "2026-12-09T21:25:21+00:00",
+    "last_error_at": "2026-12-09T22:30:42+00:00",
+    "last_attempt_at": "2026-12-09T22:30:42+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-09T21:25:21+00:00"
+      "at": "2026-12-09T22:30:42+00:00"
     },
     "certificate_test_id": "external.EURCHF@M30.formula.p=2bd916b1962cea41",
     "certificate_test_ids": [
@@ -474755,7 +474863,7 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-12-09T13:50:28.552305+00:00",
     "sleeve_id": "7a446d015bf819120b53",
-    "last_attempt_at": "2026-12-09T21:23:51+00:00",
+    "last_attempt_at": "2026-12-09T22:27:05+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -474779,7 +474887,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:51+00:00"
+      "at": "2026-12-09T22:27:05+00:00"
     },
     "certificate_drift": true,
     "ledger_append": {
@@ -478777,7 +478885,7 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 2.0->160.0 spread per lot; round-trip charge 6.4518->176.3479 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "4c0a15cd09f5c0c77178",
-    "last_attempt_at": "2026-12-09T21:23:51+00:00",
+    "last_attempt_at": "2026-12-09T22:27:33+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -478801,7 +478909,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:23:51+00:00"
+      "at": "2026-12-09T22:27:44+00:00"
     },
     "certificate_drift": true,
     "ledger_append": {
@@ -486525,7 +486633,7 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->50.0 spread per lot; round-trip charge 5.3239->57.4982 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "d19a6f6ac31c234cb943",
-    "last_attempt_at": "2026-12-09T21:25:19+00:00",
+    "last_attempt_at": "2026-12-09T22:30:39+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -486547,7 +486655,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:19+00:00"
+      "at": "2026-12-09T22:30:39+00:00"
     },
     "certificate_drift": true
   },
@@ -497387,7 +497495,7 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->50.0 spread per lot; round-trip charge 5.3239->57.4982 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "82727fc6745f8ce42d42",
-    "last_attempt_at": "2026-12-09T21:25:20+00:00",
+    "last_attempt_at": "2026-12-09T22:30:42+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -497409,7 +497517,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:20+00:00"
+      "at": "2026-12-09T22:30:42+00:00"
     },
     "certificate_drift": true
   },
@@ -504039,7 +504147,7 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
-      "at": "2026-12-09T21:23:05+00:00"
+      "at": "2026-12-09T22:22:59+00:00"
     },
     "certificate_drift": true,
     "ledger_append": {
@@ -511563,7 +511671,7 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->50.0 spread per lot; round-trip charge 5.3239->57.4982 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "c44084b7503dc4f4905f",
-    "last_attempt_at": "2026-12-09T21:25:20+00:00",
+    "last_attempt_at": "2026-12-09T22:30:41+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -511585,7 +511693,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:20+00:00"
+      "at": "2026-12-09T22:30:41+00:00"
     },
     "certificate_drift": true
   },
@@ -515425,7 +515533,7 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->3.0000000000000004 spread per lot; round-trip charge 5.3239->7.4535 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "47fe01bbebaa4a6d07ef",
-    "last_attempt_at": "2026-12-09T21:25:22+00:00",
+    "last_attempt_at": "2026-12-09T22:30:42+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -515447,7 +515555,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:22+00:00"
+      "at": "2026-12-09T22:30:43+00:00"
     },
     "certificate_drift": true
   },
@@ -517815,7 +517923,7 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->3.0000000000000004 spread per lot; round-trip charge 5.3239->7.4535 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "7f6e663724b2fe056035",
-    "last_attempt_at": "2026-12-09T21:25:20+00:00",
+    "last_attempt_at": "2026-12-09T22:30:41+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -517837,7 +517945,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T21:25:20+00:00"
+      "at": "2026-12-09T22:30:41+00:00"
     },
     "certificate_drift": true
   },

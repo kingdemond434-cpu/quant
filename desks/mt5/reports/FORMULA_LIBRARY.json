@@ -1,6 +1,6 @@
 {
  "source": "formula_library",
- "generated_at": "2026-12-09T20:16:37+00:00",
+ "generated_at": "2026-12-09T22:33:33+00:00",
  "dry_run": false,
  "budget_s": 480.0,
  "family": "formula",
@@ -687,8 +687,8 @@
  },
  "bound": {
   "new_cells_per_pass": 500,
-  "judge_intake": 96,
-  "judge_intake_basis": "JUDGE_COVERAGE.json families.formula.quota = 96 at 2026-12-09T18:58:55+00:00",
+  "judge_intake": 97,
+  "judge_intake_basis": "JUDGE_COVERAGE.json families.formula.quota = 97 at 2026-12-09T21:56:40+00:00",
   "floor": 500,
   "rule": "max(judge's measured formula intake, floor): never below what the judge accepts"
  },
@@ -727,7 +727,7 @@
   "alpha158": 4119,
   "gtja191": 3443
  },
- "seconds": 38.5,
+ "seconds": 61.8,
  "volume_proxy": "every formula reading VOLUME/$volume reads the broker's TICK count (Fusion publishes no exchange volume); the cell's lineage carries volume_proxy='tick'",
  "live_yield": "UNMEASURED until the gauntlet judges the donated cells on the box's own bars"
 }
