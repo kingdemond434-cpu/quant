@@ -1,10 +1,10 @@
 {
- "at": "2026-12-09T02:57:20+00:00",
+ "at": "2026-12-09T04:45:06+00:00",
  "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
  "dry_run": false,
  "sharpe_metric_version": "daily-r-per-period-v2",
  "population": {
-  "certificates": 6702,
+  "certificates": 6705,
   "forward_rows": 13740,
   "spec_book": [
    "carry",
@@ -22,63 +22,125 @@
  },
  "n": 16,
  "counts": {
-  "REPLICATED": 6,
-  "MISMATCH": 8,
-  "UNMEASURED": 2
+  "REPLICATED": 7,
+  "MISMATCH": 5,
+  "UNMEASURED": 4
  },
  "verdicts": [
   {
    "lane": "certificate",
-   "key": "GBPCHF@M30.dav_range_filter_adx.p=bcb3b07fb606bd76",
-   "certificate": "external.GBPCHF@M30.dav_range_filter_adx.p=bcb3b07fb606bd76",
-   "fp": "2dbf141734ebe2b4",
-   "symbol": "GBPCHF",
-   "family": "dav_range_filter_adx",
-   "verdict": "MISMATCH",
-   "why": [
-    "Sharpe SIGN disagrees: recorded +0.232, rebuilt -0.024"
-   ],
-   "ours": {
-    "sharpe": -0.0245,
-    "n_fills": 310,
-    "n_days": 303,
-    "cost_price_units": 4.708959999999999e-05,
-    "cost_basis": "universe_registry",
-    "spec": "ATR = strict 14-bar mean of true range; ADX(14) from strict 14-bar means of +DM, -DM and TR. hi/lo = the highest/lowest CLOSE of the last 14 bars, chan = 2 x ATR. LONG when close < lo + 0.2 x chan and ADX > 25, SHORT when close > hi - 0.2 x chan and ADX > 25 (the certificate's side picks one); entry next open, stop 1.5 x ATR and target 3 x ATR from the signal close, time exit after 12 bars. Kept only at the selector's signal hour (asia 7, london_am 13, ny_open 14, afternoon 17) and, when the certificate names a condition, only on days whose most recent completed New York session (13:00-22:00) carries that label (range vs its 20-day median: >1.5x TREND_DAY, <0.75x RANGE_DAY, else NORMAL_DAY; FAILED_BREAK on a broken-and-rejected prior-day extreme).",
-    "params": {
-     "direction": null,
-     "signal_at": null,
-     "day_state": null
-    }
-   },
-   "theirs": {
-    "sharpe": 0.2316,
-    "days": 695
-   }
-  },
-  {
-   "lane": "certificate",
-   "key": "AUDCHF.formula.p=8a9918b1c5f2716c",
-   "certificate": "external.AUDCHF.formula.p=8a9918b1c5f2716c",
-   "fp": "be53208793e0c01f",
-   "symbol": "AUDCHF",
+   "key": "AUDJPY.formula.p=412ce5db7acb9199",
+   "certificate": "external.AUDJPY.formula.p=412ce5db7acb9199",
+   "fp": "939db9ee196c386c",
+   "symbol": "AUDJPY",
    "family": "formula",
    "verdict": "REPLICATED",
    "why": [
-    "in-sample Sharpe comes back: rebuilt +0.508 vs recorded +0.504 on 287 fill(s)"
+    "in-sample Sharpe comes back: rebuilt +0.349 vs recorded +0.380 on 1492 fill(s)"
    ],
    "ours": {
-    "sharpe": 0.5085,
-    "n_fills": 287,
-    "n_days": 257,
-    "cost_price_units": 5.71992e-05,
+    "sharpe": 0.3487,
+    "n_fills": 1492,
+    "n_days": 1483,
+    "cost_price_units": 0.00798632,
     "cost_basis": "universe_registry",
     "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside.",
     "params": {
      "expr": [
-      "std",
+      "zscore",
+      [
+       "ts_backfill",
+       [
+        "trade_when",
+        "range",
+        "spread"
+       ],
+       240
+      ],
+      48
+     ],
+     "norm": 240,
+     "entry_z": 1.5,
+     "side_mode": "follow",
+     "hold_bars": 1,
+     "atr_n": 20,
+     "stop_atr": 2.0,
+     "rr": 1.5
+    }
+   },
+   "theirs": {
+    "sharpe": 0.3795,
+    "days": 127
+   }
+  },
+  {
+   "lane": "certificate",
+   "key": "AUDJPY.formula.p=f135bf254b072a6e",
+   "certificate": "external.AUDJPY.formula.p=f135bf254b072a6e",
+   "fp": "dfec3f442643e33a",
+   "symbol": "AUDJPY",
+   "family": "formula",
+   "verdict": "REPLICATED",
+   "why": [
+    "in-sample Sharpe comes back: rebuilt +0.339 vs recorded +0.357 on 1548 fill(s)"
+   ],
+   "ours": {
+    "sharpe": 0.3394,
+    "n_fills": 1548,
+    "n_days": 1541,
+    "cost_price_units": 0.00798632,
+    "cost_basis": "universe_registry",
+    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside.",
+    "params": {
+     "expr": [
+      "zscore",
       "spread",
-      12
+      24
+     ],
+     "norm": 240,
+     "entry_z": 1.5,
+     "side_mode": "follow",
+     "hold_bars": 1,
+     "atr_n": 20,
+     "stop_atr": 2.0,
+     "rr": 1.5
+    }
+   },
+   "theirs": {
+    "sharpe": 0.3574,
+    "days": 135
+   }
+  },
+  {
+   "lane": "certificate",
+   "key": "AUDJPY.formula.p=7e6aa23763510941",
+   "certificate": "external.AUDJPY.formula.p=7e6aa23763510941",
+   "fp": "078d7a47857794e3",
+   "symbol": "AUDJPY",
+   "family": "formula",
+   "verdict": "REPLICATED",
+   "why": [
+    "in-sample Sharpe comes back: rebuilt +0.165 vs recorded +0.298 on 1167 fill(s)"
+   ],
+   "ours": {
+    "sharpe": 0.1649,
+    "n_fills": 1167,
+    "n_days": 1165,
+    "cost_price_units": 0.00798632,
+    "cost_basis": "universe_registry",
+    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside.",
+    "params": {
+     "expr": [
+      "abs",
+      [
+       "std",
+       [
+        "decay",
+        "spread",
+        2
+       ],
+       3
+      ]
      ],
      "norm": 240,
      "entry_z": 1.5,
@@ -90,26 +152,68 @@
     }
    },
    "theirs": {
-    "sharpe": 0.504,
+    "sharpe": 0.2983,
+    "days": 93
+   }
+  },
+  {
+   "lane": "certificate",
+   "key": "AUDJPY.formula.p=c87b644725f2a7b7",
+   "certificate": "external.AUDJPY.formula.p=c87b644725f2a7b7",
+   "fp": "2bbe37db4a53a910",
+   "symbol": "AUDJPY",
+   "family": "formula",
+   "verdict": "REPLICATED",
+   "why": [
+    "in-sample Sharpe comes back: rebuilt +0.318 vs recorded +0.251 on 498 fill(s)"
+   ],
+   "ours": {
+    "sharpe": 0.3178,
+    "n_fills": 498,
+    "n_days": 247,
+    "cost_price_units": 0.00798632,
+    "cost_basis": "universe_registry",
+    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside.",
+    "params": {
+     "expr": [
+      "ts_backfill",
+      [
+       "std",
+       "spread",
+       12
+      ],
+      3
+     ],
+     "norm": 240,
+     "entry_z": 1.5,
+     "side_mode": "follow",
+     "hold_bars": 2,
+     "atr_n": 20,
+     "stop_atr": 2.0,
+     "rr": 1.5
+    }
+   },
+   "theirs": {
+    "sharpe": 0.2508,
     "days": 215
    }
   },
   {
    "lane": "certificate",
-   "key": "AUDCHF.formula.p=fe1a3a36344e263a",
-   "certificate": "external.AUDCHF.formula.p=fe1a3a36344e263a",
-   "fp": "fd375f0b0988d130",
-   "symbol": "AUDCHF",
+   "key": "AUDJPY.formula.p=05ac201a926fcd3e",
+   "certificate": "external.AUDJPY.formula.p=05ac201a926fcd3e",
+   "fp": "9b165dccf3b34303",
+   "symbol": "AUDJPY",
    "family": "formula",
    "verdict": "REPLICATED",
    "why": [
-    "in-sample Sharpe comes back: rebuilt +0.377 vs recorded +0.432 on 213 fill(s)"
+    "in-sample Sharpe comes back: rebuilt +0.232 vs recorded +0.213 on 247 fill(s)"
    ],
    "ours": {
-    "sharpe": 0.3768,
-    "n_fills": 213,
-    "n_days": 213,
-    "cost_price_units": 5.71992e-05,
+    "sharpe": 0.2323,
+    "n_fills": 247,
+    "n_days": 247,
+    "cost_price_units": 0.00798632,
     "cost_basis": "universe_registry",
     "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside.",
     "params": {
@@ -128,180 +232,48 @@
      "norm": 240,
      "entry_z": 1.5,
      "side_mode": "follow",
-     "hold_bars": 32,
+     "hold_bars": 8,
      "atr_n": 20,
      "stop_atr": 2.0,
      "rr": 1.5
     }
    },
    "theirs": {
-    "sharpe": 0.4321,
-    "days": 174
+    "sharpe": 0.2132,
+    "days": 206
    }
   },
   {
    "lane": "certificate",
-   "key": "AUDCHF.formula.p=352b7c854f3f3fc4",
-   "certificate": "external.AUDCHF.formula.p=352b7c854f3f3fc4",
-   "fp": "d564b77627c5f753",
-   "symbol": "AUDCHF",
-   "family": "formula",
-   "verdict": "REPLICATED",
-   "why": [
-    "in-sample Sharpe comes back: rebuilt +0.381 vs recorded +0.424 on 1469 fill(s)"
-   ],
-   "ours": {
-    "sharpe": 0.3805,
-    "n_fills": 1469,
-    "n_days": 1467,
-    "cost_price_units": 5.71992e-05,
-    "cost_basis": "universe_registry",
-    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside.",
-    "params": {
-     "expr": [
-      "neg",
-      [
-       "zscore",
-       [
-        "ts_backfill",
-        [
-         "trade_when",
-         "range",
-         "spread"
-        ],
-        240
-       ],
-       48
-      ]
-     ],
-     "norm": 240,
-     "entry_z": 1.5,
-     "side_mode": "fade",
-     "hold_bars": 4,
-     "atr_n": 20,
-     "stop_atr": 2.0,
-     "rr": 1.5
-    }
-   },
-   "theirs": {
-    "sharpe": 0.4244,
-    "days": 121
-   }
-  },
-  {
-   "lane": "certificate",
-   "key": "AUDCHF.formula.p=11c434f085c55700",
-   "certificate": "external.AUDCHF.formula.p=11c434f085c55700",
-   "fp": "30d5354ce22ee3bd",
-   "symbol": "AUDCHF",
+   "key": "AUDJPY.formula.p=51c25f621c24d896",
+   "certificate": "external.AUDJPY.formula.p=51c25f621c24d896",
+   "fp": "58ab3253cfc645a3",
+   "symbol": "AUDJPY",
    "family": "formula",
    "verdict": "MISMATCH",
    "why": [
-    "Sharpe MAGNITUDE disagrees: rebuilt/recorded = 2.57 outside [0.5, 2]"
+    "Sharpe MAGNITUDE disagrees: rebuilt/recorded = 0.48 outside [0.5, 2]"
    ],
    "ours": {
-    "sharpe": 0.6686,
-    "n_fills": 1911,
-    "n_days": 1526,
-    "cost_price_units": 5.71992e-05,
+    "sharpe": 0.188,
+    "n_fills": 1397,
+    "n_days": 1391,
+    "cost_price_units": 0.00798632,
     "cost_basis": "universe_registry",
     "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside.",
     "params": {
      "expr": [
       "zscore",
       [
-       "ts_rank",
-       [
-        "trade_when",
-        "range",
-        "spread"
-       ],
-       240
-      ],
-      24
-     ],
-     "norm": 240,
-     "entry_z": 1.5,
-     "side_mode": "follow",
-     "hold_bars": 1,
-     "atr_n": 20,
-     "stop_atr": 2.0,
-     "rr": 1.5
-    }
-   },
-   "theirs": {
-    "sharpe": 0.2606,
-    "days": 211
-   }
-  },
-  {
-   "lane": "certificate",
-   "key": "AUDCHF.formula.p=c4fb99ea08ec4071",
-   "certificate": "external.AUDCHF.formula.p=c4fb99ea08ec4071",
-   "fp": "97b3bc54db89998e",
-   "symbol": "AUDCHF",
-   "family": "formula",
-   "verdict": "REPLICATED",
-   "why": [
-    "in-sample Sharpe comes back: rebuilt +0.381 vs recorded +0.424 on 1468 fill(s)"
-   ],
-   "ours": {
-    "sharpe": 0.3805,
-    "n_fills": 1468,
-    "n_days": 1467,
-    "cost_price_units": 5.71992e-05,
-    "cost_basis": "universe_registry",
-    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside.",
-    "params": {
-     "expr": [
-      "zscore",
-      "spread",
-      48
-     ],
-     "norm": 240,
-     "entry_z": 1.5,
-     "side_mode": "follow",
-     "hold_bars": 4,
-     "atr_n": 20,
-     "stop_atr": 2.0,
-     "rr": 1.5
-    }
-   },
-   "theirs": {
-    "sharpe": 0.4243,
-    "days": 121
-   }
-  },
-  {
-   "lane": "certificate",
-   "key": "AUDCHF.formula.p=8cbacdeb1d06c531",
-   "certificate": "external.AUDCHF.formula.p=8cbacdeb1d06c531",
-   "fp": "a7f02ffa6eb6f15d",
-   "symbol": "AUDCHF",
-   "family": "formula",
-   "verdict": "REPLICATED",
-   "why": [
-    "in-sample Sharpe comes back: rebuilt +0.573 vs recorded +0.527 on 1289 fill(s)"
-   ],
-   "ours": {
-    "sharpe": 0.5733,
-    "n_fills": 1289,
-    "n_days": 1137,
-    "cost_price_units": 5.71992e-05,
-    "cost_basis": "universe_registry",
-    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside.",
-    "params": {
-     "expr": [
-      "abs",
-      [
-       "std",
+       "ts_backfill",
        [
         "decay",
         "spread",
-        5
+        3
        ],
        3
-      ]
+      ],
+      48
      ],
      "norm": 240,
      "entry_z": 1.5,
@@ -313,15 +285,15 @@
     }
    },
    "theirs": {
-    "sharpe": 0.5269,
-    "days": 86
+    "sharpe": 0.3899,
+    "days": 112
    }
   },
   {
    "lane": "certificate",
-   "key": "AUDJPY.formula.p=585e8c6cf6b4f007",
-   "certificate": "external.AUDJPY.formula.p=585e8c6cf6b4f007",
-   "fp": "8da788e49ca57cad",
+   "key": "AUDJPY.formula.p=4827a08cb1fc2ef9",
+   "certificate": "external.AUDJPY.formula.p=4827a08cb1fc2ef9",
+   "fp": "42677658dc06a63b",
    "symbol": "AUDJPY",
    "family": "formula",
    "verdict": "REPLICATED",
@@ -337,13 +309,20 @@
     "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside.",
     "params": {
      "expr": [
-      "delta",
-      "spread",
-      8
+      "ts_backfill",
+      [
+       "neg",
+       [
+        "delta",
+        "spread",
+        8
+       ]
+      ],
+      3
      ],
      "norm": 240,
      "entry_z": 1.5,
-     "side_mode": "follow",
+     "side_mode": "fade",
      "hold_bars": 2,
      "atr_n": 20,
      "stop_atr": 2.0,
@@ -356,257 +335,58 @@
    }
   },
   {
-   "lane": "forward",
-   "key": "USDZAR.macro_conditional.asia@M5#atr_n=20_regime_high=0.5_session=ny_side_in_high=1_ttl_bars=96",
-   "symbol": "USDZAR",
-   "family": "macro_conditional",
-   "verdict": "UNMEASURED",
+   "lane": "certificate",
+   "key": "AUDJPY.formula.p=dde2817437da8d99",
+   "certificate": "external.AUDJPY.formula.p=dde2817437da8d99",
+   "fp": "e9a07aa1efb2424d",
+   "symbol": "AUDJPY",
+   "family": "formula",
+   "verdict": "REPLICATED",
    "why": [
-    "no written specification in the spec book for family 'macro_conditional'"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "USDZAR.macro_conditional.asia@M5#atr_n=20_regime_high=0.7_session=ny_side_in_high=1_ttl_bars=96",
-   "symbol": "USDZAR",
-   "family": "macro_conditional",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'macro_conditional'"
-   ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
-  },
-  {
-   "lane": "forward",
-   "key": "XAGEUR.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
-   "symbol": "XAGEUR",
-   "family": "cross_asset_residual",
-   "verdict": "MISMATCH",
-   "why": [
-    "the rebuild produced NO fill against 88 ledger trade(s)"
+    "in-sample Sharpe comes back: rebuilt +0.258 vs recorded +0.404 on 1879 fill(s)"
    ],
    "ours": {
-    "n_fills": 0,
-    "pnl_R": 0,
-    "cost": {
-     "spread_per_lot": 5.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 1.0,
-     "basis": "universe_registry"
-    },
-    "spec": "Join the target's closes with every named factor's closes (same chart) on the timestamps all of them carry; every factor is required. Log returns; eps[t] = r[t] - [1, f[t]] . beta[t], beta[t] least squares with a constant over the previous beta_win rows only (beta_win defaults to lookback). cum = running sum of eps (undefined where eps is); z = (cum - its strict lookback mean) / its strict lookback sample std. Stand aside under beta_win + 2 x lookback joined rows. From row beta_win + lookback on, every bar with |z| >= entry_z and ATR(atr_n) > 0 is a signal at that bar's close: revert takes the side against z, continue with it; stop stop_atr x ATR, target rr x that, entry next open, time exit after ttl_bars. Stop and target are measured from the reference: signal_close (the default, what the family does since 2026-11-06) is the signal bar's close; prev_row is the joined frame's close at the residual row's own position index, at least one joined row before the signal; any other reference stands aside. A non-positive close stays in the joined frame and only its log return is dropped. The session (the cell's own session parameter; none: every hour) is judged at the signal bar. Modifiers: regime high_vol (high_volatility) / low_vol keeps a signal only where the 20-bar std of simple returns is above / below its own 100-bar median; entry_timing delayed moves the signal one target bar later with the same stop and target; execution_style market changes nothing; any other regime, timing or style stands aside."
+    "sharpe": 0.2579,
+    "n_fills": 1879,
+    "n_days": 1183,
+    "cost_price_units": 0.00798632,
+    "cost_basis": "universe_registry",
+    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside.",
+    "params": {
+     "expr": [
+      "abs",
+      [
+       "std",
+       [
+        "decay",
+        "spread",
+        3
+       ],
+       3
+      ]
+     ],
+     "norm": 240,
+     "entry_z": 1.5,
+     "side_mode": "follow",
+     "hold_bars": 1,
+     "atr_n": 20,
+     "stop_atr": 2.0,
+     "rr": 1.5
+    }
    },
    "theirs": {
-    "n_trades": 88,
-    "cost_fields": {
-     "spread_per_lot": 195.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 5000.0,
-     "quote_per_account": 1.0,
-     "swap_per_lot_per_night": 0.0
-    },
-    "forward_start": "2026-12-03T09:30:33+00:00"
-   },
-   "divergence": {
-    "n_ledger": 88,
-    "n_rebuilt": 0
+    "sharpe": 0.4035,
+    "days": 99
    }
   },
   {
    "lane": "forward",
-   "key": "XAGUSD.cross_asset_residual.asia@M30#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
-   "symbol": "XAGUSD",
-   "family": "cross_asset_residual",
-   "verdict": "MISMATCH",
-   "why": [
-    "FILLS disagree: 1 rebuilt vs 40 in the ledger",
-    "only 0/40 ledger trades have a rebuilt fill on the same bar and side",
-    "COST term spread_per_lot disagrees: rebuilt 15 vs frozen 90"
-   ],
-   "ours": {
-    "n_fills": 1,
-    "pnl_R": 1.098,
-    "cost": {
-     "spread_per_lot": 15.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 1.08642,
-     "basis": "universe_registry"
-    },
-    "spec": "Join the target's closes with every named factor's closes (same chart) on the timestamps all of them carry; every factor is required. Log returns; eps[t] = r[t] - [1, f[t]] . beta[t], beta[t] least squares with a constant over the previous beta_win rows only (beta_win defaults to lookback). cum = running sum of eps (undefined where eps is); z = (cum - its strict lookback mean) / its strict lookback sample std. Stand aside under beta_win + 2 x lookback joined rows. From row beta_win + lookback on, every bar with |z| >= entry_z and ATR(atr_n) > 0 is a signal at that bar's close: revert takes the side against z, continue with it; stop stop_atr x ATR, target rr x that, entry next open, time exit after ttl_bars. Stop and target are measured from the reference: signal_close (the default, what the family does since 2026-11-06) is the signal bar's close; prev_row is the joined frame's close at the residual row's own position index, at least one joined row before the signal; any other reference stands aside. A non-positive close stays in the joined frame and only its log return is dropped. The session (the cell's own session parameter; none: every hour) is judged at the signal bar. Modifiers: regime high_vol (high_volatility) / low_vol keeps a signal only where the 20-bar std of simple returns is above / below its own 100-bar median; entry_timing delayed moves the signal one target bar later with the same stop and target; execution_style market changes nothing; any other regime, timing or style stands aside."
-   },
-   "theirs": {
-    "n_trades": 40,
-    "cost_fields": {
-     "spread_per_lot": 90.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 5000.0,
-     "quote_per_account": 1.15844,
-     "swap_per_lot_per_night": 0.0
-    },
-    "forward_start": "2026-12-03T09:30:48+00:00"
-   },
-   "divergence": {
-    "n_ledger": 40,
-    "n_rebuilt": 1,
-    "matched": 0,
-    "match_share": 0.0,
-    "fill_ratio": 0.025,
-    "pnl_ledger_R": 12.46,
-    "pnl_rebuilt_R": 1.098,
-    "open_ledger": false,
-    "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 0.167,
-    "cost_ratio_commission_per_lot": 1.0,
-    "cost_ratio_quote_per_account": 0.938
-   }
-  },
-  {
-   "lane": "forward",
-   "key": "XAUAUD.cross_asset_residual.asia#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_side_mode=revert_ttl_bars=8",
-   "symbol": "XAUAUD",
-   "family": "cross_asset_residual",
-   "verdict": "MISMATCH",
-   "why": [
-    "FILLS disagree: 21 rebuilt vs 57 in the ledger",
-    "only 21/57 ledger trades have a rebuilt fill on the same bar and side",
-    "COST term spread_per_lot disagrees: rebuilt 3 vs frozen 21"
-   ],
-   "ours": {
-    "n_fills": 21,
-    "pnl_R": -5.31,
-    "cost": {
-     "spread_per_lot": 3.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 1.65176,
-     "basis": "universe_registry"
-    },
-    "spec": "Join the target's closes with every named factor's closes (same chart) on the timestamps all of them carry; every factor is required. Log returns; eps[t] = r[t] - [1, f[t]] . beta[t], beta[t] least squares with a constant over the previous beta_win rows only (beta_win defaults to lookback). cum = running sum of eps (undefined where eps is); z = (cum - its strict lookback mean) / its strict lookback sample std. Stand aside under beta_win + 2 x lookback joined rows. From row beta_win + lookback on, every bar with |z| >= entry_z and ATR(atr_n) > 0 is a signal at that bar's close: revert takes the side against z, continue with it; stop stop_atr x ATR, target rr x that, entry next open, time exit after ttl_bars. Stop and target are measured from the reference: signal_close (the default, what the family does since 2026-11-06) is the signal bar's close; prev_row is the joined frame's close at the residual row's own position index, at least one joined row before the signal; any other reference stands aside. A non-positive close stays in the joined frame and only its log return is dropped. The session (the cell's own session parameter; none: every hour) is judged at the signal bar. Modifiers: regime high_vol (high_volatility) / low_vol keeps a signal only where the 20-bar std of simple returns is above / below its own 100-bar median; entry_timing delayed moves the signal one target bar later with the same stop and target; execution_style market changes nothing; any other regime, timing or style stands aside."
-   },
-   "theirs": {
-    "n_trades": 57,
-    "cost_fields": {
-     "spread_per_lot": 21.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 100.0,
-     "quote_per_account": 1.61001,
-     "swap_per_lot_per_night": 0.0
-    },
-    "forward_start": "2026-09-30T12:07:19+00:00"
-   },
-   "divergence": {
-    "n_ledger": 57,
-    "n_rebuilt": 21,
-    "matched": 21,
-    "match_share": 0.368,
-    "fill_ratio": 0.368,
-    "median_abs_dR": 0.0016,
-    "pnl_ledger_R": -9.237,
-    "pnl_rebuilt_R": -5.31,
-    "open_ledger": false,
-    "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 0.143,
-    "cost_ratio_commission_per_lot": 1.0,
-    "cost_ratio_quote_per_account": 1.026
-   }
-  },
-  {
-   "lane": "forward",
-   "key": "XAUAUD.cross_asset_residual.asia#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_side_mode=revert_ttl_bars=8",
-   "symbol": "XAUAUD",
-   "family": "cross_asset_residual",
-   "verdict": "MISMATCH",
-   "why": [
-    "the rebuild produced NO fill against 23 ledger trade(s)"
-   ],
-   "ours": {
-    "n_fills": 0,
-    "pnl_R": 0,
-    "cost": {
-     "spread_per_lot": 3.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 1.65176,
-     "basis": "universe_registry"
-    },
-    "spec": "Join the target's closes with every named factor's closes (same chart) on the timestamps all of them carry; every factor is required. Log returns; eps[t] = r[t] - [1, f[t]] . beta[t], beta[t] least squares with a constant over the previous beta_win rows only (beta_win defaults to lookback). cum = running sum of eps (undefined where eps is); z = (cum - its strict lookback mean) / its strict lookback sample std. Stand aside under beta_win + 2 x lookback joined rows. From row beta_win + lookback on, every bar with |z| >= entry_z and ATR(atr_n) > 0 is a signal at that bar's close: revert takes the side against z, continue with it; stop stop_atr x ATR, target rr x that, entry next open, time exit after ttl_bars. Stop and target are measured from the reference: signal_close (the default, what the family does since 2026-11-06) is the signal bar's close; prev_row is the joined frame's close at the residual row's own position index, at least one joined row before the signal; any other reference stands aside. A non-positive close stays in the joined frame and only its log return is dropped. The session (the cell's own session parameter; none: every hour) is judged at the signal bar. Modifiers: regime high_vol (high_volatility) / low_vol keeps a signal only where the 20-bar std of simple returns is above / below its own 100-bar median; entry_timing delayed moves the signal one target bar later with the same stop and target; execution_style market changes nothing; any other regime, timing or style stands aside."
-   },
-   "theirs": {
-    "n_trades": 23,
-    "cost_fields": {
-     "spread_per_lot": 21.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 100.0,
-     "quote_per_account": 1.61001,
-     "swap_per_lot_per_night": 0.0
-    },
-    "forward_start": "2026-12-03T09:30:57+00:00"
-   },
-   "divergence": {
-    "n_ledger": 23,
-    "n_rebuilt": 0
-   }
-  },
-  {
-   "lane": "forward",
-   "key": "XAUAUD.cross_asset_residual.asia@M30#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
-   "symbol": "XAUAUD",
-   "family": "cross_asset_residual",
-   "verdict": "MISMATCH",
-   "why": [
-    "FILLS disagree: 4 rebuilt vs 48 in the ledger",
-    "only 0/48 ledger trades have a rebuilt fill on the same bar and side",
-    "summed P&L disagrees in SIGN: ledger +18.84R, rebuilt -0.82R",
-    "COST term spread_per_lot disagrees: rebuilt 3 vs frozen 21"
-   ],
-   "ours": {
-    "n_fills": 4,
-    "pnl_R": -0.815,
-    "cost": {
-     "spread_per_lot": 3.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 1.65176,
-     "basis": "universe_registry"
-    },
-    "spec": "Join the target's closes with every named factor's closes (same chart) on the timestamps all of them carry; every factor is required. Log returns; eps[t] = r[t] - [1, f[t]] . beta[t], beta[t] least squares with a constant over the previous beta_win rows only (beta_win defaults to lookback). cum = running sum of eps (undefined where eps is); z = (cum - its strict lookback mean) / its strict lookback sample std. Stand aside under beta_win + 2 x lookback joined rows. From row beta_win + lookback on, every bar with |z| >= entry_z and ATR(atr_n) > 0 is a signal at that bar's close: revert takes the side against z, continue with it; stop stop_atr x ATR, target rr x that, entry next open, time exit after ttl_bars. Stop and target are measured from the reference: signal_close (the default, what the family does since 2026-11-06) is the signal bar's close; prev_row is the joined frame's close at the residual row's own position index, at least one joined row before the signal; any other reference stands aside. A non-positive close stays in the joined frame and only its log return is dropped. The session (the cell's own session parameter; none: every hour) is judged at the signal bar. Modifiers: regime high_vol (high_volatility) / low_vol keeps a signal only where the 20-bar std of simple returns is above / below its own 100-bar median; entry_timing delayed moves the signal one target bar later with the same stop and target; execution_style market changes nothing; any other regime, timing or style stands aside."
-   },
-   "theirs": {
-    "n_trades": 48,
-    "cost_fields": {
-     "spread_per_lot": 21.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 100.0,
-     "quote_per_account": 1.61001,
-     "swap_per_lot_per_night": 0.0
-    },
-    "forward_start": "2026-09-30T12:07:50+00:00"
-   },
-   "divergence": {
-    "n_ledger": 48,
-    "n_rebuilt": 4,
-    "matched": 0,
-    "match_share": 0.0,
-    "fill_ratio": 0.083,
-    "pnl_ledger_R": 18.836,
-    "pnl_rebuilt_R": -0.815,
-    "open_ledger": false,
-    "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 0.143,
-    "cost_ratio_commission_per_lot": 1.0,
-    "cost_ratio_quote_per_account": 1.026
-   }
-  },
-  {
-   "lane": "forward",
-   "key": "XAUEUR.cross_asset_residual.asia#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_side_mode=revert_ttl_bars=8",
+   "key": "XAUEUR.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
    "symbol": "XAUEUR",
    "family": "cross_asset_residual",
    "verdict": "MISMATCH",
    "why": [
-    "the rebuild produced NO fill against 19 ledger trade(s)"
+    "the rebuild produced NO fill against 86 ledger trade(s)"
    ],
    "ours": {
     "n_fills": 0,
@@ -620,7 +400,7 @@
     "spec": "Join the target's closes with every named factor's closes (same chart) on the timestamps all of them carry; every factor is required. Log returns; eps[t] = r[t] - [1, f[t]] . beta[t], beta[t] least squares with a constant over the previous beta_win rows only (beta_win defaults to lookback). cum = running sum of eps (undefined where eps is); z = (cum - its strict lookback mean) / its strict lookback sample std. Stand aside under beta_win + 2 x lookback joined rows. From row beta_win + lookback on, every bar with |z| >= entry_z and ATR(atr_n) > 0 is a signal at that bar's close: revert takes the side against z, continue with it; stop stop_atr x ATR, target rr x that, entry next open, time exit after ttl_bars. Stop and target are measured from the reference: signal_close (the default, what the family does since 2026-11-06) is the signal bar's close; prev_row is the joined frame's close at the residual row's own position index, at least one joined row before the signal; any other reference stands aside. A non-positive close stays in the joined frame and only its log return is dropped. The session (the cell's own session parameter; none: every hour) is judged at the signal bar. Modifiers: regime high_vol (high_volatility) / low_vol keeps a signal only where the 20-bar std of simple returns is above / below its own 100-bar median; entry_timing delayed moves the signal one target bar later with the same stop and target; execution_style market changes nothing; any other regime, timing or style stands aside."
    },
    "theirs": {
-    "n_trades": 19,
+    "n_trades": 86,
     "cost_fields": {
      "spread_per_lot": 6.0,
      "commission_per_lot": 2.0,
@@ -628,43 +408,210 @@
      "quote_per_account": 1.0,
      "swap_per_lot_per_night": 0.0
     },
-    "forward_start": "2026-12-03T01:20:57+00:00"
+    "forward_start": "2026-12-03T01:21:01+00:00"
    },
    "divergence": {
-    "n_ledger": 19,
+    "n_ledger": 86,
+    "n_rebuilt": 0
+   }
+  },
+  {
+   "lane": "forward",
+   "key": "GBPZAR.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "symbol": "GBPZAR",
+   "family": "formula",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no forward ledger on this box for this row"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "XAUEUR.macro_conditional.asia@M5#atr_n=20_regime_high=0.5_side_in_high=-1_ttl_bars=96",
+   "symbol": "XAUEUR",
+   "family": "macro_conditional",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'macro_conditional'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "XAUEUR.macro_conditional.asia@M5#atr_n=20_regime_high=0.7_side_in_high=-1_ttl_bars=96",
+   "symbol": "XAUEUR",
+   "family": "macro_conditional",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'macro_conditional'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "XAUEUR.range_reversion.asia@M5",
+   "symbol": "XAUEUR",
+   "family": "range_reversion",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'range_reversion'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "XAUUSD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=asia_side_mode=revert_ttl_bars=8",
+   "symbol": "XAUUSD",
+   "family": "cross_asset_residual",
+   "verdict": "MISMATCH",
+   "why": [
+    "the rebuild produced NO fill against 72 ledger trade(s)"
+   ],
+   "ours": {
+    "n_fills": 0,
+    "pnl_R": 0,
+    "cost": {
+     "spread_per_lot": 7.000000000000001,
+     "commission_per_lot": 2.0,
+     "quote_per_account": 1.08643,
+     "basis": "universe_registry"
+    },
+    "spec": "Join the target's closes with every named factor's closes (same chart) on the timestamps all of them carry; every factor is required. Log returns; eps[t] = r[t] - [1, f[t]] . beta[t], beta[t] least squares with a constant over the previous beta_win rows only (beta_win defaults to lookback). cum = running sum of eps (undefined where eps is); z = (cum - its strict lookback mean) / its strict lookback sample std. Stand aside under beta_win + 2 x lookback joined rows. From row beta_win + lookback on, every bar with |z| >= entry_z and ATR(atr_n) > 0 is a signal at that bar's close: revert takes the side against z, continue with it; stop stop_atr x ATR, target rr x that, entry next open, time exit after ttl_bars. Stop and target are measured from the reference: signal_close (the default, what the family does since 2026-11-06) is the signal bar's close; prev_row is the joined frame's close at the residual row's own position index, at least one joined row before the signal; any other reference stands aside. A non-positive close stays in the joined frame and only its log return is dropped. The session (the cell's own session parameter; none: every hour) is judged at the signal bar. Modifiers: regime high_vol (high_volatility) / low_vol keeps a signal only where the 20-bar std of simple returns is above / below its own 100-bar median; entry_timing delayed moves the signal one target bar later with the same stop and target; execution_style market changes nothing; any other regime, timing or style stands aside."
+   },
+   "theirs": {
+    "n_trades": 72,
+    "cost_fields": {
+     "spread_per_lot": 5.0,
+     "commission_per_lot": 2.0,
+     "contract_oz": 100.0,
+     "quote_per_account": 1.15844,
+     "swap_per_lot_per_night": 0.0
+    },
+    "forward_start": "2026-12-03T01:48:43+00:00"
+   },
+   "divergence": {
+    "n_ledger": 72,
+    "n_rebuilt": 0
+   }
+  },
+  {
+   "lane": "forward",
+   "key": "XAUUSD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
+   "symbol": "XAUUSD",
+   "family": "cross_asset_residual",
+   "verdict": "MISMATCH",
+   "why": [
+    "the rebuild produced NO fill against 81 ledger trade(s)"
+   ],
+   "ours": {
+    "n_fills": 0,
+    "pnl_R": 0,
+    "cost": {
+     "spread_per_lot": 7.000000000000001,
+     "commission_per_lot": 2.0,
+     "quote_per_account": 1.08643,
+     "basis": "universe_registry"
+    },
+    "spec": "Join the target's closes with every named factor's closes (same chart) on the timestamps all of them carry; every factor is required. Log returns; eps[t] = r[t] - [1, f[t]] . beta[t], beta[t] least squares with a constant over the previous beta_win rows only (beta_win defaults to lookback). cum = running sum of eps (undefined where eps is); z = (cum - its strict lookback mean) / its strict lookback sample std. Stand aside under beta_win + 2 x lookback joined rows. From row beta_win + lookback on, every bar with |z| >= entry_z and ATR(atr_n) > 0 is a signal at that bar's close: revert takes the side against z, continue with it; stop stop_atr x ATR, target rr x that, entry next open, time exit after ttl_bars. Stop and target are measured from the reference: signal_close (the default, what the family does since 2026-11-06) is the signal bar's close; prev_row is the joined frame's close at the residual row's own position index, at least one joined row before the signal; any other reference stands aside. A non-positive close stays in the joined frame and only its log return is dropped. The session (the cell's own session parameter; none: every hour) is judged at the signal bar. Modifiers: regime high_vol (high_volatility) / low_vol keeps a signal only where the 20-bar std of simple returns is above / below its own 100-bar median; entry_timing delayed moves the signal one target bar later with the same stop and target; execution_style market changes nothing; any other regime, timing or style stands aside."
+   },
+   "theirs": {
+    "n_trades": 81,
+    "cost_fields": {
+     "spread_per_lot": 4.0,
+     "commission_per_lot": 2.0,
+     "contract_oz": 100.0,
+     "quote_per_account": 1.15844,
+     "spread_basis": "fill_hour_18",
+     "spread_pts": 4.0
+    },
+    "forward_start": "2026-12-03T01:48:48+00:00"
+   },
+   "divergence": {
+    "n_ledger": 81,
+    "n_rebuilt": 0
+   }
+  },
+  {
+   "lane": "forward",
+   "key": "XAUUSD.cross_asset_residual.asia@M30#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
+   "symbol": "XAUUSD",
+   "family": "cross_asset_residual",
+   "verdict": "MISMATCH",
+   "why": [
+    "the rebuild produced NO fill against 38 ledger trade(s)"
+   ],
+   "ours": {
+    "n_fills": 0,
+    "pnl_R": 0,
+    "cost": {
+     "spread_per_lot": 7.000000000000001,
+     "commission_per_lot": 2.0,
+     "quote_per_account": 1.08643,
+     "basis": "universe_registry"
+    },
+    "spec": "Join the target's closes with every named factor's closes (same chart) on the timestamps all of them carry; every factor is required. Log returns; eps[t] = r[t] - [1, f[t]] . beta[t], beta[t] least squares with a constant over the previous beta_win rows only (beta_win defaults to lookback). cum = running sum of eps (undefined where eps is); z = (cum - its strict lookback mean) / its strict lookback sample std. Stand aside under beta_win + 2 x lookback joined rows. From row beta_win + lookback on, every bar with |z| >= entry_z and ATR(atr_n) > 0 is a signal at that bar's close: revert takes the side against z, continue with it; stop stop_atr x ATR, target rr x that, entry next open, time exit after ttl_bars. Stop and target are measured from the reference: signal_close (the default, what the family does since 2026-11-06) is the signal bar's close; prev_row is the joined frame's close at the residual row's own position index, at least one joined row before the signal; any other reference stands aside. A non-positive close stays in the joined frame and only its log return is dropped. The session (the cell's own session parameter; none: every hour) is judged at the signal bar. Modifiers: regime high_vol (high_volatility) / low_vol keeps a signal only where the 20-bar std of simple returns is above / below its own 100-bar median; entry_timing delayed moves the signal one target bar later with the same stop and target; execution_style market changes nothing; any other regime, timing or style stands aside."
+   },
+   "theirs": {
+    "n_trades": 38,
+    "cost_fields": {
+     "spread_per_lot": 4.0,
+     "commission_per_lot": 2.0,
+     "contract_oz": 100.0,
+     "quote_per_account": 1.15844,
+     "spread_basis": "fill_hour_18",
+     "spread_pts": 4.0
+    },
+    "forward_start": "2026-12-03T01:48:55+00:00"
+   },
+   "divergence": {
+    "n_ledger": 38,
     "n_rebuilt": 0
    }
   }
  ],
  "quarantined": [
-  "GBPCHF@M30.dav_range_filter_adx.p=bcb3b07fb606bd76",
-  "AUDCHF.formula.p=11c434f085c55700",
-  "XAGEUR.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
-  "XAGUSD.cross_asset_residual.asia@M30#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
-  "XAUAUD.cross_asset_residual.asia#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_side_mode=revert_ttl_bars=8",
-  "XAUAUD.cross_asset_residual.asia#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_side_mode=revert_ttl_bars=8",
-  "XAUAUD.cross_asset_residual.asia@M30#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
-  "XAUEUR.cross_asset_residual.asia#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_side_mode=revert_ttl_bars=8"
+  "AUDJPY.formula.p=51c25f621c24d896",
+  "XAUEUR.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
+  "XAUUSD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=asia_side_mode=revert_ttl_bars=8",
+  "XAUUSD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
+  "XAUUSD.cross_asset_residual.asia@M30#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8"
  ],
  "unmeasured": [
   {
-   "what": "USDZAR.macro_conditional.asia@M5#atr_n=20_regime_high=0.5_session=ny_side_in_high=1_ttl_bars=96",
+   "what": "GBPZAR.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "why": "no forward ledger on this box for this row"
+  },
+  {
+   "what": "XAUEUR.macro_conditional.asia@M5#atr_n=20_regime_high=0.5_side_in_high=-1_ttl_bars=96",
    "why": "no written specification in the spec book for family 'macro_conditional'"
   },
   {
-   "what": "USDZAR.macro_conditional.asia@M5#atr_n=20_regime_high=0.7_session=ny_side_in_high=1_ttl_bars=96",
+   "what": "XAUEUR.macro_conditional.asia@M5#atr_n=20_regime_high=0.7_side_in_high=-1_ttl_bars=96",
    "why": "no written specification in the spec book for family 'macro_conditional'"
+  },
+  {
+   "what": "XAUEUR.range_reversion.asia@M5",
+   "why": "no written specification in the spec book for family 'range_reversion'"
   }
  ],
  "recorded": {
-  "quarantined": 8,
-  "memory": 0,
-  "candidates": 0,
+  "quarantined": 5,
+  "memory": 9,
+  "candidates": 2901,
   "registry_error": "OperationalError: database is locked"
  },
  "cursor": {
-  "forward": 1421,
-  "at": "2026-12-09T02:07:45+00:00",
+  "forward": 1429,
+  "at": "2026-12-09T02:57:20+00:00",
   "certificates": 1411
  },
  "notes": [
@@ -691,38 +638,34 @@
    "mt5desk.cell_modifiers"
   ],
   "bars_read_by_this_module": [
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPCHF_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCHF_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCHF_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCHF_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCHF_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCHF_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCHF_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDZAR_M5.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDZAR_M5.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAGEUR_M5.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDZAR_M5.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDJPY_M5.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAGUSD_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDJPY_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDJPY_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDJPY_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDJPY_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDJPY_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDJPY_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDJPY_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDHUF_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPZAR_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_M5.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_M5.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_M5.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDHUF_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDHUF_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUUSD_M30.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDUSD_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDHUF_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUAUD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDUSD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDHUF_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUAUD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDZAR_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDJPY_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUAUD_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDZAR_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDJPY_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\XAUEUR_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDZAR_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDJPY_H1.parquet"
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDHUF_M30.parquet"
   ],
   "why": "the lane is handed the written rule, the parameters, the data name and the cost terms; signal, fills, exits and costs are rebuilt here and never imported"
  },
- "seconds": 476.54,
- "slowest_item_s": 92.75,
+ "seconds": 3408.05,
+ "slowest_item_s": 12.8,
  "reserve_s": 600.0
 }

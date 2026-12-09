@@ -2,7 +2,7 @@
  "artifact": "COMBINED_PROP_RISK",
  "schema_version": 1,
  "report_only": true,
- "generated_at": "2026-12-09T02:41:19.231617+00:00",
+ "generated_at": "2026-12-09T04:44:54.243093+00:00",
  "source": "desks/mt5/research/combined_prop_risk.py",
  "idea_queue_row": 207,
  "status": "PARTIAL",
@@ -33,7 +33,7 @@
     "tz": "America/New_York",
     "local_hour": 17,
     "next_reset_utc": "2026-12-09T22:00:00+00:00",
-    "hours_to_reset": 19.31,
+    "hours_to_reset": 17.25,
     "source": "desks/mt5/prop/e8_guard.py SERVER_ANCHOR_TZ: midnight server time = 17:00 US Eastern, confirmed 2026-09-13 from E8's help centre",
     "note": "E8 server midnight (UTC+2 winter / UTC+3 summer) is 17:00 New York"
    },
@@ -184,18 +184,18 @@
     "tz": "UTC",
     "local_hour": 0,
     "next_reset_utc": "2026-12-10T00:00:00+00:00",
-    "hours_to_reset": 21.31,
+    "hours_to_reset": 19.25,
     "source": "desks/mt5/proposals/fusion_deadman.py: day_start = 00:00 UTC",
     "note": "the desk's own rail clock, not a broker rule"
    },
    "state": {
     "status": "MEASURED",
     "equity": "read",
-    "state_at": "2026-12-09T02:30:23+00:00",
-    "state_age_h": 0.18,
+    "state_at": "2026-12-09T04:30:34+00:00",
+    "state_age_h": 0.24,
     "today_pnl": "read",
     "peak_equity": "read",
-    "peak_equity_at": "2026-12-09T02:40:51+00:00"
+    "peak_equity_at": "2026-12-09T04:40:39+00:00"
    },
    "room": {
     "basis": "fractions of current equity",

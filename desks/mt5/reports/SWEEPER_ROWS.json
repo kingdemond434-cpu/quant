@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T04:23:52+00:00",
+ "at": "2026-12-09T04:49:26+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
@@ -42,7 +42,7 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "convert.cell_types_unsupported; judge.testable_share; verdicts_first_terminal.1h; convert.untestable_in; judge.idle_seconds_between_builds; judge.first_verdicts_per_build_hour",
+   "why": "convert.cell_types_unsupported; verdicts_first_terminal.1h; judge.testable_share; convert.untestable_in; verdicts_first_terminal.24h; judge.first_verdicts_per_build_hour",
    "gap": 0.3776
   },
   {
@@ -23758,7 +23758,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 15.7,
+   "value": 41.4,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
