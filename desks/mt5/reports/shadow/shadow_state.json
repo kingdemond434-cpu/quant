@@ -1,6 +1,6 @@
 {
   "last_run": "2026-12-09",
-  "updated_at": "2026-12-09T20:21:09+00:00",
+  "updated_at": "2026-12-09T20:24:03+00:00",
   "configured_sleeves": 7232,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -47143,27 +47143,30 @@
   },
   "engine_pass": {
     "started_at": "2026-12-09T20:13:38+00:00",
-    "rows_reached": 122,
+    "rows_reached": 123,
     "rows": 7232,
     "complete": false,
+    "budget_s": 600.0,
+    "budget_exhausted": true,
+    "finished_at": "2026-12-09T20:24:03+00:00",
     "profile": {
-      "seconds": 554.9,
-      "rows_timed": 122,
+      "seconds": 729.5,
+      "rows_timed": 123,
       "phase_seconds": {
         "backtest": 12.8,
         "fetch": 12.9,
         "resolve": 9.7,
-        "signals": 57.6
+        "signals": 58.0
       },
       "phase_calls": {
-        "backtest": 113,
+        "backtest": 114,
         "fetch": 23,
-        "resolve": 122,
-        "signals": 122
+        "resolve": 123,
+        "signals": 123
       },
       "reused": {},
       "family_seconds": {
-        "formula": 378.5,
+        "formula": 553.1,
         "entry_conditioned": 25.3,
         "carry": 17.7,
         "ensemble": 9.0,
@@ -47172,7 +47175,7 @@
         "mass_screen_clock": 1.6
       },
       "chart_seconds": {
-        "M30": 208.1,
+        "M30": 382.7,
         "H1": 120.1,
         "M15": 90.5,
         "M5": 25.8
@@ -47180,7 +47183,11 @@
       "slowest_rows": [
         {
           "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-          "seconds": 103.48
+          "seconds": 207.99
+        },
+        {
+          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+          "seconds": 70.09
         },
         {
           "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -47233,10 +47240,6 @@
         {
           "key": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=spread_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
           "seconds": 6.01
-        },
-        {
-          "key": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['max', 'spread', 2]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 5.81
         }
       ]
     }
@@ -159499,59 +159502,71 @@
     "bar_file_present": true
   },
   "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-    "n": 2,
-    "cum_r": -0.24452601772424448,
-    "max_dd_r": -0.22526517347386338,
+    "n": 5,
+    "cum_r": -0.03393757354174996,
+    "max_dd_r": -0.2248307422046495,
     "first_entry": "2026-12-03 01:00:00+00:00",
-    "last_entry": "2026-12-04 01:00:00+00:00",
+    "last_entry": "2026-12-09 00:30:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "2 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "5 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-03T00:57:34.293179+00:00",
     "spread_basis": "fill_hour_02",
     "spread_pts_charged": 5.0,
     "n_historical": 78,
     "broker_offset_h": 0.0,
-    "sleeve_id": "1305e3db332067839c54",
-    "last_attempt_at": "2026-12-07T10:04:31.332132+00:00",
-    "bar_source": "CACHE:GBPCAD_M30.parquet",
+    "sleeve_id": "dd42d7aea3c1354ae00a",
+    "last_attempt_at": "2026-12-09T20:23:34+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": -0.12226300886212224,
-    "sum_r2": 0.0511153785014472,
+    "exp_r": -0.006787514708349993,
+    "sum_r2": 0.11270466820858151,
     "r_tail": [
       [
         "2026-12-03 01:00",
-        -0.0193
+        -0.0189
       ],
       [
         "2026-12-04 01:00",
-        -0.2253
+        -0.2248
+      ],
+      [
+        "2026-12-07 01:00",
+        0.2433
+      ],
+      [
+        "2026-12-08 01:00",
+        -0.0486
+      ],
+      [
+        "2026-12-09 00:30",
+        0.015
       ]
     ],
     "entry_hours": {
-      "1": 2
+      "0": 1,
+      "1": 4
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 2,
-    "forward_t": -1.187,
+    "days_active": 6,
+    "forward_t": -0.091,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 2,
+    "e_n": 5,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 2/20 trades",
+    "e_status": "UNMEASURED: 5/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no M30 bars from any source for GBPCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T10:04:31+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-09T20:24:03+00:00"
     },
     "certificate_drift": true,
     "last_error": "no M30 bars from any source for GBPCAD covering SHADOW_START 2026-08-16",
@@ -159559,7 +159574,25 @@
       "symbol": "GBPCAD",
       "timeframe": "M30"
     },
-    "bar_file_present": true
+    "bar_file_present": true,
+    "certificate_test_id": "external.GBPCAD@M30.formula.p=a7f6fba486143c4e",
+    "certificate_test_ids": [
+      "external.GBPCAD@M30.formula.p=a7f6fba486143c4e"
+    ],
+    "ledger_append": {
+      "mode": "append",
+      "kept": 80,
+      "appended": 3,
+      "drift": 80,
+      "drift_fields": {
+        "bar_source": 80,
+        "r_multiple": 80
+      },
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->5.0 spread per lot; round-trip charge 3.2290->5.8121 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost."
   },
   "AUDJPY.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
     "n": 0,

@@ -1,16 +1,16 @@
 {
- "at": "2026-12-09T20:21:27+00:00",
+ "at": "2026-12-09T20:31:06+00:00",
  "incidents": {
   "no_verdict": {
    "open": false,
-   "hours": 0.1,
-   "why": "no new verdict for 0.1h (last 2026-12-09T20:15:29+00:00, gate_verdict_ledger.jsonl); limit 6h"
+   "hours": 0.26,
+   "why": "no new verdict for 0.3h (last 2026-12-09T20:15:29+00:00, gate_verdict_ledger.jsonl); limit 6h"
   },
   "first_verdicts_low": {
    "open": true,
    "first_verdicts_24h": 50043,
    "floor": 100000,
-   "age_h": 0.3,
+   "age_h": 0.46,
    "why": "50,043 cells got their first verdict in the last 24h (floor 100,000)"
   },
   "sweep_heartbeat_stale": {
@@ -18,18 +18,18 @@
    "pid": 69584,
    "hours": 0.01,
    "phase": "plan",
-   "why": "sweep pid 69584 heartbeat 0.0h old in phase plan (last 2026-12-09T20:21:03+00:00); limit 1h"
+   "why": "sweep pid 69584 heartbeat 0.0h old in phase plan (last 2026-12-09T20:30:46+00:00); limit 1h"
   },
   "cores_idle": {
    "open": false,
    "low": true,
    "floor": 4.0,
    "docket_depth": null,
-   "busy_judge_cores": 0.06,
-   "busy_other_cores": 11.82,
-   "why": "judge tree at 0.06 cores (others 11.82) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 0.0h (limit 1h)",
+   "busy_judge_cores": 0.87,
+   "busy_other_cores": 12.4,
+   "why": "judge tree at 0.87 cores (others 12.4) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 0.2h (limit 1h)",
    "low_since": "2026-12-09T20:22:08+00:00",
-   "hours": 0.0
+   "hours": 0.16
   },
   "resident_dead": {
    "open": false,
@@ -39,9 +39,9 @@
   },
   "sweep_overdue": {
    "open": false,
-   "hours": 0.08,
+   "hours": 0.24,
    "limit_h": 25.59,
-   "why": "0.1h since the last sweep ended (2026-12-09T20:16:37+00:00), status SWEEPING; limit 25.59h"
+   "why": "0.2h since the last sweep ended (2026-12-09T20:16:37+00:00), status SWEEPING; limit 25.59h"
   },
   "zero_judged_sweep": {
    "open": false,
@@ -58,9 +58,9 @@
   "phase_overrun": {
    "open": false,
    "phase": "plan",
-   "hours": 0.06,
+   "hours": 0.22,
    "known_phase": true,
-   "why": "sweep phase plan has run 0.1h since 2026-12-09T20:18:09+00:00 (limit 4.5h)"
+   "why": "sweep phase plan has run 0.2h since 2026-12-09T20:18:09+00:00 (limit 4.5h)"
   },
   "host_unreadable": {
    "open": false,
@@ -107,7 +107,7 @@
  "resident": {
   "status": "SWEEPING",
   "pid": 5612,
-  "heartbeat_utc": "2026-12-09T20:21:02+00:00",
+  "heartbeat_utc": "2026-12-09T20:30:41+00:00",
   "last_sweep_ended_utc": "2026-12-09T20:16:37+00:00",
   "last_rc": 0
  },
