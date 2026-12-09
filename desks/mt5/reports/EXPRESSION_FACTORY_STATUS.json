@@ -4,10 +4,31 @@
  "search_budget_s": 600.0,
  "started_at": "2026-12-09T19:59:56+00:00",
  "source": "expression_factory",
- "phase": "STARTED",
+ "phase": "DONE",
  "phases": {
-  "STARTED": "2026-12-09T19:59:56+00:00"
+  "STARTED": "2026-12-09T19:59:56+00:00",
+  "SEARCHED": "2026-12-09T20:13:02+00:00",
+  "REGISTRY_WRITTEN": "2026-12-09T20:15:16+00:00",
+  "DONE": "2026-12-09T20:15:24+00:00"
  },
- "at": "2026-12-09T19:59:56+00:00",
- "pid": 28480
+ "at": "2026-12-09T20:15:24+00:00",
+ "pid": 28480,
+ "search_seconds": 602.0,
+ "rows_to_write": 521,
+ "seconds": 600.3,
+ "registry": {
+  "cells": 74,
+  "queued": 0,
+  "queued_existing": 0,
+  "blocked": 74,
+  "error": null
+ },
+ "registry_errors": [
+  "UnboundLocalError: cannot access local variable 'g' where it is not associated with a value",
+  "UnboundLocalError: cannot access local variable 'g' where it is not associated with a value",
+  "UnboundLocalError: cannot access local variable 'g' where it is not associated with a value"
+ ],
+ "status": "RAN",
+ "why": "",
+ "cells_to_judge": 521
 }
