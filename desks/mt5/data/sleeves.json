@@ -181647,6 +181647,298 @@
       "exec": "family_market",
       "admit_streak": 0,
       "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['decay', ['neg', 'spread'], 12]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "CADCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.03,
+      "risk_frac_source": "allocator_marginal",
+      "admission": {
+        "status": "LIVE",
+        "risk_frac": 0.03,
+        "streak": 1,
+        "delta_elogw_per_day": null,
+        "heat_earned": 0.077409,
+        "joined": "joined on 'cadchf|formula|asia' (funded book)",
+        "allocator_heat": 0.077409,
+        "written_at_promoter_ceiling": true,
+        "why": "already funded by the allocator at 7.74% heat; the allocator's current solve gives this sleeve 7.74% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'cadchf|formula|asia' (funded book))"
+      },
+      "status": "LIVE",
+      "promoted_at": "2026-12-08T23:58:38+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['decay', ['neg', 'spread'], 12]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "7741be6496377b3b9826",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "decay",
+            [
+              "neg",
+              "spread"
+            ],
+            12
+          ]
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "M30"
+      },
+      "exec": "family_market",
+      "cost_hash": "e43828ea39351062",
+      "cost_basis_source": "clock identity CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['decay', ['neg', 'spread'], 12]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "artifact": {
+        "version_hash": "49a793dd3bcd07f6",
+        "ok": true,
+        "problems": []
+      }
+    },
+    {
+      "name": "AUDNZD.clock_transition.asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_stamp_hour=1",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audnzd.clock_transition.asia@m30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audnzd.clock_transition.asia@m30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-08T23:58:40+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.clock_transition.asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_stamp_hour=1",
+      "sleeve_id": "d18f41ff6d075fd6a78b",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 2048,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "stamp_hour": 1,
+        "timeframe": "M30",
+        "regime": "month_end"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "AUDJPY.clock_transition.asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1",
+      "symbol": "AUDJPY",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audjpy.clock_transition.asia@m30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1', 'audjpy|clock_transition|asia', 'audjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audjpy.clock_transition.asia@m30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1', 'audjpy|clock_transition|asia', 'audjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-08T23:58:42+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDJPY.clock_transition.asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1",
+      "sleeve_id": "cf82e27320c5817cfadf",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 2048,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "stamp_hour": 1,
+        "timeframe": "M30",
+        "regime": "high_vol"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "AUDCHF.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1",
+      "symbol": "AUDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": 0.0,
+        "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'joint_genome', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-08T23:58:44+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDCHF.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1",
+      "sleeve_id": "6beda67c033e8ff9897c",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 512,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "stamp_hour": 1,
+        "timeframe": "M30",
+        "regime": "low_vol"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "CADCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.03,
+      "risk_frac_source": "allocator_marginal",
+      "admission": {
+        "status": "LIVE",
+        "risk_frac": 0.03,
+        "streak": 1,
+        "delta_elogw_per_day": null,
+        "heat_earned": 0.077409,
+        "joined": "joined on 'cadchf|formula|asia' (funded book)",
+        "allocator_heat": 0.077409,
+        "written_at_promoter_ceiling": true,
+        "why": "already funded by the allocator at 7.74% heat; the allocator's current solve gives this sleeve 7.74% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'cadchf|formula|asia' (funded book))"
+      },
+      "status": "LIVE",
+      "promoted_at": "2026-12-08T23:58:46+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "ada4256647d2256c8124",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "delta",
+            "spread",
+            3
+          ],
+          8
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "M30"
+      },
+      "exec": "family_market",
+      "cost_hash": "43b236920d0a8efe",
+      "cost_basis_source": "clock identity CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "artifact": {
+        "version_hash": "27b9b6c492fb7763",
+        "ok": true,
+        "problems": []
+      }
+    },
+    {
+      "name": "AUDCAD.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1",
+      "symbol": "AUDCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": 0.0,
+        "joined": "joined on 'audcad|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'audcad|asia' prices 'dav_supertrend_trail', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-08T23:58:50+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDCAD.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1",
+      "sleeve_id": "5a9ab058f7f4d37a5104",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 1024,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "stamp_hour": 1,
+        "timeframe": "M30",
+        "regime": "low_vol"
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "AUDCAD.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1",
+      "symbol": "AUDCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": 0.0,
+        "joined": "joined on 'audcad|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'audcad|asia' prices 'dav_supertrend_trail', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-08T23:58:54+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDCAD.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1",
+      "sleeve_id": "804801d2c29c2b72c3fb",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 512,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "stamp_hour": 1,
+        "timeframe": "M30",
+        "regime": "high_vol"
+      },
+      "exec": "family_market"
     }
   ]
 }

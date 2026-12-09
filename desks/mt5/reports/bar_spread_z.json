@@ -3,7 +3,7 @@
  "idea_row": 225,
  "report_only": true,
  "veto_wired": false,
- "generated_at_utc": "2026-12-08T16:18:33+00:00",
+ "generated_at_utc": "2026-12-08T23:55:36+00:00",
  "bar_clock": "broker (NY+7)",
  "bar_clock_note": "bar and leg timestamps are broker wall-clock (NY+7), not UTC",
  "login_fence": "libs.ops.login_fence.is_login_key",
@@ -25,9 +25,9 @@
   "XAUUSD": {
    "symbol": "XAUUSD",
    "clock": "broker (NY+7)",
-   "first_bar_broker": "2026-11-17T07:41",
-   "last_bar_broker": "2026-12-08T18:12",
-   "n_bars": 21032,
+   "first_bar_broker": "2026-11-18T08:31",
+   "last_bar_broker": "2026-12-09T01:50",
+   "n_bars": 20000,
    "rows_truncated_to_budget": false,
    "n_z": 0,
    "scale_floor_share": "UNMEASURED",
@@ -42,30 +42,30 @@
   "EURUSD": {
    "symbol": "EURUSD",
    "clock": "broker (NY+7)",
-   "first_bar_broker": "2026-09-01T05:24",
-   "last_bar_broker": "2026-12-08T18:09",
-   "n_bars": 101122,
+   "first_bar_broker": "2026-09-02T06:03",
+   "last_bar_broker": "2026-12-09T01:25",
+   "n_bars": 100078,
    "rows_truncated_to_budget": false,
-   "n_z": 72366,
-   "scale_floor_share": 0.9974,
+   "n_z": 71322,
+   "scale_floor_share": 0.9971,
    "spread_points_median": 0.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 70666,
-    "spearman_z_vs_range": -0.0069,
+    "n_pairs": 69603,
+    "spearman_z_vs_range": 0.0009,
     "by_z_bucket": {
      "z<1": {
-      "n": 70578,
-      "mean_range_bps": 5.123
+      "n": 69532,
+      "mean_range_bps": 5.13
      },
      "1<=z<2": {
-      "n": 39,
-      "mean_range_bps": 3.003
+      "n": 37,
+      "mean_range_bps": 3.019
      },
      "z>=2": {
-      "n": 49,
-      "mean_range_bps": 2.902
+      "n": 34,
+      "mean_range_bps": 3.17
      }
     },
     "min_bucket": 30
@@ -74,30 +74,30 @@
   "USDJPY": {
    "symbol": "USDJPY",
    "clock": "broker (NY+7)",
-   "first_bar_broker": "2026-09-01T05:50",
-   "last_bar_broker": "2026-12-08T18:11",
-   "n_bars": 101090,
+   "first_bar_broker": "2026-09-02T05:51",
+   "last_bar_broker": "2026-12-08T23:57",
+   "n_bars": 100000,
    "rows_truncated_to_budget": false,
-   "n_z": 72334,
-   "scale_floor_share": 0.9623,
+   "n_z": 71244,
+   "scale_floor_share": 0.9622,
    "spread_points_median": 0.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 70964,
-    "spearman_z_vs_range": -0.0068,
+    "n_pairs": 69902,
+    "spearman_z_vs_range": -0.0107,
     "by_z_bucket": {
      "z<1": {
-      "n": 70009,
-      "mean_range_bps": 5.424
+      "n": 68971,
+      "mean_range_bps": 5.37
      },
      "1<=z<2": {
-      "n": 640,
-      "mean_range_bps": 4.256
+      "n": 625,
+      "mean_range_bps": 4.231
      },
      "z>=2": {
-      "n": 315,
-      "mean_range_bps": 3.867
+      "n": 306,
+      "mean_range_bps": 3.865
      }
     },
     "min_bucket": 30
@@ -106,30 +106,30 @@
   "GBPUSD": {
    "symbol": "GBPUSD",
    "clock": "broker (NY+7)",
-   "first_bar_broker": "2026-09-01T06:01",
-   "last_bar_broker": "2026-12-08T18:10",
-   "n_bars": 101146,
+   "first_bar_broker": "2026-09-02T07:01",
+   "last_bar_broker": "2026-12-09T01:47",
+   "n_bars": 100106,
    "rows_truncated_to_budget": false,
-   "n_z": 72390,
-   "scale_floor_share": 0.9733,
+   "n_z": 71350,
+   "scale_floor_share": 0.9739,
    "spread_points_median": 0.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 70987,
-    "spearman_z_vs_range": 0.0471,
+    "n_pairs": 69979,
+    "spearman_z_vs_range": 0.0453,
     "by_z_bucket": {
      "z<1": {
-      "n": 70511,
-      "mean_range_bps": 4.926
+      "n": 69510,
+      "mean_range_bps": 4.919
      },
      "1<=z<2": {
-      "n": 302,
-      "mean_range_bps": 2.769
+      "n": 296,
+      "mean_range_bps": 2.68
      },
      "z>=2": {
-      "n": 174,
-      "mean_range_bps": 2.583
+      "n": 173,
+      "mean_range_bps": 2.704
      }
     },
     "min_bucket": 30
@@ -198,5 +198,5 @@
   "spearman_zpre_vs_r": "UNMEASURED"
  },
  "status": "PARTIAL",
- "elapsed_s": 44.112
+ "elapsed_s": 121.6
 }
