@@ -17,61 +17,73 @@
  "uptime_s": 51426.9,
  "last_sweep_ended_utc": "2026-12-09T05:17:22+00:00",
  "backoff_s": 15,
- "heartbeat_utc": "2026-12-09T05:20:53+00:00",
+ "heartbeat_utc": "2026-12-09T05:34:58+00:00",
  "sweep_phase": {
   "pid": 5496,
   "sweep_started_utc": "2026-12-09T05:19:08+00:00",
   "phases": {},
   "phase": "plan",
   "phase_started_utc": "2026-12-09T05:19:08+00:00",
-  "plan_steps": {},
-  "plan_step": "lane_and_docket",
-  "plan_step_started_utc": "2026-12-09T05:19:08+00:00",
+  "plan_steps": {
+   "lane_and_docket": 157.8,
+   "docket_grouping": 0.0,
+   "gate0": 124.8,
+   "preflight": 268.9,
+   "cache_prune": 195.9
+  },
+  "plan_step": "order",
+  "plan_step_started_utc": "2026-12-09T05:31:36+00:00",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 8,
+     "samples": 87,
      "top": [
       {
+       "stack": "__init__.py:unlink:1047 < external_gauntlet.py:_bounded_cache_prune:2459 < external_gauntlet.py:main:4319 < external_gauntlet.py:run_sharded:6034 < run_sharded_gauntlet.py:_sweep_logged:4450 < run_sharded_gauntlet.py:_sweep_once:4229",
+       "n": 15,
+       "share": 0.172
+      },
+      {
+       "stack": "__init__.py:stat:659 < family_policy.py:_banned_names:128 < family_policy.py:family_banned:145 < external_gauntlet.py:main:4414 < external_gauntlet.py:run_sharded:6034 < run_sharded_gauntlet.py:_sweep_logged:4450",
+       "n": 7,
+       "share": 0.08
+      },
+      {
        "stack": "external_gauntlet.py:refill:4079 < external_gauntlet.py:iter_json_array:4113 < external_gauntlet.py:main:4191 < external_gauntlet.py:run_sharded:6034 < run_sharded_gauntlet.py:_sweep_logged:4450 < run_sharded_gauntlet.py:_sweep_once:4229",
+       "n": 6,
+       "share": 0.069
+      },
+      {
+       "stack": "external_gauntlet.py:_bounded_cache_prune:2447 < external_gauntlet.py:main:4319 < external_gauntlet.py:run_sharded:6034 < run_sharded_gauntlet.py:_sweep_logged:4450 < run_sharded_gauntlet.py:_sweep_once:4229 < run_sharded_gauntlet.py:main:4208",
+       "n": 4,
+       "share": 0.046
+      },
+      {
+       "stack": "__init__.py:exists:676 < external_gauntlet.py:_h1_parquet_exists:996 < external_gauntlet.py:symbol_is_tradeable:1020 < external_gauntlet.py:partition_at_economic_prior:1066 < external_gauntlet.py:main:4277 < external_gauntlet.py:run_sharded:6034",
        "n": 3,
-       "share": 0.375
-      },
-      {
-       "stack": "job_lock.py:_median_free:724 < job_lock.py:exclusive_job:745 < contextlib.py:__enter__:141 < external_gauntlet.py:run_sharded:6023 < run_sharded_gauntlet.py:_sweep_logged:4450 < run_sharded_gauntlet.py:_sweep_once:4229",
-       "n": 2,
-       "share": 0.25
-      },
-      {
-       "stack": "encoder.py:encode:203 < __init__.py:dumps:238 < external_gauntlet.py:_group_cell:4145 < external_gauntlet.py:main:4200 < external_gauntlet.py:run_sharded:6034 < run_sharded_gauntlet.py:_sweep_logged:4450",
-       "n": 1,
-       "share": 0.125
-      },
-      {
-       "stack": "encoder.py:iterencode:252 < encoder.py:encode:200 < __init__.py:dumps:238 < external_gauntlet.py:_group_cell:4145 < external_gauntlet.py:main:4200 < external_gauntlet.py:run_sharded:6034",
-       "n": 1,
-       "share": 0.125
-      },
-      {
-       "stack": "pit.py:is_stamped:114 < external_gauntlet.py:main:4193 < external_gauntlet.py:run_sharded:6034 < run_sharded_gauntlet.py:_sweep_logged:4450 < run_sharded_gauntlet.py:_sweep_once:4229 < run_sharded_gauntlet.py:main:4208",
-       "n": 1,
-       "share": 0.125
+       "share": 0.034
       }
      ],
      "process": {
-      "cpu_s": 41.5,
-      "page_faults": 1551389.0,
-      "read_bytes": 1181048703.0,
-      "write_bytes": 2065.0,
-      "sampled_s": 70.0,
-      "rss_mb_max": 1524.7,
-      "cpu_share_of_wall": 0.594
+      "cpu_s": 493.1,
+      "page_faults": 7645002.0,
+      "read_bytes": 4691831709.0,
+      "write_bytes": 76084126.0,
+      "sampled_s": 860.0,
+      "rss_mb_max": 4136.3,
+      "cpu_share_of_wall": 0.573
      }
     }
    }
-  }
+  },
+  "plan_counts": {
+   "docket_rows": 1963764,
+   "unique_cells": 1962783,
+   "gate0_advance": 1962525
+  },
+  "plan_last_marker": "CACHE PRUNE: removed 25886 of 724327 examined in 195.8s (budget 600s, complete)"
  }
 }
