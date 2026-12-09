@@ -3,7 +3,7 @@
  "organ": "desks/mt5/research/brain_queue_hypotheses.py",
  "generated_at": "2026-12-09T08:50:23.557406+00:00",
  "swept_at": "2026-12-09T08:50:23.557406+00:00",
- "status": "SWEPT",
+ "status": "FRESH",
  "source_queue": "box_handoff/cio/BRAIN_QUEUE.md (EDGE rows; this table mirrors them)",
  "cells_planned": 159,
  "cells_firing": 152,
@@ -1343,5 +1343,7 @@
  },
  "elapsed_s": 117.3,
  "consumer": "research/miner_candidate_compiler.py (EXACT_RECIPE) reads data/intelligence/brain_queue/ -> docket -> the sealed gauntlet",
- "rule": "a full pass at most once per 24h; a cell is donated when the sealed build fires on >= 20 days, else held back by name"
+ "rule": "a full pass at most once per 24h; a cell is donated when the sealed build fires on >= 20 days, else held back by name",
+ "checked_at": "2026-12-09T16:00:08.518048+00:00",
+ "age_h": 7.16
 }
