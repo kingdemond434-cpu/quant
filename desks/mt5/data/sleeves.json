@@ -186230,7 +186230,9 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "NZDJPY.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -186265,7 +186267,9 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "NZDJPY.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -186300,7 +186304,9 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "NZDJPY.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -186335,7 +186341,9 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "NZDJPY.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -186371,7 +186379,9 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "NZDJPY.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -186406,7 +186416,9 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -186449,7 +186461,9 @@
         "stop_atr": 2.0,
         "timeframe": "M15"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "NZDJPY.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -186485,7 +186499,9 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "NZDJPY.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -186521,7 +186537,9 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "EURCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0",
@@ -186567,7 +186585,9 @@
         "stop_atr": 2.0,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDUSD.overnight_gap_decay.asia@M15#atr_n=14_gap_atr=1.0_rr=1.5_session=asia_stop_atr=2.0_ttl_bars=24",
@@ -186603,7 +186623,9 @@
         "timeframe": "M15",
         "ttl_bars": 24
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDUSD.overnight_gap_decay.asia@M15#gap_atr=1.0_session=asia_ttl_bars=128",
@@ -186636,7 +186658,9 @@
         "timeframe": "M15",
         "ttl_bars": 128
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "EURCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -186687,7 +186711,9 @@
         "session": "asia",
         "regime": "low_vol"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "GBPAUD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -186723,7 +186749,9 @@
         "stamp_hour": 1,
         "timeframe": "M15"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "GBPAUD.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -186759,7 +186787,9 @@
         "stamp_hour": 1,
         "timeframe": "M15"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "GBPAUD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -186803,7 +186833,9 @@
         "stop_atr": 2.0,
         "timeframe": "M15"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=32_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -186851,7 +186883,9 @@
         "session": "asia",
         "regime": "low_vol"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "NZDJPY.formula.asia@H4#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=ny_side_mode=fade_stop_atr=2.0",
@@ -186909,7 +186943,9 @@
         "timeframe": "H4",
         "session": "ny"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
@@ -186954,7 +186990,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "GBPNZD.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
@@ -186989,7 +187027,9 @@
         "stamp_hour": 1,
         "session": "ny_open"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
@@ -187030,7 +187070,9 @@
         "stop_atr": 2.0,
         "session": "london_am"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
@@ -187080,7 +187122,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDNZD.overnight_gap_decay.asia#session=london_am",
@@ -187111,7 +187155,9 @@
         "timeframe": "H1",
         "session": "london_am"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "EURCAD.overnight_gap_decay.asia#session=london_am",
@@ -187142,7 +187188,9 @@
         "timeframe": "H1",
         "session": "london_am"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
@@ -187184,7 +187232,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -187228,7 +187278,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 5], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -187276,7 +187328,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=12_norm=240_regime=low_vol_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -187322,7 +187376,9 @@
         "stop_atr": 2.0,
         "timeframe": "H1"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDJPY.clock_transition.asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -187356,7 +187412,9 @@
         "mode": "into",
         "stamp_hour": 1
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -187401,7 +187459,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -187450,7 +187510,9 @@
         "stop_atr": 2.0,
         "timeframe": "H1"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -187503,7 +187565,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -187559,7 +187623,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -187605,7 +187671,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -187654,7 +187722,9 @@
         "stop_atr": 2.0,
         "timeframe": "H1"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -187703,7 +187773,9 @@
         "stop_atr": 2.0,
         "timeframe": "H1"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -187744,7 +187816,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDJPY.clock_transition.asia#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -187778,7 +187852,9 @@
         "mode": "into",
         "stamp_hour": 1
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDJPY.clock_transition.asia#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -187813,7 +187889,9 @@
         "session": "asia",
         "stamp_hour": 1
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_regime=low_vol_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -187863,7 +187941,9 @@
         "stop_atr": 2.0,
         "timeframe": "H1"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -187909,7 +187989,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -187960,7 +188042,9 @@
         "stop_atr": 2.0,
         "timeframe": "H1"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -188008,7 +188092,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -188056,7 +188142,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -188099,7 +188187,9 @@
         "stop_atr": 2.0,
         "timeframe": "H1"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -188146,7 +188236,9 @@
         "stop_atr": 2.0,
         "timeframe": "H1"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['abs', 'spread']]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -188189,7 +188281,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -188233,7 +188327,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -188278,7 +188374,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDJPY.clock_transition.asia#hold_bars=8192_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -188313,7 +188411,9 @@
         "session": "asia",
         "stamp_hour": 1
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -188366,7 +188466,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
@@ -188402,7 +188504,9 @@
         "stamp_hour": 1,
         "timeframe": "M30"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=6_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -188442,7 +188546,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['std', 'spread', 12], 3], 120]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -188491,7 +188597,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -188531,7 +188639,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['std', 'spread', 12], 3], 120]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -188582,7 +188692,9 @@
         "stop_atr": 2.0,
         "timeframe": "M15"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -188631,7 +188743,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -188676,7 +188790,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['abs', 'spread']]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -188719,7 +188835,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -188768,7 +188886,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=2",
@@ -188799,7 +188919,9 @@
         "gap_atr": 1.0,
         "ttl_bars": 2
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 5], 3]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -188847,7 +188969,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', ['abs', 'spread'], 12], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -188895,7 +189019,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -188943,7 +189069,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDJPY.clock_transition.asia#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -188978,7 +189106,9 @@
         "session": "asia",
         "stamp_hour": 1
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -189023,7 +189153,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['ts_backfill', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -189071,7 +189203,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -189115,7 +189249,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDJPY.clock_transition.asia#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -189149,7 +189285,9 @@
         "mode": "into",
         "stamp_hour": 1
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -189199,7 +189337,9 @@
         "stop_atr": 2.0,
         "timeframe": "H1"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=96_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -189240,7 +189380,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=128_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -189288,7 +189430,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -189343,7 +189487,9 @@
         "stop_atr": 2.0,
         "timeframe": "H1"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['ts_backfill', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -189391,7 +189537,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 5], 3]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -189439,7 +189587,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -189484,7 +189634,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', ['abs', 'spread'], 12], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -189532,7 +189684,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -189583,7 +189737,9 @@
         "stop_atr": 2.0,
         "timeframe": "H1"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDJPY.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
@@ -189619,7 +189775,9 @@
         "session": "asia",
         "stamp_hour": 1
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['max', 'spread', 2]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -189661,7 +189819,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -189707,7 +189867,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -189748,7 +189910,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -189796,7 +189960,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=4",
@@ -189827,7 +189993,9 @@
         "gap_atr": 1.0,
         "ttl_bars": 4
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -189868,7 +190036,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDJPY.clock_transition.asia#hold_bars=4096_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -189903,7 +190073,9 @@
         "session": "asia",
         "stamp_hour": 1
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['std', ['decay', 'spread', 3], 3]]_hold_bars=1_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -189953,7 +190125,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -190002,7 +190176,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_stamp_hour=1",
@@ -190038,7 +190214,9 @@
         "stamp_hour": 1,
         "timeframe": "M15"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDJPY.clock_transition.asia#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -190072,7 +190250,9 @@
         "mode": "into",
         "stamp_hour": 1
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -190113,7 +190293,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 5], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -190162,7 +190344,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['add', 'spread', 'spread']]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -190206,7 +190390,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDJPY.clock_transition.asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1",
@@ -190241,7 +190427,9 @@
         "regime": "high_vol",
         "stamp_hour": 1
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -190289,7 +190477,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDJPY.clock_transition.asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
@@ -190325,7 +190515,9 @@
         "session": "asia",
         "stamp_hour": 1
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -190373,7 +190565,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDJPY.clock_transition.asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -190408,7 +190602,9 @@
         "session": "asia",
         "stamp_hour": 1
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -190456,7 +190652,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -190504,7 +190702,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -190553,7 +190753,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -190602,7 +190804,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 24]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -190643,7 +190847,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -190688,7 +190894,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=32_norm=240_regime=high_vol_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -190734,7 +190942,9 @@
         "stop_atr": 2.0,
         "timeframe": "H1"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -190778,7 +190988,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -190823,7 +191035,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDJPY.clock_transition.asia#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -190858,7 +191072,9 @@
         "session": "asia",
         "stamp_hour": 1
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -190899,7 +191115,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -190944,7 +191162,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -190988,7 +191208,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -191032,7 +191254,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -191081,7 +191305,9 @@
         "stop_atr": 2.0,
         "timeframe": "H1"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -191126,7 +191352,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -191167,7 +191395,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -191215,7 +191445,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -191260,7 +191492,9 @@
         "side_mode": "follow",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -191302,7 +191536,9 @@
         "stop_atr": 2.0,
         "timeframe": "H1"
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -191350,7 +191586,9 @@
         "side_mode": "fade",
         "stop_atr": 2.0
       },
-      "exec": "family_market"
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['delay', 'spread', 24], 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -191395,6 +191633,1206 @@
         "hold_bars": 4,
         "norm": 240,
         "rr": 1.5,
+        "side_mode": "fade",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.clock_transition.asia#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:36:41+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.clock_transition.asia#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "sleeve_id": "8b1e89b511395d466ed5",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 128,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "stamp_hour": 1
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.clock_transition.asia#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:36:42+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.clock_transition.asia#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+      "sleeve_id": "37b15fb53b3140f96fea",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 256,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "session": "asia",
+        "stamp_hour": 1
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.clock_transition.asia#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:36:44+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.clock_transition.asia#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "sleeve_id": "ea0789cf6b77816f54a6",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 512,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "stamp_hour": 1
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:36:45+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "d9768f87181ecf0c5711",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "abs",
+          [
+            "std",
+            [
+              "decay",
+              "spread",
+              3
+            ],
+            2
+          ]
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:36:47+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "f9ee21909313e1c2af84",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "abs",
+          [
+            "delta",
+            "spread",
+            5
+          ]
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.clock_transition.asia#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:36:48+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.clock_transition.asia#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+      "sleeve_id": "e73cc3c497db6c88ace2",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 1024,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "session": "asia",
+        "stamp_hour": 1
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:36:50+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "cedb39b9d886a8480e39",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "abs",
+          [
+            "std",
+            [
+              "decay",
+              "spread",
+              3
+            ],
+            3
+          ]
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.clock_transition.asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_stamp_hour=1",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:36:51+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.clock_transition.asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_stamp_hour=1",
+      "sleeve_id": "8db575d56965af454675",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 2048,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "regime": "month_end",
+        "stamp_hour": 1
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:36:53+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+      "sleeve_id": "494c5c475b2a9a436060",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 1,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "session": "asia",
+        "stamp_hour": 1
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:36:54+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "3d5e4cfffc900549e577",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "abs",
+          [
+            "std",
+            [
+              "decay",
+              "spread",
+              3
+            ],
+            2
+          ]
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.clock_transition.asia#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:36:55+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.clock_transition.asia#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "sleeve_id": "8c3951d01b6a58b7b018",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 256,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "stamp_hour": 1
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:36:57+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "57038ad80710ea41317c",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "abs",
+          [
+            "std",
+            [
+              "decay",
+              "spread",
+              3
+            ],
+            2
+          ]
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.clock_transition.asia#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:36:58+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.clock_transition.asia#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+      "sleeve_id": "c3d6288d000c7732b139",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 512,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "session": "asia",
+        "stamp_hour": 1
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:37:00+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.clock_transition.asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "sleeve_id": "cb6a016f9008950befd2",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 2,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "stamp_hour": 1
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.clock_transition.asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:37:03+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.clock_transition.asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+      "sleeve_id": "7356cb1550927dfdb24c",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 2048,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "session": "asia",
+        "stamp_hour": 1
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.clock_transition.asia#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:37:04+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.clock_transition.asia#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "sleeve_id": "2aafc7e6abf373ff593d",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 1024,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "stamp_hour": 1
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audnzd.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'audnzd|clock_transition|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:37:07+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "sleeve_id": "034638d0bf4ec08aad7a",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 1,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "stamp_hour": 1
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:37:10+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "ae5e585cf7dfb8f695be",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "abs",
+          [
+            "std",
+            [
+              "decay",
+              "spread",
+              3
+            ],
+            3
+          ]
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:37:12+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "3f40a4b208cf6ba5ce0b",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "abs",
+          [
+            "std",
+            [
+              "decay",
+              "spread",
+              3
+            ],
+            3
+          ]
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:41:56+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "f8e2d4b327844b9a1fff",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "delta",
+            [
+              "decay",
+              "spread",
+              3
+            ],
+            2
+          ]
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "fade",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['abs', 'spread']]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['abs', 'spread']]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['abs', 'spread']]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:41:59+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['abs', 'spread']]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "a9a378d77af2d874cd49",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "abs",
+            "spread"
+          ]
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "fade",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:42:01+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "128f6e3073b4615734dd",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "delta",
+            "spread",
+            8
+          ]
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "fade",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:42:02+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "aa1c9db03f158dac64e4",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "delta",
+          [
+            "neg",
+            "spread"
+          ],
+          8
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "fade",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:42:04+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "3677efc05e0a31aec5bc",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "delay",
+          "spread",
+          120
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['abs', 'spread']]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['abs', 'spread']]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['abs', 'spread']]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:42:11+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['abs', 'spread']]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "e30f36232185f808f276",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "abs",
+            "spread"
+          ]
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "fade",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
+    },
+    {
+      "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:46:22+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "633df3a039c68929b2a6",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "scale",
+            "spread",
+            240
+          ]
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "fade",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:46:24+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "b32b946ccd1ea7127d40",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "ts_backfill",
+            "spread",
+            3
+          ]
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "fade",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market"
+    },
+    {
+      "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"audnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'audnzd|formula|asia', 'audnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T15:46:25+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "1095cb213b00c51e4891",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "scale",
+            "spread",
+            240
+          ]
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
         "side_mode": "fade",
         "stop_atr": 2.0
       },
