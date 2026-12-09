@@ -185750,7 +185750,7 @@
       "restored_by": "heal_silent_demotions",
       "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
       "cost_hash": "52298727d1c8e600",
-      "cost_basis_source": "clock identity GBPJPY.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "cost_basis_source": "row",
       "artifact": {
         "version_hash": "bddd8adfee5f3061",
         "ok": true,
@@ -185934,12 +185934,57 @@
       "restored_by": "heal_silent_demotions",
       "restored_why": "demoted to STANDBY with no reason recorded on any of retire_reason, status_reason, reason, why, demoted_reason, retired_reason, gate_reason, demote_reason, standby_reason; a demotion that records nothing is not a verdict",
       "cost_hash": "52298727d1c8e600",
-      "cost_basis_source": "clock identity GBPJPY.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "cost_basis_source": "row",
       "artifact": {
         "version_hash": "26ed06c08eebff59",
         "ok": true,
         "problems": []
       }
+    },
+    {
+      "name": "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+      "symbol": "GBPJPY",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"gbpjpy.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"gbpjpy.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-09T03:18:46+00:00",
+      "shadow_exp": 0.2141154767918002,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "5fb92a7919057a76c651",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "sum",
+            "spread",
+            5
+          ]
+        ],
+        "hold_bars": 64,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "M30"
+      },
+      "exec": "family_market"
     }
   ]
 }

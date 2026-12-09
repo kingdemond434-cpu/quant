@@ -17,62 +17,89 @@
  "uptime_s": 42860.4,
  "last_sweep_ended_utc": "2026-12-09T02:54:36+00:00",
  "backoff_s": 15,
- "heartbeat_utc": "2026-12-09T03:05:30+00:00",
+ "heartbeat_utc": "2026-12-09T03:23:31+00:00",
  "sweep_phase": {
   "pid": 19416,
   "sweep_started_utc": "2026-12-09T02:57:27+00:00",
-  "phases": {},
-  "phase": "plan",
-  "phase_started_utc": "2026-12-09T02:57:27+00:00",
+  "phases": {
+   "plan": 1173.5,
+   "prewarm": 0.8
+  },
+  "phase": "build_shards",
+  "phase_started_utc": "2026-12-09T03:17:01+00:00",
   "plan_steps": {
    "lane_and_docket": 92.9,
    "docket_grouping": 150.3,
-   "gate0": 150.7
+   "gate0": 150.7,
+   "preflight": 239.4,
+   "cache_prune": 40.8,
+   "order": 416.6,
+   "yield_allocation": 82.8,
+   "prewarm": 0.8
   },
-  "plan_step": "preflight",
-  "plan_step_started_utc": "2026-12-09T03:04:00+00:00",
+  "plan_step": "dispatch",
+  "plan_step_started_utc": "2026-12-09T03:17:01+00:00",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 40,
+     "samples": 112,
      "top": [
       {
        "stack": "external_gauntlet.py:refill:4027 < external_gauntlet.py:iter_json_array:4061 < external_gauntlet.py:main:4104 < external_gauntlet.py:run_sharded:5969 < run_sharded_gauntlet.py:_sweep_logged:4435 < run_sharded_gauntlet.py:_sweep_once:4214",
        "n": 7,
-       "share": 0.175
+       "share": 0.062
       },
       {
        "stack": "external_gauntlet.py:refill:4027 < external_gauntlet.py:iter_json_array:4061 < external_gauntlet.py:main:4156 < external_gauntlet.py:run_sharded:5969 < run_sharded_gauntlet.py:_sweep_logged:4435 < run_sharded_gauntlet.py:_sweep_once:4214",
        "n": 5,
-       "share": 0.125
+       "share": 0.045
       },
       {
-       "stack": "__init__.py:exists:676 < external_gauntlet.py:_bars_for:524 < external_gauntlet.py:partition_at_economic_prior:1060 < external_gauntlet.py:main:4212 < external_gauntlet.py:run_sharded:5969 < run_sharded_gauntlet.py:_sweep_logged:4435",
-       "n": 2,
-       "share": 0.05
+       "stack": "novelty_gate.py:<genexpr>:294 < novelty_gate.py:_member:294 < novelty_gate.py:load:562 < novelty_gate.py:screen:747 < external_gauntlet.py:main:4483 < external_gauntlet.py:run_sharded:5969",
+       "n": 5,
+       "share": 0.045
       },
       {
-       "stack": "core.py:read:1585 < core.py:read_table:1959 < parquet.py:read:265 < parquet.py:read_parquet:669 < external_gauntlet.py:_bars_for:532 < external_gauntlet.py:partition_at_economic_prior:1060",
-       "n": 2,
-       "share": 0.05
+       "stack": "novelty_gate.py:_jsonl:221 < novelty_gate.py:load:557 < novelty_gate.py:screen:747 < external_gauntlet.py:main:4483 < external_gauntlet.py:run_sharded:5969 < run_sharded_gauntlet.py:_sweep_logged:4435",
+       "n": 5,
+       "share": 0.045
       },
       {
-       "stack": "decoder.py:raw_decode:361 < external_gauntlet.py:iter_json_array:4057 < external_gauntlet.py:main:4156 < external_gauntlet.py:run_sharded:5969 < run_sharded_gauntlet.py:_sweep_logged:4435 < run_sharded_gauntlet.py:_sweep_once:4214",
-       "n": 2,
-       "share": 0.05
+       "stack": "<string>:__init__:3 < novelty_gate.py:_member:303 < novelty_gate.py:load:562 < novelty_gate.py:screen:747 < external_gauntlet.py:main:4483 < external_gauntlet.py:run_sharded:5969",
+       "n": 4,
+       "share": 0.036
       }
      ],
      "process": {
-      "cpu_s": 220.5,
-      "page_faults": 8960918.0,
-      "read_bytes": 6982912629.0,
-      "write_bytes": 92359.0,
-      "sampled_s": 390.0,
-      "rss_mb_max": 3903.4,
-      "cpu_share_of_wall": 0.566
+      "cpu_s": 828.2,
+      "page_faults": 13223461.0,
+      "read_bytes": 9556557944.0,
+      "write_bytes": 86952362.0,
+      "sampled_s": 1110.0,
+      "rss_mb_max": 9174.3,
+      "cpu_share_of_wall": 0.746
+     }
+    },
+    "build_shards": {
+     "samples": 33,
+     "top": [
+      {
+       "stack": "threading.py:wait:373 < threading.py:wait:669 < _base.py:wait:299 < run_sharded_gauntlet.py:_admitted_wave:285 < run_sharded_gauntlet.py:dispatch:1545 < run_sharded_gauntlet.py:_timed_dispatch:4420",
+       "n": 33,
+       "share": 1.0
+      }
+     ],
+     "process": {
+      "cpu_s": 21.3,
+      "page_faults": 1191992.0,
+      "read_bytes": 4016.0,
+      "write_bytes": 29966.0,
+      "sampled_s": 320.0,
+      "rss_mb_max": 5234.4,
+      "cpu_share_of_wall": 0.067
      }
     }
    }
@@ -80,8 +107,24 @@
   "plan_counts": {
    "docket_rows": 1963764,
    "unique_cells": 1962783,
-   "gate0_advance": 1962525
+   "gate0_advance": 1962525,
+   "planned_cells": 30000
   },
-  "plan_last_marker": "Gate 0: 1962525 advance; 258 terminal reject (258 untradeable symbol, 0 no economic prior)"
+  "plan_last_marker": "SHARDED SWEEP: 30000 planned cell(s) across 15 shard(s)",
+  "shards": {
+   "phase": "build",
+   "total": 15,
+   "started": 9,
+   "done_ok": 0,
+   "failed": 1,
+   "retries": 0,
+   "running": 8,
+   "last_finish_epoch": 1796786314.0571394,
+   "last_finish_utc": "2026-12-09T03:18:34+00:00",
+   "longest_shard_s": null,
+   "seconds_since_last_finish": 297.7,
+   "stalled_hint": false,
+   "stalled_hint_authority": "report_only"
+  }
  }
 }
