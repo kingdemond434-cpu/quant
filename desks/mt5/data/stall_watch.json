@@ -1,61 +1,67 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "TASK CENSUS UNMEASURED: MT5-Hourly could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 474.1h old -- delivery is broken, the desk is not idle | unpushed local commits: 2119 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-09T00:07:13.3200448+01:00 SKIP: another state-sync pass held Global\\MT5-StateSync-v1 for the full 2 min; this pass yields",
                     "ALERTS NOT ARMED: STALLED pages reach no one"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-
+                  "external_gauntlet.tree2.26560":  {
+                                                        "cpu":  640.59375,
+                                                        "at":  "2026-12-09T01:20:58.3715996+01:00"
+                                                    },
+                  "shadow_cycle.tree2.22760":  {
+                                                   "cpu":  36.828125,
+                                                   "at":  "2026-12-09T01:20:58.3715996+01:00"
+                                               }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  201.6,
+    "free_gb":  196.6,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  44464,
+                   "free_phys_mb":  11762,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  31736,
-                                          "name":  "breadth_sweep.py",
-                                          "commit_mb":  9061,
-                                          "rss_mb":  200
-                                      },
-                                      {
-                                          "pid":  22900,
-                                          "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  8996,
-                                          "rss_mb":  8691
-                                      },
-                                      {
-                                          "pid":  11220,
-                                          "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  5322,
-                                          "rss_mb":  4141
-                                      },
-                                      {
-                                          "pid":  1976,
-                                          "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  5145,
-                                          "rss_mb":  3922
+                                          "pid":  33968,
+                                          "name":  "pf_allocator.py",
+                                          "commit_mb":  40615,
+                                          "rss_mb":  18351
                                       },
                                       {
                                           "pid":  36464,
                                           "name":  "merge_hypotheses.py",
-                                          "commit_mb":  4389,
-                                          "rss_mb":  3953
+                                          "commit_mb":  24874,
+                                          "rss_mb":  19802
                                       },
                                       {
-                                          "pid":  18824,
-                                          "name":  "kelly_survival.py",
-                                          "commit_mb":  3944,
-                                          "rss_mb":  2650
+                                          "pid":  22900,
+                                          "name":  "prop_challenge_allocator.py",
+                                          "commit_mb":  10909,
+                                          "rss_mb":  4112
+                                      },
+                                      {
+                                          "pid":  31736,
+                                          "name":  "breadth_sweep.py",
+                                          "commit_mb":  9061,
+                                          "rss_mb":  0
+                                      },
+                                      {
+                                          "pid":  1976,
+                                          "name":  "run_sharded_gauntlet.py",
+                                          "commit_mb":  6427,
+                                          "rss_mb":  154
+                                      },
+                                      {
+                                          "pid":  34044,
+                                          "name":  "warm_gauntlet_cache.py",
+                                          "commit_mb":  5320,
+                                          "rss_mb":  4036
                                       }
                                   ],
-                   "free_commit_mb":  114339
+                   "free_commit_mb":  48256
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-08T23:51:15.3106375Z"
+    "checked_at":  "2026-12-09T00:21:59.4344788Z"
 }
