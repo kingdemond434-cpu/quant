@@ -13715,13 +13715,13 @@
         "direction": "family returns list[Signal]; each signal carries its own side, so no direction is assumed by this row"
       },
       "admission": {
-        "status": "STANDBY",
+        "status": "UNMEASURED",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.0,
-        "joined": "joined on 'audcad|asia' (different mechanism: not a reading for this sleeve)",
-        "why": "standby on the current reading -- the only allocator row on 'audcad|asia' prices 'dav_supertrend_trail', not 'cross_asset_residual'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audcad_cross_asset_residual_asia_p_8f98bdb5772bb551', 'audcad|cross_asset_residual|asia', 'audcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audcad_cross_asset_residual_asia_p_8f98bdb5772bb551', 'audcad|cross_asset_residual|asia', 'audcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
       "admit_streak": 0,
       "canonical_identity": "audcad|cross_asset_residual|asia",
@@ -13789,13 +13789,13 @@
         "direction": "family returns list[Signal]; each signal carries its own side, so no direction is assumed by this row"
       },
       "admission": {
-        "status": "STANDBY",
+        "status": "UNMEASURED",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.0,
-        "joined": "joined on 'audcad|asia' (different mechanism: not a reading for this sleeve)",
-        "why": "standby on the current reading -- the only allocator row on 'audcad|asia' prices 'dav_supertrend_trail', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audcad_clock_transition_asia_p_caebb3dcbda3756e', 'audcad|clock_transition|asia', 'audcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audcad_clock_transition_asia_p_caebb3dcbda3756e', 'audcad|clock_transition|asia', 'audcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
       "admit_streak": 0,
       "canonical_identity": "audcad|clock_transition|asia",
@@ -62020,13 +62020,13 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "STANDBY",
+        "status": "UNMEASURED",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.0,
-        "joined": "joined on 'audcad|asia' (different mechanism: not a reading for this sleeve)",
-        "why": "standby on the current reading -- the only allocator row on 'audcad|asia' prices 'dav_supertrend_trail', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audcad.clock_transition.asia@m30#label=tokyo_open_side=1_stamp_hour=0', 'audcad|clock_transition|asia', 'audcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audcad.clock_transition.asia@m30#label=tokyo_open_side=1_stamp_hour=0', 'audcad|clock_transition|asia', 'audcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
       "status": "STANDBY",
       "promoted_at": "2026-12-02T21:58:17+00:00",
@@ -62921,13 +62921,13 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "STANDBY",
+        "status": "UNMEASURED",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.0,
-        "joined": "joined on 'audcad|asia' (different mechanism: not a reading for this sleeve)",
-        "why": "standby on the current reading -- the only allocator row on 'audcad|asia' prices 'dav_supertrend_trail', not 'overnight_gap_decay'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audcad.overnight_gap_decay.asia#representation=price_only', 'audcad|overnight_gap_decay|asia', 'audcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audcad.overnight_gap_decay.asia#representation=price_only', 'audcad|overnight_gap_decay|asia', 'audcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
       "status": "STANDBY",
       "promoted_at": "2026-12-02T21:58:50+00:00",
@@ -64194,13 +64194,13 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "STANDBY",
+        "status": "UNMEASURED",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.0,
-        "joined": "joined on 'audcad|asia' (different mechanism: not a reading for this sleeve)",
-        "why": "standby on the current reading -- the only allocator row on 'audcad|asia' prices 'dav_supertrend_trail', not 'exit_operated'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audcad.exit_operated.asia#base_family=overnight_gap_decay_base_params={}_exit_on_anchor_flip=false_expansion_mult=1.25', 'audcad|exit_operated|asia', 'audcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audcad.exit_operated.asia#base_family=overnight_gap_decay_base_params={}_exit_on_anchor_flip=false_expansion_mult=1.25', 'audcad|exit_operated|asia', 'audcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
       "status": "STANDBY",
       "promoted_at": "2026-12-02T21:59:18+00:00",
@@ -80715,13 +80715,13 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "STANDBY",
+        "status": "UNMEASURED",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.0,
-        "joined": "joined on 'audcad|asia' (different mechanism: not a reading for this sleeve)",
-        "why": "standby on the current reading -- the only allocator row on 'audcad|asia' prices 'dav_supertrend_trail', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"audcad.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['max', ['mean', 'spread', 8], 48]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'audcad|formula|asia', 'audcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"audcad.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['max', ['mean', 'spread', 8], 48]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'audcad|formula|asia', 'audcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
       "status": "STANDBY",
       "promoted_at": "2026-12-02T22:04:49+00:00",
@@ -82680,13 +82680,13 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "STANDBY",
+        "status": "UNMEASURED",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.0,
-        "joined": "joined on 'audcad|asia' (different mechanism: not a reading for this sleeve)",
-        "why": "standby on the current reading -- the only allocator row on 'audcad|asia' prices 'dav_supertrend_trail', not 'entry_conditioned'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audcad.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=gbpnok', 'audcad|entry_conditioned|asia', 'audcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audcad.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=gbpnok', 'audcad|entry_conditioned|asia', 'audcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
       "status": "STANDBY",
       "promoted_at": "2026-12-02T22:05:55+00:00",
@@ -82908,13 +82908,13 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "STANDBY",
+        "status": "UNMEASURED",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.0,
-        "joined": "joined on 'audcad|asia' (different mechanism: not a reading for this sleeve)",
-        "why": "standby on the current reading -- the only allocator row on 'audcad|asia' prices 'dav_supertrend_trail', not 'mass_screen_clock'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['audcad.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1', 'audcad|mass_screen_clock|asia', 'audcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['audcad.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1', 'audcad|mass_screen_clock|asia', 'audcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
       "status": "STANDBY",
       "promoted_at": "2026-12-02T22:05:59+00:00",
@@ -111577,11 +111577,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:24:58+00:00",
@@ -111629,11 +111629,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:24:59+00:00",
@@ -111681,11 +111681,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:25:01+00:00",
@@ -111732,11 +111732,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:25:04+00:00",
@@ -111785,11 +111785,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:25:08+00:00",
@@ -111837,11 +111837,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:25:10+00:00",
@@ -111889,11 +111889,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:25:22+00:00",
@@ -111940,11 +111940,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:25:25+00:00",
@@ -112151,11 +112151,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:35:05+00:00",
@@ -112203,11 +112203,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:35:07+00:00",
@@ -112254,11 +112254,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:35:08+00:00",
@@ -112357,11 +112357,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:35:10+00:00",
@@ -112408,11 +112408,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:35:12+00:00",
@@ -112456,11 +112456,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:35:14+00:00",
@@ -112507,11 +112507,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:35:17+00:00",
@@ -112712,11 +112712,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:35:26+00:00",
@@ -113074,11 +113074,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:35:35+00:00",
@@ -113126,11 +113126,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:35:36+00:00",
@@ -113178,11 +113178,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:35:37+00:00",
@@ -113283,11 +113283,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:35:42+00:00",
@@ -113334,11 +113334,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:35:45+00:00",
@@ -113436,11 +113436,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:35:50+00:00",
@@ -113487,11 +113487,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T21:35:52+00:00",
@@ -113987,18 +113987,18 @@
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
       "symbol": "NZDCHF",
       "lot": "auto_ramp",
-      "risk_frac": 0.019759,
+      "risk_frac": 0.024381,
       "risk_frac_source": "allocator_marginal",
       "admission": {
         "status": "LIVE",
-        "risk_frac": 0.019759,
+        "risk_frac": 0.024381,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.019759,
+        "heat_earned": 0.024381,
         "joined": "joined on 'nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0' (funded book)",
-        "allocator_heat": 0.019759,
+        "allocator_heat": 0.024381,
         "written_at_promoter_ceiling": false,
-        "why": "already funded by the allocator at 1.98% heat; the allocator's current solve gives this sleeve 1.98% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0' (funded book))"
+        "why": "already funded by the allocator at 2.44% heat; the allocator's current solve gives this sleeve 2.44% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-05T22:37:06+00:00",
@@ -115592,16 +115592,16 @@
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
       "symbol": "NZDCHF",
       "lot": "auto_ramp",
-      "risk_frac": 0.017511,
+      "risk_frac": 0.017502,
       "risk_frac_source": "allocator_marginal",
       "admission": {
         "status": "LIVE",
-        "risk_frac": 0.017511,
+        "risk_frac": 0.017502,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.017511,
+        "heat_earned": 0.017502,
         "joined": "joined on \"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book)",
-        "allocator_heat": 0.017511,
+        "allocator_heat": 0.017502,
         "written_at_promoter_ceiling": false,
         "why": "already funded by the allocator at 1.75% heat; the allocator's current solve gives this sleeve 1.75% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book))"
       },
@@ -115799,11 +115799,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.032954,
+        "heat_earned": 0.030674,
         "joined": "joined on \"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book)",
-        "allocator_heat": 0.032954,
+        "allocator_heat": 0.030674,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 3.30% heat; the allocator's current solve gives this sleeve 3.30% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book))"
+        "why": "already funded by the allocator at 3.07% heat; the allocator's current solve gives this sleeve 3.07% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T09:57:44+00:00",
@@ -115994,18 +115994,18 @@
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
       "symbol": "NZDCHF",
       "lot": "auto_ramp",
-      "risk_frac": 0.022137,
+      "risk_frac": 0.03,
       "risk_frac_source": "allocator_marginal",
       "admission": {
         "status": "LIVE",
-        "risk_frac": 0.022137,
+        "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.022137,
+        "heat_earned": 0.032293,
         "joined": "joined on \"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book)",
-        "allocator_heat": 0.022137,
-        "written_at_promoter_ceiling": false,
-        "why": "already funded by the allocator at 2.21% heat; the allocator's current solve gives this sleeve 2.21% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book))"
+        "allocator_heat": 0.032293,
+        "written_at_promoter_ceiling": true,
+        "why": "already funded by the allocator at 3.23% heat; the allocator's current solve gives this sleeve 3.23% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T09:57:48+00:00",
@@ -116458,11 +116458,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T10:16:37+00:00",
@@ -116742,18 +116742,18 @@
       "name": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=4_hour=19_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
       "symbol": "NZDCHF",
       "lot": "auto_ramp",
-      "risk_frac": 0.028453,
+      "risk_frac": 0.03,
       "risk_frac_source": "allocator_marginal",
       "admission": {
         "status": "LIVE",
-        "risk_frac": 0.028453,
+        "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.028453,
+        "heat_earned": 0.031505,
         "joined": "joined on 'nzdchf.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=4_hour=19_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1' (funded book)",
-        "allocator_heat": 0.028453,
-        "written_at_promoter_ceiling": false,
-        "why": "already funded by the allocator at 2.85% heat; the allocator's current solve gives this sleeve 2.85% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=4_hour=19_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1' (funded book))"
+        "allocator_heat": 0.031505,
+        "written_at_promoter_ceiling": true,
+        "why": "already funded by the allocator at 3.15% heat; the allocator's current solve gives this sleeve 3.15% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=4_hour=19_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T10:16:47+00:00",
@@ -117184,11 +117184,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T10:44:53+00:00",
@@ -117236,11 +117236,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T10:44:54+00:00",
@@ -117289,11 +117289,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T10:44:55+00:00",
@@ -117342,11 +117342,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T10:44:56+00:00",
@@ -117395,11 +117395,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T10:44:57+00:00",
@@ -117495,11 +117495,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T10:44:59+00:00",
@@ -117548,11 +117548,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T10:45:01+00:00",
@@ -118551,11 +118551,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T12:12:57+00:00",
@@ -118604,11 +118604,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T12:12:59+00:00",
@@ -118656,11 +118656,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T12:13:00+00:00",
@@ -118708,11 +118708,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T12:13:03+00:00",
@@ -118761,11 +118761,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T12:13:04+00:00",
@@ -118814,11 +118814,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T12:13:06+00:00",
@@ -119015,11 +119015,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T12:17:52+00:00",
@@ -119067,11 +119067,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T12:17:54+00:00",
@@ -119120,11 +119120,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T12:17:55+00:00",
@@ -119172,11 +119172,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T12:17:56+00:00",
@@ -119225,11 +119225,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T12:17:57+00:00",
@@ -119277,11 +119277,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T12:17:59+00:00",
@@ -119393,11 +119393,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T12:18:01+00:00",
@@ -119446,11 +119446,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T12:18:03+00:00",
@@ -119498,11 +119498,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T12:18:05+00:00",
@@ -119551,11 +119551,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T12:18:06+00:00",
@@ -119604,11 +119604,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T12:18:07+00:00",
@@ -119657,11 +119657,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T12:18:09+00:00",
@@ -119709,11 +119709,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T12:18:10+00:00",
@@ -119762,11 +119762,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T12:18:12+00:00",
@@ -124760,15 +124760,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-06T14:49:25+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -124803,7 +124803,9 @@
       "admit_streak": 0,
       "admit_scan": "2026-12-08T18:25:24.121692+00:00",
       "canonical_identity": "gbpjpy|clock_transition|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "GBPAUD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
@@ -125068,15 +125070,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-06T14:49:51+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -125111,7 +125113,9 @@
       "admit_streak": 0,
       "admit_scan": "2026-12-08T18:25:24.121692+00:00",
       "canonical_identity": "gbpjpy|clock_transition|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "GBPCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
@@ -126182,15 +126186,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-06T15:06:42+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -126225,7 +126229,9 @@
       "admit_streak": 0,
       "admit_scan": "2026-12-08T18:25:24.121692+00:00",
       "canonical_identity": "gbpjpy|clock_transition|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "GBPJPY.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1",
@@ -126234,15 +126240,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-06T15:06:43+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -126277,7 +126283,9 @@
       "admit_streak": 0,
       "admit_scan": "2026-12-08T18:25:24.121692+00:00",
       "canonical_identity": "gbpjpy|clock_transition|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "GBPJPY.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1",
@@ -126286,15 +126294,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-06T15:06:45+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -126329,7 +126337,9 @@
       "admit_streak": 0,
       "admit_scan": "2026-12-08T18:25:24.121692+00:00",
       "canonical_identity": "gbpjpy|clock_transition|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "GBPJPY.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
@@ -126338,15 +126348,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-06T15:06:46+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -126380,7 +126390,9 @@
       "admit_streak": 0,
       "admit_scan": "2026-12-08T18:25:24.121692+00:00",
       "canonical_identity": "gbpjpy|clock_transition|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
@@ -128850,11 +128862,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T16:33:44+00:00",
@@ -128952,11 +128964,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T16:33:46+00:00",
@@ -129005,11 +129017,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T16:37:26+00:00",
@@ -129058,11 +129070,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T16:37:27+00:00",
@@ -129111,11 +129123,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T16:37:28+00:00",
@@ -129163,11 +129175,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T16:37:30+00:00",
@@ -129215,11 +129227,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T16:37:31+00:00",
@@ -129268,11 +129280,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T16:37:33+00:00",
@@ -129320,11 +129332,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T16:37:34+00:00",
@@ -129373,11 +129385,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T16:37:35+00:00",
@@ -129426,11 +129438,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T16:37:37+00:00",
@@ -129478,11 +129490,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T16:37:38+00:00",
@@ -129531,11 +129543,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T16:37:39+00:00",
@@ -129583,11 +129595,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T16:37:40+00:00",
@@ -129636,11 +129648,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T16:37:41+00:00",
@@ -129688,11 +129700,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T16:37:42+00:00",
@@ -129740,11 +129752,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T16:37:43+00:00",
@@ -129793,11 +129805,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T16:37:44+00:00",
@@ -129845,11 +129857,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T16:37:45+00:00",
@@ -129897,11 +129909,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T16:37:46+00:00",
@@ -129949,11 +129961,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T16:37:47+00:00",
@@ -131551,11 +131563,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T20:49:02+00:00",
@@ -131605,11 +131617,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T20:49:03+00:00",
@@ -131659,11 +131671,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T20:49:04+00:00",
@@ -132508,11 +132520,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-06T22:45:36+00:00",
@@ -149887,18 +149899,18 @@
       "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
       "symbol": "NZDCHF",
       "lot": "auto_ramp",
-      "risk_frac": 0.023085,
+      "risk_frac": 0.024583,
       "risk_frac_source": "allocator_marginal",
       "admission": {
         "status": "LIVE",
-        "risk_frac": 0.023085,
+        "risk_frac": 0.024583,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.023085,
+        "heat_earned": 0.024583,
         "joined": "joined on \"nzdchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book)",
-        "allocator_heat": 0.023085,
+        "allocator_heat": 0.024583,
         "written_at_promoter_ceiling": false,
-        "why": "already funded by the allocator at 2.31% heat; the allocator's current solve gives this sleeve 2.31% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book))"
+        "why": "already funded by the allocator at 2.46% heat; the allocator's current solve gives this sleeve 2.46% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-07T03:02:55+00:00",
@@ -149952,18 +149964,18 @@
       "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
       "symbol": "NZDCHF",
       "lot": "auto_ramp",
-      "risk_frac": 0.000872,
+      "risk_frac": 0.000337,
       "risk_frac_source": "allocator_marginal",
       "admission": {
         "status": "LIVE",
-        "risk_frac": 0.000872,
+        "risk_frac": 0.000337,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.000872,
+        "heat_earned": 0.000337,
         "joined": "joined on \"nzdchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (funded book)",
-        "allocator_heat": 0.000872,
+        "allocator_heat": 0.000337,
         "written_at_promoter_ceiling": false,
-        "why": "already funded by the allocator at 0.09% heat; the allocator's current solve gives this sleeve 0.09% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (funded book))"
+        "why": "already funded by the allocator at 0.03% heat; the allocator's current solve gives this sleeve 0.03% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-07T03:02:56+00:00",
@@ -150206,18 +150218,18 @@
       "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
       "symbol": "NZDCHF",
       "lot": "auto_ramp",
-      "risk_frac": 0.011963,
+      "risk_frac": 0.009589,
       "risk_frac_source": "allocator_marginal",
       "admission": {
         "status": "LIVE",
-        "risk_frac": 0.011963,
+        "risk_frac": 0.009589,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.011963,
+        "heat_earned": 0.009589,
         "joined": "joined on \"nzdchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book)",
-        "allocator_heat": 0.011963,
+        "allocator_heat": 0.009589,
         "written_at_promoter_ceiling": false,
-        "why": "already funded by the allocator at 1.20% heat; the allocator's current solve gives this sleeve 1.20% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book))"
+        "why": "already funded by the allocator at 0.96% heat; the allocator's current solve gives this sleeve 0.96% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-07T03:03:19+00:00",
@@ -171287,15 +171299,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of [\"gbpjpy.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 3]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of [\"gbpjpy.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 3]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-07T22:07:10+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -171340,7 +171352,9 @@
       "admit_streak": 0,
       "admit_scan": "2026-12-08T18:25:24.121692+00:00",
       "canonical_identity": "gbpjpy|formula|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -171411,15 +171425,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m30#hold_bars=2_label=tokyo_open_lead_bars=2_mode=out_of_representation=price_only_session=asia_side=1_stamp_hour=0', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m30#hold_bars=2_label=tokyo_open_lead_bars=2_mode=out_of_representation=price_only_session=asia_side=1_stamp_hour=0', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-07T22:07:15+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -171455,7 +171469,9 @@
       "admit_streak": 0,
       "admit_scan": "2026-12-08T18:25:24.121692+00:00",
       "canonical_identity": "gbpjpy|clock_transition|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "GBPJPY.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
@@ -171464,15 +171480,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-07T22:07:17+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -171507,7 +171523,9 @@
       "admit_streak": 0,
       "admit_scan": "2026-12-08T18:25:24.121692+00:00",
       "canonical_identity": "gbpjpy|clock_transition|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "GBPJPY.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
@@ -171516,15 +171534,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-07T22:07:20+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -171559,7 +171577,9 @@
       "admit_streak": 0,
       "admit_scan": "2026-12-08T18:25:24.121692+00:00",
       "canonical_identity": "gbpjpy|clock_transition|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -181927,15 +181947,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of ['gbpjpy.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of ['gbpjpy.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-08T16:13:38+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -181969,7 +181989,9 @@
       "admit_streak": 0,
       "admit_scan": "2026-12-08T18:25:24.121692+00:00",
       "canonical_identity": "gbpjpy|clock_transition|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "GBPJPY.clock_transition.asia#entry_timing=delayed_execution_style=market_label=broker_rollover_representation=event_stamp_hour=23",
@@ -182493,15 +182515,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-08T16:56:54+00:00",
       "shadow_exp": -0.059953006665242184,
       "family": "formula",
@@ -182543,7 +182565,9 @@
       "admit_streak": 0,
       "admit_scan": "2026-12-08T18:25:24.121692+00:00",
       "canonical_identity": "gbpjpy|formula|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -182552,15 +182576,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-08T16:56:55+00:00",
       "shadow_exp": -0.07594423199241283,
       "family": "formula",
@@ -182602,7 +182626,9 @@
       "admit_streak": 0,
       "admit_scan": "2026-12-08T18:25:24.121692+00:00",
       "canonical_identity": "gbpjpy|formula|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -182611,15 +182637,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-08T17:08:16+00:00",
       "shadow_exp": -0.03378417090717353,
       "family": "formula",
@@ -182665,7 +182691,9 @@
       "admit_streak": 0,
       "admit_scan": "2026-12-08T18:25:24.121692+00:00",
       "canonical_identity": "gbpjpy|formula|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -182674,15 +182702,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-08T17:08:24+00:00",
       "shadow_exp": -0.024939119511499026,
       "family": "formula",
@@ -182728,7 +182756,9 @@
       "admit_streak": 0,
       "admit_scan": "2026-12-08T18:25:24.121692+00:00",
       "canonical_identity": "gbpjpy|formula|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -182737,15 +182767,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-08T17:08:27+00:00",
       "shadow_exp": -0.28316503367641194,
       "family": "formula",
@@ -182791,7 +182821,9 @@
       "admit_streak": 0,
       "admit_scan": "2026-12-08T18:25:24.121692+00:00",
       "canonical_identity": "gbpjpy|formula|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -182805,8 +182837,8 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
-        "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+        "joined": "joined on \"audchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
+        "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "status": "STANDBY",
       "promoted_at": "2026-12-08T20:01:58+00:00",
@@ -183912,15 +183944,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-08T21:33:39+00:00",
       "shadow_exp": -0.03378417090717353,
       "family": "formula",
@@ -183963,7 +183995,9 @@
         "version_hash": "547fc8d837526874",
         "ok": true,
         "problems": []
-      }
+      },
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -183972,15 +184006,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-08T21:33:48+00:00",
       "shadow_exp": -0.045672576415826394,
       "family": "formula",
@@ -184023,7 +184057,9 @@
         "version_hash": "1229da69146b62f7",
         "ok": true,
         "problems": []
-      }
+      },
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "NZDCHF.lead_lag.asia@M30#direction=opposite_driver_symbol=CADCHF_hold_bars=2_lag=3_representation=cross_asset_session=asia",
@@ -184072,15 +184108,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 2], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 2], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-08T22:14:05+00:00",
       "shadow_exp": -0.28316503367641194,
       "family": "formula",
@@ -184123,7 +184159,9 @@
         "version_hash": "f5a46858750034d5",
         "ok": true,
         "problems": []
-      }
+      },
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -184132,15 +184170,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-08T22:14:07+00:00",
       "shadow_exp": -0.28316503367641194,
       "family": "formula",
@@ -184182,7 +184220,9 @@
         "version_hash": "f67b7ada67ac1da7",
         "ok": true,
         "problems": []
-      }
+      },
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "AUDCHF.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_stamp_hour=1",
@@ -184196,8 +184236,8 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
-        "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'joint_genome', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+        "joined": "joined on 'audchf.clock_transition.asia@m30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_stamp_hour=1' (zeroed by this solve)",
+        "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "status": "STANDBY",
       "promoted_at": "2026-12-08T23:24:51+00:00",
@@ -184399,8 +184439,8 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
-        "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'joint_genome', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+        "joined": "joined on 'audchf.clock_transition.asia@m30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1' (zeroed by this solve)",
+        "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "status": "STANDBY",
       "promoted_at": "2026-12-08T23:58:44+00:00",
@@ -184498,8 +184538,8 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'audcad|asia' (different mechanism: not a reading for this sleeve)",
-        "why": "standby on the current reading -- the only allocator row on 'audcad|asia' prices 'dav_supertrend_trail', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+        "joined": "joined on 'audcad.clock_transition.asia@m30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1' (zeroed by this solve)",
+        "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "status": "STANDBY",
       "promoted_at": "2026-12-08T23:58:50+00:00",
@@ -184538,8 +184578,8 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'audcad|asia' (different mechanism: not a reading for this sleeve)",
-        "why": "standby on the current reading -- the only allocator row on 'audcad|asia' prices 'dav_supertrend_trail', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+        "joined": "joined on 'audcad.clock_transition.asia@m30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1' (zeroed by this solve)",
+        "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "status": "STANDBY",
       "promoted_at": "2026-12-08T23:58:54+00:00",
@@ -184573,15 +184613,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-09T00:18:41+00:00",
       "shadow_exp": 0.09166373473889042,
       "family": "formula",
@@ -184624,7 +184664,9 @@
         "version_hash": "abdc7a1fa84e76bf",
         "ok": true,
         "problems": []
-      }
+      },
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -184633,15 +184675,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-09T00:18:43+00:00",
       "shadow_exp": 0.10222339195333509,
       "family": "formula",
@@ -184684,7 +184726,9 @@
         "version_hash": "5f84792ccc5dd9ba",
         "ok": true,
         "problems": []
-      }
+      },
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "XAUUSD.exogenous_conditioner.asia@M15#signal=tff_other_rept_net_oi_pct_source=cot_ust10y_transform=level_z",
@@ -184805,11 +184849,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-09T00:19:11+00:00",
@@ -185355,11 +185399,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-09T00:19:29+00:00",
@@ -185405,11 +185449,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.090595,
+        "heat_earned": 0.09766,
         "joined": "joined on 'nzdchf|clock_transition|asia' (funded book)",
-        "allocator_heat": 0.090595,
+        "allocator_heat": 0.09766,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 9.06% heat; the allocator's current solve gives this sleeve 9.06% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
+        "why": "already funded by the allocator at 9.77% heat; the allocator's current solve gives this sleeve 9.77% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf|clock_transition|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-09T00:19:32+00:00",
@@ -185512,8 +185556,8 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'cadjpy|asia' (different mechanism: not a reading for this sleeve)",
-        "why": "standby on the current reading -- the only allocator row on 'cadjpy|asia' prices 'joint_genome', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+        "joined": "joined on 'cadjpy.clock_transition.asia@m30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1' (zeroed by this solve)",
+        "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "status": "STANDBY",
       "promoted_at": "2026-12-09T00:19:36+00:00",
@@ -185547,15 +185591,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of [\"gbpjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-09T00:26:45+00:00",
       "shadow_exp": -0.28316503367641194,
       "family": "formula",
@@ -185598,7 +185642,9 @@
         "version_hash": "08b0d7129c531bf9",
         "ok": true,
         "problems": []
-      }
+      },
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "AUDCHF.overnight_gap_decay.asia#session=overlap",
@@ -185612,8 +185658,8 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
-        "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'joint_genome', not 'overnight_gap_decay'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+        "joined": "joined on 'audchf.overnight_gap_decay.asia#session=overlap' (zeroed by this solve)",
+        "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "status": "STANDBY",
       "promoted_at": "2026-12-09T01:12:58+00:00",
@@ -185644,8 +185690,8 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
-        "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'joint_genome', not 'overnight_gap_decay'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+        "joined": "joined on 'audchf.overnight_gap_decay.asia#representation=price_only_session=overlap' (zeroed by this solve)",
+        "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "status": "STANDBY",
       "promoted_at": "2026-12-09T01:17:01+00:00",
@@ -185677,7 +185723,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpjpy|mass_screen_clock|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpjpy.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=0' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "status": "STANDBY",
@@ -185717,15 +185763,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-09T01:35:28+00:00",
       "shadow_exp": 0.11133851880926424,
       "family": "clock_transition",
@@ -185756,7 +185802,9 @@
         "version_hash": "bddd8adfee5f3061",
         "ok": true,
         "problems": []
-      }
+      },
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "GBPJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=1",
@@ -185770,8 +185818,8 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpjpy|mass_screen_clock|asia' (zeroed by this solve)",
-        "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'mass_screen_clock'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
       "status": "STANDBY",
       "promoted_at": "2026-12-09T01:35:32+00:00",
@@ -185815,7 +185863,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpjpy|mass_screen_clock|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpjpy.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "status": "STANDBY",
@@ -185860,7 +185908,7 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpjpy|mass_screen_clock|asia' (zeroed by this solve)",
+        "joined": "joined on 'gbpjpy.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "status": "STANDBY",
@@ -185901,15 +185949,15 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of ['gbpjpy.clock_transition.asia@m30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'gbpjpy|clock_transition|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpjpy|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "LIVE",
+      "status": "STANDBY",
       "promoted_at": "2026-12-09T01:35:46+00:00",
       "shadow_exp": 0.11133851880926424,
       "family": "clock_transition",
@@ -185940,7 +185988,9 @@
         "version_hash": "26ed06c08eebff59",
         "ok": true,
         "problems": []
-      }
+      },
+      "demoted_at": "2026-12-09T07:24:36+00:00",
+      "demote_reason": "standby on the current reading -- the only allocator row on 'gbpjpy|asia' prices 'entry_conditioned', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
     },
     {
       "name": "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -185949,13 +185999,13 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of [\"gbpjpy.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of [\"gbpjpy.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\", 'gbpjpy|formula|asia', 'gbpjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on \"gbpjpy.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
+        "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "status": "STANDBY",
       "promoted_at": "2026-12-09T03:18:46+00:00",
@@ -186135,12 +186185,14 @@
       "window": "asia",
       "state": null,
       "cost_hash": "e37fbba9dc9d12e0",
-      "cost_basis_source": "clock identity XAUUSD.asia#session=asia_vol_filter=high",
+      "cost_basis_source": "row",
       "artifact": {
         "version_hash": "613a51184fdbd40c",
         "ok": true,
         "problems": []
-      }
+      },
+      "admit_streak": 0,
+      "admit_scan": "2026-12-08T18:25:24.121692+00:00"
     }
   ]
 }
