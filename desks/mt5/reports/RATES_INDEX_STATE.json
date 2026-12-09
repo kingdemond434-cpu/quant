@@ -2,33 +2,22 @@
  "artifact": "RATES_INDEX_STATE",
  "schema_version": 2,
  "report_only": true,
- "generated_at": "2026-12-08T02:32:19.802095+00:00",
- "as_of": "2026-12-08",
+ "generated_at": "2026-12-09T21:32:02.306815+00:00",
+ "as_of": "2026-12-09",
  "source": "desks/mt5/research/rates_index_state.py",
  "idea_queue_row": 206,
- "status": "UNMEASURED",
+ "status": "PARTIAL",
  "hard_stop": null,
  "sources": {
   "treasury_nominal": {
-   "status": "UNMEASURED",
-   "why": "terms not PERMITTED by the desk terms ledger for home.treasury.gov; not fetched (fail closed)",
-   "hosts": [
-    "home.treasury.gov"
-   ]
+   "status": "MEASURED"
   },
   "treasury_real": {
-   "status": "UNMEASURED",
-   "why": "terms not PERMITTED by the desk terms ledger for home.treasury.gov; not fetched (fail closed)",
-   "hosts": [
-    "home.treasury.gov"
-   ]
+   "status": "MEASURED"
   },
   "nyfed_acm": {
    "status": "UNMEASURED",
-   "why": "terms not PERMITTED by the desk terms ledger for www.newyorkfed.org; not fetched (fail closed)",
-   "hosts": [
-    "www.newyorkfed.org"
-   ]
+   "why": "www.newyorkfed.org parse failed: Error"
   }
  },
  "missed_growth": [],
@@ -38,39 +27,75 @@
  "stale_after_business_days": 5,
  "metrics": {
   "curve_level_10y": {
-   "status": "UNMEASURED",
-   "value": "UNMEASURED",
-   "why": "UST10Y: terms not PERMITTED by the desk terms ledger for home.treasury.gov; not fetched (fail closed)"
+   "status": "MEASURED",
+   "value": 4.92,
+   "series": "UST10Y",
+   "freshness": {
+    "obs_date": "2026-12-09",
+    "known_at": "2026-12-09",
+    "age_business_days": 0,
+    "status": "MEASURED"
+   }
   },
   "curve_level_2y": {
-   "status": "UNMEASURED",
-   "value": "UNMEASURED",
-   "why": "UST2Y: terms not PERMITTED by the desk terms ledger for home.treasury.gov; not fetched (fail closed)"
+   "status": "MEASURED",
+   "value": 4.78,
+   "series": "UST2Y",
+   "freshness": {
+    "obs_date": "2026-12-09",
+    "known_at": "2026-12-09",
+    "age_business_days": 0,
+    "status": "MEASURED"
+   }
   },
   "curve_slope_10y2y": {
-   "status": "UNMEASURED",
-   "value": "UNMEASURED",
-   "why": "UST10Y - UST2Y: UST10Y missing"
+   "status": "MEASURED",
+   "value": 0.14,
+   "formula": "UST10Y - UST2Y",
+   "freshness": {
+    "obs_date": "2026-12-09",
+    "known_at": "2026-12-09",
+    "age_business_days": 0,
+    "status": "MEASURED"
+   }
   },
   "curve_curvature_2s5s10s": {
-   "status": "UNMEASURED",
-   "value": "UNMEASURED",
-   "why": "2 x UST5Y - UST2Y - UST10Y: UST2Y missing"
+   "status": "MEASURED",
+   "value": -0.14,
+   "formula": "2 x UST5Y - UST2Y - UST10Y",
+   "freshness": {
+    "obs_date": "2026-12-09",
+    "known_at": "2026-12-09",
+    "age_business_days": 0,
+    "status": "MEASURED"
+   }
   },
   "real_yield_10y": {
-   "status": "UNMEASURED",
-   "value": "UNMEASURED",
-   "why": "USTREAL10Y: terms not PERMITTED by the desk terms ledger for home.treasury.gov; not fetched (fail closed)"
+   "status": "MEASURED",
+   "value": 2.81,
+   "series": "USTREAL10Y",
+   "freshness": {
+    "obs_date": "2026-12-09",
+    "known_at": "2026-12-09",
+    "age_business_days": 0,
+    "status": "MEASURED"
+   }
   },
   "breakeven_10y": {
-   "status": "UNMEASURED",
-   "value": "UNMEASURED",
-   "why": "UST10Y - USTREAL10Y: UST10Y missing"
+   "status": "MEASURED",
+   "value": 2.11,
+   "formula": "UST10Y - USTREAL10Y",
+   "freshness": {
+    "obs_date": "2026-12-09",
+    "known_at": "2026-12-09",
+    "age_business_days": 0,
+    "status": "MEASURED"
+   }
   },
   "term_premium_acm_10y": {
    "status": "UNMEASURED",
    "value": "UNMEASURED",
-   "why": "ACMTP10: terms not PERMITTED by the desk terms ledger for www.newyorkfed.org; not fetched (fail closed)"
+   "why": "ACMTP10: www.newyorkfed.org parse failed: Error"
   },
   "term_premium_acm_10y_change_20obs": {
    "status": "UNMEASURED",
@@ -95,24 +120,36 @@
  },
  "inputs": {
   "UST2Y": {
-   "status": "UNMEASURED",
-   "why": "terms not PERMITTED by the desk terms ledger for home.treasury.gov; not fetched (fail closed)"
+   "status": "MEASURED",
+   "n_obs": 484,
+   "first_obs": "2025-01-02",
+   "last_obs": "2026-12-09",
+   "known_at": "2026-12-09"
   },
   "UST5Y": {
-   "status": "UNMEASURED",
-   "why": "terms not PERMITTED by the desk terms ledger for home.treasury.gov; not fetched (fail closed)"
+   "status": "MEASURED",
+   "n_obs": 484,
+   "first_obs": "2025-01-02",
+   "last_obs": "2026-12-09",
+   "known_at": "2026-12-09"
   },
   "UST10Y": {
-   "status": "UNMEASURED",
-   "why": "terms not PERMITTED by the desk terms ledger for home.treasury.gov; not fetched (fail closed)"
+   "status": "MEASURED",
+   "n_obs": 484,
+   "first_obs": "2025-01-02",
+   "last_obs": "2026-12-09",
+   "known_at": "2026-12-09"
   },
   "USTREAL10Y": {
-   "status": "UNMEASURED",
-   "why": "terms not PERMITTED by the desk terms ledger for home.treasury.gov; not fetched (fail closed)"
+   "status": "MEASURED",
+   "n_obs": 484,
+   "first_obs": "2025-01-02",
+   "last_obs": "2026-12-09",
+   "known_at": "2026-12-09"
   },
   "ACMTP10": {
    "status": "UNMEASURED",
-   "why": "terms not PERMITTED by the desk terms ledger for www.newyorkfed.org; not fetched (fail closed)"
+   "why": "www.newyorkfed.org parse failed: Error"
   },
   "HY_OAS": {
    "status": "UNMEASURED",

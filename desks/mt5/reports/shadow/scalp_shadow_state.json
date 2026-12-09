@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T21:14:17+00:00",
+  "updated_at": "2026-12-09T21:32:28+00:00",
   "certificate_lookup_error": null,
   "shadow_start": "2026-08-22T18:00:00+00:00",
   "source": {
@@ -32,7 +32,7 @@
         "target_atr": 1.5,
         "max_hold": 9
       },
-      "n": 298,
+      "n": 313,
       "n_historical": 0,
       "days": 109,
       "ledger_append": {
@@ -43,30 +43,30 @@
         "drift_fields": {
           "r": 298
         },
-        "derived_not_recorded": 0,
+        "derived_not_recorded": 15,
         "recorded_not_derived": 0,
         "unordered": 0
       },
       "days_active": 109,
       "forward_empty_reason": "",
-      "expectancy_r": 0.06090113688501032,
+      "expectancy_r": 0.0611438510106042,
       "max_drawdown_r": -3.6249129885033167,
       "forward_verdict": {
-        "n_eff": 298.0,
+        "n_eff": 313.0,
         "n_eff_basis": "acf_adjusted(rho_sum=0.000)",
-        "seq_lower_bound": -0.384422,
+        "seq_lower_bound": -0.373862,
         "significant": false,
         "independent": true,
-        "reason": "298 trades (n_eff 298.0), 109d, always-valid lower bound -0.3844R > 0",
-        "e_value": 0.1125,
+        "reason": "313 trades (n_eff 313.0), 109d, always-valid lower bound -0.3739R > 0",
+        "e_value": 0.1027,
         "e_crossed_at": null,
-        "e_n": 298,
+        "e_n": 313,
         "e_kill_supported": false,
         "e_status": "MEASURED"
       },
-      "forward_t": 2.188916935706592,
+      "forward_t": 2.2769283757252494,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-12-09T22:35:00+00:00",
+      "last_source_bar": "2026-12-09T23:25:00+00:00",
       "matured": true,
       "source_trading_lag_hours": 0.0,
       "source_stale": false,
@@ -86,7 +86,7 @@
         "target_atr": 1.5,
         "max_hold": 9
       },
-      "n": 616,
+      "n": 647,
       "n_historical": 0,
       "days": 109,
       "ledger_append": {
@@ -97,30 +97,30 @@
         "drift_fields": {
           "r": 616
         },
-        "derived_not_recorded": 0,
+        "derived_not_recorded": 31,
         "recorded_not_derived": 0,
         "unordered": 0
       },
       "days_active": 109,
       "forward_empty_reason": "",
-      "expectancy_r": 0.021607264293989507,
-      "max_drawdown_r": -6.314152224074894,
+      "expectancy_r": 0.023453593927597865,
+      "max_drawdown_r": -7.286598307161707,
       "forward_verdict": {
-        "n_eff": 616.0,
+        "n_eff": 647.0,
         "n_eff_basis": "acf_adjusted(rho_sum=0.000)",
-        "seq_lower_bound": -0.191431,
+        "seq_lower_bound": -0.184784,
         "significant": false,
         "independent": true,
-        "reason": "616 trades (n_eff 616.0), 109d, always-valid lower bound -0.1914R > 0",
-        "e_value": 0.0805,
+        "reason": "647 trades (n_eff 647.0), 109d, always-valid lower bound -0.1848R > 0",
+        "e_value": 0.0693,
         "e_crossed_at": null,
-        "e_n": 616,
+        "e_n": 647,
         "e_kill_supported": false,
         "e_status": "MEASURED"
       },
-      "forward_t": 1.2483753187128355,
+      "forward_t": 1.3850477542780009,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-12-09T22:35:00+00:00",
+      "last_source_bar": "2026-12-09T23:25:00+00:00",
       "matured": true,
       "source_trading_lag_hours": 0.0,
       "source_stale": false,
