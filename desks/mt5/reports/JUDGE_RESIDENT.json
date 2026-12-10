@@ -17,7 +17,7 @@
  "uptime_s": 130348.1,
  "last_sweep_ended_utc": "2026-12-10T03:12:43+00:00",
  "backoff_s": 15,
- "heartbeat_utc": "2026-12-10T05:05:47+00:00",
+ "heartbeat_utc": "2026-12-10T05:19:56+00:00",
  "sweep_phase": {
   "pid": 35748,
   "sweep_started_utc": "2026-12-10T03:13:26+00:00",
@@ -25,10 +25,11 @@
    "plan": 1599.3,
    "prewarm": 0.5,
    "build_shards": 4863.3,
-   "collect_and_cut": 59.8
+   "collect_and_cut": 59.8,
+   "rule_shards": 452.1
   },
-  "phase": "rule_shards",
-  "phase_started_utc": "2026-12-10T05:02:09+00:00",
+  "phase": "merge_and_publish",
+  "phase_started_utc": "2026-12-10T05:09:41+00:00",
   "plan_steps": {
    "lane_and_docket": 155.0,
    "docket_grouping": 123.0,
@@ -163,27 +164,61 @@
      }
     },
     "rule_shards": {
-     "samples": 11,
+     "samples": 34,
      "top": [
       {
        "stack": "threading.py:wait:373 < threading.py:wait:669 < _base.py:wait:299 < run_sharded_gauntlet.py:_admitted_wave:370 < run_sharded_gauntlet.py:dispatch:1645 < run_sharded_gauntlet.py:_timed_dispatch:4553",
-       "n": 10,
-       "share": 0.909
+       "n": 17,
+       "share": 0.5
+      },
+      {
+       "stack": "glob.py:scandir:529 < glob.py:select_wildcard:427 < run_sharded_gauntlet.py:_record_peaks:443 < run_sharded_gauntlet.py:dispatch:1651 < run_sharded_gauntlet.py:_timed_dispatch:4553 < external_gauntlet.py:_run_shards:6302",
+       "n": 12,
+       "share": 0.353
+      },
+      {
+       "stack": "__init__.py:open:776 < __init__.py:read_text:792 < judge_share.py:read_control:253 < run_sharded_gauntlet.py:_share_control:151 < run_sharded_gauntlet.py:_refresh_live:266 < run_sharded_gauntlet.py:admits:286",
+       "n": 2,
+       "share": 0.059
       },
       {
        "stack": "__init__.py:read_text:792 < judge_share.py:read_control:253 < run_sharded_gauntlet.py:_share_control:151 < run_sharded_gauntlet.py:_refresh_live:266 < run_sharded_gauntlet.py:admits:286 < run_sharded_gauntlet.py:_admitted_wave:364",
        "n": 1,
-       "share": 0.091
+       "share": 0.029
+      },
+      {
+       "stack": "threading.py:join:1132 < thread.py:shutdown:273 < _base.py:__exit__:667 < run_sharded_gauntlet.py:_admitted_wave:347 < run_sharded_gauntlet.py:dispatch:1645 < run_sharded_gauntlet.py:_timed_dispatch:4553",
+       "n": 1,
+       "share": 0.029
       }
      ],
      "process": {
-      "cpu_s": 78.4,
-      "page_faults": 1507108.0,
-      "read_bytes": 1972628037.0,
-      "write_bytes": 303453807.0,
-      "sampled_s": 100.0,
-      "rss_mb_max": 7959.6,
-      "cpu_share_of_wall": 0.784
+      "cpu_s": 399.2,
+      "page_faults": 3194009.0,
+      "read_bytes": 2457922175.0,
+      "write_bytes": 638072814.0,
+      "sampled_s": 330.0,
+      "rss_mb_max": 8513.0,
+      "cpu_share_of_wall": 1.21
+     }
+    },
+    "merge_and_publish": {
+     "samples": 46,
+     "top": [
+      {
+       "stack": "threading.py:join:1132 < external_gauntlet.py:drain:6148 < external_gauntlet.py:_run_shards:6306 < external_gauntlet.py:main:4946 < external_gauntlet.py:run_sharded:6350 < run_sharded_gauntlet.py:_sweep_logged:4568",
+       "n": 46,
+       "share": 1.0
+      }
+     ],
+     "process": {
+      "cpu_s": 523.5,
+      "page_faults": 3677557.0,
+      "read_bytes": 994721847.0,
+      "write_bytes": 1178865160.0,
+      "sampled_s": 450.0,
+      "rss_mb_max": 8756.5,
+      "cpu_share_of_wall": 1.163
      }
     }
    }
@@ -252,22 +287,64 @@
      "rss_mb_max": 4803.0,
      "cpu_share_of_wall": 0.71
     }
+   },
+   "rule": {
+    "receipts": 15,
+    "samples": 21,
+    "depth": 12,
+    "authority": "report_only",
+    "top": [
+     {
+      "stack": "<frozen importlib._bootstrap_external>:_path_stat:152 < <frozen importlib._bootstrap_external>:find_spec:1368 < <frozen importlib._bootstrap_external>:_get_spec:1269 < <frozen importlib._bootstrap_external>:find_spec:1295 < <frozen importlib._bootstrap>:_find_spec:1267 < <frozen importlib._bootstrap>:_find_and_load_unlocked:1333 < <frozen importlib._bootstrap>:_find_and_load:1371 < cost_to_edge.py:<module>:44 < <frozen importlib._bootstrap>:_call_with_frames_removed:491 < <frozen importlib._bootstrap_external>:exec_module:762 < <frozen importlib._bootstrap>:_load_unlocked:938 < <frozen importl",
+      "n": 4,
+      "share": 0.19
+     },
+     {
+      "stack": "external_gauntlet.py:_pickle_atomic:5756 < external_gauntlet.py:_shard_rule:5881 < external_gauntlet.py:shard_worker:5793 < <string>:<module>:1",
+      "n": 3,
+      "share": 0.143
+     },
+     {
+      "stack": "fromnumeric.py:sort:1105 < cpcv.py:_contiguous_blocks:52 < cpcv.py:split:75 < external_gauntlet.py:_cell_local_stages:3804 < external_gauntlet.py:_shard_rule:5872 < external_gauntlet.py:shard_worker:5793 < <string>:<module>:1",
+      "n": 2,
+      "share": 0.095
+     },
+     {
+      "stack": "<frozen importlib._bootstrap_external>:_path_stat:152 < <frozen importlib._bootstrap_external>:find_spec:1368 < <frozen importlib._bootstrap_external>:_get_spec:1269 < <frozen importlib._bootstrap_external>:find_spec:1295 < <frozen importlib._bootstrap>:_find_spec:1267 < <frozen importlib._bootstrap>:_find_and_load_unlocked:1333 < <frozen importlib._bootstrap>:_find_and_load:1371 < external_gauntlet.py:_cell_local_stages:3867 < external_gauntlet.py:_shard_rule:5872 < external_gauntlet.py:shard_worker:5793 < <string>:<module>:1",
+      "n": 1,
+      "share": 0.048
+     },
+     {
+      "stack": "_methods.py:_any:61 < datetimelike.py:_cmp_method:1049 < arraylike.py:__lt__:48 < common.py:new_method:76 < base.py:_cmp_method:7263 < arraylike.py:__lt__:48 < common.py:new_method:76 < external_gauntlet.py:cell_dev_cut:2102 < external_gauntlet.py:_shard_rule:5865 < external_gauntlet.py:shard_worker:5793 < <string>:<module>:1",
+      "n": 1,
+      "share": 0.048
+     },
+     {
+      "stack": "datetimelike.py:_cmp_method:1045 < arraylike.py:__lt__:48 < common.py:new_method:76 < base.py:_cmp_method:7263 < arraylike.py:__lt__:48 < common.py:new_method:76 < external_gauntlet.py:cell_dev_cut:2102 < external_gauntlet.py:_shard_rule:5892 < external_gauntlet.py:shard_worker:5793 < <string>:<module>:1",
+      "n": 1,
+      "share": 0.048
+     },
+     {
+      "stack": "datetimelike.py:_cmp_method:1048 < arraylike.py:__lt__:48 < common.py:new_method:76 < base.py:_cmp_method:7263 < arraylike.py:__lt__:48 < common.py:new_method:76 < external_gauntlet.py:_shard_rule:5893 < external_gauntlet.py:shard_worker:5793 < <string>:<module>:1",
+      "n": 1,
+      "share": 0.048
+     },
+     {
+      "stack": "datetimelike.py:_isnan:864 < datetimelike.py:_cmp_method:1048 < arraylike.py:__lt__:48 < common.py:new_method:76 < base.py:_cmp_method:7263 < arraylike.py:__lt__:48 < common.py:new_method:76 < external_gauntlet.py:cell_dev_cut:2102 < external_gauntlet.py:_shard_rule:5865 < external_gauntlet.py:shard_worker:5793 < <string>:<module>:1",
+      "n": 1,
+      "share": 0.048
+     }
+    ],
+    "process": {
+     "cpu_s": 33.9,
+     "page_faults": 13833.0,
+     "read_bytes": 64512957.0,
+     "write_bytes": 68363287.0,
+     "sampled_s": 80.0,
+     "rss_mb_max": 346.9,
+     "cpu_share_of_wall": 0.424
+    }
    }
-  },
-  "shards": {
-   "phase": "rule",
-   "total": 15,
-   "started": 11,
-   "done_ok": 10,
-   "failed": 0,
-   "retries": 0,
-   "running": 1,
-   "last_finish_epoch": 1796879111.7353725,
-   "last_finish_utc": "2026-12-10T05:05:17+00:00",
-   "longest_shard_s": 61.8,
-   "seconds_since_last_finish": 36.0,
-   "stalled_hint": false,
-   "stalled_hint_authority": "report_only"
   }
  }
 }
