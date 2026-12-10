@@ -1,10 +1,10 @@
 {
   "schema": "box_state_freshness/1",
-  "measured_at": "2026-12-10T03:56:15+00:00",
+  "measured_at": "2026-12-10T04:58:35+00:00",
   "threshold_h": 6.0,
   "box_author": "Contabo",
-  "age_h": 3.35,
-  "box_state_age_hours": 3.35,
+  "age_h": 4.39,
+  "box_state_age_hours": 4.39,
   "box_state_flow": {
     "verdict": "STALLED",
     "why": "local state is -0.0h old but origin's newest box-published state is 474.1h old -- delivery is broken, the desk is not idle",
@@ -28,7 +28,7 @@
   },
   "stall_watch_alerts": {
     "status": "MEASURED",
-    "checked_at": "2026-12-10T03:54:56.9065600Z",
+    "checked_at": "2026-12-10T04:51:42.3131825Z",
     "state_flow": "STALLED",
     "state_flow_watch": "METER_SILENT",
     "alerts_armed": 0,
@@ -117,6 +117,6 @@
   "newest_stamp_inside_state": "2026-12-10T00:35:06+00:00",
   "basis": "stamp_inside_state",
   "verdict": "FRESH",
-  "why": "box state on refs/remotes/origin/claude/llm-auto-upgrade-verify-gcjac3 is 3.4h old",
+  "why": "box state on refs/remotes/origin/claude/llm-auto-upgrade-verify-gcjac3 is 4.4h old",
   "alerts_line": "ALERTS NOT ARMED: STALLED pages reach no one"
 }

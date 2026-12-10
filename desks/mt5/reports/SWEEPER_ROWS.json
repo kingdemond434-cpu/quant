@@ -1,12 +1,12 @@
 {
- "at": "2026-12-10T04:49:26+00:00",
+ "at": "2026-12-10T05:03:23+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=633/1064, swarm=28/69, judge=59/105, allocator=23/34, execution=71/81, data=52/99, risk=10/27",
+   "why": "components with at least one measured scoreboard row: miners=633/1064, swarm=24/63, judge=60/105, allocator=23/34, execution=70/81, data=52/99, risk=10/27",
    "gap": null
   },
   {
@@ -24,26 +24,26 @@
   {
    "metric": "sweeper.component.swarm",
    "value": {
-    "ok": 28,
-    "below": 40,
-    "unmeasured": 1
+    "ok": 24,
+    "below": 36,
+    "unmeasured": 3
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.huggingface; swarm.provider.mistral; swarm.provider.modelscope; swarm.provider.siliconflow",
-   "gap": 0.5797
+   "gap": 0.5714
   },
   {
    "metric": "sweeper.component.judge",
    "value": {
-    "ok": 59,
-    "below": 39,
+    "ok": 60,
+    "below": 38,
     "unmeasured": 7
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "judge.gate_verdict_digest_fresh_h; convert.cell_types_unsupported; judge.idle_seconds_between_builds; verdicts_first_terminal.24h; component.task.MT5-Convert; component.task.MT5-GateAttest",
-   "gap": 0.3714
+   "why": "judge.gate_verdict_digest_fresh_h; verdicts_first_terminal.1h; convert.cell_types_unsupported; verdicts_first_terminal.24h; component.task.MT5-Convert; convert.repair_rate_by_reason",
+   "gap": 0.3619
   },
   {
    "metric": "sweeper.component.allocator",
@@ -60,14 +60,14 @@
   {
    "metric": "sweeper.component.execution",
    "value": {
-    "ok": 71,
-    "below": 2,
+    "ok": 70,
+    "below": 3,
     "unmeasured": 8
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "producer.release_identity; log_growth.ftmo.today",
-   "gap": 0.0247
+   "why": "deploy.release_accepted; producer.release_identity; log_growth.ftmo.today",
+   "gap": 0.037
   },
   {
    "metric": "sweeper.component.data",
@@ -90,7 +90,7 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "disk.free_pct; box.disk_headroom; box.disk_queue; component.task.Quant-RiskEngine; optflow.fx_risk_reversal; producer.auto_combined_prop_risk",
+   "why": "box.disk_queue; disk.free_pct; box.disk_headroom; component.task.Quant-RiskEngine; optflow.fx_risk_reversal; producer.auto_combined_prop_risk",
    "gap": 0.4074
   },
   {
@@ -24742,7 +24742,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 20.1,
+   "value": 34.6,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -24782,7 +24782,7 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 0.0,
+   "value": 4.5,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",
