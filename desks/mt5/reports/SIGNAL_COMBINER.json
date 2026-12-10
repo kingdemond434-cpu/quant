@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T23:45:59.120289+00:00",
+ "generated_at": "2026-12-10T00:06:33.039423+00:00",
  "source": "signal_combiner",
  "status": "OK",
  "n_targets": 70,
@@ -37,58 +37,58 @@
   "population": 24,
   "top_configs": [
    {
+    "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 300,
+    "score": 0.85622,
+    "g_inner_sum": -39.553375,
+    "selected": 8
+   },
+   {
     "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 295,
-    "score": 0.82266,
-    "g_inner_sum": -252.930283,
+    "n": 300,
+    "score": 0.75004,
+    "g_inner_sum": -254.789816,
     "selected": 15
    },
    {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 148.4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 295,
-    "score": 0.80643,
-    "g_inner_sum": -130.6703,
+    "n": 300,
+    "score": 0.73867,
+    "g_inner_sum": -130.79738,
     "selected": 5
-   },
-   {
-    "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 295,
-    "score": 0.78802,
-    "g_inner_sum": -40.303387,
-    "selected": 8
-   },
-   {
-    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 115.6, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 295,
-    "score": 0.72279,
-    "g_inner_sum": -115.989221
    },
    {
     "key": "{\"comb\": \"enet\", \"hold\": 12, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.03, \"m\": 1.5, \"tilt\": 0.0}",
-    "n": 295,
-    "score": 0.71954,
-    "g_inner_sum": -97.707922,
+    "n": 300,
+    "score": 0.72865,
+    "g_inner_sum": -97.24674,
     "selected": 3
    },
    {
+    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 300,
+    "score": 0.70246,
+    "g_inner_sum": -96.035824
+   },
+   {
     "key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
-    "n": 295,
-    "score": 0.71633,
-    "g_inner_sum": -35.241992,
+    "n": 300,
+    "score": 0.69962,
+    "g_inner_sum": -35.412406,
     "selected": 27
    },
    {
-    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 295,
-    "score": 0.71129,
-    "g_inner_sum": -95.971392
+    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 115.6, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 300,
+    "score": 0.68764,
+    "g_inner_sum": -115.809784
    },
    {
-    "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 295,
-    "score": 0.6304,
-    "g_inner_sum": -6965.13295,
-    "selected": 5
+    "key": "{\"comb\": \"equal\", \"hold\": 24, \"kmax\": 16, \"m\": 1.25, \"tilt\": 0.0}",
+    "n": 300,
+    "score": 0.60541,
+    "g_inner_sum": -61.596649,
+    "selected": 3
    }
   ],
   "last_evolution": {
@@ -8612,16 +8612,16 @@
    "symbol": "AUDJPY",
    "n_members_offered": 48,
    "n_members_built": 17,
-   "cost_frac": 8.82242322808733e-05,
+   "cost_frac": 8.823999623830347e-05,
    "cell": "AUDJPY.ensemble.all",
    "session": "all",
    "train_hours": null,
    "trade_hours": "all (the ensemble family has no hour gate)",
    "lockbox_frac": 0.2,
    "embargo_bars": 24,
-   "dev_end": "2025-07-01 02:00:00+00:00",
+   "dev_end": "2025-07-01 05:00:00+00:00",
    "cost_surface": {
-    "base": 8.82242322808733e-05,
+    "base": 8.823999623830347e-05,
     "fusion_hour_ratio_max": 20.0,
     "ftmo_refused_hours": 1,
     "ftmo_hours_lifted": 23,
@@ -8638,24 +8638,24 @@
     "tilt": 0.0
    },
    "selected_key": "{\"comb\": \"hrp\", \"hold\": 24, \"kmax\": 24, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.459924,
-   "g_full": 0.074323,
-   "g_best_member": -1.914193,
-   "d_elogw": 1.988516,
+   "g_inner": 0.459767,
+   "g_full": 0.074271,
+   "g_best_member": -1.914216,
+   "d_elogw": 1.988487,
    "n_full": 1196,
    "t_full": 0.841,
    "t_deflated": -1.139,
-   "holdout_net": -0.15953585,
+   "holdout_net": -0.15955097,
    "holdout_n": 300,
-   "net_full": 0.20425758,
+   "net_full": 0.20419731,
    "by_regime": {
     "high_vol": {
      "n": 615,
-     "net": 0.15395639
+     "net": 0.15392539
     },
     "low_vol": {
      "n": 581,
-     "net": 0.05030119
+     "net": 0.05027191
     }
    },
    "n_members": 15,
@@ -8677,7 +8677,7 @@
     -0.0014233682
    ],
    "hold_bars": 24,
-   "threshold": 0.02179362,
+   "threshold": 0.02179751,
    "combiner": {
     "comb": "hrp",
     "hold": 24,
@@ -10487,7 +10487,7 @@
    "symbol": "AUDJPY",
    "n_members_offered": 48,
    "n_members_built": 17,
-   "cost_frac": 8.82242322808733e-05,
+   "cost_frac": 8.823999623830347e-05,
    "cell": "AUDJPY.ensemble.asia",
    "session": "asia",
    "train_hours": [
@@ -10497,9 +10497,9 @@
    "trade_hours": "all (the ensemble family has no hour gate)",
    "lockbox_frac": 0.2,
    "embargo_bars": 24,
-   "dev_end": "2025-07-01 02:00:00+00:00",
+   "dev_end": "2025-07-01 05:00:00+00:00",
    "cost_surface": {
-    "base": 8.82242322808733e-05,
+    "base": 8.823999623830347e-05,
     "fusion_hour_ratio_max": 20.0,
     "ftmo_refused_hours": 1,
     "ftmo_hours_lifted": 23,
@@ -10516,24 +10516,24 @@
     "tilt": 0.0
    },
    "selected_key": "{\"comb\": \"hrp\", \"hold\": 8, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.616458,
-   "g_full": 0.266347,
-   "g_best_member": -0.458036,
-   "d_elogw": 0.724383,
+   "g_inner": 0.616222,
+   "g_full": 0.266205,
+   "g_best_member": -0.458154,
+   "d_elogw": 0.724359,
    "n_full": 894,
    "t_full": 1.592,
    "t_deflated": -0.388,
-   "holdout_net": -0.04171065,
+   "holdout_net": -0.04171901,
    "holdout_n": 166,
-   "net_full": 0.21055862,
+   "net_full": 0.21051356,
    "by_regime": {
     "high_vol": {
      "n": 429,
-     "net": 0.09107534
+     "net": 0.09105372
     },
     "low_vol": {
      "n": 465,
-     "net": 0.11948328
+     "net": 0.11945984
     }
    },
    "n_members": 8,
@@ -10548,7 +10548,7 @@
     -0.001351907
    ],
    "hold_bars": 8,
-   "threshold": 0.04265486,
+   "threshold": 0.04266248,
    "combiner": {
     "comb": "hrp",
     "hold": 8,
@@ -10742,7 +10742,7 @@
    "symbol": "AUDJPY",
    "n_members_offered": 48,
    "n_members_built": 17,
-   "cost_frac": 8.82242322808733e-05,
+   "cost_frac": 8.823999623830347e-05,
    "cell": "AUDJPY.ensemble.ny",
    "session": "ny",
    "train_hours": [
@@ -10752,9 +10752,9 @@
    "trade_hours": "all (the ensemble family has no hour gate)",
    "lockbox_frac": 0.2,
    "embargo_bars": 24,
-   "dev_end": "2025-07-01 02:00:00+00:00",
+   "dev_end": "2025-07-01 05:00:00+00:00",
    "cost_surface": {
-    "base": 8.82242322808733e-05,
+    "base": 8.823999623830347e-05,
     "fusion_hour_ratio_max": 20.0,
     "ftmo_refused_hours": 1,
     "ftmo_hours_lifted": 23,
@@ -10774,8 +10774,8 @@
    "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
    "g_inner": 0.0,
    "g_full": 0.0,
-   "g_best_member": -0.615337,
-   "d_elogw": 0.615337,
+   "g_best_member": -0.615329,
+   "d_elogw": 0.615329,
    "n_full": 0,
    "t_full": 0.0,
    "t_deflated": -1.98,
@@ -10789,7 +10789,7 @@
     -0.000532514
    ],
    "hold_bars": 12,
-   "threshold": 0.04745317,
+   "threshold": 0.04746164,
    "combiner": {
     "comb": "ridge_1n",
     "hold": 12,
@@ -20390,27 +20390,27 @@
    "certified": 321,
    "near_miss": 2207
   },
-  "params_indexed": 11264,
-  "params_wanted": 10918,
+  "params_indexed": 11284,
+  "params_wanted": 10916,
   "docket_scan": {
    "status": "BUDGET_EXHAUSTED",
-   "found": 2,
-   "rows": 45056,
+   "found": 20,
+   "rows": 48128,
    "vintage": "1796855979:3093242384",
-   "offset": 72111035
+   "offset": 148033753
   },
   "ledger_cursor": 800907361,
   "ledger_size": 800907361,
-  "seconds": 318.6
+  "seconds": 304.1
  },
  "resident": {
   "pid": 82128,
   "started_at": "2026-12-09T22:25:30.838100+00:00",
-  "steps": 2,
+  "steps": 3,
   "proposed_this_process": 0,
   "priority": "BELOW_NORMAL",
   "duty": {
-   "busy_s": 4409.8,
+   "busy_s": 5570.4,
    "idle_s": 0.0,
    "duty_lifetime": 1.0,
    "duty_last_hour": 1.0,

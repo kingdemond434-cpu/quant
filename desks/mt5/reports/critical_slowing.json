@@ -1,0 +1,154 @@
+{
+ "schema": "critical-slowing/1",
+ "generated_at": "2026-12-10T00:05:18+00:00",
+ "report_only": true,
+ "clock": "broker (NY+7)",
+ "params": {
+  "window": 48,
+  "lag": 48,
+  "rank_window": 2000,
+  "min_rank": 500,
+  "min_bucket": 100,
+  "fwd_bars": 24,
+  "pass_ratio": 1.2
+ },
+ "symbols": {
+  "XAUUSD": {
+   "status": "MEASURED",
+   "state": "UNMEASURED",
+   "last_bar_broker": "2026-12-10T01:25",
+   "prediction": {
+    "status": "MEASURED",
+    "quintiles": [
+     {
+      "n": 6487,
+      "mean_range_bps": 64.18350199849817
+     },
+     {
+      "n": 6487,
+      "mean_range_bps": 66.4152092265979
+     },
+     {
+      "n": 6487,
+      "mean_range_bps": 68.08515740769344
+     },
+     {
+      "n": 6487,
+      "mean_range_bps": 69.1003103603065
+     },
+     {
+      "n": 6486,
+      "mean_range_bps": 75.44169851974047
+     }
+    ],
+    "ratio_top_bottom": 1.1754063921520788,
+    "verdict": "FAIL"
+   },
+   "ratio_hour_controlled": 1.0764384353502785
+  },
+  "EURUSD": {
+   "status": "MEASURED",
+   "state": "SLOWING",
+   "last_bar_broker": "2026-12-09T23:50",
+   "prediction": {
+    "status": "MEASURED",
+    "quintiles": [
+     {
+      "n": 18191,
+      "mean_range_bps": 12.58247939665325
+     },
+     {
+      "n": 18191,
+      "mean_range_bps": 14.04383785189552
+     },
+     {
+      "n": 18191,
+      "mean_range_bps": 14.78754822913197
+     },
+     {
+      "n": 18191,
+      "mean_range_bps": 15.55103762628866
+     },
+     {
+      "n": 18191,
+      "mean_range_bps": 16.76087265604605
+     }
+    ],
+    "ratio_top_bottom": 1.3320802782720385,
+    "verdict": "PASS"
+   },
+   "ratio_hour_controlled": 1.1147322579042698
+  },
+  "USDJPY": {
+   "status": "MEASURED",
+   "state": "SLOWING",
+   "last_bar_broker": "2026-12-10T00:15",
+   "prediction": {
+    "status": "MEASURED",
+    "quintiles": [
+     {
+      "n": 18188,
+      "mean_range_bps": 17.226488493975012
+     },
+     {
+      "n": 18188,
+      "mean_range_bps": 16.716165854828063
+     },
+     {
+      "n": 18188,
+      "mean_range_bps": 17.14834057207074
+     },
+     {
+      "n": 18188,
+      "mean_range_bps": 17.679126882873696
+     },
+     {
+      "n": 18187,
+      "mean_range_bps": 19.43250957913242
+     }
+    ],
+    "ratio_top_bottom": 1.128059824027919,
+    "verdict": "FAIL"
+   },
+   "ratio_hour_controlled": 1.154192369892417
+  },
+  "GBPUSD": {
+   "status": "MEASURED",
+   "state": "SLOWING",
+   "last_bar_broker": "2026-12-10T00:05",
+   "prediction": {
+    "status": "MEASURED",
+    "quintiles": [
+     {
+      "n": 18216,
+      "mean_range_bps": 13.337676926609795
+     },
+     {
+      "n": 18216,
+      "mean_range_bps": 15.258757006906967
+     },
+     {
+      "n": 18215,
+      "mean_range_bps": 16.511734514413952
+     },
+     {
+      "n": 18216,
+      "mean_range_bps": 17.549927347470472
+     },
+     {
+      "n": 18215,
+      "mean_range_bps": 19.101573476271945
+     }
+    ],
+    "ratio_top_bottom": 1.4321514594616314,
+    "verdict": "PASS"
+   },
+   "ratio_hour_controlled": 1.1280119562613884
+  }
+ },
+ "prediction": {
+  "verdict": "PASS",
+  "median_ratio": 1.2537433352120586,
+  "n_symbols": 4
+ }
+}

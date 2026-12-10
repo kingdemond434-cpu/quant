@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-10T00:01:51+00:00",
- "at": "2026-12-10T00:01:51+00:00",
+ "generated_utc": "2026-12-10T00:16:40+00:00",
+ "at": "2026-12-10T00:16:40+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
@@ -17,7 +17,7 @@
     "volume": 0.01,
     "r_multiple": -0.0207
    },
-   "days_since_last_deal": 0.09,
+   "days_since_last_deal": 0.1,
    "symbols_30d": [
     "AUDCAD",
     "AUDCHF",
@@ -67,18 +67,18 @@
   },
   "ftmo": {
    "status": "MEASURED",
-   "deals_24h": 33,
-   "deals_7d": 53,
-   "deals_30d": 60,
-   "last_deal_utc": "2026-12-10T00:05:32+00:00",
+   "deals_24h": 34,
+   "deals_7d": 54,
+   "deals_30d": 61,
+   "last_deal_utc": "2026-12-10T02:00:33+00:00",
    "last_deal": {
-    "symbol": "NZDCHF",
+    "symbol": "CADJPY",
     "lane": "ftmo_executor",
-    "side": "sell",
-    "volume": 0.14,
-    "r_multiple": -0.0633
+    "side": "buy",
+    "volume": 0.55,
+    "r_multiple": 0.0822
    },
-   "days_since_last_deal": -0.0,
+   "days_since_last_deal": -0.07,
    "symbols_30d": [
     "AUDCHF",
     "AUDJPY",
@@ -129,15 +129,15 @@
     "ftmo_gold:XAUUSD:buy",
     "ftmo_gold:XAUUSD:sell"
    ],
-   "r_measured_30d": 60,
-   "r_sum_30d": 2.8698
+   "r_measured_30d": 61,
+   "r_sum_30d": 2.952
   }
  },
  "accounts": {
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-10T00:01:51+00:00",
+   "measured_at": "2026-12-10T00:16:40+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-09T21:51:57+00:00",
    "deals_24h": 24,
@@ -147,12 +147,12 @@
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-10T00:01:51+00:00",
+   "measured_at": "2026-12-10T00:16:40+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
-   "last_deal_utc": "2026-12-10T00:05:32+00:00",
-   "deals_24h": 33,
-   "deals_7d": 53,
-   "deals_30d": 60
+   "last_deal_utc": "2026-12-10T02:00:33+00:00",
+   "deals_24h": 34,
+   "deals_7d": 54,
+   "deals_30d": 61
   }
  }
 }
