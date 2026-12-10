@@ -1,6 +1,6 @@
 {
  "schema": "critical-slowing/1",
- "generated_at": "2026-12-10T00:05:18+00:00",
+ "generated_at": "2026-12-10T04:30:13+00:00",
  "report_only": true,
  "clock": "broker (NY+7)",
  "params": {
@@ -16,7 +16,7 @@
   "XAUUSD": {
    "status": "MEASURED",
    "state": "UNMEASURED",
-   "last_bar_broker": "2026-12-10T01:25",
+   "last_bar_broker": "2026-12-10T06:20",
    "prediction": {
     "status": "MEASURED",
     "quintiles": [
@@ -48,107 +48,107 @@
   },
   "EURUSD": {
    "status": "MEASURED",
-   "state": "SLOWING",
-   "last_bar_broker": "2026-12-09T23:50",
+   "state": "NORMAL",
+   "last_bar_broker": "2026-12-10T02:25",
    "prediction": {
     "status": "MEASURED",
     "quintiles": [
      {
-      "n": 18191,
-      "mean_range_bps": 12.58247939665325
+      "n": 18198,
+      "mean_range_bps": 12.582523141267965
      },
      {
-      "n": 18191,
-      "mean_range_bps": 14.04383785189552
+      "n": 18197,
+      "mean_range_bps": 14.040651201099584
      },
      {
-      "n": 18191,
-      "mean_range_bps": 14.78754822913197
+      "n": 18197,
+      "mean_range_bps": 14.79069450745691
      },
      {
-      "n": 18191,
-      "mean_range_bps": 15.55103762628866
+      "n": 18197,
+      "mean_range_bps": 15.552757945327082
      },
      {
-      "n": 18191,
-      "mean_range_bps": 16.76087265604605
+      "n": 18197,
+      "mean_range_bps": 16.763849370444586
      }
     ],
-    "ratio_top_bottom": 1.3320802782720385,
+    "ratio_top_bottom": 1.3323122224558261,
     "verdict": "PASS"
    },
-   "ratio_hour_controlled": 1.1147322579042698
+   "ratio_hour_controlled": 1.1169558412194356
   },
   "USDJPY": {
    "status": "MEASURED",
-   "state": "SLOWING",
-   "last_bar_broker": "2026-12-10T00:15",
+   "state": "NORMAL",
+   "last_bar_broker": "2026-12-10T02:25",
    "prediction": {
     "status": "MEASURED",
     "quintiles": [
      {
-      "n": 18188,
-      "mean_range_bps": 17.226488493975012
+      "n": 18193,
+      "mean_range_bps": 17.226335336694895
      },
      {
-      "n": 18188,
-      "mean_range_bps": 16.716165854828063
+      "n": 18193,
+      "mean_range_bps": 16.714464815275136
      },
      {
-      "n": 18188,
-      "mean_range_bps": 17.14834057207074
+      "n": 18193,
+      "mean_range_bps": 17.15049122002087
      },
      {
-      "n": 18188,
-      "mean_range_bps": 17.679126882873696
+      "n": 18193,
+      "mean_range_bps": 17.678444222437474
      },
      {
-      "n": 18187,
-      "mean_range_bps": 19.43250957913242
+      "n": 18193,
+      "mean_range_bps": 19.423214950820235
      }
     ],
-    "ratio_top_bottom": 1.128059824027919,
+    "ratio_top_bottom": 1.1275302942376624,
     "verdict": "FAIL"
    },
-   "ratio_hour_controlled": 1.154192369892417
+   "ratio_hour_controlled": 1.154009906919546
   },
   "GBPUSD": {
    "status": "MEASURED",
-   "state": "SLOWING",
-   "last_bar_broker": "2026-12-10T00:05",
+   "state": "NORMAL",
+   "last_bar_broker": "2026-12-10T02:25",
    "prediction": {
     "status": "MEASURED",
     "quintiles": [
      {
-      "n": 18216,
-      "mean_range_bps": 13.337676926609795
+      "n": 18222,
+      "mean_range_bps": 13.336397244831044
      },
      {
-      "n": 18216,
-      "mean_range_bps": 15.258757006906967
+      "n": 18221,
+      "mean_range_bps": 15.260838730162654
      },
      {
-      "n": 18215,
-      "mean_range_bps": 16.511734514413952
+      "n": 18221,
+      "mean_range_bps": 16.50997451199813
      },
      {
-      "n": 18216,
-      "mean_range_bps": 17.549927347470472
+      "n": 18221,
+      "mean_range_bps": 17.55095543419281
      },
      {
-      "n": 18215,
-      "mean_range_bps": 19.101573476271945
+      "n": 18221,
+      "mean_range_bps": 19.10045192346637
      }
     ],
-    "ratio_top_bottom": 1.4321514594616314,
+    "ratio_top_bottom": 1.4322047831073248,
     "verdict": "PASS"
    },
-   "ratio_hour_controlled": 1.1280119562613884
+   "ratio_hour_controlled": 1.129184406184015
   }
  },
  "prediction": {
   "verdict": "PASS",
-  "median_ratio": 1.2537433352120586,
+  "median_ratio": 1.2538593073039523,
   "n_symbols": 4
  }
 }
