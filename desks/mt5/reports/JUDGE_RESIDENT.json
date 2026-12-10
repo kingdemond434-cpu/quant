@@ -17,7 +17,7 @@
  "uptime_s": 121573.2,
  "last_sweep_ended_utc": "2026-12-10T00:46:28+00:00",
  "backoff_s": 15,
- "heartbeat_utc": "2026-12-10T00:50:04+00:00",
+ "heartbeat_utc": "2026-12-10T01:05:07+00:00",
  "sweep_phase": {
   "pid": 63100,
   "sweep_started_utc": "2026-12-10T00:46:58+00:00",
@@ -25,59 +25,64 @@
   "phase": "plan",
   "phase_started_utc": "2026-12-10T00:46:58+00:00",
   "plan_steps": {
-   "lane_and_docket": 111.7
+   "lane_and_docket": 111.7,
+   "docket_grouping": 105.0,
+   "gate0": 81.4,
+   "preflight": 475.5
   },
-  "plan_step": "docket_grouping",
-  "plan_step_started_utc": "2026-12-10T00:48:50+00:00",
+  "plan_step": "order",
+  "plan_step_started_utc": "2026-12-10T00:59:52+00:00",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 11,
+     "samples": 105,
      "top": [
       {
+       "stack": "__init__.py:exists:676 < family_exogenous_conditioner.py:series_path:68 < cell_modifiers.py:_alt_series:109 < cell_modifiers.py:refusal:173 < external_gauntlet.py:modifier_preflight:1053 < external_gauntlet.py:main:4523",
+       "n": 15,
+       "share": 0.143
+      },
+      {
+       "stack": "decoder.py:decode:346 < __init__.py:loads:346 < novelty_gate.py:_jsonl:227 < novelty_gate.py:load:585 < novelty_gate.py:screen:780 < external_gauntlet.py:main:4833",
+       "n": 5,
+       "share": 0.048
+      },
+      {
        "stack": "external_gauntlet.py:refill:4298 < external_gauntlet.py:iter_json_array:4332 < external_gauntlet.py:main:4424 < external_gauntlet.py:run_sharded:6350 < run_sharded_gauntlet.py:_sweep_logged:4509 < run_sharded_gauntlet.py:_sweep_once:4288",
+       "n": 5,
+       "share": 0.048
+      },
+      {
+       "stack": "external_gauntlet.py:refill:4298 < external_gauntlet.py:iter_json_array:4332 < external_gauntlet.py:main:4479 < external_gauntlet.py:run_sharded:6350 < run_sharded_gauntlet.py:_sweep_logged:4509 < run_sharded_gauntlet.py:_sweep_once:4288",
+       "n": 5,
+       "share": 0.048
+      },
+      {
+       "stack": "__init__.py:unlink:1047 < external_gauntlet.py:_bounded_cache_prune:2664 < external_gauntlet.py:main:4552 < external_gauntlet.py:run_sharded:6350 < run_sharded_gauntlet.py:_sweep_logged:4509 < run_sharded_gauntlet.py:_sweep_once:4288",
        "n": 4,
-       "share": 0.364
-      },
-      {
-       "stack": "encoder.py:iterencode:261 < encoder.py:encode:200 < __init__.py:dumps:238 < external_gauntlet.py:_group_cell:4364 < external_gauntlet.py:main:4433 < external_gauntlet.py:run_sharded:6350",
-       "n": 2,
-       "share": 0.182
-      },
-      {
-       "stack": "job_lock.py:_median_free:724 < job_lock.py:exclusive_job:745 < contextlib.py:__enter__:141 < external_gauntlet.py:run_sharded:6339 < run_sharded_gauntlet.py:_sweep_logged:4509 < run_sharded_gauntlet.py:_sweep_once:4288",
-       "n": 2,
-       "share": 0.182
-      },
-      {
-       "stack": "<frozen importlib._bootstrap_external>:_path_stat:152 < <frozen importlib._bootstrap_external>:find_spec:1368 < <frozen importlib._bootstrap_external>:_get_spec:1269 < <frozen importlib._bootstrap_external>:find_spec:1295 < <frozen importlib._bootstrap>:_find_spec:1267 < <frozen importlib._bootstrap",
-       "n": 1,
-       "share": 0.091
-      },
-      {
-       "stack": "decoder.py:raw_decode:361 < external_gauntlet.py:iter_json_array:4328 < external_gauntlet.py:main:4424 < external_gauntlet.py:run_sharded:6350 < run_sharded_gauntlet.py:_sweep_logged:4509 < run_sharded_gauntlet.py:_sweep_once:4288",
-       "n": 1,
-       "share": 0.091
+       "share": 0.038
       }
      ],
      "process": {
-      "cpu_s": 78.1,
-      "page_faults": 3512351.0,
-      "read_bytes": 2753794188.0,
-      "write_bytes": 4858.0,
-      "sampled_s": 100.0,
-      "rss_mb_max": 3155.0,
-      "cpu_share_of_wall": 0.781
+      "cpu_s": 834.2,
+      "page_faults": 13493058.0,
+      "read_bytes": 9030729085.0,
+      "write_bytes": 132686319.0,
+      "sampled_s": 1040.0,
+      "rss_mb_max": 9235.2,
+      "cpu_share_of_wall": 0.802
      }
     }
    }
   },
   "plan_counts": {
-   "docket_rows": 1878899
+   "docket_rows": 1878899,
+   "unique_cells": 1877781,
+   "gate0_advance": 1877781
   },
-  "plan_last_marker": "Loaded 1878899 external survivors by streaming census"
+  "plan_last_marker": "  breadth: 59 chart x session bucket(s) judged so far; least covered ('D1', 'overlap') (2), most ('H1', 'all') (113805)"
  }
 }

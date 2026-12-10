@@ -1,7 +1,7 @@
 {
  "schema": "judge_calibration/v1",
- "generated_at": "2026-12-10T00:25:26+00:00",
- "build_id": "d91284b520b7d6f2",
+ "generated_at": "2026-12-10T01:04:37+00:00",
+ "build_id": "b2b106b048a40595",
  "status": "PROPOSED_NOT_APPLIED",
  "sealed_call_site": {
   "file": "desks/mt5/research/gate_policy.py",
@@ -108,24 +108,24 @@
  },
  "priors": {
   "clock_transition": {
-   "prior_before": 0.1992,
-   "prior": 0.2393,
+   "prior_before": 0.2393,
+   "prior": 0.2383,
    "published": true,
    "status": "PUBLISHED",
-   "n_clocks": 709,
-   "forward_error_before": 0.030502,
-   "forward_error_after": 0.030686,
+   "n_clocks": 711,
+   "forward_error_before": 0.030505,
+   "forward_error_after": 0.030608,
    "control": false,
    "why": null
   },
   "cross_asset_residual": {
-   "prior_before": -0.1291,
+   "prior_before": -0.1056,
    "prior": -0.1056,
    "published": true,
    "status": "PUBLISHED",
    "n_clocks": 122,
-   "forward_error_before": 0.043084,
-   "forward_error_after": 0.044829,
+   "forward_error_before": 0.044011,
+   "forward_error_after": 0.044826,
    "control": false,
    "why": null
   },
@@ -141,13 +141,13 @@
    "why": "held unchanged this week as a control"
   },
   "exit_operated": {
-   "prior_before": 0.2163,
-   "prior": 0.2061,
+   "prior_before": 0.2061,
+   "prior": 0.2057,
    "published": true,
    "status": "PUBLISHED",
    "n_clocks": 4,
-   "forward_error_before": 0.002374,
-   "forward_error_after": 0.002728,
+   "forward_error_before": 0.002155,
+   "forward_error_after": 0.002717,
    "control": false,
    "why": null
   },
@@ -163,15 +163,15 @@
    "why": "1 matured clock(s) < 2"
   },
   "formula": {
-   "prior_before": -0.2919,
+   "prior_before": null,
    "prior": null,
    "published": false,
-   "status": "REVERTED",
-   "n_clocks": 2601,
-   "forward_error_before": 0.105331,
-   "forward_error_after": 0.095036,
+   "status": "CONTROL",
+   "n_clocks": 2607,
+   "forward_error_before": 0.094927,
+   "forward_error_after": 0.094927,
    "control": true,
-   "why": "worse than no prior on 1500 clock(s) matured since it was published; evidence kept in the history"
+   "why": "held unchanged this week as a control"
   },
   "joint_genome": {
    "prior_before": null,
@@ -207,24 +207,24 @@
    "why": "1 matured clock(s) < 2"
   },
   "macro_conditional": {
-   "prior_before": -0.0738,
-   "prior": -0.0706,
+   "prior_before": -0.0706,
+   "prior": -0.0707,
    "published": true,
    "status": "PUBLISHED",
    "n_clocks": 33,
-   "forward_error_before": 0.01674,
-   "forward_error_after": 0.017933,
+   "forward_error_before": 0.017017,
+   "forward_error_after": 0.017929,
    "control": false,
    "why": null
   },
   "mass_screen_clock": {
-   "prior_before": null,
-   "prior": 0.7095,
+   "prior_before": 0.7095,
+   "prior": 0.7111,
    "published": true,
    "status": "PUBLISHED",
    "n_clocks": 65,
-   "forward_error_before": 0.040014,
-   "forward_error_after": 0.039983,
+   "forward_error_before": 0.038663,
+   "forward_error_after": 0.039997,
    "control": false,
    "why": null
   },
@@ -240,13 +240,13 @@
    "why": "leave-one-out error is worse than no prior: not published"
   },
   "monday_gap": {
-   "prior_before": 0.2166,
-   "prior": 0.1858,
+   "prior_before": 0.1858,
+   "prior": 0.1854,
    "published": true,
    "status": "PUBLISHED",
    "n_clocks": 5,
-   "forward_error_before": 0.010095,
-   "forward_error_after": 0.009172,
+   "forward_error_before": 0.007428,
+   "forward_error_after": 0.009133,
    "control": false,
    "why": null
   },
@@ -273,35 +273,35 @@
    "why": "1 matured clock(s) < 2"
   },
   "range_reversion": {
-   "prior_before": -0.0324,
-   "prior": 0.0117,
+   "prior_before": 0.0117,
+   "prior": 0.0112,
    "published": true,
    "status": "PUBLISHED",
    "n_clocks": 4,
-   "forward_error_before": 0.278987,
-   "forward_error_after": 0.351484,
+   "forward_error_before": 0.298344,
+   "forward_error_after": 0.351232,
    "control": false,
    "why": null
   },
   "relative_value": {
-   "prior_before": 0.2164,
-   "prior": 0.2319,
+   "prior_before": 0.2319,
+   "prior": 0.2314,
    "published": true,
    "status": "PUBLISHED",
    "n_clocks": 3,
-   "forward_error_before": 0.00522,
-   "forward_error_after": 0.00783,
+   "forward_error_before": 0.005994,
+   "forward_error_after": 0.007796,
    "control": false,
    "why": null
   },
   "session_range_breakout": {
-   "prior_before": 0.0442,
-   "prior": 0.1026,
+   "prior_before": 0.1026,
+   "prior": 0.1023,
    "published": true,
    "status": "PUBLISHED",
    "n_clocks": 11,
-   "forward_error_before": 0.052237,
-   "forward_error_after": 0.061791,
+   "forward_error_before": 0.052783,
+   "forward_error_after": 0.061788,
    "control": false,
    "why": null
   },
@@ -4943,6 +4943,13 @@
    "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
   },
   {
+   "cert_id": "external.CADCHF@M5.ensemble.p=d55c5fd2407e24ee",
+   "clock": "CADCHF.ensemble.asia@M5#hold_bars=4_members=[{'family': 'clock_transition', 'params': {'hold_bars': 4, 'label': 'broker_rollover', 'lead_bars': 1, 'mode': 'into', 'side': -1, 'stamp_hour': 23}, 'symbol': 'AUDJPY'}, {'family': 'session_range_breakout', 'params': {'lot': 'auto_ramp', 'risk_frac': 0.0}, 'symbol': 'AUDJPY'}]_threshold=0.5",
+   "family": "ensemble",
+   "status": "PROVISIONAL",
+   "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
+  },
+  {
    "cert_id": "external.CHFDKK.entry_conditioned.p=3ebe78a6f835b710",
    "clock": "CHFDKK.entry_conditioned.asia#base_family=overnight_gap_decay_base_params={}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=CHFDKK",
    "family": "entry_conditioned",
@@ -9481,6 +9488,24 @@
    "reverted": [
     "formula"
    ]
+  },
+  {
+   "build_id": "b2b106b048a40595",
+   "at": "2026-12-10T01:04:37+00:00",
+   "published": {
+    "clock_transition": 0.2383,
+    "cross_asset_residual": -0.1056,
+    "entry_conditioned": 0.0013,
+    "exit_operated": 0.2057,
+    "macro_conditional": -0.0707,
+    "mass_screen_clock": 0.7111,
+    "monday_gap": 0.1854,
+    "range_reversion": 0.0112,
+    "relative_value": 0.2314,
+    "session_range_breakout": 0.1023,
+    "turn_of_month": 0.2472
+   },
+   "reverted": []
   }
  ]
 }
