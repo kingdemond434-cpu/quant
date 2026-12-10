@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T00:11:14+00:00",
+ "generated_at": "2026-12-10T02:05:28+00:00",
  "budget_s": 420.0,
  "dry_run": false,
  "family": "formula",
@@ -9,48 +9,31 @@
    "seat": "gplearn_factory",
    "symbols": [
     {
-     "symbol": "GBPCHF",
-     "found": 3,
-     "donated": 3,
+     "symbol": "GBPJPY",
+     "found": 4,
+     "donated": 4,
      "programs_evaluated": 1500,
+     "episodes": null,
+     "rows": 2000
+    },
+    {
+     "symbol": "GBPNZD",
+     "found": 8,
+     "donated": 8,
+     "programs_evaluated": 300,
      "episodes": null,
      "rows": 2000
     }
    ],
-   "cells": 3,
-   "trials": 3,
+   "cells": 12,
+   "trials": 12,
    "status": "RAN"
   },
   "alphagen": {
    "seat": "alphagen_factory",
-   "symbols": [
-    {
-     "symbol": "GBPNZD",
-     "found": 10,
-     "donated": 10,
-     "programs_evaluated": null,
-     "episodes": 51,
-     "rows": null
-    },
-    {
-     "symbol": "GBPUSD",
-     "found": 10,
-     "donated": 10,
-     "programs_evaluated": null,
-     "episodes": 23,
-     "rows": null
-    },
-    {
-     "symbol": "GER40",
-     "found": 0,
-     "donated": 0,
-     "programs_evaluated": null,
-     "episodes": 0,
-     "rows": null
-    }
-   ],
-   "cells": 20,
-   "trials": 20,
+   "symbols": [],
+   "cells": 0,
+   "trials": 0,
    "status": "RAN"
   }
  },
@@ -102,7 +85,7 @@
   "alpha101_alpha054",
   "alpha101_alpha101"
  ],
- "horizon": 8,
+ "horizon": 24,
  "alphagen_policy": {
   "baseline": -0.037298,
   "episodes": 423146,
@@ -158,10 +141,10 @@
   ]
  },
  "alphalens": {
-  "tearsheets": 23,
-  "median_abs_ic_h8": 0.06893,
+  "tearsheets": 12,
+  "median_abs_ic_h8": 0.03352,
   "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen"
  },
- "cells_total": 23,
- "seconds": 418.3
+ "cells_total": 12,
+ "seconds": 451.6
 }

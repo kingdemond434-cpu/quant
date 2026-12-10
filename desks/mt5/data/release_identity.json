@@ -1,30 +1,24 @@
 {
- "ok": false,
- "running_sha": "82c9a90cce0eb8194f728148e21db8c044440306",
- "release_sha": "9d55649bb0ca3f862f6c8c218ddba679b76a8cd9",
- "reason": "running 82c9a90cce0e carries 5 path(s) the sealed release 9d55649bb0ca never named: ['libs/ops/ops_brain/census.py', 'libs/ops/ops_brain/duties.py', 'libs/ops/ops_brain/instructions.py', 'libs/ops/ops_brain/opencode_arm.py', 'tests/ops/test_ops_brain_instructions.py']",
- "age_h": 0.039,
+ "ok": true,
+ "running_sha": "7eef08c4145e28d929f89ddf78556eddc41cb1e3",
+ "release_sha": "427b9852644255a2495e719512f21a87e60c20d8",
+ "reason": "running 7eef08c4145e is the sealed code 427b98526442 plus seal/state commits only (1 path(s))",
+ "age_h": 0.017,
  "stale": false,
  "measured": true,
  "stale_refuses": false,
  "source": "git",
- "release_id": "8120759841df",
- "changed_paths": [
-  "libs/ops/ops_brain/census.py",
-  "libs/ops/ops_brain/duties.py",
-  "libs/ops/ops_brain/instructions.py",
-  "libs/ops/ops_brain/opencode_arm.py",
-  "tests/ops/test_ops_brain_instructions.py"
- ],
+ "release_id": "6a55d54bfd2e",
+ "changed_paths": [],
  "drift": [],
  "report": [
   "survivor canon on disk differs from the sealed one (reported only)"
  ],
- "at": "2026-12-10T02:04:42+00:00",
+ "at": "2026-12-10T02:15:21+00:00",
  "tested_sha": "UNMEASURED",
  "tested_gates": "UNMEASURED",
  "allocator_certificate": "ec230fd42a225a5b@2026-12-09T19:40:08.248241+00:00 proof=FAILED book=multiperiod",
  "ci_run_id": "UNMEASURED",
- "allows_new_risk": false,
- "verdict": "REFUSED"
+ "allows_new_risk": true,
+ "verdict": "OK"
 }
