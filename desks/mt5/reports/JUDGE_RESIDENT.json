@@ -17,7 +17,7 @@
  "uptime_s": 130348.1,
  "last_sweep_ended_utc": "2026-12-10T03:12:43+00:00",
  "backoff_s": 15,
- "heartbeat_utc": "2026-12-10T04:39:58+00:00",
+ "heartbeat_utc": "2026-12-10T04:50:02+00:00",
  "sweep_phase": {
   "pid": 35748,
   "sweep_started_utc": "2026-12-10T03:13:26+00:00",
@@ -83,37 +83,37 @@
      }
     },
     "build_shards": {
-     "samples": 358,
+     "samples": 418,
      "top": [
       {
        "stack": "threading.py:wait:373 < threading.py:wait:669 < _base.py:wait:299 < run_sharded_gauntlet.py:_admitted_wave:370 < run_sharded_gauntlet.py:dispatch:1645 < run_sharded_gauntlet.py:_timed_dispatch:4553",
-       "n": 353,
-       "share": 0.986
+       "n": 413,
+       "share": 0.988
       },
       {
        "stack": "__init__.py:children:978 < run_sharded_gauntlet.py:_shard_leaf_rss_mb:218 < run_sharded_gauntlet.py:_wave_children_rss_mb:197 < run_sharded_gauntlet.py:admits:292 < run_sharded_gauntlet.py:_admitted_wave:364 < run_sharded_gauntlet.py:dispatch:1645",
        "n": 3,
-       "share": 0.008
+       "share": 0.007
       },
       {
        "stack": "__init__.py:open:776 < __init__.py:read_text:792 < judge_share.py:read_control:253 < run_sharded_gauntlet.py:_share_control:151 < run_sharded_gauntlet.py:_refresh_live:266 < run_sharded_gauntlet.py:admits:286",
        "n": 1,
-       "share": 0.003
+       "share": 0.002
       },
       {
        "stack": "threading.py:wait:373 < threading.py:wait:669 < _base.py:wait:299 < run_sharded_gauntlet.py:_admitted_wave:362 < run_sharded_gauntlet.py:dispatch:1645 < run_sharded_gauntlet.py:_timed_dispatch:4553",
        "n": 1,
-       "share": 0.003
+       "share": 0.002
       }
      ],
      "process": {
-      "cpu_s": 123.3,
-      "page_faults": 5219455.0,
-      "read_bytes": 760254.0,
-      "write_bytes": 431846.0,
-      "sampled_s": 3570.0,
-      "rss_mb_max": 5774.8,
-      "cpu_share_of_wall": 0.035
+      "cpu_s": 139.6,
+      "page_faults": 5896839.0,
+      "read_bytes": 923103.0,
+      "write_bytes": 499992.0,
+      "sampled_s": 4170.0,
+      "rss_mb_max": 5775.8,
+      "cpu_share_of_wall": 0.033
      }
     }
    }
@@ -136,7 +136,7 @@
    "last_finish_epoch": 1796876550.14142,
    "last_finish_utc": "2026-12-10T04:22:30+00:00",
    "longest_shard_s": 2464.2,
-   "seconds_since_last_finish": 1048.2,
+   "seconds_since_last_finish": 1652.0,
    "stalled_hint": false,
    "stalled_hint_authority": "report_only"
   }
