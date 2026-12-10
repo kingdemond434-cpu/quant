@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-10T05:31:44+00:00",
- "at": "2026-12-10T05:31:44+00:00",
+ "generated_utc": "2026-12-10T05:47:05+00:00",
+ "at": "2026-12-10T05:47:05+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
@@ -17,7 +17,7 @@
     "volume": 0.03,
     "r_multiple": -1.0423
    },
-   "days_since_last_deal": 0.15,
+   "days_since_last_deal": 0.16,
    "symbols_30d": [
     "AUDCAD",
     "AUDCHF",
@@ -68,18 +68,18 @@
   },
   "ftmo": {
    "status": "MEASURED",
-   "deals_24h": 62,
-   "deals_7d": 88,
-   "deals_30d": 95,
-   "last_deal_utc": "2026-12-10T05:46:01+00:00",
+   "deals_24h": 63,
+   "deals_7d": 89,
+   "deals_30d": 96,
+   "last_deal_utc": "2026-12-10T07:31:17+00:00",
    "last_deal": {
-    "symbol": "AUDJPY",
+    "symbol": "EURCHF",
     "lane": "ftmo_executor",
     "side": "buy",
-    "volume": 0.23,
-    "r_multiple": 0.8927
+    "volume": 0.8,
+    "r_multiple": -1.0
    },
-   "days_since_last_deal": -0.01,
+   "days_since_last_deal": -0.07,
    "symbols_30d": [
     "AUDCAD",
     "AUDCHF",
@@ -144,15 +144,15 @@
     "ftmo_gold:XAUUSD:buy",
     "ftmo_gold:XAUUSD:sell"
    ],
-   "r_measured_30d": 95,
-   "r_sum_30d": -11.0489
+   "r_measured_30d": 96,
+   "r_sum_30d": -12.0489
   }
  },
  "accounts": {
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-10T05:31:44+00:00",
+   "measured_at": "2026-12-10T05:47:05+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-10T01:52:11+00:00",
    "deals_24h": 16,
@@ -162,12 +162,12 @@
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-10T05:31:44+00:00",
+   "measured_at": "2026-12-10T05:47:05+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
-   "last_deal_utc": "2026-12-10T05:46:01+00:00",
-   "deals_24h": 62,
-   "deals_7d": 88,
-   "deals_30d": 95
+   "last_deal_utc": "2026-12-10T07:31:17+00:00",
+   "deals_24h": 63,
+   "deals_7d": 89,
+   "deals_30d": 96
   }
  }
 }

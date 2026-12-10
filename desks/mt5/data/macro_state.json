@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:52:23.846464+00:00",
+ "updated": "2026-12-10T05:43:44.229401+00:00",
  "cadence": {
   "interval_s": 3600,
   "max_age_h": 6.0,
@@ -282,7 +282,7 @@
     "publisher": "US EIA (Cushing WTI spot, daily)",
     "status": "MEASURED",
     "reason": "cache",
-    "fetched_at": "2026-12-09T22:30:45.538335+00:00"
+    "fetched_at": "2026-12-10T04:42:52.103843+00:00"
    },
    "last": 84.21,
    "last_date": "2026-12-08",
@@ -332,7 +332,7 @@
     "native": "ICP.M.U2.N.000000.4.INX",
     "publisher": "Eurostat HICP via ECB Data Portal",
     "status": "MEASURED",
-    "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+    "reason": "cache",
     "fetched_at": "2026-12-10T03:42:46.268308+00:00"
    },
    "last": 129.54,
@@ -463,14 +463,14 @@
   "eia_xls": {
    "status": "MEASURED",
    "reason": "cache",
-   "fetched_at": "2026-12-09T22:30:45.538335+00:00",
+   "fetched_at": "2026-12-10T04:42:52.103843+00:00",
    "series": [
     "DCOILWTICO"
    ]
   },
   "ecb_sdmx": {
    "status": "MEASURED",
-   "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+   "reason": "cache",
    "fetched_at": "2026-12-10T03:42:46.268308+00:00",
    "series": [
     "CP0000EZ19M086NEST"
