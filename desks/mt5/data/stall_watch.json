@@ -1,75 +1,74 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 474.1h old -- delivery is broken, the desk is not idle | unpushed local commits: 2119 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-09T00:07:13.3200448+01:00 SKIP: another state-sync pass held Global\\MT5-StateSync-v1 for the full 2 min; this pass yields",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 13.4h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 503.7h old -- delivery is broken, the desk is not idle",
-                    "ALERTS NOT ARMED: STALLED pages reach no one"
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 13.9h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 504.3h old -- delivery is broken, the desk is not idle",
+                    "ALERTS NOT ARMED: STALLED pages reach no one",
+                    "FEED LAG: 1 CLOCKED symbol(s) \u003e6h stale: USDCHF",
+                    "FEED LAG fixer: re-selected 1 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "qquant_gates.tree2.35632":  {
-                                                   "cpu":  912.640625,
-                                                   "at":  "2026-12-10T05:50:03.7470091+01:00"
+                  "qquant_gates.tree2.94312":  {
+                                                   "cpu":  119.203125,
+                                                   "at":  "2026-12-10T06:20:04.9497494+01:00"
                                                },
-                  "shadow_cycle.tree2.39700":  {
-                                                   "cpu":  21.234375,
-                                                   "at":  "2026-12-10T05:50:03.7470091+01:00"
-                                               },
-                  "external_gauntlet.tree2.50508":  {
-                                                        "cpu":  887.203125,
-                                                        "at":  "2026-12-10T05:50:03.7470091+01:00"
-                                                    }
+                  "universal_gate.tree2.98272":  {
+                                                     "cpu":  3.203125,
+                                                     "at":  "2026-12-10T06:20:04.9497494+01:00"
+                                                 },
+                  "shadow_cycle.tree2.31192":  {
+                                                   "cpu":  263.6875,
+                                                   "at":  "2026-12-10T06:20:04.9497494+01:00"
+                                               }
               },
     "alerts_line":  "ALERTS NOT ARMED: STALLED pages reach no one",
-    "free_gb":  58,
+    "free_gb":  54.5,
     "alerts_armed":  0,
     "memory":  {
-                   "free_phys_mb":  37957,
+                   "free_phys_mb":  35522,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
+                                          "pid":  102124,
+                                          "name":  "merge_hypotheses.py",
+                                          "commit_mb":  14787,
+                                          "rss_mb":  13574
+                                      },
+                                      {
                                           "pid":  35748,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  7133,
-                                          "rss_mb":  5776
+                                          "commit_mb":  9380,
+                                          "rss_mb":  8019
                                       },
                                       {
-                                          "pid":  30244,
-                                          "name":  "expression_factory.py",
-                                          "commit_mb":  6899,
-                                          "rss_mb":  4979
-                                      },
-                                      {
-                                          "pid":  95508,
+                                          "pid":  103744,
                                           "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  6405,
-                                          "rss_mb":  5067
+                                          "commit_mb":  5956,
+                                          "rss_mb":  4694
                                       },
                                       {
-                                          "pid":  75392,
+                                          "pid":  106200,
                                           "name":  "session_variant_remap.py",
-                                          "commit_mb":  5001,
-                                          "rss_mb":  3538
+                                          "commit_mb":  4836,
+                                          "rss_mb":  3211
                                       },
                                       {
-                                          "pid":  96212,
+                                          "pid":  69300,
                                           "name":  "miner_candidate_compiler.py",
-                                          "commit_mb":  4970,
-                                          "rss_mb":  4435
+                                          "commit_mb":  4709,
+                                          "rss_mb":  4170
                                       },
                                       {
-                                          "pid":  22196,
-                                          "name":  "python.exe",
-                                          "commit_mb":  4913,
-                                          "rss_mb":  3419
+                                          "pid":  34252,
+                                          "name":  "build_zentech_state.py",
+                                          "commit_mb":  3300,
+                                          "rss_mb":  308
                                       }
                                   ],
-                   "free_commit_mb":  83148
+                   "free_commit_mb":  89487
                },
     "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-10T04:51:42.3131825Z"
+    "checked_at":  "2026-12-10T05:28:00.8188736Z"
 }
