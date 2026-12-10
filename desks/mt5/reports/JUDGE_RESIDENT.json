@@ -17,7 +17,7 @@
  "uptime_s": 130348.1,
  "last_sweep_ended_utc": "2026-12-10T03:12:43+00:00",
  "backoff_s": 15,
- "heartbeat_utc": "2026-12-10T03:54:17+00:00",
+ "heartbeat_utc": "2026-12-10T04:04:47+00:00",
  "sweep_phase": {
   "pid": 35748,
   "sweep_started_utc": "2026-12-10T03:13:26+00:00",
@@ -83,32 +83,32 @@
      }
     },
     "build_shards": {
-     "samples": 82,
+     "samples": 142,
      "top": [
       {
        "stack": "threading.py:wait:373 < threading.py:wait:669 < _base.py:wait:299 < run_sharded_gauntlet.py:_admitted_wave:370 < run_sharded_gauntlet.py:dispatch:1645 < run_sharded_gauntlet.py:_timed_dispatch:4553",
-       "n": 78,
-       "share": 0.951
+       "n": 138,
+       "share": 0.972
       },
       {
        "stack": "__init__.py:children:978 < run_sharded_gauntlet.py:_shard_leaf_rss_mb:218 < run_sharded_gauntlet.py:_wave_children_rss_mb:197 < run_sharded_gauntlet.py:admits:292 < run_sharded_gauntlet.py:_admitted_wave:364 < run_sharded_gauntlet.py:dispatch:1645",
        "n": 3,
-       "share": 0.037
+       "share": 0.021
       },
       {
        "stack": "threading.py:wait:373 < threading.py:wait:669 < _base.py:wait:299 < run_sharded_gauntlet.py:_admitted_wave:362 < run_sharded_gauntlet.py:dispatch:1645 < run_sharded_gauntlet.py:_timed_dispatch:4553",
        "n": 1,
-       "share": 0.012
+       "share": 0.007
       }
      ],
      "process": {
-      "cpu_s": 49.0,
-      "page_faults": 2038716.0,
-      "read_bytes": 160359.0,
-      "write_bytes": 89393.0,
-      "sampled_s": 810.0,
+      "cpu_s": 68.1,
+      "page_faults": 2877414.0,
+      "read_bytes": 286235.0,
+      "write_bytes": 156694.0,
+      "sampled_s": 1410.0,
       "rss_mb_max": 5774.3,
-      "cpu_share_of_wall": 0.061
+      "cpu_share_of_wall": 0.048
      }
     }
    }
@@ -124,14 +124,14 @@
    "phase": "build",
    "total": 15,
    "started": 4,
-   "done_ok": 0,
+   "done_ok": 1,
    "failed": 0,
    "retries": 0,
-   "running": 4,
-   "last_finish_epoch": null,
-   "last_finish_utc": null,
-   "longest_shard_s": null,
-   "seconds_since_last_finish": null,
+   "running": 3,
+   "last_finish_epoch": 1796875342.260848,
+   "last_finish_utc": "2026-12-10T04:02:22+00:00",
+   "longest_shard_s": 1288.0,
+   "seconds_since_last_finish": 145.7,
    "stalled_hint": false,
    "stalled_hint_authority": "report_only"
   }

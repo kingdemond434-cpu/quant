@@ -1,20 +1,20 @@
 {
- "at": "2026-12-10T03:53:23+00:00",
+ "at": "2026-12-10T04:03:23+00:00",
  "schema": 1,
  "scoreboard": {
-  "at": "2026-12-10T03:51:53+00:00",
+  "at": "2026-12-10T04:01:53+00:00",
   "counts": {
-   "BELOW": 708,
-   "UNMEASURED": 384,
+   "BELOW": 729,
+   "UNMEASURED": 385,
    "PARKED": 6,
-   "OK": 1120,
+   "OK": 1131,
    "PAUSED": 2
   },
   "money_and_judge": [
    {
     "metric": "judge.gate_verdict_digest_fresh_h",
     "value": {
-     "age_h": 28.8,
+     "age_h": 28.96,
      "ledger_newer_than_digest": true,
      "ledger_rows": 2344345
     },
@@ -48,7 +48,7 @@
    },
    {
     "metric": "disk.free_pct",
-    "value": 4.96,
+    "value": 4.98,
     "status": "BELOW",
     "why": "64 GB free of 1288 GB; PERMANENT disk guard 85%"
    },
@@ -56,7 +56,7 @@
     "metric": "verdicts_first_terminal.24h",
     "value": 56483,
     "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 16 min old; floor 100k/day +25%/wk from 11-26"
+    "why": "JUDGING_THROUGHPUT.json 26 min old; floor 100k/day +25%/wk from 11-26"
    },
    {
     "metric": "producers.producing_share",
@@ -81,7 +81,7 @@
      "BACKPRESSURE_STALE"
     ],
     "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 16 min old"
+    "why": "JUDGING_THROUGHPUT.json 26 min old"
    },
    {
     "metric": "judge.fix1_never_judged_first_cache_continuous",
@@ -159,7 +159,7 @@
      "next_rung": 100000
     },
     "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 16 min old; flat 100k target (zuck 2026-12-04)"
+    "why": "JUDGING_THROUGHPUT.json 26 min old; flat 100k target (zuck 2026-12-04)"
    },
    {
     "metric": "producers.healthy_pct",
@@ -180,16 +180,16 @@
     "why": "STALE=251, DEAD=56, TIMEOUT=46, SILENT=18, ERROR=53 (STALE/DEAD/TIMEOUT/SILENT/ERROR of 1167)"
    },
    {
+    "metric": "log_growth.ftmo.today",
+    "value": -0.005911,
+    "status": "BELOW",
+    "why": "vs today's day-start equity"
+   },
+   {
     "metric": "candidates_created.24h",
     "value": 138008,
     "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 16 min old; floor 100k/day +25%/wk from 11-26"
-   },
-   {
-    "metric": "log_growth.ftmo.today",
-    "value": -0.005606,
-    "status": "BELOW",
-    "why": "vs today's day-start equity"
+    "why": "JUDGING_THROUGHPUT.json 26 min old; floor 100k/day +25%/wk from 11-26"
    },
    {
     "metric": "judge.regime_conditional_survivors",
@@ -206,7 +206,7 @@
      "n_eff": 3.838
     },
     "status": "UNMEASURED",
-    "why": "age 488 min"
+    "why": "age 498 min"
    },
    {
     "metric": "log_growth.e8.30d",
@@ -240,7 +240,7 @@
    },
    {
     "metric": "book_fresh.fusion",
-    "value": 488.0,
+    "value": 498.0,
     "status": "PARKED",
     "why": "age in minutes; PARKED while GATEWAY_PAUSED (principal withdrew the money)"
    },
@@ -264,13 +264,13 @@
    },
    {
     "metric": "book_fresh.e8",
-    "value": 1.7,
+    "value": 2.7,
     "status": "OK",
     "why": "age in minutes"
    },
    {
     "metric": "book_fresh.ftmo",
-    "value": 4.0,
+    "value": 4.6,
     "status": "OK",
     "why": "age in minutes"
    },
@@ -278,7 +278,7 @@
     "metric": "executor.e8",
     "value": "OK",
     "status": "OK",
-    "why": " (report 4 min old)"
+    "why": " (report 5 min old)"
    },
    {
     "metric": "executor.ftmo",
@@ -306,25 +306,25 @@
    },
    {
     "metric": "edges_live.ftmo",
-    "value": 64,
+    "value": 65,
     "status": "OK",
     "why": "book keys ['AUDCAD_overnight_gap_decay_asia', 'AUDCHF_entry_conditioned_asia', 'AUDCHF_overnight_gap_decay_asia', 'AUDJPY_entry_conditioned_asia', 'AUDJPY_formula_asia', 'AUDNZD_overnight_gap_decay_asia']"
    },
    {
     "metric": "log_growth.e8.7d",
-    "value": 0.011907,
+    "value": 0.011916,
     "status": "OK",
     "why": "vs the snapshot at 2026-12-03T03:47:53+00:00"
    },
    {
     "metric": "log_growth.e8.today",
-    "value": 2e-05,
+    "value": 3e-05,
     "status": "OK",
     "why": "vs today's day-start equity"
    },
    {
     "metric": "log_growth.ftmo.7d",
-    "value": 0.004066,
+    "value": 0.003761,
     "status": "OK",
     "why": "vs the snapshot at 2026-12-03T03:47:53+00:00"
    },
@@ -348,7 +348,7 @@
     "metric": "verdicts_first_terminal.1h",
     "value": 10005,
     "status": "OK",
-    "why": "JUDGING_THROUGHPUT.json 16 min old; floor 100k/day +25%/wk from 11-26"
+    "why": "JUDGING_THROUGHPUT.json 26 min old; floor 100k/day +25%/wk from 11-26"
    },
    {
     "metric": "judge.compiler_docket_fresh_h",
@@ -469,61 +469,62 @@
  },
  "producers": {
   "swarm_this_pass": {
-   "calls_ok": 6,
-   "calls_failed": 6,
-   "ideas_written": 10,
-   "refusals": 2,
-   "cooldowns": 6,
-   "tuples_disabled": 5,
-   "tuples_dark": 32,
-   "tuples_cooling": 9,
-   "tuples_lit": 20
+   "calls_ok": 0,
+   "calls_failed": 0,
+   "ideas_written": 0,
+   "refusals": 0,
+   "cooldowns": 0,
+   "tuples_refused": 28,
+   "tuples_disabled": 3,
+   "tuples_dark": 28,
+   "tuples_cooling": 10,
+   "tuples_lit": 50
   },
-  "swarm_calls_today": 320,
+  "swarm_calls_today": 21,
   "providers": {
    "openrouter": {
-    "state": "DARK",
-    "repair": "needs the principal's key on the box (setx /M by name)"
+    "state": "LIT",
+    "repair": "none needed"
    },
    "hcnsec": {
-    "state": "DARK",
-    "repair": "needs the principal's key on the box (setx /M by name)"
+    "state": "LIT",
+    "repair": "none needed"
    },
    "agentrouter": {
     "state": "DARK",
     "repair": "needs the principal's key on the box (setx /M by name)"
    },
    "yjs": {
-    "state": "DARK",
-    "repair": "needs the principal's key on the box (setx /M by name)"
-   },
-   "groq": {
     "state": "LIT",
     "repair": "none needed"
+   },
+   "groq": {
+    "state": "COOLING",
+    "repair": "quota: successor slots carry its calls until the window reopens"
    },
    "cloudflare": {
     "state": "LIT",
     "repair": "none needed"
    },
    "siliconflow": {
-    "state": "COOLING",
-    "repair": "quota: successor slots carry its calls until the window reopens"
+    "state": "DARK",
+    "repair": "unknown"
    },
    "gemini": {
     "state": "DARK",
-    "repair": "needs the principal's key on the box (setx /M by name)"
+    "repair": "unknown"
    },
    "sambanova": {
-    "state": "DARK",
-    "repair": "needs the principal's key on the box (setx /M by name)"
+    "state": "COOLING",
+    "repair": "quota: successor slots carry its calls until the window reopens"
    },
    "mistral": {
     "state": "DARK",
-    "repair": "needs the principal's key on the box (setx /M by name)"
+    "repair": "unknown"
    },
    "nvidia": {
-    "state": "DARK",
-    "repair": "needs the principal's key on the box (setx /M by name)"
+    "state": "LIT",
+    "repair": "none needed"
    },
    "cerebras": {
     "state": "COOLING",
@@ -535,11 +536,11 @@
    },
    "zhipu": {
     "state": "DARK",
-    "repair": "needs the principal's key on the box (setx /M by name)"
+    "repair": "unknown"
    },
    "cohere": {
     "state": "DARK",
-    "repair": "kept disabled on terms"
+    "repair": "unknown"
    },
    "huggingface": {
     "state": "DARK",
@@ -547,7 +548,51 @@
    },
    "github_models": {
     "state": "DARK",
+    "repair": "unknown"
+   },
+   "pollinations": {
+    "state": "DARK",
+    "repair": "unknown"
+   },
+   "ovh_anon": {
+    "state": "DARK",
     "repair": "kept disabled on terms"
+   },
+   "longcat": {
+    "state": "DARK",
+    "repair": "unknown"
+   },
+   "spark": {
+    "state": "DARK",
+    "repair": "unknown"
+   },
+   "hunyuan": {
+    "state": "DARK",
+    "repair": "unknown"
+   },
+   "qianfan": {
+    "state": "DARK",
+    "repair": "unknown"
+   },
+   "volcengine": {
+    "state": "DARK",
+    "repair": "unknown"
+   },
+   "dashscope": {
+    "state": "DARK",
+    "repair": "unknown"
+   },
+   "moma": {
+    "state": "DARK",
+    "repair": "unknown"
+   },
+   "ctyun": {
+    "state": "DARK",
+    "repair": "unknown"
+   },
+   "streamlake": {
+    "state": "DARK",
+    "repair": "unknown"
    }
   },
   "producing_share": 0.4185
@@ -696,10 +741,22 @@
  ],
  "errors_and_stale": [
   {
+   "key": "row:deploy.release_accepted",
+   "component": "execution",
+   "what": "deploy.release_accepted = false (target True)",
+   "elog_bp_day": 29.94
+  },
+  {
    "key": "row:box.disk_queue",
    "component": "risk",
-   "what": "box.disk_queue = {\"now\": 18.7589, \"mean_5m\": 45.808, \"p95_5m\": 107.6509, \"max_1h\": 72.232, \"sec_per_xfer_5m\": 0.03, \"xfers_per_s_5m\": 153 (target <= 4.0 (5-min ",
+   "what": "box.disk_queue = {\"now\": 20.3035, \"mean_5m\": 58.179, \"p95_5m\": 126.7282, \"max_1h\": 1365.142, \"sec_per_xfer_5m\": 0.048, \"xfers_per_s_5m\":  (target <= 4.0 (5-min ",
    "elog_bp_day": 24.95
+  },
+  {
+   "key": "row:box.trading_reserve",
+   "component": "risk",
+   "what": "box.trading_reserve = {\"cpu_ready_pct_p95\": 64.28, \"cpu_max_stall_ms_p95\": 69.83, \"disk_write_fsync_ms_p95\": 39.966, \"pdh_sec_per_write_ms_p95 (target every bou",
+   "elog_bp_day": 19.96
   },
   {
    "key": "task:QuantDeploy-Live",
@@ -710,25 +767,19 @@
   {
    "key": "row:alloc.full_solve_last",
    "component": "execution",
-   "what": "alloc.full_solve_last = {\"at\": {\"ftmo\": \"2026-12-08T06:19:43+00:00\", \"e8\": \"2026-12-08T23:56:44+00:00\"}, \"age_s\": {\"ftmo\": 163934, \"e8\": 100513} (target one nig",
-   "elog_bp_day": 14.97
-  },
-  {
-   "key": "row:box.trading_reserve",
-   "component": "risk",
-   "what": "box.trading_reserve = {\"cpu_ready_pct_p95\": 64.28, \"cpu_max_stall_ms_p95\": 69.83, \"disk_write_fsync_ms_p95\": 39.966, \"pdh_sec_per_write_ms_p95 (target every bou",
+   "what": "alloc.full_solve_last = {\"at\": {\"ftmo\": \"2026-12-08T06:19:43+00:00\", \"e8\": \"2026-12-08T23:56:44+00:00\"}, \"age_s\": {\"ftmo\": 164420, \"e8\": 100999} (target one nig",
    "elog_bp_day": 14.97
   },
   {
    "key": "row:judge.gate_verdict_digest_fresh_h",
    "component": "judge",
-   "what": "judge.gate_verdict_digest_fresh_h = {\"age_h\": 28.8, \"ledger_newer_than_digest\": true, \"ledger_rows\": 2344345} (target 6.0)",
+   "what": "judge.gate_verdict_digest_fresh_h = {\"age_h\": 28.93, \"ledger_newer_than_digest\": true, \"ledger_rows\": 2344345} (target 6.0)",
    "elog_bp_day": 14.97
   },
   {
    "key": "disk:free",
    "component": "risk",
-   "what": "disk free 4.96% < 15%",
+   "what": "disk free 4.98% < 15%",
    "elog_bp_day": 14.94
   },
   {
@@ -740,8 +791,8 @@
   {
    "key": "row:box.disk_headroom",
    "component": "risk",
-   "what": "box.disk_headroom = {\"free_gb\": 63.9, \"floor_gb\": 128.8, \"total_gb\": 1288.1} (target >= 128.8 GB free)",
-   "elog_bp_day": 12.57
+   "what": "box.disk_headroom = {\"free_gb\": 64.2, \"floor_gb\": 128.8, \"total_gb\": 1288.1} (target >= 128.8 GB free)",
+   "elog_bp_day": 12.51
   },
   {
    "key": "cadence:DEEPENING_MEMORY_GUARD.json",
@@ -806,7 +857,7 @@
   {
    "key": "component:Quant-Watchdog",
    "component": "risk",
-   "what": "Quant-Watchdog idle: runs, but its log watchdog_stdout.log last moved 0.2 h ago",
+   "what": "Quant-Watchdog idle: runs, but its log watchdog_stdout.log last moved 0.4 h ago",
    "elog_bp_day": 8.84
   },
   {
@@ -837,12 +888,6 @@
    "key": "row:coverage_map.alt_data.leaderboards",
    "component": "data",
    "what": "coverage_map.alt_data.leaderboards = {\"candidates_day\": 0, \"tests_day\": 0.0} (target {'candidates_day': 1, 'tests_day': 1})",
-   "elog_bp_day": 7.98
-  },
-  {
-   "key": "row:coverage_map.alt_data.papers",
-   "component": "data",
-   "what": "coverage_map.alt_data.papers = {\"candidates_day\": 0, \"tests_day\": 0.0} (target {'candidates_day': 1, 'tests_day': 1})",
    "elog_bp_day": 7.98
   }
  ],
