@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-10T03:22:30+00:00",
- "at": "2026-12-10T03:22:30+00:00",
+ "generated_utc": "2026-12-10T03:31:32+00:00",
+ "at": "2026-12-10T03:31:32+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
@@ -17,7 +17,7 @@
     "volume": 0.03,
     "r_multiple": -1.0423
    },
-   "days_since_last_deal": 0.06,
+   "days_since_last_deal": 0.07,
    "symbols_30d": [
     "AUDCAD",
     "AUDCHF",
@@ -68,16 +68,16 @@
   },
   "ftmo": {
    "status": "MEASURED",
-   "deals_24h": 61,
-   "deals_7d": 84,
-   "deals_30d": 91,
-   "last_deal_utc": "2026-12-10T05:15:34+00:00",
+   "deals_24h": 63,
+   "deals_7d": 86,
+   "deals_30d": 93,
+   "last_deal_utc": "2026-12-10T05:20:35+00:00",
    "last_deal": {
-    "symbol": "EURCHF",
+    "symbol": "NZDCHF",
     "lane": "ftmo_executor",
     "side": "buy",
     "volume": 0.06,
-    "r_multiple": -0.6037
+    "r_multiple": -0.1522
    },
    "days_since_last_deal": -0.08,
    "symbols_30d": [
@@ -105,7 +105,7 @@
     "XAUEUR",
     "XAUUSD"
    ],
-   "edges_30d": 34,
+   "edges_30d": 35,
    "edge_keys_30d": [
     "ftmo_executor:AUDCAD:buy",
     "ftmo_executor:AUDCHF:buy",
@@ -123,6 +123,7 @@
     "ftmo_executor:EURCHF:buy",
     "ftmo_executor:EURGBP:buy",
     "ftmo_executor:EURNZD:buy",
+    "ftmo_executor:EURNZD:sell",
     "ftmo_executor:GBPAUD:buy",
     "ftmo_executor:GBPCAD:buy",
     "ftmo_executor:GBPCHF:buy",
@@ -142,15 +143,15 @@
     "ftmo_gold:XAUUSD:buy",
     "ftmo_gold:XAUUSD:sell"
    ],
-   "r_measured_30d": 91,
-   "r_sum_30d": -11.7205
+   "r_measured_30d": 93,
+   "r_sum_30d": -11.707
   }
  },
  "accounts": {
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-10T03:22:30+00:00",
+   "measured_at": "2026-12-10T03:31:32+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-10T01:52:11+00:00",
    "deals_24h": 16,
@@ -160,12 +161,12 @@
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-10T03:22:30+00:00",
+   "measured_at": "2026-12-10T03:31:32+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
-   "last_deal_utc": "2026-12-10T05:15:34+00:00",
-   "deals_24h": 61,
-   "deals_7d": 84,
-   "deals_30d": 91
+   "last_deal_utc": "2026-12-10T05:20:35+00:00",
+   "deals_24h": 63,
+   "deals_7d": 86,
+   "deals_30d": 93
   }
  }
 }

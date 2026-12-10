@@ -17,7 +17,7 @@
  "uptime_s": 130348.1,
  "last_sweep_ended_utc": "2026-12-10T03:12:43+00:00",
  "backoff_s": 15,
- "heartbeat_utc": "2026-12-10T03:22:55+00:00",
+ "heartbeat_utc": "2026-12-10T03:36:13+00:00",
  "sweep_phase": {
   "pid": 35748,
   "sweep_started_utc": "2026-12-10T03:13:26+00:00",
@@ -27,52 +27,53 @@
   "plan_steps": {
    "lane_and_docket": 155.0,
    "docket_grouping": 123.0,
-   "gate0": 79.7
+   "gate0": 79.7,
+   "preflight": 708.0
   },
-  "plan_step": "preflight",
-  "plan_step_started_utc": "2026-12-10T03:19:24+00:00",
+  "plan_step": "order",
+  "plan_step_started_utc": "2026-12-10T03:31:12+00:00",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 46,
+     "samples": 128,
      "top": [
+      {
+       "stack": "__init__.py:exists:676 < family_exogenous_conditioner.py:series_path:68 < cell_modifiers.py:_alt_series:109 < cell_modifiers.py:refusal:173 < external_gauntlet.py:modifier_preflight:1053 < external_gauntlet.py:main:4523",
+       "n": 17,
+       "share": 0.133
+      },
+      {
+       "stack": "external_gauntlet.py:_bounded_cache_prune:2652 < external_gauntlet.py:main:4552 < external_gauntlet.py:run_sharded:6350 < run_sharded_gauntlet.py:_sweep_logged:4568 < run_sharded_gauntlet.py:_sweep_once:4347 < run_sharded_gauntlet.py:main:4326",
+       "n": 10,
+       "share": 0.078
+      },
+      {
+       "stack": "__init__.py:unlink:1047 < external_gauntlet.py:_bounded_cache_prune:2664 < external_gauntlet.py:main:4552 < external_gauntlet.py:run_sharded:6350 < run_sharded_gauntlet.py:_sweep_logged:4568 < run_sharded_gauntlet.py:_sweep_once:4347",
+       "n": 8,
+       "share": 0.062
+      },
       {
        "stack": "external_gauntlet.py:refill:4298 < external_gauntlet.py:iter_json_array:4332 < external_gauntlet.py:main:4424 < external_gauntlet.py:run_sharded:6350 < run_sharded_gauntlet.py:_sweep_logged:4568 < run_sharded_gauntlet.py:_sweep_once:4347",
        "n": 7,
-       "share": 0.152
+       "share": 0.055
       },
       {
        "stack": "external_gauntlet.py:refill:4298 < external_gauntlet.py:iter_json_array:4332 < external_gauntlet.py:main:4479 < external_gauntlet.py:run_sharded:6350 < run_sharded_gauntlet.py:_sweep_logged:4568 < run_sharded_gauntlet.py:_sweep_once:4347",
        "n": 7,
-       "share": 0.152
-      },
-      {
-       "stack": "__init__.py:exists:676 < family_exogenous_conditioner.py:series_path:68 < cell_modifiers.py:_alt_series:109 < cell_modifiers.py:refusal:173 < external_gauntlet.py:modifier_preflight:1053 < external_gauntlet.py:main:4523",
-       "n": 3,
-       "share": 0.065
-      },
-      {
-       "stack": "pit.py:is_stamped:114 < external_gauntlet.py:main:4480 < external_gauntlet.py:run_sharded:6350 < run_sharded_gauntlet.py:_sweep_logged:4568 < run_sharded_gauntlet.py:_sweep_once:4347 < run_sharded_gauntlet.py:main:4326",
-       "n": 3,
-       "share": 0.065
-      },
-      {
-       "stack": "<frozen ntpath>:join:112 < __init__.py:_raw_path:337 < __init__.py:drive:352 < __init__.py:__str__:257 < external_gauntlet.py:_h1_parquet_exists:1105 < external_gauntlet.py:symbol_is_tradeable:1132",
-       "n": 2,
-       "share": 0.043
+       "share": 0.055
       }
      ],
      "process": {
-      "cpu_s": 344.2,
-      "page_faults": 11258111.0,
-      "read_bytes": 7906107280.0,
-      "write_bytes": 99917.0,
-      "sampled_s": 450.0,
-      "rss_mb_max": 4222.1,
-      "cpu_share_of_wall": 0.765
+      "cpu_s": 906.3,
+      "page_faults": 15288824.0,
+      "read_bytes": 9953639278.0,
+      "write_bytes": 80123459.0,
+      "sampled_s": 1270.0,
+      "rss_mb_max": 9351.1,
+      "cpu_share_of_wall": 0.714
      }
     }
    }
@@ -82,6 +83,6 @@
    "unique_cells": 1974138,
    "gate0_advance": 1974138
   },
-  "plan_last_marker": "Gate 0: 1974138 advance; 0 terminal reject (0 untradeable symbol, 0 no economic prior)"
+  "plan_last_marker": "  breadth: 59 chart x session bucket(s) judged so far; least covered ('D1', 'overlap') (2), most ('H1', 'all') (114218)"
  }
 }
