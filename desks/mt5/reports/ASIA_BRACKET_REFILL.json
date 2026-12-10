@@ -1,0 +1,264 @@
+{
+ "refill": "asia-bracket-refill-1",
+ "measured_at": "2026-12-10T00:40:50+00:00",
+ "elapsed_s": 751.0,
+ "status": "MEASURED",
+ "why": null,
+ "engines": {
+  "pre_fix_rev": "d7fce4adce",
+  "fixed": "fill-2026-12-09-a",
+  "old": "engine@d7fce4adce",
+  "old_why": null,
+  "rows_note": null
+ },
+ "summary": {
+  "clocks": 8,
+  "measured": 8,
+  "mean_delta_exp_r": 0.0001,
+  "gap_days_max": 0
+ },
+ "bar_source": {
+  "mode": "CACHE_ONLY (MetaTrader5 refused; h1_source.from_mt5 refused; EXTRA_SOURCES emptied)",
+  "mt5_attempts_refused": 8,
+  "cache_series": {
+   "XAUUSD:H1": 43072,
+   "XAUUSD:M15": 20059
+  },
+  "cache_series_empty": [],
+  "note": "bars come from the box's parquet cache only; a clock whose cache is missing or does not cover the window reads UNMEASURED"
+ },
+ "clocks": [
+  {
+   "key": "XAUUSD.asia#representation=price_only_rr=2.5_vol_filter=high",
+   "recorded": {
+    "n": 2,
+    "exp_r": 0.09734238387082048,
+    "forward_t": 2.358,
+    "status": "PROMOTION CANDIDATE",
+    "forward_start": "2026-12-03T00:57:34.294015+00:00"
+   },
+   "forward_boundary": "2026-12-03T00:57:34.294015+00:00",
+   "fixed": {
+    "n": 2,
+    "exp_r": 0.0973,
+    "t": 2.358,
+    "cum_r": 0.1947
+   },
+   "old": {
+    "n": 2,
+    "exp_r": 0.0971,
+    "t": 2.367,
+    "cum_r": 0.1941
+   },
+   "delta_exp_r": 0.0002,
+   "delta_cum_r": 0.0006,
+   "gap_days": 0,
+   "gap_dates": [],
+   "status": "MEASURED",
+   "spec_source": "certified_sleeves"
+  },
+  {
+   "key": "XAUUSD.asia#rr=1.5_session=asia_vol_filter=high",
+   "recorded": {
+    "n": 11,
+    "exp_r": 0.3969373330633635,
+    "forward_t": 1.834,
+    "status": "HELD_REVIVED_UNCERTIFIED",
+    "forward_start": "2026-11-05T14:56:32+00:00"
+   },
+   "forward_boundary": "2026-11-05T14:56:32+00:00",
+   "fixed": {
+    "n": 11,
+    "exp_r": 0.3969,
+    "t": 1.834,
+    "cum_r": 4.3663
+   },
+   "old": {
+    "n": 11,
+    "exp_r": 0.3969,
+    "t": 1.834,
+    "cum_r": 4.3664
+   },
+   "delta_exp_r": 0.0,
+   "delta_cum_r": -0.0001,
+   "gap_days": 0,
+   "gap_dates": [],
+   "status": "MEASURED",
+   "spec_source": "certified_sleeves"
+  },
+  {
+   "key": "XAUUSD.asia#rr=2.5_session=asia_vol_filter=high",
+   "recorded": {
+    "n": 11,
+    "exp_r": 0.5786671678544222,
+    "forward_t": 1.816,
+    "status": "HELD_REVIVED_UNCERTIFIED",
+    "forward_start": "2026-11-05T14:56:41+00:00"
+   },
+   "forward_boundary": "2026-11-05T14:56:41+00:00",
+   "fixed": {
+    "n": 11,
+    "exp_r": 0.5787,
+    "t": 1.816,
+    "cum_r": 6.3653
+   },
+   "old": {
+    "n": 11,
+    "exp_r": 0.5788,
+    "t": 1.815,
+    "cum_r": 6.3664
+   },
+   "delta_exp_r": -0.0001,
+   "delta_cum_r": -0.0011,
+   "gap_days": 0,
+   "gap_dates": [],
+   "status": "MEASURED",
+   "spec_source": "certified_sleeves"
+  },
+  {
+   "key": "XAUUSD.asia#session=asia_vol_filter=high",
+   "recorded": {
+    "n": 11,
+    "exp_r": 0.48780225045889286,
+    "forward_t": 1.837,
+    "status": "HELD_REVIVED_UNCERTIFIED",
+    "forward_start": "2026-11-05T14:56:38+00:00"
+   },
+   "forward_boundary": "2026-11-05T14:56:38+00:00",
+   "fixed": {
+    "n": 11,
+    "exp_r": 0.4878,
+    "t": 1.837,
+    "cum_r": 5.3658
+   },
+   "old": {
+    "n": 11,
+    "exp_r": 0.4879,
+    "t": 1.837,
+    "cum_r": 5.3664
+   },
+   "delta_exp_r": -0.0001,
+   "delta_cum_r": -0.0006,
+   "gap_days": 0,
+   "gap_dates": [],
+   "status": "MEASURED",
+   "spec_source": "certified_sleeves"
+  },
+  {
+   "key": "XAUUSD.asia@M15#atr_n=20_entry_timing=delayed_execution_style=market_midpoint_filter=off_range_filter=all_session=asia_spread_gate=False_trend_filter=none_ttl_bars=24_vol_filter=all_wait_bars=16",
+   "recorded": {
+    "n": 2,
+    "exp_r": 0.028034191681001422,
+    "forward_t": 0.103,
+    "status": "PROMOTION CANDIDATE",
+    "forward_start": "2026-12-06T17:31:50+00:00"
+   },
+   "forward_boundary": "2026-12-06T17:31:50+00:00",
+   "fixed": {
+    "n": 2,
+    "exp_r": 0.028,
+    "t": 0.103,
+    "cum_r": 0.0561
+   },
+   "old": {
+    "n": 2,
+    "exp_r": 0.0275,
+    "t": 0.101,
+    "cum_r": 0.055
+   },
+   "delta_exp_r": 0.0005,
+   "delta_cum_r": 0.0011,
+   "gap_days": 0,
+   "gap_dates": [],
+   "status": "MEASURED",
+   "spec_source": "certified_sleeves"
+  },
+  {
+   "key": "XAUUSD.asia@M15#atr_n=20_entry_timing=delayed_execution_style=market_midpoint_filter=off_range_filter=all_session=asia_spread_gate=False_trend_filter=none_ttl_bars=48_vol_filter=all_wait_bars=16",
+   "recorded": {
+    "n": 2,
+    "exp_r": -0.48037678772053616,
+    "forward_t": -0.865,
+    "status": "PROMOTION CANDIDATE",
+    "forward_start": "2026-12-06T17:32:00+00:00"
+   },
+   "forward_boundary": "2026-12-06T17:32:00+00:00",
+   "fixed": {
+    "n": 2,
+    "exp_r": -0.4804,
+    "t": -0.865,
+    "cum_r": -0.9608
+   },
+   "old": {
+    "n": 2,
+    "exp_r": -0.4804,
+    "t": -0.865,
+    "cum_r": -0.9607
+   },
+   "delta_exp_r": 0.0,
+   "delta_cum_r": -0.0001,
+   "gap_days": 0,
+   "gap_dates": [],
+   "status": "MEASURED",
+   "spec_source": "certified_sleeves"
+  },
+  {
+   "key": "XAUUSD.asia@M15#atr_n=20_midpoint_filter=off_range_filter=all_rr=1.5_session=asia_spread_gate=False_trend_filter=none_ttl_bars=48_vol_filter=all_wait_bars=16",
+   "recorded": {
+    "n": 1,
+    "exp_r": 0.07506451820441257,
+    "forward_t": 0.0,
+    "status": "PROMOTION CANDIDATE",
+    "forward_start": "2026-12-06T17:32:09+00:00"
+   },
+   "forward_boundary": "2026-12-06T17:32:09+00:00",
+   "fixed": {
+    "n": 1,
+    "exp_r": 0.0751,
+    "t": null,
+    "cum_r": 0.0751
+   },
+   "old": {
+    "n": 1,
+    "exp_r": 0.0751,
+    "t": null,
+    "cum_r": 0.0751
+   },
+   "delta_exp_r": 0.0,
+   "delta_cum_r": 0.0,
+   "gap_days": 0,
+   "gap_dates": [],
+   "status": "MEASURED",
+   "spec_source": "certified_sleeves"
+  },
+  {
+   "key": "XAUUSD.asia@M15#atr_n=20_midpoint_filter=off_range_filter=all_session=asia_spread_gate=False_trend_filter=none_ttl_bars=48_vol_filter=all_wait_bars=16",
+   "recorded": {
+    "n": 1,
+    "exp_r": 0.07506451820441257,
+    "forward_t": 0.0,
+    "status": "PROMOTION CANDIDATE",
+    "forward_start": "2026-12-06T17:32:27+00:00"
+   },
+   "forward_boundary": "2026-12-06T17:32:27+00:00",
+   "fixed": {
+    "n": 1,
+    "exp_r": 0.0751,
+    "t": null,
+    "cum_r": 0.0751
+   },
+   "old": {
+    "n": 1,
+    "exp_r": 0.0751,
+    "t": null,
+    "cum_r": 0.0751
+   },
+   "delta_exp_r": 0.0,
+   "delta_cum_r": 0.0,
+   "gap_days": 0,
+   "gap_dates": [],
+   "status": "MEASURED",
+   "spec_source": "certified_sleeves"
+  }
+ ]
+}

@@ -919,7 +919,7 @@
    "why": "sweep pid 5576 died_unrecorded: sweep pid 5576 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 108s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it c. Every unfinished shard is re-planned by the next sweep, so this wall bought no verdict; its E[log W] price is not measured"
   }
  ],
- "last_clear_utc": "2026-12-09T22:32:18+00:00",
+ "last_clear_utc": "2026-12-10T00:46:25+00:00",
  "next_run": "starts fresh: the sealed protocol re-plans every unfinished shard's cells; nothing from the stalled run was marked judged",
  "status": "CLEAR"
 }

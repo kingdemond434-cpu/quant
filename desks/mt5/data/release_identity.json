@@ -1,24 +1,30 @@
 {
- "ok": true,
- "running_sha": "62eb7820588bba48a30edea957d6a80cdb64af6b",
+ "ok": false,
+ "running_sha": "4c7f9fae0dffbe9e01075237ee52452d99d9b28c",
  "release_sha": "70a3fc0431592795e798007c4b037ff428e81fce",
- "reason": "running 62eb7820588b is the sealed code 70a3fc043159 plus seal/state commits only (1 path(s))",
- "age_h": 0.11,
+ "reason": "running 4c7f9fae0dff carries 5 path(s) the sealed release 70a3fc043159 never named: ['libs/ops/free_chain.py', 'libs/ops/llm_seat.py', 'libs/ops/ops_brain/agent.py', 'libs/ops/ops_brain/llm.py', 'tests/ops/test_adaptive_stream_timeout.py']",
+ "age_h": 0.251,
  "stale": false,
  "measured": true,
  "stale_refuses": false,
  "source": "git",
  "release_id": "142b2ac88c86",
- "changed_paths": [],
+ "changed_paths": [
+  "libs/ops/free_chain.py",
+  "libs/ops/llm_seat.py",
+  "libs/ops/ops_brain/agent.py",
+  "libs/ops/ops_brain/llm.py",
+  "tests/ops/test_adaptive_stream_timeout.py"
+ ],
  "drift": [],
  "report": [
   "survivor canon on disk differs from the sealed one (reported only)"
  ],
- "at": "2026-12-10T00:27:31+00:00",
+ "at": "2026-12-10T00:35:57+00:00",
  "tested_sha": "UNMEASURED",
  "tested_gates": "UNMEASURED",
  "allocator_certificate": "ec230fd42a225a5b@2026-12-09T19:40:08.248241+00:00 proof=FAILED book=multiperiod",
  "ci_run_id": "UNMEASURED",
- "allows_new_risk": true,
- "verdict": "OK"
+ "allows_new_risk": false,
+ "verdict": "REFUSED"
 }
