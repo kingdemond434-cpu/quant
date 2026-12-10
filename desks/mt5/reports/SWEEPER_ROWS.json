@@ -1,85 +1,85 @@
 {
- "at": "2026-12-10T02:34:34+00:00",
+ "at": "2026-12-10T02:49:23+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=613/1063, swarm=25/63, judge=58/105, allocator=22/34, execution=70/81, data=54/99, risk=10/27",
+   "why": "components with at least one measured scoreboard row: miners=618/1063, swarm=14/36, judge=59/105, allocator=21/34, execution=71/81, data=53/97, risk=10/27",
    "gap": null
   },
   {
    "metric": "sweeper.component.miners",
    "value": {
-    "ok": 613,
-    "below": 395,
+    "ok": 618,
+    "below": 390,
     "unmeasured": 55
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "compiler.forest_unprocessed; coverage_map.cross_asset.forests; coverage_map.discretionary.forests; coverage_map.flow.forests; coverage_map.microstructure.forests; coverage_map.seasonal.forests",
-   "gap": 0.3716
+   "gap": 0.3669
   },
   {
    "metric": "sweeper.component.swarm",
    "value": {
-    "ok": 25,
-    "below": 37,
+    "ok": 14,
+    "below": 21,
     "unmeasured": 1
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.huggingface; swarm.provider.mistral; swarm.provider.modelscope; swarm.provider.siliconflow",
-   "gap": 0.5873
+   "why": "coverage_map.macro.swarm; swarm.topics_covered_today; watcher.Quant-SwarmSupervisor; component.task.Quant-SwarmSupervisor; llm_swarm.free_quota_used; component.seat.agentrouter",
+   "gap": 0.5833
   },
   {
    "metric": "sweeper.component.judge",
    "value": {
-    "ok": 58,
-    "below": 40,
+    "ok": 59,
+    "below": 39,
     "unmeasured": 7
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "judge.gate_verdict_digest_fresh_h; verdicts_first_terminal.1h; convert.cell_types_unsupported; judge.testable_share; verdicts_first_terminal.24h; component.task.MT5-Convert",
-   "gap": 0.381
+   "gap": 0.3714
   },
   {
    "metric": "sweeper.component.allocator",
    "value": {
-    "ok": 22,
-    "below": 9,
+    "ok": 21,
+    "below": 10,
     "unmeasured": 3
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "allocator.evolution; missed_growth; producer.MT5-AllocatorFast; producer.allocator_join; producer.auto_check_sizing_derivation; producer.auto_research_allocator",
-   "gap": 0.2647
+   "why": "allocator.evolution; component.task.MT5-AllocatorEvolution; missed_growth; producer.MT5-AllocatorFast; producer.allocator_join; producer.auto_check_sizing_derivation",
+   "gap": 0.2941
   },
   {
    "metric": "sweeper.component.execution",
    "value": {
-    "ok": 70,
-    "below": 3,
+    "ok": 71,
+    "below": 2,
     "unmeasured": 8
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "deploy.release_accepted; producer.release_identity; log_growth.ftmo.today",
-   "gap": 0.037
+   "why": "producer.release_identity; log_growth.ftmo.today",
+   "gap": 0.0247
   },
   {
    "metric": "sweeper.component.data",
    "value": {
-    "ok": 54,
+    "ok": 53,
     "below": 41,
-    "unmeasured": 4
+    "unmeasured": 3
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "coverage_map.alt_data.books; coverage_map.alt_data.copy_trade; coverage_map.alt_data.forests; coverage_map.alt_data.forums; coverage_map.alt_data.leaderboards; coverage_map.alt_data.papers",
-   "gap": 0.4141
+   "gap": 0.4227
   },
   {
    "metric": "sweeper.component.risk",
@@ -24728,7 +24728,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 6.5,
+   "value": 21.4,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -24747,7 +24747,7 @@
    "value": "168/168",
    "target": ">= 165/168 (rising)",
    "status": "OK",
-   "why": "by asset class: {'fx': 119, 'metals': 119, 'energy': 0, 'indices': 119, 'softs': 0, 'crypto': 168, 'equity': 0}; books {'e8': 88, 'ftmo': 47}",
+   "why": "by asset class: {'fx': 119, 'metals': 119, 'energy': 35, 'indices': 119, 'softs': 0, 'crypto': 168, 'equity': 0}; books {'e8': 88, 'ftmo': 63}",
    "gap": null
   },
   {
