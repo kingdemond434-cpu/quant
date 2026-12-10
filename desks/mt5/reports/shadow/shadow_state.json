@@ -1,6 +1,6 @@
 {
   "last_run": "2026-12-10",
-  "updated_at": "2026-12-10T03:04:01+00:00",
+  "updated_at": "2026-12-10T03:06:44+00:00",
   "configured_sleeves": 7448,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -18173,7 +18173,7 @@
     "max_dd_r": -5.1306263504184555,
     "first_entry": "2026-10-15 03:45:00+00:00",
     "last_entry": "2026-12-09 04:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-09-26T22:47:17+00:00",
     "n_historical": 27,
     "evidence_note": "26 forward observation(s) since the clock froze; 27 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -18198,7 +18198,7 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "MEASURED",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "last_error_seen_at": null,
     "last_error_cleared": "no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
     "runtime_windows_before": [
@@ -18407,7 +18407,10 @@
       "8": 1
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "GBPAUD.macro_conditional.asia@M5": {
     "n": 715,
@@ -33309,7 +33312,7 @@
     "max_dd_r": -1.4975700182188505,
     "first_entry": "2026-09-30 23:00:00+00:00",
     "last_entry": "2026-11-24 19:30:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-09-26T23:07:34+00:00",
     "n_historical": 15,
     "evidence_note": "14 forward observation(s) since the clock froze; 15 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -33334,7 +33337,7 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 14/20 trades",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "last_error_seen_at": null,
     "last_error_cleared": "no M30 bars from any source for US30 covering SHADOW_START 2026-08-16",
     "forward_evidence": {
@@ -33443,7 +33446,10 @@
       "23": 2
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "US30.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=ny_side_mode=revert_ttl_bars=8": {
     "n": 149,
@@ -71032,43 +71038,42 @@
     "entry_hours_venue": "MT5:FusionMarkets-Live"
   },
   "EURCAD.macro_conditional.asia@M5#atr_n=20_regime_high=0.7_side_in_high=1_ttl_bars=96": {
-    "n": 678,
-    "cum_r": -82.92101922864725,
-    "max_dd_r": -96.8870438323251,
+    "n": 9479,
+    "cum_r": -10713.138234408903,
+    "max_dd_r": -10713.348878884053,
     "first_entry": "2026-09-28 00:05:00+00:00",
-    "last_entry": "2026-12-02 16:50:00+00:00",
+    "last_entry": "2026-12-09 21:40:00+00:00",
     "status": "KILL",
     "enrolled_at": "2026-09-27T11:40:33+00:00",
-    "n_historical": 405,
-    "evidence_note": "678 forward observation(s) since the clock froze; 405 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "n_historical": 8406,
+    "evidence_note": "9479 forward observation(s) since the clock froze; 8406 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "broker_offset_h": 0.0,
     "forward_start": "2026-09-27T11:40:46.779379+00:00",
-    "sleeve_id": "eafd780417495948f700",
-    "last_attempt_at": "2026-12-07T12:19:14.774851+00:00",
+    "sleeve_id": "c4554bbbe251f2202a2e",
+    "last_attempt_at": "2026-12-10T03:05:27+00:00",
     "bar_source": "CACHE:EURCAD_M5.parquet",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "order_authority": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": -0.12230238824284256,
-    "days_active": 66,
-    "forward_t": -2.281,
-    "e_value": 2.4851,
-    "e_crossed_at": null,
-    "e_crossed_stamp": null,
-    "e_n": 678,
+    "exp_r": -1.1301970919304678,
+    "days_active": 73,
+    "forward_t": -336.663,
+    "e_value": 1.0142320547350045e+304,
+    "e_crossed_at": 20,
+    "e_crossed_stamp": "2026-09-28 01:40:00+00:00",
+    "e_n": 9479,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
-    "e_kill_supported": false,
+    "e_kill_supported": true,
     "e_status": "MEASURED",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "last_error_seen_at": null,
     "last_error_cleared": "no M5 bars from any source for EURCAD covering SHADOW_START 2026-08-16",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no M5 bars from any source for EURCAD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-07T12:19:14+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-10T03:05:29+00:00"
     },
     "last_error": "no M5 bars from any source for EURCAD covering SHADOW_START 2026-08-16",
     "bars_wanted": {
@@ -71076,7 +71081,293 @@
       "timeframe": "M5"
     },
     "bar_file_present": true,
-    "last_error_at": "2026-11-20T19:20:14+00:00"
+    "last_error_at": "2026-11-20T19:20:14+00:00",
+    "certificate_test_id": "external.EURCAD@M5.macro_conditional.p=1d7d88be4b8940fa",
+    "certificate_test_ids": [
+      "external.EURCAD@M5.macro_conditional.p=1d7d88be4b8940fa"
+    ],
+    "spread_basis": "fill_hour_14",
+    "spread_pts_charged": 160.0,
+    "ledger_append": {
+      "mode": "fresh",
+      "kept": 0,
+      "appended": 17885,
+      "drift": 0,
+      "drift_fields": {},
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "sum_r2": 13120.460551547385,
+    "r_tail": [
+      [
+        "2026-12-01 23:45",
+        -3.9945
+      ],
+      [
+        "2026-12-02 00:25",
+        -1.6303
+      ],
+      [
+        "2026-12-02 01:15",
+        -3.7885
+      ],
+      [
+        "2026-12-02 02:10",
+        -4.0272
+      ],
+      [
+        "2026-12-02 03:15",
+        -4.5818
+      ],
+      [
+        "2026-12-02 03:40",
+        -4.3575
+      ],
+      [
+        "2026-12-02 09:00",
+        -1.8806
+      ],
+      [
+        "2026-12-02 09:20",
+        -4.3575
+      ],
+      [
+        "2026-12-02 10:00",
+        -3.354
+      ],
+      [
+        "2026-12-02 10:15",
+        -2.9761
+      ],
+      [
+        "2026-12-02 15:30",
+        -2.8025
+      ],
+      [
+        "2026-12-02 16:00",
+        -2.463
+      ],
+      [
+        "2026-12-02 16:50",
+        -2.0827
+      ],
+      [
+        "2026-12-02 18:10",
+        -2.2794
+      ],
+      [
+        "2026-12-02 19:10",
+        -1.8778
+      ],
+      [
+        "2026-12-03 03:15",
+        -0.9246
+      ],
+      [
+        "2026-12-03 04:05",
+        -3.6762
+      ],
+      [
+        "2026-12-03 05:30",
+        -1.2726
+      ],
+      [
+        "2026-12-03 07:05",
+        -1.4467
+      ],
+      [
+        "2026-12-03 10:05",
+        -3.4156
+      ],
+      [
+        "2026-12-03 11:05",
+        0.2432
+      ],
+      [
+        "2026-12-03 12:25",
+        -2.8405
+      ],
+      [
+        "2026-12-03 14:35",
+        -2.8344
+      ],
+      [
+        "2026-12-03 15:10",
+        -2.5067
+      ],
+      [
+        "2026-12-03 16:35",
+        -1.0397
+      ],
+      [
+        "2026-12-04 00:40",
+        -2.997
+      ],
+      [
+        "2026-12-04 08:45",
+        -0.8654
+      ],
+      [
+        "2026-12-04 09:20",
+        -3.5067
+      ],
+      [
+        "2026-12-04 09:35",
+        -3.2735
+      ],
+      [
+        "2026-12-04 10:45",
+        -2.8065
+      ],
+      [
+        "2026-12-04 15:15",
+        -2.7737
+      ],
+      [
+        "2026-12-04 15:35",
+        -2.0413
+      ],
+      [
+        "2026-12-04 15:55",
+        0.141
+      ],
+      [
+        "2026-12-07 00:05",
+        0.3794
+      ],
+      [
+        "2026-12-07 03:10",
+        -3.698
+      ],
+      [
+        "2026-12-07 03:40",
+        -0.5412
+      ],
+      [
+        "2026-12-07 10:25",
+        -0.3507
+      ],
+      [
+        "2026-12-07 11:30",
+        0.1975
+      ],
+      [
+        "2026-12-07 12:55",
+        0.0355
+      ],
+      [
+        "2026-12-07 17:35",
+        0.631
+      ],
+      [
+        "2026-12-07 18:55",
+        -0.9341
+      ],
+      [
+        "2026-12-08 03:00",
+        -2.3752
+      ],
+      [
+        "2026-12-08 03:55",
+        -4.4915
+      ],
+      [
+        "2026-12-08 09:35",
+        -4.1181
+      ],
+      [
+        "2026-12-08 09:45",
+        -3.7838
+      ],
+      [
+        "2026-12-08 09:50",
+        -3.7745
+      ],
+      [
+        "2026-12-08 10:05",
+        -3.2987
+      ],
+      [
+        "2026-12-08 11:05",
+        0.2014
+      ],
+      [
+        "2026-12-08 16:05",
+        0.3566
+      ],
+      [
+        "2026-12-08 16:30",
+        -2.5136
+      ],
+      [
+        "2026-12-08 16:50",
+        -2.3221
+      ],
+      [
+        "2026-12-08 20:35",
+        -2.8753
+      ],
+      [
+        "2026-12-09 04:40",
+        -4.0834
+      ],
+      [
+        "2026-12-09 05:35",
+        -4.865
+      ],
+      [
+        "2026-12-09 08:50",
+        -1.8416
+      ],
+      [
+        "2026-12-09 09:10",
+        -1.1899
+      ],
+      [
+        "2026-12-09 11:40",
+        -3.1091
+      ],
+      [
+        "2026-12-09 16:35",
+        0.6166
+      ],
+      [
+        "2026-12-09 16:50",
+        1.1281
+      ],
+      [
+        "2026-12-09 21:40",
+        -0.4436
+      ]
+    ],
+    "entry_hours": {
+      "0": 399,
+      "1": 378,
+      "2": 390,
+      "3": 399,
+      "4": 391,
+      "5": 394,
+      "6": 382,
+      "7": 375,
+      "8": 400,
+      "9": 429,
+      "10": 428,
+      "11": 418,
+      "12": 405,
+      "13": 399,
+      "14": 419,
+      "15": 428,
+      "16": 411,
+      "17": 357,
+      "18": 356,
+      "19": 366,
+      "20": 383,
+      "21": 391,
+      "22": 387,
+      "23": 394
+    },
+    "entry_hours_venue": "MT5:FusionMarkets-Live"
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 49,
@@ -71342,7 +71633,7 @@
     "max_dd_r": -5.1306263504184555,
     "first_entry": "2026-10-15 03:45:00+00:00",
     "last_entry": "2026-12-09 04:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-09-27T12:02:54+00:00",
     "n_historical": 27,
     "evidence_note": "26 forward observation(s) since the clock froze; 27 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -71367,7 +71658,7 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "MEASURED",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "last_error_seen_at": null,
     "last_error_cleared": "no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
     "runtime_windows_before": [
@@ -71576,7 +71867,10 @@
       "8": 1
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "GBPAUD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_session=asia_side_mode=revert_ttl_bars=36": {
     "n": 26,
@@ -71584,7 +71878,7 @@
     "max_dd_r": -5.1306263504184555,
     "first_entry": "2026-10-15 03:45:00+00:00",
     "last_entry": "2026-12-09 04:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-09-27T12:03:01+00:00",
     "n_historical": 27,
     "evidence_note": "26 forward observation(s) since the clock froze; 27 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -71609,7 +71903,7 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "MEASURED",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "last_error_seen_at": null,
     "last_error_cleared": "no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
     "runtime_windows_before": [
@@ -71818,7 +72112,10 @@
       "8": 1
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true,
+    "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
+    "missed_growth_risk_frac": 0.0
   },
   "GBPCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=asia_side_mode=revert_ttl_bars=16": {
     "n": 16,
@@ -81300,44 +81597,59 @@
   },
   "engine_pass": {
     "started_at": "2026-12-10T02:56:07+00:00",
-    "rows_reached": 208,
+    "rows_reached": 230,
     "rows": 7448,
     "complete": false,
+    "budget_s": 600.0,
+    "budget_exhausted": true,
+    "finished_at": "2026-12-10T03:06:44+00:00",
     "profile": {
-      "seconds": 1129.6,
-      "rows_timed": 208,
+      "seconds": 1293.0,
+      "rows_timed": 230,
       "phase_seconds": {
-        "backtest": 26.3,
-        "fetch": 16.9,
-        "resolve": 3.3,
-        "signals": 80.9
+        "backtest": 33.8,
+        "fetch": 32.7,
+        "resolve": 3.5,
+        "signals": 85.7
       },
       "phase_calls": {
-        "backtest": 180,
-        "fetch": 15,
-        "resolve": 208,
-        "signals": 208
+        "backtest": 202,
+        "fetch": 18,
+        "resolve": 230,
+        "signals": 230
       },
       "reused": {},
       "family_seconds": {
-        "formula": 329.2,
+        "formula": 445.7,
+        "macro_conditional": 48.7,
         "cross_asset_residual": 38.5,
         "session_range_breakout": 25.0,
         "carry": 22.6,
-        "macro_conditional": 18.4,
+        "mass_screen_clock": 17.3,
         "mass_screen_cond": 14.4,
         "turn_of_month": 7.9,
-        "mass_screen_clock": 4.7,
-        "lead_lag": 4.1,
-        "clock_transition": 3.0
+        "clock_transition": 7.1,
+        "lead_lag": 4.1
       },
       "chart_seconds": {
-        "H1": 207.4,
-        "M30": 108.0,
-        "M5": 83.5,
-        "M15": 68.9
+        "H1": 330.3,
+        "M5": 113.8,
+        "M30": 113.5,
+        "M15": 73.6
       },
       "slowest_rows": [
+        {
+          "key": "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+          "seconds": 39.04
+        },
+        {
+          "key": "EURCAD.macro_conditional.asia@M5#atr_n=20_regime_high=0.7_side_in_high=1_ttl_bars=96",
+          "seconds": 30.29
+        },
+        {
+          "key": "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+          "seconds": 26.42
+        },
         {
           "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['max', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
           "seconds": 25.05
@@ -81345,6 +81657,10 @@
         {
           "key": "AUDCHF.carry.asia@M15#input_symbol=AUDCHF_session=asia",
           "seconds": 22.55
+        },
+        {
+          "key": "GBPAUD.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 18.87
         },
         {
           "key": "GBPAUD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -81367,8 +81683,8 @@
           "seconds": 12.41
         },
         {
-          "key": "GBPAUD.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 11.09
+          "key": "GBPAUD.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 11.49
         },
         {
           "key": "GBPCAD.macro_conditional.asia@M5",
@@ -81381,22 +81697,6 @@
         {
           "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
           "seconds": 9.97
-        },
-        {
-          "key": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 8.27
-        },
-        {
-          "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 7.92
-        },
-        {
-          "key": "GBPCAD.turn_of_month.asia@M15#session=asia",
-          "seconds": 7.91
-        },
-        {
-          "key": "GBPAUD.asia#rr=2.5_session=asia",
-          "seconds": 7.78
         }
       ]
     }
@@ -84377,9 +84677,9 @@
     "max_dd_r": -4.0509380420249945,
     "first_entry": "2026-11-06 09:00:00+00:00",
     "last_entry": "2026-12-09 13:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-11-05T14:55:07+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "20 forward observation(s) since the clock froze; 54 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "runtime_windows_before": [
@@ -84579,9 +84879,9 @@
     "max_dd_r": -1.0165094573643403,
     "first_entry": "2026-11-27 09:00:00+00:00",
     "last_entry": "2026-11-30 10:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-11-05T21:50:13+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "2 forward observation(s) since the clock froze; 11 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "n_historical": 11,
@@ -84663,9 +84963,9 @@
     "max_dd_r": -4.0509380420249945,
     "first_entry": "2026-11-06 09:00:00+00:00",
     "last_entry": "2026-12-09 13:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-11-05T21:50:13+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "20 forward observation(s) since the clock froze; 54 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "n_historical": 54,
@@ -85335,9 +85635,9 @@
     "max_dd_r": -2.1757499810592993,
     "first_entry": "2026-11-10 09:00:00+00:00",
     "last_entry": "2026-12-09 13:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-11-09T03:50:17+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "19 forward observation(s) since the clock froze; 55 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "runtime_windows_before": [
@@ -85635,9 +85935,9 @@
     "max_dd_r": -2.1757499810592993,
     "first_entry": "2026-11-20 17:00:00+00:00",
     "last_entry": "2026-12-09 13:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-11-20T13:55:28+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "12 forward observation(s) since the clock froze; 62 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "n_historical": 62,
@@ -148007,21 +148307,20 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending",
-    "forward_start": "2026-12-03T00:57:34.289288+00:00",
-    "spread_basis": "pooled_median",
-    "spread_pts_charged": null,
+    "evidence_note": "0 forward observation(s) since the clock froze; 84 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "forward_start": "2026-12-10T03:04:31+00:00",
+    "spread_basis": "fill_hour_01",
+    "spread_pts_charged": 5.0,
     "last_error": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-12-04T22:50:06+00:00",
-    "last_attempt_at": "2026-12-09T09:20:42.031706+00:00",
+    "last_attempt_at": "2026-12-10T03:04:34+00:00",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-09T09:20:42+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-10T03:04:34+00:00"
     },
     "bars_wanted": {
       "symbol": "GBPAUD",
@@ -148031,7 +148330,61 @@
     "certificate_test_id": "external.GBPAUD.formula.p=42ddd41f78638042",
     "certificate_test_ids": [
       "external.GBPAUD.formula.p=42ddd41f78638042"
-    ]
+    ],
+    "runtime_windows_before": [
+      {
+        "version": "legacy-unfiltered",
+        "summary": {
+          "n": 0,
+          "cum_r": 0.0,
+          "max_dd_r": 0.0,
+          "first_entry": null,
+          "last_entry": null,
+          "forward_start": "2026-12-03T00:57:34.289288+00:00",
+          "status": "BLOCKED_NO_BARS"
+        },
+        "legacy_ledger_may_be_shared": true,
+        "archived_ledger": null,
+        "ended_at": "2026-12-10T03:04:31+00:00"
+      }
+    ],
+    "identity": "session-6b08b9bfc3f81de2",
+    "runtime_version": "session-6b08b9bfc3f81de2",
+    "runtime_contract": "contract-d65ab4faccecc78a",
+    "exp_r": 0.0,
+    "days_active": 0,
+    "n_historical": 84,
+    "ledger_append": {
+      "mode": "fresh",
+      "kept": 0,
+      "appended": 84,
+      "drift": 0,
+      "drift_fields": {},
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "broker_offset_h": 0.0,
+    "sleeve_id": "126317432f38384df3b3",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "sum_r2": 0.0,
+    "r_tail": [],
+    "entry_hours": {},
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 0,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 0/20 trades",
+    "promoted_instant": true
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 5,
@@ -166525,62 +166878,76 @@
     "bar_file_present": true
   },
   "GBPAUD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=1": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": -0.06874486137099108,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "first_entry": "2026-12-08 22:00:00+00:00",
+    "last_entry": "2026-12-08 22:00:00+00:00",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 16 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 16 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-03T00:57:34.290830+00:00",
-    "spread_basis": "pooled_median",
-    "spread_pts_charged": null,
+    "spread_basis": "fill_hour_22",
+    "spread_pts_charged": 2.0,
     "n_historical": 16,
     "broker_offset_h": 0.0,
-    "last_attempt_at": "2026-12-09T09:20:42.061862+00:00",
+    "last_attempt_at": "2026-12-10T03:04:51+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": -0.06874486137099108,
+    "sum_r2": 0.004725855964916781,
+    "r_tail": [
+      [
+        "2026-12-08 22:00",
+        -0.0687
+      ]
+    ],
+    "entry_hours": {
+      "22": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 1,
+    "days_active": 7,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-09T09:20:42+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-10T03:04:52+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "last_error": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "GBPAUD",
-      "timeframe": "H1"
-    },
-    "bar_file_present": true,
     "certificate_test_id": "external.GBPAUD.mass_screen_clock.p=832de4037be9cf08",
     "certificate_test_ids": [
       "external.GBPAUD.mass_screen_clock.p=832de4037be9cf08"
-    ]
+    ],
+    "ledger_append": {
+      "mode": "append",
+      "kept": 16,
+      "appended": 1,
+      "drift": 16,
+      "drift_fields": {
+        "r_multiple": 16
+      },
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "sleeve_id": "6d00a7475011e3cf660b",
+    "last_error_seen_at": null,
+    "last_error_cleared": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16"
   },
   "AUDNZD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['mean', 'spread', 8], 48]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -269913,62 +270280,76 @@
     "bar_file_present": true
   },
   "GBPAUD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=1": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": -0.06874486137099108,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "first_entry": "2026-12-08 22:00:00+00:00",
+    "last_entry": "2026-12-08 22:00:00+00:00",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 9 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 9 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-03T00:57:34.297271+00:00",
-    "spread_basis": "pooled_median",
-    "spread_pts_charged": null,
+    "spread_basis": "fill_hour_22",
+    "spread_pts_charged": 2.0,
     "n_historical": 9,
     "broker_offset_h": 0.0,
-    "last_attempt_at": "2026-12-09T09:20:42.050992+00:00",
+    "last_attempt_at": "2026-12-10T03:04:50+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": -0.06874486137099108,
+    "sum_r2": 0.004725855964916781,
+    "r_tail": [
+      [
+        "2026-12-08 22:00",
+        -0.0687
+      ]
+    ],
+    "entry_hours": {
+      "22": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 1,
+    "days_active": 7,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-09T09:20:42+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-10T03:04:50+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "last_error": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "GBPAUD",
-      "timeframe": "H1"
-    },
-    "bar_file_present": true,
     "certificate_test_id": "external.GBPAUD.mass_screen_clock.p=fbf5b6e7a2e556c2",
     "certificate_test_ids": [
       "external.GBPAUD.mass_screen_clock.p=fbf5b6e7a2e556c2"
-    ]
+    ],
+    "ledger_append": {
+      "mode": "append",
+      "kept": 9,
+      "appended": 1,
+      "drift": 9,
+      "drift_fields": {
+        "r_multiple": 9
+      },
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "sleeve_id": "ad8f80efc23d608d6a2a",
+    "last_error_seen_at": null,
+    "last_error_cleared": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16"
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 2,
@@ -302985,21 +303366,20 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending",
-    "forward_start": "2026-12-03T00:57:34.300298+00:00",
-    "spread_basis": "pooled_median",
-    "spread_pts_charged": null,
+    "evidence_note": "0 forward observation(s) since the clock froze; 0 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "forward_start": "2026-12-10T03:04:10+00:00",
+    "spread_basis": "fill_hour_01",
+    "spread_pts_charged": 5.0,
     "last_error": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-12-04T22:50:05+00:00",
-    "last_attempt_at": "2026-12-09T09:20:41.974777+00:00",
+    "last_attempt_at": "2026-12-10T03:04:18+00:00",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-09T09:20:41+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-10T03:04:20+00:00"
     },
     "bars_wanted": {
       "symbol": "GBPAUD",
@@ -303009,7 +303389,61 @@
     "certificate_test_id": "external.GBPAUD.formula.p=48f47fd6d753cc1e",
     "certificate_test_ids": [
       "external.GBPAUD.formula.p=48f47fd6d753cc1e"
-    ]
+    ],
+    "runtime_windows_before": [
+      {
+        "version": "legacy-unfiltered",
+        "summary": {
+          "n": 0,
+          "cum_r": 0.0,
+          "max_dd_r": 0.0,
+          "first_entry": null,
+          "last_entry": null,
+          "forward_start": "2026-12-03T00:57:34.300298+00:00",
+          "status": "BLOCKED_NO_BARS"
+        },
+        "legacy_ledger_may_be_shared": true,
+        "archived_ledger": null,
+        "ended_at": "2026-12-10T03:04:10+00:00"
+      }
+    ],
+    "identity": "session-6b08b9bfc3f81de2",
+    "runtime_version": "session-6b08b9bfc3f81de2",
+    "runtime_contract": "contract-d65ab4faccecc78a",
+    "exp_r": 0.0,
+    "days_active": 0,
+    "n_historical": 0,
+    "ledger_append": {
+      "mode": "fresh",
+      "kept": 0,
+      "appended": 0,
+      "drift": 0,
+      "drift_fields": {},
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "broker_offset_h": 0.0,
+    "sleeve_id": "fec7bcfc0f35be67f99c",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "sum_r2": 0.0,
+    "r_tail": [],
+    "entry_hours": {},
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 0,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 0/20 trades",
+    "promoted_instant": true
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -309190,72 +309624,96 @@
     ]
   },
   "GBPAUD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 2,
-    "cum_r": 0.9902552743937605,
-    "max_dd_r": 0.0,
+    "n": 6,
+    "cum_r": 2.63961552043795,
+    "max_dd_r": -0.09418683944119666,
     "first_entry": "2026-12-03 01:00:00+00:00",
-    "last_entry": "2026-12-04 01:00:00+00:00",
-    "status": "BLOCKED_NO_BARS",
+    "last_entry": "2026-12-10 01:00:00+00:00",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "2 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "6 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-03T00:57:34.300679+00:00",
-    "spread_basis": "pooled_median",
-    "spread_pts_charged": null,
+    "spread_basis": "fill_hour_01",
+    "spread_pts_charged": 5.0,
     "n_historical": 78,
     "broker_offset_h": 0.0,
-    "last_attempt_at": "2026-12-09T09:20:42.034702+00:00",
+    "last_attempt_at": "2026-12-10T03:04:39+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.49512763719688024,
-    "sum_r2": 0.842481145965516,
+    "exp_r": 0.4399359200729917,
+    "sum_r2": 2.7523504128888607,
     "r_tail": [
       [
         "2026-12-03 01:00",
-        0.9148
+        0.9018
       ],
       [
         "2026-12-04 01:00",
-        0.0755
+        0.065
+      ],
+      [
+        "2026-12-07 01:00",
+        0.2527
+      ],
+      [
+        "2026-12-08 01:00",
+        1.3553
+      ],
+      [
+        "2026-12-09 01:00",
+        -0.0942
+      ],
+      [
+        "2026-12-10 01:00",
+        0.1591
       ]
     ],
     "entry_hours": {
-      "1": 2
+      "1": 6
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 1,
-    "forward_t": 1.18,
+    "days_active": 7,
+    "forward_t": 1.91,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 2,
+    "e_n": 6,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 2/20 trades",
+    "e_status": "UNMEASURED: 6/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-09T09:20:42+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-10T03:04:40+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "last_error": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "GBPAUD",
-      "timeframe": "H1"
-    },
-    "bar_file_present": true,
     "certificate_test_id": "external.GBPAUD.formula.p=91c4c08bdd795788",
     "certificate_test_ids": [
       "external.GBPAUD.formula.p=91c4c08bdd795788"
-    ]
+    ],
+    "ledger_append": {
+      "mode": "append",
+      "kept": 80,
+      "appended": 4,
+      "drift": 80,
+      "drift_fields": {
+        "r_multiple": 80
+      },
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "sleeve_id": "e76d8003def4300458a1",
+    "last_error_seen_at": null,
+    "last_error_cleared": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16"
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -310470,17 +310928,17 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 6 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-03T00:57:34.300741+00:00",
-    "spread_basis": "pooled_median",
-    "spread_pts_charged": null,
+    "spread_basis": "fill_hour_22",
+    "spread_pts_charged": 2.0,
     "n_historical": 6,
     "broker_offset_h": 0.0,
-    "last_attempt_at": "2026-12-09T09:20:42.045571+00:00",
+    "last_attempt_at": "2026-12-10T03:04:45+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -310490,7 +310948,7 @@
     "r_tail": [],
     "entry_hours": {},
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 1,
+    "days_active": 7,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
@@ -310503,24 +310961,31 @@
     "e_status": "UNMEASURED: 0/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-09T09:20:42+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-10T03:04:45+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "last_error": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "GBPAUD",
-      "timeframe": "H1"
-    },
-    "bar_file_present": true,
     "certificate_test_id": "external.GBPAUD.mass_screen_clock.p=302f6e4e5dccde41",
     "certificate_test_ids": [
       "external.GBPAUD.mass_screen_clock.p=302f6e4e5dccde41"
-    ]
+    ],
+    "ledger_append": {
+      "mode": "append",
+      "kept": 6,
+      "appended": 0,
+      "drift": 6,
+      "drift_fields": {
+        "r_multiple": 6
+      },
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "sleeve_id": "ecac24ab9367e6fc633f",
+    "last_error_seen_at": null,
+    "last_error_cleared": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16"
   },
   "AUDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
     "n": 0,
@@ -314305,21 +314770,20 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending",
-    "forward_start": "2026-12-03T00:57:34.300931+00:00",
-    "spread_basis": "pooled_median",
-    "spread_pts_charged": null,
+    "evidence_note": "0 forward observation(s) since the clock froze; 84 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "forward_start": "2026-12-10T03:04:27+00:00",
+    "spread_basis": "fill_hour_01",
+    "spread_pts_charged": 5.0,
     "last_error": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-12-04T22:50:06+00:00",
-    "last_attempt_at": "2026-12-09T09:20:42.028586+00:00",
+    "last_attempt_at": "2026-12-10T03:04:30+00:00",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-09T09:20:42+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-10T03:04:31+00:00"
     },
     "bars_wanted": {
       "symbol": "GBPAUD",
@@ -314329,7 +314793,61 @@
     "certificate_test_id": "external.GBPAUD.formula.p=4827a08cb1fc2ef9",
     "certificate_test_ids": [
       "external.GBPAUD.formula.p=4827a08cb1fc2ef9"
-    ]
+    ],
+    "runtime_windows_before": [
+      {
+        "version": "legacy-unfiltered",
+        "summary": {
+          "n": 0,
+          "cum_r": 0.0,
+          "max_dd_r": 0.0,
+          "first_entry": null,
+          "last_entry": null,
+          "forward_start": "2026-12-03T00:57:34.300931+00:00",
+          "status": "BLOCKED_NO_BARS"
+        },
+        "legacy_ledger_may_be_shared": true,
+        "archived_ledger": null,
+        "ended_at": "2026-12-10T03:04:27+00:00"
+      }
+    ],
+    "identity": "session-6b08b9bfc3f81de2",
+    "runtime_version": "session-6b08b9bfc3f81de2",
+    "runtime_contract": "contract-d65ab4faccecc78a",
+    "exp_r": 0.0,
+    "days_active": 0,
+    "n_historical": 84,
+    "ledger_append": {
+      "mode": "fresh",
+      "kept": 0,
+      "appended": 84,
+      "drift": 0,
+      "drift_fields": {},
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "broker_offset_h": 0.0,
+    "sleeve_id": "c3bf36f5ec19ad0e3b93",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "sum_r2": 0.0,
+    "r_tail": [],
+    "entry_hours": {},
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 0,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 0/20 trades",
+    "promoted_instant": true
   },
   "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -357532,69 +358050,92 @@
     "promoted_instant": true
   },
   "GBPAUD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1": {
-    "n": 1,
-    "cum_r": 0.07337922378199835,
+    "n": 5,
+    "cum_r": 0.4776493015486034,
     "max_dd_r": 0.0,
     "first_entry": "2026-12-03 23:00:00+00:00",
-    "last_entry": "2026-12-03 23:00:00+00:00",
-    "status": "BLOCKED_NO_BARS",
+    "last_entry": "2026-12-09 23:00:00+00:00",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "1 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "5 forward observation(s) since the clock froze; 78 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-03T00:57:34.305888+00:00",
-    "spread_basis": "pooled_median",
-    "spread_pts_charged": null,
+    "spread_basis": "fill_hour_23",
+    "spread_pts_charged": 3.0,
     "n_historical": 78,
     "broker_offset_h": 0.0,
-    "last_attempt_at": "2026-12-09T09:20:42.039314+00:00",
+    "last_attempt_at": "2026-12-10T03:04:42+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.07337922378199835,
-    "sum_r2": 0.005384510482848592,
+    "exp_r": 0.09552986030972069,
+    "sum_r2": 0.08830393655957548,
     "r_tail": [
       [
         "2026-12-03 23:00",
-        0.0734
+        0.0685
+      ],
+      [
+        "2026-12-04 23:00",
+        0.2617
+      ],
+      [
+        "2026-12-07 23:00",
+        0.1207
+      ],
+      [
+        "2026-12-08 23:00",
+        0.0036
+      ],
+      [
+        "2026-12-09 23:00",
+        0.0231
       ]
     ],
     "entry_hours": {
-      "23": 1
+      "23": 5
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 1,
-    "forward_t": 0.0,
+    "days_active": 7,
+    "forward_t": 2.068,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 1,
+    "e_n": 5,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 1/20 trades",
+    "e_status": "UNMEASURED: 5/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-09T09:20:42+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-10T03:04:43+00:00"
     },
     "certificate_drift": true,
     "gate_reason": "forward record priced at spread_basis 'pooled_median', not the fill-hour spread: UNMEASURED until replayed at the fill hour (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "last_error": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "GBPAUD",
-      "timeframe": "H1"
-    },
-    "bar_file_present": true,
     "certificate_test_id": "external.GBPAUD.mass_screen_clock.p=7fb0014254115444",
     "certificate_test_ids": [
       "external.GBPAUD.mass_screen_clock.p=7fb0014254115444"
-    ]
+    ],
+    "ledger_append": {
+      "mode": "append",
+      "kept": 79,
+      "appended": 4,
+      "drift": 79,
+      "drift_fields": {
+        "r_multiple": 79
+      },
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "sleeve_id": "eeb82e3c2a9d2213da1a",
+    "last_error_seen_at": null,
+    "last_error_cleared": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16"
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 4,
@@ -414974,21 +415515,20 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending",
-    "forward_start": "2026-12-03T00:57:34.311555+00:00",
-    "spread_basis": "pooled_median",
-    "spread_pts_charged": null,
+    "evidence_note": "0 forward observation(s) since the clock froze; 86 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "forward_start": "2026-12-10T03:04:21+00:00",
+    "spread_basis": "fill_hour_03",
+    "spread_pts_charged": 2.0,
     "last_error": "no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
     "last_error_at": "2026-12-04T22:50:06+00:00",
-    "last_attempt_at": "2026-12-09T09:20:41.975354+00:00",
+    "last_attempt_at": "2026-12-10T03:04:26+00:00",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-09T09:20:41+00:00"
+      "status": "MEASURED",
+      "at": "2026-12-10T03:04:26+00:00"
     },
     "bars_wanted": {
       "symbol": "GBPAUD",
@@ -414998,7 +415538,61 @@
     "certificate_test_id": "external.GBPAUD.formula.p=2bdcdb0918b22eed",
     "certificate_test_ids": [
       "external.GBPAUD.formula.p=2bdcdb0918b22eed"
-    ]
+    ],
+    "runtime_windows_before": [
+      {
+        "version": "legacy-unfiltered",
+        "summary": {
+          "n": 0,
+          "cum_r": 0.0,
+          "max_dd_r": 0.0,
+          "first_entry": null,
+          "last_entry": null,
+          "forward_start": "2026-12-03T00:57:34.311555+00:00",
+          "status": "BLOCKED_NO_BARS"
+        },
+        "legacy_ledger_may_be_shared": true,
+        "archived_ledger": null,
+        "ended_at": "2026-12-10T03:04:21+00:00"
+      }
+    ],
+    "identity": "session-6b08b9bfc3f81de2",
+    "runtime_version": "session-6b08b9bfc3f81de2",
+    "runtime_contract": "contract-d65ab4faccecc78a",
+    "exp_r": 0.0,
+    "days_active": 0,
+    "n_historical": 86,
+    "ledger_append": {
+      "mode": "fresh",
+      "kept": 0,
+      "appended": 86,
+      "drift": 0,
+      "drift_fields": {},
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "broker_offset_h": 0.0,
+    "sleeve_id": "0c31e982a96754121c45",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "sum_r2": 0.0,
+    "r_tail": [],
+    "entry_hours": {},
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 0,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 0/20 trades",
+    "promoted_instant": true
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -485148,11 +485742,11 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-07T09:02:04+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 18 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 18 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-09T09:24:36+00:00",
     "last_attempt_at": "2026-12-09T09:25:05+00:00",
     "last_error": "no M15 bars from any source for GBPAUD covering SHADOW_START 2026-08-16",
@@ -485162,8 +485756,9 @@
     },
     "bar_file_present": true,
     "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-09T09:25:05+00:00"
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
+      "at": "2026-12-10T03:04:56+00:00"
     },
     "certificate_test_id": "external.GBPAUD@M15.formula.p=8963e4543a1dd0b3",
     "certificate_test_ids": [
@@ -485216,7 +485811,22 @@
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
     "promoted_instant": true,
-    "certificate_drift": true
+    "certificate_drift": true,
+    "ledger_append": {
+      "mode": "append",
+      "kept": 18,
+      "appended": 1,
+      "drift": 0,
+      "drift_fields": {},
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "identity_drift": [
+      "cost_hash",
+      "runtime_version"
+    ],
+    "identity_reason": "cost_hash, runtime_version changed after the clock froze"
   },
   "GBPNZD.overnight_gap_decay.asia@M15#entry_timing=delayed_execution_style=market_gap_atr=1.0_session=asia_ttl_bars=128": {
     "n": 0,
@@ -493757,48 +494367,85 @@
     ]
   },
   "EURCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
-    "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "n": 4,
+    "cum_r": 0.583695322191095,
+    "max_dd_r": -0.048226331658326904,
+    "first_entry": "2026-12-09 00:30:00+00:00",
+    "last_entry": "2026-12-10 02:30:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-08T19:56:01+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 164 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "4 forward observation(s) since the clock froze; 164 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "spread_basis": "fill_hour_02",
     "spread_pts_charged": 4.0,
     "n_historical": 164,
     "broker_offset_h": 0.0,
     "forward_start": "2026-12-08T19:57:57.766151+00:00",
-    "sleeve_id": "d3a0abe73bb1591e4bc4",
-    "last_attempt_at": "2026-12-08T20:15:02+00:00",
+    "sleeve_id": "625d656d5057f34c221a",
+    "last_attempt_at": "2026-12-10T03:05:36+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": 0.14592383054777375,
+    "sum_r2": 0.2953692898504604,
+    "r_tail": [
+      [
+        "2026-12-09 00:30",
+        0.0074
+      ],
+      [
+        "2026-12-09 02:30",
+        0.091
+      ],
+      [
+        "2026-12-10 00:30",
+        0.5336
+      ],
+      [
+        "2026-12-10 02:30",
+        -0.0482
+      ]
+    ],
+    "entry_hours": {
+      "0": 2,
+      "2": 2
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 0,
-    "forward_t": 0.0,
+    "days_active": 1,
+    "forward_t": 1.103,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 4,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
+    "e_status": "UNMEASURED: 4/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-08T20:15:31+00:00"
-    }
+      "at": "2026-12-10T03:05:36+00:00"
+    },
+    "certificate_test_id": "external.EURCAD@M30.formula.p=5e5c55fd7cd2baf6",
+    "certificate_test_ids": [
+      "external.EURCAD@M30.formula.p=5e5c55fd7cd2baf6"
+    ],
+    "ledger_append": {
+      "mode": "append",
+      "kept": 164,
+      "appended": 4,
+      "drift": 164,
+      "drift_fields": {
+        "r_multiple": 164
+      },
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->4.0 spread per lot; round-trip charge 3.2289->5.1662 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost."
   },
   "EURCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -493806,7 +494453,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "IDENTITY_BROKEN",
     "enrolled_at": "2026-12-08T19:56:01+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -493859,10 +494506,32 @@
     "e_status": "UNMEASURED: 0/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
-      "status": "MEASURED",
-      "at": "2026-12-08T19:58:08+00:00"
+      "status": "UNMEASURED",
+      "why": "IDENTITY_BROKEN: cost_hash, runtime_version changed after the clock froze",
+      "at": "2026-12-10T03:05:34+00:00"
     },
-    "certificate_drift": true
+    "certificate_drift": true,
+    "certificate_test_id": "external.EURCAD@M30.formula.p=2bd916b1962cea41",
+    "certificate_test_ids": [
+      "external.EURCAD@M30.formula.p=2bd916b1962cea41"
+    ],
+    "ledger_append": {
+      "mode": "append",
+      "kept": 19,
+      "appended": 0,
+      "drift": 19,
+      "drift_fields": {
+        "r_multiple": 19
+      },
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "identity_drift": [
+      "cost_hash",
+      "runtime_version"
+    ],
+    "identity_reason": "cost_hash, runtime_version changed after the clock froze"
   },
   "EURCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -502727,16 +503396,16 @@
     "certificate_drift": true
   },
   "GBPAUD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.02889289704709048,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-09 23:00:00+00:00",
+    "last_entry": "2026-12-09 23:00:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-09T13:42:42+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 82 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 82 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.GBPAUD.clock_transition.p=b95e974aac459e97",
     "certificate_test_ids": [
       "external.GBPAUD.clock_transition.p=b95e974aac459e97"
@@ -502746,9 +503415,9 @@
     "spread_pts_charged": 3.0,
     "n_historical": 82,
     "ledger_append": {
-      "mode": "fresh",
-      "kept": 0,
-      "appended": 82,
+      "mode": "append",
+      "kept": 82,
+      "appended": 1,
       "drift": 0,
       "drift_fields": {},
       "derived_not_recorded": 0,
@@ -502758,31 +503427,38 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 4.0->3.0000000000000004 spread per lot; round-trip charge 4.9088->4.2952 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "323c10936c0844eab4d6",
-    "last_attempt_at": "2026-12-09T17:10:58+00:00",
+    "last_attempt_at": "2026-12-10T03:04:57+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": 0.02889289704709048,
+    "sum_r2": 0.0008347994997737699,
+    "r_tail": [
+      [
+        "2026-12-09 23:00",
+        0.0289
+      ]
+    ],
+    "entry_hours": {
+      "23": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "days_active": 0,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T17:10:58+00:00"
+      "at": "2026-12-10T03:04:59+00:00"
     }
   },
   "EURGBP.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -509399,16 +510075,16 @@
     "certificate_drift": true
   },
   "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": -0.6284368942157798,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-10 01:00:00+00:00",
+    "last_entry": "2026-12-10 01:00:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-09T13:42:42+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 84 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 84 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.EURCAD.formula.p=69eb70271cc49a62",
     "certificate_test_ids": [
       "external.EURCAD.formula.p=69eb70271cc49a62"
@@ -509418,9 +510094,9 @@
     "spread_pts_charged": 160.0,
     "n_historical": 84,
     "ledger_append": {
-      "mode": "fresh",
-      "kept": 0,
-      "appended": 84,
+      "mode": "append",
+      "kept": 84,
+      "appended": 1,
       "drift": 0,
       "drift_fields": {},
       "derived_not_recorded": 0,
@@ -509430,31 +510106,38 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->160.0 spread per lot; round-trip charge 3.2289->105.9076 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "54845add0a6386027521",
-    "last_attempt_at": "2026-12-09T16:58:03+00:00",
+    "last_attempt_at": "2026-12-10T03:06:23+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": -0.6284368942157798,
+    "sum_r2": 0.39493293001157515,
+    "r_tail": [
+      [
+        "2026-12-10 01:00",
+        -0.6284
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "days_active": 0,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T16:58:03+00:00"
+      "at": "2026-12-10T03:06:44+00:00"
     },
     "certificate_drift": true
   },
@@ -516267,16 +516950,16 @@
     "certificate_drift": true
   },
   "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": -0.4590778530484276,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-10 01:00:00+00:00",
+    "last_entry": "2026-12-10 01:00:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-09T13:42:42+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 166 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 166 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.EURCAD.formula.p=6a3c64ec25983d37",
     "certificate_test_ids": [
       "external.EURCAD.formula.p=6a3c64ec25983d37"
@@ -516286,9 +516969,9 @@
     "spread_pts_charged": 160.0,
     "n_historical": 166,
     "ledger_append": {
-      "mode": "fresh",
-      "kept": 0,
-      "appended": 166,
+      "mode": "append",
+      "kept": 166,
+      "appended": 1,
       "drift": 0,
       "drift_fields": {},
       "derived_not_recorded": 0,
@@ -516298,31 +516981,38 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->160.0 spread per lot; round-trip charge 3.2289->105.9076 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "6bd5faf76db9208f55e5",
-    "last_attempt_at": "2026-12-09T16:57:31+00:00",
+    "last_attempt_at": "2026-12-10T03:05:38+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": -0.4590778530484276,
+    "sum_r2": 0.21075247515955367,
+    "r_tail": [
+      [
+        "2026-12-10 01:00",
+        -0.4591
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "days_active": 0,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T16:57:31+00:00"
+      "at": "2026-12-10T03:05:38+00:00"
     },
     "certificate_drift": true
   },
@@ -516455,16 +517145,16 @@
     "certificate_drift": true
   },
   "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": -0.055221677957211765,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-10 01:00:00+00:00",
+    "last_entry": "2026-12-10 01:00:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-09T13:42:42+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 166 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 166 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.EURCAD.formula.p=3f95296ab6b7da7c",
     "certificate_test_ids": [
       "external.EURCAD.formula.p=3f95296ab6b7da7c"
@@ -516474,9 +517164,9 @@
     "spread_pts_charged": 5.0,
     "n_historical": 166,
     "ledger_append": {
-      "mode": "fresh",
-      "kept": 0,
-      "appended": 166,
+      "mode": "append",
+      "kept": 166,
+      "appended": 1,
       "drift": 0,
       "drift_fields": {},
       "derived_not_recorded": 0,
@@ -516485,31 +517175,38 @@
     },
     "broker_offset_h": 0.0,
     "sleeve_id": "4c4caf4c224f61044be9",
-    "last_attempt_at": "2026-12-09T16:58:01+00:00",
+    "last_attempt_at": "2026-12-10T03:05:46+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": -0.055221677957211765,
+    "sum_r2": 0.0030494337164100075,
+    "r_tail": [
+      [
+        "2026-12-10 01:00",
+        -0.0552
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "days_active": 0,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T16:58:02+00:00"
+      "at": "2026-12-10T03:05:48+00:00"
     },
     "certificate_drift": true
   },
@@ -540543,16 +541240,16 @@
     "certificate_drift": true
   },
   "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": -0.4590778530484276,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-10 01:00:00+00:00",
+    "last_entry": "2026-12-10 01:00:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-09T13:42:42+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 166 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 166 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.EURCAD.formula.p=4c2a3948e98a388c",
     "certificate_test_ids": [
       "external.EURCAD.formula.p=4c2a3948e98a388c"
@@ -540562,9 +541259,9 @@
     "spread_pts_charged": 160.0,
     "n_historical": 166,
     "ledger_append": {
-      "mode": "fresh",
-      "kept": 0,
-      "appended": 166,
+      "mode": "append",
+      "kept": 166,
+      "appended": 1,
       "drift": 0,
       "drift_fields": {},
       "derived_not_recorded": 0,
@@ -540574,31 +541271,38 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->160.0 spread per lot; round-trip charge 3.2289->105.9076 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "08fde8bc6b508efad98e",
-    "last_attempt_at": "2026-12-09T16:57:59+00:00",
+    "last_attempt_at": "2026-12-10T03:05:38+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": -0.4590778530484276,
+    "sum_r2": 0.21075247515955367,
+    "r_tail": [
+      [
+        "2026-12-10 01:00",
+        -0.4591
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "days_active": 0,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T16:57:59+00:00"
+      "at": "2026-12-10T03:05:39+00:00"
     },
     "certificate_drift": true
   },
@@ -543824,16 +544528,16 @@
     "certificate_drift": true
   },
   "EURCAD.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.07619647527003891,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-09 23:00:00+00:00",
+    "last_entry": "2026-12-09 23:00:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-09T13:42:42+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 82 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 82 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.EURCAD.clock_transition.p=cc7629f4faa911ea",
     "certificate_test_ids": [
       "external.EURCAD.clock_transition.p=cc7629f4faa911ea"
@@ -543843,9 +544547,9 @@
     "spread_pts_charged": 1.0,
     "n_historical": 82,
     "ledger_append": {
-      "mode": "fresh",
-      "kept": 0,
-      "appended": 82,
+      "mode": "append",
+      "kept": 82,
+      "appended": 1,
       "drift": 0,
       "drift_fields": {},
       "derived_not_recorded": 0,
@@ -543855,45 +544559,52 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->1.0 spread per lot; round-trip charge 3.2289->3.2289 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "2d781eaa785af997c8ed",
-    "last_attempt_at": "2026-12-09T16:57:22+00:00",
+    "last_attempt_at": "2026-12-10T03:05:37+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": 0.07619647527003891,
+    "sum_r2": 0.00580590284357765,
+    "r_tail": [
+      [
+        "2026-12-09 23:00",
+        0.0762
+      ]
+    ],
+    "entry_hours": {
+      "23": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "days_active": 0,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T16:57:22+00:00"
+      "at": "2026-12-10T03:05:37+00:00"
     },
     "certificate_drift": true
   },
   "GBPAUD.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.02889289704709048,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-09 23:00:00+00:00",
+    "last_entry": "2026-12-09 23:00:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-09T13:42:42+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 82 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 82 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.GBPAUD.clock_transition.p=cc7629f4faa911ea",
     "certificate_test_ids": [
       "external.GBPAUD.clock_transition.p=cc7629f4faa911ea"
@@ -543903,9 +544614,9 @@
     "spread_pts_charged": 3.0,
     "n_historical": 82,
     "ledger_append": {
-      "mode": "fresh",
-      "kept": 0,
-      "appended": 82,
+      "mode": "append",
+      "kept": 82,
+      "appended": 1,
       "drift": 0,
       "drift_fields": {},
       "derived_not_recorded": 0,
@@ -543915,31 +544626,38 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 4.0->3.0000000000000004 spread per lot; round-trip charge 4.9088->4.2952 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "2352f30f66ac8e61be65",
-    "last_attempt_at": "2026-12-09T17:10:58+00:00",
+    "last_attempt_at": "2026-12-10T03:04:59+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": 0.02889289704709048,
+    "sum_r2": 0.0008347994997737699,
+    "r_tail": [
+      [
+        "2026-12-09 23:00",
+        0.0289
+      ]
+    ],
+    "entry_hours": {
+      "23": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "days_active": 0,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T17:10:58+00:00"
+      "at": "2026-12-10T03:04:59+00:00"
     }
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -548299,16 +549017,16 @@
     }
   },
   "EURCAD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.07619647527003891,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-09 23:00:00+00:00",
+    "last_entry": "2026-12-09 23:00:00+00:00",
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-09T13:42:42+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 82 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 82 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.EURCAD.clock_transition.p=b95e974aac459e97",
     "certificate_test_ids": [
       "external.EURCAD.clock_transition.p=b95e974aac459e97"
@@ -548318,9 +549036,9 @@
     "spread_pts_charged": 1.0,
     "n_historical": 82,
     "ledger_append": {
-      "mode": "fresh",
-      "kept": 0,
-      "appended": 82,
+      "mode": "append",
+      "kept": 82,
+      "appended": 1,
       "drift": 0,
       "drift_fields": {},
       "derived_not_recorded": 0,
@@ -548330,31 +549048,38 @@
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->1.0 spread per lot; round-trip charge 3.2289->3.2289 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "4dbca68830314116d165",
-    "last_attempt_at": "2026-12-09T16:57:21+00:00",
+    "last_attempt_at": "2026-12-10T03:05:36+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": 0.07619647527003891,
+    "sum_r2": 0.00580590284357765,
+    "r_tail": [
+      [
+        "2026-12-09 23:00",
+        0.0762
+      ]
+    ],
+    "entry_hours": {
+      "23": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "days_active": 0,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-09T16:57:21+00:00"
+      "at": "2026-12-10T03:05:36+00:00"
     },
     "certificate_drift": true
   },
@@ -581068,7 +581793,7 @@
     "last_entry": null,
     "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-10T01:02:01+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 17 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.GBPAUD.mass_screen_clock.p=966d83f97c368376",
@@ -581101,9 +581826,9 @@
     "days_active": 0,
     "n_historical": 17,
     "ledger_append": {
-      "mode": "fresh",
-      "kept": 0,
-      "appended": 17,
+      "mode": "append",
+      "kept": 17,
+      "appended": 0,
       "drift": 0,
       "drift_fields": {},
       "derived_not_recorded": 0,
@@ -581112,7 +581837,7 @@
     },
     "broker_offset_h": 0.0,
     "sleeve_id": "45cc7aa966239f337bce",
-    "last_attempt_at": "2026-12-10T01:08:37+00:00",
+    "last_attempt_at": "2026-12-10T03:05:00+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -581134,7 +581859,7 @@
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-10T01:08:37+00:00"
+      "at": "2026-12-10T03:05:00+00:00"
     }
   },
   "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {

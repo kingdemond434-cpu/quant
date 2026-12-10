@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-10T03:01:26+00:00",
- "at": "2026-12-10T03:01:26+00:00",
+ "generated_utc": "2026-12-10T03:22:30+00:00",
+ "at": "2026-12-10T03:22:30+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
   "e8": {
    "status": "MEASURED",
-   "deals_24h": 17,
+   "deals_24h": 16,
    "deals_7d": 48,
    "deals_30d": 49,
    "last_deal_utc": "2026-12-10T01:52:11+00:00",
@@ -17,7 +17,7 @@
     "volume": 0.03,
     "r_multiple": -1.0423
    },
-   "days_since_last_deal": 0.05,
+   "days_since_last_deal": 0.06,
    "symbols_30d": [
     "AUDCAD",
     "AUDCHF",
@@ -68,16 +68,16 @@
   },
   "ftmo": {
    "status": "MEASURED",
-   "deals_24h": 57,
-   "deals_7d": 80,
-   "deals_30d": 87,
-   "last_deal_utc": "2026-12-10T04:55:33+00:00",
+   "deals_24h": 61,
+   "deals_7d": 84,
+   "deals_30d": 91,
+   "last_deal_utc": "2026-12-10T05:15:34+00:00",
    "last_deal": {
-    "symbol": "CADCHF",
+    "symbol": "EURCHF",
     "lane": "ftmo_executor",
     "side": "buy",
-    "volume": 0.45,
-    "r_multiple": 0.1989
+    "volume": 0.06,
+    "r_multiple": -0.6037
    },
    "days_since_last_deal": -0.08,
    "symbols_30d": [
@@ -142,30 +142,30 @@
     "ftmo_gold:XAUUSD:buy",
     "ftmo_gold:XAUUSD:sell"
    ],
-   "r_measured_30d": 87,
-   "r_sum_30d": -10.3971
+   "r_measured_30d": 91,
+   "r_sum_30d": -11.7205
   }
  },
  "accounts": {
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-10T03:01:26+00:00",
+   "measured_at": "2026-12-10T03:22:30+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-10T01:52:11+00:00",
-   "deals_24h": 17,
+   "deals_24h": 16,
    "deals_7d": 48,
    "deals_30d": 49
   },
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-10T03:01:26+00:00",
+   "measured_at": "2026-12-10T03:22:30+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
-   "last_deal_utc": "2026-12-10T04:55:33+00:00",
-   "deals_24h": 57,
-   "deals_7d": 80,
-   "deals_30d": 87
+   "last_deal_utc": "2026-12-10T05:15:34+00:00",
+   "deals_24h": 61,
+   "deals_7d": 84,
+   "deals_30d": 91
   }
  }
 }
