@@ -1,54 +1,52 @@
 {
- "at": "2026-12-16T21:41:03+00:00",
+ "at": "2026-12-16T22:01:49+00:00",
  "incidents": {
   "no_verdict": {
    "open": false,
-   "hours": 0.17,
-   "why": "no new verdict for 0.2h (last 2026-12-16T21:31:02+00:00, gate_verdict_ledger.jsonl); limit 6h"
+   "hours": 0.51,
+   "why": "no new verdict for 0.5h (last 2026-12-16T21:31:02+00:00, gate_verdict_ledger.jsonl); limit 6h"
   },
   "first_verdicts_low": {
    "open": true,
    "first_verdicts_24h": 24104,
    "floor": 100000,
-   "age_h": 0.54,
+   "age_h": 0.89,
    "why": "24,104 cells got their first verdict in the last 24h (floor 100,000)"
   },
   "sweep_heartbeat_stale": {
    "open": false,
    "pid": 41940,
-   "hours": 0.0,
+   "hours": 0.01,
    "phase": "merge_and_publish",
-   "why": "sweep pid 41940 heartbeat 0.0h old in phase merge_and_publish (last 2026-12-16T21:40:46+00:00); limit 1h"
+   "why": "sweep pid 41940 heartbeat 0.0h old in phase merge_and_publish (last 2026-12-16T22:01:30+00:00); limit 1h"
   },
   "cores_idle": {
    "open": false,
    "low": true,
    "floor": 4.0,
    "docket_depth": null,
-   "busy_judge_cores": 2.23,
-   "busy_other_cores": 11.96,
-   "why": "judge tree at 2.23 cores (others 11.96) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 0.2h (limit 1h)",
-   "low_since": "2026-12-16T21:32:07+00:00",
-   "hours": 0.16
+   "busy_judge_cores": 2.04,
+   "busy_other_cores": 15.26,
+   "why": "judge tree at 2.04 cores (others 15.26) with a docket pending (resident SWEEPING, queue depth None); floor 4; under the floor on every reading for 0.1h (limit 1h)",
+   "low_since": "2026-12-16T21:57:02+00:00",
+   "hours": 0.1
   },
   "resident_dead": {
    "open": false,
-   "heartbeat_age_min": 0.3,
+   "heartbeat_age_min": 0.4,
    "pid_alive": true,
-   "why": "resident SWEEPING pid 10968: heartbeat 0.3 min old (limit 10), pid alive"
+   "why": "resident SWEEPING pid 10968: heartbeat 0.4 min old (limit 10), pid alive"
   },
   "sweep_overdue": {
    "open": false,
-   "hours": 2.63,
+   "hours": 2.97,
    "limit_h": 25.59,
-   "why": "2.6h since the last sweep ended (2026-12-16T19:03:25+00:00), status SWEEPING; limit 25.59h"
+   "why": "3.0h since the last sweep ended (2026-12-16T19:03:25+00:00), status SWEEPING; limit 25.59h"
   },
   "zero_judged_sweep": {
-   "open": false,
-   "cells": 870,
-   "basis": "n_judged",
+   "open": null,
    "read": "first 1048576 and last 262144 bytes",
-   "why": "the sweep that ended 2026-12-16T19:03:25+00:00 judged 870 cell(s) (n_judged)"
+   "why": "UNMEASURED: universal_gates_external.json carries no result stamped inside the last sweep (2026-12-16T16:11:05+00:00 .. 2026-12-16T19:03:25+00:00) -- an rc-0 sweep that wrote no result reads this way"
   },
   "sweep_dead": {
    "open": false,
@@ -58,9 +56,9 @@
   "phase_overrun": {
    "open": false,
    "phase": "merge_and_publish",
-   "hours": 0.37,
+   "hours": 0.72,
    "known_phase": true,
-   "why": "sweep phase merge_and_publish has run 0.4h since 2026-12-16T21:18:47+00:00 (limit 3h)"
+   "why": "sweep phase merge_and_publish has run 0.7h since 2026-12-16T21:18:47+00:00 (limit 3h)"
   },
   "host_unreadable": {
    "open": false,
@@ -107,7 +105,7 @@
  "resident": {
   "status": "SWEEPING",
   "pid": 10968,
-  "heartbeat_utc": "2026-12-16T21:40:46+00:00",
+  "heartbeat_utc": "2026-12-16T22:01:25+00:00",
   "last_sweep_ended_utc": "2026-12-16T19:03:25+00:00",
   "last_rc": 0
  },
