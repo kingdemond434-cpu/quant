@@ -1,5 +1,5 @@
 {
-  "swept_at": "2026-12-16T13:46:34.767134+00:00",
+  "swept_at": "2026-12-16T14:01:21.861780+00:00",
   "sleeves": {
     "AUDCAD|carry_risk_off_asia@M5#hold_d=5_mode=harvest_risk_symbol=US500_symbol=EURUSD_z_thr=1_0": {
       "n": 0,
@@ -90586,6 +90586,28 @@
       "shadow_exp_r": -0.0009,
       "woke_on_shadow": false
     },
+    "NAS100|mass_screen_lead_asia@M5#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=lead_ret_1_gv=1_hold=12_hour=-1_leader=GER40_op=lt_stop_atr=2_5_thr=-#h98c0f27714ace9d9": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 83,
+      "shadow_exp_r": 0.585,
+      "woke_on_shadow": false
+    },
+    "NAS100|mass_screen_lead_asia@M5#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=lead_ret_1_gv=1_hold=24_hour=-1_leader=GER40_op=gt_stop_atr=2_5_thr=0_767606_weekday=-1": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 85,
+      "shadow_exp_r": 0.3488,
+      "woke_on_shadow": false
+    },
     "NAS100|pca_residual_asia@M15#factor_symbols=['ETHUSD', 'BTCUSD', 'EURCHF', 'EURJPY', 'GBPUSD', 'USDCAD', 'EURUSD', 'GBPAUD']": {
       "n": 0,
       "exp_r": 0.0,
@@ -127539,8 +127561,8 @@
   "hibernate_filter_value": {
     "verdict": "STALE_INPUT",
     "stale_verdict": null,
-    "age_h": 0.9,
-    "input_age_h": 1137.6,
+    "age_h": 1.2,
+    "input_age_h": 1137.8,
     "decisions_last_at": "2026-10-30T04:12:06+00:00",
     "why": "the report is fresh but data/decision_ledger.jsonl (the gateway's decisions) has recorded nothing new; the verdict is old evidence"
   }
