@@ -1,5 +1,5 @@
 {
-  "swept_at": "2026-12-16T18:16:59.015557+00:00",
+  "swept_at": "2026-12-16T18:50:47.071414+00:00",
   "sleeves": {
     "AUDCAD|carry_risk_off_asia@M5#hold_d=5_mode=harvest_risk_symbol=US500_symbol=EURUSD_z_thr=1_0": {
       "n": 0,
@@ -124177,7 +124177,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": -0.3841,
+      "shadow_exp_r": -0.3755,
       "woke_on_shadow": false
     },
     "NZDJPY|mass_screen_clock_asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=afternoon_stop_atr=2_5_thr=0_0_weekday=-1": {
@@ -127559,11 +127559,11 @@
     }
   },
   "hibernate_filter_value": {
-    "verdict": "STALE_INPUT",
+    "verdict": "STALE",
     "stale_verdict": null,
-    "age_h": 5.4,
-    "input_age_h": 1142.1,
-    "decisions_last_at": "2026-10-30T04:12:06+00:00",
-    "why": "the report is fresh but data/decision_ledger.jsonl (the gateway's decisions) has recorded nothing new; the verdict is old evidence"
+    "age_h": 6.0,
+    "max_age_h": 6.0,
+    "as_of": "2026-12-16T12:50:34.212360+00:00",
+    "why": "reports/FILTER_VALUE.json older than its max age (writer: the core `markout` leg, research/counterfactual_markout.py)"
   }
 }
