@@ -1,5 +1,5 @@
 {
-  "swept_at": "2026-12-16T12:30:55.374384+00:00",
+  "swept_at": "2026-12-16T12:46:32.424748+00:00",
   "sleeves": {
     "AUDCAD|carry_risk_off_asia@M5#hold_d=5_mode=harvest_risk_symbol=US500_symbol=EURUSD_z_thr=1_0": {
       "n": 0,
@@ -62400,8 +62400,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 86,
-      "shadow_exp_r": 0.1653,
+      "shadow_n": 87,
+      "shadow_exp_r": 0.1685,
       "woke_on_shadow": false
     },
     "EURCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_regime=high_vol_rr=1_5_session=ny_open_side_mode=follow_stop_atr=2_0": {
@@ -62785,8 +62785,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 28,
-      "shadow_exp_r": 0.0908,
+      "shadow_n": 29,
+      "shadow_exp_r": 0.1378,
       "woke_on_shadow": false
     },
     "EURCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
@@ -63016,8 +63016,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 83,
-      "shadow_exp_r": 0.4169,
+      "shadow_n": 84,
+      "shadow_exp_r": 0.4293,
       "woke_on_shadow": false
     },
     "EURCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=8_norm=240_regime=month_end_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
@@ -63083,7 +63083,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": 0.5129,
+      "shadow_exp_r": 0.5226,
       "woke_on_shadow": false
     },
     "EURCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 5]]_hold_bars=4_norm=240_regime=low_vol_rr=1_5_side_mode=fade_stop_atr=2_0": {
@@ -63973,8 +63973,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 87,
-      "shadow_exp_r": 0.2184,
+      "shadow_n": 88,
+      "shadow_exp_r": 0.2197,
       "woke_on_shadow": false
     },
     "EURGBP|clock_transition_asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1": {
@@ -64127,8 +64127,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 57,
-      "shadow_exp_r": 0.2302,
+      "shadow_n": 58,
+      "shadow_exp_r": 0.232,
       "woke_on_shadow": false
     },
     "EURGBP|clock_transition_asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1": {
@@ -79054,8 +79054,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 62,
-      "shadow_exp_r": 0.0038,
+      "shadow_n": 64,
+      "shadow_exp_r": -0.0114,
       "woke_on_shadow": false
     },
     "GBPCHF|clock_transition_asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_session=asia_stamp_hour=1": {
@@ -125013,7 +125013,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": 0.1524,
+      "shadow_exp_r": 0.1569,
       "woke_on_shadow": false
     },
     "USDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=16_norm=240_rr=1_5_session=afternoon_side_mode=fade_stop_atr=2_0": {
@@ -127539,8 +127539,8 @@
   "hibernate_filter_value": {
     "verdict": "STALE_INPUT",
     "stale_verdict": null,
-    "age_h": 2.7,
-    "input_age_h": 1136.3,
+    "age_h": 3.0,
+    "input_age_h": 1136.6,
     "decisions_last_at": "2026-10-30T04:12:06+00:00",
     "why": "the report is fresh but data/decision_ledger.jsonl (the gateway's decisions) has recorded nothing new; the verdict is old evidence"
   }
