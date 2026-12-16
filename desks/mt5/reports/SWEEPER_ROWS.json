@@ -1,25 +1,25 @@
 {
- "at": "2026-12-16T16:36:12+00:00",
+ "at": "2026-12-16T16:50:38+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=471/1066, swarm=11/36, judge=48/104, allocator=24/38, execution=69/82, data=44/99, risk=9/26",
+   "why": "components with at least one measured scoreboard row: miners=460/1066, swarm=11/36, judge=47/104, allocator=23/38, execution=69/82, data=44/99, risk=10/26",
    "gap": null
   },
   {
    "metric": "sweeper.component.miners",
    "value": {
-    "ok": 471,
-    "below": 539,
+    "ok": 460,
+    "below": 550,
     "unmeasured": 56
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "compiler.forest_unprocessed; coverage_map.cross_asset.forests; coverage_map.discretionary.forests; coverage_map.flow.forests; coverage_map.microstructure.forests; coverage_map.seasonal.forests",
-   "gap": 0.5056
+   "gap": 0.5159
   },
   {
    "metric": "sweeper.component.swarm",
@@ -36,26 +36,26 @@
   {
    "metric": "sweeper.component.judge",
    "value": {
-    "ok": 48,
-    "below": 45,
+    "ok": 47,
+    "below": 46,
     "unmeasured": 11
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "verdicts_first_terminal.1h; paperclip.judge_survivors_7d; judge.first_verdicts_per_build_hour; judge.testable_share; candidates_created.24h; verdicts_first_terminal.24h",
-   "gap": 0.4327
+   "why": "paperclip.judge_survivors_7d; verdicts_first_terminal.1h; judge.first_verdicts_per_build_hour; judge.idle_seconds_between_builds; judge.testable_share; candidates_created.24h",
+   "gap": 0.4423
   },
   {
    "metric": "sweeper.component.allocator",
    "value": {
-    "ok": 24,
-    "below": 11,
+    "ok": 23,
+    "below": 12,
     "unmeasured": 3
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "missed_growth; producer.allocator_join; producer.auto_allocator_attribution; producer.auto_check_sizing_derivation; producer.auto_compute_allocation; producer.auto_research_allocator",
-   "gap": 0.2895
+   "why": "component.task.MT5-AllocatorFast; missed_growth; producer.allocator_join; producer.auto_allocator_attribution; producer.auto_check_sizing_derivation; producer.auto_compute_allocation",
+   "gap": 0.3158
   },
   {
    "metric": "sweeper.component.execution",
@@ -66,7 +66,7 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "deploy.release_accepted; producer.auto_deploy_run_proof; producer.edges_macro_fusion_sweep; producer.release_identity; log_growth.ftmo.7d",
+   "why": "deploy.landing_latency; producer.auto_deploy_run_proof; producer.edges_macro_fusion_sweep; producer.release_identity; log_growth.ftmo.7d",
    "gap": 0.061
   },
   {
@@ -84,14 +84,14 @@
   {
    "metric": "sweeper.component.risk",
    "value": {
-    "ok": 9,
-    "below": 11,
+    "ok": 10,
+    "below": 10,
     "unmeasured": 6
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "box.disk_queue; disk.free_pct; box.disk_headroom; component.task.Quant-RiskEngine; component.task.Quant-Watchdog; producer.auto_combined_prop_risk",
-   "gap": 0.4231
+   "why": "box.disk_queue; disk.free_pct; box.disk_headroom; component.task.Quant-RiskEngine; producer.auto_combined_prop_risk; producer.auto_disk_census",
+   "gap": 0.3846
   },
   {
    "metric": "sweeper.swarm.providers_live",
@@ -24716,7 +24716,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 59.9,
+   "value": 11.8,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -24735,7 +24735,7 @@
    "value": "168/168",
    "target": ">= 165/168 (rising)",
    "status": "OK",
-   "why": "by asset class: {'fx': 119, 'metals': 80, 'energy': 119, 'indices': 119, 'softs': 0, 'crypto': 168, 'equity': 0}; books {'e8': 77, 'ftmo': 57}",
+   "why": "by asset class: {'fx': 119, 'metals': 80, 'energy': 119, 'indices': 119, 'softs': 0, 'crypto': 168, 'equity': 0}; books {'e8': 77, 'ftmo': 58}",
    "gap": null
   },
   {
