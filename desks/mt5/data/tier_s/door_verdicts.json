@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-16T18:42:14.132904+00:00",
+ "generated_utc": "2026-12-16T19:48:49.144788+00:00",
  "rows": {
   "external.AUDCHF.overnight_gap_decay.p=44136fa355b3678a": {
    "verdict": "CHALLENGED",
@@ -206809,6 +206809,26 @@
    "verdict": "CHALLENGED",
    "review_failed": [],
    "family": "mass_screen_lead",
+   "theory": {
+    "status": "UNMEASURED",
+    "n_oos": 0
+   }
+  },
+  "external.AUDCHF@M15.mass_screen_thresh.p=dde7656c57ec47a2": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "mass_screen_thresh",
+   "theory": {
+    "n_oos": 1,
+    "confidence": 0.2,
+    "sd": 0.1633,
+    "status": "UNMEASURED"
+   }
+  },
+  "external.GBPCHF.conditioning_model.p=e49573e07603dbd8": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "conditioning_model",
    "theory": {
     "status": "UNMEASURED",
     "n_oos": 0
