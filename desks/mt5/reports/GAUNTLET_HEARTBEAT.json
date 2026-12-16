@@ -3,47 +3,64 @@
  "create_time": 1797437794.5052493,
  "status": "RUNNING",
  "started_utc": "2026-12-16T16:16:35+00:00",
- "beat_utc": "2026-12-16T18:21:15+00:00",
- "beats": 230,
+ "beat_utc": "2026-12-16T18:35:45+00:00",
+ "beats": 257,
  "beat_every_s": 30.0,
- "phase": "build_shards",
- "phase_started_utc": "2026-12-16T17:08:01+00:00",
- "phase_elapsed_s": 4394.7,
+ "phase": "merge_and_publish",
+ "phase_started_utc": "2026-12-16T18:35:16+00:00",
+ "phase_elapsed_s": 28.9,
  "phases_done": {
   "plan": 3041.6,
-  "prewarm": 1.1
+  "prewarm": 1.1,
+  "build_shards": 4870.0,
+  "collect_and_cut": 79.2,
+  "rule_shards": 286.6
  },
  "deadlines": {
   "kind": "SLOW thresholds (amber, never a kill); only no_progress_s kills",
   "run_s": 64800.0,
   "run_deadline_utc": "2026-12-17T10:16:35+00:00",
   "phase_s": 64800.0,
-  "phase_deadline_utc": "2026-12-17T11:08:01+00:00",
+  "phase_deadline_utc": "2026-12-17T12:35:16+00:00",
   "no_progress_s": 1800.0,
   "consecutive_stalls": 0
  },
  "run_deadline_utc": "2026-12-17T10:16:35+00:00",
  "slow": [],
  "shards": {
-  "phase": "build",
+  "phase": "rule",
   "total": 15,
-  "done": 11,
+  "done": 15,
   "failed": 0,
-  "running": 1,
+  "running": 0,
   "stalled": 0,
   "slow": 0,
   "retrying": 0,
-  "shard_slow_s": 42781.5,
+  "shard_slow_s": 1800.0,
   "shard_idle_kill_s": 1800.0,
-  "wave_started_utc": "2026-12-16T17:08:02+00:00"
+  "wave_started_utc": "2026-12-16T18:30:32+00:00",
+  "admission": {
+   "floor": 1,
+   "widest": 3,
+   "last": {
+    "running": 1,
+    "available_mb": 40210.9,
+    "wave_rss_mb": 1053.7,
+    "estimate_mb": 14526.5,
+    "estimate_basis": "this_wave_peak_x_margin",
+    "room_mb": 12211.6,
+    "reserve_mb": 9829.8,
+    "admitted": true
+   }
+  }
  },
  "tree": {
-  "procs": 12,
-  "rss_mb": 18833.6,
-  "cpu_s": 4988.8
+  "procs": 4,
+  "rss_mb": 12915.0,
+  "cpu_s": 3233.3
  },
  "progress": "MEASURED",
- "last_progress_utc": "2026-12-16T18:21:15+00:00",
+ "last_progress_utc": "2026-12-16T18:35:45+00:00",
  "idle_s": 0.0,
  "progress_gaps": 1
 }

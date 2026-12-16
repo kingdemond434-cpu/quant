@@ -1,24 +1,26 @@
 {
- "ok": true,
- "running_sha": "28c83029e04aae7e1a74abcda3309e43dab608d2",
- "release_sha": "07ffd6de4c28544b4022e8b9e17fe973c3550779",
- "reason": "running 28c83029e04a is the sealed code 07ffd6de4c28 plus seal/state commits only (1 path(s))",
- "age_h": 0.079,
+ "ok": false,
+ "running_sha": "2be1421e9830d0e2146cf32da39d7d5e58dd86a0",
+ "release_sha": "efa5b87b583aaa0e7356a048ca4073508ace07dc",
+ "reason": "running 2be1421e9830 carries 1 path(s) the sealed release efa5b87b583a never named: ['ops/producers.json']",
+ "age_h": 0.116,
  "stale": false,
  "measured": true,
  "stale_refuses": false,
- "source": "git",
- "release_id": "e49855212a98",
- "changed_paths": [],
+ "source": "refs",
+ "release_id": "b482ad74ff57",
+ "changed_paths": [
+  "ops/producers.json"
+ ],
  "drift": [],
  "report": [
   "survivor canon on disk differs from the sealed one (reported only)"
  ],
- "at": "2026-12-16T17:27:13+00:00",
+ "at": "2026-12-16T18:30:31+00:00",
  "tested_sha": "UNMEASURED",
  "tested_gates": "UNMEASURED",
- "allocator_certificate": "c3c6d8798d2c57a7@2026-12-16T15:43:04.746295+00:00 proof=FAILED book=multiperiod",
+ "allocator_certificate": "f03f49616883bf67@2026-12-16T17:26:05.518734+00:00 proof=FAILED book=multiperiod",
  "ci_run_id": "UNMEASURED",
- "allows_new_risk": true,
- "verdict": "OK"
+ "allows_new_risk": false,
+ "verdict": "REFUSED"
 }
