@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T08:48:14.223472+00:00",
+ "generated_at": "2026-12-16T09:33:48.325979+00:00",
  "source": "signal_combiner",
  "status": "OK",
  "n_targets": 71,
@@ -35,60 +35,60 @@
   "population": 24,
   "top_configs": [
    {
+    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
+    "n": 1575,
+    "score": 0.86004,
+    "g_inner_sum": -1698.094856,
+    "selected": 95
+   },
+   {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 148.4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 1570,
-    "score": 0.81208,
-    "g_inner_sum": -761.879671,
+    "n": 1575,
+    "score": 0.80682,
+    "g_inner_sum": -761.405679,
     "selected": 26
    },
    {
-    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 1570,
-    "score": 0.7989,
-    "g_inner_sum": -1702.737289,
-    "selected": 93
-   },
-   {
-    "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 1570,
-    "score": 0.76561,
-    "g_inner_sum": -251.556136,
-    "selected": 63
-   },
-   {
-    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 1570,
-    "score": 0.7494,
-    "g_inner_sum": -677.165998,
-    "selected": 18
-   },
-   {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 115.6, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 1570,
-    "score": 0.74782,
-    "g_inner_sum": -764.342783,
+    "n": 1575,
+    "score": 0.75146,
+    "g_inner_sum": -763.739945,
     "selected": 1
    },
    {
+    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 1575,
+    "score": 0.7376,
+    "g_inner_sum": -677.141906,
+    "selected": 18
+   },
+   {
+    "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 1575,
+    "score": 0.73199,
+    "g_inner_sum": -252.154522,
+    "selected": 63
+   },
+   {
     "key": "{\"comb\": \"enet\", \"hold\": 12, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.03, \"m\": 1.5, \"tilt\": 0.0}",
-    "n": 1570,
-    "score": 0.69578,
-    "g_inner_sum": -575.547692,
+    "n": 1575,
+    "score": 0.68133,
+    "g_inner_sum": -575.412644,
     "selected": 15
    },
    {
     "key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
-    "n": 1570,
-    "score": 0.69291,
-    "g_inner_sum": -214.267331,
+    "n": 1575,
+    "score": 0.67126,
+    "g_inner_sum": -214.908945,
     "selected": 130
    },
    {
-    "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 1570,
-    "score": 0.63125,
-    "g_inner_sum": -45162.856386,
-    "selected": 35
+    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 16, \"m\": 1.75, \"tilt\": 0.0}",
+    "n": 1575,
+    "score": 0.6192,
+    "g_inner_sum": -590.631157,
+    "selected": 53
    }
   ],
   "last_evolution": {
@@ -126,7 +126,7 @@
  "yield": {
   "proposed_current_books": 16,
   "proposed_lifetime_groups": 28,
-  "proposed_last_24h": 0,
+  "proposed_last_24h": 1,
   "funnel": {
    "judged": 0,
    "certified": 0,
@@ -153,17 +153,17 @@
    "symbol": "CADCHF",
    "n_members_offered": 48,
    "n_members_built": 19,
-   "cost_frac": 0.0001451515353360421,
+   "cost_frac": 0.00014468172689096554,
    "cell": "CADCHF.ensemble.all",
    "session": "all",
    "train_hours": null,
    "trade_hours": "all (the ensemble family has no hour gate)",
    "lockbox_frac": 0.2,
    "embargo_bars": 24,
-   "dev_end": "2025-05-28 04:00:00+00:00",
+   "dev_end": "2025-05-29 07:00:00+00:00",
    "cost_surface": {
-    "base": 0.0001451515353360421,
-    "fusion_hour_ratio_max": 1.0,
+    "base": 0.00014468172689096554,
+    "fusion_hour_ratio_max": 1.02,
     "ftmo_refused_hours": 1,
     "ftmo_hours_lifted": 23,
     "max_over_base": 2.524
@@ -179,24 +179,24 @@
     "tilt": 4.0
    },
    "selected_key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-   "g_inner": 2.456083,
-   "g_full": 1.401731,
-   "g_best_member": 1.275905,
-   "d_elogw": 0.125826,
+   "g_inner": 2.525936,
+   "g_full": 1.537686,
+   "g_best_member": 1.405815,
+   "d_elogw": 0.131871,
    "n_full": 1100,
-   "t_full": 3.622,
-   "t_deflated": 1.642,
-   "holdout_net": 0.0171056,
+   "t_full": 3.796,
+   "t_deflated": 1.816,
+   "holdout_net": 0.0245545,
    "holdout_n": 293,
-   "net_full": 0.1761688,
+   "net_full": 0.18575672,
    "by_regime": {
     "high_vol": {
-     "n": 636,
-     "net": 0.17561497
+     "n": 635,
+     "net": 0.17848214
     },
     "low_vol": {
-     "n": 464,
-     "net": 0.00055383
+     "n": 465,
+     "net": 0.00727458
     }
    },
    "members": [
@@ -285,17 +285,17 @@
    ],
    "n_members": 8,
    "weights": [
-    4.39712e-05,
-    4.39712e-05,
-    5.13393e-05,
-    0.0001065964,
-    0.0001065964,
-    0.0001214321,
-    0.0001803355,
-    0.0001214321
+    6.1102e-05,
+    6.1102e-05,
+    7.13302e-05,
+    0.0001478585,
+    0.0001478585,
+    0.0001684075,
+    0.000249932,
+    0.0001684075
    ],
    "hold_bars": 4,
-   "threshold": 0.18712952,
+   "threshold": 0.13446281,
    "combiner": {
     "comb": "hrp",
     "hold": 4,
@@ -305,13 +305,12 @@
    },
    "n_exotic_or_cross_inputs": 2,
    "capacity": {
-    "median_ticks_per_bar": 2300.0,
-    "participation_1pct_ticks": 23.0,
+    "median_ticks_per_bar": 2328.0,
+    "participation_1pct_ticks": 23.28,
     "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
    },
    "proposed": true,
-   "proposal_verdict": "ok",
-   "throttled": "changed book; re-proposal waits out REPROPOSE_S"
+   "proposal_verdict": "ok"
   },
   {
    "symbol": "CHFJPY",
@@ -17308,6 +17307,85 @@
    "proposal_verdict": "OOS net <= 0"
   },
   {
+   "symbol": "CADCHF",
+   "n_members_offered": 48,
+   "n_members_built": 19,
+   "cost_frac": 0.00014468172689096554,
+   "cell": "CADCHF.ensemble.all",
+   "session": "all",
+   "train_hours": null,
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-05-29 07:00:00+00:00",
+   "cost_surface": {
+    "base": 0.00014468172689096554,
+    "fusion_hour_ratio_max": 1.02,
+    "ftmo_refused_hours": 1,
+    "ftmo_hours_lifted": 23,
+    "max_over_base": 2.524
+   },
+   "status": "COMBINED",
+   "n_configs": 24,
+   "pbo": 0.1667,
+   "selected": {
+    "comb": "hrp",
+    "hold": 4,
+    "m": 1.0,
+    "kmax": 8,
+    "tilt": 4.0
+   },
+   "selected_key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
+   "g_inner": 2.525936,
+   "g_full": 1.537686,
+   "g_best_member": 1.405815,
+   "d_elogw": 0.131871,
+   "n_full": 1100,
+   "t_full": 3.796,
+   "t_deflated": 1.816,
+   "holdout_net": 0.0245545,
+   "holdout_n": 293,
+   "net_full": 0.18575672,
+   "by_regime": {
+    "high_vol": {
+     "n": 635,
+     "net": 0.17848214
+    },
+    "low_vol": {
+     "n": 465,
+     "net": 0.00727458
+    }
+   },
+   "n_members": 8,
+   "weights": [
+    6.1102e-05,
+    6.1102e-05,
+    7.13302e-05,
+    0.0001478585,
+    0.0001478585,
+    0.0001684075,
+    0.000249932,
+    0.0001684075
+   ],
+   "hold_bars": 4,
+   "threshold": 0.13446281,
+   "combiner": {
+    "comb": "hrp",
+    "hold": 4,
+    "m": 1.0,
+    "kmax": 8,
+    "tilt": 4.0
+   },
+   "n_exotic_or_cross_inputs": 2,
+   "capacity": {
+    "median_ticks_per_bar": 2328.0,
+    "participation_1pct_ticks": 23.28,
+    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
+   },
+   "proposed": true,
+   "proposal_verdict": "ok"
+  },
+  {
    "symbol": "BTCUSD",
    "n_members_offered": 48,
    "n_members_built": 20,
@@ -17462,86 +17540,6 @@
    },
    "proposed": false,
    "proposal_verdict": "inner-fold growth <= 0"
-  },
-  {
-   "symbol": "CADCHF",
-   "n_members_offered": 48,
-   "n_members_built": 19,
-   "cost_frac": 0.0001451515353360421,
-   "cell": "CADCHF.ensemble.all",
-   "session": "all",
-   "train_hours": null,
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-05-28 04:00:00+00:00",
-   "cost_surface": {
-    "base": 0.0001451515353360421,
-    "fusion_hour_ratio_max": 1.0,
-    "ftmo_refused_hours": 1,
-    "ftmo_hours_lifted": 23,
-    "max_over_base": 2.524
-   },
-   "status": "COMBINED",
-   "n_configs": 24,
-   "pbo": 0.1667,
-   "selected": {
-    "comb": "hrp",
-    "hold": 4,
-    "m": 1.0,
-    "kmax": 8,
-    "tilt": 4.0
-   },
-   "selected_key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-   "g_inner": 2.456083,
-   "g_full": 1.401731,
-   "g_best_member": 1.275905,
-   "d_elogw": 0.125826,
-   "n_full": 1100,
-   "t_full": 3.622,
-   "t_deflated": 1.642,
-   "holdout_net": 0.0171056,
-   "holdout_n": 293,
-   "net_full": 0.1761688,
-   "by_regime": {
-    "high_vol": {
-     "n": 636,
-     "net": 0.17561497
-    },
-    "low_vol": {
-     "n": 464,
-     "net": 0.00055383
-    }
-   },
-   "n_members": 8,
-   "weights": [
-    4.39712e-05,
-    4.39712e-05,
-    5.13393e-05,
-    0.0001065964,
-    0.0001065964,
-    0.0001214321,
-    0.0001803355,
-    0.0001214321
-   ],
-   "hold_bars": 4,
-   "threshold": 0.18712952,
-   "combiner": {
-    "comb": "hrp",
-    "hold": 4,
-    "m": 1.0,
-    "kmax": 8,
-    "tilt": 4.0
-   },
-   "n_exotic_or_cross_inputs": 2,
-   "capacity": {
-    "median_ticks_per_bar": 2300.0,
-    "participation_1pct_ticks": 23.0,
-    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
-   },
-   "proposed": true,
-   "proposal_verdict": "ok",
-   "throttled": "changed book; re-proposal waits out REPROPOSE_S"
   },
   {
    "symbol": "NZDUSD",
@@ -18949,11 +18947,11 @@
  "resident": {
   "pid": 24624,
   "started_at": "2026-12-16T08:25:09.057996+00:00",
-  "steps": 3,
-  "proposed_this_process": 0,
+  "steps": 4,
+  "proposed_this_process": 1,
   "priority": "BELOW_NORMAL",
   "duty": {
-   "busy_s": 1369.2,
+   "busy_s": 4038.6,
    "idle_s": 0.0,
    "duty_lifetime": 1.0,
    "duty_last_hour": 1.0,
