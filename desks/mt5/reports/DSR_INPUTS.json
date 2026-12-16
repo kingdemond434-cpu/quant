@@ -2,15 +2,15 @@
  "schema": "dsr_inputs/v1",
  "status": "MEASURED",
  "unmeasured_reason": null,
- "measured_at": "2026-12-16T07:09:09+00:00",
+ "measured_at": "2026-12-16T21:49:07+00:00",
  "max_age_s": 14400,
  "variance": {
   "units": "per-period (daily) Sharpe, not annualised: the units of libs.validation.dsr.expected_max_sharpe",
   "method": "sample variance (ddof=1) of the latest per-period Sharpe (libs.validation.dsr.sharpe_ratio on the development-window daily series, the units expected_max_sharpe takes; not annualised) of every distinct cell judged in the window; no winsorising, floor or shrinkage",
   "window": {
    "days": 30,
-   "start": "2026-11-16T07:09:09+00:00",
-   "end": "2026-12-16T07:09:09+00:00"
+   "start": "2026-11-16T21:49:07+00:00",
+   "end": "2026-12-16T21:49:07+00:00"
   },
   "min_family_n": 30,
   "min_pooled_n": 100,
@@ -1232,16 +1232,13 @@
    {
     "path": "desks/mt5/reports/universal_gates_external.json",
     "role": "latest sweep report harvested into the ledger",
-    "sha256": "1b5318032dfc3ac573c6e26913cbb24abfa1f2ef197efe15e2c87516d40c89cd"
+    "sha256": null
    }
   ],
   "harvest": {
-   "status": "MEASURED",
-   "appended": 3897,
-   "sweep_id": "1b5318032dfc3ac5",
-   "sha256": "1b5318032dfc3ac573c6e26913cbb24abfa1f2ef197efe15e2c87516d40c89cd",
-   "swept_at": "2026-12-16T03:32:34+00:00",
-   "campaign": "external_discoveries"
+   "status": "PENDING",
+   "appended": 0,
+   "why": "published from the existing ledger before this pass's harvest; the pass's final document supersedes it"
   },
   "code": {
    "path": "libs/research/dsr_inputs.py",
@@ -1250,14 +1247,14 @@
   "n": 111648,
   "window": {
    "days": 30,
-   "start": "2026-11-16T07:09:09+00:00",
-   "end": "2026-12-16T07:09:09+00:00"
+   "start": "2026-11-16T21:49:07+00:00",
+   "end": "2026-12-16T21:49:07+00:00"
   },
   "method": {
    "variance": "sample variance (ddof=1) of the latest per-period Sharpe (libs.validation.dsr.sharpe_ratio on the development-window daily series, the units expected_max_sharpe takes; not annualised) of every distinct cell judged in the window; no winsorising, floor or shrinkage",
    "effective_trials": "lifetime per family: sum over distinct judged cells of rho = n_effective / n_raw of the judge's own correlation census (null-calibrated participation ratio of the eigenvalues of the sweep's daily-return correlation matrix) for the sweep that first judged the cell, 1.0 when that census was unmeasurable; ceil, floored at the family's distinct symbols, capped at its distinct cells"
   },
-  "timestamp": "2026-12-16T07:09:09+00:00"
+  "timestamp": "2026-12-16T21:49:07+00:00"
  },
- "content_sha256": "5883efd1f08afe38eaa03173bc441b4768e128f0bcb82e687ec0e3ae7ab70a0e"
+ "content_sha256": "f53f39bc3856bb6d0b495741d67773e4855958d8b41673e1e29102294a49b3c1"
 }
