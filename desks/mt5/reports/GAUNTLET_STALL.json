@@ -1,350 +1,32 @@
 {
  "reason": "died_unrecorded",
- "detail": "sweep pid 5576 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 108s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it could record why",
- "stalled_utc": "2026-12-08T17:15:39+00:00",
- "pid": 5576,
+ "detail": "sweep pid 15416 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 6042s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it could record why",
+ "stalled_utc": "2026-12-14T17:59:52+00:00",
+ "pid": 15416,
  "phase": "plan",
  "shard": null,
  "last_progress": {
-  "beat_utc": "2026-12-08T17:13:51+00:00",
+  "beat_utc": "2026-12-14T16:19:09+00:00",
   "phase": "plan",
-  "phase_elapsed_s": 949.4,
+  "phase_elapsed_s": 4812.9,
   "shards": {},
   "tree": {
-   "procs": 1,
-   "rss_mb": 8949.5,
-   "cpu_s": 839.0
+   "procs": 4,
+   "rss_mb": 7242.7,
+   "cpu_s": 5578.3
   },
-  "last_progress_utc": "2026-12-08T17:13:51+00:00",
+  "last_progress_utc": "2026-12-14T16:19:09+00:00",
   "idle_s": 0.0
  },
  "wall_profile": null,
  "counts_toward_widening": false,
- "lost_s": 963.0,
+ "lost_s": 4830.0,
  "kill": null,
  "restored_from_merge_snapshot": [],
  "lock": "LOCKED",
  "unlocked_writes": 0,
  "consecutive": 0,
  "history": [
-  {
-   "status": "STALLED",
-   "reason": "died_unrecorded",
-   "detail": "sweep pid 16160 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 58861s old in phase build_shards: it was killed from outside (OOM, reboot, hand kill) before it could record why",
-   "stalled_utc": "2026-11-12T11:26:07+00:00",
-   "pid": 16160,
-   "phase": "build_shards",
-   "shard": null,
-   "last_progress": {
-    "beat_utc": "2026-11-11T19:05:07+00:00",
-    "phase": "build_shards",
-    "phase_elapsed_s": 3252.4,
-    "shards": {
-     "phase": "build",
-     "total": 15,
-     "done": 9,
-     "failed": 15,
-     "running": 1,
-     "stalled": 0,
-     "slow": 0,
-     "retrying": 16,
-     "shard_slow_s": 42781.5,
-     "shard_idle_kill_s": 1800.0,
-     "wave_started_utc": "2026-11-11T18:10:55+00:00"
-    },
-    "tree": {
-     "procs": 3,
-     "rss_mb": 1252.0,
-     "cpu_s": 2236.0
-    },
-    "last_progress_utc": "2026-11-11T19:05:07+00:00",
-    "idle_s": 0.0
-   },
-   "counts_toward_widening": false,
-   "lost_s": 12683.0,
-   "kill": null,
-   "restored_from_merge_snapshot": []
-  },
-  {
-   "status": "STALLED",
-   "reason": "resident_kill",
-   "detail": "sweep pid 20396: its whole tree burned < 0.02 core for 2401s (> 2400s), measured by the resident",
-   "stalled_utc": "2026-11-13T10:07:15+00:00",
-   "pid": 20396,
-   "phase": null,
-   "shard": null,
-   "last_progress": {},
-   "counts_toward_widening": true,
-   "lost_s": 17841.6,
-   "kill": {
-    "killed": 2,
-    "orphans": [],
-    "wall_s": 1.28
-   },
-   "restored_from_merge_snapshot": []
-  },
-  {
-   "status": "STALLED",
-   "reason": "died_unrecorded",
-   "detail": "sweep pid 27040 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 2471s old in phase collect_and_cut: it was killed from outside (OOM, reboot, hand kill) before it could record why",
-   "stalled_utc": "2026-11-13T10:07:37+00:00",
-   "pid": 27040,
-   "phase": "collect_and_cut",
-   "shard": null,
-   "last_progress": {
-    "beat_utc": "2026-11-13T09:26:27+00:00",
-    "phase": "collect_and_cut",
-    "phase_elapsed_s": 21.3,
-    "shards": {
-     "phase": "build",
-     "total": 15,
-     "done": 15,
-     "failed": 0,
-     "running": 0,
-     "stalled": 0,
-     "slow": 0,
-     "retrying": 0,
-     "shard_slow_s": 42781.5,
-     "shard_idle_kill_s": 1800.0,
-     "wave_started_utc": "2026-11-13T08:52:44+00:00"
-    },
-    "tree": {
-     "procs": 1,
-     "rss_mb": 380.0,
-     "cpu_s": 3116.9
-    },
-    "last_progress_utc": "2026-11-13T09:26:27+00:00",
-    "idle_s": 0.0
-   },
-   "counts_toward_widening": false,
-   "lost_s": 15396.0,
-   "kill": null,
-   "restored_from_merge_snapshot": []
-  },
-  {
-   "status": "STALLED",
-   "reason": "died_unrecorded",
-   "detail": "sweep pid 32172 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 586s old in phase build_shards: it was killed from outside (OOM, reboot, hand kill) before it could record why",
-   "stalled_utc": "2026-11-16T18:21:07+00:00",
-   "pid": 32172,
-   "phase": "build_shards",
-   "shard": null,
-   "last_progress": {
-    "beat_utc": "2026-11-16T18:11:21+00:00",
-    "phase": "build_shards",
-    "phase_elapsed_s": 2583.7,
-    "shards": {
-     "phase": "build",
-     "total": 15,
-     "done": 6,
-     "failed": 9,
-     "running": 8,
-     "stalled": 0,
-     "slow": 0,
-     "retrying": 9,
-     "shard_slow_s": 42781.5,
-     "shard_idle_kill_s": 1800.0,
-     "wave_started_utc": "2026-11-16T17:28:17+00:00"
-    },
-    "tree": {
-     "procs": 17,
-     "rss_mb": 9775.4,
-     "cpu_s": 7249.0
-    },
-    "last_progress_utc": "2026-11-16T18:11:21+00:00",
-    "idle_s": 0.0
-   },
-   "counts_toward_widening": false,
-   "lost_s": 32406.0,
-   "kill": null,
-   "restored_from_merge_snapshot": []
-  },
-  {
-   "status": "STALLED",
-   "reason": "resident_kill",
-   "detail": "sweep pid 8032: its whole tree burned < 0.02 core for 2401s (> 2400s), measured by the resident",
-   "stalled_utc": "2026-11-20T03:39:31+00:00",
-   "pid": 8032,
-   "phase": null,
-   "shard": null,
-   "last_progress": {},
-   "counts_toward_widening": true,
-   "lost_s": 43049.2,
-   "kill": {
-    "killed": 2,
-    "orphans": [],
-    "wall_s": 1.41
-   },
-   "restored_from_merge_snapshot": []
-  },
-  {
-   "status": "STALLED",
-   "reason": "died_unrecorded",
-   "detail": "sweep pid 9748 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 4301s old in phase merge_and_publish: it was killed from outside (OOM, reboot, hand kill) before it could record why",
-   "stalled_utc": "2026-11-20T03:39:53+00:00",
-   "pid": 9748,
-   "phase": "merge_and_publish",
-   "shard": null,
-   "last_progress": {
-    "beat_utc": "2026-11-20T02:28:13+00:00",
-    "phase": "merge_and_publish",
-    "phase_elapsed_s": 12529.3,
-    "shards": {
-     "phase": "rule",
-     "total": 15,
-     "done": 15,
-     "failed": 0,
-     "running": 0,
-     "stalled": 0,
-     "slow": 0,
-     "retrying": 0,
-     "shard_slow_s": 1800.0,
-     "shard_idle_kill_s": 1800.0,
-     "wave_started_utc": "2026-11-19T22:53:19+00:00"
-    },
-    "tree": {
-     "procs": 1,
-     "rss_mb": 766.9,
-     "cpu_s": 6194.1
-    },
-    "last_progress_utc": "2026-11-20T02:28:13+00:00",
-    "idle_s": 0.0
-   },
-   "counts_toward_widening": false,
-   "lost_s": 38772.0,
-   "kill": null,
-   "restored_from_merge_snapshot": []
-  },
-  {
-   "status": "STALLED",
-   "reason": "died_unrecorded",
-   "detail": "sweep pid 12808 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 1365s old in phase build_shards: it was killed from outside (OOM, reboot, hand kill) before it could record why",
-   "stalled_utc": "2026-11-22T08:06:05+00:00",
-   "pid": 12808,
-   "phase": "build_shards",
-   "shard": null,
-   "last_progress": {
-    "beat_utc": "2026-11-22T07:43:20+00:00",
-    "phase": "build_shards",
-    "phase_elapsed_s": 2374.3,
-    "shards": {
-     "phase": "build",
-     "total": 18,
-     "done": 0,
-     "failed": 1,
-     "running": 12,
-     "stalled": 0,
-     "slow": 0,
-     "retrying": 0,
-     "shard_slow_s": 42781.5,
-     "shard_idle_kill_s": 1800.0,
-     "wave_started_utc": "2026-11-22T07:03:46+00:00"
-    },
-    "tree": {
-     "procs": 25,
-     "rss_mb": 26876.4,
-     "cpu_s": 20764.8
-    },
-    "last_progress_utc": "2026-11-22T07:43:20+00:00",
-    "idle_s": 0.0
-   },
-   "counts_toward_widening": false,
-   "lost_s": 10422.0,
-   "kill": null,
-   "restored_from_merge_snapshot": []
-  },
-  {
-   "status": "STALLED",
-   "reason": "died_unrecorded",
-   "detail": "sweep pid 13792 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 1344s old in phase merge_and_publish: it was killed from outside (OOM, reboot, hand kill) before it could record why",
-   "stalled_utc": "2026-11-23T18:11:09+00:00",
-   "pid": 13792,
-   "phase": "merge_and_publish",
-   "shard": null,
-   "last_progress": {
-    "beat_utc": "2026-11-23T17:48:45+00:00",
-    "phase": "merge_and_publish",
-    "phase_elapsed_s": 13571.5,
-    "shards": {
-     "phase": "rule",
-     "total": 15,
-     "done": 15,
-     "failed": 0,
-     "running": 0,
-     "stalled": 0,
-     "slow": 0,
-     "retrying": 0,
-     "shard_slow_s": 1800.0,
-     "shard_idle_kill_s": 1800.0,
-     "wave_started_utc": "2026-11-23T13:54:55+00:00"
-    },
-    "tree": {
-     "procs": 1,
-     "rss_mb": 4308.2,
-     "cpu_s": 8069.6
-    },
-    "last_progress_utc": "2026-11-23T17:48:45+00:00",
-    "idle_s": 0.0
-   },
-   "counts_toward_widening": false,
-   "lost_s": 64309.0,
-   "kill": null,
-   "restored_from_merge_snapshot": []
-  },
-  {
-   "status": "STALLED",
-   "reason": "died_unrecorded",
-   "detail": "sweep pid 26252 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 1341s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it could record why",
-   "stalled_utc": "2026-12-02T23:18:27+00:00",
-   "pid": 26252,
-   "phase": "plan",
-   "shard": null,
-   "last_progress": {
-    "beat_utc": "2026-12-02T22:56:05+00:00",
-    "phase": "plan",
-    "phase_elapsed_s": 11559.8,
-    "shards": {},
-    "tree": {
-     "procs": 1,
-     "rss_mb": 10.3,
-     "cpu_s": 834.7
-    },
-    "last_progress_utc": "2026-12-02T22:56:05+00:00",
-    "idle_s": 0.0
-   },
-   "wall_profile": null,
-   "counts_toward_widening": false,
-   "lost_s": 11571.0,
-   "kill": null,
-   "restored_from_merge_snapshot": []
-  },
-  {
-   "status": "STALLED",
-   "reason": "died_unrecorded",
-   "detail": "sweep pid 27424 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 247s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it could record why",
-   "stalled_utc": "2026-12-03T00:06:14+00:00",
-   "pid": 27424,
-   "phase": "plan",
-   "shard": null,
-   "last_progress": {
-    "beat_utc": "2026-12-03T00:02:07+00:00",
-    "phase": "plan",
-    "phase_elapsed_s": 1381.3,
-    "shards": {},
-    "tree": {
-     "procs": 1,
-     "rss_mb": 325.8,
-     "cpu_s": 273.7
-    },
-    "last_progress_utc": "2026-12-03T00:02:07+00:00",
-    "idle_s": 0.0
-   },
-   "wall_profile": null,
-   "counts_toward_widening": false,
-   "lost_s": 1401.0,
-   "kill": null,
-   "restored_from_merge_snapshot": []
-  },
   {
    "status": "STALLED",
    "reason": "resident_kill",
@@ -675,6 +357,312 @@
    "lost_s": 963.0,
    "kill": null,
    "restored_from_merge_snapshot": []
+  },
+  {
+   "status": "STALLED",
+   "reason": "died_unrecorded",
+   "detail": "sweep pid 77536 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 47s old in phase build_shards: it was killed from outside (OOM, reboot, hand kill) before it could record why",
+   "stalled_utc": "2026-12-10T15:53:52+00:00",
+   "pid": 77536,
+   "phase": "build_shards",
+   "shard": null,
+   "last_progress": {
+    "beat_utc": "2026-12-10T15:53:05+00:00",
+    "phase": "build_shards",
+    "phase_elapsed_s": 587.3,
+    "shards": {
+     "phase": "build",
+     "total": 8,
+     "done": 0,
+     "failed": 0,
+     "running": 2,
+     "stalled": 0,
+     "slow": 0,
+     "retrying": 0,
+     "shard_slow_s": 42781.5,
+     "shard_idle_kill_s": 1800.0,
+     "wave_started_utc": "2026-12-10T15:43:18+00:00"
+    },
+    "tree": {
+     "procs": 8,
+     "rss_mb": 8792.2,
+     "cpu_s": 9484.2
+    },
+    "last_progress_utc": "2026-12-10T15:53:05+00:00",
+    "idle_s": 0.0
+   },
+   "wall_profile": null,
+   "counts_toward_widening": false,
+   "lost_s": 8866.0,
+   "kill": null,
+   "restored_from_merge_snapshot": []
+  },
+  {
+   "status": "STALLED",
+   "reason": "died_unrecorded",
+   "detail": "sweep pid 89632 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 66s old in phase build_shards: it was killed from outside (OOM, reboot, hand kill) before it could record why",
+   "stalled_utc": "2026-12-10T22:41:05+00:00",
+   "pid": 89632,
+   "phase": "build_shards",
+   "shard": null,
+   "last_progress": {
+    "beat_utc": "2026-12-10T22:40:00+00:00",
+    "phase": "build_shards",
+    "phase_elapsed_s": 368.6,
+    "shards": {
+     "phase": "build",
+     "total": 15,
+     "done": 0,
+     "failed": 0,
+     "running": 1,
+     "stalled": 0,
+     "slow": 0,
+     "retrying": 0,
+     "shard_slow_s": 42781.5,
+     "shard_idle_kill_s": 1800.0,
+     "wave_started_utc": "2026-12-10T22:33:53+00:00"
+    },
+    "tree": {
+     "procs": 6,
+     "rss_mb": 8347.1,
+     "cpu_s": 8812.0
+    },
+    "last_progress_utc": "2026-12-10T22:40:00+00:00",
+    "idle_s": 0.0
+   },
+   "wall_profile": null,
+   "counts_toward_widening": false,
+   "lost_s": 8040.0,
+   "kill": null,
+   "restored_from_merge_snapshot": []
+  },
+  {
+   "status": "STALLED",
+   "reason": "died_unrecorded",
+   "detail": "sweep pid 65044 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 55s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it could record why",
+   "stalled_utc": "2026-12-11T02:51:02+00:00",
+   "pid": 65044,
+   "phase": "plan",
+   "shard": null,
+   "last_progress": {
+    "beat_utc": "2026-12-11T02:50:08+00:00",
+    "phase": "plan",
+    "phase_elapsed_s": 2708.2,
+    "shards": {},
+    "tree": {
+     "procs": 4,
+     "rss_mb": 5919.9,
+     "cpu_s": 2960.8
+    },
+    "last_progress_utc": "2026-12-11T02:50:08+00:00",
+    "idle_s": 0.0
+   },
+   "wall_profile": null,
+   "counts_toward_widening": false,
+   "lost_s": 2739.0,
+   "kill": null,
+   "restored_from_merge_snapshot": []
+  },
+  {
+   "status": "STALLED",
+   "reason": "died_unrecorded",
+   "detail": "sweep pid 88500 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 71s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it could record why",
+   "stalled_utc": "2026-12-11T04:36:14+00:00",
+   "pid": 88500,
+   "phase": "plan",
+   "shard": null,
+   "last_progress": {
+    "beat_utc": "2026-12-11T04:35:03+00:00",
+    "phase": "plan",
+    "phase_elapsed_s": 6241.1,
+    "shards": {},
+    "tree": {
+     "procs": 4,
+     "rss_mb": 5560.8,
+     "cpu_s": 6528.1
+    },
+    "last_progress_utc": "2026-12-11T04:35:03+00:00",
+    "idle_s": 0.0
+   },
+   "wall_profile": null,
+   "counts_toward_widening": false,
+   "lost_s": 6262.0,
+   "kill": null,
+   "restored_from_merge_snapshot": []
+  },
+  {
+   "status": "STALLED",
+   "reason": "died_unrecorded",
+   "detail": "sweep pid 11216 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 121s old in phase build_shards: it was killed from outside (OOM, reboot, hand kill) before it could record why",
+   "stalled_utc": "2026-12-11T07:46:44+00:00",
+   "pid": 11216,
+   "phase": "build_shards",
+   "shard": null,
+   "last_progress": {
+    "beat_utc": "2026-12-11T07:44:43+00:00",
+    "phase": "build_shards",
+    "phase_elapsed_s": 3014.7,
+    "shards": {
+     "phase": "build",
+     "total": 12,
+     "done": 0,
+     "failed": 0,
+     "running": 4,
+     "stalled": 0,
+     "slow": 0,
+     "retrying": 0,
+     "shard_slow_s": 42781.5,
+     "shard_idle_kill_s": 1800.0,
+     "wave_started_utc": "2026-12-11T06:54:34+00:00"
+    },
+    "tree": {
+     "procs": 12,
+     "rss_mb": 18048.9,
+     "cpu_s": 16947.6
+    },
+    "last_progress_utc": "2026-12-11T07:44:43+00:00",
+    "idle_s": 0.0
+   },
+   "wall_profile": null,
+   "counts_toward_widening": false,
+   "lost_s": 11335.0,
+   "kill": null,
+   "restored_from_merge_snapshot": []
+  },
+  {
+   "status": "STALLED",
+   "reason": "died_unrecorded",
+   "detail": "sweep pid 62196 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 20642s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it could record why",
+   "stalled_utc": "2026-12-12T09:57:19+00:00",
+   "pid": 62196,
+   "phase": "plan",
+   "shard": null,
+   "last_progress": {
+    "beat_utc": "2026-12-12T04:13:17+00:00",
+    "phase": "plan",
+    "phase_elapsed_s": 5335.9,
+    "shards": {},
+    "tree": {
+     "procs": 4,
+     "rss_mb": 6769.3,
+     "cpu_s": 6289.5
+    },
+    "last_progress_utc": "2026-12-12T04:13:17+00:00",
+    "idle_s": 0.0
+   },
+   "wall_profile": null,
+   "counts_toward_widening": false,
+   "lost_s": 5347.0,
+   "kill": null,
+   "restored_from_merge_snapshot": []
+  },
+  {
+   "status": "STALLED",
+   "reason": "died_unrecorded",
+   "detail": "sweep pid 13060 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 101s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it could record why",
+   "stalled_utc": "2026-12-12T12:00:09+00:00",
+   "pid": 13060,
+   "phase": "plan",
+   "shard": null,
+   "last_progress": {
+    "beat_utc": "2026-12-12T11:58:29+00:00",
+    "phase": "plan",
+    "phase_elapsed_s": 7270.3,
+    "shards": {},
+    "tree": {
+     "procs": 4,
+     "rss_mb": 7294.8,
+     "cpu_s": 7460.2
+    },
+    "last_progress_utc": "2026-12-12T11:58:29+00:00",
+    "idle_s": 0.0
+   },
+   "wall_profile": null,
+   "counts_toward_widening": false,
+   "lost_s": 7276.0,
+   "kill": null,
+   "restored_from_merge_snapshot": []
+  },
+  {
+   "status": "STALLED",
+   "reason": "died_unrecorded",
+   "detail": "sweep pid 22300 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 1235s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it could record why",
+   "stalled_utc": "2026-12-12T20:10:30+00:00",
+   "pid": 22300,
+   "phase": "plan",
+   "shard": null,
+   "last_progress": {
+    "beat_utc": "2026-12-12T19:49:56+00:00",
+    "phase": "plan",
+    "phase_elapsed_s": 7796.3,
+    "shards": {},
+    "tree": {
+     "procs": 4,
+     "rss_mb": 6922.2,
+     "cpu_s": 9146.4
+    },
+    "last_progress_utc": "2026-12-12T19:49:56+00:00",
+    "idle_s": 0.0
+   },
+   "wall_profile": null,
+   "counts_toward_widening": false,
+   "lost_s": 7812.0,
+   "kill": null,
+   "restored_from_merge_snapshot": []
+  },
+  {
+   "status": "STALLED",
+   "reason": "died_unrecorded",
+   "detail": "sweep pid 12120 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 54s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it could record why",
+   "stalled_utc": "2026-12-12T21:07:28+00:00",
+   "pid": 12120,
+   "phase": "plan",
+   "shard": null,
+   "last_progress": {
+    "beat_utc": "2026-12-12T21:06:35+00:00",
+    "phase": "plan",
+    "phase_elapsed_s": 3364.7,
+    "shards": {},
+    "tree": {
+     "procs": 4,
+     "rss_mb": 4425.6,
+     "cpu_s": 3656.7
+    },
+    "last_progress_utc": "2026-12-12T21:06:35+00:00",
+    "idle_s": 0.0
+   },
+   "wall_profile": null,
+   "counts_toward_widening": false,
+   "lost_s": 3371.0,
+   "kill": null,
+   "restored_from_merge_snapshot": []
+  },
+  {
+   "status": "STALLED",
+   "reason": "died_unrecorded",
+   "detail": "sweep pid 15416 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 6042s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it could record why",
+   "stalled_utc": "2026-12-14T17:59:52+00:00",
+   "pid": 15416,
+   "phase": "plan",
+   "shard": null,
+   "last_progress": {
+    "beat_utc": "2026-12-14T16:19:09+00:00",
+    "phase": "plan",
+    "phase_elapsed_s": 4812.9,
+    "shards": {},
+    "tree": {
+     "procs": 4,
+     "rss_mb": 7242.7,
+     "cpu_s": 5578.3
+    },
+    "last_progress_utc": "2026-12-14T16:19:09+00:00",
+    "idle_s": 0.0
+   },
+   "wall_profile": null,
+   "counts_toward_widening": false,
+   "lost_s": 4830.0,
+   "kill": null,
+   "restored_from_merge_snapshot": []
   }
  ],
  "missed_growth": [
@@ -917,9 +905,129 @@
    "reason": "died_unrecorded",
    "lost_s": 963.0,
    "why": "sweep pid 5576 died_unrecorded: sweep pid 5576 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 108s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it c. Every unfinished shard is re-planned by the next sweep, so this wall bought no verdict; its E[log W] price is not measured"
+  },
+  {
+   "day": "2026-12-10",
+   "at": "2026-12-10T15:53:52+00:00",
+   "rail": "gauntlet_watchdog",
+   "kind": "opportunity_cost",
+   "value": null,
+   "verdict": "UNMEASURED",
+   "units": "judge wall-seconds discarded",
+   "reason": "died_unrecorded",
+   "lost_s": 8866.0,
+   "why": "sweep pid 77536 died_unrecorded: sweep pid 77536 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 47s old in phase build_shards: it was killed from outside (OOM, reboot, hand kill) bef. Every unfinished shard is re-planned by the next sweep, so this wall bought no verdict; its E[log W] price is not measured"
+  },
+  {
+   "day": "2026-12-10",
+   "at": "2026-12-10T22:41:05+00:00",
+   "rail": "gauntlet_watchdog",
+   "kind": "opportunity_cost",
+   "value": null,
+   "verdict": "UNMEASURED",
+   "units": "judge wall-seconds discarded",
+   "reason": "died_unrecorded",
+   "lost_s": 8040.0,
+   "why": "sweep pid 89632 died_unrecorded: sweep pid 89632 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 66s old in phase build_shards: it was killed from outside (OOM, reboot, hand kill) bef. Every unfinished shard is re-planned by the next sweep, so this wall bought no verdict; its E[log W] price is not measured"
+  },
+  {
+   "day": "2026-12-11",
+   "at": "2026-12-11T02:51:02+00:00",
+   "rail": "gauntlet_watchdog",
+   "kind": "opportunity_cost",
+   "value": null,
+   "verdict": "UNMEASURED",
+   "units": "judge wall-seconds discarded",
+   "reason": "died_unrecorded",
+   "lost_s": 2739.0,
+   "why": "sweep pid 65044 died_unrecorded: sweep pid 65044 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 55s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it c. Every unfinished shard is re-planned by the next sweep, so this wall bought no verdict; its E[log W] price is not measured"
+  },
+  {
+   "day": "2026-12-11",
+   "at": "2026-12-11T04:36:14+00:00",
+   "rail": "gauntlet_watchdog",
+   "kind": "opportunity_cost",
+   "value": null,
+   "verdict": "UNMEASURED",
+   "units": "judge wall-seconds discarded",
+   "reason": "died_unrecorded",
+   "lost_s": 6262.0,
+   "why": "sweep pid 88500 died_unrecorded: sweep pid 88500 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 71s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it c. Every unfinished shard is re-planned by the next sweep, so this wall bought no verdict; its E[log W] price is not measured"
+  },
+  {
+   "day": "2026-12-11",
+   "at": "2026-12-11T07:46:44+00:00",
+   "rail": "gauntlet_watchdog",
+   "kind": "opportunity_cost",
+   "value": null,
+   "verdict": "UNMEASURED",
+   "units": "judge wall-seconds discarded",
+   "reason": "died_unrecorded",
+   "lost_s": 11335.0,
+   "why": "sweep pid 11216 died_unrecorded: sweep pid 11216 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 121s old in phase build_shards: it was killed from outside (OOM, reboot, hand kill) be. Every unfinished shard is re-planned by the next sweep, so this wall bought no verdict; its E[log W] price is not measured"
+  },
+  {
+   "day": "2026-12-12",
+   "at": "2026-12-12T09:57:19+00:00",
+   "rail": "gauntlet_watchdog",
+   "kind": "opportunity_cost",
+   "value": null,
+   "verdict": "UNMEASURED",
+   "units": "judge wall-seconds discarded",
+   "reason": "died_unrecorded",
+   "lost_s": 5347.0,
+   "why": "sweep pid 62196 died_unrecorded: sweep pid 62196 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 20642s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before i. Every unfinished shard is re-planned by the next sweep, so this wall bought no verdict; its E[log W] price is not measured"
+  },
+  {
+   "day": "2026-12-12",
+   "at": "2026-12-12T12:00:09+00:00",
+   "rail": "gauntlet_watchdog",
+   "kind": "opportunity_cost",
+   "value": null,
+   "verdict": "UNMEASURED",
+   "units": "judge wall-seconds discarded",
+   "reason": "died_unrecorded",
+   "lost_s": 7276.0,
+   "why": "sweep pid 13060 died_unrecorded: sweep pid 13060 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 101s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it . Every unfinished shard is re-planned by the next sweep, so this wall bought no verdict; its E[log W] price is not measured"
+  },
+  {
+   "day": "2026-12-12",
+   "at": "2026-12-12T20:10:30+00:00",
+   "rail": "gauntlet_watchdog",
+   "kind": "opportunity_cost",
+   "value": null,
+   "verdict": "UNMEASURED",
+   "units": "judge wall-seconds discarded",
+   "reason": "died_unrecorded",
+   "lost_s": 7812.0,
+   "why": "sweep pid 22300 died_unrecorded: sweep pid 22300 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 1235s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it. Every unfinished shard is re-planned by the next sweep, so this wall bought no verdict; its E[log W] price is not measured"
+  },
+  {
+   "day": "2026-12-12",
+   "at": "2026-12-12T21:07:28+00:00",
+   "rail": "gauntlet_watchdog",
+   "kind": "opportunity_cost",
+   "value": null,
+   "verdict": "UNMEASURED",
+   "units": "judge wall-seconds discarded",
+   "reason": "died_unrecorded",
+   "lost_s": 3371.0,
+   "why": "sweep pid 12120 died_unrecorded: sweep pid 12120 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 54s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it c. Every unfinished shard is re-planned by the next sweep, so this wall bought no verdict; its E[log W] price is not measured"
+  },
+  {
+   "day": "2026-12-14",
+   "at": "2026-12-14T17:59:52+00:00",
+   "rail": "gauntlet_watchdog",
+   "kind": "opportunity_cost",
+   "value": null,
+   "verdict": "UNMEASURED",
+   "units": "judge wall-seconds discarded",
+   "reason": "died_unrecorded",
+   "lost_s": 4830.0,
+   "why": "sweep pid 15416 died_unrecorded: sweep pid 15416 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 6042s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it. Every unfinished shard is re-planned by the next sweep, so this wall bought no verdict; its E[log W] price is not measured"
   }
  ],
- "last_clear_utc": "2026-12-10T05:55:42+00:00",
+ "last_clear_utc": "2026-12-16T07:55:43+00:00",
  "next_run": "starts fresh: the sealed protocol re-plans every unfinished shard's cells; nothing from the stalled run was marked judged",
  "status": "CLEAR"
 }

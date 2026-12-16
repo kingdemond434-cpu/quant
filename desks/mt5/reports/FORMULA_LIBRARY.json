@@ -1,6 +1,6 @@
 {
  "source": "formula_library",
- "generated_at": "2026-12-10T05:23:38+00:00",
+ "generated_at": "2026-12-16T07:51:39+00:00",
  "dry_run": false,
  "budget_s": 480.0,
  "family": "formula",
@@ -687,8 +687,8 @@
  },
  "bound": {
   "new_cells_per_pass": 500,
-  "judge_intake": 97,
-  "judge_intake_basis": "JUDGE_COVERAGE.json families.formula.quota = 97 at 2026-12-10T02:07:19+00:00",
+  "judge_intake": 114,
+  "judge_intake_basis": "JUDGE_COVERAGE.json families.formula.quota = 114 at 2026-12-15T20:20:01+00:00",
   "floor": 500,
   "rule": "max(judge's measured formula intake, floor): never below what the judge accepts"
  },
@@ -713,21 +713,21 @@
   "new_by_library": {},
   "unevaluable_by_reason": {},
   "symbols_with_new_cells": [],
-  "stop": "deadline_reserve",
-  "cursor_from": "fl_2acc827787a63f0681eb3e4e",
-  "cursor_to": "fl_2acc827787a63f0681eb3e4e",
+  "stop": "budget_spent",
+  "cursor_from": "fl_2aebdb05d7f3cbb154a97100",
+  "cursor_to": "fl_2aebdb05d7f3cbb154a97100",
   "donate_chunk": 100,
-  "chunk_s": 393.6,
+  "chunk_s": 257.9,
   "rule": "every donated cell is charged as a trial once, through family_donation's per-family tests_run (post chart x session expansion); a cell already in its ledger is skipped, never re-offered and never charged twice"
  },
  "donation": {},
  "trials_charged": 0,
  "charged_by_library": {
   "alpha101": 721,
-  "alpha158": 4119,
-  "gtja191": 3443
+  "alpha158": 4127,
+  "gtja191": 3455
  },
- "seconds": 8.3,
+ "seconds": 809.1,
  "volume_proxy": "every formula reading VOLUME/$volume reads the broker's TICK count (Fusion publishes no exchange volume); the cell's lineage carries volume_proxy='tick'",
  "live_yield": "UNMEASURED until the gauntlet judges the donated cells on the box's own bars"
 }

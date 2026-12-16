@@ -1,17 +1,17 @@
 {
- "merged_at": "2026-12-10T00:46:31+00:00",
+ "merged_at": "2026-12-15T12:51:36+00:00",
  "pipeline_started_at": null,
  "per_source": {
-  "external_backtest_results.json": 842,
-  "miner_candidates.json": 82382,
+  "external_backtest_results.json": 2031,
+  "miner_candidates.json": 417984,
   "edge_search_results.json": 0,
-  "orthogonal_candidates.json": 2,
+  "orthogonal_candidates.json": 0,
   "coverage_search_results.json": 0,
   "moat_candidates.json": 0,
   "requeue_named.json": 1285,
-  "deepened_candidates.json": 429,
-  "local_candidates.json": 3901,
-  "alpha_registry.sqlite": 1026405
+  "deepened_candidates.json": 489,
+  "local_candidates.json": 3921,
+  "alpha_registry.sqlite": 1325341
  },
  "source_state": {
   "external_backtest_results.json": "FRESH",
@@ -25,158 +25,160 @@
   "local_candidates.json": "FRESH",
   "alpha_registry.sqlite": "MEASURED"
  },
- "total": 1975286,
+ "total": 3664732,
  "fresh_intake_stamps": {},
  "alpha_registry": {
   "source": "moat_registry",
   "status": "MEASURED",
-  "candidates": 2717015,
-  "fed": 2717015,
+  "candidates": 3095840,
+  "fed": 3095840,
   "refused_unstamped": 0,
   "refusals": [],
-  "merged_new": 1026405,
-  "recovered_unstamped_identity": 342
+  "merged_new": 1325341,
+  "recovered_unstamped_identity": 499
  },
  "input_descendants": {
-  "at": "2026-12-10T00:46:31+00:00",
+  "at": "2026-12-15T12:51:36+00:00",
   "version": "family-input-descendant-v1",
-  "targets": 59637,
-  "created": 37584,
-  "already_present": 22053,
+  "targets": 132047,
+  "created": 3046,
+  "already_present": 129001,
   "unresolved": 0,
   "unresolved_by_reason": {},
   "input_selection": {
-   "unique_selections": 3542,
-   "cache_hits": 56095,
+   "unique_selections": 3860,
+   "cache_hits": 128187,
    "basis": "one context/meta snapshot per pass; only added legs cached"
   },
   "status": "APPLIED"
  },
  "families": {
-  "adx_channel_hybrid": 6366,
-  "alt_conditioned": 747,
-  "alt_series_momentum": 858,
-  "analog_knn": 2202,
-  "analyst_cross_market_lead": 334,
-  "asia_momentum": 13662,
-  "calendar_month": 8009,
-  "carry": 13029,
-  "carry_risk_off": 9404,
-  "clock_transition": 47220,
-  "coint_pairs": 2585,
-  "comex_settlement": 5387,
-  "conditioning_model": 148,
-  "correlation_regime": 32893,
-  "cot_change_fade": 577,
-  "cot_change_momentum": 662,
-  "cot_comm_follow": 530,
-  "cot_net_fade": 534,
-  "cot_positioning": 901,
-  "crisis_only_class_defensive": 2540,
-  "cross_asset_residual": 179308,
-  "cross_sectional_class_carry": 568,
-  "cross_sectional_class_hf_moment": 2404,
-  "cross_sectional_class_low_vol": 7945,
-  "cross_sectional_class_ltr": 1167,
-  "cross_sectional_class_momentum": 4874,
-  "cross_sectional_class_reversal": 11983,
-  "cross_sectional_class_value": 5006,
-  "dav_abc_structure": 2104,
-  "dav_bb_meanrev": 1815,
-  "dav_breakout_fakeout": 1980,
-  "dav_ema_trend_pullback": 969,
-  "dav_fakeout_reverse": 1384,
-  "dav_hull_trend": 2155,
-  "dav_keltner_break": 2146,
-  "dav_macd_qqe": 2155,
-  "dav_momentum_cont": 2152,
-  "dav_range_filter_adx": 8762,
-  "dav_rsi_div_rev": 1924,
-  "dav_squeeze_expansion": 1861,
-  "dav_supertrend_trail": 2110,
-  "dav_t3_trend": 2063,
-  "dow_effect": 5486,
-  "drawdown_conditional": 11385,
-  "engulfing_reversal": 11700,
-  "ensemble": 4183,
-  "entry_conditioned": 10659,
-  "equity_gap_breadth": 951,
-  "event_reaction": 6968,
-  "execution_state": 31908,
-  "exit_operated": 20702,
-  "exogenous_conditioner": 193536,
-  "failed_breakout": 12369,
-  "forced_flow": 6804,
-  "formula": 483877,
-  "fx_fixing_reversal": 15501,
-  "gbm_classifier": 2099,
-  "ge_strategy": 1256,
-  "generic": 1794,
-  "gotobi_tokyo_fix": 13049,
-  "hedging_demand_close": 3546,
-  "holiday_drift": 519,
-  "htf_anchor_trend": 14139,
-  "hunt16_cell": 670,
-  "ict_fvg": 17202,
-  "implied_realised_gap": 139,
-  "intraday_momentum": 344,
-  "joint_genome": 22482,
-  "jump": 12309,
-  "lead_lag": 43825,
-  "lead_lag_class_catchup": 7164,
-  "level_breakout": 9902,
-  "liquidity_gamma_reversal": 4065,
-  "liquidity_regime": 4845,
-  "london_close_momentum": 13886,
-  "lvc_asia_london": 307,
-  "macro_conditional": 10922,
-  "mass_screen_clock": 4643,
-  "mass_screen_cond": 8173,
-  "mass_screen_lead": 33,
-  "mass_screen_thresh": 393,
-  "mean_reversion_bollinger": 16526,
-  "mean_reversion_rsi": 20267,
-  "moat_spread_window": 9016,
-  "momentum_volgate": 20502,
-  "monday_gap": 11452,
-  "multi_speed_trend": 13879,
-  "neural_policy": 1136,
-  "opening_range": 6456,
-  "options_expiry": 825,
-  "orderflow_imbalance": 8145,
-  "overnight_day_tug": 301,
-  "overnight_drift": 42039,
-  "overnight_gap_decay": 18658,
-  "pca_residual": 52275,
-  "pin_bar_reversal": 7409,
-  "pre_holiday_drift": 393,
-  "pullback_entry": 8607,
-  "range_reversion": 11363,
-  "ranked_linear": 2132,
-  "regime_disagreement": 1467,
-  "regime_split": 4808,
-  "regime_transition": 10281,
-  "relative_value": 46404,
-  "retail_overlap_reversal": 20711,
-  "rule_builder": 17578,
-  "seasonal_window": 119,
-  "session_exit_overlay": 1979,
-  "session_handoff": 14782,
-  "session_range_breakout": 46801,
-  "spread_state": 18328,
-  "stop_cluster_cascade": 11098,
-  "stop_cluster_revert": 7153,
-  "style_premia": 9180,
-  "trend_ma_cross": 10612,
-  "triangle": 2795,
-  "turn_of_month": 9665,
-  "value_area_rule": 4056,
-  "vol_mean_reversion": 18093,
-  "vol_transition": 25228,
-  "volatility_breakout_kr": 2344,
-  "volatility_squeeze": 12564,
-  "volume_spike": 17887,
-  "weekend_crypto_gap": 714,
+  "adx_channel_hybrid": 18783,
+  "alt_conditioned": 760,
+  "alt_series_momentum": 848,
+  "analog_knn": 2233,
+  "analyst_cross_market_lead": 20,
+  "asia_momentum": 37562,
+  "calendar_month": 8533,
+  "carry": 21299,
+  "carry_risk_off": 8091,
+  "clock_transition": 83185,
+  "coint_pairs": 1497,
+  "comex_settlement": 7106,
+  "conditioning_model": 1257,
+  "correlation_regime": 74722,
+  "cot_change_fade": 1858,
+  "cot_change_momentum": 780,
+  "cot_comm_follow": 752,
+  "cot_net_fade": 2978,
+  "cot_positioning": 4719,
+  "crisis_only_class_defensive": 2000,
+  "cross_asset_residual": 408452,
+  "cross_sectional_class_carry": 1146,
+  "cross_sectional_class_hf_moment": 1873,
+  "cross_sectional_class_low_vol": 16068,
+  "cross_sectional_class_ltr": 873,
+  "cross_sectional_class_momentum": 11611,
+  "cross_sectional_class_reversal": 26317,
+  "cross_sectional_class_value": 13166,
+  "dav_abc_structure": 2064,
+  "dav_bb_meanrev": 1638,
+  "dav_breakout_fakeout": 1981,
+  "dav_ema_trend_pullback": 590,
+  "dav_fakeout_reverse": 1268,
+  "dav_hull_trend": 2156,
+  "dav_keltner_break": 2112,
+  "dav_macd_qqe": 2147,
+  "dav_momentum_cont": 2160,
+  "dav_range_filter_adx": 18998,
+  "dav_rsi_div_rev": 1790,
+  "dav_squeeze_expansion": 1670,
+  "dav_supertrend_trail": 2078,
+  "dav_t3_trend": 1995,
+  "dow_effect": 7837,
+  "drawdown_conditional": 36166,
+  "engulfing_reversal": 29201,
+  "ensemble": 4967,
+  "entry_conditioned": 12372,
+  "equity_gap_breadth": 798,
+  "event_reaction": 9513,
+  "execution_state": 141912,
+  "exit_operated": 23074,
+  "exogenous_conditioner": 222417,
+  "failed_breakout": 18884,
+  "forced_flow": 32700,
+  "formula": 584002,
+  "fx_fixing_reversal": 21836,
+  "gbm_classifier": 2115,
+  "ge_strategy": 881,
+  "generic": 2191,
+  "gotobi_tokyo_fix": 17629,
+  "hedging_demand_close": 10822,
+  "holiday_drift": 549,
+  "htf_anchor_trend": 17329,
+  "hunt16_cell": 1711,
+  "ict_fvg": 38154,
+  "implied_realised_gap": 1475,
+  "intraday_momentum": 631,
+  "joint_genome": 30715,
+  "jump": 30699,
+  "lead_lag": 82150,
+  "lead_lag_class_catchup": 11647,
+  "level_breakout": 20569,
+  "liquidity_gamma_reversal": 16794,
+  "liquidity_regime": 19513,
+  "london_close_momentum": 20704,
+  "lvc_asia_london": 299,
+  "macro_conditional": 13051,
+  "mass_screen_clock": 6199,
+  "mass_screen_cond": 8804,
+  "mass_screen_lead": 51,
+  "mass_screen_thresh": 493,
+  "mean_reversion_bollinger": 29676,
+  "mean_reversion_rsi": 47659,
+  "moat_spread_window": 23895,
+  "momentum_volgate": 35657,
+  "monday_gap": 25383,
+  "month_end_rebalance": 1137,
+  "multi_speed_trend": 37829,
+  "neural_policy": 866,
+  "opening_range": 16547,
+  "options_expiry": 401,
+  "orderflow_imbalance": 24318,
+  "overnight_day_tug": 622,
+  "overnight_drift": 160557,
+  "overnight_gap_decay": 52669,
+  "pca_residual": 150096,
+  "pin_bar_reversal": 18162,
+  "pooled_peers": 14312,
+  "pre_holiday_drift": 508,
+  "pullback_entry": 19543,
+  "range_reversion": 18833,
+  "ranked_linear": 2308,
+  "regime_disagreement": 7533,
+  "regime_split": 11685,
+  "regime_transition": 41315,
+  "relative_value": 94063,
+  "retail_overlap_reversal": 108766,
+  "rule_builder": 29155,
+  "seasonal_window": 130,
+  "session_exit_overlay": 2372,
+  "session_handoff": 24252,
+  "session_range_breakout": 73613,
+  "spread_state": 27294,
+  "stop_cluster_cascade": 11380,
+  "stop_cluster_revert": 7112,
+  "style_premia": 32568,
+  "trend_ma_cross": 31758,
+  "triangle": 9784,
+  "turn_of_month": 10662,
+  "value_area_rule": 5615,
+  "vol_mean_reversion": 34790,
+  "vol_transition": 53286,
+  "volatility_breakout_kr": 2767,
+  "volatility_squeeze": 25116,
+  "volume_spike": 35845,
+  "weekend_crypto_gap": 803,
   "world_macro_state": 100
  },
  "alpha_rl": {
@@ -207,57 +209,87 @@
  },
  "judge_order": {
   "basis": "unjudged backlog per family: an equal floor to every family holding one, the remainder in proportion, interleaved so every prefix of the docket is family-balanced",
-  "families_ordered": 125,
+  "families_ordered": 127,
   "applied": true,
   "fallback_basis": "judgements already spent per docket row, least first",
   "coverage": {
-   "families_with_backlog": 125,
-   "families_queued": 125,
+   "families_with_backlog": 127,
+   "families_queued": 127,
    "families_starved": 0,
-   "unjudged_total": 1280153,
-   "capacity_measured": 48833
+   "unjudged_total": 2781028,
+   "capacity_measured": 57603
   },
   "report": "desks/mt5/reports/JUDGE_COVERAGE.json"
  },
  "prejudge": {
-  "rows": 1975286,
-  "flagged": 282,
-  "moved": 818427,
+  "rows": 3664732,
+  "flagged": 1116,
+  "moved": 1464886,
   "by_rule": {
-   "red_queen:overlap:sr<0.026982": 282
+   "red_queen:overlap:sr<0.026982": 1116
   },
   "withheld": 0,
   "rule": "flagged rows follow their clean siblings inside their own family's slots; no row is removed, so no missed growth is billed",
   "status": "APPLIED"
  },
  "producer_weights": {
-  "weighted_producers": 89,
-  "rows_reweighted": 66400,
-  "moved": 1462556,
+  "weighted_producers": 112,
+  "rows_reweighted": 3699,
+  "moved": 2646181,
   "rule": "rows ordered by producer weight inside their own family's slots; no row is removed",
   "status": "APPLIED"
  },
  "unbuildable_set_aside": {
   "status": "APPLIED",
-  "checked": 3553382,
-  "set_aside": 5484,
+  "checked": 5583002,
+  "set_aside": 7824,
   "by_family": {
-   "calendar_month": {
-    "rows": 1060,
+   "mass_screen_clock": {
+    "rows": 498,
     "missing": {
-     "active_month": 1060,
-     "side_bias": 1060
+     "feat": 498,
+     "op": 496,
+     "thr": 496,
+     "direction": 496,
+     "hold": 496,
+     "stop_atr": 496
     }
    },
-   "mass_screen_clock": {
-    "rows": 458,
+   "seasonal_window": {
+    "rows": 142,
     "missing": {
-     "feat": 458,
-     "op": 456,
-     "thr": 456,
-     "direction": 456,
-     "hold": 456,
-     "stop_atr": 456
+     "start_md": 142,
+     "end_md": 142,
+     "side_bias": 142
+    }
+   },
+   "analyst_cross_market_lead": {
+    "rows": 587,
+    "missing": {
+     "symbol": 587,
+     "source": 587,
+     "lead": 587
+    }
+   },
+   "alt_release_drift": {
+    "rows": 441,
+    "missing": {
+     "source": 441,
+     "prior_sign": 441
+    }
+   },
+   "analyst_revision_drift": {
+    "rows": 1239,
+    "missing": {
+     "symbol": 1239,
+     "source": 1239
+    }
+   },
+   "calendar_month": {
+    "rows": 1076,
+    "missing": {
+     "active_month": 1076,
+     "side_bias": 1076
     }
    },
    "mass_screen_carry": {
@@ -272,15 +304,15 @@
     }
    },
    "cross_sectional_class_ltr": {
-    "rows": 1706,
+    "rows": 1712,
     "missing": {
-     "symbol": 1706
+     "symbol": 1712
     }
    },
    "cross_sectional_class_hf_moment": {
-    "rows": 1409,
+    "rows": 1417,
     "missing": {
-     "symbol": 1409
+     "symbol": 1417
     }
    },
    "mass_screen_cond": {
@@ -304,22 +336,6 @@
      "hold": 133,
      "stop_atr": 133
     }
-   },
-   "seasonal_window": {
-    "rows": 137,
-    "missing": {
-     "start_md": 137,
-     "end_md": 137,
-     "side_bias": 137
-    }
-   },
-   "analyst_cross_market_lead": {
-    "rows": 2,
-    "missing": {
-     "symbol": 2,
-     "source": 2,
-     "lead": 2
-    }
    }
   },
   "rule": "NOT_BUILDABLE_MISSING_PARAMS",
@@ -329,31 +345,31 @@
  "exotic_set_aside": {
   "status": "APPLIED",
   "reason": "EXOTIC_BANNED",
-  "count": 868464,
-  "docket_rows_after": 2679434,
+  "count": 883841,
+  "docket_rows_after": 4691337,
   "charged_as_trial": false,
   "by_family": {
    "formula": 163229,
-   "cross_asset_residual": 148539,
+   "cross_asset_residual": 160312,
    "overnight_drift": 32861,
-   "pca_residual": 27545,
-   "clock_transition": 25286,
-   "execution_state": 23776,
-   "session_range_breakout": 22278,
-   "lead_lag": 19560,
+   "pca_residual": 30018,
+   "clock_transition": 25292,
+   "execution_state": 23803,
+   "session_range_breakout": 22279,
+   "lead_lag": 19784,
    "orderflow_imbalance": 18785,
    "vol_transition": 18428,
-   "relative_value": 15418,
+   "relative_value": 15855,
    "exogenous_conditioner": 14374,
-   "correlation_regime": 13475,
+   "correlation_regime": 13890,
    "mean_reversion_rsi": 13261,
-   "liquidity_regime": 13017,
+   "liquidity_regime": 13020,
    "jump": 11473,
    "macro_conditional": 11229,
    "ict_fvg": 11194,
    "exit_operated": 10568,
    "carry": 10133,
-   "event_reaction": 10062,
+   "event_reaction": 10075,
    "forced_flow": 9726,
    "mean_reversion_bollinger": 9288,
    "engulfing_reversal": 9135,
@@ -383,7 +399,7 @@
    "alt_series_momentum": 3659,
    "level_breakout": 3626,
    "fx_fixing_reversal": 3338,
-   "mass_screen_clock": 3236,
+   "mass_screen_clock": 3240,
    "failed_breakout": 3226,
    "pin_bar_reversal": 3099,
    "cot_net_fade": 3082,
@@ -428,49 +444,50 @@
    "anti_donchian_breakout": 6,
    "ny_open@M15": 6,
    "anti_three_bar_momentum": 2,
+   "coint_pairs": 1,
    "stop_cluster_cascade": 1
   },
   "by_symbol": {
-   "AUDSGD": 42928,
-   "USDSGD": 37171,
-   "NZDSGD": 25935,
-   "GBPSGD": 24845,
-   "AUDHUF": 21596,
-   "USDTHB": 21237,
-   "GBPSEK": 21017,
-   "CHFDKK": 20840,
-   "EURSEK": 20267,
-   "EURMXN": 20254,
-   "USDMXN": 20003,
-   "USDZAR": 19879,
-   "EURPLN": 19495,
-   "CHFHUF": 19343,
-   "EURHKD": 19280,
-   "CHFSEK": 19189,
-   "GBPMXN": 18002,
-   "GBPZAR": 17156,
-   "NZDHUF": 16993,
-   "CHFSGD": 16668,
-   "GBPDKK": 16267,
-   "ZARJPY": 15576,
-   "CHFNOK": 15571,
-   "GBPNOK": 15316,
-   "USDCNH": 14988,
-   "USDNOK": 14829,
-   "SEKJPY": 14095,
-   "SGDJPY": 14013,
-   "USDKRW": 13970,
-   "USDPLN": 13936,
-   "USDINR": 13637,
-   "USDILS": 13530,
-   "GBPPLN": 12933,
-   "EURNOK": 12843,
-   "NOKJPY": 12779,
-   "USDBRL": 12771,
-   "USDIDR": 12647,
-   "EURZAR": 12626,
-   "NOKSEK": 12594,
-   "USDSEK": 12438
+   "AUDSGD": 44764,
+   "USDSGD": 37395,
+   "NZDSGD": 26300,
+   "GBPSGD": 25329,
+   "AUDHUF": 22645,
+   "CHFDKK": 21841,
+   "USDTHB": 21417,
+   "EURSEK": 21239,
+   "EURMXN": 21206,
+   "GBPSEK": 21197,
+   "EURPLN": 20455,
+   "CHFHUF": 20310,
+   "EURHKD": 20254,
+   "USDMXN": 20176,
+   "CHFSEK": 20137,
+   "USDZAR": 20064,
+   "GBPMXN": 18150,
+   "GBPZAR": 17335,
+   "NZDHUF": 17049,
+   "CHFSGD": 16918,
+   "GBPDKK": 16528,
+   "CHFNOK": 15764,
+   "ZARJPY": 15718,
+   "GBPNOK": 15511,
+   "USDCNH": 15050,
+   "USDNOK": 14879,
+   "SEKJPY": 14249,
+   "SGDJPY": 14119,
+   "USDPLN": 14119,
+   "USDKRW": 14017,
+   "USDINR": 13766,
+   "USDILS": 13642,
+   "GBPPLN": 13104,
+   "USDBRL": 12958,
+   "NOKJPY": 12912,
+   "EURNOK": 12905,
+   "EURZAR": 12707,
+   "USDIDR": 12690,
+   "NOKSEK": 12663,
+   "USDSEK": 12468
   },
   "symbols": 53,
   "rule": "zuck 2026-11-24 18:06Z: exotics banned from mining, judging and trading; classified by research.universe_policy.is_exotic_symbol; set aside by name, re-offered every merge, never charged as a trial",
@@ -479,17 +496,17 @@
  },
  "modifier_set_aside": {
   "status": "APPLIED",
-  "checked": 2679436,
-  "set_aside": 576833,
-  "new_this_pass": 174600,
+  "checked": 4691344,
+  "set_aside": 833147,
+  "new_this_pass": 181136,
   "by_status": {
-   "NOT_RUN_BUILD_FAILED": 58752,
-   "NOT_RUN_MODIFIER": 518081
+   "NOT_RUN_BUILD_FAILED": 174756,
+   "NOT_RUN_MODIFIER": 658391
   },
   "rule": "the sealed judge's modifier_preflight, asked at the docket door; refused rows set aside, re-asked every merge",
   "judge": "sealed external_gauntlet.modifier_preflight",
   "label_translated": {
-   "relative_value_dislocation": 33
+   "relative_value_dislocation": 35
   },
   "label_refusals": {
    "regional_information": {
@@ -502,40 +519,28 @@
    }
   },
   "memo": {
-   "judge_calls": 66717,
-   "memo_hits": 2558171,
-   "verified": 2565,
+   "judge_calls": 197317,
+   "memo_hits": 4325253,
+   "verified": 4338,
    "memo_mismatch": 0,
    "errors_kept": 0,
    "memo_on": true
   },
   "path": "C:\\opt\\quant\\desks\\mt5\\data\\hypotheses\\modifier_set_aside.json",
-  "resolved_by_child": 62204,
-  "resolved_children_in_docket": 62777,
-  "set_aside_unresolved": 514629,
-  "filed_to_builder": [
-   "BLOCKED_RULES:triangle: no leg_b_symbol on the candidate",
-   "unsupported_params:fast,slow",
-   "macro_condition:positioning=comm_pct_oi_low",
-   "BLOCKED_RULES:lead_lag: no driver_symbol on the cell",
-   "BLOCKED_RULES:usd_session_shock requires a named FX driver",
-   "unsupported_params:lot,risk_frac",
-   "publication_lagged_transform",
-   "unsupported_params:k,window",
-   "macro_condition:positioning=comm_pct_oi_high",
-   "macro_condition:macro_state=eur_aaa_1y"
-  ],
-  "written": true,
+  "resolved_by_child": 136394,
+  "resolved_children_in_docket": 136394,
+  "set_aside_unresolved": 696753,
+  "written": false,
   "types": 60,
   "report": "desks/mt5/reports/MODIFIER_REFUSALS.json"
  },
  "preregistration": {
   "verdicts": {
    "ledger": "C:\\opt\\quant\\desks\\mt5\\data\\hypotheses\\gate_verdict_ledger.jsonl",
-   "from_offset": 800799681,
-   "to_offset": 809852809,
-   "rows": 24487,
-   "stamped_by_judge": 24487,
+   "from_offset": 982979249,
+   "to_offset": 982979249,
+   "rows": 0,
+   "stamped_by_judge": 0,
    "verdicts": 0,
    "stamped": 0,
    "recorded": 0,
@@ -548,24 +553,24 @@
    "status": "MEASURED"
   },
   "docket": {
-   "rows": 1975286,
-   "already": 1739053,
-   "new_specs": 93208,
-   "retrospective": 143015,
+   "rows": 3664732,
+   "already": 3516336,
+   "new_specs": 3709,
+   "retrospective": 144687,
    "no_spec": 0,
-   "batch_hash": "1624553a00d676ec",
+   "batch_hash": "7c4dabdffd6cc20c",
    "error": null
   },
   "status": "APPLIED"
  },
  "triangle_legs": {
   "status": "APPLIED",
-  "legless_before": 7440,
-  "filled": 10,
-  "unfilled": 7430,
+  "legless_before": 27386,
+  "filled": 351,
+  "unfilled": 27035,
   "unfilled_by_reason": {
-   "not_an_fx_pair": 3604,
-   "filled_spec_already_in_docket": 1190,
+   "not_an_fx_pair": 18861,
+   "filled_spec_already_in_docket": 5538,
    "legs_exist_but_hold_no_bars_on_H1": 1062,
    "quote_set_cannot_close_the_triangle": 313,
    "legs_exist_but_hold_no_bars_on_M30": 301,
@@ -575,19 +580,49 @@
    "legs_exist_but_hold_no_bars_on_M1": 188,
    "legs_exist_but_hold_no_bars_on_D1": 47
   },
-  "legless_after": 7430
+  "legless_after": 27035
  },
  "claim_selection": {
   "status": "MEASURED",
-  "rows_stamped": 9408,
-  "cells": 1975286,
-  "breadth_units_before": 1965978,
-  "breadth_units_after": 1965978,
-  "distinct_mechanisms_before": 133,
-  "distinct_mechanisms_after": 133,
+  "rows_stamped": 10550,
+  "cells": 3664732,
+  "breadth_units_before": 3654275,
+  "breadth_units_after": 3654275,
+  "distinct_mechanisms_before": 145,
+  "distinct_mechanisms_after": 145,
   "claim_families": {
+   "claim:28f35b6eefa1f3e6": {
+    "cells": 1,
+    "selection_trials": 43,
+    "sources": [
+     "miner:rank_learner"
+    ],
+    "families": [
+     "ranked_linear"
+    ]
+   },
+   "claim:2d8bee7c17905ada": {
+    "cells": 1,
+    "selection_trials": 24,
+    "sources": [
+     "miner:rank_learner"
+    ],
+    "families": [
+     "ranked_linear"
+    ]
+   },
+   "claim:32fe2552199f0a0c": {
+    "cells": 2,
+    "selection_trials": 24,
+    "sources": [
+     "miner:rank_learner"
+    ],
+    "families": [
+     "ranked_linear"
+    ]
+   },
    "claim:42bffacd9557889f": {
-    "cells": 8497,
+    "cells": 9751,
     "selection_trials": 200,
     "sources": [
      "miner:video_anchor_exit"
@@ -597,8 +632,58 @@
      "htf_anchor_trend"
     ]
    },
+   "claim:528e2236d40e5e78": {
+    "cells": 1,
+    "selection_trials": 737,
+    "sources": [
+     "miner:ge_builder"
+    ],
+    "families": [
+     "ge_strategy"
+    ]
+   },
+   "claim:90217007a141284b": {
+    "cells": 1,
+    "selection_trials": 58,
+    "sources": [
+     "miner:rank_learner"
+    ],
+    "families": [
+     "ranked_linear"
+    ]
+   },
+   "claim:946de6da00d2c8b3": {
+    "cells": 2,
+    "selection_trials": 24,
+    "sources": [
+     "miner:rank_learner"
+    ],
+    "families": [
+     "ranked_linear"
+    ]
+   },
+   "claim:b17616e26f94add4": {
+    "cells": 1,
+    "selection_trials": 24,
+    "sources": [
+     "miner:rank_learner"
+    ],
+    "families": [
+     "ranked_linear"
+    ]
+   },
+   "claim:b6e68dc28c4a01a0": {
+    "cells": 2,
+    "selection_trials": 59,
+    "sources": [
+     "miner:rank_learner"
+    ],
+    "families": [
+     "ranked_linear"
+    ]
+   },
    "claim:c70f2ce3826cc291": {
-    "cells": 713,
+    "cells": 610,
     "selection_trials": 200,
     "sources": [
      "miner:moat_factory"
@@ -608,29 +693,51 @@
      "htf_anchor_trend"
     ]
    },
+   "claim:d5f1e9c26c187deb": {
+    "cells": 2,
+    "selection_trials": 60,
+    "sources": [
+     "miner:rank_learner"
+    ],
+    "families": [
+     "ranked_linear"
+    ]
+   },
+   "claim:eab1bcbaea15f095": {
+    "cells": 1,
+    "selection_trials": 526,
+    "sources": [
+     "miner:ge_builder"
+    ],
+    "families": [
+     "ge_strategy"
+    ]
+   },
    "lineage:actor_atlas": {
-    "cells": 42,
+    "cells": 58,
     "selection_trials": 0,
     "sources": [
      "moat_registry"
     ],
     "families": [
+     "cross_sectional_class_value",
      "forced_flow",
      "fx_fixing_reversal"
     ]
    },
    "lineage:expression_factory": {
-    "cells": 37,
+    "cells": 16,
     "selection_trials": 0,
     "sources": [
      "moat_registry"
     ],
     "families": [
+     "cross_sectional_class_value",
      "forced_flow"
     ]
    },
    "lineage:srb_uncorrelated_sweep": {
-    "cells": 37,
+    "cells": 25,
     "selection_trials": 0,
     "sources": [
      "moat_registry"
@@ -640,7 +747,7 @@
     ]
    },
    "residual_search:dow=0": {
-    "cells": 28,
+    "cells": 26,
     "selection_trials": 41,
     "sources": [
      "miner:residual_search"
@@ -650,7 +757,7 @@
     ]
    },
    "residual_search:hour=16": {
-    "cells": 10,
+    "cells": 9,
     "selection_trials": 41,
     "sources": [
      "miner:residual_search"
@@ -660,7 +767,7 @@
     ]
    },
    "residual_search:x:USDJPY=down": {
-    "cells": 44,
+    "cells": 41,
     "selection_trials": 41,
     "sources": [
      "miner:residual_search"
@@ -670,14 +777,14 @@
     ]
    }
   },
-  "lifetime_selection_trials": 1058,
+  "lifetime_selection_trials": 32067,
   "ledger": "C:\\opt\\quant\\desks\\mt5\\data\\hypotheses\\claim_families.json"
  },
  "producer_successors": {
   "designs": 16,
-  "minted": 2,
+  "minted": 7,
   "by_successor": {
-   "actor_atlas~s1": 2,
+   "actor_atlas~s1": 7,
    "alpha_recombination~s1": 0,
    "analyst_pipeline~s1": 0,
    "card_explosion~s1": 0,
@@ -701,160 +808,159 @@
  "breadth_fence": {
   "status": "APPLIED",
   "window": 20000,
-  "rows": 1975286,
-  "moved": 19997,
-  "steps_without_eligible_row": 2785,
+  "rows": 3664732,
+  "moved": 19996,
+  "steps_without_eligible_row": 5530,
   "steps_class_cap_waived": 0,
   "class_of_available": true,
   "symbol_share_cap": 0.05,
   "class_share_cap": 0.4,
   "before": {
    "n": 20000,
-   "distinct_symbols": 162,
-   "effective_symbols": 24.53,
-   "top_symbol": "WHEAT",
-   "top_symbol_share": 0.1824,
+   "distinct_symbols": 101,
+   "effective_symbols": 11.3,
+   "top_symbol": "CORN",
+   "top_symbol_share": 0.2716,
    "distinct_classes": 7,
-   "effective_classes": 5.4,
+   "effective_classes": 3.96,
    "top_class": "soft commodity",
-   "top_class_share": 0.2711,
+   "top_class_share": 0.4189,
    "class_shares": {
-    "soft commodity": 0.2711,
-    "forex": 0.2084,
-    "equities": 0.1973,
-    "commodities": 0.1143,
-    "crypto": 0.0888,
-    "indices": 0.0843,
-    "energy": 0.0358
+    "soft commodity": 0.4189,
+    "forex": 0.1928,
+    "commodities": 0.1277,
+    "crypto": 0.1208,
+    "indices": 0.0683,
+    "energy": 0.0648,
+    "equities": 0.0068
    }
   },
   "after": {
    "n": 20000,
-   "distinct_symbols": 162,
-   "effective_symbols": 24.53,
-   "top_symbol": "WHEAT",
-   "top_symbol_share": 0.1824,
+   "distinct_symbols": 101,
+   "effective_symbols": 11.3,
+   "top_symbol": "CORN",
+   "top_symbol_share": 0.2716,
    "distinct_classes": 7,
-   "effective_classes": 5.4,
+   "effective_classes": 3.96,
    "top_class": "soft commodity",
-   "top_class_share": 0.2711,
+   "top_class_share": 0.4189,
    "class_shares": {
-    "soft commodity": 0.2711,
-    "forex": 0.2084,
-    "equities": 0.1973,
-    "commodities": 0.1143,
-    "crypto": 0.0888,
-    "indices": 0.0843,
-    "energy": 0.0358
+    "soft commodity": 0.4189,
+    "forex": 0.1928,
+    "commodities": 0.1277,
+    "crypto": 0.1208,
+    "indices": 0.0683,
+    "energy": 0.0648,
+    "equities": 0.0068
    }
   },
   "rule": "every prefix of the judge's window: no symbol over 5% and no asset class over 40% (+2 rows slack); earliest eligible row first; nothing removed"
  },
  "hypothesis_families": {
-  "generated_at": "2026-12-10T01:58:50+00:00",
+  "generated_at": "2026-12-15T14:55:36+00:00",
   "status": "MEASURED",
-  "raw_cells": 3553382,
-  "l1_rules": 2949529,
-  "l2_families": 2302435,
-  "l3_families": 2302395,
+  "raw_cells": 5583002,
+  "l1_rules": 4847908,
+  "l2_families": 4049069,
+  "l3_families": 4049026,
   "l3_status": "MEASURED",
-  "duplicate_share_l1": 0.1699,
-  "duplicate_share_l2": 0.352,
-  "k_eff": 443711.542,
+  "duplicate_share_l1": 0.1317,
+  "duplicate_share_l2": 0.2748,
+  "k_eff": 884786.336,
   "k_eff_readings": {
-   "families_upper_bound": 2302435,
-   "k_eff_l2_cells": 443831.169,
-   "k_eff_l3_cells": 443711.542,
-   "k_eff_family_names": 16.429
+   "families_upper_bound": 4049069,
+   "k_eff_l2_cells": 884984.089,
+   "k_eff_l3_cells": 884786.336,
+   "k_eff_family_names": 19.737
   },
   "l1_key": "structural+categorical-v1.2 (2026-10-28)",
-  "mechanism_missing_families": 327478,
+  "mechanism_missing_families": 422540,
   "daily_latest": {
-   "day": "2026-12-10",
-   "raw_cells": 285128,
-   "new_independent_cells": 215387,
-   "new_independent_families": 160922,
-   "reaimed_cells": 36043,
-   "duplicate_share": 0.2446
+   "day": "2026-12-15",
+   "raw_cells": 202437,
+   "new_independent_cells": 137796,
+   "new_independent_families": 95948,
+   "reaimed_cells": 9239,
+   "duplicate_share": 0.3193
   },
   "daily_trend": {
    "raw_cells": {
-    "mean_last_7_days_present": 279508.86,
-    "mean_prior_7_days_present": 20785.43,
+    "mean_last_7_days_present": 460074.57,
+    "mean_prior_7_days_present": 118635.29,
     "direction": "UP"
    },
    "new_independent_cells": {
-    "mean_last_7_days_present": 237408.86,
-    "mean_prior_7_days_present": 10013.29,
+    "mean_last_7_days_present": 414794.29,
+    "mean_prior_7_days_present": 100744.0,
     "direction": "UP"
    },
    "new_independent_families": {
-    "mean_last_7_days_present": 190623.57,
-    "mean_prior_7_days_present": 5966.29,
+    "mean_last_7_days_present": 367734.57,
+    "mean_prior_7_days_present": 77117.0,
     "direction": "UP"
    }
   },
   "intake": {
-   "checked": 1108745,
+   "checked": 1744534,
    "by_status": {
-    "EXACT": 930466,
-    "NEAR": 65813,
-    "FAMILY": 40815,
-    "NOVEL": 71651
+    "EXACT": 1561062,
+    "NEAR": 63931,
+    "FAMILY": 40440,
+    "NOVEL": 79101
    },
-   "duplicate_share": 0.9354,
-   "reaimed": 36043,
-   "no_lawful_empty_target": 482086
+   "duplicate_share": 0.9547,
+   "reaimed": 7489,
+   "no_lawful_empty_target": 521834
   },
   "report": "desks/mt5/reports/HYPOTHESIS_FAMILIES.json",
   "commit": {
-   "children": 36043,
-   "durable": 32256,
+   "children": 7489,
+   "durable": 6742,
    "report_written": true,
-   "ledger_lines": 32256,
+   "ledger_lines": 6742,
    "why": null
   }
  },
  "coverage_steer": {
-  "at": "2026-12-10T00:46:31+00:00",
+  "at": "2026-12-15T12:51:36+00:00",
   "version": "coverage-steer-v1",
   "fail_closed": null,
   "total": {
-   "already_reaimed": 6829,
-   "duplicate_in": 50721,
-   "emitted": 94758,
-   "novel_in": 44037,
-   "novel_out": 55038,
-   "replay_invalid_researched": 384,
-   "replayed_prior_child": 29335,
-   "rows_in": 94758,
-   "rows_out": 94758,
-   "steered": 11001,
-   "unsteerable": 3556,
-   "duplicate_share_in": 0.5353,
-   "duplicate_share_out": 0.1096
+   "already_reaimed": 2834,
+   "arrived_steered": 7023,
+   "duplicate_in": 6364,
+   "emitted": 429533,
+   "novel_in": 416146,
+   "novel_out": 423188,
+   "replay_invalid_researched": 163,
+   "replayed_prior_child": 2105,
+   "rows_in": 429533,
+   "rows_out": 429533,
+   "steered": 19,
+   "unsteerable": 1406,
+   "duplicate_share_in": 0.0148,
+   "duplicate_share_out": 0.0099
   },
   "steered_by_axis": {
-   "chart": 543,
-   "instrument": 9765,
-   "regime": 563,
-   "session": 36,
-   "instrument+chart": 94
+   "regime": 2,
+   "chart": 4,
+   "instrument": 13
   },
   "fence": {
    "status": "PASS",
    "breaches": null,
    "rule": "every duplicate is steered or recorded unsteerable; rows out == rows in. duplicate_share_out per producer is the number to drive to zero"
   },
-  "ledger_lines": 10989,
+  "ledger_lines": 251,
   "map_written": true,
   "map_after": {
    "status": "BUILT",
-   "built_at": "2026-12-10T03:04:32+00:00",
-   "rows": 1975286,
-   "structural_rules": 1629964,
-   "families": 125,
-   "steered_parents": 257183
+   "built_at": "2026-12-15T18:05:11+00:00",
+   "rows": 3664732,
+   "structural_rules": 3198967,
+   "families": 127,
+   "steered_parents": 349867
   }
  },
  "note": "no threshold applied here (L1.60) -- every candidate of a family that CAN reach live capital reaches the ten-gate gauntlet, which is the only arbiter; a live-banned family is routed to the study bank, never judged and never deleted"

@@ -15,28 +15,28 @@
    "yield_why": null
   },
   "crypto": {
-   "candidates": 3,
-   "certificates": 29,
+   "candidates": 5,
+   "certificates": 31,
    "tier": 2,
    "weekly": {
-    "floor": 3,
-    "floor_after": 3,
+    "floor": 6,
+    "floor_after": 6,
     "status": "OK",
-    "value": 4
+    "value": 6
    },
    "yield": 0.00016047,
    "yield_basis": "FUNNEL asset_classes[crypto] NON_EXOTIC_CERTIFIED / JUDGED",
    "yield_why": null
   },
   "energy": {
-   "candidates": 0,
-   "certificates": 0,
+   "candidates": 1,
+   "certificates": 21,
    "tier": 1,
    "weekly": {
-    "floor": 0,
-    "floor_after": 0,
+    "floor": 5,
+    "floor_after": 5,
     "status": "OK",
-    "value": 0
+    "value": 6
    },
    "yield": 0.00025275,
    "yield_basis": "FUNNEL asset_classes[commodity] NON_EXOTIC_CERTIFIED / JUDGED (shared with metals, softs)",
@@ -52,56 +52,56 @@
    "yield_why": null
   },
   "fx_cross": {
-   "candidates": 1920,
-   "certificates": 6424,
+   "candidates": 5955,
+   "certificates": 11099,
    "tier": 1,
    "weekly": {
-    "floor": 2062,
-    "floor_after": 2277,
+    "floor": 9753,
+    "floor_after": 9822,
     "status": "OK",
-    "value": 2530
+    "value": 10914
    },
    "yield": 0.007157,
    "yield_basis": "FUNNEL asset_classes[fx_cross] NON_EXOTIC_CERTIFIED / JUDGED",
    "yield_why": null
   },
   "fx_major": {
-   "candidates": 14,
-   "certificates": 56,
+   "candidates": 66,
+   "certificates": 102,
    "tier": 1,
    "weekly": {
-    "floor": 14,
-    "floor_after": 16,
+    "floor": 64,
+    "floor_after": 64,
     "status": "OK",
-    "value": 18
+    "value": 72
    },
    "yield": 5.793e-05,
    "yield_basis": "FUNNEL asset_classes[fx_usd] NON_EXOTIC_CERTIFIED / JUDGED",
    "yield_why": null
   },
   "indices": {
-   "candidates": 0,
+   "candidates": 1,
    "certificates": 17,
    "tier": 1,
    "weekly": {
-    "floor": 0,
-    "floor_after": 0,
+    "floor": 2,
+    "floor_after": 2,
     "status": "OK",
-    "value": 0
+    "value": 3
    },
    "yield": 6.495e-05,
    "yield_basis": "FUNNEL asset_classes[index] NON_EXOTIC_CERTIFIED / JUDGED",
    "yield_why": null
   },
   "metals": {
-   "candidates": 11,
-   "certificates": 140,
+   "candidates": 40,
+   "certificates": 206,
    "tier": 1,
    "weekly": {
-    "floor": 14,
-    "floor_after": 14,
+    "floor": 133,
+    "floor_after": 133,
     "status": "OK",
-    "value": 16
+    "value": 148
    },
    "yield": 0.00025275,
    "yield_basis": "FUNNEL asset_classes[commodity] NON_EXOTIC_CERTIFIED / JUDGED (shared with energy, softs)",
@@ -123,13 +123,13 @@
   }
  },
  "certificates": {
-  "distinct": 13997,
+  "distinct": 18807,
   "event_lane": {
    "distinct": 0
   },
   "exotic": {
    "distinct": 7325,
-   "share": 0.523326,
+   "share": 0.389483,
    "verdict": "DEAD_SUPPLY: exotics are banned from trading"
   },
   "held": {
@@ -138,33 +138,36 @@
   },
   "non_exotic": {
    "by_class": {
-    "crypto": 29,
-    "fx_cross": 6424,
-    "fx_major": 56,
+    "crypto": 31,
+    "energy": 21,
+    "fx_cross": 11099,
+    "fx_major": 102,
     "indices": 17,
-    "metals": 140,
+    "metals": 206,
     "softs": 6
    },
-   "distinct": 6672,
+   "distinct": 11482,
    "distinct_mechanisms_by_class": {
-    "crypto": 29,
-    "fx_cross": 6424,
-    "fx_major": 56,
+    "crypto": 31,
+    "energy": 21,
+    "fx_cross": 11099,
+    "fx_major": 102,
     "indices": 17,
-    "metals": 140,
+    "metals": 206,
     "softs": 6
    },
-   "trade_streams": 6672,
+   "trade_streams": 11482,
    "trade_streams_by_class": {
-    "crypto": 29,
-    "fx_cross": 6424,
-    "fx_major": 56,
+    "crypto": 31,
+    "energy": 21,
+    "fx_cross": 11099,
+    "fx_major": 102,
     "indices": 17,
-    "metals": 140,
+    "metals": 206,
     "softs": 6
    }
   },
-  "rows": 13997,
+  "rows": 18807,
   "unclassified": {
    "distinct": 0
   }
@@ -177,11 +180,11 @@
   },
   "certificates_exotic": {
    "distinct": 7325,
-   "share": 0.523326,
+   "share": 0.389483,
    "verdict": "DEAD_SUPPLY: exotics are banned from trading"
   }
  },
- "generated_at": "2026-12-08T20:17:38+00:00",
+ "generated_at": "2026-12-16T08:09:05+00:00",
  "held_families": {
   "discovered": "banned: permanently banned by the principal: certificate discovery itself is banned and every discovery certificate, clock and candidate is discarded. 85 live closes ac"
  },
@@ -215,7 +218,7 @@
  "law": "promotion supply is counted by what can reach the book: exotic FX is dead supply, held / banned families are counted apart, and producers are steered to majors, metals, indices and energy first by MEASURED non-exotic yield; an absent input is UNMEASURED, never 0; no gate, certificate or clock is touched",
  "organ": "non_exotic_supply",
  "promoted_in_window": {
-  "distinct": 2127,
+  "distinct": 4494,
   "event_lane": {
    "distinct": 0
   },
@@ -231,32 +234,38 @@
   "non_exotic": {
    "by_class": {
     "crypto": 3,
-    "fx_cross": 2098,
-    "fx_major": 15,
-    "metals": 11
+    "energy": 3,
+    "fx_cross": 4405,
+    "fx_major": 53,
+    "indices": 2,
+    "metals": 28
    },
-   "distinct": 2127,
+   "distinct": 4494,
    "distinct_mechanisms_by_class": {
     "crypto": 2,
-    "fx_cross": 144,
-    "fx_major": 7,
-    "metals": 7
+    "energy": 3,
+    "fx_cross": 208,
+    "fx_major": 8,
+    "indices": 2,
+    "metals": 17
    },
-   "trade_streams": 2127,
+   "trade_streams": 4494,
    "trade_streams_by_class": {
     "crypto": 3,
-    "fx_cross": 2098,
-    "fx_major": 15,
-    "metals": 11
+    "energy": 3,
+    "fx_cross": 4405,
+    "fx_major": 53,
+    "indices": 2,
+    "metals": 28
    }
   },
-  "rows": 2127,
+  "rows": 4494,
   "unclassified": {
    "distinct": 0
   }
  },
  "promotion_candidates": {
-  "distinct": 1948,
+  "distinct": 6068,
   "event_lane": {
    "distinct": 0
   },
@@ -271,27 +280,33 @@
   },
   "non_exotic": {
    "by_class": {
-    "crypto": 3,
-    "fx_cross": 1920,
-    "fx_major": 14,
-    "metals": 11
+    "crypto": 5,
+    "energy": 1,
+    "fx_cross": 5955,
+    "fx_major": 66,
+    "indices": 1,
+    "metals": 40
    },
-   "distinct": 1948,
+   "distinct": 6068,
    "distinct_mechanisms_by_class": {
     "crypto": 2,
-    "fx_cross": 138,
-    "fx_major": 6,
-    "metals": 7
+    "energy": 1,
+    "fx_cross": 245,
+    "fx_major": 12,
+    "indices": 1,
+    "metals": 23
    },
-   "trade_streams": 1354,
+   "trade_streams": 4384,
    "trade_streams_by_class": {
-    "crypto": 3,
-    "fx_cross": 1329,
-    "fx_major": 11,
-    "metals": 11
+    "crypto": 5,
+    "energy": 1,
+    "fx_cross": 4275,
+    "fx_major": 63,
+    "indices": 1,
+    "metals": 39
    }
   },
-  "rows": 1948,
+  "rows": 6068,
   "unclassified": {
    "distinct": 0
   }
@@ -300,71 +315,71 @@
  "targets": {
   "classes": [
    {
-    "candidates": 1920,
-    "certificates": 6424,
+    "candidates": 5955,
+    "certificates": 11099,
     "class": "fx_cross",
-    "floor": 2062,
+    "floor": 9753,
     "floor_status": "OK",
     "lane": "hypothesis",
     "rank": 1,
     "share": 0.845811,
-    "supply_7d": 2530,
+    "supply_7d": 10914,
     "tier": 1,
     "yield": 0.007157,
     "yield_status": "MEASURED"
    },
    {
-    "candidates": 0,
-    "certificates": 0,
+    "candidates": 1,
+    "certificates": 21,
     "class": "energy",
-    "floor": 0,
+    "floor": 5,
     "floor_status": "OK",
     "lane": "hypothesis",
     "rank": 2,
     "share": 0.02987,
-    "supply_7d": 0,
+    "supply_7d": 6,
     "tier": 1,
     "yield": 0.00025275,
     "yield_status": "MEASURED"
    },
    {
-    "candidates": 11,
-    "certificates": 140,
+    "candidates": 40,
+    "certificates": 206,
     "class": "metals",
-    "floor": 14,
+    "floor": 133,
     "floor_status": "OK",
     "lane": "hypothesis",
     "rank": 3,
     "share": 0.02987,
-    "supply_7d": 16,
+    "supply_7d": 148,
     "tier": 1,
     "yield": 0.00025275,
     "yield_status": "MEASURED"
    },
    {
-    "candidates": 0,
+    "candidates": 1,
     "certificates": 17,
     "class": "indices",
-    "floor": 0,
+    "floor": 2,
     "floor_status": "OK",
     "lane": "hypothesis",
     "rank": 4,
     "share": 0.01889,
-    "supply_7d": 0,
+    "supply_7d": 3,
     "tier": 1,
     "yield": 6.495e-05,
     "yield_status": "MEASURED"
    },
    {
-    "candidates": 14,
-    "certificates": 56,
+    "candidates": 66,
+    "certificates": 102,
     "class": "fx_major",
-    "floor": 14,
+    "floor": 64,
     "floor_status": "OK",
     "lane": "hypothesis",
     "rank": 5,
     "share": 0.01889,
-    "supply_7d": 18,
+    "supply_7d": 72,
     "tier": 1,
     "yield": 5.793e-05,
     "yield_status": "MEASURED"
@@ -384,15 +399,15 @@
     "yield_status": "MEASURED"
    },
    {
-    "candidates": 3,
-    "certificates": 29,
+    "candidates": 5,
+    "certificates": 31,
     "class": "crypto",
-    "floor": 3,
+    "floor": 6,
     "floor_status": "OK",
     "lane": "hypothesis",
     "rank": 7,
     "share": 0.01889,
-    "supply_7d": 4,
+    "supply_7d": 6,
     "tier": 2,
     "yield": 0.00016047,
     "yield_status": "MEASURED"
@@ -431,40 +446,40 @@
     "value": 0
    },
    "crypto": {
-    "floor": 3,
-    "floor_after": 3,
+    "floor": 6,
+    "floor_after": 6,
     "status": "OK",
-    "value": 4
+    "value": 6
    },
    "energy": {
-    "floor": 0,
-    "floor_after": 0,
+    "floor": 5,
+    "floor_after": 5,
     "status": "OK",
-    "value": 0
+    "value": 6
    },
    "fx_cross": {
-    "floor": 2062,
-    "floor_after": 2277,
+    "floor": 9753,
+    "floor_after": 9822,
     "status": "OK",
-    "value": 2530
+    "value": 10914
    },
    "fx_major": {
-    "floor": 14,
-    "floor_after": 16,
+    "floor": 64,
+    "floor_after": 64,
     "status": "OK",
-    "value": 18
+    "value": 72
    },
    "indices": {
-    "floor": 0,
-    "floor_after": 0,
+    "floor": 2,
+    "floor_after": 2,
     "status": "OK",
-    "value": 0
+    "value": 3
    },
    "metals": {
-    "floor": 14,
-    "floor_after": 14,
+    "floor": 133,
+    "floor_after": 133,
     "status": "OK",
-    "value": 16
+    "value": 148
    },
    "softs": {
     "floor": 0,
@@ -473,11 +488,11 @@
     "value": 0
    }
   },
-  "floor": 2095,
-  "floor_after": 2311,
+  "floor": 9964,
+  "floor_after": 10034,
   "rule": "distinct non-exotic promotable trade streams (symbol, n, cum_r) seen in the trailing window; the floor rises to 90% of a met reading (funnel.ratchet_one) and never falls",
   "status": "OK",
-  "value": 2568,
+  "value": 11149,
   "window_days": 7
  }
 }

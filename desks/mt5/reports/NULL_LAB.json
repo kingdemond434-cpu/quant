@@ -1,20 +1,21 @@
 {
- "generated_utc": "2026-12-10T05:10:54+00:00",
+ "generated_utc": "2026-12-12T03:41:54+00:00",
  "status": "MEASURED",
  "budget_s": 600.0,
- "elapsed_s": 572.41,
+ "elapsed_s": 603.88,
  "docket_view": {
-  "status": "BUILT",
-  "rows": 1975286,
+  "status": "PARTIAL",
+  "rows": 647999,
   "bad_lines": 0,
-  "offset": 3238332822,
-  "size": 3238332822,
-  "seconds": 109.47
+  "offset": 1131622923,
+  "size": 5910667691,
+  "seconds": 288.56,
+  "serving": "last complete view (rebuild in progress)"
  },
- "draws_this_pass": 54,
- "run_this_pass": 40,
- "ledger_draws": 20896,
- "families_hunted": 125,
+ "draws_this_pass": 1,
+ "run_this_pass": 0,
+ "ledger_draws": 20899,
+ "families_hunted": 127,
  "families_measured": 83,
  "unmeasured_families": [
   "analyst_cross_market_lead",
@@ -43,10 +44,12 @@
   "lead_lag_class_catchup",
   "liquidity_regime",
   "lvc_asia_london",
+  "month_end_rebalance",
   "neural_policy",
   "options_expiry",
   "orderflow_imbalance",
   "overnight_day_tug",
+  "pooled_peers",
   "pre_holiday_drift",
   "regime_disagreement",
   "regime_split",
@@ -12612,6 +12615,102 @@
    },
    "status": "MEASURED",
    "fpr_charge": 1.0
+  },
+  "pooled_peers": {
+   "draws": 3,
+   "run": 0,
+   "not_run": 3,
+   "not_run_why": [
+    "TypeError: 'PooledFrame' object is not subscriptable"
+   ],
+   "gates": {
+    "deflated_sharpe_1trial": {
+     "nominal": 0.050000000000000044,
+     "n": 0,
+     "passed": 0,
+     "rate": null,
+     "wilson": null,
+     "posterior_rate": 0.05,
+     "exceeds_nominal": false,
+     "unmeasured_draws": 0,
+     "per_arm": {
+      "block_shuffle": {
+       "n": 0,
+       "passed": 0,
+       "rate": null
+      },
+      "random_walk": {
+       "n": 0,
+       "passed": 0,
+       "rate": null
+      },
+      "sign_permute": {
+       "n": 0,
+       "passed": 0,
+       "rate": null
+      }
+     },
+     "null_distribution": null
+    },
+    "screen_t": {
+     "nominal": 0.025,
+     "n": 0,
+     "passed": 0,
+     "rate": null,
+     "wilson": null,
+     "posterior_rate": 0.025,
+     "exceeds_nominal": false,
+     "unmeasured_draws": 0,
+     "per_arm": {
+      "block_shuffle": {
+       "n": 0,
+       "passed": 0,
+       "rate": null
+      },
+      "random_walk": {
+       "n": 0,
+       "passed": 0,
+       "rate": null
+      },
+      "sign_permute": {
+       "n": 0,
+       "passed": 0,
+       "rate": null
+      }
+     },
+     "null_distribution": null
+    },
+    "in_sample_screen": {
+     "nominal": 0.5,
+     "n": 0,
+     "passed": 0,
+     "rate": null,
+     "wilson": null,
+     "posterior_rate": 0.5,
+     "exceeds_nominal": false,
+     "unmeasured_draws": 0,
+     "per_arm": {
+      "block_shuffle": {
+       "n": 0,
+       "passed": 0,
+       "rate": null
+      },
+      "random_walk": {
+       "n": 0,
+       "passed": 0,
+       "rate": null
+      },
+      "sign_permute": {
+       "n": 0,
+       "passed": 0,
+       "rate": null
+      }
+     },
+     "null_distribution": null
+    }
+   },
+   "status": "UNMEASURED",
+   "fpr_charge": null
   },
   "positioning_crowding": {
    "draws": 75,

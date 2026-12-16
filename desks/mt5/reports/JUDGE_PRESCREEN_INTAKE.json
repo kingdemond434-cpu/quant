@@ -1,16 +1,16 @@
 {
  "schema": "judge_prescreen/1.3",
- "generated_at": "2026-12-10T02:33:57+00:00",
+ "generated_at": "2026-12-15T20:46:27+00:00",
  "mode": "SHADOW",
- "rows": 1975286,
- "rows_already_ruled_not_screened": 833541,
+ "rows": 3713377,
+ "rows_already_ruled_not_screened": 1029373,
  "would_kill": {
-  "needs_data": 104,
+  "needs_data": 1076,
   "chart_short": 0,
-  "sibling_dead": 321830
+  "sibling_dead": 907050
  },
- "would_kill_total": 321934,
- "would_kill_share": 0.162981,
+ "would_kill_total": 908126,
+ "would_kill_share": 0.244555,
  "removed_from_docket": 0,
  "holdout_sent_to_judge": 0,
  "rule_acts": {
@@ -21,30 +21,60 @@
  "sibling_k": 5,
  "sibling_canon_k": null,
  "sibling_would_kill_by_k": {
-  "5": 321830,
-  "10": 280794,
-  "20": 209436,
-  "40": 149241,
-  "80": 100924
+  "5": 907050,
+  "10": 758394,
+  "20": 536675,
+  "40": 341286,
+  "80": 188860
  },
- "ms_per_row": 0.44984,
- "seconds": 888.563,
+ "ms_per_row": 0.19553,
+ "seconds": 726.071,
  "samples": {
   "needs_data": [
-   {
-    "cell": "CHINAH@M30.cot_positioning.p=6c593827f292fca0",
-    "missing_input": "cot_series:CHINAH",
-    "why": "orthogonal_sweep._cot_frame('CHINAH') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
-   },
-   {
-    "cell": "E35.cot_positioning.p=4e3e7963cfc9ce12",
-    "missing_input": "cot_series:E35",
-    "why": "orthogonal_sweep._cot_frame('E35') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
-   },
    {
     "cell": "BNBUSD@H4.cot_positioning.p=109e57df4ea5a5e1",
     "missing_input": "cot_series:BNBUSD",
     "why": "orthogonal_sweep._cot_frame('BNBUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+   },
+   {
+    "cell": "XNIUSD.cot_positioning.p=367c1aefede7b0ba",
+    "missing_input": "cot_series:XNIUSD",
+    "why": "orthogonal_sweep._cot_frame('XNIUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+   },
+   {
+    "cell": "XNIUSD.cot_positioning.p=cfd5b031a7ace205",
+    "missing_input": "cot_series:XNIUSD",
+    "why": "orthogonal_sweep._cot_frame('XNIUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+   },
+   {
+    "cell": "XNIUSD.cot_positioning.p=63aa54c0afc63138",
+    "missing_input": "cot_series:XNIUSD",
+    "why": "orthogonal_sweep._cot_frame('XNIUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+   },
+   {
+    "cell": "XALUSD.cot_positioning.p=367c1aefede7b0ba",
+    "missing_input": "cot_series:XALUSD",
+    "why": "orthogonal_sweep._cot_frame('XALUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+   },
+   {
+    "cell": "XALUSD.cot_positioning.p=cfd5b031a7ace205",
+    "missing_input": "cot_series:XALUSD",
+    "why": "orthogonal_sweep._cot_frame('XALUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+   },
+   {
+    "cell": "MATICUSD@H4.cot_positioning.p=3f78a9393a40ba09",
+    "missing_input": "cot_series:MATICUSD",
+    "why": "orthogonal_sweep._cot_frame('MATICUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+   },
+   {
+    "cell": "MATICUSD@H4.cot_positioning.p=21d791520120583c",
+    "missing_input": "cot_series:MATICUSD",
+    "why": "orthogonal_sweep._cot_frame('MATICUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
+   },
+   {
+    "cell": "BCHUSD@H4.cot_positioning.p=98cdb8ecc3faecee",
+    "missing_input": "cot_series:BCHUSD",
+    "why": "orthogonal_sweep._cot_frame('BCHUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    },
    {
     "cell": "BCHUSD.cot_positioning.p=32ad35d5046644f9",
@@ -125,212 +155,182 @@
     "cell": "BCHUSD.cot_positioning.p=be01a87852da25fc",
     "missing_input": "cot_series:BCHUSD",
     "why": "orthogonal_sweep._cot_frame('BCHUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
-   },
-   {
-    "cell": "BNBUSD.cot_positioning.p=be01a87852da25fc",
-    "missing_input": "cot_series:BNBUSD",
-    "why": "orthogonal_sweep._cot_frame('BNBUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
-   },
-   {
-    "cell": "BCHUSD.cot_positioning.p=a299e4ea29d5ce18",
-    "missing_input": "cot_series:BCHUSD",
-    "why": "orthogonal_sweep._cot_frame('BCHUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
-   },
-   {
-    "cell": "BNBUSD.cot_positioning.p=a299e4ea29d5ce18",
-    "missing_input": "cot_series:BNBUSD",
-    "why": "orthogonal_sweep._cot_frame('BNBUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
-   },
-   {
-    "cell": "BCHUSD.cot_positioning.p=b11ab4d95f3035ee",
-    "missing_input": "cot_series:BCHUSD",
-    "why": "orthogonal_sweep._cot_frame('BCHUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
-   },
-   {
-    "cell": "BNBUSD.cot_positioning.p=b11ab4d95f3035ee",
-    "missing_input": "cot_series:BNBUSD",
-    "why": "orthogonal_sweep._cot_frame('BNBUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
-   },
-   {
-    "cell": "BCHUSD.cot_positioning.p=5df35745ffca3bca",
-    "missing_input": "cot_series:BCHUSD",
-    "why": "orthogonal_sweep._cot_frame('BCHUSD') serves no positioning series (data/cot_zcache.parquet has no column for it and no legacy COT JSON is on disk), so family_cot_positioning returns [] on its input guard"
    }
   ],
   "chart_short": [],
   "sibling_dead": [
    {
-    "cell": "ADAUSD@D1.exit_operated.p=9a54a6f4c3c5ca1b",
-    "bucket": "ADAUSD|D1|exit_operated",
-    "named_cells": 13,
+    "cell": "ADAUSD.adx_channel_hybrid.p=071afab0b38bdcd4",
+    "bucket": "ADAUSD|H1|adx_channel_hybrid",
+    "named_cells": 15,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "ADAUSD@M30.exit_operated.p=e528a857044fef50",
-    "bucket": "ADAUSD|M30|exit_operated",
-    "named_cells": 6,
+    "cell": "ADAUSD@H4.adx_channel_hybrid.p=6df8c3723f92b57c",
+    "bucket": "ADAUSD|H4|adx_channel_hybrid",
+    "named_cells": 5,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "ADAUSD@M5.exit_operated.p=ceef69807755cc44",
-    "bucket": "ADAUSD|M5|exit_operated",
-    "named_cells": 18,
+    "cell": "EURNZD@M15.adx_channel_hybrid.p=13bb7c2d139fcb8a",
+    "bucket": "EURNZD|M15|adx_channel_hybrid",
+    "named_cells": 8,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDCAD@M15.session_range_breakout.p=51db295c8c8eddd7",
-    "bucket": "AUDCAD|M15|session_range_breakout",
-    "named_cells": 142,
+    "cell": "ADAUSD@M30.adx_channel_hybrid.p=e6adb68778df391d",
+    "bucket": "ADAUSD|M30|adx_channel_hybrid",
+    "named_cells": 14,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDCAD@M30.session_range_breakout.p=ebb4798abb01cafb",
-    "bucket": "AUDCAD|M30|session_range_breakout",
-    "named_cells": 155,
+    "cell": "ADAUSD@M5.adx_channel_hybrid.p=6365df0664d6aadf",
+    "bucket": "ADAUSD|M5|adx_channel_hybrid",
+    "named_cells": 10,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDCAD@M30.session_range_breakout.p=24538eca90e41135",
-    "bucket": "AUDCAD|M30|session_range_breakout",
-    "named_cells": 155,
+    "cell": "ADAUSD.adx_channel_hybrid.p=f129905fad3b0725",
+    "bucket": "ADAUSD|H1|adx_channel_hybrid",
+    "named_cells": 15,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDCAD@M15.session_range_breakout.p=3e8df3ddf72c4777",
-    "bucket": "AUDCAD|M15|session_range_breakout",
-    "named_cells": 142,
+    "cell": "ADAUSD.adx_channel_hybrid.p=650faee59211edb2",
+    "bucket": "ADAUSD|H1|adx_channel_hybrid",
+    "named_cells": 15,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDCAD@M30.session_range_breakout.p=b7f11861d4df8315",
-    "bucket": "AUDCAD|M30|session_range_breakout",
-    "named_cells": 155,
+    "cell": "ADAUSD@H4.adx_channel_hybrid.p=0ec0601a83567a38",
+    "bucket": "ADAUSD|H4|adx_channel_hybrid",
+    "named_cells": 5,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDCAD@M30.session_range_breakout.p=c1432db0510286a2",
-    "bucket": "AUDCAD|M30|session_range_breakout",
-    "named_cells": 155,
+    "cell": "ADAUSD@M15.adx_channel_hybrid.p=4e9a29ba1b6e2739",
+    "bucket": "ADAUSD|M15|adx_channel_hybrid",
+    "named_cells": 11,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDCAD@M15.session_range_breakout.p=fd3e431fe22a86a0",
-    "bucket": "AUDCAD|M15|session_range_breakout",
-    "named_cells": 142,
+    "cell": "ADAUSD@M30.adx_channel_hybrid.p=c0d6ca61a54eae80",
+    "bucket": "ADAUSD|M30|adx_channel_hybrid",
+    "named_cells": 14,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDCAD@M30.session_range_breakout.p=0c931ecb17c4a77b",
-    "bucket": "AUDCAD|M30|session_range_breakout",
-    "named_cells": 155,
+    "cell": "ADAUSD@M5.adx_channel_hybrid.p=a6ba9b4b0c713151",
+    "bucket": "ADAUSD|M5|adx_channel_hybrid",
+    "named_cells": 10,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDCAD@M30.session_range_breakout.p=d17f2e0777654193",
-    "bucket": "AUDCAD|M30|session_range_breakout",
-    "named_cells": 155,
+    "cell": "ADAUSD.adx_channel_hybrid.p=78538c98f120212f",
+    "bucket": "ADAUSD|H1|adx_channel_hybrid",
+    "named_cells": 15,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDJPY@M15.session_range_breakout.p=51db295c8c8eddd7",
-    "bucket": "AUDJPY|M15|session_range_breakout",
-    "named_cells": 55,
+    "cell": "ADAUSD@M15.adx_channel_hybrid.p=453f90dd08ea0960",
+    "bucket": "ADAUSD|M15|adx_channel_hybrid",
+    "named_cells": 11,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDJPY@M30.session_range_breakout.p=24538eca90e41135",
-    "bucket": "AUDJPY|M30|session_range_breakout",
-    "named_cells": 53,
+    "cell": "ADAUSD@M30.adx_channel_hybrid.p=9feb0da188cb142a",
+    "bucket": "ADAUSD|M30|adx_channel_hybrid",
+    "named_cells": 14,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDJPY@M5.session_range_breakout.p=c0ed831f55fbcd0e",
-    "bucket": "AUDJPY|M5|session_range_breakout",
-    "named_cells": 47,
+    "cell": "ADAUSD@M5.adx_channel_hybrid.p=5503b9d79d7d2c19",
+    "bucket": "ADAUSD|M5|adx_channel_hybrid",
+    "named_cells": 10,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDJPY@M15.session_range_breakout.p=3e8df3ddf72c4777",
-    "bucket": "AUDJPY|M15|session_range_breakout",
-    "named_cells": 55,
+    "cell": "ADAUSD.adx_channel_hybrid.p=722a8ea0f444bd44",
+    "bucket": "ADAUSD|H1|adx_channel_hybrid",
+    "named_cells": 15,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDJPY@M30.session_range_breakout.p=c1432db0510286a2",
-    "bucket": "AUDJPY|M30|session_range_breakout",
-    "named_cells": 53,
+    "cell": "ADAUSD@M15.adx_channel_hybrid.p=eb4b9d03a529140f",
+    "bucket": "ADAUSD|M15|adx_channel_hybrid",
+    "named_cells": 11,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDJPY@M5.session_range_breakout.p=5ecf9cee65e99a0c",
-    "bucket": "AUDJPY|M5|session_range_breakout",
-    "named_cells": 47,
+    "cell": "ADAUSD@M30.adx_channel_hybrid.p=17dafb73d33cd85c",
+    "bucket": "ADAUSD|M30|adx_channel_hybrid",
+    "named_cells": 14,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDJPY@M15.session_range_breakout.p=fd3e431fe22a86a0",
-    "bucket": "AUDJPY|M15|session_range_breakout",
-    "named_cells": 55,
+    "cell": "ADAUSD@M5.adx_channel_hybrid.p=821784836a85aa75",
+    "bucket": "ADAUSD|M5|adx_channel_hybrid",
+    "named_cells": 10,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDJPY@M30.session_range_breakout.p=d17f2e0777654193",
-    "bucket": "AUDJPY|M30|session_range_breakout",
-    "named_cells": 53,
+    "cell": "US2000.adx_channel_hybrid.p=9887b09394cff192",
+    "bucket": "US2000|H1|adx_channel_hybrid",
+    "named_cells": 12,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDJPY@M5.session_range_breakout.p=a05b0947434177bf",
-    "bucket": "AUDJPY|M5|session_range_breakout",
-    "named_cells": 47,
+    "cell": "ADAUSD.asia_momentum.p=14d84503c93bcb40",
+    "bucket": "ADAUSD|H1|asia_momentum",
+    "named_cells": 21,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDNZD.session_range_breakout.p=12cf91f19a6085e1",
-    "bucket": "AUDNZD|H1|session_range_breakout",
-    "named_cells": 55,
+    "cell": "ADAUSD@M15.asia_momentum.p=f4c174fe40071e5a",
+    "bucket": "ADAUSD|M15|asia_momentum",
+    "named_cells": 9,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDNZD.session_range_breakout.p=acaf954c503d03dc",
-    "bucket": "AUDNZD|H1|session_range_breakout",
-    "named_cells": 55,
+    "cell": "ADAUSD@M30.asia_momentum.p=986a74f8adf2038f",
+    "bucket": "ADAUSD|M30|asia_momentum",
+    "named_cells": 10,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDNZD@M15.session_range_breakout.p=51db295c8c8eddd7",
-    "bucket": "AUDNZD|M15|session_range_breakout",
-    "named_cells": 62,
+    "cell": "ADAUSD@M5.asia_momentum.p=d8f719618de1d3cb",
+    "bucket": "ADAUSD|M5|asia_momentum",
+    "named_cells": 11,
     "cleared_cells": 0,
     "k": 5
    },
    {
-    "cell": "AUDNZD@M5.session_range_breakout.p=0ac79481a66487e7",
-    "bucket": "AUDNZD|M5|session_range_breakout",
-    "named_cells": 50,
+    "cell": "ADAUSD.asia_momentum.p=f129905fad3b0725",
+    "bucket": "ADAUSD|H1|asia_momentum",
+    "named_cells": 21,
     "cleared_cells": 0,
     "k": 5
    }
@@ -338,8 +338,8 @@
  },
  "missed_growth": [
   {
-   "day": "2026-12-10",
-   "at": "2026-12-10T02:33:57+00:00",
+   "day": "2026-12-15",
+   "at": "2026-12-15T20:46:27+00:00",
    "rail": "judge_prescreen",
    "side": "cost",
    "kind": "opportunity_cost",
@@ -353,14 +353,14 @@
    },
    "would_act_sibling_dead": {
     "k": 5,
-    "true_survivors_killed": 46,
-    "cleared_in_sample_killed": 2813,
+    "true_survivors_killed": 55,
+    "cleared_in_sample_killed": 3466,
     "basis": "MEASURED by the look-ahead-free ledger replay"
    }
   },
   {
-   "day": "2026-12-10",
-   "at": "2026-12-10T02:33:57+00:00",
+   "day": "2026-12-15",
+   "at": "2026-12-15T20:46:27+00:00",
    "rail": "judge_prescreen",
    "side": "gain",
    "kind": "compute_freed",
@@ -368,8 +368,8 @@
    "verdict": "MEASURED",
    "units": "judge build seconds freed (rows removed x measured judge seconds per cell)",
    "rows_removed": 0,
-   "seconds_per_cell": 0.07372063973132922,
-   "would_free_seconds_if_all_rules_acted": 23733.2
+   "seconds_per_cell": 0.0621085865120853,
+   "would_free_seconds_if_all_rules_acted": 56402.4
   }
  ],
  "note": "SHADOW records what each rule WOULD remove and removes nothing; every row still reaches the sealed judge. CANON (a code constant) removes only rules marked rule_acts, minus a 1-in-20 holdout, and only after a durable KILL."

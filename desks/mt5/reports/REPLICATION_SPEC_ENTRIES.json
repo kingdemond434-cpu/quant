@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T10:01:58+00:00",
+ "generated_utc": "2026-12-13T02:13:54+00:00",
  "report_only": true,
  "spec_file": "written_specs_p10.json",
  "families_expected": [
@@ -22,22 +22,22 @@
    "status": "WRITTEN",
    "defaults": 9,
    "certificates_at_write": 110,
-   "drift": "unchanged"
+   "drift": "desks/mt5/mt5desk/family_clock_transition.py moved 4701a3a409 -> b0226d00a1; re-read family_clock_transition against the text"
   },
   {
    "family": "cross_asset_residual",
    "status": "WRITTEN",
    "defaults": 9,
    "certificates_at_write": 363,
-   "drift": "desks/mt5/mt5desk/families_orthogonal.py moved 441c34c5ca -> af57309031; re-read family_cross_asset_residual against the text"
+   "drift": "desks/mt5/mt5desk/families_orthogonal.py moved 441c34c5ca -> 5a546adc48; re-read family_cross_asset_residual against the text"
   },
   {
    "family": "macro_conditional",
    "status": "WRITTEN",
    "defaults": 7,
    "certificates_at_write": 152,
-   "drift": "desks/mt5/mt5desk/families_orthogonal.py moved 441c34c5ca -> af57309031; re-read family_macro_conditional against the text"
+   "drift": "desks/mt5/mt5desk/families_orthogonal.py moved 441c34c5ca -> 5a546adc48; re-read family_macro_conditional against the text"
   }
  ],
- "n_drifted": 3
+ "n_drifted": 4
 }

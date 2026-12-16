@@ -1,46 +1,46 @@
 {
- "generated_utc": "2026-12-09T20:00:27+00:00",
+ "generated_utc": "2026-12-12T14:30:59+00:00",
  "law": "BREADTH IS MANDATORY. Every empty alpha cluster must receive at least 3 cells per sweep. ATTEMPTED AND FAILED is a measurement and is fine; NEVER ATTEMPTED is a defect. n_eff ratchets UP only.",
  "why_the_existing_floors_miss_it": "the bandit floors EXPLORATION at 40% of compute, and exploration inside an OCCUPIED cluster is still exploration -- a sweep can satisfy the floor entirely on its four-hundredth session-liquidity variant while eleven clusters get nothing. And bandit.breadth_credit prices new_mechanism at 1.2491 against combine_survivors at 0.8295, a 1.5x spread that cannot outbid a 3x declared cost difference.",
  "declared_clusters": 15,
  "occupied": [
+  "cross_asset_lead_lag",
   "cross_sectional_fx",
   "fixing_roll_calendar",
   "macro_rates",
   "mean_reversion",
   "relative_value",
-  "session_liquidity"
+  "session_liquidity",
+  "trend"
  ],
  "empty": [
   "crisis_drawdown",
-  "cross_asset_lead_lag",
   "event_surprise",
   "execution_entry",
   "news_reaction",
   "options_implied",
   "positioning_flow",
-  "trend",
   "volatility_transition"
  ],
  "cluster_cell_counts": {
-  "cross_sectional_fx": 25412,
-  "cross_asset_lead_lag": 37987,
-  "crisis_drawdown": 9342,
-  "UNCLASSIFIED": 891693,
-  "session_liquidity": 112051,
-  "macro_rates": 19493,
-  "relative_value": 114334,
-  "fixing_roll_calendar": 32202,
-  "volatility_transition": 56708,
-  "event_surprise": 5893,
-  "trend": 30012,
-  "mean_reversion": 20001,
-  "positioning_flow": 1082
+  "crisis_drawdown": 35466,
+  "cross_sectional_fx": 101156,
+  "cross_asset_lead_lag": 91421,
+  "UNCLASSIFIED": 1837484,
+  "macro_rates": 45960,
+  "session_liquidity": 270538,
+  "relative_value": 672538,
+  "event_surprise": 10879,
+  "fixing_roll_calendar": 53122,
+  "trend": 92824,
+  "volatility_transition": 148425,
+  "mean_reversion": 70736,
+  "positioning_flow": 1614
  },
- "counts_basis": "1356210 docket cell(s) classified",
+ "counts_basis": "3432163 docket cell(s) classified",
  "min_cells_per_empty_cluster": 3,
  "census": {
-  "ATTEMPTED": 6,
+  "ATTEMPTED": 4,
   "NEVER_ATTEMPTED": 3
  },
  "never_attempted": [
@@ -64,7 +64,7 @@
   }
  ],
  "ratchet": {
-  "n_eff": 2.063,
+  "n_eff": 2.704,
   "floor": null,
   "status": "FLOOR_SET",
   "why": "first measurement becomes the floor"
@@ -72,21 +72,15 @@
  "clusters": [
   {
    "cluster": "crisis_drawdown",
-   "cells_in_docket": 9342,
+   "cells_in_docket": 35466,
    "verdict": "ATTEMPTED",
-   "why": "9342 cell(s) target this cluster and none has certified. That is a measurement -- the answer is allowed to be no."
-  },
-  {
-   "cluster": "cross_asset_lead_lag",
-   "cells_in_docket": 37987,
-   "verdict": "ATTEMPTED",
-   "why": "37987 cell(s) target this cluster and none has certified. That is a measurement -- the answer is allowed to be no."
+   "why": "35466 cell(s) target this cluster and none has certified. That is a measurement -- the answer is allowed to be no."
   },
   {
    "cluster": "event_surprise",
-   "cells_in_docket": 5893,
+   "cells_in_docket": 10879,
    "verdict": "ATTEMPTED",
-   "why": "5893 cell(s) target this cluster and none has certified. That is a measurement -- the answer is allowed to be no."
+   "why": "10879 cell(s) target this cluster and none has certified. That is a measurement -- the answer is allowed to be no."
   },
   {
    "cluster": "execution_entry",
@@ -108,21 +102,15 @@
   },
   {
    "cluster": "positioning_flow",
-   "cells_in_docket": 1082,
+   "cells_in_docket": 1614,
    "verdict": "ATTEMPTED",
-   "why": "1082 cell(s) target this cluster and none has certified. That is a measurement -- the answer is allowed to be no."
-  },
-  {
-   "cluster": "trend",
-   "cells_in_docket": 30012,
-   "verdict": "ATTEMPTED",
-   "why": "30012 cell(s) target this cluster and none has certified. That is a measurement -- the answer is allowed to be no."
+   "why": "1614 cell(s) target this cluster and none has certified. That is a measurement -- the answer is allowed to be no."
   },
   {
    "cluster": "volatility_transition",
-   "cells_in_docket": 56708,
+   "cells_in_docket": 148425,
    "verdict": "ATTEMPTED",
-   "why": "56708 cell(s) target this cluster and none has certified. That is a measurement -- the answer is allowed to be no."
+   "why": "148425 cell(s) target this cluster and none has certified. That is a measurement -- the answer is allowed to be no."
   }
  ],
  "steer": {
@@ -139,8 +127,8 @@
    "volatility_transition",
    "cross_sectional_fx",
    "cross_asset_lead_lag",
-   "fixing_roll_calendar",
    "trend",
+   "fixing_roll_calendar",
    "macro_rates"
   ],
   "crowded": [
@@ -184,43 +172,43 @@
    },
    {
     "cluster": "cross_sectional_fx",
+    "share_of_book": 0.0001,
+    "marginal_breadth": 0.9999
+   },
+   {
+    "cluster": "cross_asset_lead_lag",
     "share_of_book": 0.0002,
     "marginal_breadth": 0.9998
    },
    {
-    "cluster": "cross_asset_lead_lag",
-    "share_of_book": 0.0003,
-    "marginal_breadth": 0.9997
+    "cluster": "trend",
+    "share_of_book": 0.0009,
+    "marginal_breadth": 0.9991
    },
    {
     "cluster": "fixing_roll_calendar",
-    "share_of_book": 0.0011,
-    "marginal_breadth": 0.9989
-   },
-   {
-    "cluster": "trend",
     "share_of_book": 0.0012,
     "marginal_breadth": 0.9988
    },
    {
     "cluster": "macro_rates",
-    "share_of_book": 0.0066,
-    "marginal_breadth": 0.9934
+    "share_of_book": 0.0058,
+    "marginal_breadth": 0.9942
    },
    {
     "cluster": "relative_value",
-    "share_of_book": 0.0275,
-    "marginal_breadth": 0.9725
+    "share_of_book": 0.0283,
+    "marginal_breadth": 0.9717
    },
    {
     "cluster": "mean_reversion",
-    "share_of_book": 0.0335,
-    "marginal_breadth": 0.9665
+    "share_of_book": 0.03,
+    "marginal_breadth": 0.97
    },
    {
     "cluster": "session_liquidity",
-    "share_of_book": 0.9223,
-    "marginal_breadth": 0.0777
+    "share_of_book": 0.9271,
+    "marginal_breadth": 0.0729
    }
   ],
   "rule": "generator priority x max(0.05, 1 - payer share of the live book); research ordering only, no allocator reads it"

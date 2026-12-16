@@ -2,16 +2,16 @@
   "label": "daily",
   "seed": 20260930,
   "docket": "C:\\opt\\quant\\desks\\mt5\\data\\hypotheses\\external_survivors.json",
-  "docket_unique_cells": 1974140,
+  "docket_unique_cells": 2628579,
   "sample": 6000,
   "overlay": [],
-  "complete": false,
-  "stage": "siblings_minted",
-  "utc_day": "2026-12-10",
-  "started_at": "2026-12-10T05:23:31+00:00",
-  "written_at": "2026-12-10T05:25:21+00:00",
+  "complete": true,
+  "stage": "complete",
+  "utc_day": "2026-12-11",
+  "started_at": "2026-12-11T00:00:38+00:00",
+  "written_at": "2026-12-11T01:00:29+00:00",
   "cells_planned": 6000,
-  "cells_visited": 0,
+  "cells_visited": 6000,
   "judge": {
     "named_unknowns": true,
     "cell_lockbox_cut": true,
@@ -20,14 +20,14 @@
   },
   "coarse_proxy": false,
   "memory": {
-    "available_mb": 29741,
-    "rss_cap_mb": 7435,
-    "peak_rss_mb": 629
+    "available_mb": 28321,
+    "rss_cap_mb": 7080,
+    "peak_rss_mb": 867
   },
-  "lockbox_cut": null,
-  "lockbox_frac": null,
-  "cells_carved_at_own_tail": null,
-  "elapsed_s": 99.6,
+  "lockbox_cut": "2024-10-27 00:00:00",
+  "lockbox_frac": 0.2,
+  "cells_carved_at_own_tail": 40,
+  "elapsed_s": 3584.9,
   "siblings": {
     "status": "MEASURED",
     "peerless_rows": 0,
@@ -35,38 +35,146 @@
     "unfilled_by_family": {}
   },
   "sampled_cells": {
-    "cells": 0,
+    "cells": 6000,
     "gate0_rejected": {},
     "preflight_refused": 0,
-    "build_failed": 0,
-    "build_failed_by_reason": {},
-    "deferred": 0,
-    "judged_built": 0,
-    "unknown": 0,
-    "unknown_share_of_judged": null,
-    "wilson95": null,
-    "unknown_by_reason": {},
-    "unknown_by_cause": {},
-    "unknown_by_family": {},
-    "unknown_by_chart": {},
-    "judged_by_chart": {}
+    "build_failed": 7,
+    "build_failed_by_reason": {
+      "UNREPLAYABLE: dav_bb_meanrev() requires side and the cell's ": 3,
+      "UNREPLAYABLE: dav_range_filter_adx() requires side and the c": 2,
+      "family_raised:TypeError": 1,
+      "UNREPLAYABLE: dav_fakeout_reverse() requires side and the ce": 1
+    },
+    "deferred": 5660,
+    "judged_built": 333,
+    "unknown": 147,
+    "unknown_share_of_judged": 0.4414,
+    "wilson95": [
+      0.3891,
+      0.4951
+    ],
+    "unknown_by_reason": {
+      "no_signals": 64,
+      "short_history_after_cut": 35,
+      "too_rare": 26,
+      "lockbox_consumed_history": 21,
+      "signals_no_trades": 1
+    },
+    "unknown_by_cause": {
+      "never_fires": 39,
+      "short_history_after_cut": 35,
+      "session_excludes_fire_hour": 25,
+      "too_rare": 22,
+      "lockbox_consumed_history": 21,
+      "session_thins_below_60": 4,
+      "signals_no_trades": 1
+    },
+    "unknown_by_family": {
+      "cross_asset_residual": 28,
+      "exogenous_conditioner": 13,
+      "formula": 11,
+      "execution_state": 10,
+      "clock_transition": 7,
+      "overnight_drift": 7,
+      "pca_residual": 4,
+      "regime_transition": 4,
+      "orderflow_imbalance": 3,
+      "monday_gap": 3,
+      "calendar_month": 2,
+      "overnight_gap_decay": 2,
+      "momentum_volgate": 2,
+      "mass_screen_clock": 2,
+      "hedging_demand_close": 2
+    },
+    "unknown_by_chart": {
+      "H1": 35,
+      "H4": 30,
+      "M15": 28,
+      "M5": 26,
+      "M30": 19,
+      "M1": 5,
+      "D1": 4
+    },
+    "judged_by_chart": {
+      "H1": 107,
+      "M15": 64,
+      "M30": 57,
+      "M5": 55,
+      "H4": 40,
+      "M1": 5,
+      "D1": 5
+    }
   },
   "sampled_plus_siblings": {
-    "cells": 0,
+    "cells": 6000,
     "gate0_rejected": {},
     "preflight_refused": 0,
-    "build_failed": 0,
-    "build_failed_by_reason": {},
-    "deferred": 0,
-    "judged_built": 0,
-    "unknown": 0,
-    "unknown_share_of_judged": null,
-    "wilson95": null,
-    "unknown_by_reason": {},
-    "unknown_by_cause": {},
-    "unknown_by_family": {},
-    "unknown_by_chart": {},
-    "judged_by_chart": {}
+    "build_failed": 7,
+    "build_failed_by_reason": {
+      "UNREPLAYABLE: dav_bb_meanrev() requires side and the cell's ": 3,
+      "UNREPLAYABLE: dav_range_filter_adx() requires side and the c": 2,
+      "family_raised:TypeError": 1,
+      "UNREPLAYABLE: dav_fakeout_reverse() requires side and the ce": 1
+    },
+    "deferred": 5660,
+    "judged_built": 333,
+    "unknown": 147,
+    "unknown_share_of_judged": 0.4414,
+    "wilson95": [
+      0.3891,
+      0.4951
+    ],
+    "unknown_by_reason": {
+      "no_signals": 64,
+      "short_history_after_cut": 35,
+      "too_rare": 26,
+      "lockbox_consumed_history": 21,
+      "signals_no_trades": 1
+    },
+    "unknown_by_cause": {
+      "never_fires": 39,
+      "short_history_after_cut": 35,
+      "session_excludes_fire_hour": 25,
+      "too_rare": 22,
+      "lockbox_consumed_history": 21,
+      "session_thins_below_60": 4,
+      "signals_no_trades": 1
+    },
+    "unknown_by_family": {
+      "cross_asset_residual": 28,
+      "exogenous_conditioner": 13,
+      "formula": 11,
+      "execution_state": 10,
+      "clock_transition": 7,
+      "overnight_drift": 7,
+      "pca_residual": 4,
+      "regime_transition": 4,
+      "orderflow_imbalance": 3,
+      "monday_gap": 3,
+      "calendar_month": 2,
+      "overnight_gap_decay": 2,
+      "momentum_volgate": 2,
+      "mass_screen_clock": 2,
+      "hedging_demand_close": 2
+    },
+    "unknown_by_chart": {
+      "H1": 35,
+      "H4": 30,
+      "M15": 28,
+      "M5": 26,
+      "M30": 19,
+      "M1": 5,
+      "D1": 4
+    },
+    "judged_by_chart": {
+      "H1": 107,
+      "M15": 64,
+      "M30": 57,
+      "M5": 55,
+      "H4": 40,
+      "M1": 5,
+      "D1": 5
+    }
   },
   "siblings_only": {
     "cells": 0,

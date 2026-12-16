@@ -1,6 +1,6 @@
 {
  "schema": "critical-slowing/1",
- "generated_at": "2026-12-10T04:30:13+00:00",
+ "generated_at": "2026-12-13T02:03:10+00:00",
  "report_only": true,
  "clock": "broker (NY+7)",
  "params": {
@@ -15,140 +15,140 @@
  "symbols": {
   "XAUUSD": {
    "status": "MEASURED",
-   "state": "UNMEASURED",
-   "last_bar_broker": "2026-12-10T06:20",
+   "state": "NORMAL",
+   "last_bar_broker": "2026-12-11T23:55",
    "prediction": {
     "status": "MEASURED",
     "quintiles": [
      {
-      "n": 6487,
-      "mean_range_bps": 64.18350199849817
+      "n": 11108,
+      "mean_range_bps": 64.00312796390614
      },
      {
-      "n": 6487,
-      "mean_range_bps": 66.4152092265979
+      "n": 11107,
+      "mean_range_bps": 65.01247168654693
      },
      {
-      "n": 6487,
-      "mean_range_bps": 68.08515740769344
+      "n": 11108,
+      "mean_range_bps": 65.09645784751895
      },
      {
-      "n": 6487,
-      "mean_range_bps": 69.1003103603065
+      "n": 11107,
+      "mean_range_bps": 65.46094054723899
      },
      {
-      "n": 6486,
-      "mean_range_bps": 75.44169851974047
+      "n": 11107,
+      "mean_range_bps": 71.86932454577796
      }
     ],
-    "ratio_top_bottom": 1.1754063921520788,
+    "ratio_top_bottom": 1.1229033147615515,
     "verdict": "FAIL"
    },
-   "ratio_hour_controlled": 1.0764384353502785
+   "ratio_hour_controlled": 1.066628665374588
   },
   "EURUSD": {
    "status": "MEASURED",
    "state": "NORMAL",
-   "last_bar_broker": "2026-12-10T02:25",
+   "last_bar_broker": "2026-12-11T23:50",
    "prediction": {
     "status": "MEASURED",
     "quintiles": [
      {
-      "n": 18198,
-      "mean_range_bps": 12.582523141267965
+      "n": 18307,
+      "mean_range_bps": 12.632056759305451
      },
      {
-      "n": 18197,
-      "mean_range_bps": 14.040651201099584
+      "n": 18306,
+      "mean_range_bps": 14.08617332674502
      },
      {
-      "n": 18197,
-      "mean_range_bps": 14.79069450745691
+      "n": 18306,
+      "mean_range_bps": 14.836075151535056
      },
      {
-      "n": 18197,
-      "mean_range_bps": 15.552757945327082
+      "n": 18306,
+      "mean_range_bps": 15.589439552331331
      },
      {
-      "n": 18197,
-      "mean_range_bps": 16.763849370444586
+      "n": 18306,
+      "mean_range_bps": 16.787900735263612
      }
     ],
-    "ratio_top_bottom": 1.3323122224558261,
+    "ratio_top_bottom": 1.3289918700608072,
     "verdict": "PASS"
    },
-   "ratio_hour_controlled": 1.1169558412194356
+   "ratio_hour_controlled": 1.1138489200823571
   },
   "USDJPY": {
    "status": "MEASURED",
    "state": "NORMAL",
-   "last_bar_broker": "2026-12-10T02:25",
+   "last_bar_broker": "2026-12-11T23:50",
    "prediction": {
     "status": "MEASURED",
     "quintiles": [
      {
-      "n": 18193,
-      "mean_range_bps": 17.226335336694895
+      "n": 18302,
+      "mean_range_bps": 17.221992208141742
      },
      {
-      "n": 18193,
-      "mean_range_bps": 16.714464815275136
+      "n": 18302,
+      "mean_range_bps": 16.72766782933584
      },
      {
-      "n": 18193,
-      "mean_range_bps": 17.15049122002087
+      "n": 18302,
+      "mean_range_bps": 17.1209251024882
      },
      {
-      "n": 18193,
-      "mean_range_bps": 17.678444222437474
+      "n": 18302,
+      "mean_range_bps": 17.649491582807368
      },
      {
-      "n": 18193,
-      "mean_range_bps": 19.423214950820235
+      "n": 18302,
+      "mean_range_bps": 19.40925545992781
      }
     ],
-    "ratio_top_bottom": 1.1275302942376624,
+    "ratio_top_bottom": 1.127004078584592,
     "verdict": "FAIL"
    },
-   "ratio_hour_controlled": 1.154009906919546
+   "ratio_hour_controlled": 1.1542066912499218
   },
   "GBPUSD": {
    "status": "MEASURED",
    "state": "NORMAL",
-   "last_bar_broker": "2026-12-10T02:25",
+   "last_bar_broker": "2026-12-11T23:55",
    "prediction": {
     "status": "MEASURED",
     "quintiles": [
      {
-      "n": 18222,
-      "mean_range_bps": 13.336397244831044
+      "n": 18331,
+      "mean_range_bps": 13.372035674136105
      },
      {
-      "n": 18221,
-      "mean_range_bps": 15.260838730162654
+      "n": 18330,
+      "mean_range_bps": 15.268424311132419
      },
      {
-      "n": 18221,
-      "mean_range_bps": 16.50997451199813
+      "n": 18331,
+      "mean_range_bps": 16.523573357711285
      },
      {
-      "n": 18221,
-      "mean_range_bps": 17.55095543419281
+      "n": 18330,
+      "mean_range_bps": 17.594991798597242
      },
      {
-      "n": 18221,
-      "mean_range_bps": 19.10045192346637
+      "n": 18330,
+      "mean_range_bps": 19.096919994405482
      }
     ],
-    "ratio_top_bottom": 1.4322047831073248,
+    "ratio_top_bottom": 1.428123620051532,
     "verdict": "PASS"
    },
-   "ratio_hour_controlled": 1.129184406184015
+   "ratio_hour_controlled": 1.1266828877785067
   }
  },
  "prediction": {
   "verdict": "PASS",
-  "median_ratio": 1.2538593073039523,
+  "median_ratio": 1.2279979743226996,
   "n_symbols": 4
  }
 }

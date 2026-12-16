@@ -1,13 +1,97 @@
 {
- "at": "2026-12-10T03:37:33+00:00",
+ "at": "2026-12-16T08:43:16+00:00",
  "screened": 1500,
- "set_aside": 1,
+ "set_aside": 15,
  "rows": [
   {
-   "sym": "CHFJPY",
-   "family": "formula",
-   "twin": "external.CHFJPY.formula.p=cb067e28c1e95fba",
-   "why": "every measurable dimension reads as a twin of external.CHFJPY.formula.p=cb067e28c1e95fba (feature 1.00, semantic 1.00); the twin is NAMED rather than the candid"
+   "sym": "AUDUSD",
+   "family": "cot_positioning",
+   "twin": "AUDUSD.cot_positioning.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS AUDUSD.cot_positioning.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "EURUSD",
+   "family": "regime_transition",
+   "twin": "EURUSD.regime_transition.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS EURUSD.regime_transition.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "EURUSD",
+   "family": "dow_effect",
+   "twin": "EURUSD.dow_effect.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS EURUSD.dow_effect.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "AUDJPY",
+   "family": "hedging_demand_close",
+   "twin": "AUDJPY.hedging_demand_close.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS AUDJPY.hedging_demand_close.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered questi"
+  },
+  {
+   "sym": "EUSTX50",
+   "family": "liquidity_gamma_reversal",
+   "twin": "EUSTX50.liquidity_gamma_reversal.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS EUSTX50.liquidity_gamma_reversal.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered q"
+  },
+  {
+   "sym": "EURUSD",
+   "family": "stop_cluster_revert",
+   "twin": "EURUSD.stop_cluster_revert.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS EURUSD.stop_cluster_revert.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered questio"
+  },
+  {
+   "sym": "CORN",
+   "family": "carry",
+   "twin": "CORN.carry.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS CORN.carry.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "XAGEUR",
+   "family": "spread_state",
+   "twin": "XAGEUR.spread_state.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS XAGEUR.spread_state.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "US500",
+   "family": "comex_settlement",
+   "twin": "US500.comex_settlement.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS US500.comex_settlement.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "USDJPY",
+   "family": "joint_genome",
+   "twin": "USDJPY.joint_genome.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS USDJPY.joint_genome.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "AUDCHF",
+   "family": "spread_state",
+   "twin": "AUDCHF.spread_state.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS AUDCHF.spread_state.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "EURCHF",
+   "family": "spread_state",
+   "twin": "EURCHF.spread_state.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS EURCHF.spread_state.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "USDJPY",
+   "family": "cot_positioning",
+   "twin": "USDJPY.cot_positioning.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS USDJPY.cot_positioning.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "WHEAT",
+   "family": "overnight_gap_decay",
+   "twin": "WHEAT.overnight_gap_decay.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS WHEAT.overnight_gap_decay.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "NAS100",
+   "family": "comex_settlement",
+   "twin": "NAS100.comex_settlement.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS NAS100.comex_settlement.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
   }
  ],
  "rule": "REDUNDANT on every measurable economic dimension, twin named"

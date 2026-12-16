@@ -1,7 +1,7 @@
 {
  "refill": "asia-bracket-refill-1",
- "measured_at": "2026-12-10T00:40:50+00:00",
- "elapsed_s": 751.0,
+ "measured_at": "2026-12-10T23:36:58+00:00",
+ "elapsed_s": 134.1,
  "status": "MEASURED",
  "why": null,
  "engines": {
@@ -12,22 +12,36 @@
   "rows_note": null
  },
  "summary": {
-  "clocks": 8,
-  "measured": 8,
+  "clocks": 9,
+  "measured": 4,
   "mean_delta_exp_r": 0.0001,
   "gap_days_max": 0
  },
  "bar_source": {
   "mode": "CACHE_ONLY (MetaTrader5 refused; h1_source.from_mt5 refused; EXTRA_SOURCES emptied)",
-  "mt5_attempts_refused": 8,
+  "mt5_attempts_refused": 9,
   "cache_series": {
-   "XAUUSD:H1": 43072,
-   "XAUUSD:M15": 20059
+   "XAUUSD:H1": 43076,
+   "XAUUSD:M15": 100018
   },
   "cache_series_empty": [],
   "note": "bars come from the box's parquet cache only; a clock whose cache is missing or does not cover the window reads UNMEASURED"
  },
  "clocks": [
+  {
+   "key": "XAUUSD.asia#regime=low_vol_rr=2.5_session=asia_ttl_bars=24_vol_filter=high",
+   "recorded": {
+    "n": 0,
+    "exp_r": 0.0,
+    "forward_t": 0.0,
+    "status": "PROMOTION CANDIDATE",
+    "forward_start": "2026-12-10T12:37:31+00:00"
+   },
+   "forward_boundary": "2026-12-10T12:37:31+00:00",
+   "status": "UNMEASURED",
+   "why": "no H1 bars for XAUUSD in the cache covering the window",
+   "spec_source": "certified_sleeves"
+  },
   {
    "key": "XAUUSD.asia#representation=price_only_rr=2.5_vol_filter=high",
    "recorded": {
@@ -38,23 +52,8 @@
     "forward_start": "2026-12-03T00:57:34.294015+00:00"
    },
    "forward_boundary": "2026-12-03T00:57:34.294015+00:00",
-   "fixed": {
-    "n": 2,
-    "exp_r": 0.0973,
-    "t": 2.358,
-    "cum_r": 0.1947
-   },
-   "old": {
-    "n": 2,
-    "exp_r": 0.0971,
-    "t": 2.367,
-    "cum_r": 0.1941
-   },
-   "delta_exp_r": 0.0002,
-   "delta_cum_r": 0.0006,
-   "gap_days": 0,
-   "gap_dates": [],
-   "status": "MEASURED",
+   "status": "UNMEASURED",
+   "why": "no H1 bars for XAUUSD in the cache covering the window",
    "spec_source": "certified_sleeves"
   },
   {
@@ -67,23 +66,8 @@
     "forward_start": "2026-11-05T14:56:32+00:00"
    },
    "forward_boundary": "2026-11-05T14:56:32+00:00",
-   "fixed": {
-    "n": 11,
-    "exp_r": 0.3969,
-    "t": 1.834,
-    "cum_r": 4.3663
-   },
-   "old": {
-    "n": 11,
-    "exp_r": 0.3969,
-    "t": 1.834,
-    "cum_r": 4.3664
-   },
-   "delta_exp_r": 0.0,
-   "delta_cum_r": -0.0001,
-   "gap_days": 0,
-   "gap_dates": [],
-   "status": "MEASURED",
+   "status": "UNMEASURED",
+   "why": "no H1 bars for XAUUSD in the cache covering the window",
    "spec_source": "certified_sleeves"
   },
   {
@@ -96,23 +80,8 @@
     "forward_start": "2026-11-05T14:56:41+00:00"
    },
    "forward_boundary": "2026-11-05T14:56:41+00:00",
-   "fixed": {
-    "n": 11,
-    "exp_r": 0.5787,
-    "t": 1.816,
-    "cum_r": 6.3653
-   },
-   "old": {
-    "n": 11,
-    "exp_r": 0.5788,
-    "t": 1.815,
-    "cum_r": 6.3664
-   },
-   "delta_exp_r": -0.0001,
-   "delta_cum_r": -0.0011,
-   "gap_days": 0,
-   "gap_dates": [],
-   "status": "MEASURED",
+   "status": "UNMEASURED",
+   "why": "no H1 bars for XAUUSD in the cache covering the window",
    "spec_source": "certified_sleeves"
   },
   {
@@ -125,23 +94,8 @@
     "forward_start": "2026-11-05T14:56:38+00:00"
    },
    "forward_boundary": "2026-11-05T14:56:38+00:00",
-   "fixed": {
-    "n": 11,
-    "exp_r": 0.4878,
-    "t": 1.837,
-    "cum_r": 5.3658
-   },
-   "old": {
-    "n": 11,
-    "exp_r": 0.4879,
-    "t": 1.837,
-    "cum_r": 5.3664
-   },
-   "delta_exp_r": -0.0001,
-   "delta_cum_r": -0.0006,
-   "gap_days": 0,
-   "gap_dates": [],
-   "status": "MEASURED",
+   "status": "UNMEASURED",
+   "why": "no H1 bars for XAUUSD in the cache covering the window",
    "spec_source": "certified_sleeves"
   },
   {

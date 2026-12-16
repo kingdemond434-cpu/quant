@@ -1,11 +1,11 @@
 {
- "at": "2026-12-10T00:30:31+00:00",
+ "at": "2026-12-16T00:30:11+00:00",
  "status": "OK",
- "n_critics_answered": 8,
+ "n_critics_answered": 6,
  "n_subjects_with_a_panel": 1,
  "n_subjects": 1,
  "calls_made": 14,
- "free_budget_left_after": 866,
+ "free_budget_left_after": 867,
  "roles": [
   "causal_critic",
   "statistician",
@@ -73,30 +73,40 @@
    "liquid",
    "meta",
    "nvidia",
-   "particle-ai",
    "recursive",
    "scaledown",
-   "~recursive"
+   "z-ai",
+   "~recursive",
+   "~z-ai"
   ],
-  "n_vendors": 8,
-  "priors_caveat": "roles were dealt round-robin across 8 free VENDOR(s): google, liquid, meta, nvidia, particle-ai, recursive, scaledown, ~recursive. Every verdict records the model that produced it, so a reader can check whether an agreement is corroboration or duplication."
+  "n_vendors": 9,
+  "priors_caveat": "roles were dealt round-robin across 9 free VENDOR(s): google, liquid, meta, nvidia, recursive, scaledown, z-ai, ~recursive, ~z-ai. Every verdict records the model that produced it, so a reader can check whether an agreement is corroboration or duplication."
  },
  "results": [
   {
    "subject": {
-    "key": "external.XAUAUD.clock_transition.p=bd9b09a5b8ef5c68",
-    "symbol": "XAUAUD",
-    "family": "clock_transition",
+    "key": "external.NZDJPY@M15.formula.p=02c750208e21c2f6",
+    "symbol": "NZDJPY",
+    "family": "formula",
     "params": {
-     "hold_bars": 4,
-     "label": "cme_fx_close",
-     "lead_bars": 1,
-     "mode": "into",
-     "stamp_hour": 1
+     "atr_n": 20,
+     "entry_z": 1.5,
+     "expr": [
+      "delay",
+      "spread",
+      3
+     ],
+     "hold_bars": 32,
+     "norm": 240,
+     "rr": 1.5,
+     "session": "london_am",
+     "side_mode": "follow",
+     "stop_atr": 2.0,
+     "timeframe": "M15"
     },
     "selector": "asia",
-    "gated_at": "2026-12-09T22:31:45.226973+00:00",
-    "days": 1436,
+    "gated_at": "2026-12-15T22:36:09.214563+00:00",
+    "days": 452,
     "gates": {
      "economic_prior": {
       "passed": true,
@@ -105,22 +115,22 @@
      },
      "in_sample_screen": {
       "passed": true,
-      "sharpe": 0.2107
+      "sharpe": 0.182
      },
      "deflated_sharpe": {
       "passed": true,
-      "dsr": 1.0,
-      "sr0": 0.0873,
-      "n_trials": 1670983236,
+      "dsr": 0.9769,
+      "sr0": 0.0879,
+      "n_trials": 2212415791,
       "campaign_trials": 109,
-      "lifetime_basis": "lifetime union trials 1670983236 (family clock_transition: 472855; campaign 109)",
+      "lifetime_basis": "lifetime union trials 2212415791 (family formula: 2316251; campaign 109)",
       "variance_of_sharpes": 0.0002,
       "variance_basis": "fixed_variance_of_sharpes(0.0002)",
-      "variance_measured_this_sweep": 0.213129
+      "variance_measured_this_sweep": 0.23813
      },
      "pbo": {
       "passed": true,
-      "pbo": 0.0006
+      "pbo": 0.0
      },
      "reality_check_spa": {
       "passed": true,
@@ -128,32 +138,32 @@
      },
      "cpcv": {
       "passed": true,
-      "mean_oos_sharpe": 0.2119,
+      "mean_oos_sharpe": 0.1819,
       "folds": 15
      },
      "walk_forward": {
       "passed": true,
-      "oos_sharpe": 0.2614,
-      "stability": 1.0
+      "oos_sharpe": 0.1703,
+      "stability": 0.75
      },
      "stress_costs": {
       "passed": true,
-      "exp_x3": 0.0516
+      "exp_x3": 0.2325
      },
      "lockbox": {
       "passed": true,
-      "lockbox_sharpe": 0.1306,
-      "n_days": 405,
-      "hurdle_sr0": 0.0873,
-      "tail_sharpe": 0.1442,
-      "half_degradation_z": -2.0413,
+      "lockbox_sharpe": 0.2144,
+      "n_days": 567,
+      "hurdle_sr0": 0.0879,
+      "tail_sharpe": 0.2372,
+      "half_degradation_z": -1.1172,
       "basis": "reserved_final_calendar_fraction_carved_before_program_matrix; held, recent-tail and half-split reads all clear the cell's deflated hurdle sr0 (v4)",
-      "cut": "2025-05-09 00:00:00",
+      "cut": "2024-09-25 00:00:00",
       "cut_basis": "campaign"
      },
      "expected_value": {
       "passed": true,
-      "ev": 0.0561
+      "ev": 0.2325
      },
      "swap_cost": {
       "passed": true,
@@ -218,7 +228,7 @@
       "pit"
      ],
      "verdict": "UNDERMINES",
-     "text": "The missing time fact: **certified timestamps on the five money-path feeds** (`universe_bars`, `macro_events`, `cost_surface`, `carry_state`, `live_ledger`).  \nThe PIT audit shows `n_certified: 0` / `coverage_pct: 0.0` \u2014 none of the 10 paths have verified point-in-time correctness.  \n\nA wrong answer costs: **the allocator deploys capital on strategies whose backtest/forward expectancy is contaminated by look-ahead bias of unknown magnitude**. Every live sleeve promoted from these paths carries an unmeasured overstatement of E[log W]; the survival envelope cannot bound the true risk.  \n\nField: `money_path_uncertified` timestamps  \nPath: PIT certification pipeline \u2192 timestamp verification for each feed \u2192 `n_certified` counter  \n\nVERDICT: UNDERMINES",
+     "text": "The PIT audit shows **0% coverage** across 10 paths \u2014 none are certified. The single field that most endangers a live decision is:\n\n**live_ledger** (in `money_path_uncertified`)\n\nA live decision without PIT-certified ledger state means you do not know, at decision time, your actual equity, margin used, open positions, or available buying power. A wrong answer here causes immediate, uncapped losses: margin calls, unintended leverage, duplicate fills, or missed stop-outs. The cost is not statistical \u2014 it is account termination.\n\nVERDICT: UNDERMINES",
      "intake": {
       "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
@@ -227,32 +237,32 @@
     },
     {
      "role": "execution_critic",
-     "status": "ERROR",
-     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"particle-ai/particle-1:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Particle ",
-     "saw": [
-      "construction",
-      "costs"
-     ]
-    },
-    {
-     "role": "portfolio_critic",
      "status": "OK",
      "model": "recursive/flint-v1.1:free",
      "saw": [
-      "portfolio"
+      "construction",
+      "costs"
      ],
-     "verdict": "CANNOT_JUDGE",
-     "text": "Given only n_symbols=5, mean_abs_pearson=0.149, n_eff_linear=3.13, and null hidden tail dependence, plus withheld construction/mechanism/known families, I cannot determine whether adding this raises independent bets or duplicates an existing one. The measured effective breadth does not establish tail independence, and hidden_dependence is null. Without knowing what \u201cthis\u201d is and its relationship to the existing book, any claim of more independent positive-expectancy bets inside the same heat is unsupported. I will not speculate or propose changes.\n\nVERDICT: CANNOT_JUDGE",
+     "verdict": "UNPARSED",
+     "text": "",
      "intake": {
-      "verdict": "ADMIT",
-      "matched": "add , independent, breadth",
-      "why": "names a bottleneck, a wiring gap or an additive capability -- the class of recommendation that can be implemented into the system."
+      "verdict": "NOT_A_RECOMMENDATION",
+      "matched": null,
+      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
      }
+    },
+    {
+     "role": "portfolio_critic",
+     "status": "ERROR",
+     "why": "HTTP 400: {\"error\":{\"message\":\"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice\",\"code\":400,\"metadata\":{\"provider_name\":\"ScaleDown\"}},\"user_id\":\"user_3GNQ3av363TbrI2bc5pw6swFaim\"}",
+     "saw": [
+      "portfolio"
+     ]
     },
     {
      "role": "novelty_critic",
      "status": "ERROR",
-     "why": "HTTP 400: {\"error\":{\"message\":\"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice\",\"code\":400,\"metadata\":{\"provider_name\":\"ScaleDown\"}},\"user_id\":\"user_3GNQ3av363TbrI2bc5pw6swFaim\"}",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Decart\",\"is_byok\":f",
      "saw": [
       "mechanism",
       "known_families"
@@ -277,7 +287,7 @@
     {
      "role": "red_team",
      "status": "ERROR",
-     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI ",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Decart\",\"is_byok\":f",
      "saw": [
       "mechanism",
       "construction"
@@ -285,45 +295,31 @@
     },
     {
      "role": "forward_critic",
-     "status": "OK",
-     "model": "liquid/lfm-3-1.7b:free",
+     "status": "ERROR",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI ",
      "saw": [
       "forward"
-     ],
-     "verdict": "UNPARSED",
-     "text": "",
-     "intake": {
-      "verdict": "NOT_A_RECOMMENDATION",
-      "matched": null,
-      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
-     }
+     ]
     },
     {
      "role": "generation",
-     "status": "OK",
-     "model": "meta/muse-ember-1.1:free",
+     "status": "ERROR",
+     "why": "URLError: <urlopen error URLError:SSLEOFError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1077)>>",
      "saw": [
       "mechanism",
       "frontier"
-     ],
-     "verdict": "UNPARSED",
-     "text": "",
-     "intake": {
-      "verdict": "NOT_A_RECOMMENDATION",
-      "matched": null,
-      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
-     }
+     ]
     },
     {
      "role": "simulation",
      "status": "OK",
-     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+     "model": "meta/muse-ember-1.1:free",
      "saw": [
       "construction",
       "worlds"
      ],
-     "verdict": "UNDERMINES",
-     "text": "The construction assumes a persistent directional bias **into the CME FX close** (stamp_hour=1, mode=\"into\") with a 1-bar lead and 4-bar hold. The first synthetic world that breaks it is **`session_boundary_liquidity_vacuum`** \u2014 a regime where the hour *into* the CME close suffers systematic spread widening, quote thinning, and order-book withdrawal (rollover, prime-broker netting, CME settlement window).  \n\n**Failure signature**: entry at next-bar open slips consistently against the signal; the ATR stop is hit before the 4-bar TTL expires because the \"into-close\" drift is drowned by noise and adverse slippage. Net expectancy collapses to negative even before costs.  \n\n**Single regime to settle it**: `cme_fx_close_transition_reversal` \u2014 a generated regime that forces the hour *into* the close to exhibit **mean-reversion** (price snaps back from the pre-close push) with widened spreads. If the construction survives that regime with positive cost-stressed expectancy, the clock_transition logic holds; otherwise it is curve-fit to a historical liquidity profile that no longer exists.\n\nVERDICT: UNDERMINES",
+     "verdict": "UNPARSED",
+     "text": "",
      "intake": {
       "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
@@ -333,19 +329,19 @@
    ],
    "tally": {
     "supports": 0,
-    "undermines": 2,
-    "cannot_judge": 1,
-    "errors": 4
+    "undermines": 1,
+    "cannot_judge": 0,
+    "errors": 6
    },
    "dissent_pairs": [],
    "n_dissent_pairs": 0,
    "review": {
-    "status": "OK",
-    "text": "AGREEMENTS:\n- On \"numbers\": statistician and alternative_explanation both verdict UNPARSED.\n- On \"mechanism\": alternative_explanation and generation both verdict UNPARSED.\n\nDISSENTS:\n- On \"construction\": leakage_hunter says UNPARSED, simulation says UNDERMINES.\n\nVERDICT: CANNOT_JUDGE"
+    "status": "ERROR",
+    "text": "URLError: <urlopen error URLError:SSLEOFError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1077)>>"
    },
    "meta_review": {
-    "status": "OK",
-    "text": "The review drops three verdicts entirely: **data_pit_critic (UNDERMINES)** with a specific PIT-certification failure (0/10 paths certified), **portfolio_critic (CANNOT_JUDGE)** with a detailed breadth/tail-dependence analysis, and **forward_critic (UNPARSED)**. It also mis-frames the simulation dissent as a generic \"construction\" disagreement when simulation identifies a concrete regime (`session_boundary_liquidity_vacuum`) that breaks the clock-transition logic. The review's CANNOT_JUDGE conclusion does not jointly follow from the verdicts because two UNDERMINES verdicts (data_pit_critic, simulation) raise specific, unaddressed falsifiers that would normally force a negative or conditional judgment, not agnosticism.\n\nVERDICT: UNDERMINES"
+    "status": "ERROR",
+    "text": "model discovery failed: URLError: <urlopen error URLError:ConnectionAbortedError: <urlopen error [WinError 10053] An established connection was aborted by the software in your host machine>>"
    },
    "refused_by_standing_order": []
   }
@@ -356,7 +352,7 @@
   "path": "C:\\opt\\quant\\desks\\mt5\\data\\scientist_tournament_ledger.jsonl"
  },
  "ledger_note": "tournament verdicts are recorded in data/scientist_tournament_ledger.jsonl and are deliberately NOT written to blind_review_ledger.jsonl: that ledger vetoes live promotion and adding a veto is refused under the never-reduce-aggressiveness standing order",
- "headline": "8 critic(s) answered and none contradicted another. Read that carefully: consensus among critics is nearly free to manufacture and carries little information, especially where the free catalogue seats them on one vendor.",
+ "headline": "6 critic(s) answered and none contradicted another. Read that carefully: consensus among critics is nearly free to manufacture and carries little information, especially where the free catalogue seats them on one vendor.",
  "boundary": "NOTHING HERE CERTIFIES, SIZES OR PROMOTES. Verdicts are opinions with an audit trail. Every recommendation passes audit_intake first: anything touching the 20% heat floor and anything proposing a smaller book is REFUSED on sight and the refusal kept on the record. A critic may be timid; the desk may not act on it.",
  "why": "consensus among critics is nearly free to manufacture -- a shared brief and a shared model produce it by construction -- and carries almost no information. Two independent readers of different evidence reaching OPPOSITE verdicts have located the exact place where the desk's belief is unsupported."
 }
