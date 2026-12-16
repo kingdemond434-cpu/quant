@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-16T12:45:36.651232+00:00",
+ "generated_utc": "2026-12-16T13:50:01.638878+00:00",
  "rows": {
   "external.AUDCHF.overnight_gap_decay.p=44136fa355b3678a": {
    "verdict": "CHALLENGED",
@@ -91829,7 +91829,7 @@
    }
   },
   "external.AUDNZD@M15.clock_transition.p=570e82b728fc2b76": {
-   "verdict": "FAILED",
+   "verdict": "CHALLENGED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -91851,7 +91851,7 @@
    }
   },
   "external.CHFJPY@M15.clock_transition.p=744377a73defc281": {
-   "verdict": "FAILED",
+   "verdict": "CHALLENGED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -91862,7 +91862,7 @@
    }
   },
   "external.GBPCAD@M15.clock_transition.p=c3f9722b441ed329": {
-   "verdict": "FAILED",
+   "verdict": "CHALLENGED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -91873,7 +91873,7 @@
    }
   },
   "external.NZDCAD@M15.clock_transition.p=744377a73defc281": {
-   "verdict": "FAILED",
+   "verdict": "CHALLENGED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -91884,7 +91884,7 @@
    }
   },
   "external.NZDCAD@M15.clock_transition.p=d3f0b16f8ab47e1e": {
-   "verdict": "FAILED",
+   "verdict": "CHALLENGED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -91895,7 +91895,7 @@
    }
   },
   "external.NZDCHF@M15.clock_transition.p=d3f0b16f8ab47e1e": {
-   "verdict": "FAILED",
+   "verdict": "CHALLENGED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -91906,7 +91906,7 @@
    }
   },
   "external.NZDCHF@M15.clock_transition.p=e9ea8f301dbaf4cb": {
-   "verdict": "FAILED",
+   "verdict": "CHALLENGED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -91917,7 +91917,7 @@
    }
   },
   "external.NZDJPY@M15.clock_transition.p=e9ea8f301dbaf4cb": {
-   "verdict": "FAILED",
+   "verdict": "CHALLENGED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -92049,7 +92049,7 @@
    }
   },
   "external.NZDCAD@M30.clock_transition.p=be6c70016e2c4e50": {
-   "verdict": "CHALLENGED",
+   "verdict": "FAILED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -92060,7 +92060,7 @@
    }
   },
   "external.NZDCHF@M30.clock_transition.p=be6c70016e2c4e50": {
-   "verdict": "CHALLENGED",
+   "verdict": "FAILED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -92071,7 +92071,7 @@
    }
   },
   "external.NZDJPY@M30.clock_transition.p=be6c70016e2c4e50": {
-   "verdict": "CHALLENGED",
+   "verdict": "FAILED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -92104,7 +92104,7 @@
    }
   },
   "external.AUDCAD@M15.clock_transition.p=86e2c6dad2a02985": {
-   "verdict": "CHALLENGED",
+   "verdict": "FAILED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -92115,7 +92115,7 @@
    }
   },
   "external.AUDCAD@M15.clock_transition.p=094be6e0397efce4": {
-   "verdict": "CHALLENGED",
+   "verdict": "FAILED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -92126,7 +92126,7 @@
    }
   },
   "external.AUDCAD@M15.clock_transition.p=e3c5bb61ac7929cd": {
-   "verdict": "CHALLENGED",
+   "verdict": "FAILED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -92137,7 +92137,7 @@
    }
   },
   "external.AUDJPY@M15.clock_transition.p=394e4dea6d7ab1be": {
-   "verdict": "CHALLENGED",
+   "verdict": "FAILED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -92148,7 +92148,7 @@
    }
   },
   "external.AUDJPY@M15.clock_transition.p=094be6e0397efce4": {
-   "verdict": "CHALLENGED",
+   "verdict": "FAILED",
    "review_failed": [],
    "family": "clock_transition",
    "theory": {
@@ -206794,6 +206794,24 @@
     "confidence": 0.1053,
     "sd": 0.0491,
     "status": "REFUTED"
+   }
+  },
+  "external.NAS100@M5.mass_screen_lead.p=9a8cf6fc8c1b8aac": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "mass_screen_lead",
+   "theory": {
+    "status": "UNMEASURED",
+    "n_oos": 0
+   }
+  },
+  "external.NAS100@M5.mass_screen_lead.p=4a8d4e793e45f009": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "mass_screen_lead",
+   "theory": {
+    "status": "UNMEASURED",
+    "n_oos": 0
    }
   }
  },
