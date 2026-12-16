@@ -1,24 +1,29 @@
 {
- "ok": true,
- "running_sha": "3428603779c09cd54ae0264fd9c4f5872a0823fb",
- "release_sha": "30e9d1246f44a188594b20d27cfd86fcdc21f473",
- "reason": "running 3428603779c0 is the sealed code 30e9d1246f44 plus seal/state commits only (1 path(s))",
- "age_h": 0.998,
+ "ok": false,
+ "running_sha": "2d98bbbf63627b177a375728659d85d2dd25e535",
+ "release_sha": "19f2fbcf7daf1c83c4a816f32f3d75851b305cf1",
+ "reason": "running 2d98bbbf6362 carries 4 path(s) the sealed release 19f2fbcf7daf never named: ['ops/audit_mirror/compaction.py', 'ops/audit_mirror/retention.py', 'ops/audit_mirror/sync_audit_mirror.py', 'tests/ops/test_mirror_retention.py']",
+ "age_h": 0.04,
  "stale": false,
  "measured": true,
  "stale_refuses": false,
  "source": "git",
- "release_id": "1d95e66b3c49",
- "changed_paths": [],
+ "release_id": "755361455bf0",
+ "changed_paths": [
+  "ops/audit_mirror/compaction.py",
+  "ops/audit_mirror/retention.py",
+  "ops/audit_mirror/sync_audit_mirror.py",
+  "tests/ops/test_mirror_retention.py"
+ ],
  "drift": [],
  "report": [
   "survivor canon on disk differs from the sealed one (reported only)"
  ],
- "at": "2026-12-16T14:30:30+00:00",
+ "at": "2026-12-16T15:37:12+00:00",
  "tested_sha": "UNMEASURED",
  "tested_gates": "UNMEASURED",
  "allocator_certificate": "fc3d27f2af1b3eb0@2026-12-16T14:06:14.152048+00:00 proof=FAILED book=multiperiod",
  "ci_run_id": "UNMEASURED",
- "allows_new_risk": true,
- "verdict": "OK"
+ "allows_new_risk": false,
+ "verdict": "REFUSED"
 }
