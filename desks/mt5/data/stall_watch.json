@@ -1,71 +1,88 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "STACKED moat_silver: killed duplicate pid 36880 (kept oldest 41296)",
-                    "STACKED moat_silver: killed duplicate pid 17764 (kept oldest 41296)",
+                    "STACKED moat_silver: killed duplicate pid 10408 (kept oldest 24508)",
+                    "STACKED moat_silver: killed duplicate pid 932 (kept oldest 24508)",
                     "DISABLED MT5-UniversalGate: re-enabled",
                     "DISABLED MT5-QQuantGatesCertify: re-enabled",
+                    "TASK CENSUS UNMEASURED: MT5-Gauntlet could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Shadow could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Hourly could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-MoatRecorder could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Universe could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.1h old but origin\u0027s newest box-published state is never -- delivery is broken, the desk is not idle | unpushed local commits: 3445 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-16T20:38:05.9407558+01:00 ABORT: box state was not handed to the forge state stage this pass; the next slot retries",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 3.1h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 665.7h old -- delivery is broken, the desk is not idle"
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 3.7h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 666.4h old -- delivery is broken, the desk is not idle"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "moat_silver.tree2.41296":  {
-                                                  "cpu":  5.6875,
-                                                  "at":  "2026-12-16T23:50:03.0398563+01:00"
+                  "shadow_cycle.tree2.39788":  {
+                                                   "cpu":  83.609375,
+                                                   "at":  "2026-12-17T00:20:02.9725608+01:00"
+                                               },
+                  "external_gauntlet.tree2.12580":  {
+                                                        "cpu":  247.484375,
+                                                        "at":  "2026-12-17T00:20:02.9725608+01:00"
+                                                    },
+                  "moat_silver.tree2.24508":  {
+                                                  "cpu":  8.53125,
+                                                  "at":  "2026-12-17T00:20:02.9725608+01:00"
                                               },
-                  "shadow_cycle.tree2.21804":  {
-                                                   "cpu":  0.203125,
-                                                   "at":  "2026-12-16T23:50:03.0398563+01:00"
-                                               }
+                  "fail.MT5-MoatSilver":  {
+                                              "cpu":  -1,
+                                              "at":  "2026-12-17T00:20:02.9725608+01:00"
+                                          }
               },
     "alerts_line":  null,
-    "free_gb":  330.5,
+    "free_gb":  327,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  28789,
+                   "free_phys_mb":  27040,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
+                                          "pid":  18084,
+                                          "name":  "warm_gauntlet_cache.py",
+                                          "commit_mb":  13713,
+                                          "rss_mb":  12552
+                                      },
+                                      {
                                           "pid":  23828,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  12042,
-                                          "rss_mb":  10910
+                                          "commit_mb":  12699,
+                                          "rss_mb":  11571
                                       },
                                       {
-                                          "pid":  29740,
-                                          "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  10362,
-                                          "rss_mb":  9663
-                                      },
-                                      {
-                                          "pid":  22080,
-                                          "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  9421,
-                                          "rss_mb":  8229
-                                      },
-                                      {
-                                          "pid":  18348,
+                                          "pid":  21096,
                                           "name":  "python.exe",
-                                          "commit_mb":  7161,
-                                          "rss_mb":  6096
+                                          "commit_mb":  6503,
+                                          "rss_mb":  5114
                                       },
                                       {
                                           "pid":  41412,
                                           "name":  "cell_conversion_audit.py",
                                           "commit_mb":  5951,
-                                          "rss_mb":  98
+                                          "rss_mb":  103
                                       },
                                       {
-                                          "pid":  41784,
-                                          "name":  "producer.py",
-                                          "commit_mb":  4380,
-                                          "rss_mb":  104
+                                          "pid":  28724,
+                                          "name":  "python.exe",
+                                          "commit_mb":  5675,
+                                          "rss_mb":  4301
+                                      },
+                                      {
+                                          "pid":  24320,
+                                          "name":  "research_tree.py",
+                                          "commit_mb":  4708,
+                                          "rss_mb":  398
                                       }
                                   ],
-                   "free_commit_mb":  94018
+                   "free_commit_mb":  95905
                },
     "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-16T22:50:51.9630858Z"
+    "checked_at":  "2026-12-16T23:32:25.9158386Z"
 }
