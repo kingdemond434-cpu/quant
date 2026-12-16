@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T00:31:38+00:00",
+ "generated_at": "2026-12-16T23:31:56+00:00",
  "budget_s": 420.0,
  "dry_run": false,
  "family": "formula",
@@ -7,17 +7,28 @@
  "generators": {
   "gplearn": {
    "seat": "gplearn_factory",
-   "symbols": [],
-   "cells": 0,
-   "trials": 0,
-   "status": "RAN"
-  },
-  "alphagen": {
-   "seat": "alphagen_factory",
-   "symbols": [],
-   "cells": 0,
-   "trials": 0,
-   "status": "RAN"
+   "symbols": [
+    {
+     "symbol": "GBPJPY",
+     "found": 4,
+     "donated": 4,
+     "programs_evaluated": 1500,
+     "episodes": null,
+     "rows": 2000
+    }
+   ],
+   "cells": 4,
+   "trials": 4,
+   "status": "RAN",
+   "failure_feedback": {
+    "source": "gplearn_factory",
+    "n": 4,
+    "status": "MEASURED",
+    "dying": 0,
+    "reviving": 4,
+    "table_at": "2026-12-16T05:31:32+00:00",
+    "why": "ordered by the failure prior, dying structures last; nothing dropped"
+   }
   }
  },
  "scope": {
@@ -68,66 +79,20 @@
   "alpha101_alpha054",
   "alpha101_alpha101"
  ],
- "horizon": 24,
+ "horizon": 8,
  "alphagen_policy": {
-  "baseline": -0.043383,
-  "episodes": 515190,
-  "top_tokens": [
-   [
-    "op:sub",
-    8.0
-   ],
-   [
-    "op:div",
-    7.580811047485664
-   ],
-   [
-    "leaf:flow",
-    7.574936606556058
-   ],
-   [
-    "leaf:activity",
-    7.478076094886213
-   ],
-   [
-    "op:LEAF",
-    7.371216571228496
-   ],
-   [
-    "leaf:high",
-    7.371216571228496
-   ],
-   [
-    "op:mul",
-    1.9699915086976627
-   ],
-   [
-    "op:corr",
-    0.9230793019536595
-   ],
-   [
-    "leaf:lib:alpha101_alpha006",
-    0.6876387222533347
-   ],
-   [
-    "leaf:lib:alpha158_WVMA20",
-    0.2442702387869475
-   ],
-   [
-    "leaf:lib:alpha101_alpha012",
-    0.09710751073934401
-   ],
-   [
-    "leaf:lib:alpha158_CORR20",
-    -0.08573483195829121
-   ]
-  ]
+  "kind": "PPO GRU over the typed grammar (UM10)",
+  "episodes": 354090,
+  "updates": null,
+  "entropy_norm": null,
+  "ent_coef": null,
+  "report": "reports/ALPHAGEN_RL.json"
  },
  "alphalens": {
-  "tearsheets": 0,
-  "median_abs_ic_h8": null,
+  "tearsheets": 4,
+  "median_abs_ic_h8": 0.11947,
   "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen"
  },
- "cells_total": 0,
- "seconds": 221.0
+ "cells_total": 4,
+ "seconds": 622.7
 }
