@@ -1,34 +1,22 @@
 {
- "at": "2026-12-16T16:50:38+00:00",
+ "at": "2026-12-16T17:40:41+00:00",
  "schema": 1,
  "scoreboard": {
-  "at": "2026-12-16T16:49:58+00:00",
+  "at": "2026-12-16T17:24:22+00:00",
   "counts": {
-   "BELOW": 900,
-   "UNMEASURED": 401,
+   "BELOW": 860,
+   "UNMEASURED": 403,
    "PARKED": 4,
-   "OK": 906,
+   "OK": 696,
    "PAUSED": 2
   },
   "money_and_judge": [
    {
-    "metric": "verdicts_first_terminal.1h",
-    "value": 383,
-    "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 18 min old; floor 100k/day +25%/wk from 11-26"
-   },
-   {
-    "metric": "judge.first_verdicts_per_build_hour",
-    "value": 288.1,
-    "status": "BELOW",
-    "why": "cells of this sweep that reached the gates (>= 60 days) per hour of build_shards; the slice is never-judged first"
-   },
-   {
     "metric": "judge.idle_seconds_between_builds",
     "value": {
-     "median_gap_s": 4762.1,
-     "idle_now_s": 3191.2,
-     "building_now": false,
+     "median_gap_s": 4456.6,
+     "idle_now_s": null,
+     "building_now": true,
      "recent_gaps_s": [
       11940.1,
       4762.1,
@@ -37,12 +25,25 @@
       4456.6,
       5825.9,
       4795.9,
-      4219.2
+      4219.2,
+      4273.8
      ],
-     "alert_no_build_over_5min": true
+     "alert_no_build_over_5min": false
     },
     "status": "BELOW",
     "why": "gap between one build wave's end and the next one's start"
+   },
+   {
+    "metric": "verdicts_first_terminal.1h",
+    "value": 383,
+    "status": "BELOW",
+    "why": "JUDGING_THROUGHPUT.json 52 min old; floor 100k/day +25%/wk from 11-26"
+   },
+   {
+    "metric": "judge.first_verdicts_per_build_hour",
+    "value": 288.1,
+    "status": "BELOW",
+    "why": "cells of this sweep that reached the gates (>= 60 days) per hour of build_shards; the slice is never-judged first"
    },
    {
     "metric": "judge.testable_share",
@@ -56,22 +57,22 @@
     "why": "share of a sweep's built cells that reach the gates (>= 60 days)"
    },
    {
+    "metric": "disk.free_pct",
+    "value": 2.7,
+    "status": "BELOW",
+    "why": "35 GB free of 1288 GB; PERMANENT disk guard 85%"
+   },
+   {
     "metric": "candidates_created.24h",
     "value": 30898,
     "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 18 min old; floor 100k/day +25%/wk from 11-26"
+    "why": "JUDGING_THROUGHPUT.json 52 min old; floor 100k/day +25%/wk from 11-26"
    },
    {
     "metric": "verdicts_first_terminal.24h",
     "value": 31906,
     "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 18 min old; floor 100k/day +25%/wk from 11-26"
-   },
-   {
-    "metric": "disk.free_pct",
-    "value": 3.44,
-    "status": "BELOW",
-    "why": "44 GB free of 1288 GB; PERMANENT disk guard 85%"
+    "why": "JUDGING_THROUGHPUT.json 52 min old; floor 100k/day +25%/wk from 11-26"
    },
    {
     "metric": "judge.first_verdicts_24h",
@@ -96,7 +97,7 @@
      "next_rung": 100000
     },
     "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 18 min old; flat 100k target (zuck 2026-12-04)"
+    "why": "JUDGING_THROUGHPUT.json 52 min old; flat 100k target (zuck 2026-12-04)"
    },
    {
     "metric": "producers.healthy_pct",
@@ -106,7 +107,7 @@
    },
    {
     "metric": "judge.build_core_utilisation",
-    "value": 0.4557,
+    "value": 0.4611,
     "status": "BELOW",
     "why": "share of the last 24 h a build wave was running"
    },
@@ -122,7 +123,7 @@
      "BACKPRESSURE_STALE"
     ],
     "status": "BELOW",
-    "why": "JUDGING_THROUGHPUT.json 18 min old"
+    "why": "JUDGING_THROUGHPUT.json 52 min old"
    },
    {
     "metric": "judge.fix1_never_judged_first_cache_continuous",
@@ -185,9 +186,9 @@
    },
    {
     "metric": "log_growth.ftmo.7d",
-    "value": -0.006605,
+    "value": -0.006781,
     "status": "BELOW",
-    "why": "vs the snapshot at 2026-12-09T16:41:53+00:00"
+    "why": "vs the snapshot at 2026-12-09T17:23:53+00:00"
    },
    {
     "metric": "judge.regime_conditional_survivors",
@@ -229,7 +230,7 @@
     "metric": "producers.producing_share",
     "value": null,
     "status": "UNMEASURED",
-    "why": "census 7.8 h old"
+    "why": "census 8.4 h old"
    },
    {
     "metric": "edges_live.fusion",
@@ -241,7 +242,7 @@
     "metric": "log_growth.fusion.7d",
     "value": 0.0,
     "status": "PARKED",
-    "why": "vs the snapshot at 2026-12-09T16:41:53+00:00; PARKED: Fusion money withdrawn by the principal (ruin rail EQUITY_FLOOR)"
+    "why": "vs the snapshot at 2026-12-09T17:23:53+00:00; PARKED: Fusion money withdrawn by the principal (ruin rail EQUITY_FLOOR)"
    },
    {
     "metric": "log_growth.fusion.today",
@@ -251,19 +252,19 @@
    },
    {
     "metric": "book_fresh.e8",
-    "value": 3.6,
+    "value": 4.5,
     "status": "OK",
     "why": "age in minutes"
    },
    {
     "metric": "book_fresh.ftmo",
-    "value": 0.6,
+    "value": 2.1,
     "status": "OK",
     "why": "age in minutes"
    },
    {
     "metric": "book_fresh.fusion",
-    "value": 66.0,
+    "value": 100.4,
     "status": "OK",
     "why": "age in minutes"
    },
@@ -277,31 +278,31 @@
     "metric": "executor.ftmo",
     "value": "OK",
     "status": "OK",
-    "why": " (report 3 min old)"
+    "why": " (report 1 min old)"
    },
    {
     "metric": "executor.ftmo_gold",
     "value": "OK",
     "status": "OK",
-    "why": " (report 3 min old)"
+    "why": " (report 1 min old)"
    },
    {
     "metric": "executor.fusion_gateway",
-    "value": 0.6,
+    "value": 0.1,
     "status": "OK",
     "why": "gateway passes; trading PARKED (GATEWAY_PAUSED, money withdrawn)"
    },
    {
     "metric": "edges_live.e8",
-    "value": 78,
+    "value": 79,
     "status": "OK",
     "why": "book keys ['gold_asia']"
    },
    {
     "metric": "edges_live.ftmo",
-    "value": 59,
+    "value": 54,
     "status": "OK",
-    "why": "book keys ['AUDCAD_overnight_gap_decay_asia', 'AUDCHF_overnight_gap_decay_asia', 'AUDJPY_overnight_gap_decay_asia', 'AUDNZD_carry_risk_off_asia', 'AUDNZD_entry_conditioned_asia', 'AUDNZD_exit_operated_asia']"
+    "why": "book keys ['AUDCAD_overnight_gap_decay_asia', 'AUDCHF_overnight_gap_decay_asia', 'AUDJPY_overnight_gap_decay_asia', 'AUDNZD_entry_conditioned_asia', 'AUDNZD_mass_screen_clock_asia', 'BTCUSD_monday_gap_asia']"
    },
    {
     "metric": "heat.fusion",
@@ -312,23 +313,23 @@
      "n_eff": 6.655
     },
     "status": "OK",
-    "why": "age 66 min"
+    "why": "age 100 min"
    },
    {
     "metric": "log_growth.e8.7d",
-    "value": 0.006307,
+    "value": 0.006265,
     "status": "OK",
-    "why": "vs the snapshot at 2026-12-09T16:41:53+00:00"
+    "why": "vs the snapshot at 2026-12-09T17:23:53+00:00"
    },
    {
     "metric": "log_growth.e8.today",
-    "value": 0.001204,
+    "value": 0.001201,
     "status": "OK",
     "why": "vs today's day-start equity"
    },
    {
     "metric": "log_growth.ftmo.today",
-    "value": 0.004303,
+    "value": 0.004163,
     "status": "OK",
     "why": "vs today's day-start equity"
    },
@@ -345,7 +346,7 @@
    {
     "metric": "judge.gate_verdict_digest_fresh_h",
     "value": {
-     "age_h": 0.06,
+     "age_h": -0.04,
      "ledger_newer_than_digest": false,
      "ledger_rows": 3047980
     },
@@ -361,7 +362,7 @@
   ]
  },
  "judge": {
-  "tests_24h": 68737,
+  "tests_24h": 63299,
   "last_verdict": "2026-12-16T16:13:27+00:00",
   "top_kill_gates": [
    {
@@ -763,13 +764,13 @@
   {
    "key": "cadence:E8_DAILY_EXPOSURE.json",
    "component": "execution",
-   "what": "E8_DAILY_EXPOSURE.json 11.3 h old against a learned 116-min rhythm",
+   "what": "E8_DAILY_EXPOSURE.json 12.4 h old against a learned 116-min rhythm",
    "elog_bp_day": 14.98
   },
   {
    "key": "cadence:edges_macro_fusion_sweep.json",
    "component": "execution",
-   "what": "edges_macro_fusion_sweep.json 99.7 h old against a learned 457-min rhythm",
+   "what": "edges_macro_fusion_sweep.json 100.8 h old against a learned 457-min rhythm",
    "elog_bp_day": 14.98
   },
   {
@@ -799,7 +800,7 @@
   {
    "key": "cadence:DEEPENING_MEMORY_GUARD.json",
    "component": "risk",
-   "what": "DEEPENING_MEMORY_GUARD.json 91.6 h old against a learned 118-min rhythm",
+   "what": "DEEPENING_MEMORY_GUARD.json 92.7 h old against a learned 118-min rhythm",
    "elog_bp_day": 12.49
   },
   {
@@ -841,31 +842,31 @@
   {
    "key": "cadence:ALPHA_CAPTURE_ALLOCATION_INTEL.json",
    "component": "allocator",
-   "what": "ALPHA_CAPTURE_ALLOCATION_INTEL.json 165.4 h old against a learned 448-min rhythm",
+   "what": "ALPHA_CAPTURE_ALLOCATION_INTEL.json 166.6 h old against a learned 448-min rhythm",
    "elog_bp_day": 9.99
   },
   {
    "key": "cadence:BLOG_SOCIAL_ALLOCATION_INTEL.json",
    "component": "allocator",
-   "what": "BLOG_SOCIAL_ALLOCATION_INTEL.json 93.2 h old against a learned 186-min rhythm",
+   "what": "BLOG_SOCIAL_ALLOCATION_INTEL.json 94.4 h old against a learned 186-min rhythm",
    "elog_bp_day": 9.99
   },
   {
    "key": "cadence:KEYED_SOURCES_ALLOCATION_INTEL.json",
    "component": "allocator",
-   "what": "KEYED_SOURCES_ALLOCATION_INTEL.json 108.7 h old against a learned 450-min rhythm",
+   "what": "KEYED_SOURCES_ALLOCATION_INTEL.json 109.8 h old against a learned 450-min rhythm",
    "elog_bp_day": 9.99
   },
   {
    "key": "cadence:NLP_EVENTS_ALLOCATION_INTEL.json",
    "component": "allocator",
-   "what": "NLP_EVENTS_ALLOCATION_INTEL.json 197.8 h old against a learned 869-min rhythm",
+   "what": "NLP_EVENTS_ALLOCATION_INTEL.json 198.9 h old against a learned 869-min rhythm",
    "elog_bp_day": 9.99
   },
   {
    "key": "cadence:allocator_attribution.json",
    "component": "allocator",
-   "what": "allocator_attribution.json 36.8 h old against a learned 186-min rhythm",
+   "what": "allocator_attribution.json 37.9 h old against a learned 186-min rhythm",
    "elog_bp_day": 9.99
   },
   {
@@ -888,7 +889,7 @@
   }
  ],
  "evolution": {
-  "round": 274,
+  "round": 275,
   "families": 12,
   "variants": 216,
   "retired_total": 0,
@@ -913,9 +914,9 @@
   ]
  },
  "plans": {
-  "total": 2659,
-  "probed": 289,
-  "meeting_floor": 257
+  "total": 2689,
+  "probed": 300,
+  "meeting_floor": 247
  },
  "drill_down": {
   "scoreboard": "desks/mt5/reports/SCOREBOARD.json",
