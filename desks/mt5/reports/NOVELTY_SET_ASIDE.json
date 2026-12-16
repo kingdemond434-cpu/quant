@@ -1,7 +1,7 @@
 {
- "at": "2026-12-16T12:04:37+00:00",
+ "at": "2026-12-16T14:19:07+00:00",
  "screened": 1500,
- "set_aside": 37,
+ "set_aside": 36,
  "rows": [
   {
    "sym": "AUDUSD",
@@ -14,12 +14,6 @@
    "family": "dav_keltner_break",
    "twin": "XAUUSD.dav_keltner_break.p=44136fa355b3678a",
    "why": "exact cell identity: this IS XAUUSD.dav_keltner_break.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
-  },
-  {
-   "sym": "EURUSD",
-   "family": "dav_macd_qqe",
-   "twin": "EURUSD.dav_macd_qqe.p=44136fa355b3678a",
-   "why": "exact cell identity: this IS EURUSD.dav_macd_qqe.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
   },
   {
    "sym": "US500",
@@ -64,12 +58,6 @@
    "why": "exact cell identity: this IS EURUSD.stop_cluster_revert.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered questio"
   },
   {
-   "sym": "CORN",
-   "family": "carry",
-   "twin": "CORN.carry.p=44136fa355b3678a",
-   "why": "exact cell identity: this IS CORN.carry.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
-  },
-  {
    "sym": "AUDJPY",
    "family": "cot_net_fade",
    "twin": "AUDJPY.cot_net_fade.p=44136fa355b3678a",
@@ -100,6 +88,12 @@
    "why": "exact cell identity: this IS XAUUSD.cot_positioning.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
   },
   {
+   "sym": "XPBUSD",
+   "family": "dav_macd_qqe",
+   "twin": "XPBUSD.dav_macd_qqe.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS XPBUSD.dav_macd_qqe.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
    "sym": "AUDJPY",
    "family": "hedging_demand_close",
    "twin": "AUDJPY.hedging_demand_close.p=44136fa355b3678a",
@@ -112,16 +106,10 @@
    "why": "exact cell identity: this IS AUDCHF.spread_state.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
   },
   {
-   "sym": "US500",
+   "sym": "XZNUSD",
    "family": "comex_settlement",
-   "twin": "US500.comex_settlement.p=44136fa355b3678a",
-   "why": "exact cell identity: this IS US500.comex_settlement.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
-  },
-  {
-   "sym": "EURCAD",
-   "family": "dav_macd_qqe",
-   "twin": "EURCAD.dav_macd_qqe.p=44136fa355b3678a",
-   "why": "exact cell identity: this IS EURCAD.dav_macd_qqe.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+   "twin": "XZNUSD.comex_settlement.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS XZNUSD.comex_settlement.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
   },
   {
    "sym": "EURNZD",
@@ -136,22 +124,16 @@
    "why": "exact cell identity: this IS XAUUSD.generic.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
   },
   {
-   "sym": "XAGUSD",
+   "sym": "XPBUSD",
    "family": "dav_supertrend_trail",
-   "twin": "XAGUSD.dav_supertrend_trail.p=44136fa355b3678a",
-   "why": "exact cell identity: this IS XAGUSD.dav_supertrend_trail.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered questi"
+   "twin": "XPBUSD.dav_supertrend_trail.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS XPBUSD.dav_supertrend_trail.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered questi"
   },
   {
    "sym": "EURCHF",
    "family": "spread_state",
    "twin": "EURCHF.spread_state.p=44136fa355b3678a",
    "why": "exact cell identity: this IS EURCHF.spread_state.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
-  },
-  {
-   "sym": "AUDNZD",
-   "family": "dav_supertrend_trail",
-   "twin": "AUDNZD.dav_supertrend_trail.p=44136fa355b3678a",
-   "why": "exact cell identity: this IS AUDNZD.dav_supertrend_trail.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered questi"
   },
   {
    "sym": "AUDUSD",
@@ -172,22 +154,34 @@
    "why": "exact cell identity: this IS EUSTX50.hedging_demand_close.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered quest"
   },
   {
-   "sym": "UK100",
-   "family": "comex_settlement",
-   "twin": "UK100.comex_settlement.p=44136fa355b3678a",
-   "why": "exact cell identity: this IS UK100.comex_settlement.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+   "sym": "XZNUSD",
+   "family": "dav_macd_qqe",
+   "twin": "XZNUSD.dav_macd_qqe.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS XZNUSD.dav_macd_qqe.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
   },
   {
-   "sym": "JPN225",
-   "family": "dav_macd_qqe",
-   "twin": "JPN225.dav_macd_qqe.p=44136fa355b3678a",
-   "why": "exact cell identity: this IS JPN225.dav_macd_qqe.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+   "sym": "XAUUSD",
+   "family": "range_reversion",
+   "twin": "XAUUSD.range_reversion.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS XAUUSD.range_reversion.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "NAS100",
+   "family": "comex_settlement",
+   "twin": "NAS100.comex_settlement.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS NAS100.comex_settlement.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
   },
   {
    "sym": "XBRUSD",
    "family": "generic",
    "twin": "XBRUSD.generic.p=44136fa355b3678a",
    "why": "exact cell identity: this IS XBRUSD.generic.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "XZNUSD",
+   "family": "dav_supertrend_trail",
+   "twin": "XZNUSD.dav_supertrend_trail.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS XZNUSD.dav_supertrend_trail.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered questi"
   },
   {
    "sym": "XAGUSD",
@@ -202,12 +196,6 @@
    "why": "exact cell identity: this IS US2000.hedging_demand_close.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered questi"
   },
   {
-   "sym": "CHINAH",
-   "family": "dav_supertrend_trail",
-   "twin": "CHINAH.dav_supertrend_trail.p=44136fa355b3678a",
-   "why": "exact cell identity: this IS CHINAH.dav_supertrend_trail.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered questi"
-  },
-  {
    "sym": "CADCHF",
    "family": "ensemble",
    "twin": "external.CADCHF@M5.ensemble.p=d55c5fd2407e24ee",
@@ -218,6 +206,12 @@
    "family": "cot_net_fade",
    "twin": "CADJPY.cot_net_fade.p=44136fa355b3678a",
    "why": "exact cell identity: this IS CADJPY.cot_net_fade.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "AUDUSD",
+   "family": "dav_macd_qqe",
+   "twin": "AUDUSD.dav_macd_qqe.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS AUDUSD.dav_macd_qqe.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
   },
   {
    "sym": "USDJPY",
