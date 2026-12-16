@@ -1,27 +1,24 @@
 {
- "ok": false,
- "running_sha": "cec0d55dfefbd22bada958716354f7ef30baf6a8",
- "release_sha": "492928e54cd7f97f1f6fa31803c311299f53031c",
- "reason": "running cec0d55dfefb carries 2 path(s) the sealed release 492928e54cd7 never named: ['ops/audit_mirror/sync_audit_mirror.py', 'tests/ops/test_audit_mirror.py']",
- "age_h": 0.219,
+ "ok": true,
+ "running_sha": "78ec2a56a6a464dba48b1f38e09c64899d8608d0",
+ "release_sha": "cec0d55dfefbd22bada958716354f7ef30baf6a8",
+ "reason": "running 78ec2a56a6a4 is the sealed code cec0d55dfefb plus seal/state commits only (1 path(s))",
+ "age_h": 0.953,
  "stale": false,
  "measured": true,
  "stale_refuses": false,
  "source": "git",
- "release_id": "dc95bb9a8259",
- "changed_paths": [
-  "ops/audit_mirror/sync_audit_mirror.py",
-  "tests/ops/test_audit_mirror.py"
- ],
+ "release_id": "ad835bd7957c",
+ "changed_paths": [],
  "drift": [],
  "report": [
   "survivor canon on disk differs from the sealed one (reported only)"
  ],
- "at": "2026-12-16T10:35:37+00:00",
+ "at": "2026-12-16T11:33:12+00:00",
  "tested_sha": "UNMEASURED",
  "tested_gates": "UNMEASURED",
  "allocator_certificate": "2ef4165a882bde21@2026-12-16T09:02:24.333488+00:00 proof=FAILED book=multiperiod",
  "ci_run_id": "UNMEASURED",
- "allows_new_risk": false,
- "verdict": "REFUSED"
+ "allows_new_risk": true,
+ "verdict": "OK"
 }
