@@ -1,85 +1,85 @@
 {
- "at": "2026-12-16T08:49:23+00:00",
+ "at": "2026-12-16T09:04:23+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=367/1093, swarm=25/71, judge=47/104, allocator=20/36, execution=67/82, data=36/103, risk=10/26",
+   "why": "components with at least one measured scoreboard row: miners=366/1093, swarm=24/71, judge=49/105, allocator=20/37, execution=68/82, data=37/103, risk=10/26",
    "gap": null
   },
   {
    "metric": "sweeper.component.miners",
    "value": {
-    "ok": 367,
-    "below": 670,
+    "ok": 366,
+    "below": 671,
     "unmeasured": 56
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "compiler.forest_unprocessed; coverage_map.cross_asset.forests; coverage_map.discretionary.forests; coverage_map.flow.forests; coverage_map.microstructure.forests; coverage_map.seasonal.forests",
-   "gap": 0.613
+   "gap": 0.6139
   },
   {
    "metric": "sweeper.component.swarm",
    "value": {
-    "ok": 25,
-    "below": 44,
+    "ok": 24,
+    "below": 45,
     "unmeasured": 2
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "swarm.provider.gemini; swarm.provider.github_models; swarm.provider.huggingface; swarm.provider.mistral; swarm.provider.modelscope; swarm.provider.siliconflow",
-   "gap": 0.6197
+   "gap": 0.6338
   },
   {
    "metric": "sweeper.component.judge",
    "value": {
-    "ok": 47,
-    "below": 46,
+    "ok": 49,
+    "below": 45,
     "unmeasured": 11
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "judge.gate_verdict_digest_fresh_h; judge.idle_seconds_between_builds; paperclip.judge_survivors_7d; regime.verdicts_24h; verdicts_first_terminal.24h; candidates_created.24h",
-   "gap": 0.4423
+   "why": "judge.idle_seconds_between_builds; paperclip.judge_survivors_7d; regime.verdicts_24h; verdicts_first_terminal.24h; candidates_created.24h; judge.build_core_utilisation",
+   "gap": 0.4286
   },
   {
    "metric": "sweeper.component.allocator",
    "value": {
     "ok": 20,
     "below": 14,
-    "unmeasured": 2
+    "unmeasured": 3
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "component.task.MT5-AllocatorFast; missed_growth; producer.allocator_join; producer.allocator_liveness; producer.allocator_trigger; producer.auto_allocator_attribution",
-   "gap": 0.3889
+   "why": "component.task.MT5-AllocatorEvolution; missed_growth; producer.allocator_join; producer.allocator_liveness; producer.allocator_trigger; producer.auto_allocator_attribution",
+   "gap": 0.3784
   },
   {
    "metric": "sweeper.component.execution",
    "value": {
-    "ok": 67,
-    "below": 7,
+    "ok": 68,
+    "below": 6,
     "unmeasured": 8
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "component.task.Quant-DeployRunProof; log_growth.ftmo.7d; producer.auto_deploy_run_proof; producer.edges_macro_fusion_sweep; producer.fusion_cost; producer.release_identity",
-   "gap": 0.0854
+   "why": "log_growth.ftmo.7d; producer.auto_deploy_run_proof; producer.edges_macro_fusion_sweep; producer.fusion_cost; producer.release_identity; log_growth.ftmo.today",
+   "gap": 0.0732
   },
   {
    "metric": "sweeper.component.data",
    "value": {
-    "ok": 36,
-    "below": 63,
+    "ok": 37,
+    "below": 62,
     "unmeasured": 4
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "coverage_map.alt_data.books; coverage_map.alt_data.copy_trade; coverage_map.alt_data.forests; coverage_map.alt_data.forums; coverage_map.alt_data.leaderboards; coverage_map.alt_data.papers",
-   "gap": 0.6117
+   "gap": 0.6019
   },
   {
    "metric": "sweeper.component.risk",
@@ -25168,7 +25168,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 16.1,
+   "value": 31.1,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -25187,7 +25187,7 @@
    "value": "168/168",
    "target": ">= 165/168 (rising)",
    "status": "OK",
-   "why": "by asset class: {'fx': 119, 'metals': 55, 'energy': 119, 'indices': 119, 'softs': 0, 'crypto': 168, 'equity': 0}; books {'e8': 76, 'ftmo': 75}",
+   "why": "by asset class: {'fx': 119, 'metals': 35, 'energy': 119, 'indices': 119, 'softs': 0, 'crypto': 168, 'equity': 0}; books {'e8': 76, 'ftmo': 70}",
    "gap": null
   },
   {
