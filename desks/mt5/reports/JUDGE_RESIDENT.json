@@ -16,7 +16,7 @@
  "last_sweep_s": 11542.7,
  "uptime_s": 188184.0,
  "last_sweep_ended_utc": "2026-12-16T22:15:48+00:00",
- "heartbeat_utc": "2026-12-16T22:50:08+00:00",
+ "heartbeat_utc": "2026-12-16T23:05:20+00:00",
  "sweep_phase": {
   "pid": 23828,
   "sweep_started_utc": "2026-12-16T22:16:36+00:00",
@@ -39,42 +39,42 @@
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 183,
+     "samples": 243,
      "top": [
       {
        "stack": "external_gauntlet.py:refill:4356 < external_gauntlet.py:iter_json_array:4390 < external_gauntlet.py:main:4490 < external_gauntlet.py:run_sharded:6440 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
        "n": 13,
-       "share": 0.071
+       "share": 0.053
       },
       {
        "stack": "external_gauntlet.py:refill:4356 < external_gauntlet.py:iter_json_array:4390 < external_gauntlet.py:main:4545 < external_gauntlet.py:run_sharded:6440 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
        "n": 11,
-       "share": 0.06
+       "share": 0.045
       },
       {
        "stack": "encoder.py:iterencode:261 < encoder.py:encode:200 < __init__.py:dumps:238 < frontier_identity.py:cell_id:63 < external_gauntlet.py:_is_new_uncached:4687 < external_gauntlet.py:_is_new:4661",
        "n": 8,
-       "share": 0.044
+       "share": 0.033
       },
       {
        "stack": "__init__.py:exists:676 < family_exogenous_conditioner.py:series_path:68 < cell_modifiers.py:_alt_series:232 < cell_modifiers.py:refusal:332 < external_gauntlet.py:modifier_preflight:1059 < external_gauntlet.py:main:4589",
        "n": 7,
-       "share": 0.038
+       "share": 0.029
       },
       {
-       "stack": "decoder.py:decode:346 < __init__.py:loads:346 < novelty_gate.py:_jsonl:227 < novelty_gate.py:load:585 < novelty_gate.py:screen:780 < external_gauntlet.py:main:4923",
+       "stack": "ast.py:_convert:86 < ast.py:literal_eval:106 < judge_sufficiency.py:family_counts:319 < judge_sufficiency.py:family_short:332 < judge_sufficiency.py:predicted:356 < judge_sufficiency.py:set_aside:558",
        "n": 7,
-       "share": 0.038
+       "share": 0.029
       }
      ],
      "process": {
-      "cpu_s": 1560.0,
-      "page_faults": 29022355.0,
-      "read_bytes": 17477869030.0,
-      "write_bytes": 97606524.0,
-      "sampled_s": 1820.0,
-      "rss_mb_max": 15732.3,
-      "cpu_share_of_wall": 0.857
+      "cpu_s": 2070.0,
+      "page_faults": 29513009.0,
+      "read_bytes": 17504367674.0,
+      "write_bytes": 97677981.0,
+      "sampled_s": 2420.0,
+      "rss_mb_max": 15803.8,
+      "cpu_share_of_wall": 0.855
      }
     }
    }
