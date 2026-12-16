@@ -12,80 +12,64 @@
                     "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 560.1h old -- delivery is broken, the desk is not idle | unpushed local commits: 2919 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-12T14:15:13.6200275+01:00 ABORT: box state was not handed to the forge state stage this pass; the next slot retries",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 95.7h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 655.9h old -- delivery is broken, the desk is not idle",
-                    "FEED LAG: 14 CLOCKED symbol(s) \u003e6h stale: AUDCAD,AUDCHF,AUDJPY,AUDNZD,CADCHF,CADJPY,CHFJPY,EURAUD,EURCAD,EURCHF,EURGBP,EURNZD,USDCHF,XAUUSD",
-                    "FEED LAG fixer: re-selected 14 symbol(s) in MarketWatch"
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 96.2h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 656.3h old -- delivery is broken, the desk is not idle",
+                    "FEED LAG: 15 CLOCKED symbol(s) \u003e6h stale: AUDCAD,AUDCHF,AUDJPY,AUDNZD,CADCHF,CADJPY,CHFJPY,EURAUD,EURCAD,EURCHF,EURGBP,EURNZD,GBPAUD,USDCHF,XAUUSD",
+                    "FEED LAG fixer: re-selected 15 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "external_gauntlet.tree2.38688":  {
-                                                        "cpu":  1281.328125,
-                                                        "at":  "2026-12-16T13:54:15.8679927+01:00"
-                                                    },
-                  "fail.MT5-Shadow":  {
-                                          "cpu":  3,
-                                          "at":  "2026-12-16T13:54:15.8679927+01:00"
-                                      },
                   "moat_silver.tree2.14464":  {
-                                                  "cpu":  361.59375,
-                                                  "at":  "2026-12-16T13:54:15.8679927+01:00"
-                                              },
-                  "expand_universe.tree2.41816":  {
-                                                      "cpu":  0,
-                                                      "at":  "2026-12-16T13:54:15.8679927+01:00"
-                                                  },
-                  "shadow_cycle.tree2.27628":  {
-                                                   "cpu":  234,
-                                                   "at":  "2026-12-16T13:54:15.8679927+01:00"
-                                               }
+                                                  "cpu":  378.484375,
+                                                  "at":  "2026-12-16T14:20:18.0601602+01:00"
+                                              }
               },
     "alerts_line":  null,
-    "free_gb":  43,
+    "free_gb":  44.9,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  38895,
+                   "free_phys_mb":  26788,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
                                           "pid":  21324,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  12642,
-                                          "rss_mb":  11503
+                                          "commit_mb":  15164,
+                                          "rss_mb":  14021
+                                      },
+                                      {
+                                          "pid":  14660,
+                                          "name":  "warm_gauntlet_cache.py",
+                                          "commit_mb":  9622,
+                                          "rss_mb":  8431
                                       },
                                       {
                                           "pid":  1244,
                                           "name":  "build_zentech_state.py",
                                           "commit_mb":  8640,
-                                          "rss_mb":  471
+                                          "rss_mb":  125
                                       },
                                       {
-                                          "pid":  16400,
-                                          "name":  "miner_candidate_compiler.py",
-                                          "commit_mb":  4066,
-                                          "rss_mb":  4077
-                                      },
-                                      {
-                                          "pid":  27340,
-                                          "name":  "forest_runner.py",
-                                          "commit_mb":  3140,
-                                          "rss_mb":  1758
+                                          "pid":  15148,
+                                          "name":  "python.exe",
+                                          "commit_mb":  3180,
+                                          "rss_mb":  1974
                                       },
                                       {
                                           "pid":  24136,
                                           "name":  "python.exe",
-                                          "commit_mb":  3044,
-                                          "rss_mb":  1788
+                                          "commit_mb":  3122,
+                                          "rss_mb":  1934
                                       },
                                       {
-                                          "pid":  1332,
-                                          "name":  "python.exe",
-                                          "commit_mb":  3043,
-                                          "rss_mb":  1735
+                                          "pid":  7852,
+                                          "name":  "forest_runner.py",
+                                          "commit_mb":  3114,
+                                          "rss_mb":  586
                                       }
                                   ],
-                   "free_commit_mb":  114721
+                   "free_commit_mb":  95064
                },
     "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-16T13:01:33.2462925Z"
+    "checked_at":  "2026-12-16T13:26:20.3763413Z"
 }
