@@ -1,10 +1,10 @@
 {
   "schema": "box_state_freshness/1",
-  "measured_at": "2026-12-16T19:45:30+00:00",
+  "measured_at": "2026-12-16T20:21:59+00:00",
   "threshold_h": 6.0,
   "box_author": "Contabo",
-  "age_h": 1.96,
-  "box_state_age_hours": 1.96,
+  "age_h": 2.57,
+  "box_state_age_hours": 2.57,
   "box_state_flow": {
     "verdict": "STALLED",
     "why": "local state is -0.0h old but origin's newest box-published state is 560.1h old -- delivery is broken, the desk is not idle",
@@ -20,17 +20,17 @@
   },
   "box_state_flow_local": {
     "verdict": "STALLED",
-    "why": "local state is -0.0h old but origin's newest box-published state is 560.1h old -- delivery is broken, the desk is not idle",
-    "measured_at": "2026-12-12T13:15:19+00:00",
-    "published_age_h": 560.12,
-    "alerts_armed": 0,
-    "alerts_line": "ALERTS NOT ARMED: STALLED pages reach no one"
+    "why": "local state is -0.1h old but origin's newest box-published state is never -- delivery is broken, the desk is not idle",
+    "measured_at": "2026-12-16T19:38:29+00:00",
+    "published_age_h": null,
+    "alerts_armed": 1,
+    "alerts_line": null
   },
   "stall_watch_alerts": {
     "status": "MEASURED",
-    "checked_at": "2026-12-16T19:23:19.1655536Z",
+    "checked_at": "2026-12-16T19:54:19.8431323Z",
     "state_flow": "STALLED",
-    "state_flow_watch": "METER_SILENT",
+    "state_flow_watch": "STALLED",
     "alerts_armed": 1,
     "alerts_line": null
   },
@@ -118,6 +118,6 @@
   "newest_stamp_inside_state": "2026-12-16T17:48:00+00:00",
   "basis": "stamp_inside_state",
   "verdict": "FRESH",
-  "why": "box state on refs/remotes/origin/claude/llm-auto-upgrade-verify-gcjac3 is 2.0h old",
-  "alerts_line": "ALERTS NOT ARMED: STALLED pages reach no one"
+  "why": "box state on refs/remotes/origin/claude/llm-auto-upgrade-verify-gcjac3 is 2.6h old",
+  "alerts_line": null
 }
