@@ -1,9 +1,9 @@
 {
- "at": "2026-12-16T07:55:45+00:00",
+ "at": "2026-12-16T08:39:33+00:00",
  "windows": {
   "24h": {
    "hours": 24.0,
-   "since": "2026-12-11T11:57:25+00:00",
+   "since": "2026-12-15T08:39:33+00:00",
    "intake": {
     "born_cells": 0,
     "per_hour": 0.0,
@@ -11,16 +11,16 @@
    },
    "testing": {
     "verdicts": 19998,
-    "cells_judged": 19998,
-    "per_hour": 833.25,
-    "passed": 41,
-    "pass_rate": 0.0021
+    "cells_judged": 19996,
+    "per_hour": 833.167,
+    "passed": 81,
+    "pass_rate": 0.0041
    },
    "backlog": {
-    "born_minus_judged": -19998,
+    "born_minus_judged": -19996,
     "prior_window": 0,
     "growing": false,
-    "capacity_cells": 19998,
+    "capacity_cells": 19996,
     "over_capacity_multiple": -1.0,
     "registry_queue_depth": {
      "status": "UNMEASURED",
@@ -29,29 +29,29 @@
     "registry_grid_cells": null
    },
    "failure_mix": {
-    "n_failures": 19957,
+    "n_failures": 19917,
     "by_gate": {
-     "UNKNOWN": 12240,
-     "in_sample_screen": 6939,
-     "deflated_sharpe": 760,
-     "lockbox": 13,
-     "cpcv": 4,
-     "walk_forward": 1
+     "UNKNOWN": 10542,
+     "in_sample_screen": 9112,
+     "deflated_sharpe": 238,
+     "lockbox": 10,
+     "stress_costs": 10,
+     "cpcv": 5
     },
     "by_class": {
-     "no_edge": 7712,
-     "unstable": 4,
-     "regime_specific": 1
+     "no_edge": 9360,
+     "cost_killed": 10,
+     "unstable": 5
     },
     "class_shares": {
-     "no_edge": 0.9994,
-     "unstable": 0.0005,
-     "regime_specific": 0.0001
+     "no_edge": 0.9984,
+     "cost_killed": 0.0011,
+     "unstable": 0.0005
     },
     "unmeasured_gates": {
-     "UNKNOWN": 12240
+     "UNKNOWN": 10542
     },
-    "cost_killed_share": 0.0
+    "cost_killed_share": 0.0011
    },
    "concentration": {
     "fx_h1_asia": 0,
@@ -93,26 +93,24 @@
      "why": "rows sharing (family, symbol, params, chart, session)"
     },
     "registry": {
-     "status": "MEASURED",
-     "n_candidates": 100000,
-     "n_search_count_gt_1": 85594,
-     "share": 0.8559
+     "status": "UNMEASURED",
+     "why": "MemoryError: "
     },
     "novelty_gate": {
      "status": "MEASURED",
      "n_screened": 3000,
-     "n_redundant": 245,
+     "n_redundant": 223,
      "threshold": 0.9,
-     "redundant_share": 0.0817,
+     "redundant_share": 0.0743,
      "why": "REDUNDANT means every measurable dimension reads as a named twin"
     },
-    "share": 0.8559,
-    "basis": "registry.search_count"
+    "share": null,
+    "basis": "window content hashes"
    }
   },
   "7d": {
    "hours": 168.0,
-   "since": "2026-12-05T11:57:25+00:00",
+   "since": "2026-12-09T08:39:33+00:00",
    "intake": {
     "born_cells": 0,
     "per_hour": 0.0,
@@ -120,42 +118,42 @@
    },
    "testing": {
     "verdicts": 19998,
-    "cells_judged": 19998,
-    "per_hour": 119.036,
-    "passed": 41,
-    "pass_rate": 0.0021
+    "cells_judged": 19996,
+    "per_hour": 119.024,
+    "passed": 81,
+    "pass_rate": 0.0041
    },
    "backlog": {
-    "born_minus_judged": -19998,
+    "born_minus_judged": -19996,
     "prior_window": 0,
     "growing": false,
-    "capacity_cells": 19998,
+    "capacity_cells": 19996,
     "over_capacity_multiple": -1.0
    },
    "failure_mix": {
-    "n_failures": 19957,
+    "n_failures": 19917,
     "by_gate": {
-     "UNKNOWN": 12240,
-     "in_sample_screen": 6939,
-     "deflated_sharpe": 760,
-     "lockbox": 13,
-     "cpcv": 4,
-     "walk_forward": 1
+     "UNKNOWN": 10542,
+     "in_sample_screen": 9112,
+     "deflated_sharpe": 238,
+     "lockbox": 10,
+     "stress_costs": 10,
+     "cpcv": 5
     },
     "by_class": {
-     "no_edge": 7712,
-     "unstable": 4,
-     "regime_specific": 1
+     "no_edge": 9360,
+     "cost_killed": 10,
+     "unstable": 5
     },
     "class_shares": {
-     "no_edge": 0.9994,
-     "unstable": 0.0005,
-     "regime_specific": 0.0001
+     "no_edge": 0.9984,
+     "cost_killed": 0.0011,
+     "unstable": 0.0005
     },
     "unmeasured_gates": {
-     "UNKNOWN": 12240
+     "UNKNOWN": 10542
     },
-    "cost_killed_share": 0.0
+    "cost_killed_share": 0.0011
    },
    "concentration": {
     "fx_h1_asia": 0,
@@ -197,21 +195,19 @@
      "why": "rows sharing (family, symbol, params, chart, session)"
     },
     "registry": {
-     "status": "MEASURED",
-     "n_candidates": 100000,
-     "n_search_count_gt_1": 85594,
-     "share": 0.8559
+     "status": "UNMEASURED",
+     "why": "MemoryError: "
     },
     "novelty_gate": {
      "status": "MEASURED",
      "n_screened": 3000,
-     "n_redundant": 245,
+     "n_redundant": 223,
      "threshold": 0.9,
-     "redundant_share": 0.0817,
+     "redundant_share": 0.0743,
      "why": "REDUNDANT means every measurable dimension reads as a named twin"
     },
-    "share": 0.8559,
-    "basis": "registry.search_count"
+    "share": null,
+    "basis": "window content hashes"
    }
   }
  },
@@ -220,22 +216,22 @@
    "code": "too_many_duplicates",
    "trigger": "duplicate share > 0.2",
    "measured": {
-    "share": 0.8559,
-    "basis": "registry.search_count"
+    "share": null,
+    "basis": "window content hashes"
    },
    "instruction": "the same rule is being re-enqueued: generators must diff against the registry's content hash before donating, and spend the saved cells on an unvisited grid cell",
-   "fired": true,
+   "fired": false,
    "window": "24h"
   },
   {
    "code": "too_many_cost_killed",
    "trigger": "cost_killed share of classified failures > 0.5",
    "measured": {
-    "share": 0.0,
+    "share": 0.0011,
     "by_class": {
-     "no_edge": 7712,
-     "unstable": 4,
-     "regime_specific": 1
+     "no_edge": 9360,
+     "cost_killed": 10,
+     "unstable": 5
     }
    },
    "instruction": "prefer lower-frequency charts / limit entries: the edge is real often enough to reach the cost gates and is being spent on turnover",
@@ -298,9 +294,9 @@
    "code": "backlog_growing",
    "trigger": "backlog rose over the window AND exceeds 2.0x the cells judged in it",
    "measured": {
-    "backlog": -19998,
+    "backlog": -19996,
     "prior": 0,
-    "capacity_cells": 19998,
+    "capacity_cells": 19996,
     "multiple": -1.0
    },
    "instruction": "READY_PRIORITY only: the exchange serves the top-scored, the rest wait. Generate no less -- order the queue by score and let the tail sit until capacity frees",
@@ -308,210 +304,29 @@
    "window": "24h"
   }
  ],
- "elapsed_s": 1833.84,
+ "elapsed_s": 2069.92,
  "budget_s": 480.0,
  "messages_window": "24h",
- "fired": [
-  "too_many_duplicates"
- ],
+ "fired": [],
  "priors": [
-  {
-   "memory_key": "prior:cross_asset_residual|H1|forex",
-   "family": "cross_asset_residual",
-   "chart": "H1",
-   "asset_class": "forex",
-   "n_judged": 4108,
-   "n_passed": 0,
-   "p_edge_prior": 0.000122,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 2211,
-    "in_sample_screen": 1646,
-    "deflated_sharpe": 251
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:cross_asset_residual|H1|indices",
-   "family": "cross_asset_residual",
-   "chart": "H1",
-   "asset_class": "indices",
-   "n_judged": 1938,
-   "n_passed": 0,
-   "p_edge_prior": 0.000258,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 1162,
-    "in_sample_screen": 774,
-    "deflated_sharpe": 2
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:cross_asset_residual|H1|crypto",
-   "family": "cross_asset_residual",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 1892,
-   "n_passed": 0,
-   "p_edge_prior": 0.000264,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 1122,
-    "in_sample_screen": 747,
-    "deflated_sharpe": 23
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:pca_residual|H1|forex",
-   "family": "pca_residual",
-   "chart": "H1",
-   "asset_class": "forex",
-   "n_judged": 819,
-   "n_passed": 0,
-   "p_edge_prior": 0.00061,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "in_sample_screen": 396,
-    "UNKNOWN": 366,
-    "deflated_sharpe": 57
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:cross_asset_residual|H1|soft_commodity",
-   "family": "cross_asset_residual",
-   "chart": "H1",
-   "asset_class": "soft_commodity",
-   "n_judged": 695,
-   "n_passed": 0,
-   "p_edge_prior": 0.000718,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "in_sample_screen": 351,
-    "UNKNOWN": 344
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:pca_residual|H1|crypto",
-   "family": "pca_residual",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 482,
-   "n_passed": 0,
-   "p_edge_prior": 0.001035,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "in_sample_screen": 244,
-    "UNKNOWN": 235,
-    "deflated_sharpe": 3
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:cross_asset_residual|H1|commodities",
-   "family": "cross_asset_residual",
-   "chart": "H1",
-   "asset_class": "commodities",
-   "n_judged": 481,
-   "n_passed": 0,
-   "p_edge_prior": 0.001037,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 263,
-    "in_sample_screen": 185,
-    "deflated_sharpe": 33
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:pca_residual|H1|indices",
-   "family": "pca_residual",
-   "chart": "H1",
-   "asset_class": "indices",
-   "n_judged": 477,
-   "n_passed": 0,
-   "p_edge_prior": 0.001046,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 269,
-    "in_sample_screen": 202,
-    "deflated_sharpe": 6
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
   {
    "memory_key": "prior:formula|H1|indices",
    "family": "formula",
    "chart": "H1",
    "asset_class": "indices",
-   "n_judged": 304,
+   "n_judged": 2191,
    "n_passed": 0,
-   "p_edge_prior": 0.001639,
+   "p_edge_prior": 0.000228,
    "failure_class_shares": {
     "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "in_sample_screen": 170,
-    "UNKNOWN": 119,
-    "deflated_sharpe": 15
+    "in_sample_screen": 1400,
+    "UNKNOWN": 786,
+    "deflated_sharpe": 5
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:formula|H1|soft_commodity",
-   "family": "formula",
-   "chart": "H1",
-   "asset_class": "soft_commodity",
-   "n_judged": 282,
-   "n_passed": 0,
-   "p_edge_prior": 0.001767,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 182,
-    "in_sample_screen": 94,
-    "deflated_sharpe": 6
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
@@ -519,60 +334,59 @@
    "family": "formula",
    "chart": "H1",
    "asset_class": "forex",
-   "n_judged": 229,
-   "n_passed": 14,
-   "p_edge_prior": 0.063043,
+   "n_judged": 2027,
+   "n_passed": 66,
+   "p_edge_prior": 0.032791,
    "failure_class_shares": {
-    "no_edge": 1.0
+    "no_edge": 0.9955,
+    "unstable": 0.0032,
+    "cost_killed": 0.0013
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "in_sample_screen": 107,
-    "UNKNOWN": 64,
-    "deflated_sharpe": 42,
-    "lockbox": 2
+    "in_sample_screen": 1524,
+    "UNKNOWN": 389,
+    "deflated_sharpe": 38,
+    "cpcv": 5,
+    "lockbox": 3
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:47:22+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:pca_residual|H1|soft_commodity",
-   "family": "pca_residual",
+   "memory_key": "prior:formula|H1|soft_commodity",
+   "family": "formula",
    "chart": "H1",
    "asset_class": "soft_commodity",
-   "n_judged": 215,
+   "n_judged": 1059,
    "n_passed": 0,
-   "p_edge_prior": 0.002315,
+   "p_edge_prior": 0.000472,
    "failure_class_shares": {
     "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 146,
-    "in_sample_screen": 67,
-    "deflated_sharpe": 2
+    "in_sample_screen": 572,
+    "UNKNOWN": 483,
+    "deflated_sharpe": 4
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:47:22+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:triangle|H1|forex",
-   "family": "triangle",
+   "memory_key": "prior:liquidity_regime|H1|forex",
+   "family": "liquidity_regime",
    "chart": "H1",
    "asset_class": "forex",
-   "n_judged": 191,
+   "n_judged": 943,
    "n_passed": 0,
-   "p_edge_prior": 0.002604,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
+   "p_edge_prior": 0.00053,
+   "failure_class_shares": {},
+   "dominant_failure_class": null,
    "terminal_gates": {
-    "in_sample_screen": 91,
-    "UNKNOWN": 75,
-    "deflated_sharpe": 25
+    "UNKNOWN": 943
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:39:41+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
@@ -580,80 +394,522 @@
    "family": "formula",
    "chart": "H1",
    "asset_class": "crypto",
-   "n_judged": 190,
+   "n_judged": 837,
    "n_passed": 0,
-   "p_edge_prior": 0.002618,
-   "failure_class_shares": {
-    "no_edge": 0.9935,
-    "unstable": 0.0065
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "in_sample_screen": 120,
-    "UNKNOWN": 37,
-    "deflated_sharpe": 32,
-    "cpcv": 1
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:carry_risk_off|H1|forex",
-   "family": "carry_risk_off",
-   "chart": "H1",
-   "asset_class": "forex",
-   "n_judged": 156,
-   "n_passed": 0,
-   "p_edge_prior": 0.003185,
+   "p_edge_prior": 0.000597,
    "failure_class_shares": {
     "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 107,
-    "in_sample_screen": 40,
-    "deflated_sharpe": 9
+    "in_sample_screen": 693,
+    "UNKNOWN": 140,
+    "deflated_sharpe": 4
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:47:22+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:execution_state|H1|forex",
-   "family": "execution_state",
+   "memory_key": "prior:vol_transition|H1|crypto",
+   "family": "vol_transition",
+   "chart": "H1",
+   "asset_class": "crypto",
+   "n_judged": 735,
+   "n_passed": 0,
+   "p_edge_prior": 0.000679,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 402,
+    "in_sample_screen": 319,
+    "deflated_sharpe": 14
+   },
+   "last_verdict_at": "2026-12-16T07:47:22+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:vol_transition|H1|forex",
+   "family": "vol_transition",
    "chart": "H1",
    "asset_class": "forex",
-   "n_judged": 136,
+   "n_judged": 731,
    "n_passed": 0,
-   "p_edge_prior": 0.00365,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 136
+   "p_edge_prior": 0.000683,
+   "failure_class_shares": {
+    "no_edge": 1.0
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 419,
+    "UNKNOWN": 298,
+    "deflated_sharpe": 14
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:cross_sectional_class_reversal|H1|equities",
-   "family": "cross_sectional_class_reversal",
-   "chart": "H1",
-   "asset_class": "equities",
-   "n_judged": 128,
-   "n_passed": 0,
-   "p_edge_prior": 0.003876,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 128
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:pca_residual|H1|commodities",
-   "family": "pca_residual",
+   "memory_key": "prior:formula|H1|commodities",
+   "family": "formula",
    "chart": "H1",
    "asset_class": "commodities",
+   "n_judged": 626,
+   "n_passed": 0,
+   "p_edge_prior": 0.000797,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 561,
+    "UNKNOWN": 49,
+    "deflated_sharpe": 16
+   },
+   "last_verdict_at": "2026-12-16T07:47:22+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:vol_transition|H1|indices",
+   "family": "vol_transition",
+   "chart": "H1",
+   "asset_class": "indices",
+   "n_judged": 555,
+   "n_passed": 0,
+   "p_edge_prior": 0.000899,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 311,
+    "in_sample_screen": 241,
+    "deflated_sharpe": 3
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:liquidity_regime|H1|indices",
+   "family": "liquidity_regime",
+   "chart": "H1",
+   "asset_class": "indices",
+   "n_judged": 523,
+   "n_passed": 0,
+   "p_edge_prior": 0.000954,
+   "failure_class_shares": {},
+   "dominant_failure_class": null,
+   "terminal_gates": {
+    "UNKNOWN": 523
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:cot_positioning|H1|commodities",
+   "family": "cot_positioning",
+   "chart": "H1",
+   "asset_class": "commodities",
+   "n_judged": 429,
+   "n_passed": 0,
+   "p_edge_prior": 0.001163,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 342,
+    "in_sample_screen": 61,
+    "deflated_sharpe": 26
+   },
+   "last_verdict_at": "2026-12-16T07:47:22+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:liquidity_regime|H1|crypto",
+   "family": "liquidity_regime",
+   "chart": "H1",
+   "asset_class": "crypto",
+   "n_judged": 424,
+   "n_passed": 0,
+   "p_edge_prior": 0.001176,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 382,
+    "in_sample_screen": 42
+   },
+   "last_verdict_at": "2026-12-16T07:39:32+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:vol_transition|H1|commodities",
+   "family": "vol_transition",
+   "chart": "H1",
+   "asset_class": "commodities",
+   "n_judged": 421,
+   "n_passed": 0,
+   "p_edge_prior": 0.001185,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 192,
+    "in_sample_screen": 184,
+    "deflated_sharpe": 45
+   },
+   "last_verdict_at": "2026-12-16T07:47:22+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:liquidity_regime|H1|commodities",
+   "family": "liquidity_regime",
+   "chart": "H1",
+   "asset_class": "commodities",
+   "n_judged": 408,
+   "n_passed": 0,
+   "p_edge_prior": 0.001222,
+   "failure_class_shares": {},
+   "dominant_failure_class": null,
+   "terminal_gates": {
+    "UNKNOWN": 408
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:clock_transition|H1|soft_commodity",
+   "family": "clock_transition",
+   "chart": "H1",
+   "asset_class": "soft_commodity",
+   "n_judged": 307,
+   "n_passed": 0,
+   "p_edge_prior": 0.001623,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 277,
+    "in_sample_screen": 30
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:overnight_drift|H1|forex",
+   "family": "overnight_drift",
+   "chart": "H1",
+   "asset_class": "forex",
+   "n_judged": 263,
+   "n_passed": 0,
+   "p_edge_prior": 0.001894,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 178,
+    "UNKNOWN": 85
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:vol_transition|H1|soft_commodity",
+   "family": "vol_transition",
+   "chart": "H1",
+   "asset_class": "soft_commodity",
+   "n_judged": 260,
+   "n_passed": 0,
+   "p_edge_prior": 0.001916,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 206,
+    "in_sample_screen": 54
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:clock_transition|H1|forex",
+   "family": "clock_transition",
+   "chart": "H1",
+   "asset_class": "forex",
+   "n_judged": 250,
+   "n_passed": 8,
+   "p_edge_prior": 0.033865,
+   "failure_class_shares": {
+    "no_edge": 0.9752,
+    "cost_killed": 0.0248
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 121,
+    "in_sample_screen": 114,
+    "deflated_sharpe": 4,
+    "stress_costs": 3
+   },
+   "last_verdict_at": "2026-12-16T07:47:22+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:cot_positioning|H1|indices",
+   "family": "cot_positioning",
+   "chart": "H1",
+   "asset_class": "indices",
+   "n_judged": 229,
+   "n_passed": 0,
+   "p_edge_prior": 0.002174,
+   "failure_class_shares": {},
+   "dominant_failure_class": null,
+   "terminal_gates": {
+    "UNKNOWN": 229
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:clock_transition|H1|commodities",
+   "family": "clock_transition",
+   "chart": "H1",
+   "asset_class": "commodities",
+   "n_judged": 228,
+   "n_passed": 4,
+   "p_edge_prior": 0.019651,
+   "failure_class_shares": {
+    "no_edge": 0.9342,
+    "cost_killed": 0.0658
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 148,
+    "in_sample_screen": 59,
+    "lockbox": 7,
+    "stress_costs": 5,
+    "deflated_sharpe": 5
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:clock_transition|H1|indices",
+   "family": "clock_transition",
+   "chart": "H1",
+   "asset_class": "indices",
+   "n_judged": 223,
+   "n_passed": 0,
+   "p_edge_prior": 0.002232,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 146,
+    "in_sample_screen": 75,
+    "deflated_sharpe": 2
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:liquidity_regime|H1|soft_commodity",
+   "family": "liquidity_regime",
+   "chart": "H1",
+   "asset_class": "soft_commodity",
+   "n_judged": 205,
+   "n_passed": 0,
+   "p_edge_prior": 0.002427,
+   "failure_class_shares": {},
+   "dominant_failure_class": null,
+   "terminal_gates": {
+    "UNKNOWN": 205
+   },
+   "last_verdict_at": "2026-12-16T03:28:03+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:formula|H1|energy",
+   "family": "formula",
+   "chart": "H1",
+   "asset_class": "energy",
+   "n_judged": 200,
+   "n_passed": 0,
+   "p_edge_prior": 0.002488,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 182,
+    "UNKNOWN": 13,
+    "deflated_sharpe": 5
+   },
+   "last_verdict_at": "2026-12-16T07:47:22+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:session_range_breakout|H1|forex",
+   "family": "session_range_breakout",
+   "chart": "H1",
+   "asset_class": "forex",
+   "n_judged": 184,
+   "n_passed": 0,
+   "p_edge_prior": 0.002703,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 89,
+    "UNKNOWN": 83,
+    "deflated_sharpe": 12
+   },
+   "last_verdict_at": "2026-12-16T07:47:22+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:clock_transition|H1|crypto",
+   "family": "clock_transition",
+   "chart": "H1",
+   "asset_class": "crypto",
+   "n_judged": 182,
+   "n_passed": 0,
+   "p_edge_prior": 0.002732,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 100,
+    "UNKNOWN": 82
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:cot_positioning|H1|soft_commodity",
+   "family": "cot_positioning",
+   "chart": "H1",
+   "asset_class": "soft_commodity",
+   "n_judged": 173,
+   "n_passed": 0,
+   "p_edge_prior": 0.002874,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 169,
+    "in_sample_screen": 4
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:retail_overlap_reversal|H1|indices",
+   "family": "retail_overlap_reversal",
+   "chart": "H1",
+   "asset_class": "indices",
+   "n_judged": 140,
+   "n_passed": 0,
+   "p_edge_prior": 0.003546,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 99,
+    "UNKNOWN": 41
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:retail_overlap_reversal|H1|forex",
+   "family": "retail_overlap_reversal",
+   "chart": "H1",
+   "asset_class": "forex",
+   "n_judged": 134,
+   "n_passed": 0,
+   "p_edge_prior": 0.003704,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 107,
+    "UNKNOWN": 27
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:cot_positioning|H1|crypto",
+   "family": "cot_positioning",
+   "chart": "H1",
+   "asset_class": "crypto",
+   "n_judged": 133,
+   "n_passed": 0,
+   "p_edge_prior": 0.003731,
+   "failure_class_shares": {},
+   "dominant_failure_class": null,
+   "terminal_gates": {
+    "UNKNOWN": 133
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:cross_asset_residual|H1|forex",
+   "family": "cross_asset_residual",
+   "chart": "H1",
+   "asset_class": "forex",
+   "n_judged": 131,
+   "n_passed": 0,
+   "p_edge_prior": 0.003788,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 96,
+    "in_sample_screen": 34,
+    "deflated_sharpe": 1
+   },
+   "last_verdict_at": "2026-12-16T07:39:41+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:overnight_drift|H1|soft_commodity",
+   "family": "overnight_drift",
+   "chart": "H1",
+   "asset_class": "soft_commodity",
+   "n_judged": 123,
+   "n_passed": 0,
+   "p_edge_prior": 0.004032,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 72,
+    "in_sample_screen": 51
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:cot_positioning|H1|energy",
+   "family": "cot_positioning",
+   "chart": "H1",
+   "asset_class": "energy",
    "n_judged": 122,
    "n_passed": 0,
    "p_edge_prior": 0.004065,
@@ -662,33 +918,36 @@
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 115,
-    "in_sample_screen": 7
+    "UNKNOWN": 120,
+    "in_sample_screen": 2
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "last_verdict_at": "2026-12-16T07:39:32+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:execution_state|H1|crypto",
-   "family": "execution_state",
+   "memory_key": "prior:overnight_drift|H1|indices",
+   "family": "overnight_drift",
    "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 108,
+   "asset_class": "indices",
+   "n_judged": 109,
    "n_passed": 0,
-   "p_edge_prior": 0.004587,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 108
+   "p_edge_prior": 0.004545,
+   "failure_class_shares": {
+    "no_edge": 1.0
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 71,
+    "in_sample_screen": 38
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:formula|H1|commodities",
-   "family": "formula",
+   "memory_key": "prior:asia_momentum|H1|forex",
+   "family": "asia_momentum",
    "chart": "H1",
-   "asset_class": "commodities",
+   "asset_class": "forex",
    "n_judged": 106,
    "n_passed": 0,
    "p_edge_prior": 0.004673,
@@ -697,51 +956,68 @@
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "in_sample_screen": 58,
-    "UNKNOWN": 24,
-    "deflated_sharpe": 24
+    "in_sample_screen": 70,
+    "UNKNOWN": 36
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:entry_conditioned|H1|forex",
-   "family": "entry_conditioned",
+   "memory_key": "prior:session_range_breakout|H1|indices",
+   "family": "session_range_breakout",
    "chart": "H1",
-   "asset_class": "forex",
-   "n_judged": 98,
-   "n_passed": 18,
-   "p_edge_prior": 0.186869,
+   "asset_class": "indices",
+   "n_judged": 96,
+   "n_passed": 0,
+   "p_edge_prior": 0.005155,
    "failure_class_shares": {
-    "no_edge": 0.9565,
-    "unstable": 0.0217,
-    "regime_specific": 0.0217
+    "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 34,
-    "deflated_sharpe": 24,
-    "in_sample_screen": 13,
-    "lockbox": 7,
-    "cpcv": 1
+    "UNKNOWN": 55,
+    "in_sample_screen": 41
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:execution_state|H1|commodities",
-   "family": "execution_state",
+   "memory_key": "prior:event_reaction|H1|forex",
+   "family": "event_reaction",
    "chart": "H1",
-   "asset_class": "commodities",
-   "n_judged": 98,
+   "asset_class": "forex",
+   "n_judged": 93,
    "n_passed": 0,
-   "p_edge_prior": 0.005051,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 98
+   "p_edge_prior": 0.005319,
+   "failure_class_shares": {
+    "no_edge": 1.0
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 63,
+    "UNKNOWN": 27,
+    "deflated_sharpe": 3
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:overnight_drift|H1|crypto",
+   "family": "overnight_drift",
+   "chart": "H1",
+   "asset_class": "crypto",
+   "n_judged": 86,
+   "n_passed": 0,
+   "p_edge_prior": 0.005747,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 59,
+    "UNKNOWN": 27
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
@@ -749,194 +1025,152 @@
    "family": "session_range_breakout",
    "chart": "H1",
    "asset_class": "soft_commodity",
-   "n_judged": 90,
+   "n_judged": 83,
    "n_passed": 0,
-   "p_edge_prior": 0.005495,
+   "p_edge_prior": 0.005952,
    "failure_class_shares": {
     "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 86,
-    "in_sample_screen": 4
+    "UNKNOWN": 48,
+    "in_sample_screen": 35
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:exogenous_conditioner|H1|forex",
-   "family": "exogenous_conditioner",
+   "memory_key": "prior:forced_flow|H1|forex",
+   "family": "forced_flow",
    "chart": "H1",
    "asset_class": "forex",
-   "n_judged": 88,
+   "n_judged": 83,
    "n_passed": 0,
-   "p_edge_prior": 0.005618,
+   "p_edge_prior": 0.005952,
+   "failure_class_shares": {},
+   "dominant_failure_class": null,
+   "terminal_gates": {
+    "UNKNOWN": 83
+   },
+   "last_verdict_at": "2026-12-16T07:39:41+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:spread_state|H1|forex",
+   "family": "spread_state",
+   "chart": "H1",
+   "asset_class": "forex",
+   "n_judged": 82,
+   "n_passed": 0,
+   "p_edge_prior": 0.006024,
    "failure_class_shares": {
     "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 50,
-    "in_sample_screen": 31,
-    "deflated_sharpe": 7
+    "in_sample_screen": 41,
+    "UNKNOWN": 41
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:execution_state|H1|indices",
+   "memory_key": "prior:retail_overlap_reversal|H1|soft_commodity",
+   "family": "retail_overlap_reversal",
+   "chart": "H1",
+   "asset_class": "soft_commodity",
+   "n_judged": 81,
+   "n_passed": 0,
+   "p_edge_prior": 0.006098,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 53,
+    "in_sample_screen": 28
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:session_handoff|H1|forex",
+   "family": "session_handoff",
+   "chart": "H1",
+   "asset_class": "forex",
+   "n_judged": 76,
+   "n_passed": 0,
+   "p_edge_prior": 0.006494,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 57,
+    "in_sample_screen": 19
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:execution_state|H1|forex",
    "family": "execution_state",
    "chart": "H1",
-   "asset_class": "indices",
-   "n_judged": 79,
-   "n_passed": 0,
-   "p_edge_prior": 0.00625,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 78,
-    "in_sample_screen": 1
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:carry_risk_off|H1|crypto",
-   "family": "carry_risk_off",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 76,
-   "n_passed": 0,
-   "p_edge_prior": 0.006494,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 44,
-    "in_sample_screen": 30,
-    "deflated_sharpe": 2
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:cross_asset_residual|H1|energy",
-   "family": "cross_asset_residual",
-   "chart": "H1",
-   "asset_class": "energy",
-   "n_judged": 76,
-   "n_passed": 0,
-   "p_edge_prior": 0.006494,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 42,
-    "in_sample_screen": 31,
-    "deflated_sharpe": 3
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:joint_genome|H1|crypto",
-   "family": "joint_genome",
-   "chart": "H1",
-   "asset_class": "crypto",
+   "asset_class": "forex",
    "n_judged": 75,
    "n_passed": 0,
    "p_edge_prior": 0.006579,
+   "failure_class_shares": {},
+   "dominant_failure_class": null,
+   "terminal_gates": {
+    "UNKNOWN": 75
+   },
+   "last_verdict_at": "2026-12-16T03:28:02+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:retail_overlap_reversal|H1|crypto",
+   "family": "retail_overlap_reversal",
+   "chart": "H1",
+   "asset_class": "crypto",
+   "n_judged": 73,
+   "n_passed": 0,
+   "p_edge_prior": 0.006757,
    "failure_class_shares": {
     "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "in_sample_screen": 48,
-    "UNKNOWN": 23,
-    "deflated_sharpe": 4
+    "in_sample_screen": 57,
+    "UNKNOWN": 16
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:gotobi_tokyo_fix|H1|crypto",
-   "family": "gotobi_tokyo_fix",
+   "memory_key": "prior:session_range_breakout|H1|crypto",
+   "family": "session_range_breakout",
    "chart": "H1",
    "asset_class": "crypto",
-   "n_judged": 70,
+   "n_judged": 72,
    "n_passed": 0,
-   "p_edge_prior": 0.007042,
+   "p_edge_prior": 0.006849,
    "failure_class_shares": {
     "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
     "in_sample_screen": 40,
-    "UNKNOWN": 30
+    "UNKNOWN": 32
    },
-   "last_verdict_at": "2026-12-12T02:30:43+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:orderflow_imbalance|H1|crypto",
-   "family": "orderflow_imbalance",
+   "memory_key": "prior:overnight_gap_decay|H1|forex",
+   "family": "overnight_gap_decay",
    "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 69,
-   "n_passed": 0,
-   "p_edge_prior": 0.007143,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 68,
-    "in_sample_screen": 1
-   },
-   "last_verdict_at": "2026-12-12T02:30:43+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:lead_lag_class_catchup|H1|equities",
-   "family": "lead_lag_class_catchup",
-   "chart": "H1",
-   "asset_class": "equities",
-   "n_judged": 68,
-   "n_passed": 0,
-   "p_edge_prior": 0.007246,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 68
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:execution_state|H1|soft_commodity",
-   "family": "execution_state",
-   "chart": "H1",
-   "asset_class": "soft_commodity",
-   "n_judged": 68,
-   "n_passed": 0,
-   "p_edge_prior": 0.007246,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 68
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:triangle|H1|indices",
-   "family": "triangle",
-   "chart": "H1",
-   "asset_class": "indices",
+   "asset_class": "forex",
    "n_judged": 66,
    "n_passed": 0,
    "p_edge_prior": 0.007463,
@@ -945,55 +1179,38 @@
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 39,
-    "in_sample_screen": 27
+    "in_sample_screen": 39,
+    "UNKNOWN": 23,
+    "deflated_sharpe": 4
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:regime_transition|H1|crypto",
-   "family": "regime_transition",
+   "memory_key": "prior:overnight_drift|H1|commodities",
+   "family": "overnight_drift",
    "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 66,
+   "asset_class": "commodities",
+   "n_judged": 64,
    "n_passed": 0,
-   "p_edge_prior": 0.007463,
+   "p_edge_prior": 0.007692,
    "failure_class_shares": {
     "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 64,
-    "in_sample_screen": 2
+    "in_sample_screen": 32,
+    "UNKNOWN": 31,
+    "deflated_sharpe": 1
    },
-   "last_verdict_at": "2026-12-12T02:33:29+00:00",
+   "last_verdict_at": "2026-12-16T07:47:22+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:triangle|H1|crypto",
-   "family": "triangle",
+   "memory_key": "prior:exit_operated|H1|forex",
+   "family": "exit_operated",
    "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 65,
-   "n_passed": 0,
-   "p_edge_prior": 0.007576,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 47,
-    "in_sample_screen": 18
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:clock_transition|H1|crypto",
-   "family": "clock_transition",
-   "chart": "H1",
-   "asset_class": "crypto",
+   "asset_class": "forex",
    "n_judged": 63,
    "n_passed": 0,
    "p_edge_prior": 0.007812,
@@ -1002,18 +1219,37 @@
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 40,
-    "in_sample_screen": 22,
+    "in_sample_screen": 51,
+    "UNKNOWN": 11,
     "deflated_sharpe": 1
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:47:22+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:joint_genome|H1|indices",
-   "family": "joint_genome",
+   "memory_key": "prior:asia_momentum|H1|indices",
+   "family": "asia_momentum",
    "chart": "H1",
    "asset_class": "indices",
+   "n_judged": 62,
+   "n_passed": 0,
+   "p_edge_prior": 0.007937,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 39,
+    "in_sample_screen": 23
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:gotobi_tokyo_fix|H1|forex",
+   "family": "gotobi_tokyo_fix",
+   "chart": "H1",
+   "asset_class": "forex",
    "n_judged": 60,
    "n_passed": 0,
    "p_edge_prior": 0.008197,
@@ -1022,15 +1258,34 @@
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "in_sample_screen": 34,
-    "UNKNOWN": 26
+    "UNKNOWN": 51,
+    "in_sample_screen": 9
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:triangle|H1|commodities",
-   "family": "triangle",
+   "memory_key": "prior:adx_channel_hybrid|H1|forex",
+   "family": "adx_channel_hybrid",
+   "chart": "H1",
+   "asset_class": "forex",
+   "n_judged": 59,
+   "n_passed": 0,
+   "p_edge_prior": 0.008333,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 44,
+    "UNKNOWN": 15
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:event_reaction|H1|commodities",
+   "family": "event_reaction",
    "chart": "H1",
    "asset_class": "commodities",
    "n_judged": 59,
@@ -1041,89 +1296,97 @@
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 49,
-    "in_sample_screen": 8,
-    "deflated_sharpe": 2
+    "in_sample_screen": 34,
+    "UNKNOWN": 22,
+    "deflated_sharpe": 3
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:47:22+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:vol_transition|H1|crypto",
-   "family": "vol_transition",
+   "memory_key": "prior:fx_fixing_reversal|H1|soft_commodity",
+   "family": "fx_fixing_reversal",
    "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 56,
+   "asset_class": "soft_commodity",
+   "n_judged": 55,
    "n_passed": 0,
-   "p_edge_prior": 0.008772,
+   "p_edge_prior": 0.008929,
    "failure_class_shares": {
     "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "in_sample_screen": 29,
-    "UNKNOWN": 21,
-    "deflated_sharpe": 6
+    "UNKNOWN": 41,
+    "in_sample_screen": 14
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:orderflow_imbalance|H1|commodities",
-   "family": "orderflow_imbalance",
+   "memory_key": "prior:fx_fixing_reversal|H1|commodities",
+   "family": "fx_fixing_reversal",
    "chart": "H1",
    "asset_class": "commodities",
    "n_judged": 54,
    "n_passed": 0,
    "p_edge_prior": 0.009091,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 54
+   "failure_class_shares": {
+    "no_edge": 1.0
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 30,
+    "in_sample_screen": 23,
+    "deflated_sharpe": 1
+   },
+   "last_verdict_at": "2026-12-16T07:47:22+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:cross_sectional_class_low_vol|H1|equities",
-   "family": "cross_sectional_class_low_vol",
+   "memory_key": "prior:session_range_breakout|H1|commodities",
+   "family": "session_range_breakout",
    "chart": "H1",
-   "asset_class": "equities",
-   "n_judged": 54,
+   "asset_class": "commodities",
+   "n_judged": 52,
    "n_passed": 0,
-   "p_edge_prior": 0.009091,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 54
+   "p_edge_prior": 0.009434,
+   "failure_class_shares": {
+    "no_edge": 1.0
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 27,
+    "in_sample_screen": 24,
+    "deflated_sharpe": 1
+   },
+   "last_verdict_at": "2026-12-16T07:47:22+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:clock_transition|H1|indices",
+   "memory_key": "prior:clock_transition|H1|energy",
    "family": "clock_transition",
    "chart": "H1",
-   "asset_class": "indices",
-   "n_judged": 53,
+   "asset_class": "energy",
+   "n_judged": 52,
    "n_passed": 0,
-   "p_edge_prior": 0.009259,
+   "p_edge_prior": 0.009434,
    "failure_class_shares": {
     "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 47,
-    "in_sample_screen": 6
+    "UNKNOWN": 32,
+    "in_sample_screen": 17,
+    "deflated_sharpe": 3
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "last_verdict_at": "2026-12-16T07:39:41+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:carry_risk_off|H1|commodities",
-   "family": "carry_risk_off",
+   "memory_key": "prior:overnight_gap_decay|H1|indices",
+   "family": "overnight_gap_decay",
    "chart": "H1",
-   "asset_class": "commodities",
+   "asset_class": "indices",
    "n_judged": 50,
    "n_passed": 0,
    "p_edge_prior": 0.009804,
@@ -1132,18 +1395,17 @@
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 37,
-    "in_sample_screen": 8,
-    "deflated_sharpe": 5
+    "UNKNOWN": 30,
+    "in_sample_screen": 20
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:style_premia|H1|forex",
-   "family": "style_premia",
+   "memory_key": "prior:spread_state|H1|indices",
+   "family": "spread_state",
    "chart": "H1",
-   "asset_class": "forex",
+   "asset_class": "indices",
    "n_judged": 49,
    "n_passed": 0,
    "p_edge_prior": 0.01,
@@ -1152,488 +1414,128 @@
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 29,
-    "in_sample_screen": 16,
-    "deflated_sharpe": 4
+    "in_sample_screen": 25,
+    "UNKNOWN": 24
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:clock_transition|H1|forex",
-   "family": "clock_transition",
+   "memory_key": "prior:monday_gap|H1|forex",
+   "family": "monday_gap",
    "chart": "H1",
    "asset_class": "forex",
-   "n_judged": 49,
-   "n_passed": 6,
-   "p_edge_prior": 0.13,
+   "n_judged": 46,
+   "n_passed": 0,
+   "p_edge_prior": 0.010638,
    "failure_class_shares": {
     "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 21,
-    "in_sample_screen": 15,
-    "deflated_sharpe": 6,
-    "lockbox": 1
+    "UNKNOWN": 26,
+    "in_sample_screen": 20
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:carry_risk_off|H1|indices",
-   "family": "carry_risk_off",
+   "memory_key": "prior:fx_fixing_reversal|H1|indices",
+   "family": "fx_fixing_reversal",
    "chart": "H1",
    "asset_class": "indices",
-   "n_judged": 48,
+   "n_judged": 46,
    "n_passed": 0,
-   "p_edge_prior": 0.010204,
+   "p_edge_prior": 0.010638,
    "failure_class_shares": {
     "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
     "UNKNOWN": 29,
-    "in_sample_screen": 18,
-    "deflated_sharpe": 1
+    "in_sample_screen": 17
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:session_range_breakout|H1|crypto",
-   "family": "session_range_breakout",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 48,
-   "n_passed": 0,
-   "p_edge_prior": 0.010204,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 46,
-    "in_sample_screen": 2
-   },
-   "last_verdict_at": "2026-12-12T02:30:43+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:overnight_gap_decay|H1|forex",
-   "family": "overnight_gap_decay",
+   "memory_key": "prior:london_close_momentum|H1|forex",
+   "family": "london_close_momentum",
    "chart": "H1",
    "asset_class": "forex",
-   "n_judged": 47,
+   "n_judged": 42,
    "n_passed": 0,
-   "p_edge_prior": 0.010417,
+   "p_edge_prior": 0.011628,
    "failure_class_shares": {
     "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 37,
-    "deflated_sharpe": 6,
+    "in_sample_screen": 27,
+    "UNKNOWN": 15
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:session_handoff|H1|indices",
+   "family": "session_handoff",
+   "chart": "H1",
+   "asset_class": "indices",
+   "n_judged": 42,
+   "n_passed": 0,
+   "p_edge_prior": 0.011628,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 38,
     "in_sample_screen": 4
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:gotobi_tokyo_fix|H1|soft_commodity",
-   "family": "gotobi_tokyo_fix",
-   "chart": "H1",
-   "asset_class": "soft_commodity",
-   "n_judged": 47,
-   "n_passed": 0,
-   "p_edge_prior": 0.010417,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 35,
-    "in_sample_screen": 12
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:orderflow_imbalance|H1|forex",
-   "family": "orderflow_imbalance",
+   "memory_key": "prior:cot_positioning|H1|forex",
+   "family": "cot_positioning",
    "chart": "H1",
    "asset_class": "forex",
-   "n_judged": 46,
+   "n_judged": 40,
    "n_passed": 0,
-   "p_edge_prior": 0.010638,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 46
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:regime_transition|H1|indices",
-   "family": "regime_transition",
-   "chart": "H1",
-   "asset_class": "indices",
-   "n_judged": 46,
-   "n_passed": 0,
-   "p_edge_prior": 0.010638,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 46
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:regime_transition|H1|commodities",
-   "family": "regime_transition",
-   "chart": "H1",
-   "asset_class": "commodities",
-   "n_judged": 46,
-   "n_passed": 0,
-   "p_edge_prior": 0.010638,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 44,
-    "in_sample_screen": 2
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:joint_genome|H1|soft_commodity",
-   "family": "joint_genome",
-   "chart": "H1",
-   "asset_class": "soft_commodity",
-   "n_judged": 45,
-   "n_passed": 0,
-   "p_edge_prior": 0.01087,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 23,
-    "in_sample_screen": 22
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:style_premia|H1|commodities",
-   "family": "style_premia",
-   "chart": "H1",
-   "asset_class": "commodities",
-   "n_judged": 45,
-   "n_passed": 0,
-   "p_edge_prior": 0.01087,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 32,
-    "in_sample_screen": 11,
-    "deflated_sharpe": 2
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:turn_of_month|H1|crypto",
-   "family": "turn_of_month",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 45,
-   "n_passed": 0,
-   "p_edge_prior": 0.01087,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "in_sample_screen": 29,
-    "UNKNOWN": 9,
-    "deflated_sharpe": 7
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:joint_genome|H1|commodities",
-   "family": "joint_genome",
-   "chart": "H1",
-   "asset_class": "commodities",
-   "n_judged": 44,
-   "n_passed": 0,
-   "p_edge_prior": 0.011111,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "in_sample_screen": 26,
-    "UNKNOWN": 18
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:drawdown_conditional|H1|forex",
-   "family": "drawdown_conditional",
-   "chart": "H1",
-   "asset_class": "forex",
-   "n_judged": 44,
-   "n_passed": 0,
-   "p_edge_prior": 0.011111,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 44
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:entry_conditioned|H1|commodities",
-   "family": "entry_conditioned",
-   "chart": "H1",
-   "asset_class": "commodities",
-   "n_judged": 44,
-   "n_passed": 2,
-   "p_edge_prior": 0.055556,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 23,
-    "in_sample_screen": 10,
-    "deflated_sharpe": 7,
-    "lockbox": 2
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:orderflow_imbalance|H1|soft_commodity",
-   "family": "orderflow_imbalance",
-   "chart": "H1",
-   "asset_class": "soft_commodity",
-   "n_judged": 43,
-   "n_passed": 0,
-   "p_edge_prior": 0.011364,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 43
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:clock_transition|H1|commodities",
-   "family": "clock_transition",
-   "chart": "H1",
-   "asset_class": "commodities",
-   "n_judged": 43,
-   "n_passed": 1,
-   "p_edge_prior": 0.034091,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 31,
-    "in_sample_screen": 10,
-    "deflated_sharpe": 1
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:triangle|H1|soft_commodity",
-   "family": "triangle",
-   "chart": "H1",
-   "asset_class": "soft_commodity",
-   "n_judged": 42,
-   "n_passed": 0,
-   "p_edge_prior": 0.011628,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 32,
-    "in_sample_screen": 10
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:style_premia|H1|crypto",
-   "family": "style_premia",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 42,
-   "n_passed": 0,
-   "p_edge_prior": 0.011628,
+   "p_edge_prior": 0.012195,
    "failure_class_shares": {
     "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
     "UNKNOWN": 36,
-    "in_sample_screen": 5,
-    "deflated_sharpe": 1
+    "in_sample_screen": 4
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:regime_transition|H1|soft_commodity",
-   "family": "regime_transition",
-   "chart": "H1",
-   "asset_class": "soft_commodity",
-   "n_judged": 41,
-   "n_passed": 0,
-   "p_edge_prior": 0.011905,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 41
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:drawdown_conditional|H1|crypto",
-   "family": "drawdown_conditional",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 41,
-   "n_passed": 0,
-   "p_edge_prior": 0.011905,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 41
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:session_range_breakout|H1|forex",
-   "family": "session_range_breakout",
+   "memory_key": "prior:calendar_month|H1|forex",
+   "family": "calendar_month",
    "chart": "H1",
    "asset_class": "forex",
-   "n_judged": 40,
+   "n_judged": 39,
    "n_passed": 0,
-   "p_edge_prior": 0.012195,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
+   "p_edge_prior": 0.0125,
+   "failure_class_shares": {},
+   "dominant_failure_class": null,
    "terminal_gates": {
-    "UNKNOWN": 27,
-    "in_sample_screen": 10,
-    "deflated_sharpe": 2,
-    "lockbox": 1
+    "UNKNOWN": 39
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:session_range_breakout|H1|commodities",
-   "family": "session_range_breakout",
+   "memory_key": "prior:comex_settlement|H1|forex",
+   "family": "comex_settlement",
    "chart": "H1",
-   "asset_class": "commodities",
-   "n_judged": 40,
-   "n_passed": 0,
-   "p_edge_prior": 0.012195,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 35,
-    "in_sample_screen": 5
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:exogenous_conditioner|H1|indices",
-   "family": "exogenous_conditioner",
-   "chart": "H1",
-   "asset_class": "indices",
-   "n_judged": 40,
-   "n_passed": 0,
-   "p_edge_prior": 0.012195,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 22,
-    "in_sample_screen": 18
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:exogenous_conditioner|H1|crypto",
-   "family": "exogenous_conditioner",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 40,
-   "n_passed": 0,
-   "p_edge_prior": 0.012195,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 21,
-    "in_sample_screen": 19
-   },
-   "last_verdict_at": "2026-12-12T02:33:29+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:vol_transition|H1|commodities",
-   "family": "vol_transition",
-   "chart": "H1",
-   "asset_class": "commodities",
-   "n_judged": 40,
-   "n_passed": 0,
-   "p_edge_prior": 0.012195,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 21,
-    "in_sample_screen": 13,
-    "deflated_sharpe": 6
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:event_reaction|H1|crypto",
-   "family": "event_reaction",
-   "chart": "H1",
-   "asset_class": "crypto",
+   "asset_class": "forex",
    "n_judged": 39,
    "n_passed": 0,
    "p_edge_prior": 0.0125,
@@ -1642,75 +1544,17 @@
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 31,
-    "in_sample_screen": 8
-   },
-   "last_verdict_at": "2026-12-12T02:30:43+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:orderflow_imbalance|H1|indices",
-   "family": "orderflow_imbalance",
-   "chart": "H1",
-   "asset_class": "indices",
-   "n_judged": 38,
-   "n_passed": 0,
-   "p_edge_prior": 0.012821,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 38
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:session_range_breakout|H1|indices",
-   "family": "session_range_breakout",
-   "chart": "H1",
-   "asset_class": "indices",
-   "n_judged": 38,
-   "n_passed": 0,
-   "p_edge_prior": 0.012821,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 31,
-    "in_sample_screen": 5,
-    "deflated_sharpe": 2
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:gotobi_tokyo_fix|H1|forex",
-   "family": "gotobi_tokyo_fix",
-   "chart": "H1",
-   "asset_class": "forex",
-   "n_judged": 38,
-   "n_passed": 0,
-   "p_edge_prior": 0.012821,
-   "failure_class_shares": {
-    "no_edge": 0.9655,
-    "unstable": 0.0345
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
     "in_sample_screen": 20,
-    "UNKNOWN": 9,
-    "deflated_sharpe": 8,
-    "cpcv": 1
+    "UNKNOWN": 19
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:calendar_month|H1|crypto",
-   "family": "calendar_month",
+   "memory_key": "prior:drawdown_conditional|H1|forex",
+   "family": "drawdown_conditional",
    "chart": "H1",
-   "asset_class": "crypto",
+   "asset_class": "forex",
    "n_judged": 38,
    "n_passed": 0,
    "p_edge_prior": 0.012821,
@@ -1719,34 +1563,52 @@
    "terminal_gates": {
     "UNKNOWN": 38
    },
-   "last_verdict_at": "2026-12-12T02:33:29+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:regime_transition|H1|forex",
-   "family": "regime_transition",
+   "memory_key": "prior:range_reversion|H1|forex",
+   "family": "range_reversion",
    "chart": "H1",
    "asset_class": "forex",
-   "n_judged": 37,
+   "n_judged": 38,
    "n_passed": 0,
-   "p_edge_prior": 0.013158,
+   "p_edge_prior": 0.012821,
    "failure_class_shares": {
     "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 31,
-    "in_sample_screen": 5,
-    "deflated_sharpe": 1
+    "UNKNOWN": 36,
+    "in_sample_screen": 2
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:calendar_month|H1|commodities",
-   "family": "calendar_month",
+   "memory_key": "prior:asia_momentum|H1|commodities",
+   "family": "asia_momentum",
    "chart": "H1",
    "asset_class": "commodities",
+   "n_judged": 38,
+   "n_passed": 0,
+   "p_edge_prior": 0.012821,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 25,
+    "UNKNOWN": 13
+   },
+   "last_verdict_at": "2026-12-16T07:39:32+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:liquidity_regime|H1|energy",
+   "family": "liquidity_regime",
+   "chart": "H1",
+   "asset_class": "energy",
    "n_judged": 37,
    "n_passed": 0,
    "p_edge_prior": 0.013158,
@@ -1755,104 +1617,49 @@
    "terminal_gates": {
     "UNKNOWN": 37
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "last_verdict_at": "2026-12-16T03:28:02+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:monday_gap|H1|crypto",
-   "family": "monday_gap",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 37,
-   "n_passed": 0,
-   "p_edge_prior": 0.013158,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 24,
-    "in_sample_screen": 13
-   },
-   "last_verdict_at": "2026-12-12T02:33:29+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:spread_state|H1|crypto",
-   "family": "spread_state",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 37,
-   "n_passed": 0,
-   "p_edge_prior": 0.013158,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "in_sample_screen": 28,
-    "UNKNOWN": 9
-   },
-   "last_verdict_at": "2026-12-12T02:30:43+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:drawdown_conditional|H1|indices",
-   "family": "drawdown_conditional",
+   "memory_key": "prior:event_reaction|H1|indices",
+   "family": "event_reaction",
    "chart": "H1",
    "asset_class": "indices",
    "n_judged": 36,
    "n_passed": 0,
    "p_edge_prior": 0.013514,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 36
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:gotobi_tokyo_fix|H1|commodities",
-   "family": "gotobi_tokyo_fix",
-   "chart": "H1",
-   "asset_class": "commodities",
-   "n_judged": 36,
-   "n_passed": 0,
-   "p_edge_prior": 0.013514,
    "failure_class_shares": {
-    "no_edge": 0.96,
-    "unstable": 0.04
+    "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "in_sample_screen": 20,
-    "UNKNOWN": 11,
-    "deflated_sharpe": 4,
-    "cpcv": 1
+    "in_sample_screen": 36
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:39:32+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:drawdown_conditional|H1|commodities",
-   "family": "drawdown_conditional",
+   "memory_key": "prior:moat_spread_window|H1|forex",
+   "family": "moat_spread_window",
    "chart": "H1",
-   "asset_class": "commodities",
-   "n_judged": 36,
+   "asset_class": "forex",
+   "n_judged": 35,
    "n_passed": 0,
-   "p_edge_prior": 0.013514,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 36
+   "p_edge_prior": 0.013889,
+   "failure_class_shares": {
+    "no_edge": 1.0
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 27,
+    "in_sample_screen": 8
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:spread_state|H1|indices",
-   "family": "spread_state",
+   "memory_key": "prior:opening_range|H1|indices",
+   "family": "opening_range",
    "chart": "H1",
    "asset_class": "indices",
    "n_judged": 35,
@@ -1863,26 +1670,29 @@
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "in_sample_screen": 25,
-    "UNKNOWN": 10
+    "in_sample_screen": 18,
+    "UNKNOWN": 17
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:pin_bar_reversal|H1|commodities",
-   "family": "pin_bar_reversal",
+   "memory_key": "prior:level_breakout|H1|indices",
+   "family": "level_breakout",
    "chart": "H1",
-   "asset_class": "commodities",
+   "asset_class": "indices",
    "n_judged": 35,
    "n_passed": 0,
    "p_edge_prior": 0.013889,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 35
+   "failure_class_shares": {
+    "no_edge": 1.0
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 20,
+    "in_sample_screen": 15
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
@@ -1890,97 +1700,6 @@
    "family": "overnight_gap_decay",
    "chart": "H1",
    "asset_class": "crypto",
-   "n_judged": 35,
-   "n_passed": 0,
-   "p_edge_prior": 0.013889,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 35
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:correlation_regime|H1|forex",
-   "family": "correlation_regime",
-   "chart": "H1",
-   "asset_class": "forex",
-   "n_judged": 34,
-   "n_passed": 0,
-   "p_edge_prior": 0.014286,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 29,
-    "in_sample_screen": 3,
-    "deflated_sharpe": 2
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:overnight_drift|H1|forex",
-   "family": "overnight_drift",
-   "chart": "H1",
-   "asset_class": "forex",
-   "n_judged": 34,
-   "n_passed": 0,
-   "p_edge_prior": 0.014286,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "in_sample_screen": 22,
-    "UNKNOWN": 12
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:lead_lag_class_catchup|H1|crypto",
-   "family": "lead_lag_class_catchup",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 34,
-   "n_passed": 0,
-   "p_edge_prior": 0.014286,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 34
-   },
-   "last_verdict_at": "2026-12-12T02:30:43+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:gotobi_tokyo_fix|H1|indices",
-   "family": "gotobi_tokyo_fix",
-   "chart": "H1",
-   "asset_class": "indices",
-   "n_judged": 34,
-   "n_passed": 0,
-   "p_edge_prior": 0.014286,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 19,
-    "in_sample_screen": 13,
-    "deflated_sharpe": 2
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:overnight_gap_decay|H1|indices",
-   "family": "overnight_gap_decay",
-   "chart": "H1",
-   "asset_class": "indices",
    "n_judged": 33,
    "n_passed": 0,
    "p_edge_prior": 0.014706,
@@ -1989,71 +1708,36 @@
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 28,
-    "in_sample_screen": 5
+    "UNKNOWN": 27,
+    "in_sample_screen": 6
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:drawdown_conditional|H1|soft_commodity",
-   "family": "drawdown_conditional",
-   "chart": "H1",
-   "asset_class": "soft_commodity",
-   "n_judged": 33,
-   "n_passed": 0,
-   "p_edge_prior": 0.014706,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 33
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:forced_flow|H1|forex",
-   "family": "forced_flow",
-   "chart": "H1",
-   "asset_class": "forex",
-   "n_judged": 32,
-   "n_passed": 0,
-   "p_edge_prior": 0.015152,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 30,
-    "in_sample_screen": 2
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:monday_gap|H1|indices",
-   "family": "monday_gap",
-   "chart": "H1",
-   "asset_class": "indices",
-   "n_judged": 32,
-   "n_passed": 0,
-   "p_edge_prior": 0.015152,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 18,
-    "in_sample_screen": 14
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:monday_gap|H1|commodities",
-   "family": "monday_gap",
+   "memory_key": "prior:retail_overlap_reversal|H1|commodities",
+   "family": "retail_overlap_reversal",
    "chart": "H1",
    "asset_class": "commodities",
+   "n_judged": 33,
+   "n_passed": 0,
+   "p_edge_prior": 0.014706,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 23,
+    "UNKNOWN": 10
+   },
+   "last_verdict_at": "2026-12-16T07:39:32+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:event_reaction|H1|crypto",
+   "family": "event_reaction",
+   "chart": "H1",
+   "asset_class": "crypto",
    "n_judged": 32,
    "n_passed": 0,
    "p_edge_prior": 0.015152,
@@ -2062,16 +1746,49 @@
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 18,
-    "in_sample_screen": 13,
-    "deflated_sharpe": 1
+    "in_sample_screen": 32
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:39:32+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:session_handoff|H1|soft_commodity",
-   "family": "session_handoff",
+   "memory_key": "prior:level_breakout|H1|forex",
+   "family": "level_breakout",
+   "chart": "H1",
+   "asset_class": "forex",
+   "n_judged": 32,
+   "n_passed": 0,
+   "p_edge_prior": 0.015152,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 19,
+    "UNKNOWN": 13
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:forced_flow|H1|indices",
+   "family": "forced_flow",
+   "chart": "H1",
+   "asset_class": "indices",
+   "n_judged": 32,
+   "n_passed": 0,
+   "p_edge_prior": 0.015152,
+   "failure_class_shares": {},
+   "dominant_failure_class": null,
+   "terminal_gates": {
+    "UNKNOWN": 32
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:asia_momentum|H1|soft_commodity",
+   "family": "asia_momentum",
    "chart": "H1",
    "asset_class": "soft_commodity",
    "n_judged": 31,
@@ -2085,730 +1802,123 @@
     "UNKNOWN": 26,
     "in_sample_screen": 5
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:session_handoff|H1|crypto",
-   "family": "session_handoff",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 31,
-   "n_passed": 0,
-   "p_edge_prior": 0.015625,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 19,
-    "in_sample_screen": 12
-   },
-   "last_verdict_at": "2026-12-12T02:30:43+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:lead_lag|H1|forex",
-   "family": "lead_lag",
-   "chart": "H1",
-   "asset_class": "forex",
-   "n_judged": 30,
-   "n_passed": 0,
-   "p_edge_prior": 0.016129,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "in_sample_screen": 25,
-    "deflated_sharpe": 3,
-    "UNKNOWN": 2
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:carry_risk_off|H1|soft_commodity",
-   "family": "carry_risk_off",
-   "chart": "H1",
-   "asset_class": "soft_commodity",
-   "n_judged": 30,
-   "n_passed": 0,
-   "p_edge_prior": 0.016129,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "in_sample_screen": 27,
-    "UNKNOWN": 3
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:clock_transition|H1|soft_commodity",
-   "family": "clock_transition",
-   "chart": "H1",
-   "asset_class": "soft_commodity",
-   "n_judged": 30,
-   "n_passed": 0,
-   "p_edge_prior": 0.016129,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 23,
-    "in_sample_screen": 7
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:spread_state|H1|commodities",
-   "family": "spread_state",
-   "chart": "H1",
-   "asset_class": "commodities",
-   "n_judged": 30,
-   "n_passed": 0,
-   "p_edge_prior": 0.016129,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 16,
-    "in_sample_screen": 14
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:overnight_drift|H1|crypto",
-   "family": "overnight_drift",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 30,
-   "n_passed": 0,
-   "p_edge_prior": 0.016129,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "in_sample_screen": 16,
-    "UNKNOWN": 14
-   },
-   "last_verdict_at": "2026-12-12T02:33:29+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:cross_sectional_class_low_vol|H1|crypto",
-   "family": "cross_sectional_class_low_vol",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 29,
-   "n_passed": 0,
-   "p_edge_prior": 0.016667,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 29
-   },
-   "last_verdict_at": "2026-12-12T02:33:29+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:moat_spread_window|H1|crypto",
-   "family": "moat_spread_window",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 29,
-   "n_passed": 0,
-   "p_edge_prior": 0.016667,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 29
-   },
-   "last_verdict_at": "2026-12-12T02:30:43+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:forced_flow|H1|indices",
-   "family": "forced_flow",
+   "memory_key": "prior:gotobi_tokyo_fix|H1|indices",
+   "family": "gotobi_tokyo_fix",
    "chart": "H1",
    "asset_class": "indices",
-   "n_judged": 28,
+   "n_judged": 30,
    "n_passed": 0,
-   "p_edge_prior": 0.017241,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 28
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:style_premia|H1|indices",
-   "family": "style_premia",
-   "chart": "H1",
-   "asset_class": "indices",
-   "n_judged": 28,
-   "n_passed": 0,
-   "p_edge_prior": 0.017241,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 19,
-    "in_sample_screen": 8,
-    "deflated_sharpe": 1
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:macro_conditional|H1|crypto",
-   "family": "macro_conditional",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 28,
-   "n_passed": 0,
-   "p_edge_prior": 0.017241,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "in_sample_screen": 20,
-    "UNKNOWN": 5,
-    "deflated_sharpe": 3
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:session_exit_overlay|H1|crypto",
-   "family": "session_exit_overlay",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 28,
-   "n_passed": 0,
-   "p_edge_prior": 0.017241,
+   "p_edge_prior": 0.016129,
    "failure_class_shares": {
     "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
     "UNKNOWN": 27,
-    "in_sample_screen": 1
-   },
-   "last_verdict_at": "2026-12-12T02:30:43+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:spread_state|H1|forex",
-   "family": "spread_state",
-   "chart": "H1",
-   "asset_class": "forex",
-   "n_judged": 27,
-   "n_passed": 0,
-   "p_edge_prior": 0.017857,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 15,
-    "in_sample_screen": 11,
-    "deflated_sharpe": 1
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:cross_sectional_class_momentum|H1|equities",
-   "family": "cross_sectional_class_momentum",
-   "chart": "H1",
-   "asset_class": "equities",
-   "n_judged": 27,
-   "n_passed": 0,
-   "p_edge_prior": 0.017857,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 27
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:lead_lag_class_catchup|H1|commodities",
-   "family": "lead_lag_class_catchup",
-   "chart": "H1",
-   "asset_class": "commodities",
-   "n_judged": 27,
-   "n_passed": 0,
-   "p_edge_prior": 0.017857,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 27
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:session_handoff|H1|commodities",
-   "family": "session_handoff",
-   "chart": "H1",
-   "asset_class": "commodities",
-   "n_judged": 27,
-   "n_passed": 0,
-   "p_edge_prior": 0.017857,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 18,
-    "in_sample_screen": 7,
-    "deflated_sharpe": 2
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:joint_genome|H1|forex",
-   "family": "joint_genome",
-   "chart": "H1",
-   "asset_class": "forex",
-   "n_judged": 27,
-   "n_passed": 0,
-   "p_edge_prior": 0.017857,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "in_sample_screen": 15,
-    "UNKNOWN": 10,
-    "deflated_sharpe": 2
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:vol_transition|H1|indices",
-   "family": "vol_transition",
-   "chart": "H1",
-   "asset_class": "indices",
-   "n_judged": 26,
-   "n_passed": 0,
-   "p_edge_prior": 0.018519,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 11,
-    "in_sample_screen": 10,
-    "deflated_sharpe": 5
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:entry_conditioned|H1|indices",
-   "family": "entry_conditioned",
-   "chart": "H1",
-   "asset_class": "indices",
-   "n_judged": 26,
-   "n_passed": 0,
-   "p_edge_prior": 0.018519,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 15,
-    "in_sample_screen": 11
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:event_reaction|H1|soft_commodity",
-   "family": "event_reaction",
-   "chart": "H1",
-   "asset_class": "soft_commodity",
-   "n_judged": 26,
-   "n_passed": 0,
-   "p_edge_prior": 0.018519,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 23,
     "in_sample_screen": 3
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:forced_flow|H1|commodities",
-   "family": "forced_flow",
-   "chart": "H1",
-   "asset_class": "commodities",
-   "n_judged": 26,
-   "n_passed": 0,
-   "p_edge_prior": 0.018519,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 26
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:stop_cluster_revert|H1|crypto",
-   "family": "stop_cluster_revert",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 26,
-   "n_passed": 0,
-   "p_edge_prior": 0.018519,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "in_sample_screen": 25,
-    "UNKNOWN": 1
-   },
-   "last_verdict_at": "2026-12-12T02:30:43+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:regime_split|H1|crypto",
-   "family": "regime_split",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 26,
-   "n_passed": 0,
-   "p_edge_prior": 0.018519,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 26
-   },
-   "last_verdict_at": "2026-12-12T02:30:43+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:spread_state|H1|soft_commodity",
-   "family": "spread_state",
-   "chart": "H1",
-   "asset_class": "soft_commodity",
-   "n_judged": 25,
-   "n_passed": 0,
-   "p_edge_prior": 0.019231,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "in_sample_screen": 15,
-    "UNKNOWN": 10
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:macro_conditional|H1|commodities",
-   "family": "macro_conditional",
-   "chart": "H1",
-   "asset_class": "commodities",
-   "n_judged": 25,
-   "n_passed": 0,
-   "p_edge_prior": 0.019231,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "in_sample_screen": 12,
-    "UNKNOWN": 9,
-    "deflated_sharpe": 4
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:pca_residual|H1|energy",
-   "family": "pca_residual",
-   "chart": "H1",
-   "asset_class": "energy",
-   "n_judged": 25,
-   "n_passed": 0,
-   "p_edge_prior": 0.019231,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 25
-   },
-   "last_verdict_at": "2026-12-12T02:30:43+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:liquidity_gamma_reversal|H1|crypto",
-   "family": "liquidity_gamma_reversal",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 25,
-   "n_passed": 0,
-   "p_edge_prior": 0.019231,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 25
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:mass_screen_cond|H1|crypto",
-   "family": "mass_screen_cond",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 25,
-   "n_passed": 0,
-   "p_edge_prior": 0.019231,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "in_sample_screen": 20,
-    "UNKNOWN": 3,
-    "deflated_sharpe": 2
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:monday_gap|H1|forex",
-   "family": "monday_gap",
+   "memory_key": "prior:pullback_entry|H1|forex",
+   "family": "pullback_entry",
    "chart": "H1",
    "asset_class": "forex",
-   "n_judged": 24,
+   "n_judged": 30,
    "n_passed": 0,
-   "p_edge_prior": 0.02,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 16,
-    "in_sample_screen": 6,
-    "deflated_sharpe": 2
-   },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:moat_spread_window|H1|soft_commodity",
-   "family": "moat_spread_window",
-   "chart": "H1",
-   "asset_class": "soft_commodity",
-   "n_judged": 24,
-   "n_passed": 0,
-   "p_edge_prior": 0.02,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 23,
-    "in_sample_screen": 1
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:cross_sectional_class_low_vol|H1|commodities",
-   "family": "cross_sectional_class_low_vol",
-   "chart": "H1",
-   "asset_class": "commodities",
-   "n_judged": 24,
-   "n_passed": 0,
-   "p_edge_prior": 0.02,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 24
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:overnight_gap_decay|H1|commodities",
-   "family": "overnight_gap_decay",
-   "chart": "H1",
-   "asset_class": "commodities",
-   "n_judged": 24,
-   "n_passed": 0,
-   "p_edge_prior": 0.02,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 23,
-    "in_sample_screen": 1
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:regime_split|H1|commodities",
-   "family": "regime_split",
-   "chart": "H1",
-   "asset_class": "commodities",
-   "n_judged": 24,
-   "n_passed": 0,
-   "p_edge_prior": 0.02,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 24
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:forced_flow|H1|crypto",
-   "family": "forced_flow",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 24,
-   "n_passed": 0,
-   "p_edge_prior": 0.02,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 24
-   },
-   "last_verdict_at": "2026-12-12T02:30:43+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:pin_bar_reversal|H1|crypto",
-   "family": "pin_bar_reversal",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 24,
-   "n_passed": 0,
-   "p_edge_prior": 0.02,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 24
-   },
-   "last_verdict_at": "2026-12-12T02:30:43+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:coint_pairs|H1|forex",
-   "family": "coint_pairs",
-   "chart": "H1",
-   "asset_class": "forex",
-   "n_judged": 23,
-   "n_passed": 0,
-   "p_edge_prior": 0.020833,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 23
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:turn_of_month|H1|forex",
-   "family": "turn_of_month",
-   "chart": "H1",
-   "asset_class": "forex",
-   "n_judged": 23,
-   "n_passed": 0,
-   "p_edge_prior": 0.020833,
+   "p_edge_prior": 0.016129,
    "failure_class_shares": {
     "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
     "in_sample_screen": 19,
-    "UNKNOWN": 2,
-    "deflated_sharpe": 2
+    "UNKNOWN": 10,
+    "deflated_sharpe": 1
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:47:22+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:moat_spread_window|H1|commodities",
-   "family": "moat_spread_window",
+   "memory_key": "prior:dow_effect|H1|forex",
+   "family": "dow_effect",
    "chart": "H1",
-   "asset_class": "commodities",
-   "n_judged": 23,
+   "asset_class": "forex",
+   "n_judged": 29,
    "n_passed": 0,
-   "p_edge_prior": 0.020833,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 23
+   "p_edge_prior": 0.016667,
+   "failure_class_shares": {
+    "no_edge": 1.0
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 20,
+    "in_sample_screen": 9
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:event_reaction|H1|indices",
-   "family": "event_reaction",
+   "memory_key": "prior:stop_cluster_revert|H1|forex",
+   "family": "stop_cluster_revert",
+   "chart": "H1",
+   "asset_class": "forex",
+   "n_judged": 29,
+   "n_passed": 0,
+   "p_edge_prior": 0.016667,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 25,
+    "UNKNOWN": 4
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:mass_screen_clock|H1|indices",
+   "family": "mass_screen_clock",
    "chart": "H1",
    "asset_class": "indices",
-   "n_judged": 23,
+   "n_judged": 29,
    "n_passed": 0,
-   "p_edge_prior": 0.020833,
+   "p_edge_prior": 0.016667,
    "failure_class_shares": {
     "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
     "UNKNOWN": 15,
-    "in_sample_screen": 8
+    "in_sample_screen": 14
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:regime_split|H1|indices",
-   "family": "regime_split",
+   "memory_key": "prior:exit_operated|H1|indices",
+   "family": "exit_operated",
    "chart": "H1",
    "asset_class": "indices",
-   "n_judged": 23,
+   "n_judged": 28,
    "n_passed": 0,
-   "p_edge_prior": 0.020833,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 23
+   "p_edge_prior": 0.017241,
+   "failure_class_shares": {
+    "no_edge": 1.0
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 23,
+    "UNKNOWN": 4,
+    "deflated_sharpe": 1
+   },
+   "last_verdict_at": "2026-12-16T07:47:22+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
@@ -2816,6 +1926,171 @@
    "family": "dow_effect",
    "chart": "H1",
    "asset_class": "indices",
+   "n_judged": 27,
+   "n_passed": 0,
+   "p_edge_prior": 0.017857,
+   "failure_class_shares": {},
+   "dominant_failure_class": null,
+   "terminal_gates": {
+    "UNKNOWN": 27
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:asia_momentum|H1|crypto",
+   "family": "asia_momentum",
+   "chart": "H1",
+   "asset_class": "crypto",
+   "n_judged": 27,
+   "n_passed": 0,
+   "p_edge_prior": 0.017857,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 14,
+    "UNKNOWN": 13
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:execution_state|H1|indices",
+   "family": "execution_state",
+   "chart": "H1",
+   "asset_class": "indices",
+   "n_judged": 27,
+   "n_passed": 0,
+   "p_edge_prior": 0.017857,
+   "failure_class_shares": {},
+   "dominant_failure_class": null,
+   "terminal_gates": {
+    "UNKNOWN": 27
+   },
+   "last_verdict_at": "2026-12-16T07:39:23+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:fx_fixing_reversal|H1|crypto",
+   "family": "fx_fixing_reversal",
+   "chart": "H1",
+   "asset_class": "crypto",
+   "n_judged": 27,
+   "n_passed": 0,
+   "p_edge_prior": 0.017857,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 19,
+    "in_sample_screen": 8
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:opening_range|H1|soft_commodity",
+   "family": "opening_range",
+   "chart": "H1",
+   "asset_class": "soft_commodity",
+   "n_judged": 24,
+   "n_passed": 0,
+   "p_edge_prior": 0.02,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 12,
+    "in_sample_screen": 12
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:opening_range|H1|forex",
+   "family": "opening_range",
+   "chart": "H1",
+   "asset_class": "forex",
+   "n_judged": 24,
+   "n_passed": 0,
+   "p_edge_prior": 0.02,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 12,
+    "in_sample_screen": 12
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:pin_bar_reversal|H1|forex",
+   "family": "pin_bar_reversal",
+   "chart": "H1",
+   "asset_class": "forex",
+   "n_judged": 24,
+   "n_passed": 0,
+   "p_edge_prior": 0.02,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 15,
+    "UNKNOWN": 9
+   },
+   "last_verdict_at": "2026-12-16T07:39:41+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:mass_screen_cond|H1|indices",
+   "family": "mass_screen_cond",
+   "chart": "H1",
+   "asset_class": "indices",
+   "n_judged": 24,
+   "n_passed": 0,
+   "p_edge_prior": 0.02,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 14,
+    "UNKNOWN": 10
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:exit_operated|H1|crypto",
+   "family": "exit_operated",
+   "chart": "H1",
+   "asset_class": "crypto",
+   "n_judged": 24,
+   "n_passed": 0,
+   "p_edge_prior": 0.02,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 16,
+    "in_sample_screen": 8
+   },
+   "last_verdict_at": "2026-12-16T07:39:30+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:macro_conditional|H1|forex",
+   "family": "macro_conditional",
+   "chart": "H1",
+   "asset_class": "forex",
    "n_judged": 23,
    "n_passed": 0,
    "p_edge_prior": 0.020833,
@@ -2824,18 +2099,94 @@
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 19,
-    "in_sample_screen": 2,
-    "deflated_sharpe": 2
+    "in_sample_screen": 21,
+    "UNKNOWN": 2
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:entry_conditioned|H1|soft_commodity",
-   "family": "entry_conditioned",
+   "memory_key": "prior:comex_settlement|H1|indices",
+   "family": "comex_settlement",
+   "chart": "H1",
+   "asset_class": "indices",
+   "n_judged": 23,
+   "n_passed": 0,
+   "p_edge_prior": 0.020833,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 12,
+    "UNKNOWN": 11
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:level_breakout|H1|commodities",
+   "family": "level_breakout",
+   "chart": "H1",
+   "asset_class": "commodities",
+   "n_judged": 23,
+   "n_passed": 0,
+   "p_edge_prior": 0.020833,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 15,
+    "UNKNOWN": 5,
+    "deflated_sharpe": 3
+   },
+   "last_verdict_at": "2026-12-16T07:39:32+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:spread_state|H1|crypto",
+   "family": "spread_state",
+   "chart": "H1",
+   "asset_class": "crypto",
+   "n_judged": 23,
+   "n_passed": 0,
+   "p_edge_prior": 0.020833,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 16,
+    "in_sample_screen": 7
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:spread_state|H1|soft_commodity",
+   "family": "spread_state",
    "chart": "H1",
    "asset_class": "soft_commodity",
+   "n_judged": 23,
+   "n_passed": 0,
+   "p_edge_prior": 0.020833,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 17,
+    "in_sample_screen": 6
+   },
+   "last_verdict_at": "2026-12-16T07:39:41+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:session_range_breakout|H1|energy",
+   "family": "session_range_breakout",
+   "chart": "H1",
+   "asset_class": "energy",
    "n_judged": 22,
    "n_passed": 0,
    "p_edge_prior": 0.021739,
@@ -2844,17 +2195,18 @@
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 16,
-    "in_sample_screen": 6
+    "UNKNOWN": 11,
+    "in_sample_screen": 10,
+    "deflated_sharpe": 1
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "last_verdict_at": "2026-12-16T07:47:22+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:event_reaction|H1|commodities",
-   "family": "event_reaction",
+   "memory_key": "prior:joint_genome|H1|indices",
+   "family": "joint_genome",
    "chart": "H1",
-   "asset_class": "commodities",
+   "asset_class": "indices",
    "n_judged": 22,
    "n_passed": 0,
    "p_edge_prior": 0.021739,
@@ -2864,140 +2216,54 @@
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
     "UNKNOWN": 15,
-    "in_sample_screen": 5,
-    "deflated_sharpe": 2
+    "in_sample_screen": 7
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:monday_gap|H1|soft_commodity",
-   "family": "monday_gap",
-   "chart": "H1",
-   "asset_class": "soft_commodity",
-   "n_judged": 22,
-   "n_passed": 0,
-   "p_edge_prior": 0.021739,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 22
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:overnight_gap_decay|H1|soft_commodity",
-   "family": "overnight_gap_decay",
-   "chart": "H1",
-   "asset_class": "soft_commodity",
-   "n_judged": 22,
-   "n_passed": 0,
-   "p_edge_prior": 0.021739,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 21,
-    "in_sample_screen": 1
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:range_reversion|H1|commodities",
-   "family": "range_reversion",
+   "memory_key": "prior:london_close_momentum|H1|commodities",
+   "family": "london_close_momentum",
    "chart": "H1",
    "asset_class": "commodities",
-   "n_judged": 22,
+   "n_judged": 21,
    "n_passed": 0,
-   "p_edge_prior": 0.021739,
+   "p_edge_prior": 0.022727,
    "failure_class_shares": {
     "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "in_sample_screen": 16,
-    "UNKNOWN": 5,
-    "deflated_sharpe": 1
+    "in_sample_screen": 15,
+    "UNKNOWN": 4,
+    "deflated_sharpe": 2
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:39:32+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:execution_state|H1|energy",
-   "family": "execution_state",
+   "memory_key": "prior:vol_transition|H1|energy",
+   "family": "vol_transition",
    "chart": "H1",
    "asset_class": "energy",
-   "n_judged": 22,
+   "n_judged": 21,
    "n_passed": 0,
-   "p_edge_prior": 0.021739,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 22
-   },
-   "last_verdict_at": "2026-12-12T02:30:43+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:range_reversion|H1|crypto",
-   "family": "range_reversion",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 22,
-   "n_passed": 0,
-   "p_edge_prior": 0.021739,
+   "p_edge_prior": 0.022727,
    "failure_class_shares": {
     "no_edge": 1.0
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
     "in_sample_screen": 12,
-    "UNKNOWN": 10
+    "UNKNOWN": 7,
+    "deflated_sharpe": 2
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "last_verdict_at": "2026-12-16T07:39:32+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:cross_sectional_class_value|H1|equities",
-   "family": "cross_sectional_class_value",
-   "chart": "H1",
-   "asset_class": "equities",
-   "n_judged": 22,
-   "n_passed": 0,
-   "p_edge_prior": 0.021739,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 22
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:hedging_demand_close|H1|crypto",
-   "family": "hedging_demand_close",
-   "chart": "H1",
-   "asset_class": "crypto",
-   "n_judged": 22,
-   "n_passed": 0,
-   "p_edge_prior": 0.021739,
-   "failure_class_shares": {
-    "no_edge": 1.0
-   },
-   "dominant_failure_class": "no_edge",
-   "terminal_gates": {
-    "UNKNOWN": 19,
-    "in_sample_screen": 3
-   },
-   "last_verdict_at": "2026-12-12T02:30:43+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:vol_transition|H1|soft_commodity",
-   "family": "vol_transition",
+   "memory_key": "prior:mass_screen_clock|H1|soft_commodity",
+   "family": "mass_screen_clock",
    "chart": "H1",
    "asset_class": "soft_commodity",
    "n_judged": 21,
@@ -3008,15 +2274,53 @@
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 20,
-    "in_sample_screen": 1
+    "UNKNOWN": 17,
+    "in_sample_screen": 4
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "last_verdict_at": "2026-12-16T07:39:32+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:hedging_demand_close|H1|indices",
-   "family": "hedging_demand_close",
+   "memory_key": "prior:moat_spread_window|H1|indices",
+   "family": "moat_spread_window",
+   "chart": "H1",
+   "asset_class": "indices",
+   "n_judged": 21,
+   "n_passed": 0,
+   "p_edge_prior": 0.022727,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 11,
+    "UNKNOWN": 10
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:overnight_gap_decay|H1|soft_commodity",
+   "family": "overnight_gap_decay",
+   "chart": "H1",
+   "asset_class": "soft_commodity",
+   "n_judged": 21,
+   "n_passed": 0,
+   "p_edge_prior": 0.022727,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 15,
+    "in_sample_screen": 6
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:monday_gap|H1|indices",
+   "family": "monday_gap",
    "chart": "H1",
    "asset_class": "indices",
    "n_judged": 21,
@@ -3027,60 +2331,31 @@
    "terminal_gates": {
     "UNKNOWN": 21
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "last_verdict_at": "2026-12-16T07:39:41+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:regime_split|H1|soft_commodity",
-   "family": "regime_split",
+   "memory_key": "prior:mass_screen_clock|H1|forex",
+   "family": "mass_screen_clock",
    "chart": "H1",
-   "asset_class": "soft_commodity",
+   "asset_class": "forex",
    "n_judged": 20,
    "n_passed": 0,
    "p_edge_prior": 0.02381,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 20
+   "failure_class_shares": {
+    "no_edge": 1.0
    },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "UNKNOWN": 18,
+    "in_sample_screen": 2
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   },
   {
-   "memory_key": "prior:cross_sectional_class_value|H1|commodities",
-   "family": "cross_sectional_class_value",
-   "chart": "H1",
-   "asset_class": "commodities",
-   "n_judged": 20,
-   "n_passed": 0,
-   "p_edge_prior": 0.02381,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 20
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:moat_spread_window|H1|indices",
-   "family": "moat_spread_window",
-   "chart": "H1",
-   "asset_class": "indices",
-   "n_judged": 20,
-   "n_passed": 0,
-   "p_edge_prior": 0.02381,
-   "failure_class_shares": {},
-   "dominant_failure_class": null,
-   "terminal_gates": {
-    "UNKNOWN": 20
-   },
-   "last_verdict_at": "2026-12-12T02:35:58+00:00",
-   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
-  },
-  {
-   "memory_key": "prior:macro_conditional|H1|indices",
-   "family": "macro_conditional",
+   "memory_key": "prior:london_close_momentum|H1|indices",
+   "family": "london_close_momentum",
    "chart": "H1",
    "asset_class": "indices",
    "n_judged": 20,
@@ -3091,11 +2366,68 @@
    },
    "dominant_failure_class": "no_edge",
    "terminal_gates": {
-    "UNKNOWN": 12,
-    "in_sample_screen": 6,
+    "in_sample_screen": 12,
+    "UNKNOWN": 8
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:london_close_momentum|H1|crypto",
+   "family": "london_close_momentum",
+   "chart": "H1",
+   "asset_class": "crypto",
+   "n_judged": 20,
+   "n_passed": 0,
+   "p_edge_prior": 0.02381,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 13,
+    "UNKNOWN": 7
+   },
+   "last_verdict_at": "2026-12-16T07:39:30+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:joint_genome|H1|forex",
+   "family": "joint_genome",
+   "chart": "H1",
+   "asset_class": "forex",
+   "n_judged": 20,
+   "n_passed": 3,
+   "p_edge_prior": 0.166667,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 11,
+    "UNKNOWN": 4,
     "deflated_sharpe": 2
    },
-   "last_verdict_at": "2026-12-12T02:41:26+00:00",
+   "last_verdict_at": "2026-12-16T07:47:22+00:00",
+   "jeffreys": "p = (passed + 0.5) / (judged + 1)"
+  },
+  {
+   "memory_key": "prior:stop_cluster_revert|H1|indices",
+   "family": "stop_cluster_revert",
+   "chart": "H1",
+   "asset_class": "indices",
+   "n_judged": 20,
+   "n_passed": 0,
+   "p_edge_prior": 0.02381,
+   "failure_class_shares": {
+    "no_edge": 1.0
+   },
+   "dominant_failure_class": "no_edge",
+   "terminal_gates": {
+    "in_sample_screen": 19,
+    "UNKNOWN": 1
+   },
+   "last_verdict_at": "2026-12-16T07:39:42+00:00",
    "jeffreys": "p = (passed + 0.5) / (judged + 1)"
   }
  ],
@@ -3152,8 +2484,8 @@
   "explore_floor": 0.2,
   "under_floor": false,
   "grid": "asset_class|mechanism",
-  "n_grid_cells_seen": 123,
-  "n_grid_cells_warm": 4,
+  "n_grid_cells_seen": 110,
+  "n_grid_cells_warm": 3,
   "status": "UNMEASURED",
   "why": "a grid cell is COLD until a verdict in it has PASSED. A machine that only generates where it has already succeeded is a fixed point of its own history, so this share is floored, never optimised away."
  },
@@ -3471,7 +2803,7 @@
   },
   "measured": {
    "swept_at": "2026-12-16T07:45:19.164475+00:00",
-   "age_h": 0.17,
+   "age_h": 0.9,
    "n_cells": 15353,
    "n_judged": 5830,
    "n_unmeasured": 9523,
@@ -3569,9 +2901,9 @@
   "intended_feedback": {
    "shape": "per-arm worth multiplier from the window's failure mix",
    "failure_class_shares": {
-    "no_edge": 0.9994,
-    "unstable": 0.0005,
-    "regime_specific": 0.0001
+    "no_edge": 0.9984,
+    "cost_killed": 0.0011,
+    "unstable": 0.0005
    },
    "arms_seen_in_window": {},
    "applied": false,
@@ -3580,40 +2912,19 @@
   }
  },
  "unmeasured": {
-  "hypothesis_graph.jsonl": "TRUNCATED_BUDGET(the incremental births fold reached byte 2148229929 of 29011279740 before the organ's own budget ran out; it resumes there next pass)",
+  "hypothesis_graph.jsonl": "TRUNCATED_BUDGET(the incremental births fold reached byte 2233355997 of 29011279740 before the organ's own budget ran out; it resumes there next pass)",
   "gate_verdict_ledger.jsonl": "TRUNCATED_BUDGET(kept the newest 19998 rows from 20000 lines read backwards before the organ's own budget ran out)",
   "hypothesis_graph": "NO_BORN_CELLS",
   "registry_queue_depth": "SKIPPED_DEADLINE: the organ's budget was spent before the registry read",
   "messages_intake": "no cell was born in the 24h window; the intake-shaped messages (duplicates, concentration, event mix, PIT, cross-asset novelty, cold share) are UNMEASURED rather than clear -- no window in this report holds an intake"
  },
  "rule": "the gauntlet talks back: the miners change what they generate, and every failure class moves a prior, while cold exploration keeps its floor",
- "mode": "core",
- "full_at": "2026-12-12T11:57:25+00:00",
- "full_age_h": 91.97,
+ "mode": "full",
+ "full_at": "2026-12-16T08:39:33+00:00",
+ "full_age_h": 0.0,
  "prior_write": {
   "status": "SKIPPED",
   "written": 0,
   "why": "gate ledger read was TRUNCATED_BUDGET(kept the newest 19998 rows from 20000 lines read backwards before the organ's own budget ran out): priors not written"
- },
- "core": {
-  "at": "2026-12-16T07:55:45+00:00",
-  "inputs": {},
-  "testing_24h": {
-   "status": "MEASURED",
-   "verdicts": 105630,
-   "cells_judged": 105454,
-   "per_hour": 4393.917,
-   "passed": 313,
-   "ledger": "READ",
-   "measured_at": "2026-12-16T07:55:45+00:00",
-   "source": "build_core"
-  },
-  "re_measured": [
-   "capacity",
-   "core.testing_24h"
-  ],
-  "carried_from_full_at": "2026-12-12T11:57:25+00:00",
-  "carried_age_h": 91.97,
-  "why": "every block other than `capacity` and `core.testing_24h` is the last FULL build's, stamped `full_at`, and unchanged; a reader that needs a fresh window must check `full_at`, never `at` -- and `full_age_h` is that gap in hours, so it never has to be derived to be noticed"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:11:36.227021+00:00",
+ "updated": "2026-12-16T09:08:18.955810+00:00",
  "cadence": {
   "interval_s": 3600,
   "max_age_h": 6.0,
@@ -15,8 +15,8 @@
     "native": "CES0000000001",
     "publisher": "US BLS (CES)",
     "status": "MEASURED",
-    "reason": "cache",
-    "fetched_at": "2026-12-16T03:05:32.128725+00:00"
+    "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+    "fetched_at": "2026-12-16T09:06:57.153436+00:00"
    },
    "last": 159209.0,
    "last_date": "2026-11-30",
@@ -33,8 +33,8 @@
     "native": "LNS14000000",
     "publisher": "US BLS (CPS)",
     "status": "MEASURED",
-    "reason": "cache",
-    "fetched_at": "2026-12-16T03:05:32.128725+00:00"
+    "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+    "fetched_at": "2026-12-16T09:06:57.153436+00:00"
    },
    "last": 4.0,
    "last_date": "2026-11-30",
@@ -92,8 +92,8 @@
     "native": "CUSR0000SA0",
     "publisher": "US BLS (CPI-U SA)",
     "status": "MEASURED",
-    "reason": "cache",
-    "fetched_at": "2026-12-16T03:05:32.128725+00:00"
+    "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+    "fetched_at": "2026-12-16T09:06:57.153436+00:00"
    },
    "last": 337.196,
    "last_date": "2026-11-30",
@@ -110,8 +110,8 @@
     "native": "CUSR0000SA0L1E",
     "publisher": "US BLS (CPI-U core SA)",
     "status": "MEASURED",
-    "reason": "cache",
-    "fetched_at": "2026-12-16T03:05:32.128725+00:00"
+    "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+    "fetched_at": "2026-12-16T09:06:57.153436+00:00"
    },
    "last": 340.732,
    "last_date": "2026-11-30",
@@ -295,8 +295,8 @@
     "route": "eia_xls",
     "native": "RWTC",
     "publisher": "US EIA (Cushing WTI spot, daily)",
-    "status": "MEASURED",
-    "reason": "cache",
+    "status": "UNMEASURED",
+    "reason": "OSError: www.eia.gov answered HTTP 406 (serving the cache fetched 2026-12-16T03:05:32.128725+00:00)",
     "fetched_at": "2026-12-16T03:05:32.128725+00:00"
    },
    "last": 84.21,
@@ -466,8 +466,8 @@
  "sources": {
   "bls": {
    "status": "MEASURED",
-   "reason": "cache",
-   "fetched_at": "2026-12-16T03:05:32.128725+00:00",
+   "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+   "fetched_at": "2026-12-16T09:06:57.153436+00:00",
    "series": [
     "PAYEMS",
     "UNRATE",
@@ -476,8 +476,8 @@
    ]
   },
   "eia_xls": {
-   "status": "MEASURED",
-   "reason": "cache",
+   "status": "UNMEASURED",
+   "reason": "OSError: www.eia.gov answered HTTP 406 (serving the cache fetched 2026-12-16T03:05:32.128725+00:00)",
    "fetched_at": "2026-12-16T03:05:32.128725+00:00",
    "series": [
     "DCOILWTICO"
