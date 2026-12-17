@@ -16,7 +16,7 @@
  "last_sweep_s": 12125.6,
  "uptime_s": 200309.6,
  "last_sweep_ended_utc": "2026-12-17T01:37:53+00:00",
- "heartbeat_utc": "2026-12-17T02:05:22+00:00",
+ "heartbeat_utc": "2026-12-17T02:20:05+00:00",
  "sweep_phase": {
   "pid": 23112,
   "sweep_started_utc": "2026-12-17T01:38:53+00:00",
@@ -27,52 +27,54 @@
    "lane_and_docket": 534.1,
    "docket_grouping": 400.3,
    "gate0": 245.6,
-   "preflight": 288.6
+   "preflight": 288.6,
+   "cache_prune": 131.9,
+   "order": 769.3
   },
-  "plan_step": "cache_prune",
-  "plan_step_started_utc": "2026-12-17T02:03:21+00:00",
+  "plan_step": "yield_allocation",
+  "plan_step_started_utc": "2026-12-17T02:18:22+00:00",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 149,
+     "samples": 227,
      "top": [
       {
        "stack": "external_gauntlet.py:refill:4408 < external_gauntlet.py:iter_json_array:4442 < external_gauntlet.py:main:4542 < external_gauntlet.py:run_sharded:6509 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
        "n": 15,
-       "share": 0.101
+       "share": 0.066
       },
       {
        "stack": "__init__.py:unlink:1047 < external_gauntlet.py:_bounded_cache_prune:2722 < external_gauntlet.py:main:4670 < external_gauntlet.py:run_sharded:6509 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
-       "n": 10,
-       "share": 0.067
+       "n": 13,
+       "share": 0.057
       },
       {
        "stack": "external_gauntlet.py:refill:4408 < external_gauntlet.py:iter_json_array:4442 < external_gauntlet.py:main:4597 < external_gauntlet.py:run_sharded:6509 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
        "n": 10,
-       "share": 0.067
+       "share": 0.044
       },
       {
        "stack": "encoder.py:iterencode:261 < encoder.py:encode:200 < __init__.py:dumps:238 < external_gauntlet.py:_group_cell:4474 < external_gauntlet.py:main:4599 < external_gauntlet.py:run_sharded:6509",
        "n": 8,
-       "share": 0.054
+       "share": 0.035
       },
       {
        "stack": "encoder.py:iterencode:261 < encoder.py:encode:200 < __init__.py:dumps:238 < external_gauntlet.py:_group_cell:4474 < external_gauntlet.py:main:4551 < external_gauntlet.py:run_sharded:6509",
        "n": 7,
-       "share": 0.047
+       "share": 0.031
       }
      ],
      "process": {
-      "cpu_s": 805.2,
-      "page_faults": 27367979.0,
-      "read_bytes": 16354351069.0,
-      "write_bytes": 209457.0,
-      "sampled_s": 1480.0,
-      "rss_mb_max": 8888.0,
-      "cpu_share_of_wall": 0.544
+      "cpu_s": 1589.2,
+      "page_faults": 31524534.0,
+      "read_bytes": 18249856316.0,
+      "write_bytes": 97651667.0,
+      "sampled_s": 2260.0,
+      "rss_mb_max": 15799.7,
+      "cpu_share_of_wall": 0.703
      }
     }
    }
@@ -82,6 +84,6 @@
    "unique_cells": 3669729,
    "gate0_advance": 3669669
   },
-  "plan_last_marker": "Build preflight: 314 incomplete input/variant(s) conserved without spending build/gate compute; 3669355 executable cell(s) remain"
+  "plan_last_marker": "  novelty: 0 of 1500 screened cell(s) set aside as REDUNDANT (twins named) -> NOVELTY_SET_ASIDE.json"
  }
 }
