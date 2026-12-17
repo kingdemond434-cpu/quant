@@ -1,23 +1,23 @@
 {
- "generated_utc": "2026-12-17T08:21:27+00:00",
- "at": "2026-12-17T08:21:27+00:00",
+ "generated_utc": "2026-12-17T08:31:37+00:00",
+ "at": "2026-12-17T08:31:37+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
   "e8": {
    "status": "MEASURED",
-   "deals_24h": 3,
-   "deals_7d": 36,
-   "deals_30d": 86,
-   "last_deal_utc": "2026-12-16T22:12:06+00:00",
+   "deals_24h": 4,
+   "deals_7d": 37,
+   "deals_30d": 87,
+   "last_deal_utc": "2026-12-17T08:31:34+00:00",
    "last_deal": {
-    "symbol": "CHFJPY",
+    "symbol": "EURGBP",
     "lane": "e8_sleeve",
     "side": "sell",
-    "volume": 0.46,
-    "r_multiple": -3.8957
+    "volume": 2.11,
+    "r_multiple": -1.0422
    },
-   "days_since_last_deal": 0.42,
+   "days_since_last_deal": 0.0,
    "symbols_30d": [
     "AUDCAD",
     "AUDCHF",
@@ -42,7 +42,7 @@
     "NZDJPY",
     "XAUUSD"
    ],
-   "edges_30d": 31,
+   "edges_30d": 32,
    "edge_keys_30d": [
     "e8_gold:XAUUSD:buy",
     "e8_gold:XAUUSD:sell",
@@ -62,6 +62,7 @@
     "e8_sleeve:EURCAD:buy",
     "e8_sleeve:EURCHF:buy",
     "e8_sleeve:EURGBP:buy",
+    "e8_sleeve:EURGBP:sell",
     "e8_sleeve:EURJPY:sell",
     "e8_sleeve:EURNZD:buy",
     "e8_sleeve:GBPAUD:buy",
@@ -76,15 +77,15 @@
     "e8_sleeve:NZDJPY:buy",
     "e8_sleeve:XAUUSD:sell"
    ],
-   "r_measured_30d": 86,
-   "r_sum_30d": -14.3005,
+   "r_measured_30d": 87,
+   "r_sum_30d": -15.3427,
    "allocator_join_30d": {
     "status": "MEASURED",
-    "allocator_generated_at": "2026-12-17T08:16:53+00:00",
+    "allocator_generated_at": "2026-12-17T08:26:46+00:00",
     "join": "allocator column (row sleeve, else parsed from the certificate key), never the certificate id",
-    "deals_30d": 86,
-    "in_priced_columns_now": 30,
-    "in_funded_columns_now": 4,
+    "deals_30d": 87,
+    "in_priced_columns_now": 31,
+    "in_funded_columns_now": 5,
     "no_column_by_lane": {
      "e8_gold": 7
     },
@@ -123,7 +124,7 @@
     "volume": 0.03,
     "r_multiple": 0.1549
    },
-   "days_since_last_deal": -0.08,
+   "days_since_last_deal": -0.07,
    "symbols_30d": [
     "AUDCAD",
     "AUDCHF",
@@ -208,11 +209,11 @@
    "r_sum_30d": -21.045,
    "allocator_join_30d": {
     "status": "MEASURED",
-    "allocator_generated_at": "2026-12-17T08:19:00+00:00",
+    "allocator_generated_at": "2026-12-17T08:24:01+00:00",
     "join": "allocator column (row sleeve, else parsed from the certificate key), never the certificate id",
     "deals_30d": 218,
     "in_priced_columns_now": 106,
-    "in_funded_columns_now": 61,
+    "in_funded_columns_now": 60,
     "no_column_by_lane": {},
     "columns_not_priced_now": {
      "NZDJPY_macro_conditional_asia": 3,
@@ -264,7 +265,7 @@
      "RV5_NZDCAD_formula": 1,
      "NZDUSD_gotobi_tokyo_fix_asia": 1
     },
-    "certificate_equals_spec_key": 9
+    "certificate_equals_spec_key": 8
    }
   }
  },
@@ -272,17 +273,17 @@
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-17T08:21:27+00:00",
+   "measured_at": "2026-12-17T08:31:37+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
-   "last_deal_utc": "2026-12-16T22:12:06+00:00",
-   "deals_24h": 3,
-   "deals_7d": 36,
-   "deals_30d": 86
+   "last_deal_utc": "2026-12-17T08:31:34+00:00",
+   "deals_24h": 4,
+   "deals_7d": 37,
+   "deals_30d": 87
   },
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-17T08:21:27+00:00",
+   "measured_at": "2026-12-17T08:31:37+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-17T10:15:34+00:00",
    "deals_24h": 15,
