@@ -12,7 +12,7 @@
  "consecutive_hangs": 0,
  "sweep_started_utc": "2026-12-17T08:39:15+00:00",
  "hang_limit_s": 64800.0,
- "heartbeat_utc": "2026-12-17T13:35:12+00:00",
+ "heartbeat_utc": "2026-12-17T13:50:02+00:00",
  "sweep_phase": {
   "pid": 30208,
   "sweep_started_utc": "2026-12-17T08:40:16+00:00",
@@ -311,42 +311,42 @@
      "process": {}
     },
     "merge_and_publish": {
-     "samples": 239,
+     "samples": 319,
      "top": [
       {
        "stack": "bootstrap.py:stationary_block_indices:36 < cell_tests.py:_boot_weights:41 < cell_tests.py:cell_spa:62 < external_gauntlet.py:run_gauntlet:4264 < external_gauntlet.py:main:5163 < external_gauntlet.py:run_sharded:6584",
        "n": 51,
-       "share": 0.213
+       "share": 0.16
       },
       {
        "stack": "threading.py:join:1132 < external_gauntlet.py:drain:6382 < external_gauntlet.py:_run_shards:6540 < external_gauntlet.py:main:5137 < external_gauntlet.py:run_sharded:6584 < run_sharded_gauntlet.py:_sweep_logged:4654",
        "n": 51,
-       "share": 0.213
+       "share": 0.16
       },
       {
        "stack": "bootstrap.py:stationary_block_indices:34 < cell_tests.py:_boot_weights:41 < cell_tests.py:cell_spa:62 < external_gauntlet.py:run_gauntlet:4264 < external_gauntlet.py:main:5163 < external_gauntlet.py:run_sharded:6584",
        "n": 38,
-       "share": 0.159
+       "share": 0.119
       },
       {
        "stack": "cell_tests.py:_boot_weights:42 < cell_tests.py:cell_spa:62 < external_gauntlet.py:run_gauntlet:4264 < external_gauntlet.py:main:5163 < external_gauntlet.py:run_sharded:6584 < run_sharded_gauntlet.py:_sweep_logged:4654",
        "n": 33,
-       "share": 0.138
+       "share": 0.103
       },
       {
        "stack": "preregistration.py:_spec_index_from_disk:413 < preregistration.py:spec_index:353 < hypothesis_graph.py:record_gauntlet_verdicts:1142 < external_gauntlet.py:<lambda>:5240 < external_gauntlet.py:_safe:3172 < external_gauntlet.py:main:5240",
-       "n": 22,
-       "share": 0.092
+       "n": 24,
+       "share": 0.075
       }
      ],
      "process": {
-      "cpu_s": 1590.3,
-      "page_faults": 10362014.0,
-      "read_bytes": 435632216.0,
-      "write_bytes": 1190806508.0,
-      "sampled_s": 2380.0,
-      "rss_mb_max": 16326.2,
-      "cpu_share_of_wall": 0.668
+      "cpu_s": 2052.7,
+      "page_faults": 20939198.0,
+      "read_bytes": 7703394720.0,
+      "write_bytes": 2184997945.0,
+      "sampled_s": 3180.0,
+      "rss_mb_max": 16601.9,
+      "cpu_share_of_wall": 0.646
      }
     },
     "merge_and_publish#workers": {
