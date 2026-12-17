@@ -1,75 +1,84 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "STACKED moat_silver: killed duplicate pid 27512 (kept oldest 19816)",
-                    "STACKED moat_silver: killed duplicate pid 11344 (kept oldest 19816)",
+                    "STACKED moat_silver: killed duplicate pid 10572 (kept oldest 18096)",
+                    "STACKED moat_silver: killed duplicate pid 22864 (kept oldest 18096)",
                     "FAILING MT5-MoatSilver: last result -1, but its work is ALREADY RUNNING -- not re-run (a stale result is not an idle task)",
+                    "TASK CENSUS UNMEASURED: MT5-Shadow could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 687.2h old -- delivery is broken, the desk is not idle | unpushed local commits: 3719 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-17T21:20:08.5652876+01:00 SKIP report desks/mt5/reports/CERTIFICATE_CLOCK_LAW.json: 9,503,329 bytes exceeds the 4,194,304-byte cap for this wire",
+                    "STATE FLOW PAGED: BOX STATE METER SILENT (verdict changed; delivered 1 of  armed)",
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 2.5h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 689.7h old -- delivery is broken, the desk is not idle",
                     "FEED LAG: 15 CLOCKED symbol(s) \u003e6h stale: BTCUSD,CADCHF,CADJPY,CHFJPY,EURCAD,EURCHF,EURGBP,EURUSD,GBPCAD,GBPCHF,GBPJPY,NZDCAD,NZDCHF,NZDJPY,USDCHF",
                     "FEED LAG fixer: re-selected 15 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "moat_silver.tree2.19816":  {
-                                                  "cpu":  0.328125,
-                                                  "at":  "2026-12-17T23:20:03.0510397+01:00"
+                  "qquant_gates.tree2.10000":  {
+                                                   "cpu":  1098.484375,
+                                                   "at":  "2026-12-17T23:50:02.8608801+01:00"
+                                               },
+                  "moat_silver.tree2.18096":  {
+                                                  "cpu":  0.265625,
+                                                  "at":  "2026-12-17T23:50:02.8608801+01:00"
                                               },
-                  "shadow_cycle.tree2.28560":  {
-                                                   "cpu":  32.9375,
-                                                   "at":  "2026-12-17T23:20:03.0510397+01:00"
+                  "shadow_cycle.tree2.33056":  {
+                                                   "cpu":  1.328125,
+                                                   "at":  "2026-12-17T23:50:02.8608801+01:00"
                                                },
                   "fail.MT5-MoatSilver":  {
                                               "cpu":  -1,
-                                              "at":  "2026-12-17T23:20:03.0510397+01:00"
+                                              "at":  "2026-12-17T23:50:02.8608801+01:00"
                                           }
               },
     "alerts_line":  null,
-    "free_gb":  272.8,
+    "free_gb":  271.4,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  36663,
+                   "free_phys_mb":  22985,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
                                           "pid":  3524,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  16209,
-                                          "rss_mb":  12841
+                                          "commit_mb":  16461,
+                                          "rss_mb":  13104
+                                      },
+                                      {
+                                          "pid":  19424,
+                                          "name":  "prop_challenge_allocator.py",
+                                          "commit_mb":  9395,
+                                          "rss_mb":  14220
+                                      },
+                                      {
+                                          "pid":  11284,
+                                          "name":  "merge_hypotheses.py",
+                                          "commit_mb":  9373,
+                                          "rss_mb":  8030
+                                      },
+                                      {
+                                          "pid":  30432,
+                                          "name":  "miner_candidate_compiler.py",
+                                          "commit_mb":  8953,
+                                          "rss_mb":  7875
+                                      },
+                                      {
+                                          "pid":  4768,
+                                          "name":  "conversion_lanes.py",
+                                          "commit_mb":  7671,
+                                          "rss_mb":  98
                                       },
                                       {
                                           "pid":  27188,
                                           "name":  "build_zentech_state.py",
                                           "commit_mb":  7617,
-                                          "rss_mb":  102
-                                      },
-                                      {
-                                          "pid":  28388,
-                                          "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  6902,
-                                          "rss_mb":  6808
-                                      },
-                                      {
-                                          "pid":  4768,
-                                          "name":  "conversion_lanes.py",
-                                          "commit_mb":  5224,
-                                          "rss_mb":  5206
-                                      },
-                                      {
-                                          "pid":  8212,
-                                          "name":  "session_variant_remap.py",
-                                          "commit_mb":  4897,
-                                          "rss_mb":  8
-                                      },
-                                      {
-                                          "pid":  18464,
-                                          "name":  "terminal64.exe",
-                                          "commit_mb":  3141,
-                                          "rss_mb":  937
+                                          "rss_mb":  98
                                       }
                                   ],
-                   "free_commit_mb":  63942
+                   "free_commit_mb":  57838
                },
-    "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-17T22:21:32.8153118Z"
+    "state_flow_watch":  "METER_SILENT",
+    "checked_at":  "2026-12-17T22:51:59.9158528Z"
 }
