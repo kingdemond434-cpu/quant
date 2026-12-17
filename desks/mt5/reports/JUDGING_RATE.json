@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T19:00:12+00:00",
+ "at": "2026-12-17T20:20:57+00:00",
  "status": "MEASURED",
  "verdicts": {
   "status": "MEASURED",
@@ -7,26 +7,26 @@
   "rows_unstamped": 0,
   "last_verdict_at": "2026-12-17T18:06:51+00:00",
   "counts": {
-   "1h": 110,
+   "1h": 0,
    "24h": 25663,
-   "7d": 493374
+   "7d": 478040
   },
   "count_basis": "changed verdict events; unchanged retests do not append",
   "first_terminal_counts": {
-   "1h": 62,
+   "1h": 0,
    "24h": 5400,
-   "7d": 191781
+   "7d": 182448
   },
   "first_terminal_cells": 1334209,
   "first_terminal_per_hour": {
-   "1h": 62.0,
+   "1h": 0.0,
    "24h": 225.0,
-   "7d": 1141.554
+   "7d": 1086.0
   },
   "per_hour": {
-   "1h": 110.0,
+   "1h": 0.0,
    "24h": 1069.292,
-   "7d": 2936.75
+   "7d": 2845.476
   },
   "resumed_from_row": 3075693,
   "checkpoint": "saved",
@@ -113,11 +113,11 @@
   "status": "MEASURED",
   "counts": {
    "24h": 447,
-   "7d": 341086
+   "7d": 337833
   },
   "per_hour": {
    "24h": 18.625,
-   "7d": 2030.274
+   "7d": 2010.911
   }
  },
  "verdicts_per_hour": 1069.292,
@@ -131,20 +131,20 @@
  "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
  "eta_to_drain": {
   "status": "UNMEASURED",
-  "why": "JUDGE_COVERAGE.json: stale: 46.7h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
+  "why": "JUDGE_COVERAGE.json: stale: 48.0h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
   "missing_inputs": [
    "JUDGE_COVERAGE.json",
    "GAUNTLET_BACKPRESSURE.json"
   ],
-  "unmeasured_readings": 47,
+  "unmeasured_readings": 48,
   "unmeasured_since": "2026-12-15T22:28:52+00:00"
  },
- "workers_planned": 15,
+ "workers_planned": 9,
  "workers_last_sweep": "UNMEASURED",
  "cores_basis": "fixed_reservation",
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-17T18:59:38+00:00",
-  "pid": 22708
+  "started_at": "2026-12-17T20:20:12+00:00",
+  "pid": 38432
  }
 }
