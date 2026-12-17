@@ -39418,9 +39418,9 @@
         "timeframe": "H1"
       },
       "lot": "auto_ramp",
-      "risk_frac": 0.017411,
-      "status": "LIVE",
-      "risk_frac_source": "allocator_marginal",
+      "risk_frac": 0.0,
+      "status": "RETIRED",
+      "risk_frac_source": "none",
       "certificate": {
         "source": "UNIVERSAL_SURVIVORS",
         "cell": "external.CADCHF.formula.p=f0847d846cad8a63",
@@ -39483,7 +39483,9 @@
       "cell_id_how": "survivor key",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T17:16:33+00:00",
-      "m20_probe_cap": 0.0
+      "m20_probe_cap": 0.0,
+      "retired_at": "2026-12-17T22:33:17+00:00",
+      "retire_reason": "Tier S door: IDENTITY_MISMATCH: the gateway trades a spec research did not certify (params)"
     },
     {
       "name": "chfdkk_formula_asia_p_52b9c261010f48d5",
