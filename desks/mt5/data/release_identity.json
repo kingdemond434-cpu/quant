@@ -1,30 +1,24 @@
 {
- "ok": false,
- "running_sha": "912eeb831cfce2ec6322cb08ef50f1ba93bd83a7",
- "release_sha": "91e6300128222153a20e21c95b1b295500e6c90a",
- "reason": "running 912eeb831cfc carries 5 path(s) the sealed release 91e630012822 never named: ['desks/mt5/research/vague_structurer.py', 'libs/ops/judge_liveness.py', 'libs/ops/ops_brain/duties.py', 'tests/ops/test_judge_liveness.py', 'tests/test_vague_structurer.py']",
- "age_h": 0.048,
+ "ok": true,
+ "running_sha": "9e6cb9b4d980da47a9a879dbe850cb5831984406",
+ "release_sha": "bcef1420357a42072cb51f93c66bc1fe2afb7ab0",
+ "reason": "running 9e6cb9b4d980 is the sealed code bcef1420357a plus seal/state commits only (1 path(s))",
+ "age_h": 0.128,
  "stale": false,
  "measured": true,
  "stale_refuses": false,
  "source": "git",
- "release_id": "d4237b22e0b6",
- "changed_paths": [
-  "desks/mt5/research/vague_structurer.py",
-  "libs/ops/judge_liveness.py",
-  "libs/ops/ops_brain/duties.py",
-  "tests/ops/test_judge_liveness.py",
-  "tests/test_vague_structurer.py"
- ],
+ "release_id": "54f28c2c2582",
+ "changed_paths": [],
  "drift": [],
  "report": [
   "survivor canon on disk differs from the sealed one (reported only)"
  ],
- "at": "2026-12-17T00:36:32+00:00",
+ "at": "2026-12-17T01:21:30+00:00",
  "tested_sha": "UNMEASURED",
  "tested_gates": "UNMEASURED",
- "allocator_certificate": "d9b4104199534eb2@2026-12-16T23:54:13.637634+00:00 proof=FAILED book=posterior",
+ "allocator_certificate": "17e24a03043a3cbe@2026-12-17T00:38:51.634237+00:00 proof=FAILED book=multiperiod",
  "ci_run_id": "UNMEASURED",
- "allows_new_risk": false,
- "verdict": "REFUSED"
+ "allows_new_risk": true,
+ "verdict": "OK"
 }
