@@ -135451,7 +135451,7 @@
         "joined": "no allocator row answers to any of [\"cadchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['std', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"cadchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['std', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T13:56:06+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -135500,7 +135500,9 @@
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason": "no allocator row answers to any of [\"cadchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['std', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
       "current_standby_reason_at": "2026-12-17T14:11:24+00:00",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M15 bars from any source for CADCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "CADCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
@@ -135576,7 +135578,7 @@
         "joined": "no allocator row answers to any of [\"cadchf.formula.asia@m5#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"cadchf.formula.asia@m5#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T13:56:11+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -135625,7 +135627,9 @@
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason": "no allocator row answers to any of [\"cadchf.formula.asia@m5#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
       "current_standby_reason_at": "2026-12-17T14:11:24+00:00",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M5 bars from any source for CADCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "CADCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
@@ -135642,7 +135646,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 10.07 at correlation +0.50 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T13:56:13+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -135685,7 +135689,9 @@
       "cell_id": "CADCHF@M15.clock_transition.p=b71ed7c793407a8c",
       "cert_key": "external.CADCHF@M15.clock_transition.p=b71ed7c793407a8c",
       "cell_id_how": "forward clock key",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M15 bars from any source for CADCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "CADCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
@@ -135837,7 +135843,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 10.07 at correlation +0.50 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T13:56:21+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -135880,7 +135886,9 @@
       "cell_id": "CADCHF@M15.clock_transition.p=24c9010548429def",
       "cert_key": "external.CADCHF@M15.clock_transition.p=24c9010548429def",
       "cell_id_how": "forward clock key",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M15 bars from any source for CADCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "CADCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1",
@@ -142868,7 +142876,7 @@
         "joined": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T16:33:44+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -142909,9 +142917,11 @@
       "m20_probe_cap": 0.0,
       "demoted_at": "2026-12-17T03:31:33+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "standby_class": "unmeasured",
       "current_standby_reason": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
-      "current_standby_reason_at": "2026-12-17T14:11:24+00:00"
+      "current_standby_reason_at": "2026-12-17T14:11:24+00:00",
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.relative_value.asia@M15#peer_symbol=NZDJPY_session=asia",
@@ -143047,7 +143057,7 @@
         "joined": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T16:37:26+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -143088,9 +143098,11 @@
       "m20_probe_cap": 0.0,
       "demoted_at": "2026-12-17T03:31:33+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "standby_class": "unmeasured",
       "current_standby_reason": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
-      "current_standby_reason_at": "2026-12-17T14:11:24+00:00"
+      "current_standby_reason_at": "2026-12-17T14:11:24+00:00",
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -143107,7 +143119,7 @@
         "joined": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T16:37:27+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -143148,9 +143160,11 @@
       "m20_probe_cap": 0.0,
       "demoted_at": "2026-12-17T03:31:33+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "standby_class": "unmeasured",
       "current_standby_reason": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
-      "current_standby_reason_at": "2026-12-17T14:11:24+00:00"
+      "current_standby_reason_at": "2026-12-17T14:11:24+00:00",
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -143285,7 +143299,7 @@
         "joined": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T16:37:31+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -143326,9 +143340,11 @@
       "m20_probe_cap": 0.0,
       "demoted_at": "2026-12-17T03:31:33+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "standby_class": "unmeasured",
       "current_standby_reason": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
-      "current_standby_reason_at": "2026-12-17T14:11:24+00:00"
+      "current_standby_reason_at": "2026-12-17T14:11:24+00:00",
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -143401,7 +143417,7 @@
         "joined": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T16:37:34+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -143442,9 +143458,11 @@
       "m20_probe_cap": 0.0,
       "demoted_at": "2026-12-17T03:31:33+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "standby_class": "unmeasured",
       "current_standby_reason": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
-      "current_standby_reason_at": "2026-12-17T14:11:24+00:00"
+      "current_standby_reason_at": "2026-12-17T14:11:24+00:00",
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -143461,7 +143479,7 @@
         "joined": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T16:37:35+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -143502,9 +143520,11 @@
       "m20_probe_cap": 0.0,
       "demoted_at": "2026-12-17T03:31:33+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "standby_class": "unmeasured",
       "current_standby_reason": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
-      "current_standby_reason_at": "2026-12-17T14:11:24+00:00"
+      "current_standby_reason_at": "2026-12-17T14:11:24+00:00",
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -143577,7 +143597,7 @@
         "joined": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T16:37:38+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -143618,9 +143638,11 @@
       "m20_probe_cap": 0.0,
       "demoted_at": "2026-12-17T03:31:33+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "standby_class": "unmeasured",
       "current_standby_reason": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
-      "current_standby_reason_at": "2026-12-17T14:11:24+00:00"
+      "current_standby_reason_at": "2026-12-17T14:11:24+00:00",
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -143698,7 +143720,7 @@
         "joined": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T16:37:40+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -143739,9 +143761,11 @@
       "m20_probe_cap": 0.0,
       "demoted_at": "2026-12-17T03:31:33+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "standby_class": "unmeasured",
       "current_standby_reason": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
-      "current_standby_reason_at": "2026-12-17T14:11:24+00:00"
+      "current_standby_reason_at": "2026-12-17T14:11:24+00:00",
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -143873,7 +143897,7 @@
         "joined": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T16:37:43+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -143914,9 +143938,11 @@
       "m20_probe_cap": 0.0,
       "demoted_at": "2026-12-17T03:31:33+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "standby_class": "unmeasured",
       "current_standby_reason": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
-      "current_standby_reason_at": "2026-12-17T14:11:24+00:00"
+      "current_standby_reason_at": "2026-12-17T14:11:24+00:00",
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -171090,7 +171116,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 10.07 at correlation +0.50 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T13:07:04+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -171133,7 +171159,9 @@
       "cell_id": "CADCHF@M15.clock_transition.p=2845f3d65bde114d",
       "cert_key": "external.CADCHF@M15.clock_transition.p=2845f3d65bde114d",
       "cell_id_how": "forward clock key",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M15 bars from any source for CADCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "CADCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
@@ -171150,7 +171178,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 10.07 at correlation +0.50 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T13:07:10+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -171193,7 +171221,9 @@
       "cell_id": "CADCHF@M15.clock_transition.p=65f4cb77a726ed5b",
       "cert_key": "external.CADCHF@M15.clock_transition.p=65f4cb77a726ed5b",
       "cell_id_how": "forward clock key",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M15 bars from any source for CADCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "CADCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -171210,7 +171240,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 10.07 at correlation +0.50 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T13:12:58+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -171252,7 +171282,9 @@
       "cell_id": "CADCHF@M15.clock_transition.p=a36bbc8675037d95",
       "cert_key": "external.CADCHF@M15.clock_transition.p=a36bbc8675037d95",
       "cell_id_how": "forward clock key",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M15 bars from any source for CADCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -171403,7 +171435,7 @@
         "joined": "no allocator row answers to any of [\"cadchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"cadchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T13:13:06+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -171452,7 +171484,9 @@
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason": "no allocator row answers to any of [\"cadchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
       "current_standby_reason_at": "2026-12-17T14:11:24+00:00",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M15 bars from any source for CADCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -186461,7 +186495,7 @@
         "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'ensemble', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T21:08:22+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -186504,7 +186538,9 @@
       "cell_id": "AUDCHF@M30.clock_transition.p=9d450d9bfa728e6b",
       "cert_key": "external.AUDCHF@M30.clock_transition.p=9d450d9bfa728e6b",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['delta', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -186596,7 +186632,7 @@
         "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'ensemble', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T21:08:26+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -186639,7 +186675,9 @@
       "cell_id": "AUDCHF@M30.clock_transition.p=8a88560a047b88cd",
       "cert_key": "external.AUDCHF@M30.clock_transition.p=8a88560a047b88cd",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -186924,7 +186962,7 @@
         "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'ensemble', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T21:08:48+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -186967,7 +187005,9 @@
       "cell_id": "AUDCHF@M30.clock_transition.p=6e37743ac538e094",
       "cert_key": "external.AUDCHF@M30.clock_transition.p=6e37743ac538e094",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -187538,7 +187578,7 @@
         "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'ensemble', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T21:17:34+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -187591,7 +187631,9 @@
       "cell_id": "AUDCHF@M30.formula.p=30fc395d796fcb19",
       "cert_key": "external.AUDCHF@M30.formula.p=30fc395d796fcb19",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -187608,7 +187650,7 @@
         "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'ensemble', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T21:17:36+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -187657,7 +187699,9 @@
       "cell_id": "AUDCHF@M30.formula.p=967d2b5df3e35f20",
       "cert_key": "external.AUDCHF@M30.formula.p=967d2b5df3e35f20",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -187966,7 +188010,7 @@
         "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'ensemble', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T21:17:44+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -188022,7 +188066,9 @@
       "cell_id": "AUDCHF@M30.formula.p=89fed1a220d01357",
       "cert_key": "external.AUDCHF@M30.formula.p=89fed1a220d01357",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=4_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -188185,7 +188231,7 @@
         "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'ensemble', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T21:17:48+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -188242,7 +188288,9 @@
       "cell_id": "AUDCHF@M30.formula.p=3f5f54047f337ab0",
       "cert_key": "external.AUDCHF@M30.formula.p=3f5f54047f337ab0",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -188486,7 +188534,7 @@
         "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'ensemble', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T21:17:55+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -188539,7 +188587,9 @@
       "cell_id": "AUDCHF@M30.formula.p=ddebe6672d6b9e53",
       "cert_key": "external.AUDCHF@M30.formula.p=ddebe6672d6b9e53",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "CADCHF.clock_transition.asia@M30#hold_bars=2_label=tokyo_open_lead_bars=2_mode=out_of_representation=price_only_session=asia_side=1_stamp_hour=0",
@@ -207001,7 +207051,7 @@
         "joined": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T00:19:11+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -207039,9 +207089,11 @@
       "m20_probe_cap": 0.0,
       "demoted_at": "2026-12-17T03:31:33+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "standby_class": "unmeasured",
       "current_standby_reason": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
-      "current_standby_reason_at": "2026-12-17T14:11:24+00:00"
+      "current_standby_reason_at": "2026-12-17T14:11:24+00:00",
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=32_norm=240_regime=month_end_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -207636,7 +207688,7 @@
         "joined": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T00:19:29+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -207674,9 +207726,11 @@
       "m20_probe_cap": 0.0,
       "demoted_at": "2026-12-17T03:31:33+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "standby_class": "unmeasured",
       "current_standby_reason": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
-      "current_standby_reason_at": "2026-12-17T14:11:24+00:00"
+      "current_standby_reason_at": "2026-12-17T14:11:24+00:00",
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1",
@@ -211372,7 +211426,7 @@
         "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'ensemble', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T15:32:38+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -211412,7 +211466,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "demoted_at": "2026-12-10T14:31:44+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'joint_genome', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=6_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -393300,7 +393356,7 @@
         "joined": "joined on 'usdchf|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.45 at correlation +0.07 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T21:21:47+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -393339,7 +393395,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-17T16:01:21+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "EURCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -399814,7 +399872,7 @@
         "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'ensemble', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T22:46:48+00:00",
       "shadow_exp": -1.0522544323483667,
       "family": "formula",
@@ -399854,7 +399912,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -405218,7 +405278,7 @@
         "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'ensemble', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-11T11:21:32+00:00",
       "shadow_exp": -1.0522544323483667,
       "family": "formula",
@@ -405254,7 +405314,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -405328,7 +405390,7 @@
         "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'ensemble', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-11T11:21:33+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -405367,7 +405429,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -405604,7 +405668,7 @@
         "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'ensemble', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-11T11:21:35+00:00",
       "shadow_exp": -1.0522544323483667,
       "family": "formula",
@@ -405640,7 +405704,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=128_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -410325,7 +410391,7 @@
         "joined": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T02:51:26+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -410367,7 +410433,9 @@
       "m20_probe_cap": 0.0,
       "demoted_at": "2026-12-17T03:31:33+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0",
@@ -413097,7 +413165,7 @@
         "joined": "joined on 'eurcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'eurcad|asia' prices 'entry_conditioned', not 'joint_genome'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T17:51:17+00:00",
       "shadow_exp": 0.0,
       "family": "joint_genome",
@@ -413121,7 +413189,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T16:01:21+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "CADCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'LTCUSD', 'ETHUSD', 'BTCUSD', 'BNBUSD', 'ADAUSD', 'DOGEUSD', 'DOTUSD']_lookback=240_session=asia_side_mode=revert_ttl_bars=576",
@@ -422524,7 +422594,7 @@
         "joined": "joined on 'eurcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'eurcad|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-13T08:46:15+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -422560,7 +422630,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T16:01:21+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (RegistryUnreadable: C:\\opt\\quant\\desks\\mt5\\data\\sleeve_registry.json exists but could not be read (PermissionError: [Errno 13] Permission denied: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\data\\\\sleeve_registry.j"
     },
     {
       "name": "EURNZD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -452517,7 +452589,7 @@
         "joined": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-15T07:26:50+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -452555,7 +452627,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -452680,7 +452754,7 @@
         "joined": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['max', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['max', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-15T07:26:52+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -452721,7 +452795,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -453151,7 +453227,7 @@
         "joined": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=8192_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=8192_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-15T07:27:01+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -453190,7 +453266,9 @@
       "m20_probe_cap": 0.0,
       "demoted_at": "2026-12-17T03:31:33+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -453325,7 +453403,7 @@
         "joined": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['sum', ['decay', 'spread', 3], 3]_hold_bars=16_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['sum', ['decay', 'spread', 3], 3]_hold_bars=16_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-15T07:27:03+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -453364,7 +453442,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['max', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -453381,7 +453461,7 @@
         "joined": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['max', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['max', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-15T07:27:04+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -453419,7 +453499,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
@@ -453921,7 +454003,7 @@
         "joined": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['delta', 'spread', 5], 5]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['delta', 'spread', 5], 5]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-15T07:27:14+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -453962,7 +454044,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -453979,7 +454063,7 @@
         "joined": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-15T07:27:14+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -454017,7 +454101,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=24_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -454034,7 +454120,7 @@
         "joined": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=24_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=24_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-15T07:27:22+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -454069,7 +454155,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -454201,7 +454289,7 @@
         "joined": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=4096_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=4096_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-15T07:27:25+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -454241,7 +454329,9 @@
       "m20_probe_cap": 0.0,
       "demoted_at": "2026-12-17T03:31:33+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -454258,7 +454348,7 @@
         "joined": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-15T07:27:31+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -454296,7 +454386,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
@@ -457798,7 +457890,7 @@
         "joined": "joined on 'eurcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'eurcad|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-15T19:57:20+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -457839,7 +457931,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T16:01:21+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "CADCHF.triangle.asia#leg_b_symbol=USDCAD_leg_c_symbol=USDCHF_representation=microstructure_session=asia_sign_b=-1_sign_c=1",
@@ -458183,7 +458277,7 @@
         "joined": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['sum', 'spread', 3], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['sum', 'spread', 3], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-15T20:02:04+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -458222,7 +458316,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-17T15:50:35+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "GBPNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', 'spread', 3], 3]_hold_bars=1_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -458296,7 +458392,7 @@
         "joined": "joined on 'usdchf|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.45 at correlation +0.07 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-15T20:02:05+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -458330,7 +458426,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-17T16:01:21+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "NZDCHF.joint_genome.asia#atr_n=20_base_family=formula_entry_z=1.5_expr=['delay', ['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24], 120]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_state_band=active_stop_atr=2.0",
@@ -458575,7 +458673,7 @@
         "joined": "joined on 'usdchf|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.45 at correlation +0.07 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-15T20:02:13+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -458613,7 +458711,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-17T16:01:21+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "USDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=3_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -458630,7 +458730,7 @@
         "joined": "joined on 'usdchf|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.45 at correlation +0.07 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-15T20:02:13+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -458663,7 +458763,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-17T16:01:21+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "USDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 2]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -458790,7 +458892,7 @@
         "joined": "joined on 'usdchf|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.45 at correlation +0.07 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-15T20:02:16+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -458824,7 +458926,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-17T16:01:21+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",

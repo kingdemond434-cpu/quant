@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T15:45:48+00:00",
+ "at": "2026-12-17T15:57:54+00:00",
  "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
  "dry_run": false,
  "sharpe_metric_version": "daily-r-per-period-v2",
@@ -22,151 +22,16 @@
  },
  "n": 16,
  "counts": {
-  "REPLICATED": 5,
+  "REPLICATED": 8,
   "MISMATCH": 0,
-  "UNMEASURED": 11
+  "UNMEASURED": 8
  },
  "verdicts": [
   {
    "lane": "certificate",
-   "key": "CADCHF.mass_screen_clock.p=51466f4eff839fe1",
-   "certificate": "external.CADCHF.mass_screen_clock.p=51466f4eff839fe1",
-   "fp": "ec66da8e5fa10a92",
-   "symbol": "CADCHF",
-   "family": "mass_screen_clock",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'mass_screen_clock'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "CADCHF.mass_screen_clock.p=64a8ccd4abab1053",
-   "certificate": "external.CADCHF.mass_screen_clock.p=64a8ccd4abab1053",
-   "fp": "92f56609b856e029",
-   "symbol": "CADCHF",
-   "family": "mass_screen_clock",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'mass_screen_clock'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "CADCHF.mass_screen_clock.p=95c8a580a38bc4b3",
-   "certificate": "external.CADCHF.mass_screen_clock.p=95c8a580a38bc4b3",
-   "fp": "7cc48bc6061156c6",
-   "symbol": "CADCHF",
-   "family": "mass_screen_clock",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'mass_screen_clock'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "CADCHF.overnight_gap_decay.p=01c9a5a1c680a3f7",
-   "certificate": "external.CADCHF.overnight_gap_decay.p=01c9a5a1c680a3f7",
-   "fp": "9df03df1ce85180b",
-   "symbol": "CADCHF",
-   "family": "overnight_gap_decay",
-   "verdict": "REPLICATED",
-   "why": [
-    "in-sample Sharpe comes back: rebuilt +0.637 vs recorded +0.380 on 617 fill(s)"
-   ],
-   "ours": {
-    "sharpe": 0.6372,
-    "n_fills": 617,
-    "n_days": 617,
-    "cost_price_units": 6.21834e-05,
-    "cost_basis": "universe_registry",
-    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session.",
-    "params": {
-     "gap_atr": 0.75,
-     "atr_n": 20,
-     "stop_atr": 1.5,
-     "rr": 1.0,
-     "ttl_bars": 8
-    }
-   },
-   "theirs": {
-    "sharpe": 0.3798,
-    "days": 88
-   }
-  },
-  {
-   "lane": "certificate",
-   "key": "CADCHF.overnight_gap_decay.p=0d6edf1a7f53d896",
-   "certificate": "external.CADCHF.overnight_gap_decay.p=0d6edf1a7f53d896",
-   "fp": "1c8ec5e47fef5eae",
-   "symbol": "CADCHF",
-   "family": "overnight_gap_decay",
-   "verdict": "REPLICATED",
-   "why": [
-    "in-sample Sharpe comes back: rebuilt +0.637 vs recorded +0.380 on 617 fill(s)"
-   ],
-   "ours": {
-    "sharpe": 0.6372,
-    "n_fills": 617,
-    "n_days": 617,
-    "cost_price_units": 6.21834e-05,
-    "cost_basis": "universe_registry",
-    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session.",
-    "params": {
-     "gap_atr": 0.75,
-     "atr_n": 20,
-     "stop_atr": 1.5,
-     "rr": 1.0,
-     "ttl_bars": 8
-    }
-   },
-   "theirs": {
-    "sharpe": 0.3798,
-    "days": 88
-   }
-  },
-  {
-   "lane": "certificate",
-   "key": "CADCHF.overnight_gap_decay.p=10e25559df795ae6",
-   "certificate": "external.CADCHF.overnight_gap_decay.p=10e25559df795ae6",
-   "fp": "7f4d7642529e3c10",
-   "symbol": "CADCHF",
-   "family": "overnight_gap_decay",
-   "verdict": "REPLICATED",
-   "why": [
-    "in-sample Sharpe comes back: rebuilt +0.637 vs recorded +0.380 on 617 fill(s)"
-   ],
-   "ours": {
-    "sharpe": 0.6372,
-    "n_fills": 617,
-    "n_days": 617,
-    "cost_price_units": 6.21834e-05,
-    "cost_basis": "universe_registry",
-    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session.",
-    "params": {
-     "gap_atr": 0.75,
-     "atr_n": 20,
-     "stop_atr": 1.5,
-     "rr": 1.0,
-     "ttl_bars": 8
-    }
-   },
-   "theirs": {
-    "sharpe": 0.3798,
-    "days": 88
-   }
-  },
-  {
-   "lane": "certificate",
-   "key": "CADCHF.overnight_gap_decay.p=138ffe029df141b1",
-   "certificate": "external.CADCHF.overnight_gap_decay.p=138ffe029df141b1",
-   "fp": "a6cbd0bb0620ddb1",
+   "key": "CADCHF.overnight_gap_decay.p=3976dbbda96a63a4",
+   "certificate": "external.CADCHF.overnight_gap_decay.p=3976dbbda96a63a4",
+   "fp": "bc9797aac7214f4b",
    "symbol": "CADCHF",
    "family": "overnight_gap_decay",
    "verdict": "REPLICATED",
@@ -195,9 +60,9 @@
   },
   {
    "lane": "certificate",
-   "key": "CADCHF.overnight_gap_decay.p=3088664d633bb32d",
-   "certificate": "external.CADCHF.overnight_gap_decay.p=3088664d633bb32d",
-   "fp": "e8d4b32882659c79",
+   "key": "CADCHF.overnight_gap_decay.p=3b0cfb2ad211f410",
+   "certificate": "external.CADCHF.overnight_gap_decay.p=3b0cfb2ad211f410",
+   "fp": "755d49a2f3bf9ddf",
    "symbol": "CADCHF",
    "family": "overnight_gap_decay",
    "verdict": "REPLICATED",
@@ -225,8 +90,194 @@
    }
   },
   {
+   "lane": "certificate",
+   "key": "CADCHF.overnight_gap_decay.p=4732f4d496afd75e",
+   "certificate": "external.CADCHF.overnight_gap_decay.p=4732f4d496afd75e",
+   "fp": "281e754646864bf3",
+   "symbol": "CADCHF",
+   "family": "overnight_gap_decay",
+   "verdict": "REPLICATED",
+   "why": [
+    "in-sample Sharpe comes back: rebuilt +0.637 vs recorded +0.697 on 617 fill(s)"
+   ],
+   "ours": {
+    "sharpe": 0.6372,
+    "n_fills": 617,
+    "n_days": 617,
+    "cost_price_units": 6.21834e-05,
+    "cost_basis": "universe_registry",
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session.",
+    "params": {
+     "gap_atr": 0.75,
+     "atr_n": 20,
+     "stop_atr": 1.5,
+     "rr": 1.0,
+     "ttl_bars": 8
+    }
+   },
+   "theirs": {
+    "sharpe": 0.6968,
+    "days": 164
+   }
+  },
+  {
+   "lane": "certificate",
+   "key": "CADCHF.overnight_gap_decay.p=6195a440b8dd294b",
+   "certificate": "external.CADCHF.overnight_gap_decay.p=6195a440b8dd294b",
+   "fp": "a84229f7fda47955",
+   "symbol": "CADCHF",
+   "family": "overnight_gap_decay",
+   "verdict": "REPLICATED",
+   "why": [
+    "in-sample Sharpe comes back: rebuilt +0.637 vs recorded +0.670 on 617 fill(s)"
+   ],
+   "ours": {
+    "sharpe": 0.6372,
+    "n_fills": 617,
+    "n_days": 617,
+    "cost_price_units": 6.21834e-05,
+    "cost_basis": "universe_registry",
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session.",
+    "params": {
+     "gap_atr": 0.75,
+     "atr_n": 20,
+     "stop_atr": 1.5,
+     "rr": 1.0,
+     "ttl_bars": 8
+    }
+   },
+   "theirs": {
+    "sharpe": 0.6697,
+    "days": 364
+   }
+  },
+  {
+   "lane": "certificate",
+   "key": "CADCHF.overnight_gap_decay.p=6c1bf3726bb9debf",
+   "certificate": "external.CADCHF.overnight_gap_decay.p=6c1bf3726bb9debf",
+   "fp": "7fa7e66536b29d18",
+   "symbol": "CADCHF",
+   "family": "overnight_gap_decay",
+   "verdict": "REPLICATED",
+   "why": [
+    "in-sample Sharpe comes back: rebuilt +0.637 vs recorded +0.380 on 617 fill(s)"
+   ],
+   "ours": {
+    "sharpe": 0.6372,
+    "n_fills": 617,
+    "n_days": 617,
+    "cost_price_units": 6.21834e-05,
+    "cost_basis": "universe_registry",
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session.",
+    "params": {
+     "gap_atr": 0.75,
+     "atr_n": 20,
+     "stop_atr": 1.5,
+     "rr": 1.0,
+     "ttl_bars": 8
+    }
+   },
+   "theirs": {
+    "sharpe": 0.3798,
+    "days": 88
+   }
+  },
+  {
+   "lane": "certificate",
+   "key": "CADCHF.overnight_gap_decay.p=7818710a593e6cb3",
+   "certificate": "external.CADCHF.overnight_gap_decay.p=7818710a593e6cb3",
+   "fp": "f23c6a6a87bc575f",
+   "symbol": "CADCHF",
+   "family": "overnight_gap_decay",
+   "verdict": "REPLICATED",
+   "why": [
+    "in-sample Sharpe comes back: rebuilt +0.502 vs recorded +0.497 on 369 fill(s)"
+   ],
+   "ours": {
+    "sharpe": 0.5024,
+    "n_fills": 369,
+    "n_days": 369,
+    "cost_price_units": 6.21834e-05,
+    "cost_basis": "universe_registry",
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session.",
+    "params": {
+     "gap_atr": 1.0,
+     "atr_n": 20,
+     "stop_atr": 1.5,
+     "rr": 1.0,
+     "ttl_bars": 1
+    }
+   },
+   "theirs": {
+    "sharpe": 0.4968,
+    "days": 127
+   }
+  },
+  {
+   "lane": "certificate",
+   "key": "CADCHF.overnight_gap_decay.p=7f80d8d838d50c7a",
+   "certificate": "external.CADCHF.overnight_gap_decay.p=7f80d8d838d50c7a",
+   "fp": "925240c43a43b496",
+   "symbol": "CADCHF",
+   "family": "overnight_gap_decay",
+   "verdict": "REPLICATED",
+   "why": [
+    "in-sample Sharpe comes back: rebuilt +0.637 vs recorded +0.492 on 617 fill(s)"
+   ],
+   "ours": {
+    "sharpe": 0.6372,
+    "n_fills": 617,
+    "n_days": 617,
+    "cost_price_units": 6.21834e-05,
+    "cost_basis": "universe_registry",
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session.",
+    "params": {
+     "gap_atr": 0.75,
+     "atr_n": 20,
+     "stop_atr": 1.5,
+     "rr": 1.0,
+     "ttl_bars": 8
+    }
+   },
+   "theirs": {
+    "sharpe": 0.4916,
+    "days": 251
+   }
+  },
+  {
+   "lane": "certificate",
+   "key": "CADCHF.overnight_gap_decay.p=929e33ab6c733498",
+   "certificate": "external.CADCHF.overnight_gap_decay.p=929e33ab6c733498",
+   "fp": "bde5651471b380a3",
+   "symbol": "CADCHF",
+   "family": "overnight_gap_decay",
+   "verdict": "REPLICATED",
+   "why": [
+    "in-sample Sharpe comes back: rebuilt +0.637 vs recorded +0.452 on 617 fill(s)"
+   ],
+   "ours": {
+    "sharpe": 0.6372,
+    "n_fills": 617,
+    "n_days": 617,
+    "cost_price_units": 6.21834e-05,
+    "cost_basis": "universe_registry",
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session.",
+    "params": {
+     "gap_atr": 0.75,
+     "atr_n": 20,
+     "stop_atr": 1.5,
+     "rr": 1.0,
+     "ttl_bars": 8
+    }
+   },
+   "theirs": {
+    "sharpe": 0.4518,
+    "days": 193
+   }
+  },
+  {
    "lane": "forward",
-   "key": "EURCHF.clock_transition.asia#atr_n=178_label=tokyo_open_side=1_stamp_hour=0",
+   "key": "EURCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
    "symbol": "EURCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -239,7 +290,7 @@
   },
   {
    "lane": "forward",
-   "key": "EURCHF.clock_transition.asia#atr_n=179_label=tokyo_open_session=asia_side=1_stamp_hour=0",
+   "key": "EURCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
    "symbol": "EURCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -252,7 +303,7 @@
   },
   {
    "lane": "forward",
-   "key": "EURCHF.clock_transition.asia#atr_n=179_label=tokyo_open_side=1_stamp_hour=0",
+   "key": "EURCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1",
    "symbol": "EURCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -265,7 +316,7 @@
   },
   {
    "lane": "forward",
-   "key": "EURCHF.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_label=tokyo_open_session=asia_side=1_stamp_hour=0",
+   "key": "EURCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
    "symbol": "EURCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -278,7 +329,7 @@
   },
   {
    "lane": "forward",
-   "key": "EURCHF.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
+   "key": "EURCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
    "symbol": "EURCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -291,7 +342,7 @@
   },
   {
    "lane": "forward",
-   "key": "EURCHF.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
+   "key": "EURCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
    "symbol": "EURCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -304,7 +355,7 @@
   },
   {
    "lane": "forward",
-   "key": "EURCHF.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "key": "EURCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
    "symbol": "EURCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -317,7 +368,7 @@
   },
   {
    "lane": "forward",
-   "key": "EURCHF.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=london_am_stamp_hour=1",
+   "key": "EURCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
    "symbol": "EURCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -332,47 +383,35 @@
  "quarantined": [],
  "unmeasured": [
   {
-   "what": "CADCHF.mass_screen_clock.p=51466f4eff839fe1",
-   "why": "no written specification in the spec book for family 'mass_screen_clock'"
-  },
-  {
-   "what": "CADCHF.mass_screen_clock.p=64a8ccd4abab1053",
-   "why": "no written specification in the spec book for family 'mass_screen_clock'"
-  },
-  {
-   "what": "CADCHF.mass_screen_clock.p=95c8a580a38bc4b3",
-   "why": "no written specification in the spec book for family 'mass_screen_clock'"
-  },
-  {
-   "what": "EURCHF.clock_transition.asia#atr_n=178_label=tokyo_open_side=1_stamp_hour=0",
+   "what": "EURCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "EURCHF.clock_transition.asia#atr_n=179_label=tokyo_open_session=asia_side=1_stamp_hour=0",
+   "what": "EURCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "EURCHF.clock_transition.asia#atr_n=179_label=tokyo_open_side=1_stamp_hour=0",
+   "what": "EURCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "EURCHF.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_label=tokyo_open_session=asia_side=1_stamp_hour=0",
+   "what": "EURCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "EURCHF.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
+   "what": "EURCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "EURCHF.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
+   "what": "EURCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "EURCHF.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "what": "EURCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "EURCHF.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=london_am_stamp_hour=1",
+   "what": "EURCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
    "why": "no written specification in the spec book for family 'clock_transition'"
   }
  ],
@@ -383,12 +422,12 @@
   "registry_error": "OperationalError: database is locked"
  },
  "cursor": {
-  "forward": 2074,
-  "at": "2026-12-17T15:39:15+00:00",
+  "forward": 2082,
+  "at": "2026-12-17T15:45:48+00:00",
   "certificates": 1411
  },
  "notes": [
-  "ranker priority: ranker list is 13.3 h old (limit 6 h): not used"
+  "ranker priority: ranker list is 13.4 h old (limit 6 h): not used"
  ],
  "independence": {
   "forbidden_imports": [
@@ -419,9 +458,9 @@
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADCHF_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADCHF_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADCHF_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCHF_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCHF_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCHF_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCHF_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCHF_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCHF_M15.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCHF_M15.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCHF_M15.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCHF_M15.parquet",
@@ -430,7 +469,7 @@
   ],
   "why": "the lane is handed the written rule, the parameters, the data name and the cost terms; signal, fills, exits and costs are rebuilt here and never imported"
  },
- "seconds": 174.0,
- "slowest_item_s": 4.28,
+ "seconds": 457.97,
+ "slowest_item_s": 85.24,
  "reserve_s": 600.0
 }
