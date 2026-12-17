@@ -1,82 +1,24 @@
 {
- "at": "2026-12-17T19:31:45.810065+00:00",
+ "at": "2026-12-17T23:30:12.925947+00:00",
  "partial": true,
  "phase": "donated",
  "dry_run": false,
- "elapsed_s": 665.39,
+ "elapsed_s": 3927.92,
  "objects": {
-  "admitted": 22
+  "admitted": 0
  },
  "donation": {
   "donated": 0,
   "path": null,
-  "refused_untradeable": 11,
-  "refusal_classes": {
-   "NON_BAR_SERIES": 11
-  },
+  "refused_untradeable": 0,
+  "refusal_classes": {},
   "offered_rows": 0,
-  "refusals": [
-   {
-    "object_id": "math_d68979038a5a77e8bfac",
-    "canonical": "z(eigenmode_1, 48)",
-    "why": "reads eigenmode_1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
-   },
-   {
-    "object_id": "math_20b15d70df1fdf50f83f",
-    "canonical": "z(eigenmode_1, 48)",
-    "why": "reads eigenmode_1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
-   },
-   {
-    "object_id": "math_fda2169a150f71e89f33",
-    "canonical": "rstd(eigenmode_1, 48)",
-    "why": "reads eigenmode_1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
-   },
-   {
-    "object_id": "math_ac235dc85c45296a5ce5",
-    "canonical": "z(eigenmode_1, 48)",
-    "why": "reads eigenmode_1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
-   },
-   {
-    "object_id": "math_8fa8c8ce21902f93e005",
-    "canonical": "rstd(eigenmode_1, 48)",
-    "why": "reads eigenmode_1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
-   },
-   {
-    "object_id": "math_8508c8d53c247fccdaef",
-    "canonical": "z(pc1, 240)",
-    "why": "reads pc1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
-   },
-   {
-    "object_id": "math_e42c111cbc8f2c489f3e",
-    "canonical": "curv(pc1, 24)",
-    "why": "reads pc1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
-   },
-   {
-    "object_id": "math_c1adc88d8860131e1bf4",
-    "canonical": "z(pc1, 240)",
-    "why": "reads pc1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
-   },
-   {
-    "object_id": "math_09857a777d6dfa8f4ddc",
-    "canonical": "z(pc1, 240)",
-    "why": "reads pc1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
-   },
-   {
-    "object_id": "math_cb14b9fdac0b81c5b23f",
-    "canonical": "neg(z(positioning_net_noncommercial, 240))",
-    "why": "reads positioning_net_noncommercial, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
-   },
-   {
-    "object_id": "math_164cee042b493d1af8ce",
-    "canonical": "(sign(diff(positioning_net_noncommercial, 24)) * z(ret, 48))",
-    "why": "reads positioning_net_noncommercial, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
-   }
-  ],
-  "already_donated_in_a_previous_pass": 11,
+  "refusals": [],
+  "already_donated_in_a_previous_pass": 0,
   "ledger": {
    "ledger": "v2"
   },
-  "status": "NOTHING_NEW"
+  "status": "NO_SURVIVORS"
  },
  "completed_at": "2026-12-17T08:37:52.527504+00:00"
 }

@@ -1,6 +1,6 @@
 {
   "last_run": "2026-12-17",
-  "updated_at": "2026-12-17T23:14:47+00:00",
+  "updated_at": "2026-12-17T23:23:14+00:00",
   "configured_sleeves": 7472,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -100827,18 +100827,49 @@
   },
   "engine_pass": {
     "started_at": "2026-12-17T23:12:25+00:00",
-    "rows_reached": 0,
+    "rows_reached": 3,
     "rows": 7472,
     "complete": false,
+    "budget_s": 600.0,
+    "budget_exhausted": true,
+    "finished_at": "2026-12-17T23:23:14+00:00",
     "profile": {
-      "seconds": 197.5,
-      "rows_timed": 0,
-      "phase_seconds": {},
-      "phase_calls": {},
+      "seconds": 704.6,
+      "rows_timed": 3,
+      "phase_seconds": {
+        "backtest": 0.1,
+        "fetch": 87.2,
+        "resolve": 3.2,
+        "signals": 107.5
+      },
+      "phase_calls": {
+        "backtest": 3,
+        "fetch": 2,
+        "resolve": 3,
+        "signals": 3
+      },
       "reused": {},
-      "family_seconds": {},
-      "chart_seconds": {},
-      "slowest_rows": []
+      "family_seconds": {
+        "triangle": 347.7,
+        "clock_transition": 80.1
+      },
+      "chart_seconds": {
+        "H1": 427.8
+      },
+      "slowest_rows": [
+        {
+          "key": "AUDCHF.triangle.asia#conditioner=alt:bis_rdiff_audchf:diff_pct:gt:0.5_leg_b_symbol=AUDUSD_leg_c_symbol=USDCHF_sign_b=1_sign_c=1",
+          "seconds": 347.74
+        },
+        {
+          "key": "CADCHF.clock_transition.asia#conditioner=alt:cot_cad:legacy_noncomm_net_oi_pct:gt:0.5_label=tokyo_open_session=asia_side=1_stamp_hour=0",
+          "seconds": 62.79
+        },
+        {
+          "key": "CADCHF.clock_transition.asia#conditioner=alt:cot_cad:legacy_noncomm_net_oi_pct:gt:0.5_label=tokyo_open_regime=high_vol_side=1_stamp_hour=0",
+          "seconds": 17.28
+        }
+      ]
     }
   },
   "AUDNZD.overnight_gap_decay.asia#selector=asia_session=asia": {
@@ -273630,9 +273661,7 @@
     "status_why": "no canonical certificate backs this clock: CLOCK IF AND ONLY IF CERTIFICATE (principal 2026-09-23). The clock is retired on this pass and its cell keeps the front of the judge's queue; if it certifies it gets a NEW clock from zero, because forward evidence on a cell that never certifies can never be cashed",
     "status_at": "2026-12-17T15:34:29.639257+00:00",
     "retired_by": "research/clock_certificate.py (CLOCK IF AND ONLY IF CERTIFICATE, principal 2026-09-23)",
-    "promotion_authority": true,
-    "retired_at": null,
-    "retire_reason": null
+    "promotion_authority": true
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 5,
@@ -556535,9 +556564,7 @@
     "revived_by": "heal_orphaned_clocks",
     "certificate_at_revival": null,
     "alias_of": "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_session=afternoon_stop_atr=2.5_thr=0.0_weekday=0",
-    "promotion_authority": true,
-    "retired_at": null,
-    "retire_reason": null
+    "promotion_authority": true
   },
   "GBPJPY.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
     "n": 0,
@@ -699308,8 +699335,6 @@
     "revived_by": "heal_orphaned_clocks",
     "certificate_at_revival": null,
     "promotion_authority": false,
-    "retired_at": null,
-    "retire_reason": null,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass"
   },
   "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -757840,8 +757865,6 @@
     "revived_by": "heal_orphaned_clocks",
     "certificate_at_revival": null,
     "promotion_authority": false,
-    "retired_at": null,
-    "retire_reason": null,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass"
   },
   "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', ['abs', 'spread'], 12], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -762999,8 +763022,6 @@
     "revived_by": "heal_orphaned_clocks",
     "certificate_at_revival": null,
     "promotion_authority": false,
-    "retired_at": null,
-    "retire_reason": null,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass"
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'activity']_hold_bars=1_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -764973,9 +764994,7 @@
     "revived_by": "heal_orphaned_clocks",
     "certificate_at_revival": null,
     "alias_of": "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0",
-    "promotion_authority": true,
-    "retired_at": null,
-    "retire_reason": null
+    "promotion_authority": true
   },
   "GBPCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1": {
     "n": 0,
@@ -802156,9 +802175,7 @@
     "revived_by": "heal_orphaned_clocks",
     "certificate_at_revival": null,
     "alias_of": "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=1",
-    "promotion_authority": true,
-    "retired_at": null,
-    "retire_reason": null
+    "promotion_authority": true
   },
   "AUDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -888697,8 +888714,6 @@
     "status_why": "no canonical certificate backs this clock: CLOCK IF AND ONLY IF CERTIFICATE (principal 2026-09-23). The clock is retired on this pass and its cell keeps the front of the judge's queue; if it certifies it gets a NEW clock from zero, because forward evidence on a cell that never certifies can never be cashed",
     "status_at": "2026-12-17T15:34:29.639257+00:00",
     "retired_by": "research/clock_certificate.py (CLOCK IF AND ONLY IF CERTIFICATE, principal 2026-09-23)",
-    "retired_at": null,
-    "retire_reason": null,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass"
   },
   "GBPCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1": {
@@ -895347,8 +895362,6 @@
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "promotion_authority": false,
-    "retired_at": null,
-    "retire_reason": null,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass"
   },
   "NZDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1": {
@@ -901506,8 +901519,6 @@
     "status_at": "2026-12-17T15:34:29.639257+00:00",
     "retired_by": "research/clock_certificate.py (CLOCK IF AND ONLY IF CERTIFICATE, principal 2026-09-23)",
     "promotion_authority": false,
-    "retired_at": null,
-    "retire_reason": null,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass"
@@ -906388,8 +906399,6 @@
     "revived_by": "heal_orphaned_clocks",
     "certificate_at_revival": null,
     "promotion_authority": false,
-    "retired_at": null,
-    "retire_reason": null,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass"
@@ -932293,8 +932302,6 @@
     "certificate_at_revival": null,
     "sleeve_id": "1479e9a153b56185a636",
     "promotion_authority": false,
-    "retired_at": null,
-    "retire_reason": null,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass"
@@ -985976,8 +985983,6 @@
     "status_at": "2026-12-17T15:34:29.639257+00:00",
     "retired_by": "research/clock_certificate.py (CLOCK IF AND ONLY IF CERTIFICATE, principal 2026-09-23)",
     "promotion_authority": false,
-    "retired_at": null,
-    "retire_reason": null,
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
@@ -988751,8 +988756,6 @@
       "at": "2026-12-17T22:51:18+00:00"
     },
     "promotion_authority": false,
-    "retired_at": null,
-    "retire_reason": null,
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
@@ -992742,9 +992745,7 @@
     "revived_by": "heal_orphaned_clocks",
     "certificate_at_revival": null,
     "alias_of": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
-    "promotion_authority": true,
-    "retired_at": null,
-    "retire_reason": null
+    "promotion_authority": true
   },
   "EURCAD.joint_genome.asia@M30#base_family=clock_transition_hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1_state_band=active": {
     "n": 0,
@@ -995296,9 +995297,7 @@
     "revived_by": "heal_orphaned_clocks",
     "certificate_at_revival": null,
     "alias_of": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
-    "promotion_authority": true,
-    "retired_at": null,
-    "retire_reason": null
+    "promotion_authority": true
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -996790,8 +996789,6 @@
       "at": "2026-12-17T22:51:18+00:00"
     },
     "promotion_authority": false,
-    "retired_at": null,
-    "retire_reason": null,
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
@@ -998836,8 +998833,6 @@
       "at": "2026-12-17T22:51:17+00:00"
     },
     "promotion_authority": false,
-    "retired_at": null,
-    "retire_reason": null,
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
@@ -1004100,8 +1004095,6 @@
       "at": "2026-12-17T22:51:18+00:00"
     },
     "promotion_authority": false,
-    "retired_at": null,
-    "retire_reason": null,
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
@@ -1010718,8 +1010711,6 @@
       "at": "2026-12-17T22:51:17+00:00"
     },
     "promotion_authority": false,
-    "retired_at": null,
-    "retire_reason": null,
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
@@ -1014167,8 +1014158,6 @@
       "at": "2026-12-17T21:45:52+00:00"
     },
     "promotion_authority": false,
-    "retired_at": null,
-    "retire_reason": null,
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
@@ -1014328,8 +1014317,6 @@
       "at": "2026-12-17T22:51:18+00:00"
     },
     "promotion_authority": false,
-    "retired_at": null,
-    "retire_reason": null,
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
@@ -1014861,8 +1014848,6 @@
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "promotion_authority": false,
-    "retired_at": null,
-    "retire_reason": null,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass"
   },
   "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0": {
@@ -1043627,7 +1043612,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-17T23:12:25+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -1043636,7 +1043621,10 @@
     "certificate_test_id": "external.CADCHF.clock_transition.p=833ca38fee9a17a5",
     "certificate_test_ids": [
       "external.CADCHF.clock_transition.p=833ca38fee9a17a5"
-    ]
+    ],
+    "forward_start": "2026-12-17T23:27:05.948499+00:00",
+    "retired_at": "2026-12-17T23:01:24+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "CADCHF.clock_transition.asia#conditioner=alt:cot_cad:legacy_noncomm_net_oi_pct:gt:0.5_label=tokyo_open_session=asia_side=1_stamp_hour=0": {
     "n": 0,
@@ -1043644,16 +1043632,51 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-17T23:12:25+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending",
+    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "certificate_test_id": "external.CADCHF.clock_transition.p=30ef26e06f321e71",
     "certificate_test_ids": [
       "external.CADCHF.clock_transition.p=30ef26e06f321e71"
-    ]
+    ],
+    "spread_basis": "fill_hour_01",
+    "spread_pts_charged": 4.0,
+    "runtime_windows_before": [
+      {
+        "version": "legacy-unfiltered",
+        "summary": {
+          "n": 0,
+          "cum_r": 0.0,
+          "max_dd_r": 0.0,
+          "first_entry": null,
+          "last_entry": null,
+          "status": "ACTIVE"
+        },
+        "legacy_ledger_may_be_shared": true,
+        "archived_ledger": null,
+        "ended_at": "2026-12-17T23:23:13+00:00"
+      }
+    ],
+    "identity": "session-6b08b9bfc3f81de2",
+    "runtime_version": "session-6b08b9bfc3f81de2",
+    "runtime_contract": "contract-d65ab4faccecc78a",
+    "forward_start": "2026-12-17T23:23:13+00:00",
+    "exp_r": 0.0,
+    "days_active": 0,
+    "n_historical": 89,
+    "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_clock_transition_asia#conditioner=alt:cot_cad:legacy_noncomm_net_oi_pct:gt:0_5_label=tokyo_open_session=asia_side=1_stamp_hour=0.json'",
+    "last_error_at": "2026-12-17T23:23:14+00:00",
+    "last_attempt_at": "2026-12-17T23:23:14+00:00",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_clock_transition_asia#conditioner=alt:cot_cad:legacy_noncomm_net_oi_pct:gt:0_5_label=tokyo_open_session=asia_side=1_stamp_hour=0.json'",
+      "at": "2026-12-17T23:23:14+00:00"
+    },
+    "retired_at": "2026-12-17T23:01:24+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "CHFJPY.overnight_gap_decay.asia@M15#conditioner=alt:cz_season_CHFJPY:season_pct:gt:0.5_regime=low_vol_representation=seasonality_session=asia": {
     "n": 0,
@@ -1043661,7 +1043684,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-17T23:12:25+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -1043670,7 +1043693,10 @@
     "certificate_test_id": "external.CHFJPY@M15.overnight_gap_decay.p=46224cabbf512600",
     "certificate_test_ids": [
       "external.CHFJPY@M15.overnight_gap_decay.p=46224cabbf512600"
-    ]
+    ],
+    "forward_start": "2026-12-17T23:27:05.948531+00:00",
+    "retired_at": "2026-12-17T23:01:24+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "CADCHF.clock_transition.asia#conditioner=alt:cot_cad:legacy_noncomm_net_oi_pct:gt:0.5_label=tokyo_open_regime=high_vol_side=1_stamp_hour=0": {
     "n": 0,
@@ -1043678,16 +1043704,30 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-17T23:12:25+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending",
+    "evidence_note": "0 forward observation(s) since the clock froze; 48 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "certificate_test_id": "external.CADCHF.clock_transition.p=43e590671d2aa340",
     "certificate_test_ids": [
       "external.CADCHF.clock_transition.p=43e590671d2aa340"
-    ]
+    ],
+    "spread_basis": "fill_hour_01",
+    "spread_pts_charged": 4.0,
+    "n_historical": 48,
+    "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_clock_transition_asia#conditioner=alt:cot_cad:legacy_noncomm_net_oi_pct:gt:0_5_label=tokyo_open_regime=high_vol_side=1_stamp_hour=0.json'",
+    "last_error_at": "2026-12-17T23:22:12+00:00",
+    "last_attempt_at": "2026-12-17T23:22:12+00:00",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_clock_transition_asia#conditioner=alt:cot_cad:legacy_noncomm_net_oi_pct:gt:0_5_label=tokyo_open_regime=high_vol_side=1_stamp_hour=0.json'",
+      "at": "2026-12-17T23:22:12+00:00"
+    },
+    "forward_start": "2026-12-17T23:27:05.948538+00:00",
+    "retired_at": "2026-12-17T23:01:24+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "CADCHF.clock_transition.asia#conditioner=alt:cz_season_CADCHF:season_pct:gt:0.5_label=tokyo_open_regime=high_vol_side=1_stamp_hour=0": {
     "n": 0,
@@ -1043695,7 +1043735,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-17T23:12:25+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -1043704,7 +1043744,10 @@
     "certificate_test_id": "external.CADCHF.clock_transition.p=b275e8e467192568",
     "certificate_test_ids": [
       "external.CADCHF.clock_transition.p=b275e8e467192568"
-    ]
+    ],
+    "forward_start": "2026-12-17T23:27:05.948542+00:00",
+    "retired_at": "2026-12-17T23:01:24+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDJPY.clock_transition.asia#conditioner=alt:fred_ust:y_DGS10_pct:gt:0.5_label=tokyo_open_representation=macro_session=asia_side=1_stamp_hour=0": {
     "n": 0,
@@ -1043712,7 +1043755,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-17T23:12:25+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -1043721,7 +1043764,10 @@
     "certificate_test_id": "external.NZDJPY.clock_transition.p=cd48cd95c21b0ff3",
     "certificate_test_ids": [
       "external.NZDJPY.clock_transition.p=cd48cd95c21b0ff3"
-    ]
+    ],
+    "forward_start": "2026-12-17T23:27:05.948546+00:00",
+    "retired_at": "2026-12-17T23:01:24+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDCHF.triangle.asia#conditioner=alt:bis_rdiff_audchf:diff_pct:gt:0.5_leg_b_symbol=AUDUSD_leg_c_symbol=USDCHF_sign_b=1_sign_c=1": {
     "n": 0,
@@ -1043729,15 +1043775,29 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-17T23:12:25+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending",
+    "evidence_note": "0 forward observation(s) since the clock froze; 76 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "certificate_test_id": "external.AUDCHF.triangle.p=6d11087aa1c07811",
     "certificate_test_ids": [
       "external.AUDCHF.triangle.p=6d11087aa1c07811"
-    ]
+    ],
+    "spread_basis": "fill_hour_01",
+    "spread_pts_charged": 3.0,
+    "n_historical": 76,
+    "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_AUDCHF_triangle_asia#conditioner=alt:bis_rdiff_audchf:diff_pct:gt:0_5_leg_b_symbol=AUDUSD_leg_c_symbol=USDCHF_sign_b=1_sign_c=1.json'",
+    "last_error_at": "2026-12-17T23:19:11+00:00",
+    "last_attempt_at": "2026-12-17T23:19:11+00:00",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_AUDCHF_triangle_asia#conditioner=alt:bis_rdiff_audchf:diff_pct:gt:0_5_leg_b_symbol=AUDUSD_leg_c_symbol=USDCHF_sign_b=1_sign_c=1.json'",
+      "at": "2026-12-17T23:19:11+00:00"
+    },
+    "forward_start": "2026-12-17T23:27:05.948549+00:00",
+    "retired_at": "2026-12-17T23:01:24+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   }
 }
