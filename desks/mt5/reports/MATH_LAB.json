@@ -1,14 +1,91 @@
 {
- "at": "2026-12-17T04:18:41.034550+00:00",
+ "at": "2026-12-17T04:29:42.611333+00:00",
  "partial": true,
- "phase": "panels",
+ "phase": "donated",
  "dry_run": false,
- "elapsed_s": 57.36,
+ "elapsed_s": 718.94,
  "objects": {
-  "admitted": 0
+  "admitted": 142
  },
  "donation": {
-  "status": "NOT_YET: the pass is past its panels"
+  "donated": 10,
+  "path": "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\mathlab\\discoveries_20261217_0426.json",
+  "refused_untradeable": 67,
+  "refusal_classes": {
+   "NON_BAR_SERIES": 49,
+   "NO_TRADE_OPERATOR": 6,
+   "CONSTANT_LEAF": 8,
+   "UNIT_ALGEBRA_OR_DEPTH": 4
+  },
+  "offered_rows": 11,
+  "refusals": [],
+  "already_donated_in_a_previous_pass": 64,
+  "ledger": {
+   "ledger": "v2"
+  },
+  "source": "mathlab",
+  "refused_unstamped": 0,
+  "refused_wrong_lane": 0,
+  "lane_refusals": [],
+  "blinded": {
+   "rows": 11,
+   "violations": 11,
+   "fields_stripped": 26
+  },
+  "spec_validator": {
+   "status": "APPLIED",
+   "judge": "sealed external_gauntlet.modifier_preflight",
+   "offered": 11,
+   "ok": 11
+  },
+  "dedup": {
+   "n_in": 11,
+   "already_judged": 1,
+   "in_batch": 0,
+   "unkeyed": 0,
+   "judged_set": "MEASURED",
+   "novelty": {
+    "n_in": 10,
+    "queue": 0,
+    "docket": 2,
+    "judged": 0,
+    "mutated": 2,
+    "n_out": 10,
+    "measured": true
+   },
+   "already_held": 2,
+   "mutated_to_unexplored": 2,
+   "n_out": 10,
+   "duplicate_share": 0.2727
+  },
+  "failure_feedback": {
+   "source": "mathlab",
+   "n": 10,
+   "status": "MEASURED",
+   "dying": 0,
+   "reviving": 10,
+   "table_at": "2026-12-16T05:31:32+00:00",
+   "why": "ordered by the failure prior, dying structures last; nothing dropped"
+  },
+  "llm_stamped": 0,
+  "llm_unattributed": 0,
+  "prereg": {
+   "preregistered": 10,
+   "failed": 0,
+   "already": 0,
+   "reasons": {},
+   "failures": []
+  },
+  "registry_error": "OperationalError: database is locked",
+  "by_tradition": {
+   "dynamical_systems": 2,
+   "information_theory": 1,
+   "spectral": 3,
+   "renormalisation": 2,
+   "anomalous_diffusion": 1,
+   "chaos_tests": 1
+  },
+  "status": "DONATED"
  },
  "completed_at": "2026-12-15T19:50:19.069958+00:00"
 }
