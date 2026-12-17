@@ -1,6 +1,6 @@
 {
   "schema": "box_state_flow/1",
-  "measured_at": "2026-12-17T05:17:56+00:00",
+  "measured_at": "2026-12-17T11:01:22+00:00",
   "stall_h": 3.0,
   "flow_rel": "desks/mt5/reports/BOX_STATE_FLOW.json",
   "published_paths": 158,
@@ -9,22 +9,25 @@
   "publisher_identity": "quant-box",
   "last_published_commit": "a301e334c2",
   "last_published_at": "2026-11-19T05:08:15+00:00",
-  "newest_local_state_at": "2026-12-17T05:18:19+00:00",
-  "local_commits_not_on_origin": 3650,
+  "newest_local_state_at": "2026-12-17T11:01:54+00:00",
+  "local_commits_not_on_origin": 3681,
   "hooks_path": "C:\\opt\\quant\\ops\\githooks",
   "sync_log": {
     "readable": true,
     "last_success_line": null,
-    "last_refusal_line": "2026-12-17T06:05:10.4530008+01:00 SKIP report desks/mt5/reports/CERTIFICATE_CLOCK_LAW.json: 17,035,446 bytes exceeds the 4,194,304-byte cap for this wire",
-    "last_line": "2026-12-17T06:07:45.2712623+01:00 shadow state handed to the forge state stage (claude/box-state; fenced on origin/claude/llm-auto-upgrade-verify-gcjac3's tip): 133 path(s)"
+    "last_refusal_line": "2026-12-17T11:55:18.8404403+01:00 SKIP report desks/mt5/reports/CERTIFICATE_CLOCK_LAW.json: 17,838,566 bytes exceeds the 4,194,304-byte cap for this wire",
+    "last_line": "2026-12-17T12:01:21.3379907+01:00 shadow state handed to the forge state stage (claude/box-state; fenced on origin/claude/llm-auto-upgrade-verify-gcjac3's tip): 134 path(s)"
   },
-  "published_age_h": 672.16,
+  "published_age_h": 677.89,
   "local_state_age_h": -0.01,
   "verdict": "STALLED",
-  "why": "local state is -0.0h old but origin's newest box-published state is 672.2h old -- delivery is broken, the desk is not idle",
+  "why": "local state is -0.0h old but origin's newest box-published state is 677.9h old -- delivery is broken, the desk is not idle",
   "page": {
-    "sent": false,
-    "reason": "deduplicated: STALLED paged at 2026-12-17T04:24:27+00:00"
+    "sent": true,
+    "reason": "verdict changed",
+    "title": "BOX STATE STALLED",
+    "armed": null,
+    "delivered": 1
   },
   "alerts": {
     "armed": 1,
