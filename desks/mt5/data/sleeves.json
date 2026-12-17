@@ -129928,7 +129928,7 @@
         "joined": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m15#hold_bars=1_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m15#hold_bars=1_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-06T10:44:57+00:00",
       "shadow_exp": 0.17468040852275765,
       "family": "clock_transition",
@@ -129967,9 +129967,9 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T03:31:33+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to 'NZDCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1' (n=3, cum R 0.524), which stands as this record's one probe candidate"
+      "standby_class": "unmeasured",
+      "current_standby_reason": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m15#hold_bars=1_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-17T08:06:27+00:00"
     },
     {
       "name": "NZDCHF.overnight_gap_decay.asia#regime=low_vol_representation=macro",
@@ -131331,7 +131331,7 @@
         "joined": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-06T12:12:59+00:00",
       "shadow_exp": 0.17468040852275765,
       "family": "clock_transition",
@@ -131370,9 +131370,9 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T03:31:33+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to 'NZDCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1' (n=3, cum R 0.524), which stands as this record's one probe candidate"
+      "standby_class": "unmeasured",
+      "current_standby_reason": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-17T08:06:27+00:00"
     },
     {
       "name": "NZDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -131796,7 +131796,7 @@
         "joined": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-06T12:17:52+00:00",
       "shadow_exp": 0.17468040852275765,
       "family": "clock_transition",
@@ -131835,9 +131835,9 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T03:31:33+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to 'NZDCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1' (n=3, cum R 0.524), which stands as this record's one probe candidate"
+      "standby_class": "unmeasured",
+      "current_standby_reason": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-17T08:06:27+00:00"
     },
     {
       "name": "NZDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -132275,7 +132275,7 @@
         "joined": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-06T12:18:03+00:00",
       "shadow_exp": 0.17468040852275765,
       "family": "clock_transition",
@@ -132314,9 +132314,9 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T03:31:33+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to 'NZDCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1' (n=3, cum R 0.524), which stands as this record's one probe candidate"
+      "standby_class": "unmeasured",
+      "current_standby_reason": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-17T08:06:27+00:00"
     },
     {
       "name": "NZDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
@@ -132510,7 +132510,7 @@
         "joined": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-06T12:18:09+00:00",
       "shadow_exp": 0.17468040852275765,
       "family": "clock_transition",
@@ -132549,9 +132549,9 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T03:31:33+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to 'NZDCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1' (n=3, cum R 0.524), which stands as this record's one probe candidate"
+      "standby_class": "unmeasured",
+      "current_standby_reason": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-17T08:06:27+00:00"
     },
     {
       "name": "NZDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -132627,7 +132627,7 @@
         "joined": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-06T12:18:12+00:00",
       "shadow_exp": 0.17468040852275765,
       "family": "clock_transition",
@@ -132666,9 +132666,9 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T03:31:33+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to 'NZDCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1' (n=3, cum R 0.524), which stands as this record's one probe candidate"
+      "standby_class": "unmeasured",
+      "current_standby_reason": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-17T08:06:27+00:00"
     },
     {
       "name": "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=64",
