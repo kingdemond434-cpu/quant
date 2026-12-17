@@ -1,91 +1,130 @@
 {
- "at": "2026-12-17T04:29:42.611333+00:00",
+ "at": "2026-12-17T05:53:39.416203+00:00",
  "partial": true,
  "phase": "donated",
  "dry_run": false,
- "elapsed_s": 718.94,
+ "elapsed_s": 575.66,
  "objects": {
-  "admitted": 142
+  "admitted": 111
  },
  "donation": {
-  "donated": 10,
-  "path": "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\mathlab\\discoveries_20261217_0426.json",
-  "refused_untradeable": 67,
+  "donated": 0,
+  "path": null,
+  "refused_untradeable": 48,
   "refusal_classes": {
-   "NON_BAR_SERIES": 49,
-   "NO_TRADE_OPERATOR": 6,
-   "CONSTANT_LEAF": 8,
-   "UNIT_ALGEBRA_OR_DEPTH": 4
+   "NON_BAR_SERIES": 34,
+   "UNIT_ALGEBRA_OR_DEPTH": 3,
+   "NO_TRADE_OPERATOR": 5,
+   "CONSTANT_LEAF": 6
   },
-  "offered_rows": 11,
-  "refusals": [],
-  "already_donated_in_a_previous_pass": 64,
+  "offered_rows": 0,
+  "refusals": [
+   {
+    "object_id": "math_e42c111cbc8f2c489f3e",
+    "canonical": "curv(pc1, 24)",
+    "why": "reads pc1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_8508c8d53c247fccdaef",
+    "canonical": "z(pc1, 240)",
+    "why": "reads pc1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_5161917d285330ebd870",
+    "canonical": "z(recurrence_density, 240)",
+    "why": "reads recurrence_density, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_c1adc88d8860131e1bf4",
+    "canonical": "z(pc1, 240)",
+    "why": "reads pc1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_524f1305d4702cbbaf2b",
+    "canonical": "z(recurrence_density, 240)",
+    "why": "reads recurrence_density, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_09857a777d6dfa8f4ddc",
+    "canonical": "z(pc1, 240)",
+    "why": "reads pc1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_cb14b9fdac0b81c5b23f",
+    "canonical": "neg(z(positioning_net_noncommercial, 240))",
+    "why": "reads positioning_net_noncommercial, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_164cee042b493d1af8ce",
+    "canonical": "(sign(diff(positioning_net_noncommercial, 24)) * z(ret, 48))",
+    "why": "reads positioning_net_noncommercial, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_9444795286ddaab1c308",
+    "canonical": "z(sig_S1_close, 240)",
+    "why": "reads sig_S1_close, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_dd1ccfc92444f7fe9097",
+    "canonical": "z(sig_levy_area, 240)",
+    "why": "reads sig_levy_area, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_b2feff7dfa6c2a92f7f4",
+    "canonical": "z(sig_levy_area, 240)",
+    "why": "reads sig_levy_area, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_1d77137731d2ae877875",
+    "canonical": "z(sig_levy_area, 240)",
+    "why": "reads sig_levy_area, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_1e8ce8c5402c92a33590",
+    "canonical": "(sign(diff(close, 2)) * z(hmm_p_high_var, 48))",
+    "why": "reads hmm_p_high_var, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_ecc1804e1bb65ae7f858",
+    "canonical": "z(hmm_p_high_var, 48)",
+    "why": "reads hmm_p_high_var, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_cf0feb3b354d57792f47",
+    "canonical": "(sign(diff(close, 2)) * z(kalman_slope, 120))",
+    "why": "reads kalman_slope, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_5166a159313808ae1e04",
+    "canonical": "z(kalman_slope, 120)",
+    "why": "reads kalman_slope, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_426eaf1a4d833502978d",
+    "canonical": "(-1 * z(kalman_innovation_z, 24))",
+    "why": "reads kalman_innovation_z, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_d9571c731793f208a899",
+    "canonical": "(sign(diff(close, 2)) * z(amihud_illiq, 48))",
+    "why": "reads amihud_illiq, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_6582e9c7effcac0fa1e0",
+    "canonical": "z(amihud_illiq, 48)",
+    "why": "reads amihud_illiq, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_72b5b3dd16190ad57ee0",
+    "canonical": "z(roll_spread, 48)",
+    "why": "reads roll_spread, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   }
+  ],
+  "already_donated_in_a_previous_pass": 63,
   "ledger": {
    "ledger": "v2"
   },
-  "source": "mathlab",
-  "refused_unstamped": 0,
-  "refused_wrong_lane": 0,
-  "lane_refusals": [],
-  "blinded": {
-   "rows": 11,
-   "violations": 11,
-   "fields_stripped": 26
-  },
-  "spec_validator": {
-   "status": "APPLIED",
-   "judge": "sealed external_gauntlet.modifier_preflight",
-   "offered": 11,
-   "ok": 11
-  },
-  "dedup": {
-   "n_in": 11,
-   "already_judged": 1,
-   "in_batch": 0,
-   "unkeyed": 0,
-   "judged_set": "MEASURED",
-   "novelty": {
-    "n_in": 10,
-    "queue": 0,
-    "docket": 2,
-    "judged": 0,
-    "mutated": 2,
-    "n_out": 10,
-    "measured": true
-   },
-   "already_held": 2,
-   "mutated_to_unexplored": 2,
-   "n_out": 10,
-   "duplicate_share": 0.2727
-  },
-  "failure_feedback": {
-   "source": "mathlab",
-   "n": 10,
-   "status": "MEASURED",
-   "dying": 0,
-   "reviving": 10,
-   "table_at": "2026-12-16T05:31:32+00:00",
-   "why": "ordered by the failure prior, dying structures last; nothing dropped"
-  },
-  "llm_stamped": 0,
-  "llm_unattributed": 0,
-  "prereg": {
-   "preregistered": 10,
-   "failed": 0,
-   "already": 0,
-   "reasons": {},
-   "failures": []
-  },
-  "registry_error": "OperationalError: database is locked",
-  "by_tradition": {
-   "dynamical_systems": 2,
-   "information_theory": 1,
-   "spectral": 3,
-   "renormalisation": 2,
-   "anomalous_diffusion": 1,
-   "chaos_tests": 1
-  },
-  "status": "DONATED"
+  "status": "NOTHING_NEW"
  },
  "completed_at": "2026-12-15T19:50:19.069958+00:00"
 }
