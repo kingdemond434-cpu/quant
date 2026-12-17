@@ -1,18 +1,19 @@
 {
  "schema": "tape_freshness/2",
- "generated_at": "2026-12-17T10:25:25+00:00",
+ "generated_at": "2026-12-17T20:41:03+00:00",
  "max_age_h": 2.0,
  "status": "RED",
  "red": [
-  "bronze"
+  "bronze",
+  "silver"
  ],
- "n_red": 1,
+ "n_red": 2,
  "n_unmeasured": 0,
  "cause": "the terminal link is up and the recorder reports no pause: it is not running or not advancing -- read desks/mt5/logs/MT5-TickRecorder.log",
  "terminal_link": {
   "status": "UP",
-  "last_ok": "2026-12-17T10:20:08.655562+00:00",
-  "age_h": 0.09,
+  "last_ok": "2026-12-17T20:40:23.215370+00:00",
+  "age_h": 0.01,
   "why": ""
  },
  "tapes": [
@@ -30,383 +31,539 @@
     "Walgreens"
    ],
    "counts": {
-    "CLOSED": 103,
-    "FRESH": 141,
-    "UNMEASURED": 26
+    "CLOSED": 21,
+    "FRESH": 245,
+    "UNMEASURED": 4
    },
-   "newest_tick_venue": "2026-12-17T12:25:37.998000",
+   "newest_tick_venue": "2026-12-17T22:39:52.969000",
    "stale": [],
    "unmeasured": [
-    "ASML",
-    "AbbVie",
-    "Anthropic",
-    "ArmHoldings",
-    "Blackstone",
-    "Cloudflare",
-    "Dell",
-    "DraftKings",
     "EOSUSD",
     "EURRUB",
-    "JDcom",
-    "LamResearch",
-    "LockheedMartin",
-    "Lululemon",
-    "Marvell",
-    "NovoNordisk",
-    "Palantir",
-    "RTX",
-    "Reddit",
-    "RioTinto",
-    "Roblox",
-    "SAP",
-    "Strategy",
-    "TheTradeDesk",
     "UST05Y",
     "UST10Y"
    ],
    "symbols": {
+    "3M": {
+     "last_tick_ms": 1797547186370,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
     "ADAUSD": {
-     "last_tick_ms": 1797510326378,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547153240,
+     "age_h": 0.03,
+     "open_age_h": 0.03,
+     "status": "FRESH"
+    },
+    "ADP": {
+     "last_tick_ms": 1797547181022,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "AMD": {
+     "last_tick_ms": 1797547191084,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "ASML": {
-     "last_tick_ms": 1797461999931,
-     "age_h": 13.42,
-     "open_age_h": 13.42,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
+     "last_tick_ms": 1797547191500,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
      "unregistered": true
     },
+    "AT&T": {
+     "last_tick_ms": 1797547187371,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
     "AUDCAD": {
-     "last_tick_ms": 1797510337387,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192582,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "AUDCHF": {
-     "last_tick_ms": 1797510337961,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192012,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "AUDHUF": {
-     "last_tick_ms": 1797510337261,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192459,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "AUDJPY": {
-     "last_tick_ms": 1797510337011,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192457,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "AUDNZD": {
-     "last_tick_ms": 1797510336509,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192457,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "AUDSGD": {
-     "last_tick_ms": 1797510336509,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192457,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "AUDUSD": {
-     "last_tick_ms": 1797510324448,
-     "age_h": 0.0,
-     "open_age_h": 0.0,
+     "last_tick_ms": 1797547192250,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "AUS200": {
-     "last_tick_ms": 1797510320932,
-     "age_h": 0.0,
-     "open_age_h": 0.0,
+     "last_tick_ms": 1797547148534,
+     "age_h": 0.03,
+     "open_age_h": 0.03,
      "status": "FRESH"
     },
     "AVAXUSD": {
-     "last_tick_ms": 1797510327229,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547182958,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "AbbVie": {
-     "last_tick_ms": 1797440231643,
-     "age_h": 19.47,
-     "open_age_h": 19.47,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
+     "last_tick_ms": 1797547178845,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
      "unregistered": true
+    },
+    "Accenture": {
+     "last_tick_ms": 1797547188088,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Adobe": {
+     "last_tick_ms": 1797547192229,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Airbnb": {
+     "last_tick_ms": 1797547191241,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "AlibabaGroup": {
+     "last_tick_ms": 1797547189173,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Alphabet-A": {
+     "last_tick_ms": 1797547191970,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Alphabet-C": {
+     "last_tick_ms": 1797547192687,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Amazon": {
+     "last_tick_ms": 1797547192325,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "AmericanExpress": {
+     "last_tick_ms": 1797547192009,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Amgen": {
+     "last_tick_ms": 1797547187704,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
     },
     "Anthropic": {
-     "last_tick_ms": 1797461999820,
-     "age_h": 13.42,
-     "open_age_h": 13.42,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
+     "last_tick_ms": 1797547192591,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
      "unregistered": true
+    },
+    "Apple": {
+     "last_tick_ms": 1797547192812,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "AppliedMaterials": {
+     "last_tick_ms": 1797547192658,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
     },
     "ArmHoldings": {
-     "last_tick_ms": 1797459559023,
-     "age_h": 14.1,
-     "open_age_h": 14.1,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
+     "last_tick_ms": 1797547192940,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
      "unregistered": true
     },
+    "Atlassian": {
+     "last_tick_ms": 1797547191521,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
     "BCHUSD": {
-     "last_tick_ms": 1797510326979,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547172030,
+     "age_h": 0.03,
+     "open_age_h": 0.03,
      "status": "FRESH"
     },
     "BNBUSD": {
-     "last_tick_ms": 1797510320713,
-     "age_h": 0.0,
-     "open_age_h": 0.0,
+     "last_tick_ms": 1797547140854,
+     "age_h": 0.03,
+     "open_age_h": 0.03,
      "status": "FRESH"
     },
     "BTCUSD": {
-     "last_tick_ms": 1797510337883,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192911,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Baidu": {
+     "last_tick_ms": 1797547190299,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "BankofAmericaCorp": {
+     "last_tick_ms": 1797547167592,
+     "age_h": 0.03,
+     "open_age_h": 0.03,
+     "status": "FRESH"
+    },
+    "Berkshire": {
+     "last_tick_ms": 1797547191878,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "BlackRock": {
+     "last_tick_ms": 1797547192917,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "Blackstone": {
-     "last_tick_ms": 1797278760141,
-     "age_h": 64.32,
-     "open_age_h": 64.32,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
+     "last_tick_ms": 1797547191260,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
      "unregistered": true
     },
+    "Boeing": {
+     "last_tick_ms": 1797547192301,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Booking": {
+     "last_tick_ms": 1797547192821,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Broadcom": {
+     "last_tick_ms": 1797547191998,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
     "CA60": {
-     "last_tick_ms": 1797510320896,
-     "age_h": 0.0,
-     "open_age_h": 0.0,
+     "last_tick_ms": 1797547191791,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "CADCHF": {
-     "last_tick_ms": 1797510331901,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192475,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "CADJPY": {
-     "last_tick_ms": 1797510337638,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192835,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "CHFDKK": {
-     "last_tick_ms": 1797510337137,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547190956,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "CHFHUF": {
-     "last_tick_ms": 1797510337137,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192333,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "CHFJPY": {
-     "last_tick_ms": 1797510337763,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192457,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "CHFNOK": {
-     "last_tick_ms": 1797510337754,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192250,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "CHFPLN": {
-     "last_tick_ms": 1797510334374,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547190957,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "CHFSEK": {
-     "last_tick_ms": 1797510337137,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192209,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "CHFSGD": {
-     "last_tick_ms": 1797510337763,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192457,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
-    "CHINAH": {
-     "last_tick_ms": 1797510325746,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+    "CVSHealth": {
+     "last_tick_ms": 1797547187320,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
-    "COFARA": {
-     "last_tick_ms": 1797510333417,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+    "Caterpillar": {
+     "last_tick_ms": 1797547192648,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
-    "COFROB": {
-     "last_tick_ms": 1797510333417,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+    "CharlesSchwab": {
+     "last_tick_ms": 1797547192007,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
-    "CORN": {
-     "last_tick_ms": 1797510316485,
-     "age_h": 0.0,
-     "open_age_h": 0.0,
+    "Charter": {
+     "last_tick_ms": 1797547191602,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
-    "COTTON": {
-     "last_tick_ms": 1797510313788,
-     "age_h": 0.0,
-     "open_age_h": 0.0,
+    "Chevron": {
+     "last_tick_ms": 1797547190924,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Cisco": {
+     "last_tick_ms": 1797547191977,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Citigroup": {
+     "last_tick_ms": 1797547192303,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "Cloudflare": {
-     "last_tick_ms": 1797440296924,
-     "age_h": 19.45,
-     "open_age_h": 19.45,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
+     "last_tick_ms": 1797547190212,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
      "unregistered": true
     },
+    "Coca-Cola": {
+     "last_tick_ms": 1797547185152,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Coinbase": {
+     "last_tick_ms": 1797547188922,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Comcast": {
+     "last_tick_ms": 1797547161555,
+     "age_h": 0.03,
+     "open_age_h": 0.03,
+     "status": "FRESH"
+    },
+    "CostcoWholesale": {
+     "last_tick_ms": 1797547192779,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
     "DOGEUSD": {
-     "last_tick_ms": 1797510326378,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547182557,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "DOTUSD": {
-     "last_tick_ms": 1797510326403,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547152787,
+     "age_h": 0.03,
+     "open_age_h": 0.03,
      "status": "FRESH"
     },
     "Dell": {
-     "last_tick_ms": 1797461999655,
-     "age_h": 13.42,
-     "open_age_h": 13.42,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
+     "last_tick_ms": 1797547192954,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
      "unregistered": true
+    },
+    "DocuSign": {
+     "last_tick_ms": 1797547190165,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Doordash": {
+     "last_tick_ms": 1797547182631,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Dow": {
+     "last_tick_ms": 1797547178701,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
     },
     "DraftKings": {
-     "last_tick_ms": 1797029999797,
-     "age_h": 133.42,
-     "open_age_h": 133.42,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
+     "last_tick_ms": 1797547182542,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
      "unregistered": true
-    },
-    "E35": {
-     "last_tick_ms": 1797510332993,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
     },
     "EOSUSD": {
      "status": "UNMEASURED",
      "why": "no tick stamp for this symbol"
     },
     "ETHUSD": {
-     "last_tick_ms": 1797510334273,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547191153,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "EURAUD": {
-     "last_tick_ms": 1797510337260,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192455,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "EURCAD": {
-     "last_tick_ms": 1797510337761,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192833,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "EURCHF": {
-     "last_tick_ms": 1797510337011,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547190831,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "EURCZK": {
-     "last_tick_ms": 1797510333741,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192207,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "EURDKK": {
-     "last_tick_ms": 1797510324058,
-     "age_h": 0.0,
-     "open_age_h": 0.0,
+     "last_tick_ms": 1797547189316,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "EURGBP": {
-     "last_tick_ms": 1797510337513,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547190956,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "EURHKD": {
-     "last_tick_ms": 1797510337828,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192461,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "EURHUF": {
-     "last_tick_ms": 1797510331730,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192206,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "EURILS": {
-     "last_tick_ms": 1797510337263,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547191832,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "EURJPY": {
-     "last_tick_ms": 1797510337387,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192206,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "EURMXN": {
-     "last_tick_ms": 1797510337806,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192155,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "EURNOK": {
-     "last_tick_ms": 1797510337950,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192301,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "EURNZD": {
-     "last_tick_ms": 1797510337261,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547191831,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "EURPLN": {
-     "last_tick_ms": 1797510335384,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547191671,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "EURRUB": {
@@ -414,579 +571,847 @@
      "why": "no tick stamp for this symbol"
     },
     "EURSEK": {
-     "last_tick_ms": 1797510337304,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547191922,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "EURSGD": {
-     "last_tick_ms": 1797510337263,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192333,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "EURTRY": {
-     "last_tick_ms": 1797510337828,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547181149,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "EURUSD": {
-     "last_tick_ms": 1797510330011,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547191288,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "EURZAR": {
-     "last_tick_ms": 1797510337931,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192115,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "EUSTX50": {
-     "last_tick_ms": 1797510320703,
-     "age_h": 0.0,
-     "open_age_h": 0.0,
+     "last_tick_ms": 1797547154029,
+     "age_h": 0.03,
+     "open_age_h": 0.03,
      "status": "FRESH"
     },
     "EliLilly": {
-     "last_tick_ms": 1797510283742,
-     "age_h": 0.01,
-     "open_age_h": 0.01,
+     "last_tick_ms": 1797547191076,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH",
      "unregistered": true
     },
+    "ExxonMobil": {
+     "last_tick_ms": 1797547192071,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
     "FRA40": {
-     "last_tick_ms": 1797510337095,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547191882,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Ford": {
+     "last_tick_ms": 1797547180179,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "GBPAUD": {
-     "last_tick_ms": 1797510337764,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192833,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "GBPCAD": {
-     "last_tick_ms": 1797510337764,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192833,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "GBPCHF": {
-     "last_tick_ms": 1797510337764,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192459,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "GBPDKK": {
-     "last_tick_ms": 1797510337638,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547190956,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "GBPHUF": {
-     "last_tick_ms": 1797510337764,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192333,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "GBPJPY": {
-     "last_tick_ms": 1797510337763,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192708,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "GBPMXN": {
-     "last_tick_ms": 1797510336368,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192294,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "GBPNOK": {
-     "last_tick_ms": 1797510337102,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192355,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "GBPNZD": {
-     "last_tick_ms": 1797510337764,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192833,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "GBPPLN": {
-     "last_tick_ms": 1797510337636,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192333,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "GBPSEK": {
-     "last_tick_ms": 1797510337998,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192245,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "GBPSGD": {
-     "last_tick_ms": 1797510337763,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192708,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "GBPTRY": {
-     "last_tick_ms": 1797510329996,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547188055,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "GBPUSD": {
-     "last_tick_ms": 1797510337354,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547182866,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "GBPZAR": {
-     "last_tick_ms": 1797510337067,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547189082,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "GER40": {
-     "last_tick_ms": 1797510337642,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547191909,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
-    "HK50": {
-     "last_tick_ms": 1797510337642,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+    "GeneralElectric": {
+     "last_tick_ms": 1797547192366,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "GeneralMotors": {
+     "last_tick_ms": 1797547180321,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "GileadSciences": {
+     "last_tick_ms": 1797547191760,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "GoldmanSachs": {
+     "last_tick_ms": 1797547192019,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "HKDJPY": {
-     "last_tick_ms": 1797510326180,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547188195,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "HomeDepot": {
+     "last_tick_ms": 1797547192307,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Honeywell": {
+     "last_tick_ms": 1797547186635,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "IBM": {
+     "last_tick_ms": 1797547186133,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Intel": {
+     "last_tick_ms": 1797547192881,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Intuit": {
+     "last_tick_ms": 1797547188241,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "IntuitiveSurgical": {
+     "last_tick_ms": 1797547187801,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "JDcom": {
-     "last_tick_ms": 1797278640619,
-     "age_h": 64.36,
-     "open_age_h": 64.36,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
-     "unregistered": true
-    },
-    "JPN225": {
-     "last_tick_ms": 1797510337256,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "LNKUSD": {
-     "last_tick_ms": 1797510330638,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "LTCUSD": {
-     "last_tick_ms": 1797510336001,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "LamResearch": {
-     "last_tick_ms": 1797278664454,
-     "age_h": 64.35,
-     "open_age_h": 64.35,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
-     "unregistered": true
-    },
-    "LockheedMartin": {
-     "last_tick_ms": 1797278666879,
-     "age_h": 64.35,
-     "open_age_h": 64.35,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
-     "unregistered": true
-    },
-    "Lululemon": {
-     "last_tick_ms": 1797461999705,
-     "age_h": 13.42,
-     "open_age_h": 13.42,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
-     "unregistered": true
-    },
-    "MATICUSD": {
-     "last_tick_ms": 1797510327229,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "MXNJPY": {
-     "last_tick_ms": 1797510336511,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "Marvell": {
-     "last_tick_ms": 1797278668767,
-     "age_h": 64.35,
-     "open_age_h": 64.35,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
-     "unregistered": true
-    },
-    "NAS100": {
-     "last_tick_ms": 1797510337831,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "NETH25": {
-     "last_tick_ms": 1797510337031,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "NOKJPY": {
-     "last_tick_ms": 1797510337127,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "NOKSEK": {
-     "last_tick_ms": 1797510337931,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "NZDCAD": {
-     "last_tick_ms": 1797510337511,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "NZDCHF": {
-     "last_tick_ms": 1797510337764,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "NZDHUF": {
-     "last_tick_ms": 1797510337260,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "NZDJPY": {
-     "last_tick_ms": 1797510337011,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "NZDSGD": {
-     "last_tick_ms": 1797510334122,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "NZDUSD": {
-     "last_tick_ms": 1797510327936,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "NovoNordisk": {
-     "last_tick_ms": 1797278734177,
-     "age_h": 64.33,
-     "open_age_h": 64.33,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
-     "unregistered": true
-    },
-    "Palantir": {
-     "last_tick_ms": 1797459698567,
-     "age_h": 14.06,
-     "open_age_h": 14.06,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
-     "unregistered": true
-    },
-    "RTX": {
-     "last_tick_ms": 1797278730841,
-     "age_h": 64.33,
-     "open_age_h": 64.33,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
-     "unregistered": true
-    },
-    "Reddit": {
-     "last_tick_ms": 1797278733395,
-     "age_h": 64.33,
-     "open_age_h": 64.33,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
-     "unregistered": true
-    },
-    "RioTinto": {
-     "last_tick_ms": 1797278738340,
-     "age_h": 64.33,
-     "open_age_h": 64.33,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
-     "unregistered": true
-    },
-    "Roblox": {
-     "last_tick_ms": 1797278739535,
-     "age_h": 64.33,
-     "open_age_h": 64.33,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
-     "unregistered": true
-    },
-    "SAP": {
-     "last_tick_ms": 1797278731118,
-     "age_h": 64.33,
-     "open_age_h": 64.33,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
-     "unregistered": true
-    },
-    "SEKJPY": {
-     "last_tick_ms": 1797510329280,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "SGDJPY": {
-     "last_tick_ms": 1797510337638,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "SOLUSD": {
-     "last_tick_ms": 1797510337631,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "SOYBEAN": {
-     "last_tick_ms": 1797510316485,
-     "age_h": 0.0,
-     "open_age_h": 0.0,
-     "status": "FRESH"
-    },
-    "SUGAR": {
-     "last_tick_ms": 1797510317208,
-     "age_h": 0.0,
-     "open_age_h": 0.0,
-     "status": "FRESH"
-    },
-    "SUGARRAW": {
-     "last_tick_ms": 1797510300173,
-     "age_h": 0.01,
-     "open_age_h": 0.01,
-     "status": "FRESH"
-    },
-    "SpaceX": {
-     "last_tick_ms": 1797510336450,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547162013,
+     "age_h": 0.03,
+     "open_age_h": 0.03,
      "status": "FRESH",
      "unregistered": true
     },
-    "Strategy": {
-     "last_tick_ms": 1797412780151,
-     "age_h": 27.1,
-     "open_age_h": 27.1,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
+    "JPMorganChase": {
+     "last_tick_ms": 1797547192923,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "JPN225": {
+     "last_tick_ms": 1797547192846,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Johnson&Johnson": {
+     "last_tick_ms": 1797547192585,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "LNKUSD": {
+     "last_tick_ms": 1797547182608,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "LTCUSD": {
+     "last_tick_ms": 1797547182535,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "LamResearch": {
+     "last_tick_ms": 1797547192560,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
      "unregistered": true
+    },
+    "LockheedMartin": {
+     "last_tick_ms": 1797547175636,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
+     "unregistered": true
+    },
+    "LucidGroup": {
+     "last_tick_ms": 1797547169873,
+     "age_h": 0.03,
+     "open_age_h": 0.03,
+     "status": "FRESH"
+    },
+    "Lululemon": {
+     "last_tick_ms": 1797547191332,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
+     "unregistered": true
+    },
+    "Lyft": {
+     "last_tick_ms": 1797547164911,
+     "age_h": 0.03,
+     "open_age_h": 0.03,
+     "status": "FRESH"
+    },
+    "MATICUSD": {
+     "last_tick_ms": 1797547176166,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "MXNJPY": {
+     "last_tick_ms": 1797547191831,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Marvell": {
+     "last_tick_ms": 1797547192003,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
+     "unregistered": true
+    },
+    "Mastercard": {
+     "last_tick_ms": 1797547192000,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "McDonalds": {
+     "last_tick_ms": 1797547185550,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Medtronic": {
+     "last_tick_ms": 1797547189863,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Merck": {
+     "last_tick_ms": 1797547192115,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Meta": {
+     "last_tick_ms": 1797547192767,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "MicronTechnology": {
+     "last_tick_ms": 1797547192465,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Microsoft": {
+     "last_tick_ms": 1797547191652,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "MorganStanley": {
+     "last_tick_ms": 1797547192301,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "NAS100": {
+     "last_tick_ms": 1797547192876,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "NETH25": {
+     "last_tick_ms": 1797547185460,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "NIO": {
+     "last_tick_ms": 1797547186706,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "NOKJPY": {
+     "last_tick_ms": 1797547192124,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "NOKSEK": {
+     "last_tick_ms": 1797547192692,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "NVIDIA": {
+     "last_tick_ms": 1797547192713,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "NZDCAD": {
+     "last_tick_ms": 1797547192835,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "NZDCHF": {
+     "last_tick_ms": 1797547191958,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "NZDHUF": {
+     "last_tick_ms": 1797547191706,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "NZDJPY": {
+     "last_tick_ms": 1797547190326,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "NZDSGD": {
+     "last_tick_ms": 1797547190328,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "NZDUSD": {
+     "last_tick_ms": 1797547192481,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Netflix": {
+     "last_tick_ms": 1797547187609,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Nike": {
+     "last_tick_ms": 1797547190211,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "NovoNordisk": {
+     "last_tick_ms": 1797547191593,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
+     "unregistered": true
+    },
+    "Oracle": {
+     "last_tick_ms": 1797547189752,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Palantir": {
+     "last_tick_ms": 1797547191805,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
+     "unregistered": true
+    },
+    "PayPal": {
+     "last_tick_ms": 1797547179015,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Pepsi": {
+     "last_tick_ms": 1797547192403,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Pfizer": {
+     "last_tick_ms": 1797547176521,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "PhilipMorrisInternational": {
+     "last_tick_ms": 1797547192412,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Pinterest": {
+     "last_tick_ms": 1797547160376,
+     "age_h": 0.03,
+     "open_age_h": 0.03,
+     "status": "FRESH"
+    },
+    "Procter&Gamble": {
+     "last_tick_ms": 1797547185643,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Qualcomm": {
+     "last_tick_ms": 1797547192162,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "RTX": {
+     "last_tick_ms": 1797547189474,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
+     "unregistered": true
+    },
+    "Reddit": {
+     "last_tick_ms": 1797547190834,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
+     "unregistered": true
+    },
+    "RioTinto": {
+     "last_tick_ms": 1797547192271,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
+     "unregistered": true
+    },
+    "RobinhoodMarkets": {
+     "last_tick_ms": 1797547192305,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Roblox": {
+     "last_tick_ms": 1797547190173,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
+     "unregistered": true
+    },
+    "S&PGlobal": {
+     "last_tick_ms": 1797547192609,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "SAP": {
+     "last_tick_ms": 1797547191833,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
+     "unregistered": true
+    },
+    "SEKJPY": {
+     "last_tick_ms": 1797547192119,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "SGDJPY": {
+     "last_tick_ms": 1797547192207,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "SOLUSD": {
+     "last_tick_ms": 1797547192431,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Salesforce": {
+     "last_tick_ms": 1797547192228,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "ServiceNow": {
+     "last_tick_ms": 1797547192380,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Shopify": {
+     "last_tick_ms": 1797547192755,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Snapchat": {
+     "last_tick_ms": 1797547180932,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Snowflake": {
+     "last_tick_ms": 1797547192555,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "SpaceX": {
+     "last_tick_ms": 1797547192811,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
+     "unregistered": true
+    },
+    "Spotify": {
+     "last_tick_ms": 1797547191683,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Starbucks": {
+     "last_tick_ms": 1797547192504,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Strategy": {
+     "last_tick_ms": 1797547192898,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
+     "unregistered": true
+    },
+    "TMEGroup": {
+     "last_tick_ms": 1797547145381,
+     "age_h": 0.03,
+     "open_age_h": 0.03,
+     "status": "FRESH"
+    },
+    "TSMC": {
+     "last_tick_ms": 1797547192969,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Target": {
+     "last_tick_ms": 1797547191364,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Tesla": {
+     "last_tick_ms": 1797547192253,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "TexasInstruments": {
+     "last_tick_ms": 1797547191984,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
     },
     "TheTradeDesk": {
-     "last_tick_ms": 1797278700015,
-     "age_h": 64.34,
-     "open_age_h": 64.34,
-     "status": "UNMEASURED",
-     "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
+     "last_tick_ms": 1797547175000,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH",
      "unregistered": true
     },
+    "ThermoFisherScientific": {
+     "last_tick_ms": 1797547190833,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Toyota": {
+     "last_tick_ms": 1797547192870,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Travelers": {
+     "last_tick_ms": 1797547190051,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Twilio": {
+     "last_tick_ms": 1797547190705,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
     "UK100": {
-     "last_tick_ms": 1797510337104,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "UKCOCOA": {
-     "last_tick_ms": 1797510331753,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "UKGILT": {
-     "last_tick_ms": 1797510332398,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192723,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "US2000": {
-     "last_tick_ms": 1797510337747,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192371,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "US30": {
-     "last_tick_ms": 1797510337697,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192301,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "US500": {
-     "last_tick_ms": 1797510337382,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547191904,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
-    "USCOCOA": {
-     "last_tick_ms": 1797510329629,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+    "USDBRL": {
+     "last_tick_ms": 1797540828472,
+     "age_h": 1.79,
+     "open_age_h": 1.79,
      "status": "FRESH"
     },
     "USDCAD": {
-     "last_tick_ms": 1797510337511,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192833,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "USDCHF": {
-     "last_tick_ms": 1797510337761,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192457,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "USDCNH": {
-     "last_tick_ms": 1797510332818,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547184498,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "USDCZK": {
-     "last_tick_ms": 1797510337261,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192207,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "USDDKK": {
-     "last_tick_ms": 1797510337261,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547191831,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "USDHKD": {
-     "last_tick_ms": 1797510334391,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547174223,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "USDHUF": {
-     "last_tick_ms": 1797510337261,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192332,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "USDIDR": {
-     "last_tick_ms": 1797510335787,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547062437,
+     "age_h": 0.06,
+     "open_age_h": 0.06,
      "status": "FRESH"
     },
     "USDILS": {
-     "last_tick_ms": 1797510333617,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547184666,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "USDINR": {
-     "last_tick_ms": 1797510333605,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547167734,
+     "age_h": 0.03,
+     "open_age_h": 0.03,
      "status": "FRESH"
     },
     "USDJPY": {
-     "last_tick_ms": 1797510327067,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547189700,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "USDKRW": {
-     "last_tick_ms": 1797510307256,
-     "age_h": 0.0,
-     "open_age_h": 0.0,
+     "last_tick_ms": 1797547181999,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "USDMXN": {
-     "last_tick_ms": 1797510337931,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192115,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "USDNOK": {
-     "last_tick_ms": 1797510337998,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547191806,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "USDPLN": {
-     "last_tick_ms": 1797510337954,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "USDRUB": {
-     "last_tick_ms": 1797508805124,
-     "age_h": 0.42,
-     "open_age_h": 0.42,
+     "last_tick_ms": 1797547191185,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "USDSEK": {
-     "last_tick_ms": 1797510337331,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547190135,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "USDSGD": {
-     "last_tick_ms": 1797510334123,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192206,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "USDTHB": {
-     "last_tick_ms": 1797510337889,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547188062,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "USDTRY": {
-     "last_tick_ms": 1797510254496,
+     "last_tick_ms": 1797547191353,
      "age_h": 0.02,
      "open_age_h": 0.02,
      "status": "FRESH"
     },
     "USDX": {
-     "last_tick_ms": 1797510328045,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547191209,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "USDZAR": {
-     "last_tick_ms": 1797510337931,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192801,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "UST05Y": {
@@ -997,117 +1422,141 @@
      "status": "UNMEASURED",
      "why": "no tick stamp for this symbol"
     },
-    "WHEAT": {
-     "last_tick_ms": 1797510316359,
-     "age_h": 0.0,
-     "open_age_h": 0.0,
+    "Uber": {
+     "last_tick_ms": 1797547189825,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "UnionPacific": {
+     "last_tick_ms": 1797547192366,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "UnitedHealth": {
+     "last_tick_ms": 1797547192036,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "UnitedParcelService": {
+     "last_tick_ms": 1797547192019,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Verizon": {
+     "last_tick_ms": 1797547165622,
+     "age_h": 0.03,
+     "open_age_h": 0.03,
+     "status": "FRESH"
+    },
+    "Visa": {
+     "last_tick_ms": 1797547192307,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "Walmart": {
+     "last_tick_ms": 1797547192864,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "WaltDisney": {
+     "last_tick_ms": 1797547192771,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "WellsFargo": {
+     "last_tick_ms": 1797547192033,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "XAGEUR": {
-     "last_tick_ms": 1797510337806,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192678,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "XAGUSD": {
-     "last_tick_ms": 1797510337858,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "XALUSD": {
-     "last_tick_ms": 1797510337893,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192620,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "XAUAUD": {
-     "last_tick_ms": 1797510337887,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192958,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "XAUEUR": {
-     "last_tick_ms": 1797510337889,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192959,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "XAUUSD": {
-     "last_tick_ms": 1797510337889,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192958,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "XBRUSD": {
-     "last_tick_ms": 1797510337717,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "XCUUSD": {
-     "last_tick_ms": 1797510334612,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192029,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "XLMUSD": {
-     "last_tick_ms": 1797510337229,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547190727,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "XNGUSD": {
-     "last_tick_ms": 1797510333878,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "XNIUSD": {
-     "last_tick_ms": 1797510325964,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "XPBUSD": {
-     "last_tick_ms": 1797510315518,
-     "age_h": 0.0,
-     "open_age_h": 0.0,
+     "last_tick_ms": 1797547178583,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "XPDUSD": {
-     "last_tick_ms": 1797510337137,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192710,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "XPTUSD": {
-     "last_tick_ms": 1797510337891,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547192333,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "XTIUSD": {
-     "last_tick_ms": 1797510337593,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
-     "status": "FRESH"
-    },
-    "XZNUSD": {
-     "last_tick_ms": 1797510335076,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547191650,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     },
     "ZARJPY": {
-     "last_tick_ms": 1797510334272,
-     "age_h": -0.0,
-     "open_age_h": -0.0,
+     "last_tick_ms": 1797547181785,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
+     "status": "FRESH"
+    },
+    "eBay": {
+     "last_tick_ms": 1797547187894,
+     "age_h": 0.02,
+     "open_age_h": 0.02,
      "status": "FRESH"
     }
    },
    "status": "STALE",
-   "why": "26 of 167 open symbol(s) have no tick within 2 h of their own session"
+   "why": "4 of 249 open symbol(s) have no tick within 2 h of their own session"
   },
   {
    "tape": "silver",
@@ -1126,850 +1575,1352 @@
     "Walgreens"
    ],
    "counts": {
-    "CLOSED": 104,
-    "FRESH": 139
+    "CLOSED": 21,
+    "FRESH": 221,
+    "STALE": 1
    },
-   "newest_tick_venue": "2026-12-17T12:08:16.965000",
-   "stale": [],
+   "newest_tick_venue": "2026-12-17T22:08:31",
+   "stale": [
+    "Roku"
+   ],
    "unmeasured": [],
    "symbols": {
+    "3M": {
+     "last_tick_ms": 1797545310327,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
     "ADAUSD": {
-     "last_tick_ms": 1797509296615,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545306626,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "ADP": {
+     "last_tick_ms": 1797545304425,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "AMD": {
+     "last_tick_ms": 1797545309164,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "AT&T": {
+     "last_tick_ms": 1797545284689,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
      "status": "FRESH"
     },
     "AUDCAD": {
-     "last_tick_ms": 1797509292783,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310675,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "AUDCHF": {
-     "last_tick_ms": 1797509296648,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310402,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "AUDHUF": {
-     "last_tick_ms": 1797509295421,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309800,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "AUDJPY": {
-     "last_tick_ms": 1797509296047,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309798,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "AUDNZD": {
-     "last_tick_ms": 1797509292783,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309798,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "AUDSGD": {
-     "last_tick_ms": 1797509296047,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309798,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "AUDUSD": {
-     "last_tick_ms": 1797509292336,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310094,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "AUS200": {
-     "last_tick_ms": 1797509295833,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545308632,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "AVAXUSD": {
-     "last_tick_ms": 1797509296162,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545295499,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
+     "status": "FRESH"
+    },
+    "Accenture": {
+     "last_tick_ms": 1797545291508,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
+     "status": "FRESH"
+    },
+    "Adobe": {
+     "last_tick_ms": 1797545309221,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Airbnb": {
+     "last_tick_ms": 1797545280153,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
+     "status": "FRESH"
+    },
+    "AlibabaGroup": {
+     "last_tick_ms": 1797545305223,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Alphabet-A": {
+     "last_tick_ms": 1797545309804,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Alphabet-C": {
+     "last_tick_ms": 1797545308805,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Amazon": {
+     "last_tick_ms": 1797545310454,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "AmericanExpress": {
+     "last_tick_ms": 1797545300948,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
+     "status": "FRESH"
+    },
+    "Amgen": {
+     "last_tick_ms": 1797545310456,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Apple": {
+     "last_tick_ms": 1797545308618,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "AppliedMaterials": {
+     "last_tick_ms": 1797545309513,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Atlassian": {
+     "last_tick_ms": 1797545308132,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "BCHUSD": {
-     "last_tick_ms": 1797509295662,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545299057,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
      "status": "FRESH"
     },
     "BNBUSD": {
-     "last_tick_ms": 1797509291627,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545299409,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
      "status": "FRESH"
     },
     "BTCUSD": {
-     "last_tick_ms": 1797509296965,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310888,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Baidu": {
+     "last_tick_ms": 1797545304302,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "BankofAmericaCorp": {
+     "last_tick_ms": 1797545302719,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Berkshire": {
+     "last_tick_ms": 1797545302542,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "BlackRock": {
+     "last_tick_ms": 1797545309317,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Boeing": {
+     "last_tick_ms": 1797545309283,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Booking": {
+     "last_tick_ms": 1797545309594,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Broadcom": {
+     "last_tick_ms": 1797545310697,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "CA60": {
-     "last_tick_ms": 1797509296911,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309888,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "CADCHF": {
-     "last_tick_ms": 1797509296358,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310140,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "CADJPY": {
-     "last_tick_ms": 1797509296047,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310675,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "CHFDKK": {
-     "last_tick_ms": 1797509296677,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310172,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "CHFHUF": {
-     "last_tick_ms": 1797509296677,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309424,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "CHFJPY": {
-     "last_tick_ms": 1797509296549,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310675,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "CHFNOK": {
-     "last_tick_ms": 1797509296639,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310447,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "CHFPLN": {
-     "last_tick_ms": 1797509296677,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309048,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "CHFSEK": {
-     "last_tick_ms": 1797509296677,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309048,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "CHFSGD": {
-     "last_tick_ms": 1797509296549,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309798,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
-    "CHINAH": {
-     "last_tick_ms": 1797509295610,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+    "CVSHealth": {
+     "last_tick_ms": 1797545309845,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
-    "COFARA": {
-     "last_tick_ms": 1797509295353,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+    "Caterpillar": {
+     "last_tick_ms": 1797545305261,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
-    "COFROB": {
-     "last_tick_ms": 1797509295376,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+    "CharlesSchwab": {
+     "last_tick_ms": 1797545307630,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
-    "CORN": {
-     "last_tick_ms": 1797509280032,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+    "Charter": {
+     "last_tick_ms": 1797545303922,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
-    "COTTON": {
-     "last_tick_ms": 1797509279109,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+    "Chevron": {
+     "last_tick_ms": 1797545310636,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Cisco": {
+     "last_tick_ms": 1797545310003,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Citigroup": {
+     "last_tick_ms": 1797545303465,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Coca-Cola": {
+     "last_tick_ms": 1797545309660,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Coinbase": {
+     "last_tick_ms": 1797545310791,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Comcast": {
+     "last_tick_ms": 1797545289529,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
+     "status": "FRESH"
+    },
+    "CostcoWholesale": {
+     "last_tick_ms": 1797545305039,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "DOGEUSD": {
-     "last_tick_ms": 1797509295236,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545305499,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "DOTUSD": {
-     "last_tick_ms": 1797509296213,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545303293,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
-    "E35": {
-     "last_tick_ms": 1797509296731,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+    "DocuSign": {
+     "last_tick_ms": 1797545310838,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Doordash": {
+     "last_tick_ms": 1797545297867,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
+     "status": "FRESH"
+    },
+    "Dow": {
+     "last_tick_ms": 1797545300762,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
      "status": "FRESH"
     },
     "ETHUSD": {
-     "last_tick_ms": 1797509296866,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310414,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "EURAUD": {
-     "last_tick_ms": 1797509295423,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309798,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "EURCAD": {
-     "last_tick_ms": 1797509295422,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310675,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "EURCHF": {
-     "last_tick_ms": 1797509296426,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309046,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "EURCZK": {
-     "last_tick_ms": 1797509296803,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310172,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "EURDKK": {
-     "last_tick_ms": 1797509221130,
-     "age_h": 0.31,
-     "open_age_h": 0.31,
+     "last_tick_ms": 1797545310047,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "EURGBP": {
-     "last_tick_ms": 1797509295423,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310676,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "EURHKD": {
-     "last_tick_ms": 1797509296521,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545304461,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "EURHUF": {
-     "last_tick_ms": 1797509295170,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545307164,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "EURILS": {
-     "last_tick_ms": 1797509296805,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309549,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "EURJPY": {
-     "last_tick_ms": 1797509296677,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310676,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "EURMXN": {
-     "last_tick_ms": 1797509296898,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310697,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "EURNOK": {
-     "last_tick_ms": 1797509296380,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309991,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "EURNZD": {
-     "last_tick_ms": 1797509295420,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309673,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "EURPLN": {
-     "last_tick_ms": 1797509296153,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309425,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "EURSEK": {
-     "last_tick_ms": 1797509296534,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545304911,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "EURSGD": {
-     "last_tick_ms": 1797509296049,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309549,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "EURTRY": {
-     "last_tick_ms": 1797509296805,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545302896,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "EURUSD": {
-     "last_tick_ms": 1797509295316,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309355,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "EURZAR": {
-     "last_tick_ms": 1797509296954,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545311000,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "EUSTX50": {
-     "last_tick_ms": 1797509296753,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545308232,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "ExxonMobil": {
+     "last_tick_ms": 1797545310388,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "FRA40": {
-     "last_tick_ms": 1797509296710,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309927,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Ford": {
+     "last_tick_ms": 1797545298493,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
      "status": "FRESH"
     },
     "GBPAUD": {
-     "last_tick_ms": 1797509296926,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310927,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "GBPCAD": {
-     "last_tick_ms": 1797509296926,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310927,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "GBPCHF": {
-     "last_tick_ms": 1797509296550,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310676,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "GBPDKK": {
-     "last_tick_ms": 1797509296421,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310675,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "GBPHUF": {
-     "last_tick_ms": 1797509296803,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310927,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "GBPJPY": {
-     "last_tick_ms": 1797509296929,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310800,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "GBPMXN": {
-     "last_tick_ms": 1797509296343,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310411,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "GBPNOK": {
-     "last_tick_ms": 1797509292422,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310697,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "GBPNZD": {
-     "last_tick_ms": 1797509296926,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310927,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "GBPPLN": {
-     "last_tick_ms": 1797509296424,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310676,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "GBPSEK": {
-     "last_tick_ms": 1797509296939,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310823,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "GBPSGD": {
-     "last_tick_ms": 1797509296929,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310800,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "GBPTRY": {
-     "last_tick_ms": 1797509296343,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545304044,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "GBPUSD": {
-     "last_tick_ms": 1797509296278,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310733,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "GBPZAR": {
-     "last_tick_ms": 1797509296906,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545304044,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "GER40": {
-     "last_tick_ms": 1797509296753,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309642,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
-    "HK50": {
-     "last_tick_ms": 1797509295569,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+    "GeneralElectric": {
+     "last_tick_ms": 1797545289846,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
+     "status": "FRESH"
+    },
+    "GeneralMotors": {
+     "last_tick_ms": 1797545309454,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "GileadSciences": {
+     "last_tick_ms": 1797545309357,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "GoldmanSachs": {
+     "last_tick_ms": 1797545310938,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "HKDJPY": {
-     "last_tick_ms": 1797509281150,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545304343,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "HomeDepot": {
+     "last_tick_ms": 1797545308820,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Honeywell": {
+     "last_tick_ms": 1797545310368,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "IBM": {
+     "last_tick_ms": 1797545308428,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Intel": {
+     "last_tick_ms": 1797545301799,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Intuit": {
+     "last_tick_ms": 1797545305075,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "IntuitiveSurgical": {
+     "last_tick_ms": 1797545304862,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "JPMorganChase": {
+     "last_tick_ms": 1797545310175,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "JPN225": {
-     "last_tick_ms": 1797509296703,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545304130,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Johnson&Johnson": {
+     "last_tick_ms": 1797545309171,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "LNKUSD": {
-     "last_tick_ms": 1797509295537,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545295651,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
      "status": "FRESH"
     },
     "LTCUSD": {
-     "last_tick_ms": 1797509295461,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545303595,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "LucidGroup": {
+     "last_tick_ms": 1797545283275,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
+     "status": "FRESH"
+    },
+    "Lyft": {
+     "last_tick_ms": 1797545284159,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
      "status": "FRESH"
     },
     "MATICUSD": {
-     "last_tick_ms": 1797509284133,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545280813,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
      "status": "FRESH"
     },
     "MXNJPY": {
-     "last_tick_ms": 1797509284363,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545298236,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
+     "status": "FRESH"
+    },
+    "Mastercard": {
+     "last_tick_ms": 1797545306177,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "McDonalds": {
+     "last_tick_ms": 1797545306031,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Medtronic": {
+     "last_tick_ms": 1797545310119,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Merck": {
+     "last_tick_ms": 1797545306345,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Meta": {
+     "last_tick_ms": 1797545308881,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "MicronTechnology": {
+     "last_tick_ms": 1797545309957,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Microsoft": {
+     "last_tick_ms": 1797545310437,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "MorganStanley": {
+     "last_tick_ms": 1797545310050,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "NAS100": {
-     "last_tick_ms": 1797509296954,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310969,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "NETH25": {
-     "last_tick_ms": 1797509296719,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309899,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "NIO": {
+     "last_tick_ms": 1797545301261,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
      "status": "FRESH"
     },
     "NOKJPY": {
-     "last_tick_ms": 1797509296386,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310027,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "NOKSEK": {
-     "last_tick_ms": 1797509296110,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310027,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "NVIDIA": {
+     "last_tick_ms": 1797545310506,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "NZDCAD": {
-     "last_tick_ms": 1797509292907,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310675,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "NZDCHF": {
-     "last_tick_ms": 1797509296550,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309800,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "NZDHUF": {
-     "last_tick_ms": 1797509295423,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309548,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "NZDJPY": {
-     "last_tick_ms": 1797509295670,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310675,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "NZDSGD": {
-     "last_tick_ms": 1797509296047,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309548,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "NZDUSD": {
-     "last_tick_ms": 1797509292393,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309509,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Netflix": {
+     "last_tick_ms": 1797545301270,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
+     "status": "FRESH"
+    },
+    "Nike": {
+     "last_tick_ms": 1797545304668,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Oracle": {
+     "last_tick_ms": 1797545310457,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "PayPal": {
+     "last_tick_ms": 1797545308676,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Pepsi": {
+     "last_tick_ms": 1797545309359,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Pfizer": {
+     "last_tick_ms": 1797545280033,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
+     "status": "FRESH"
+    },
+    "PhilipMorrisInternational": {
+     "last_tick_ms": 1797545308693,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Pinterest": {
+     "last_tick_ms": 1797545280440,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
+     "status": "FRESH"
+    },
+    "Procter&Gamble": {
+     "last_tick_ms": 1797545310657,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Qualcomm": {
+     "last_tick_ms": 1797545309729,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "RobinhoodMarkets": {
+     "last_tick_ms": 1797545309026,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Roku": {
+     "last_tick_ms": 1794005998970,
+     "age_h": 983.68,
+     "open_age_h": 6.68,
+     "status": "STALE",
+     "why": "no tick for 6.68 h of its own open session"
+    },
+    "S&PGlobal": {
+     "last_tick_ms": 1797545298535,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
      "status": "FRESH"
     },
     "SEKJPY": {
-     "last_tick_ms": 1797509296275,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545298158,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
      "status": "FRESH"
     },
     "SGDJPY": {
-     "last_tick_ms": 1797509296048,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310675,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "SOLUSD": {
-     "last_tick_ms": 1797509296940,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545308206,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
-    "SOYBEAN": {
-     "last_tick_ms": 1797509295466,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+    "Salesforce": {
+     "last_tick_ms": 1797545310808,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
-    "SUGAR": {
-     "last_tick_ms": 1797509292602,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+    "ServiceNow": {
+     "last_tick_ms": 1797545307549,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
-    "SUGARRAW": {
-     "last_tick_ms": 1797509281651,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+    "Shopify": {
+     "last_tick_ms": 1797545308925,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Snapchat": {
+     "last_tick_ms": 1797545290062,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
+     "status": "FRESH"
+    },
+    "Snowflake": {
+     "last_tick_ms": 1797545310590,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Spotify": {
+     "last_tick_ms": 1797545306636,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Starbucks": {
+     "last_tick_ms": 1797545307921,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "TMEGroup": {
+     "last_tick_ms": 1797545295824,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
+     "status": "FRESH"
+    },
+    "TSMC": {
+     "last_tick_ms": 1797545304052,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Target": {
+     "last_tick_ms": 1797545301379,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
+     "status": "FRESH"
+    },
+    "Tesla": {
+     "last_tick_ms": 1797545310175,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "TexasInstruments": {
+     "last_tick_ms": 1797545307091,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "ThermoFisherScientific": {
+     "last_tick_ms": 1797545310669,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Toyota": {
+     "last_tick_ms": 1797545252007,
+     "age_h": 0.56,
+     "open_age_h": 0.56,
+     "status": "FRESH"
+    },
+    "Travelers": {
+     "last_tick_ms": 1797545307210,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Twilio": {
+     "last_tick_ms": 1797545306904,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "UK100": {
-     "last_tick_ms": 1797509296952,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
-     "status": "FRESH"
-    },
-    "UKCOCOA": {
-     "last_tick_ms": 1797509294449,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
-     "status": "FRESH"
-    },
-    "UKGILT": {
-     "last_tick_ms": 1797509282495,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309257,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "US2000": {
-     "last_tick_ms": 1797509296832,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310311,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "US30": {
-     "last_tick_ms": 1797509296837,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309513,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "US500": {
-     "last_tick_ms": 1797509296837,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545308797,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
-    "USCOCOA": {
-     "last_tick_ms": 1797509292898,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+    "USDBRL": {
+     "last_tick_ms": 1797540828472,
+     "age_h": 1.79,
+     "open_age_h": 1.79,
      "status": "FRESH"
     },
     "USDCAD": {
-     "last_tick_ms": 1797509292909,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310676,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "USDCHF": {
-     "last_tick_ms": 1797509296673,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309798,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "USDCNH": {
-     "last_tick_ms": 1797509281225,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310035,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "USDCZK": {
-     "last_tick_ms": 1797509296803,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310172,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "USDDKK": {
-     "last_tick_ms": 1797509295420,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310172,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "USDHKD": {
-     "last_tick_ms": 1797509288390,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545235369,
+     "age_h": 0.56,
+     "open_age_h": 0.56,
      "status": "FRESH"
     },
     "USDHUF": {
-     "last_tick_ms": 1797509295421,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309549,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "USDIDR": {
-     "last_tick_ms": 1797509180907,
-     "age_h": 0.32,
-     "open_age_h": 0.32,
+     "last_tick_ms": 1797544406234,
+     "age_h": 0.79,
+     "open_age_h": 0.79,
      "status": "FRESH"
     },
     "USDILS": {
-     "last_tick_ms": 1797509296805,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545306156,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "USDINR": {
-     "last_tick_ms": 1797509284791,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545304044,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "USDJPY": {
-     "last_tick_ms": 1797509289835,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545306623,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "USDKRW": {
-     "last_tick_ms": 1797509296840,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545308188,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "USDMXN": {
-     "last_tick_ms": 1797509296408,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309130,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "USDNOK": {
-     "last_tick_ms": 1797509296506,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309991,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "USDPLN": {
-     "last_tick_ms": 1797509296547,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
-     "status": "FRESH"
-    },
-    "USDRUB": {
-     "last_tick_ms": 1797508805124,
-     "age_h": 0.42,
-     "open_age_h": 0.42,
+     "last_tick_ms": 1797545304228,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "USDSEK": {
-     "last_tick_ms": 1797509296347,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545309357,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "USDSGD": {
-     "last_tick_ms": 1797509296046,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545304150,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "USDTHB": {
-     "last_tick_ms": 1797509296801,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545308166,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "USDTRY": {
-     "last_tick_ms": 1797509281865,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545244217,
+     "age_h": 0.56,
+     "open_age_h": 0.56,
      "status": "FRESH"
     },
     "USDX": {
-     "last_tick_ms": 1797509292427,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545297985,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
      "status": "FRESH"
     },
     "USDZAR": {
-     "last_tick_ms": 1797509296886,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545308620,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
-    "WHEAT": {
-     "last_tick_ms": 1797509282236,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+    "Uber": {
+     "last_tick_ms": 1797545310094,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "UnionPacific": {
+     "last_tick_ms": 1797545309766,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "UnitedHealth": {
+     "last_tick_ms": 1797545310608,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "UnitedParcelService": {
+     "last_tick_ms": 1797545308670,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Verizon": {
+     "last_tick_ms": 1797545309452,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Visa": {
+     "last_tick_ms": 1797545308870,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "Walmart": {
+     "last_tick_ms": 1797545310091,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "WaltDisney": {
+     "last_tick_ms": 1797545309286,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "WellsFargo": {
+     "last_tick_ms": 1797545308913,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "XAGEUR": {
-     "last_tick_ms": 1797509296900,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310447,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "XAGUSD": {
-     "last_tick_ms": 1797509296929,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
-     "status": "FRESH"
-    },
-    "XALUSD": {
-     "last_tick_ms": 1797509287836,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310572,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "XAUAUD": {
-     "last_tick_ms": 1797509296801,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310547,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "XAUEUR": {
-     "last_tick_ms": 1797509296801,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310548,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "XAUUSD": {
-     "last_tick_ms": 1797509296800,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310551,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "XBRUSD": {
-     "last_tick_ms": 1797509294197,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
-     "status": "FRESH"
-    },
-    "XCUUSD": {
-     "last_tick_ms": 1797509296960,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545302840,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "XLMUSD": {
-     "last_tick_ms": 1797509295537,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310236,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "XNGUSD": {
-     "last_tick_ms": 1797509287208,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
-     "status": "FRESH"
-    },
-    "XNIUSD": {
-     "last_tick_ms": 1797509294644,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
-     "status": "FRESH"
-    },
-    "XPBUSD": {
-     "last_tick_ms": 1797509271801,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545289490,
+     "age_h": 0.55,
+     "open_age_h": 0.55,
      "status": "FRESH"
     },
     "XPDUSD": {
-     "last_tick_ms": 1797509296175,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310173,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "XPTUSD": {
-     "last_tick_ms": 1797509296927,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545310802,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "XTIUSD": {
-     "last_tick_ms": 1797509294321,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
-     "status": "FRESH"
-    },
-    "XZNUSD": {
-     "last_tick_ms": 1797509296183,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545308786,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     },
     "ZARJPY": {
-     "last_tick_ms": 1797509296965,
-     "age_h": 0.29,
-     "open_age_h": 0.29,
+     "last_tick_ms": 1797545304285,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
+     "status": "FRESH"
+    },
+    "eBay": {
+     "last_tick_ms": 1797545310482,
+     "age_h": 0.54,
+     "open_age_h": 0.54,
      "status": "FRESH"
     }
    },
-   "status": "FRESH",
-   "why": ""
+   "status": "STALE",
+   "why": "1 of 222 open symbol(s) have no tick within 2 h of their own session"
   }
  ]
 }
