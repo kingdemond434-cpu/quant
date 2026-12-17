@@ -1,14 +1,86 @@
 {
- "at": "2026-12-17T03:24:03.371087+00:00",
+ "at": "2026-12-17T03:38:16.219585+00:00",
  "partial": true,
- "phase": "panels",
+ "phase": "donated",
  "dry_run": false,
- "elapsed_s": 53.18,
+ "elapsed_s": 906.04,
  "objects": {
-  "admitted": 0
+  "admitted": 46
  },
  "donation": {
-  "status": "NOT_YET: the pass is past its panels"
+  "donated": 1,
+  "path": "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\mathlab\\discoveries_20261217_0333.json",
+  "refused_untradeable": 32,
+  "refusal_classes": {
+   "CONSTANT_LEAF": 7,
+   "NON_BAR_SERIES": 23,
+   "NO_TRADE_OPERATOR": 1,
+   "UNIT_ALGEBRA_OR_DEPTH": 1
+  },
+  "offered_rows": 1,
+  "refusals": [],
+  "already_donated_in_a_previous_pass": 13,
+  "ledger": {
+   "ledger": "v2"
+  },
+  "source": "mathlab",
+  "refused_unstamped": 0,
+  "refused_wrong_lane": 0,
+  "lane_refusals": [],
+  "blinded": {
+   "rows": 1,
+   "violations": 1,
+   "fields_stripped": 2
+  },
+  "spec_validator": {
+   "status": "APPLIED",
+   "judge": "sealed external_gauntlet.modifier_preflight",
+   "offered": 1,
+   "ok": 1
+  },
+  "dedup": {
+   "n_in": 1,
+   "already_judged": 0,
+   "in_batch": 0,
+   "unkeyed": 0,
+   "judged_set": "MEASURED",
+   "novelty": {
+    "n_in": 1,
+    "queue": 0,
+    "docket": 0,
+    "judged": 0,
+    "mutated": 0,
+    "n_out": 1,
+    "measured": true
+   },
+   "already_held": 0,
+   "mutated_to_unexplored": 0,
+   "n_out": 1,
+   "duplicate_share": 0.0
+  },
+  "failure_feedback": {
+   "source": "mathlab",
+   "n": 1,
+   "status": "MEASURED",
+   "dying": 0,
+   "reviving": 1,
+   "table_at": "2026-12-16T05:31:32+00:00",
+   "why": "ordered by the failure prior, dying structures last; nothing dropped"
+  },
+  "llm_stamped": 0,
+  "llm_unattributed": 0,
+  "prereg": {
+   "preregistered": 1,
+   "failed": 0,
+   "already": 0,
+   "reasons": {},
+   "failures": []
+  },
+  "registry_error": "OperationalError: database is locked",
+  "by_tradition": {
+   "stochastic_processes": 1
+  },
+  "status": "DONATED"
  },
  "completed_at": "2026-12-15T19:50:19.069958+00:00"
 }
