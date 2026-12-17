@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T20:20:57+00:00",
+ "at": "2026-12-17T21:03:34+00:00",
  "status": "MEASURED",
  "verdicts": {
   "status": "MEASURED",
@@ -113,11 +113,11 @@
   "status": "MEASURED",
   "counts": {
    "24h": 447,
-   "7d": 337833
+   "7d": 335254
   },
   "per_hour": {
    "24h": 18.625,
-   "7d": 2010.911
+   "7d": 1995.56
   }
  },
  "verdicts_per_hour": 1069.292,
@@ -131,20 +131,20 @@
  "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
  "eta_to_drain": {
   "status": "UNMEASURED",
-  "why": "JUDGE_COVERAGE.json: stale: 48.0h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
+  "why": "JUDGE_COVERAGE.json: stale: 48.7h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
   "missing_inputs": [
    "JUDGE_COVERAGE.json",
    "GAUNTLET_BACKPRESSURE.json"
   ],
-  "unmeasured_readings": 48,
+  "unmeasured_readings": 49,
   "unmeasured_since": "2026-12-15T22:28:52+00:00"
  },
- "workers_planned": 9,
+ "workers_planned": 15,
  "workers_last_sweep": "UNMEASURED",
  "cores_basis": "fixed_reservation",
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-17T20:20:12+00:00",
-  "pid": 38432
+  "started_at": "2026-12-17T21:03:01+00:00",
+  "pid": 18436
  }
 }
