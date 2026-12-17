@@ -1,18 +1,18 @@
 {
  "schema": "judge_calibration/v1",
- "generated_at": "2026-12-17T02:55:53+00:00",
- "built_at": "2026-12-17T02:55:53+00:00",
- "checked_at": "2026-12-17T02:55:53+00:00",
- "build_id": "da0ecbf5b1956fa6",
+ "generated_at": "2026-12-17T15:08:36+00:00",
+ "built_at": "2026-12-17T15:08:36+00:00",
+ "checked_at": "2026-12-17T15:08:36+00:00",
+ "build_id": "48a6a8b36605a552",
  "producer": "desks/mt5/research/judge_calibration.py",
  "cadence": {
   "recomputed": true,
-  "why": "forced",
+  "why": "18 clock(s) matured since the last build",
   "rule": "a clock matured since the last build, or the last build >= 7 days"
  },
  "inputs": {
   "lanes": {
-   "shadow_state.json": 11275,
+   "shadow_state.json": 11366,
    "qquant_shadow_state.json": 0,
    "scalp_shadow_state.json": 0
   },
@@ -31,26 +31,31 @@
   "known_by_date": "READ"
  },
  "summary": {
-  "matured_clocks": 367,
+  "matured_clocks": 375,
   "maturity_rule": "verdict-grade forward record: KILL / NEAR_MISS_KEPT / non-instant PROMOTION CANDIDATE, or n >= 20 over >= 14 days (kept iff exp_r > 0.05)",
-  "legacy_status_matured": 1955,
+  "legacy_status_matured": 3138,
   "near_miss_matured": 0,
   "threshold_move_directions_possible": [
    "higher"
   ],
-  "n_matured_joined": 367,
-  "n_matured_certified": 367,
-  "unjoined_matured": 0,
-  "immature_clocks_excluded": 10908,
-  "leaks": 239,
+  "n_matured_joined": 351,
+  "n_matured_certified": 375,
+  "unjoined_matured": 24,
+  "immature_clocks_excluded": 10991,
+  "leaks": 245,
   "false_kills": "UNMEASURED",
-  "measured_families": 10,
-  "forward_over_backtest_all": -0.0176,
-  "priors_published": 6,
-  "priors_rejected_lofo": 0,
-  "priors_reverted": 1,
+  "measured_families": 9,
+  "forward_over_backtest_all": -0.0397,
+  "forward_over_backtest_unseen_current": 0.7982,
+  "n_unseen_current": 3,
+  "n_retired_cohort": 253,
+  "n_forward_seen_by_certificate": 116,
+  "backtest_units": "backtest_edge = R per ACTIVE TRADE-DAY (gauntlet expected_value.ev); forward exp_r = R per TRADE; ratio understates multi-trade cells by trades/day",
+  "priors_published": 5,
+  "priors_rejected_lofo": 1,
+  "priors_reverted": 0,
   "threshold_moves": 1,
-  "provisional_certificates": 1600,
+  "provisional_certificates": 792,
   "control_families": [
    "clock_transition",
    "overnight_gap_decay"
@@ -62,8 +67,8 @@
    "NEAR_MISS_ENROLMENT.json",
    "POWER_CURE_CANDIDATES.json"
   ],
-  "near_miss_cells": 326,
-  "why": "0 of 326 rostered near-miss cell(s) holds a matured forward clock: the lane that enrolled them was deleted 2026-09-24 (research/shadow_admission.py authorized_runs), so no rejected cell is ever measured forward"
+  "near_miss_cells": 191,
+  "why": "0 of 191 rostered near-miss cell(s) holds a matured forward clock: the lane that enrolled them was deleted 2026-09-24 (research/shadow_admission.py authorized_runs), so no rejected cell is ever measured forward"
  },
  "decomposition": {
   "family": {
@@ -88,16 +93,16 @@
     "kept": 20,
     "kept_rate": 0.1105,
     "n_with_backtest": 181,
-    "forward_over_backtest": -0.0844,
+    "forward_over_backtest": -0.085,
     "mean_forward_r": -0.07715
    },
    "formula": {
-    "n": 121,
-    "kept": 88,
-    "kept_rate": 0.7273,
-    "n_with_backtest": 121,
-    "forward_over_backtest": 0.5099,
-    "mean_forward_r": 0.08551
+    "n": 132,
+    "kept": 90,
+    "kept_rate": 0.6818,
+    "n_with_backtest": 109,
+    "forward_over_backtest": 0.355,
+    "mean_forward_r": 0.0832
    },
    "macro_conditional": {
     "n": 29,
@@ -112,7 +117,7 @@
     "kept": 3,
     "kept_rate": 1.0,
     "n_with_backtest": 3,
-    "forward_over_backtest": 2.3658,
+    "forward_over_backtest": 2.8948,
     "mean_forward_r": 0.50408
    },
    "pca_residual": {
@@ -131,65 +136,73 @@
     "forward_over_backtest": -0.3487,
     "mean_forward_r": -0.28567
    },
-   "session_range_breakout": {
-    "n": 3,
-    "kept": 0,
-    "kept_rate": 0.0,
-    "n_with_backtest": 3,
-    "forward_over_backtest": 0.1791,
-    "mean_forward_r": 0.02805
-   },
    "spread_state": {
     "n": 5,
     "kept": 5,
     "kept_rate": 1.0,
-    "n_with_backtest": 5,
-    "forward_over_backtest": 2.1197,
+    "n_with_backtest": 4,
+    "forward_over_backtest": 2.1987,
     "mean_forward_r": 0.41546
    }
   },
   "margin_above_bar": {
-   "q1 [0.0000, 0.0396)": {
-    "n": 73,
-    "kept": 21,
-    "kept_rate": 0.2877,
-    "n_with_backtest": 73,
-    "forward_over_backtest": -0.0119,
-    "mean_forward_r": -0.00651
+   "UNMEASURED": {
+    "n": 24,
+    "kept": 24,
+    "kept_rate": 1.0,
+    "n_with_backtest": 0,
+    "forward_over_backtest": "UNMEASURED",
+    "mean_forward_r": 0.21828
    },
-   "q2 [0.0396, 0.0505)": {
-    "n": 73,
-    "kept": 12,
-    "kept_rate": 0.1644,
-    "n_with_backtest": 73,
-    "forward_over_backtest": -0.153,
-    "mean_forward_r": -0.09423
+   "q1 [0.0000, 0.0398)": {
+    "n": 70,
+    "kept": 17,
+    "kept_rate": 0.2429,
+    "n_with_backtest": 70,
+    "forward_over_backtest": -0.082,
+    "mean_forward_r": -0.04594
    },
-   "q3 [0.0505, 0.0526)": {
-    "n": 69,
+   "q2 [0.0398, 0.0501)": {
+    "n": 68,
+    "kept": 22,
+    "kept_rate": 0.3235,
+    "n_with_backtest": 68,
+    "forward_over_backtest": -0.0641,
+    "mean_forward_r": -0.03669
+   },
+   "q3 [0.0501, 0.0525)": {
+    "n": 66,
     "kept": 23,
-    "kept_rate": 0.3333,
-    "n_with_backtest": 69,
-    "forward_over_backtest": -0.0523,
-    "mean_forward_r": -0.03559
+    "kept_rate": 0.3485,
+    "n_with_backtest": 66,
+    "forward_over_backtest": -0.0594,
+    "mean_forward_r": -0.04064
+   },
+   "q4 [0.0525, 0.0526)": {
+    "n": 9,
+    "kept": 4,
+    "kept_rate": 0.4444,
+    "n_with_backtest": 9,
+    "forward_over_backtest": -0.0212,
+    "mean_forward_r": -0.01518
    },
    "q5 [>=0.0526]": {
-    "n": 152,
-    "kept": 72,
-    "kept_rate": 0.4737,
-    "n_with_backtest": 152,
-    "forward_over_backtest": 0.0667,
-    "mean_forward_r": 0.03893
+    "n": 138,
+    "kept": 40,
+    "kept_rate": 0.2899,
+    "n_with_backtest": 138,
+    "forward_over_backtest": -0.0006,
+    "mean_forward_r": -0.00036
    }
   },
   "cost_venue": {
    "MT5:FusionMarkets-Live|fill_hour": {
-    "n": 365,
-    "kept": 127,
-    "kept_rate": 0.3479,
-    "n_with_backtest": 365,
-    "forward_over_backtest": -0.0187,
-    "mean_forward_r": -0.01117
+    "n": 373,
+    "kept": 129,
+    "kept_rate": 0.3458,
+    "n_with_backtest": 349,
+    "forward_over_backtest": -0.041,
+    "mean_forward_r": -0.00945
    },
    "MT5:FusionMarkets-Live|pooled_median": {
     "n": 2,
@@ -202,54 +215,148 @@
   },
   "certificate_age": {
    "<30d": {
-    "n": 16,
-    "kept": 6,
-    "kept_rate": 0.375,
-    "n_with_backtest": 16,
-    "forward_over_backtest": 0.0173,
-    "mean_forward_r": 0.00366
+    "n": 5,
+    "kept": 4,
+    "kept_rate": 0.8,
+    "n_with_backtest": 5,
+    "forward_over_backtest": 0.3247,
+    "mean_forward_r": 0.10045
    },
    "<60d": {
-    "n": 22,
-    "kept": 10,
-    "kept_rate": 0.4545,
-    "n_with_backtest": 22,
-    "forward_over_backtest": -0.1479,
-    "mean_forward_r": -0.02698
+    "n": 14,
+    "kept": 4,
+    "kept_rate": 0.2857,
+    "n_with_backtest": 14,
+    "forward_over_backtest": -0.5741,
+    "mean_forward_r": -0.11643
    },
    "<7d": {
-    "n": 55,
-    "kept": 41,
-    "kept_rate": 0.7455,
-    "n_with_backtest": 55,
-    "forward_over_backtest": 0.74,
-    "mean_forward_r": 0.08778
+    "n": 98,
+    "kept": 65,
+    "kept_rate": 0.6633,
+    "n_with_backtest": 98,
+    "forward_over_backtest": 0.5275,
+    "mean_forward_r": 0.07902
    },
    ">=60d": {
-    "n": 274,
-    "kept": 71,
-    "kept_rate": 0.2591,
-    "n_with_backtest": 274,
-    "forward_over_backtest": -0.0396,
-    "mean_forward_r": -0.02987
+    "n": 234,
+    "kept": 33,
+    "kept_rate": 0.141,
+    "n_with_backtest": 234,
+    "forward_over_backtest": -0.0772,
+    "mean_forward_r": -0.06494
+   },
+   "UNMEASURED": {
+    "n": 24,
+    "kept": 24,
+    "kept_rate": 1.0,
+    "n_with_backtest": 0,
+    "forward_over_backtest": "UNMEASURED",
+    "mean_forward_r": 0.21828
+   }
+  },
+  "certificate_cohort": {
+   "current": {
+    "n": 122,
+    "kept": 89,
+    "kept_rate": 0.7295,
+    "n_with_backtest": 98,
+    "forward_over_backtest": 0.5275,
+    "mean_forward_r": 0.10641
+   },
+   "retired_on_rejudge": {
+    "n": 253,
+    "kept": 41,
+    "kept_rate": 0.1621,
+    "n_with_backtest": 253,
+    "forward_over_backtest": -0.0811,
+    "mean_forward_r": -0.06452
+   }
+  },
+  "forward_seen_by_certificate": {
+   "UNMEASURED": {
+    "n": 24,
+    "kept": 24,
+    "kept_rate": 1.0,
+    "n_with_backtest": 0,
+    "forward_over_backtest": "UNMEASURED",
+    "mean_forward_r": 0.21828
+   },
+   "seen_by_certificate": {
+    "n": 116,
+    "kept": 62,
+    "kept_rate": 0.5345,
+    "n_with_backtest": 116,
+    "forward_over_backtest": 0.1402,
+    "mean_forward_r": 0.03779
+   },
+   "unseen": {
+    "n": 235,
+    "kept": 44,
+    "kept_rate": 0.1872,
+    "n_with_backtest": 235,
+    "forward_over_backtest": -0.0702,
+    "mean_forward_r": -0.05516
+   }
+  },
+  "cohort_x_seen": {
+   "current|UNMEASURED": {
+    "n": 24,
+    "kept": 24,
+    "kept_rate": 1.0,
+    "n_with_backtest": 0,
+    "forward_over_backtest": "UNMEASURED",
+    "mean_forward_r": 0.21828
+   },
+   "current|seen_by_certificate": {
+    "n": 95,
+    "kept": 62,
+    "kept_rate": 0.6526,
+    "n_with_backtest": 95,
+    "forward_over_backtest": 0.5097,
+    "mean_forward_r": 0.07389
+   },
+   "current|unseen": {
+    "n": 3,
+    "kept": 3,
+    "kept_rate": 1.0,
+    "n_with_backtest": 3,
+    "forward_over_backtest": 0.7982,
+    "mean_forward_r": 0.24153
+   },
+   "retired_on_rejudge|seen_by_certificate": {
+    "n": 21,
+    "kept": 0,
+    "kept_rate": 0.0,
+    "n_with_backtest": 21,
+    "forward_over_backtest": -0.1506,
+    "mean_forward_r": -0.12552
+   },
+   "retired_on_rejudge|unseen": {
+    "n": 232,
+    "kept": 41,
+    "kept_rate": 0.1767,
+    "n_with_backtest": 232,
+    "forward_over_backtest": -0.0745,
+    "mean_forward_r": -0.059
    }
   },
   "duplicate_mechanism_cluster": {
    "1": {
-    "n": 128,
-    "kept": 68,
-    "kept_rate": 0.5312,
-    "n_with_backtest": 128,
-    "forward_over_backtest": 0.1076,
-    "mean_forward_r": 0.04832
+    "n": 105,
+    "kept": 45,
+    "kept_rate": 0.4286,
+    "n_with_backtest": 104,
+    "forward_over_backtest": 0.0291,
+    "mean_forward_r": 0.01903
    },
    "2-5": {
-    "n": 161,
-    "kept": 53,
-    "kept_rate": 0.3292,
-    "n_with_backtest": 161,
-    "forward_over_backtest": -0.0583,
-    "mean_forward_r": -0.03543
+    "n": 169,
+    "kept": 55,
+    "kept_rate": 0.3254,
+    "n_with_backtest": 169,
+    "forward_over_backtest": -0.0587,
+    "mean_forward_r": -0.03398
    },
    "6-20": {
     "n": 78,
@@ -258,13 +365,22 @@
     "n_with_backtest": 78,
     "forward_over_backtest": -0.0671,
     "mean_forward_r": -0.05606
+   },
+   ">20": {
+    "n": 23,
+    "kept": 23,
+    "kept_rate": 1.0,
+    "n_with_backtest": 0,
+    "forward_over_backtest": "UNMEASURED",
+    "mean_forward_r": 0.20768
    }
   },
+  "units": "backtest_edge = R per ACTIVE TRADE-DAY (gauntlet expected_value.ev); forward exp_r = R per TRADE; ratio understates multi-trade cells by trades/day",
   "rule": "pooled sum(forward)/sum(backtest) per bucket on clocks whose certificate edge >= 0.02R; kept = cleared the engine's promote bar"
  },
  "luck_line_study": {
   "status": "STUDY_ONLY_NOT_APPLIED",
-  "n_rows": 93,
+  "n_rows": 117,
   "holdout": "lockbox (reserved final calendar fraction)",
   "reps": 20000,
   "quantile": 0.95,
@@ -281,12 +397,12 @@
   "rules": {
    "sealed": {
     "passes": {
-     "n": 93,
-     "kept": 57,
-     "kept_rate": 0.6129,
-     "n_with_backtest": 93,
-     "forward_over_backtest": 0.3086,
-     "mean_forward_r": 0.04616
+     "n": 117,
+     "kept": 73,
+     "kept_rate": 0.6239,
+     "n_with_backtest": 117,
+     "forward_over_backtest": 0.347,
+     "mean_forward_r": 0.05655
     },
     "fails": {
      "n": 0,
@@ -300,41 +416,41 @@
    },
    "mc_measured": {
     "passes": {
-     "n": 84,
-     "kept": 53,
-     "kept_rate": 0.631,
-     "n_with_backtest": 84,
-     "forward_over_backtest": 0.3103,
-     "mean_forward_r": 0.04377
+     "n": 106,
+     "kept": 69,
+     "kept_rate": 0.6509,
+     "n_with_backtest": 106,
+     "forward_over_backtest": 0.4864,
+     "mean_forward_r": 0.07612
     },
     "fails": {
-     "n": 9,
+     "n": 11,
      "kept": 4,
-     "kept_rate": 0.4444,
-     "n_with_backtest": 9,
-     "forward_over_backtest": 0.2983,
-     "mean_forward_r": 0.06849
+     "kept_rate": 0.3636,
+     "n_with_backtest": 11,
+     "forward_over_backtest": -0.5864,
+     "mean_forward_r": -0.13204
     },
-    "kept_rate_separation": 0.1866
+    "kept_rate_separation": 0.2873
    },
    "mc_597": {
     "passes": {
-     "n": 84,
-     "kept": 53,
-     "kept_rate": 0.631,
-     "n_with_backtest": 84,
-     "forward_over_backtest": 0.3103,
-     "mean_forward_r": 0.04377
+     "n": 106,
+     "kept": 69,
+     "kept_rate": 0.6509,
+     "n_with_backtest": 106,
+     "forward_over_backtest": 0.4864,
+     "mean_forward_r": 0.07612
     },
     "fails": {
-     "n": 9,
+     "n": 11,
      "kept": 4,
-     "kept_rate": 0.4444,
-     "n_with_backtest": 9,
-     "forward_over_backtest": 0.2983,
-     "mean_forward_r": 0.06849
+     "kept_rate": 0.3636,
+     "n_with_backtest": 11,
+     "forward_over_backtest": -0.5864,
+     "mean_forward_r": -0.13204
     },
-    "kept_rate_separation": 0.1866
+    "kept_rate_separation": 0.2873
    }
   },
   "better_forward_calibrated": "mc_measured",
@@ -343,34 +459,33 @@
  "funnel": {
   "stage1_forward_entry": {
    "enrolment": {
-    "enrolled_ever": 60,
+    "enrolled_ever": 63,
     "active": 60,
-    "active_with_trades": 0,
+    "active_with_trades": 3,
     "matured": 0,
     "kept_forward": 0,
     "killed_forward": 0,
     "hit_rate": "UNMEASURED",
-    "stopped_without_verdict": 0,
+    "stopped_without_verdict": 3,
     "by_family_active": {
      "clock_transition": 2,
-     "entry_conditioned": 3,
-     "formula": 49,
+     "formula": 52,
      "joint_genome": 1,
      "monday_gap": 1,
      "overnight_gap_decay": 4
     },
     "by_stratum_active": {
-     "margin_top_decile": 21,
-     "mc_borderline": 39
+     "margin_top_decile": 22,
+     "mc_borderline": 38
     }
    },
    "pool": {
-    "roster_rejected": 342,
+    "roster_rejected": 137,
     "top_decile_k": 40,
-    "pool": 133,
+    "pool": 84,
     "pool_by_stratum": {
      "margin_top_decile": 40,
-     "mc_borderline": 93
+     "mc_borderline": 44
     }
    },
    "matured_in_calibration": 0,
@@ -378,103 +493,103 @@
    "hit_rate": "UNMEASURED"
   },
   "stage2_capital_earned": {
-   "probe_tier_live": 14,
-   "probe_tier_cut": 244,
-   "allocator_probes_live": 17,
+   "probe_tier_live": 15,
+   "probe_tier_cut": 258,
+   "allocator_probes_live": 2,
    "scaled_graduated": 0,
-   "floor_demoted_ftmo": 63,
-   "floor_demoted_e8": 82
+   "floor_demoted_ftmo": 86,
+   "floor_demoted_e8": 120
   }
  },
  "per_gate": {
   "in_sample_screen": {
    "bar": null,
-   "certified_matured": 367,
+   "certified_matured": 375,
    "leaks_narrowest_here": 0,
-   "rejections_ledger": 1233507,
+   "rejections_ledger": 1237748,
    "false_kills": {
     "status": "UNMEASURED",
-    "why": "0 of 326 rostered near-miss cell(s) holds a matured forward clock: the lane that enrolled them was deleted 2026-09-24 (research/shadow_admission.py authorized_runs), so no rejected cell is ever measured forward"
+    "why": "0 of 191 rostered near-miss cell(s) holds a matured forward clock: the lane that enrolled them was deleted 2026-09-24 (research/shadow_admission.py authorized_runs), so no rejected cell is ever measured forward"
    }
   },
   "deflated_sharpe": {
    "bar": 0.95,
-   "certified_matured": 367,
-   "leaks_narrowest_here": 239,
-   "rejections_ledger": 146290,
+   "certified_matured": 375,
+   "leaks_narrowest_here": 245,
+   "rejections_ledger": 147119,
    "false_kills": {
     "status": "UNMEASURED",
-    "why": "0 of 326 rostered near-miss cell(s) holds a matured forward clock: the lane that enrolled them was deleted 2026-09-24 (research/shadow_admission.py authorized_runs), so no rejected cell is ever measured forward"
+    "why": "0 of 191 rostered near-miss cell(s) holds a matured forward clock: the lane that enrolled them was deleted 2026-09-24 (research/shadow_admission.py authorized_runs), so no rejected cell is ever measured forward"
    }
   },
   "pbo": {
    "bar": 0.5,
-   "certified_matured": 367,
+   "certified_matured": 375,
    "leaks_narrowest_here": 0,
    "rejections_ledger": 0,
    "false_kills": {
     "status": "UNMEASURED",
-    "why": "0 of 326 rostered near-miss cell(s) holds a matured forward clock: the lane that enrolled them was deleted 2026-09-24 (research/shadow_admission.py authorized_runs), so no rejected cell is ever measured forward"
+    "why": "0 of 191 rostered near-miss cell(s) holds a matured forward clock: the lane that enrolled them was deleted 2026-09-24 (research/shadow_admission.py authorized_runs), so no rejected cell is ever measured forward"
    }
   },
   "reality_check_spa": {
    "bar": 0.05,
-   "certified_matured": 367,
+   "certified_matured": 375,
    "leaks_narrowest_here": 0,
-   "rejections_ledger": 174,
+   "rejections_ledger": 188,
    "false_kills": {
     "status": "UNMEASURED",
-    "why": "0 of 326 rostered near-miss cell(s) holds a matured forward clock: the lane that enrolled them was deleted 2026-09-24 (research/shadow_admission.py authorized_runs), so no rejected cell is ever measured forward"
+    "why": "0 of 191 rostered near-miss cell(s) holds a matured forward clock: the lane that enrolled them was deleted 2026-09-24 (research/shadow_admission.py authorized_runs), so no rejected cell is ever measured forward"
    }
   },
   "cpcv": {
    "bar": 0.0,
-   "certified_matured": 367,
+   "certified_matured": 375,
    "leaks_narrowest_here": 0,
-   "rejections_ledger": 2742,
+   "rejections_ledger": 3194,
    "false_kills": {
     "status": "UNMEASURED",
-    "why": "0 of 326 rostered near-miss cell(s) holds a matured forward clock: the lane that enrolled them was deleted 2026-09-24 (research/shadow_admission.py authorized_runs), so no rejected cell is ever measured forward"
+    "why": "0 of 191 rostered near-miss cell(s) holds a matured forward clock: the lane that enrolled them was deleted 2026-09-24 (research/shadow_admission.py authorized_runs), so no rejected cell is ever measured forward"
    }
   },
   "walk_forward": {
    "bar": 0.0,
-   "certified_matured": 367,
+   "certified_matured": 375,
    "leaks_narrowest_here": 0,
    "rejections_ledger": 458,
    "false_kills": {
     "status": "UNMEASURED",
-    "why": "0 of 326 rostered near-miss cell(s) holds a matured forward clock: the lane that enrolled them was deleted 2026-09-24 (research/shadow_admission.py authorized_runs), so no rejected cell is ever measured forward"
+    "why": "0 of 191 rostered near-miss cell(s) holds a matured forward clock: the lane that enrolled them was deleted 2026-09-24 (research/shadow_admission.py authorized_runs), so no rejected cell is ever measured forward"
    }
   },
   "stress_costs": {
    "bar": 0.0,
-   "certified_matured": 367,
+   "certified_matured": 375,
    "leaks_narrowest_here": 0,
-   "rejections_ledger": 6469,
+   "rejections_ledger": 6509,
    "false_kills": {
     "status": "UNMEASURED",
-    "why": "0 of 326 rostered near-miss cell(s) holds a matured forward clock: the lane that enrolled them was deleted 2026-09-24 (research/shadow_admission.py authorized_runs), so no rejected cell is ever measured forward"
+    "why": "0 of 191 rostered near-miss cell(s) holds a matured forward clock: the lane that enrolled them was deleted 2026-09-24 (research/shadow_admission.py authorized_runs), so no rejected cell is ever measured forward"
    }
   },
   "lockbox": {
    "bar": 0.0,
-   "certified_matured": 367,
+   "certified_matured": 375,
    "leaks_narrowest_here": 0,
-   "rejections_ledger": 7411,
+   "rejections_ledger": 7541,
    "false_kills": {
     "status": "UNMEASURED",
-    "why": "0 of 326 rostered near-miss cell(s) holds a matured forward clock: the lane that enrolled them was deleted 2026-09-24 (research/shadow_admission.py authorized_runs), so no rejected cell is ever measured forward"
+    "why": "0 of 191 rostered near-miss cell(s) holds a matured forward clock: the lane that enrolled them was deleted 2026-09-24 (research/shadow_admission.py authorized_runs), so no rejected cell is ever measured forward"
    }
   },
   "expected_value": {
    "bar": 0.0,
-   "certified_matured": 367,
+   "certified_matured": 375,
    "leaks_narrowest_here": 0,
    "rejections_ledger": 0,
    "false_kills": {
     "status": "UNMEASURED",
-    "why": "0 of 326 rostered near-miss cell(s) holds a matured forward clock: the lane that enrolled them was deleted 2026-09-24 (research/shadow_admission.py authorized_runs), so no rejected cell is ever measured forward"
+    "why": "0 of 191 rostered near-miss cell(s) holds a matured forward clock: the lane that enrolled them was deleted 2026-09-24 (research/shadow_admission.py authorized_runs), so no rejected cell is ever measured forward"
    }
   }
  },
@@ -490,7 +605,7 @@
     "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
    },
    "certificate_status": "PROVISIONAL",
-   "certificates": 195,
+   "certificates": 9,
    "matured": 1,
    "kept": 1,
    "leaks": 0,
@@ -499,7 +614,7 @@
    "prior": {
     "n_clocks": 1,
     "forward_over_backtest": 0.5068,
-    "pool_without_family": -0.0185,
+    "pool_without_family": -0.0406,
     "prior_before": null,
     "control": false,
     "forward_error_before": 0.028103,
@@ -559,7 +674,7 @@
     "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
    },
    "certificate_status": "PROVISIONAL",
-   "certificates": 12,
+   "certificates": 8,
    "matured": 0,
    "kept": 0,
    "leaks": 0,
@@ -618,7 +733,7 @@
     "status": "NOT_APPLICABLE"
    },
    "certificate_status": "STANDING",
-   "certificates": 2222,
+   "certificates": 1868,
    "matured": 14,
    "kept": 10,
    "leaks": 4,
@@ -627,13 +742,13 @@
    "prior": {
     "n_clocks": 14,
     "forward_over_backtest": 0.3331,
-    "pool_without_family": -0.0237,
+    "pool_without_family": -0.0464,
     "prior_before": null,
     "control": true,
     "forward_error_before": 0.039375,
-    "fitted": 0.2392,
+    "fitted": 0.2333,
     "validation": {
-     "loo_sq_error_prior": 0.013881,
+     "loo_sq_error_prior": 0.014064,
      "loo_sq_error_no_prior": 0.039375,
      "beats_no_prior": true
     },
@@ -752,153 +867,35 @@
     "providers": [
      "_bars"
     ],
-    "at": "2026-12-16T05:30:09+00:00",
+    "at": "2026-12-17T09:29:06+00:00",
     "basis": "scripts/check_known_by_date.py",
-    "why": "fence clear, but forward leak rate 0.89 on 181 matured clocks vs price-only 0.30: the declared lag does not prove the point-in-time join"
+    "why": "fence clear, but forward leak rate 0.89 on 181 matured clocks vs price-only 0.33: the declared lag does not prove the point-in-time join"
    },
    "certificate_status": "PROVISIONAL",
-   "certificates": 469,
+   "certificates": 299,
    "matured": 181,
    "kept": 20,
    "leaks": 161,
    "leak_rate": 0.8895,
-   "forward_over_backtest": -0.0844,
+   "forward_over_backtest": -0.085,
    "prior": {
     "n_clocks": 181,
-    "forward_over_backtest": -0.0844,
-    "pool_without_family": 0.1825,
-    "prior_before": -0.0433,
+    "forward_over_backtest": -0.085,
+    "pool_without_family": 0.1045,
+    "prior_before": -0.0773,
     "control": false,
-    "forward_error_before": 0.054734,
-    "fitted": -0.0773,
+    "forward_error_before": 0.054708,
+    "fitted": -0.0799,
     "validation": {
-     "loo_sq_error_prior": 0.054275,
-     "loo_sq_error_no_prior": 1.08726,
+     "loo_sq_error_prior": 0.05519,
+     "loo_sq_error_no_prior": 1.068801,
      "beats_no_prior": true
     },
     "published": true,
-    "prior": -0.0773,
+    "prior": -0.0799,
     "status": "PUBLISHED",
     "side": "below_1",
-    "forward_error_after": 0.054275
-   },
-   "thresholds": {
-    "in_sample_screen": {
-     "before": null,
-     "after": null
-    },
-    "deflated_sharpe": {
-     "before": 0.95,
-     "after": 1.0
-    },
-    "pbo": {
-     "before": 0.5,
-     "after": 0.5
-    },
-    "reality_check_spa": {
-     "before": 0.05,
-     "after": 0.05
-    },
-    "cpcv": {
-     "before": 0.0,
-     "after": 0.0
-    },
-    "walk_forward": {
-     "before": 0.0,
-     "after": 0.0
-    },
-    "stress_costs": {
-     "before": 0.0,
-     "after": 0.0
-    },
-    "lockbox": {
-     "before": 0.0,
-     "after": 0.0
-    },
-    "expected_value": {
-     "before": 0.0,
-     "after": 0.0
-    }
-   }
-  },
-  "dav_range_filter_adx": {
-   "information": {
-    "information_class": "price_only",
-    "axis_information_source": "price_only",
-    "join": false
-   },
-   "pit_join_audit": {
-    "status": "NOT_APPLICABLE"
-   },
-   "certificate_status": "STANDING",
-   "certificates": 1,
-   "matured": 0,
-   "kept": 0,
-   "leaks": 0,
-   "leak_rate": "UNMEASURED",
-   "forward_over_backtest": "UNMEASURED",
-   "prior": {
-    "status": "UNMEASURED",
-    "why": "no matured clock with a backtest edge"
-   },
-   "thresholds": {
-    "in_sample_screen": {
-     "before": null,
-     "after": null
-    },
-    "deflated_sharpe": {
-     "before": 0.95,
-     "after": 1.0
-    },
-    "pbo": {
-     "before": 0.5,
-     "after": 0.5
-    },
-    "reality_check_spa": {
-     "before": 0.05,
-     "after": 0.05
-    },
-    "cpcv": {
-     "before": 0.0,
-     "after": 0.0
-    },
-    "walk_forward": {
-     "before": 0.0,
-     "after": 0.0
-    },
-    "stress_costs": {
-     "before": 0.0,
-     "after": 0.0
-    },
-    "lockbox": {
-     "before": 0.0,
-     "after": 0.0
-    },
-    "expected_value": {
-     "before": 0.0,
-     "after": 0.0
-    }
-   }
-  },
-  "dav_supertrend_trail": {
-   "information": {
-    "information_class": "price_only",
-    "axis_information_source": "UNKNOWN",
-    "join": false
-   },
-   "pit_join_audit": {
-    "status": "NOT_APPLICABLE"
-   },
-   "certificate_status": "STANDING",
-   "certificates": 1,
-   "matured": 0,
-   "kept": 0,
-   "leaks": 0,
-   "leak_rate": "UNMEASURED",
-   "forward_over_backtest": "UNMEASURED",
-   "prior": {
-    "status": "UNMEASURED",
-    "why": "no matured clock with a backtest edge"
+    "forward_error_after": 0.05519
    },
    "thresholds": {
     "in_sample_screen": {
@@ -1136,7 +1133,7 @@
     "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
    },
    "certificate_status": "PROVISIONAL",
-   "certificates": 667,
+   "certificates": 354,
    "matured": 0,
    "kept": 0,
    "leaks": 0,
@@ -1195,7 +1192,7 @@
     "status": "NOT_APPLICABLE"
    },
    "certificate_status": "STANDING",
-   "certificates": 16,
+   "certificates": 5,
    "matured": 0,
    "kept": 0,
    "leaks": 0,
@@ -1314,30 +1311,30 @@
     "status": "NOT_APPLICABLE"
    },
    "certificate_status": "STANDING",
-   "certificates": 13582,
-   "matured": 121,
-   "kept": 88,
-   "leaks": 33,
-   "leak_rate": 0.2727,
-   "forward_over_backtest": 0.5099,
+   "certificates": 7700,
+   "matured": 132,
+   "kept": 90,
+   "leaks": 42,
+   "leak_rate": 0.3182,
+   "forward_over_backtest": 0.355,
    "prior": {
-    "n_clocks": 121,
-    "forward_over_backtest": 0.5099,
-    "pool_without_family": -0.0711,
-    "prior_before": null,
+    "n_clocks": 109,
+    "forward_over_backtest": 0.355,
+    "pool_without_family": -0.0745,
+    "prior_before": 0.4868,
     "control": false,
-    "forward_error_before": 0.044605,
-    "fitted": 0.4868,
+    "forward_error_before": 0.035782,
+    "fitted": 0.3361,
     "validation": {
-     "loo_sq_error_prior": 0.037009,
-     "loo_sq_error_no_prior": 0.044605,
+     "loo_sq_error_prior": 0.03598,
+     "loo_sq_error_no_prior": 0.047722,
      "beats_no_prior": true
     },
     "published": true,
-    "prior": 0.4868,
+    "prior": 0.3361,
     "status": "PUBLISHED",
     "side": "below_1",
-    "forward_error_after": 0.037009
+    "forward_error_after": 0.03598
    },
    "thresholds": {
     "in_sample_screen": {
@@ -1388,7 +1385,7 @@
     "status": "NOT_APPLICABLE"
    },
    "certificate_status": "STANDING",
-   "certificates": 2,
+   "certificates": 1,
    "matured": 0,
    "kept": 0,
    "leaks": 0,
@@ -1447,7 +1444,7 @@
     "status": "NOT_APPLICABLE"
    },
    "certificate_status": "STANDING",
-   "certificates": 46,
+   "certificates": 45,
    "matured": 0,
    "kept": 0,
    "leaks": 0,
@@ -1506,7 +1503,7 @@
     "status": "NOT_APPLICABLE"
    },
    "certificate_status": "STANDING",
-   "certificates": 4,
+   "certificates": 2,
    "matured": 0,
    "kept": 0,
    "leaks": 0,
@@ -1626,12 +1623,12 @@
     "providers": [
      "_macro_series"
     ],
-    "at": "2026-12-16T05:30:09+00:00",
+    "at": "2026-12-17T09:29:06+00:00",
     "basis": "scripts/check_known_by_date.py",
-    "why": "fence clear, but forward leak rate 1.00 on 29 matured clocks vs price-only 0.30: the declared lag does not prove the point-in-time join"
+    "why": "fence clear, but forward leak rate 1.00 on 29 matured clocks vs price-only 0.33: the declared lag does not prove the point-in-time join"
    },
    "certificate_status": "PROVISIONAL",
-   "certificates": 152,
+   "certificates": 34,
    "matured": 29,
    "kept": 0,
    "leaks": 29,
@@ -1640,21 +1637,21 @@
    "prior": {
     "n_clocks": 29,
     "forward_over_backtest": -0.1903,
-    "pool_without_family": 0.0013,
-    "prior_before": -0.2811,
+    "pool_without_family": -0.0228,
+    "prior_before": -0.1621,
     "control": false,
-    "forward_error_before": 0.018189,
-    "fitted": -0.1621,
+    "forward_error_before": 0.01391,
+    "fitted": -0.1657,
     "validation": {
-     "loo_sq_error_prior": 0.014714,
+     "loo_sq_error_prior": 0.014579,
      "loo_sq_error_no_prior": 0.899332,
      "beats_no_prior": true
     },
     "published": true,
-    "prior": -0.1621,
+    "prior": -0.1657,
     "status": "PUBLISHED",
     "side": "below_1",
-    "forward_error_after": 0.014714
+    "forward_error_after": 0.014579
    },
    "thresholds": {
     "in_sample_screen": {
@@ -1705,7 +1702,7 @@
     "status": "NOT_APPLICABLE"
    },
    "certificate_status": "STANDING",
-   "certificates": 368,
+   "certificates": 159,
    "matured": 0,
    "kept": 0,
    "leaks": 0,
@@ -1764,7 +1761,7 @@
     "status": "NOT_APPLICABLE"
    },
    "certificate_status": "STANDING",
-   "certificates": 76,
+   "certificates": 10,
    "matured": 0,
    "kept": 0,
    "leaks": 0,
@@ -1991,65 +1988,6 @@
     }
    }
   },
-  "overnight_drift": {
-   "information": {
-    "information_class": "price_only",
-    "axis_information_source": "price_only",
-    "join": false
-   },
-   "pit_join_audit": {
-    "status": "NOT_APPLICABLE"
-   },
-   "certificate_status": "STANDING",
-   "certificates": 1,
-   "matured": 0,
-   "kept": 0,
-   "leaks": 0,
-   "leak_rate": "UNMEASURED",
-   "forward_over_backtest": "UNMEASURED",
-   "prior": {
-    "status": "UNMEASURED",
-    "why": "no matured clock with a backtest edge"
-   },
-   "thresholds": {
-    "in_sample_screen": {
-     "before": null,
-     "after": null
-    },
-    "deflated_sharpe": {
-     "before": 0.95,
-     "after": 1.0
-    },
-    "pbo": {
-     "before": 0.5,
-     "after": 0.5
-    },
-    "reality_check_spa": {
-     "before": 0.05,
-     "after": 0.05
-    },
-    "cpcv": {
-     "before": 0.0,
-     "after": 0.0
-    },
-    "walk_forward": {
-     "before": 0.0,
-     "after": 0.0
-    },
-    "stress_costs": {
-     "before": 0.0,
-     "after": 0.0
-    },
-    "lockbox": {
-     "before": 0.0,
-     "after": 0.0
-    },
-    "expected_value": {
-     "before": 0.0,
-     "after": 0.0
-    }
-   }
-  },
   "overnight_gap_decay": {
    "information": {
     "information_class": "price_only",
@@ -2060,30 +1998,30 @@
     "status": "NOT_APPLICABLE"
    },
    "certificate_status": "STANDING",
-   "certificates": 479,
+   "certificates": 262,
    "matured": 3,
    "kept": 3,
    "leaks": 0,
    "leak_rate": 0.0,
-   "forward_over_backtest": 2.3658,
+   "forward_over_backtest": 2.8948,
    "prior": {
     "n_clocks": 3,
-    "forward_over_backtest": 2.3658,
-    "pool_without_family": -0.0246,
+    "forward_over_backtest": 2.8948,
+    "pool_without_family": -0.0469,
     "prior_before": null,
     "control": true,
-    "forward_error_before": 0.086245,
-    "fitted": 0.8718,
+    "forward_error_before": 0.113176,
+    "fitted": 1.0563,
     "validation": {
-     "loo_sq_error_prior": 0.134471,
-     "loo_sq_error_no_prior": 0.086245,
+     "loo_sq_error_prior": 0.137654,
+     "loo_sq_error_no_prior": 0.113176,
      "beats_no_prior": false
     },
     "published": false,
     "prior": null,
     "status": "CONTROL",
     "why": "held unchanged this week as a control",
-    "forward_error_after": 0.086245
+    "forward_error_after": 0.113176
    },
    "thresholds": {
     "in_sample_screen": {
@@ -2135,11 +2073,11 @@
     "providers": [
      "_bars"
     ],
-    "at": "2026-12-16T05:30:09+00:00",
+    "at": "2026-12-17T09:29:06+00:00",
     "basis": "scripts/check_known_by_date.py"
    },
    "certificate_status": "STANDING",
-   "certificates": 16,
+   "certificates": 6,
    "matured": 6,
    "kept": 1,
    "leaks": 5,
@@ -2148,21 +2086,21 @@
    "prior": {
     "n_clocks": 6,
     "forward_over_backtest": -0.0227,
-    "pool_without_family": -0.0176,
-    "prior_before": 0.1564,
+    "pool_without_family": -0.04,
+    "prior_before": -0.0203,
     "control": false,
-    "forward_error_before": 0.03083,
-    "fitted": -0.0203,
+    "forward_error_before": 0.019235,
+    "fitted": -0.0306,
     "validation": {
-     "loo_sq_error_prior": 0.023637,
+     "loo_sq_error_prior": 0.02368,
      "loo_sq_error_no_prior": 0.403704,
      "beats_no_prior": true
     },
     "published": true,
-    "prior": -0.0203,
+    "prior": -0.0306,
     "status": "PUBLISHED",
     "side": "below_1",
-    "forward_error_after": 0.023637
+    "forward_error_after": 0.02368
    },
    "thresholds": {
     "in_sample_screen": {
@@ -2213,7 +2151,7 @@
     "status": "NOT_APPLICABLE"
    },
    "certificate_status": "STANDING",
-   "certificates": 5,
+   "certificates": 4,
    "matured": 4,
    "kept": 0,
    "leaks": 4,
@@ -2222,21 +2160,21 @@
    "prior": {
     "n_clocks": 4,
     "forward_over_backtest": -0.3487,
-    "pool_without_family": -0.0127,
-    "prior_before": -0.0619,
+    "pool_without_family": -0.035,
+    "prior_before": -0.162,
     "control": false,
-    "forward_error_before": 0.158828,
-    "fitted": -0.162,
+    "forward_error_before": 0.13816,
+    "fitted": -0.1744,
     "validation": {
-     "loo_sq_error_prior": 0.163536,
+     "loo_sq_error_prior": 0.16176,
      "loo_sq_error_no_prior": 1.246221,
      "beats_no_prior": true
     },
     "published": true,
-    "prior": -0.162,
+    "prior": -0.1744,
     "status": "PUBLISHED",
     "side": "below_1",
-    "forward_error_after": 0.163536
+    "forward_error_after": 0.16176
    },
    "thresholds": {
     "in_sample_screen": {
@@ -2288,11 +2226,11 @@
     "providers": [
      "_bars"
     ],
-    "at": "2026-12-16T05:30:09+00:00",
+    "at": "2026-12-17T09:29:06+00:00",
     "basis": "scripts/check_known_by_date.py"
    },
    "certificate_status": "STANDING",
-   "certificates": 5,
+   "certificates": 3,
    "matured": 0,
    "kept": 0,
    "leaks": 0,
@@ -2352,29 +2290,14 @@
    },
    "certificate_status": "STANDING",
    "certificates": 44,
-   "matured": 3,
+   "matured": 0,
    "kept": 0,
-   "leaks": 3,
-   "leak_rate": 1.0,
-   "forward_over_backtest": 0.1791,
+   "leaks": 0,
+   "leak_rate": "UNMEASURED",
+   "forward_over_backtest": "UNMEASURED",
    "prior": {
-    "n_clocks": 3,
-    "forward_over_backtest": 0.1791,
-    "pool_without_family": -0.0181,
-    "prior_before": null,
-    "control": false,
-    "forward_error_before": 0.016907,
-    "fitted": 0.0559,
-    "validation": {
-     "loo_sq_error_prior": 0.000791,
-     "loo_sq_error_no_prior": 0.016907,
-     "beats_no_prior": true
-    },
-    "published": true,
-    "prior": 0.0559,
-    "status": "PUBLISHED",
-    "side": "below_1",
-    "forward_error_after": 0.000791
+    "status": "UNMEASURED",
+    "why": "no matured clock with a backtest edge"
    },
    "thresholds": {
     "in_sample_screen": {
@@ -2426,24 +2349,30 @@
     "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
    },
    "certificate_status": "PROVISIONAL",
-   "certificates": 48,
+   "certificates": 23,
    "matured": 5,
    "kept": 5,
    "leaks": 0,
    "leak_rate": 0.0,
-   "forward_over_backtest": 2.1197,
+   "forward_over_backtest": 2.1987,
    "prior": {
-    "n_clocks": 5,
-    "forward_over_backtest": 2.1197,
-    "pool_without_family": -0.0272,
-    "prior_before": 0.2393,
+    "n_clocks": 4,
+    "forward_over_backtest": 2.1987,
+    "pool_without_family": -0.0474,
+    "prior_before": null,
     "control": false,
-    "forward_error_before": 0.139974,
+    "forward_error_before": 0.052571,
+    "fitted": 0.9509,
+    "validation": {
+     "loo_sq_error_prior": 0.070296,
+     "loo_sq_error_no_prior": 0.052571,
+     "beats_no_prior": false
+    },
     "published": false,
     "prior": null,
-    "status": "REVERTED",
-    "why": "worse than no prior on 4 clock(s) matured since it was published; evidence kept in the history",
-    "forward_error_after": 0.057971
+    "status": "REJECTED_LOFO",
+    "why": "leave-one-out error is worse than no prior: not published",
+    "forward_error_after": 0.052571
    },
    "thresholds": {
     "in_sample_screen": {
@@ -2495,7 +2424,7 @@
     "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
    },
    "certificate_status": "PROVISIONAL",
-   "certificates": 1,
+   "certificates": 2,
    "matured": 0,
    "kept": 0,
    "leaks": 0,
@@ -2555,7 +2484,7 @@
     "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
    },
    "certificate_status": "PROVISIONAL",
-   "certificates": 6,
+   "certificates": 13,
    "matured": 0,
    "kept": 0,
    "leaks": 0,
@@ -2614,7 +2543,7 @@
     "status": "NOT_APPLICABLE"
    },
    "certificate_status": "STANDING",
-   "certificates": 3,
+   "certificates": 2,
    "matured": 0,
    "kept": 0,
    "leaks": 0,
@@ -2669,7 +2598,7 @@
    "before": null,
    "after": null,
    "direction": "higher",
-   "n_rows": 367,
+   "n_rows": 351,
    "loosening": {
     "status": "UNMEASURED",
     "why": "no rejected cell holds a matured forward clock: loosening needs forward outcomes on cells this gate killed (the false-kill input)"
@@ -2682,47 +2611,47 @@
    "before": 0.95,
    "after": 1.0,
    "direction": "higher",
-   "n_rows": 367,
+   "n_rows": 351,
    "loosening": {
     "status": "UNMEASURED",
     "why": "no rejected cell holds a matured forward clock: loosening needs forward outcomes on cells this gate killed (the false-kill input)"
    },
    "candidates": [
-    0.9503,
-    0.9697,
-    0.9878,
+    0.9509,
+    0.9718,
+    0.9898,
     0.9962,
     1.0
    ],
-   "error_before": 239,
-   "lofo_error_before": 239,
-   "lofo_error_after": 136,
+   "error_before": 245,
+   "lofo_error_before": 245,
+   "lofo_error_after": 222,
    "move": "TIGHTEN",
-   "error_after": 136,
+   "error_after": 164,
    "missed_growth": {
-    "keepers_rejected": 56,
-    "forward_r_per_trade_forgone": 9.694183
+    "keepers_rejected": 66,
+    "forward_r_per_trade_forgone": 10.685986
    }
   },
   "pbo": {
    "before": 0.5,
    "after": 0.5,
    "direction": "lower",
-   "n_rows": 367,
+   "n_rows": 351,
    "loosening": {
     "status": "UNMEASURED",
     "why": "no rejected cell holds a matured forward clock: loosening needs forward outcomes on cells this gate killed (the false-kill input)"
    },
    "candidates": [
     0.0,
-    0.0002,
-    0.0003,
-    0.0004,
-    0.0123
+    0.0008,
+    0.0048,
+    0.0086,
+    0.0278
    ],
-   "error_before": 239,
-   "lofo_error_before": 239,
-   "lofo_error_after": 239,
+   "error_before": 245,
+   "lofo_error_before": 245,
+   "lofo_error_after": 253,
    "move": "NONE",
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -2730,20 +2659,21 @@
    "before": 0.05,
    "after": 0.05,
    "direction": "lower",
-   "n_rows": 367,
+   "n_rows": 351,
    "loosening": {
     "status": "UNMEASURED",
     "why": "no rejected cell holds a matured forward clock: loosening needs forward outcomes on cells this gate killed (the false-kill input)"
    },
    "candidates": [
     0.0,
-    0.001,
     0.002,
-    0.006
+    0.004,
+    0.005,
+    0.022
    ],
-   "error_before": 239,
-   "lofo_error_before": 239,
-   "lofo_error_after": 239,
+   "error_before": 245,
+   "lofo_error_before": 245,
+   "lofo_error_after": 254,
    "move": "NONE",
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -2751,21 +2681,21 @@
    "before": 0.0,
    "after": 0.0,
    "direction": "higher",
-   "n_rows": 367,
+   "n_rows": 351,
    "loosening": {
     "status": "UNMEASURED",
     "why": "no rejected cell holds a matured forward clock: loosening needs forward outcomes on cells this gate killed (the false-kill input)"
    },
    "candidates": [
-    0.1202,
+    0.1211,
     0.4142,
-    0.4785,
-    0.5624,
+    0.4818,
+    0.5634,
     1.0708
    ],
-   "error_before": 239,
-   "lofo_error_before": 239,
-   "lofo_error_after": 270,
+   "error_before": 245,
+   "lofo_error_before": 245,
+   "lofo_error_after": 248,
    "move": "NONE",
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -2773,21 +2703,21 @@
    "before": 0.0,
    "after": 0.0,
    "direction": "higher",
-   "n_rows": 367,
+   "n_rows": 351,
    "loosening": {
     "status": "UNMEASURED",
     "why": "no rejected cell holds a matured forward clock: loosening needs forward outcomes on cells this gate killed (the false-kill input)"
    },
    "candidates": [
-    0.1041,
-    0.4146,
-    0.4974,
-    0.5906,
+    0.1068,
+    0.4326,
+    0.5118,
+    0.5976,
     0.9701
    ],
-   "error_before": 239,
-   "lofo_error_before": 239,
-   "lofo_error_after": 270,
+   "error_before": 245,
+   "lofo_error_before": 245,
+   "lofo_error_after": 248,
    "move": "NONE",
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -2795,21 +2725,21 @@
    "before": 0.0,
    "after": 0.0,
    "direction": "higher",
-   "n_rows": 367,
+   "n_rows": 351,
    "loosening": {
     "status": "UNMEASURED",
     "why": "no rejected cell holds a matured forward clock: loosening needs forward outcomes on cells this gate killed (the false-kill input)"
    },
    "candidates": [
     0.0002,
-    0.2082,
-    0.5496,
-    0.7795,
+    0.2198,
+    0.5648,
+    0.7912,
     1.7872
    ],
-   "error_before": 239,
-   "lofo_error_before": 239,
-   "lofo_error_after": 269,
+   "error_before": 245,
+   "lofo_error_before": 245,
+   "lofo_error_after": 247,
    "move": "NONE",
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -2817,21 +2747,21 @@
    "before": 0.0,
    "after": 0.0,
    "direction": "higher",
-   "n_rows": 367,
+   "n_rows": 351,
    "loosening": {
     "status": "UNMEASURED",
     "why": "no rejected cell holds a matured forward clock: loosening needs forward outcomes on cells this gate killed (the false-kill input)"
    },
    "candidates": [
     0.0783,
-    0.4146,
-    0.5014,
-    0.5897,
+    0.4113,
+    0.5061,
+    0.5935,
     0.9701
    ],
-   "error_before": 239,
-   "lofo_error_before": 239,
-   "lofo_error_after": 270,
+   "error_before": 245,
+   "lofo_error_before": 245,
+   "lofo_error_after": 248,
    "move": "NONE",
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -2839,29 +2769,29 @@
    "before": 0.0,
    "after": 0.0,
    "direction": "higher",
-   "n_rows": 367,
+   "n_rows": 351,
    "loosening": {
     "status": "UNMEASURED",
     "why": "no rejected cell holds a matured forward clock: loosening needs forward outcomes on cells this gate killed (the false-kill input)"
    },
    "candidates": [
-    0.0715,
-    0.227,
-    0.7037,
-    0.936,
+    0.075,
+    0.2824,
+    0.7239,
+    0.9539,
     1.8623
    ],
-   "error_before": 239,
-   "lofo_error_before": 239,
-   "lofo_error_after": 269,
+   "error_before": 245,
+   "lofo_error_before": 245,
+   "lofo_error_after": 247,
    "move": "NONE",
    "why": "no candidate bar beats today's leave-one-family-out"
   }
  },
  "trials": {
-  "charged": 390,
-  "per_family": 39,
-  "families": 10,
+  "charged": 360,
+  "per_family": 40,
+  "families": 9,
   "ledger": "judge_calibration_trials.jsonl",
   "joined_by": "libs/research/experiment_ledger.lifetime"
  },
@@ -2883,10 +2813,7 @@
   "AUDCAD.cross_asset_residual.asia@M30#factor_symbols=['BTCUSD']_session=asia",
   "AUDCAD.cross_asset_residual.asia@M30#factor_symbols=['BTCUSD']_session=asia_ttl_bars=6",
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-  "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
   "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-  "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-  "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
   "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -2981,14 +2908,29 @@
   "EURCHF.spread_state.asia#hold_bars=4_min_move_atr=0.5_mode=spike_reversion_spike_pct=0.95",
   "EURCHF.spread_state.asia#hold_bars=4_min_move_atr=0.5_mode=spike_reversion_spike_pct=0.98",
   "EURCHF.spread_state.asia#session=asia",
-  "GBPAUD.asia#representation=price_only_rr=2.5",
-  "GBPAUD.asia#rr=1.5_session=asia",
-  "GBPAUD.asia#rr=2.5_session=asia_ttl_bars=6",
   "GBPAUD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_session=asia_side_mode=revert_ttl_bars=144",
   "GBPAUD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_session=asia_side_mode=revert_ttl_bars=36",
   "GBPAUD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_session=asia_side_mode=revert_ttl_bars=72",
   "GBPAUD.macro_conditional.asia@M5",
   "GBPCAD.clock_transition.asia@M30#label=tokyo_open_session=asia_stamp_hour=0",
+  "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+  "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+  "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+  "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+  "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
   "GBPCAD.macro_conditional.asia@M5",
   "GBPCHF.clock_transition.asia@M30#label=tokyo_open_side=1_stamp_hour=0",
   "GBPCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=asia_side_mode=revert_ttl_bars=16",
@@ -3099,7 +3041,6 @@
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['delta', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-  "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
   "NZDJPY.clock_transition.asia@M30#label=tokyo_open_side=1_stamp_hour=0",
   "NZDJPY.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_session=ny_side_mode=revert_ttl_bars=72",
   "NZDJPY.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_side_mode=revert_ttl_bars=72",
@@ -3123,7 +3064,6 @@
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-  "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -3135,10 +3075,8 @@
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-  "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-  "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
   "NZDJPY.macro_conditional.asia@M5",
   "NZDJPY.macro_conditional.asia@M5#session=ny",
@@ -3245,6 +3183,31 @@
   "XTIUSD.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_side_mode=revert_ttl_bars=8",
   "XTIUSD.range_reversion.asia@M15#session=ny"
  ],
- "unjoined_matured_sample": [],
+ "unjoined_matured_sample": [
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 5], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['sum', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "GBPCHF.spread_state.asia#hold_bars=4_min_move_atr=0.5_mode=spike_reversion_spike_pct=0.95"
+ ],
  "rule": "UNMEASURED is a verdict, never 0; nothing here edits the judge or a size"
 }
