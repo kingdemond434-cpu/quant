@@ -1,6 +1,6 @@
 {
  "schema": "critical-slowing/1",
- "generated_at": "2026-12-17T14:24:43+00:00",
+ "generated_at": "2026-12-17T19:53:28+00:00",
  "report_only": true,
  "clock": "broker (NY+7)",
  "params": {
@@ -16,35 +16,35 @@
   "XAUUSD": {
    "status": "MEASURED",
    "state": "NORMAL",
-   "last_bar_broker": "2026-12-17T15:45",
+   "last_bar_broker": "2026-12-17T20:30",
    "prediction": {
     "status": "MEASURED",
     "quintiles": [
      {
-      "n": 48530,
-      "mean_range_bps": 45.767723386040885
+      "n": 48565,
+      "mean_range_bps": 45.90287293404656
      },
      {
-      "n": 48530,
-      "mean_range_bps": 47.42304891228734
+      "n": 48565,
+      "mean_range_bps": 47.428791223039696
      },
      {
-      "n": 48530,
-      "mean_range_bps": 47.884707985031206
+      "n": 48565,
+      "mean_range_bps": 47.8927760881325
      },
      {
-      "n": 48530,
-      "mean_range_bps": 48.51960448036371
+      "n": 48565,
+      "mean_range_bps": 48.58639939605326
      },
      {
-      "n": 48530,
-      "mean_range_bps": 51.77689868792465
+      "n": 48565,
+      "mean_range_bps": 52.22585943253389
      }
     ],
-    "ratio_top_bottom": 1.131297229953906,
+    "ratio_top_bottom": 1.1377470753861576,
     "verdict": "FAIL"
    },
-   "ratio_hour_controlled": 1.0886858685307632
+   "ratio_hour_controlled": 1.092774227898107
   },
   "EURUSD": {
    "status": "MEASURED",
@@ -114,36 +114,36 @@
   },
   "GBPUSD": {
    "status": "MEASURED",
-   "state": "SLOWING",
-   "last_bar_broker": "2026-12-16T10:25",
+   "state": "NORMAL",
+   "last_bar_broker": "2026-12-17T21:05",
    "prediction": {
     "status": "MEASURED",
     "quintiles": [
      {
-      "n": 82436,
-      "mean_range_bps": 16.2487208915292
+      "n": 82519,
+      "mean_range_bps": 16.246016624833484
      },
      {
-      "n": 82436,
-      "mean_range_bps": 19.065990558334015
+      "n": 82519,
+      "mean_range_bps": 19.064853504565978
      },
      {
-      "n": 82435,
-      "mean_range_bps": 20.621176994282656
+      "n": 82519,
+      "mean_range_bps": 20.623897781992138
      },
      {
-      "n": 82436,
-      "mean_range_bps": 21.96048595803013
+      "n": 82519,
+      "mean_range_bps": 21.963607401540322
      },
      {
-      "n": 82435,
-      "mean_range_bps": 24.465372346423486
+      "n": 82518,
+      "mean_range_bps": 24.474424114857023
      }
     ],
-    "ratio_top_bottom": 1.505679893804921,
+    "ratio_top_bottom": 1.5064876935707234,
     "verdict": "PASS"
    },
-   "ratio_hour_controlled": 1.0986297777202796
+   "ratio_hour_controlled": 1.0985728644756183
   }
  },
  "prediction": {
