@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:40:52.238784+00:00",
+ "generated_at": "2026-12-17T13:07:51.371394+00:00",
  "source": "signal_combiner",
  "status": "OK",
  "n_targets": 71,
@@ -44,60 +44,60 @@
   "population": 24,
   "top_configs": [
    {
-    "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 1885,
-    "score": 0.72724,
-    "g_inner_sum": -57660.732244,
-    "selected": 44
-   },
-   {
     "key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
-    "n": 1885,
-    "score": 0.7019,
+    "n": 1890,
+    "score": 0.80617,
     "g_inner_sum": -259.391858,
     "selected": 141
    },
    {
-    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 16, \"m\": 1.75, \"tilt\": 0.0}",
-    "n": 1885,
-    "score": 0.70059,
-    "g_inner_sum": -618.541294,
-    "selected": 62
-   },
-   {
     "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 1885,
-    "score": 0.64724,
+    "n": 1890,
+    "score": 0.7917,
     "g_inner_sum": -289.333908,
     "selected": 68
    },
    {
-    "key": "{\"comb\": \"hrp\", \"hold\": 6, \"kmax\": 16, \"m\": 1.5, \"tilt\": 0.0}",
-    "n": 2260,
-    "score": 0.58729,
-    "g_inner_sum": -1059.85812,
-    "selected": 116
+    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 16, \"m\": 1.75, \"tilt\": 0.0}",
+    "n": 1890,
+    "score": 0.68797,
+    "g_inner_sum": -618.541294,
+    "selected": 62
    },
    {
-    "key": "{\"comb\": \"enet\", \"hold\": 12, \"kmax\": 24, \"l1\": 0.5, \"lam\": 0.1, \"m\": 1.5, \"tilt\": 0.0}",
-    "n": 2260,
-    "score": 0.56799,
-    "g_inner_sum": -747.242959,
-    "selected": 34
+    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
+    "n": 1890,
+    "score": 0.66223,
+    "g_inner_sum": -1921.446599,
+    "selected": 107
+   },
+   {
+    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 1890,
+    "score": 0.65951,
+    "g_inner_sum": -752.094606,
+    "selected": 21
+   },
+   {
+    "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 1890,
+    "score": 0.64176,
+    "g_inner_sum": -57671.511918,
+    "selected": 44
+   },
+   {
+    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 148.4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
+    "n": 1890,
+    "score": 0.60969,
+    "g_inner_sum": -853.546079,
+    "selected": 28
    },
    {
     "key": "{\"comb\": \"equal\", \"hold\": 24, \"kmax\": 16, \"m\": 1.25, \"tilt\": 0.0}",
-    "n": 1885,
-    "score": 0.56325,
+    "n": 1890,
+    "score": 0.58906,
     "g_inner_sum": -471.597,
     "selected": 16
-   },
-   {
-    "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.8, \"lam\": 0.3, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2260,
-    "score": 0.55996,
-    "g_inner_sum": -64337.405835,
-    "selected": 131
    }
   ],
   "last_evolution": {
@@ -4508,16 +4508,16 @@
    "symbol": "BCHUSD",
    "n_members_offered": 11,
    "n_members_built": 11,
-   "cost_frac": 0.03810527494680255,
+   "cost_frac": 0.037372803163444636,
    "cell": "BCHUSD.ensemble.all",
    "session": "all",
    "train_hours": null,
    "trade_hours": "all (the ensemble family has no hour gate)",
    "lockbox_frac": 0.2,
    "embargo_bars": 24,
-   "dev_end": "2025-08-15 21:00:00+00:00",
+   "dev_end": "2025-08-16 13:00:00+00:00",
    "cost_surface": {
-    "base": 0.03810527494680255,
+    "base": 0.037372803163444636,
     "fusion_hour_ratio_max": 1.014,
     "ftmo_hours_lifted": 0,
     "max_over_base": 1.014
@@ -4536,8 +4536,8 @@
    "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
    "g_inner": 0.0,
    "g_full": 0.0,
-   "g_best_member": -83.027761,
-   "d_elogw": 83.027761,
+   "g_best_member": -79.915664,
+   "d_elogw": 79.915664,
    "n_full": 0,
    "t_full": 0.0,
    "t_deflated": -1.98,
@@ -4547,17 +4547,17 @@
    "by_regime": null,
    "n_members": 11,
    "weights": [
-    0.0028795433,
-    0.0026613338,
-    0.003884598,
-    0.003884598,
-    0.0005030438,
-    0.00021347,
-    0.0004037111,
-    0.0012622473,
-    -3.5157e-06,
-    -0.0010553988,
-    0.0005285482
+    0.0029148368,
+    0.0026479105,
+    0.0038853691,
+    0.0038853691,
+    0.000488492,
+    0.0001909098,
+    0.0004446056,
+    0.0012579344,
+    -7.8054e-06,
+    -0.0010608792,
+    0.0005348113
    ],
    "hold_bars": 12,
    "threshold": null,
@@ -5252,7 +5252,7 @@
    "symbol": "BCHUSD",
    "n_members_offered": 11,
    "n_members_built": 11,
-   "cost_frac": 0.03810527494680255,
+   "cost_frac": 0.037372803163444636,
    "cell": "BCHUSD.ensemble.asia",
    "session": "asia",
    "train_hours": [
@@ -5262,9 +5262,9 @@
    "trade_hours": "all (the ensemble family has no hour gate)",
    "lockbox_frac": 0.2,
    "embargo_bars": 24,
-   "dev_end": "2025-08-15 21:00:00+00:00",
+   "dev_end": "2025-08-16 13:00:00+00:00",
    "cost_surface": {
-    "base": 0.03810527494680255,
+    "base": 0.037372803163444636,
     "fusion_hour_ratio_max": 1.014,
     "ftmo_hours_lifted": 0,
     "max_over_base": 1.014
@@ -5283,8 +5283,8 @@
    "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
    "g_inner": 0.0,
    "g_full": 0.0,
-   "g_best_member": -27.401333,
-   "d_elogw": 27.401333,
+   "g_best_member": -26.295503,
+   "d_elogw": 26.295503,
    "n_full": 0,
    "t_full": 0.0,
    "t_deflated": -1.98,
@@ -5294,12 +5294,12 @@
    "by_regime": null,
    "n_members": 6,
    "weights": [
-    0.0026240245,
-    0.0038340112,
-    0.0038340112,
-    0.0006823954,
-    0.0007971888,
-    0.0003962022
+    0.0026553935,
+    0.0038353165,
+    0.0038353165,
+    0.0006709653,
+    0.0007812976,
+    0.0003922548
    ],
    "hold_bars": 12,
    "threshold": null,
@@ -19672,16 +19672,16 @@
   },
   "ledger_cursor": 1018750722,
   "ledger_size": 1018750722,
-  "seconds": 174.9
+  "seconds": 18.2
  },
  "resident": {
   "pid": 14792,
   "started_at": "2026-12-17T07:39:20.916502+00:00",
-  "steps": 3,
+  "steps": 4,
   "proposed_this_process": 0,
   "priority": "BELOW_NORMAL",
   "duty": {
-   "busy_s": 17945.5,
+   "busy_s": 19438.5,
    "idle_s": 0.0,
    "duty_lifetime": 1.0,
    "duty_last_hour": 1.0,
