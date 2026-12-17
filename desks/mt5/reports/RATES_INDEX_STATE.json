@@ -2,8 +2,8 @@
  "artifact": "RATES_INDEX_STATE",
  "schema_version": 2,
  "report_only": true,
- "generated_at": "2026-12-11T18:18:14.033677+00:00",
- "as_of": "2026-12-11",
+ "generated_at": "2026-12-17T04:16:10.870402+00:00",
+ "as_of": "2026-12-17",
  "source": "desks/mt5/research/rates_index_state.py",
  "idea_queue_row": 206,
  "status": "PARTIAL",
@@ -28,33 +28,33 @@
  "metrics": {
   "curve_level_10y": {
    "status": "MEASURED",
-   "value": 4.93,
+   "value": 4.9,
    "series": "UST10Y",
    "freshness": {
-    "obs_date": "2026-12-10",
-    "known_at": "2026-12-11",
+    "obs_date": "2026-12-16",
+    "known_at": "2026-12-17",
     "age_business_days": 1,
     "status": "MEASURED"
    }
   },
   "curve_level_2y": {
    "status": "MEASURED",
-   "value": 4.78,
+   "value": 4.71,
    "series": "UST2Y",
    "freshness": {
-    "obs_date": "2026-12-10",
-    "known_at": "2026-12-11",
+    "obs_date": "2026-12-16",
+    "known_at": "2026-12-17",
     "age_business_days": 1,
     "status": "MEASURED"
    }
   },
   "curve_slope_10y2y": {
    "status": "MEASURED",
-   "value": 0.15,
+   "value": 0.19,
    "formula": "UST10Y - UST2Y",
    "freshness": {
-    "obs_date": "2026-12-10",
-    "known_at": "2026-12-11",
+    "obs_date": "2026-12-16",
+    "known_at": "2026-12-17",
     "age_business_days": 1,
     "status": "MEASURED"
    }
@@ -64,30 +64,30 @@
    "value": -0.15,
    "formula": "2 x UST5Y - UST2Y - UST10Y",
    "freshness": {
-    "obs_date": "2026-12-10",
-    "known_at": "2026-12-11",
+    "obs_date": "2026-12-16",
+    "known_at": "2026-12-17",
     "age_business_days": 1,
     "status": "MEASURED"
    }
   },
   "real_yield_10y": {
    "status": "MEASURED",
-   "value": 2.8,
+   "value": 2.81,
    "series": "USTREAL10Y",
    "freshness": {
-    "obs_date": "2026-12-10",
-    "known_at": "2026-12-11",
+    "obs_date": "2026-12-16",
+    "known_at": "2026-12-17",
     "age_business_days": 1,
     "status": "MEASURED"
    }
   },
   "breakeven_10y": {
    "status": "MEASURED",
-   "value": 2.13,
+   "value": 2.09,
    "formula": "UST10Y - USTREAL10Y",
    "freshness": {
-    "obs_date": "2026-12-10",
-    "known_at": "2026-12-11",
+    "obs_date": "2026-12-16",
+    "known_at": "2026-12-17",
     "age_business_days": 1,
     "status": "MEASURED"
    }
@@ -121,31 +121,31 @@
  "inputs": {
   "UST2Y": {
    "status": "MEASURED",
-   "n_obs": 485,
+   "n_obs": 489,
    "first_obs": "2025-01-02",
-   "last_obs": "2026-12-10",
-   "known_at": "2026-12-11"
+   "last_obs": "2026-12-16",
+   "known_at": "2026-12-17"
   },
   "UST5Y": {
    "status": "MEASURED",
-   "n_obs": 485,
+   "n_obs": 489,
    "first_obs": "2025-01-02",
-   "last_obs": "2026-12-10",
-   "known_at": "2026-12-11"
+   "last_obs": "2026-12-16",
+   "known_at": "2026-12-17"
   },
   "UST10Y": {
    "status": "MEASURED",
-   "n_obs": 485,
+   "n_obs": 489,
    "first_obs": "2025-01-02",
-   "last_obs": "2026-12-10",
-   "known_at": "2026-12-11"
+   "last_obs": "2026-12-16",
+   "known_at": "2026-12-17"
   },
   "USTREAL10Y": {
    "status": "MEASURED",
-   "n_obs": 485,
+   "n_obs": 489,
    "first_obs": "2025-01-02",
-   "last_obs": "2026-12-10",
-   "known_at": "2026-12-11"
+   "last_obs": "2026-12-16",
+   "known_at": "2026-12-17"
   },
   "ACMTP10": {
    "status": "UNMEASURED",
