@@ -1,83 +1,76 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "STACKED shadow_cycle: killed duplicate pid 30184 (kept oldest 4840)",
-                    "STACKED shadow_cycle: killed duplicate pid 28936 (kept oldest 4840)",
-                    "STACKED moat_silver: killed duplicate pid 27040 (kept oldest 25632)",
-                    "STACKED moat_silver: killed duplicate pid 31124 (kept oldest 25632)",
+                    "STACKED moat_silver: killed duplicate pid 29984 (kept oldest 39312)",
+                    "STACKED moat_silver: killed duplicate pid 23332 (kept oldest 39312)",
                     "FAILING MT5-MoatSilver: last result -1, but its work is ALREADY RUNNING -- not re-run (a stale result is not an idle task)",
-                    "DISABLED MT5-UniversalGate: re-enabled",
                     "STATE FLOW STALLED: local state is -0.1h old but origin\u0027s newest box-published state is never -- delivery is broken, the desk is not idle | unpushed local commits: 3445 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-16T20:38:05.9407558+01:00 ABORT: box state was not handed to the forge state stage this pass; the next slot retries",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 7.2h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 669.8h old -- delivery is broken, the desk is not idle",
-                    "FEED LAG: 16 CLOCKED symbol(s) \u003e6h stale: AUDUSD,BTCUSD,EURUSD,GBPJPY,GBPNZD,GBPUSD,NAS100,NZDCAD,NZDCHF,NZDJPY,US30,USDCHF,XAUAUD,XAUEUR,XAUUSD,XPTUSD",
-                    "FEED LAG fixer: re-selected 16 symbol(s) in MarketWatch"
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 7.6h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 670.3h old -- delivery is broken, the desk is not idle",
+                    "FEED LAG: 15 CLOCKED symbol(s) \u003e6h stale: AUDUSD,BTCUSD,EURUSD,GBPJPY,GBPNZD,GBPUSD,NZDCAD,NZDCHF,NZDJPY,US30,USDCHF,XAUAUD,XAUEUR,XAUUSD,XPTUSD",
+                    "FEED LAG fixer: re-selected 15 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
                   "fail.MT5-MoatSilver":  {
                                               "cpu":  -1,
-                                              "at":  "2026-12-17T03:50:40.3332096+01:00"
+                                              "at":  "2026-12-17T04:20:02.6280494+01:00"
                                           },
-                  "moat_silver.tree2.25632":  {
-                                                  "cpu":  0.359375,
-                                                  "at":  "2026-12-17T03:50:40.3332096+01:00"
-                                              },
                   "external_gauntlet.tree2.12924":  {
-                                                        "cpu":  353.484375,
-                                                        "at":  "2026-12-17T03:50:40.3332096+01:00"
+                                                        "cpu":  1406.390625,
+                                                        "at":  "2026-12-17T04:20:02.6280494+01:00"
                                                     },
-                  "shadow_cycle.tree2.4840":  {
-                                                  "cpu":  80.171875,
-                                                  "at":  "2026-12-17T03:50:40.3332096+01:00"
+                  "shadow_cycle.tree2.4968":  {
+                                                  "cpu":  3.1875,
+                                                  "at":  "2026-12-17T04:20:02.6280494+01:00"
                                               }
               },
     "alerts_line":  null,
-    "free_gb":  294.1,
+    "free_gb":  288.7,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  26371,
+                   "free_phys_mb":  39275,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
                                           "pid":  23112,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  12727,
-                                          "rss_mb":  11608
+                                          "commit_mb":  12711,
+                                          "rss_mb":  11592
                                       },
                                       {
-                                          "pid":  1656,
+                                          "pid":  28412,
                                           "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  9378,
-                                          "rss_mb":  8271
-                                      },
-                                      {
-                                          "pid":  26796,
-                                          "name":  "python.exe",
-                                          "commit_mb":  6721,
-                                          "rss_mb":  5412
+                                          "commit_mb":  9250,
+                                          "rss_mb":  8096
                                       },
                                       {
                                           "pid":  24320,
                                           "name":  "research_tree.py",
-                                          "commit_mb":  6342,
-                                          "rss_mb":  555
+                                          "commit_mb":  7028,
+                                          "rss_mb":  441
                                       },
                                       {
-                                          "pid":  21440,
-                                          "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  5089,
-                                          "rss_mb":  4858
+                                          "pid":  41784,
+                                          "name":  "producer.py",
+                                          "commit_mb":  4380,
+                                          "rss_mb":  103
                                       },
                                       {
-                                          "pid":  22828,
-                                          "name":  "python.exe",
-                                          "commit_mb":  4529,
-                                          "rss_mb":  3191
+                                          "pid":  15344,
+                                          "name":  "moat_silver.py",
+                                          "commit_mb":  3895,
+                                          "rss_mb":  3363
+                                      },
+                                      {
+                                          "pid":  40244,
+                                          "name":  "miner_candidate_compiler.py",
+                                          "commit_mb":  3589,
+                                          "rss_mb":  3057
                                       }
                                   ],
-                   "free_commit_mb":  79967
+                   "free_commit_mb":  90930
                },
     "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-17T02:59:44.4805167Z"
+    "checked_at":  "2026-12-17T03:27:20.9556219Z"
 }
