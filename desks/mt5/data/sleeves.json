@@ -42114,7 +42114,7 @@
       "cell_id": "AUDCHF.formula.p=8f8c306fa2da7fa6",
       "cert_key": "external.AUDCHF.formula.p=8f8c306fa2da7fa6",
       "cell_id_how": "survivor key",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "audchf_formula_asia_p_dd27f59de50f8892",
@@ -71391,7 +71391,7 @@
         "joined": "joined on 'audcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audcad|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-02T21:59:49+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -71442,7 +71442,9 @@
       "cell_id": "AUDCAD@M30.formula.p=a7f6fba486143c4e",
       "cert_key": "external.AUDCAD@M30.formula.p=a7f6fba486143c4e",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=12, cum R -0.8173), which stands as this record's one probe candidate"
     },
     {
       "name": "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -71459,7 +71461,7 @@
         "joined": "joined on 'audcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audcad|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-02T21:59:50+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -71514,7 +71516,9 @@
       "cell_id": "AUDCAD@M30.formula.p=452a75a51f7a8e9c",
       "cert_key": "external.AUDCAD@M30.formula.p=452a75a51f7a8e9c",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=22, cum R -2.8366), which stands as this record's one probe candidate"
     },
     {
       "name": "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -71531,7 +71535,7 @@
         "joined": "joined on 'audcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audcad|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-02T21:59:51+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -71583,7 +71587,9 @@
       "cell_id": "AUDCAD@M30.formula.p=8894c6fb26d5ba01",
       "cert_key": "external.AUDCAD@M30.formula.p=8894c6fb26d5ba01",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=22, cum R -2.8366), which stands as this record's one probe candidate"
     },
     {
       "name": "AUDCAD.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['neg', 'spread']_hold_bars=24_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -72954,7 +72960,7 @@
       "cell_id": "AUDCHF.formula.p=48198f1010ab746a",
       "cert_key": "external.AUDCHF.formula.p=48198f1010ab746a",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "AUDCAD.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -75696,7 +75702,7 @@
       "cell_id": "AUDCAD@M30.clock_transition.p=37ac1fb1df103a3f",
       "cert_key": "external.AUDCAD@M30.clock_transition.p=37ac1fb1df103a3f",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'activity']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -82080,7 +82086,7 @@
         "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'ensemble', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-02T22:03:03+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -82127,7 +82133,9 @@
       "cell_id": "AUDCHF.formula.p=fa443f3d8da48678",
       "cert_key": "external.AUDCHF.formula.p=fa443f3d8da48678",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T12:26:20+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=22, cum R -14.0543), which stands as this record's one probe candidate"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -83365,7 +83373,7 @@
       "cell_id": "AUDCHF.formula.p=565fe14882a4b4b9",
       "cert_key": "external.AUDCHF.formula.p=565fe14882a4b4b9",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -84042,7 +84050,7 @@
       "cell_id": "AUDCHF.formula.p=56a5bb90bb9e4c53",
       "cert_key": "external.AUDCHF.formula.p=56a5bb90bb9e4c53",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "AUDCAD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=64",
@@ -87548,7 +87556,7 @@
         "joined": "joined on 'audcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audcad|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-02T22:04:37+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -87599,7 +87607,9 @@
       "cell_id": "AUDCAD@M30.formula.p=3ce0e75ae27f3e53",
       "cert_key": "external.AUDCAD@M30.formula.p=3ce0e75ae27f3e53",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=12, cum R -0.8173), which stands as this record's one probe candidate"
     },
     {
       "name": "AUDCHF.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -92244,7 +92254,7 @@
       "cell_id": "AUDCHF.formula.p=4bee66740a3f48ea",
       "cert_key": "external.AUDCHF.formula.p=4bee66740a3f48ea",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -106306,7 +106316,7 @@
       "demote_reason": "standby on the current reading -- refused: -0.000617/day is not above the 0.001180/day noise margin -- standalone Sharpe 3.99 at correlation +0.12 to the held book",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00",
-      "standby_class": "unmeasured"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "CHFJPY.overnight_gap_decay.asia@M30#entry_timing=delayed_execution_style=market_regime=low_vol",
@@ -109214,7 +109224,7 @@
       "demote_reason": "standby on the current reading -- the only allocator row on 'gbpcad|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "excluded_at": "2026-12-17T02:50:29+00:00",
       "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=21, cum R 1.0245), which stands as this record's one probe candidate"
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R 0.9949), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -109282,7 +109292,7 @@
       "demote_reason": "standby on the current reading -- the only allocator row on 'gbpcad|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "excluded_at": "2026-12-17T02:50:29+00:00",
       "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=21, cum R -0.2031), which stands as this record's one probe candidate"
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R -0.2327), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -116241,7 +116251,7 @@
       "cell_id": "GBPJPY@M15.clock_transition.p=e3c5bb61ac7929cd",
       "cert_key": "external.GBPJPY@M15.clock_transition.p=e3c5bb61ac7929cd",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "GBPJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -116581,7 +116591,7 @@
       "cell_id": "GBPNZD.mass_screen_clock.p=7fb0014254115444",
       "cert_key": "external.GBPNZD.mass_screen_clock.p=7fb0014254115444",
       "cell_id_how": "forward clock key",
-      "standby_class": "unmeasured"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "GBPNZD.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -116980,7 +116990,7 @@
       "cell_id": "GBPNZD.mass_screen_clock.p=832de4037be9cf08",
       "cert_key": "external.GBPNZD.mass_screen_clock.p=832de4037be9cf08",
       "cell_id_how": "forward clock key",
-      "standby_class": "unmeasured"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "GBPNZD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -118105,7 +118115,7 @@
       "cell_id": "NZDCAD.clock_transition.p=abba76aa34925dac",
       "cert_key": "external.NZDCAD.clock_transition.p=abba76aa34925dac",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "NZDCAD.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -118893,7 +118903,7 @@
       "cell_id": "NZDCAD.clock_transition.p=6633fafe912d5586",
       "cert_key": "external.NZDCAD.clock_transition.p=6633fafe912d5586",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "NZDCAD.clock_transition.asia#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -119125,7 +119135,7 @@
       "cell_id": "NZDCAD.clock_transition.p=321e171ca414eaa6",
       "cert_key": "external.NZDCAD.clock_transition.p=321e171ca414eaa6",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPMXN",
@@ -119455,7 +119465,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -119864,7 +119874,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -120051,7 +120061,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -120172,7 +120182,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -120430,7 +120440,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -120490,7 +120500,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -120809,7 +120819,7 @@
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -121151,7 +121161,7 @@
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -121291,7 +121301,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -121362,7 +121372,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -121433,7 +121443,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -121700,7 +121710,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -124496,7 +124506,7 @@
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00",
-      "standby_class": "unmeasured"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=CHFDKK",
@@ -125380,7 +125390,7 @@
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00",
-      "standby_class": "unmeasured"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "NZDCHF.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -125437,7 +125447,7 @@
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00",
-      "standby_class": "unmeasured"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=GBPZAR",
@@ -125811,7 +125821,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -125947,7 +125957,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -126424,7 +126434,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-05T23:13:34+00:00",
       "shadow_exp": -0.4214728425596152,
       "family": "formula",
@@ -126473,9 +126483,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\" (n=14, cum R -1.4939), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -126626,7 +126638,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-05T23:13:42+00:00",
       "shadow_exp": -0.17621667188291024,
       "family": "formula",
@@ -126675,9 +126687,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\" (n=22, cum R 2.7636), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -126748,7 +126762,7 @@
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['ts_backfill', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -126817,7 +126831,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -126888,7 +126902,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -126960,7 +126974,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -127031,7 +127045,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -127121,7 +127135,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T00:29:53+00:00",
       "shadow_exp": -0.17621667188291024,
       "family": "formula",
@@ -127174,9 +127188,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\" (n=22, cum R 2.7636), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -127246,7 +127262,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -127310,7 +127326,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -127386,7 +127402,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -127405,7 +127421,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T01:19:55+00:00",
       "shadow_exp": 0.1527876250483077,
       "family": "formula",
@@ -127457,9 +127473,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R 4.5164), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -133649,7 +133667,7 @@
       "cell_id": "NZDJPY@M15.clock_transition.p=e3c5bb61ac7929cd",
       "cert_key": "external.NZDJPY@M15.clock_transition.p=e3c5bb61ac7929cd",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "NZDJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
@@ -141072,7 +141090,7 @@
       "m20_probe_cap": 0.0,
       "demoted_at": "2026-12-17T10:39:29+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -148150,7 +148168,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T22:58:08+00:00",
       "shadow_exp": -0.17621667188291024,
       "family": "formula",
@@ -148204,7 +148222,9 @@
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['delta', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=14, cum R 2.2045), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 5], 3]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -149361,7 +149381,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -151596,7 +151616,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -152978,7 +152998,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T23:49:18+00:00",
       "shadow_exp": -0.22923879696992355,
       "family": "formula",
@@ -153026,9 +153046,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=14, cum R -1.2369), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -153045,7 +153067,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T23:49:19+00:00",
       "shadow_exp": 0.1527876250483077,
       "family": "formula",
@@ -153093,9 +153115,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R 4.5164), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delay', 'spread', 120]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -154056,7 +154080,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T23:49:40+00:00",
       "shadow_exp": -0.3077843530818184,
       "family": "formula",
@@ -154104,9 +154128,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R -3.08), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delay', 'spread', 120]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -154399,7 +154425,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T00:02:58+00:00",
       "shadow_exp": -0.11928176636585858,
       "family": "formula",
@@ -154447,9 +154473,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R 1.2845), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -156017,7 +156045,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T00:03:26+00:00",
       "shadow_exp": -0.22923879696992355,
       "family": "formula",
@@ -156065,9 +156093,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=14, cum R -1.2369), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -156155,7 +156185,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T00:03:28+00:00",
       "shadow_exp": -0.3077843530818184,
       "family": "formula",
@@ -156203,9 +156233,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R -3.08), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -156222,7 +156254,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T00:03:30+00:00",
       "shadow_exp": 0.11083700313105302,
       "family": "formula",
@@ -156270,9 +156302,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R 3.5623), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -157971,7 +158005,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T00:04:08+00:00",
       "shadow_exp": -0.024222057152486376,
       "family": "formula",
@@ -158019,9 +158053,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R 2.6472), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -158177,7 +158213,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T00:04:13+00:00",
       "shadow_exp": 0.1527876250483077,
       "family": "formula",
@@ -158225,9 +158261,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R 4.5164), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -169146,7 +169184,7 @@
       "cell_id": "NZDCHF@M15.formula.p=c7719ebdc6886222",
       "cert_key": "external.NZDCHF@M15.formula.p=c7719ebdc6886222",
       "cell_id_how": "forward clock key",
-      "standby_class": "unmeasured"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -173283,7 +173321,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T18:02:13+00:00",
       "shadow_exp": 0.023231714072981725,
       "family": "formula",
@@ -173333,9 +173371,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=18, cum R 2.721), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -173773,7 +173813,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T18:02:35+00:00",
       "shadow_exp": 0.1706205862547704,
       "family": "formula",
@@ -173822,9 +173862,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\" (n=22, cum R 4.718), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -173841,7 +173883,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T18:02:39+00:00",
       "shadow_exp": 0.12112413343702545,
       "family": "formula",
@@ -173890,9 +173932,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R 3.5623), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -173980,7 +174024,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T18:02:43+00:00",
       "shadow_exp": -0.0307920115351906,
       "family": "formula",
@@ -174030,9 +174074,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=18, cum R 3.6327), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -174185,7 +174231,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T18:02:51+00:00",
       "shadow_exp": -0.004556838496842128,
       "family": "formula",
@@ -174234,9 +174280,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R 2.6472), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -174813,7 +174861,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T18:03:16+00:00",
       "shadow_exp": 0.1706205862547704,
       "family": "formula",
@@ -174862,9 +174910,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\" (n=22, cum R 4.718), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -175552,7 +175602,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T18:06:48+00:00",
       "shadow_exp": -0.3637755849279533,
       "family": "formula",
@@ -175604,9 +175654,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R -3.08), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -175923,7 +175975,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T18:06:55+00:00",
       "shadow_exp": -0.06795623431756116,
       "family": "formula",
@@ -175975,9 +176027,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=14, cum R -1.2369), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -180268,7 +180322,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T18:27:34+00:00",
       "shadow_exp": -0.15984360418240148,
       "family": "formula",
@@ -180317,9 +180371,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R 1.2845), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', ['abs', 'spread'], 12], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -180771,7 +180827,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T19:14:38+00:00",
       "shadow_exp": 0.023231714072981725,
       "family": "formula",
@@ -180832,9 +180888,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=18, cum R 2.721), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -181070,7 +181128,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T19:14:55+00:00",
       "shadow_exp": -0.004556838496842128,
       "family": "formula",
@@ -181130,9 +181188,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R 2.6472), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -181371,7 +181431,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T19:15:38+00:00",
       "shadow_exp": -0.15984360418240148,
       "family": "formula",
@@ -181431,9 +181491,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R 1.2845), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -181950,7 +182012,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T19:21:57+00:00",
       "shadow_exp": 0.12112413343702545,
       "family": "formula",
@@ -182010,9 +182072,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R 3.5623), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -182179,7 +182243,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T19:22:14+00:00",
       "shadow_exp": 0.13015650930750572,
       "family": "formula",
@@ -182240,9 +182304,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=18, cum R 3.0959), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -182986,7 +183052,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T19:22:38+00:00",
       "shadow_exp": -0.25250916455695194,
       "family": "formula",
@@ -183047,9 +183113,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T11:51:17+00:00"
+      "current_standby_reason_at": "2026-12-17T11:51:17+00:00",
+      "excluded_at": "2026-12-17T12:21:15+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=18, cum R 1.7385), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -185987,7 +186055,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -192684,7 +192752,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -193034,7 +193102,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -193309,7 +193377,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -193654,7 +193722,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -193790,7 +193858,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -193994,7 +194062,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -194206,7 +194274,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -194346,7 +194414,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -194968,7 +195036,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -195522,7 +195590,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -195671,7 +195739,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -195743,7 +195811,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -195956,7 +196024,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -196738,7 +196806,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -196882,7 +196950,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -196951,7 +197019,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -197156,7 +197224,7 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T12:16:22+00:00"
     },
@@ -198487,7 +198555,7 @@
       "cell_id": "AUDCAD@M15.formula.p=3354158dde2d673f",
       "cert_key": "external.AUDCAD@M15.formula.p=3354158dde2d673f",
       "cell_id_how": "forward clock key",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "AUDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['sum', 'spread', 5], 24]_hold_bars=12_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -212839,7 +212907,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=128_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -234767,7 +234835,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "audjpy|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unmeasured"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -256211,7 +256279,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "nzdchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unmeasured"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -257052,7 +257120,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "nzdchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unmeasured"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delay', 'spread', 120]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -258012,7 +258080,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "gbpjpy|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -259470,7 +259538,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "nzdchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unmeasured"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "GBPNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -259585,7 +259653,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "nzdchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unmeasured"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "NZDCHF.joint_genome.asia@M15#atr_n=20_base_family=formula_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_state_band=active_stop_atr=2.0",
@@ -259697,7 +259765,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "nzdcad|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "GBPCHF.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=64",
@@ -259849,7 +259917,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "nzdchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unmeasured"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "GBPCHF.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=4",
@@ -289074,7 +289142,7 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "excluded_at": "2026-12-17T00:22:29+00:00",
       "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R -0.1232), which stands as this record's one probe candidate"
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R -0.1056), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -289396,7 +289464,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.20 at correlation +0.15 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:11:51+00:00",
       "shadow_exp": 0.04408774083912426,
       "family": "formula",
@@ -289434,7 +289502,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-17T12:26:20+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R -0.2327), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -290032,7 +290102,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.20 at correlation +0.15 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:11:54+00:00",
       "shadow_exp": -0.4060503785945488,
       "family": "formula",
@@ -290073,7 +290143,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-17T12:26:20+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=12, cum R -3.8725), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['sum', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -290198,7 +290270,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.20 at correlation +0.15 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:11:55+00:00",
       "shadow_exp": 0.08448350468870369,
       "family": "formula",
@@ -290236,7 +290308,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-17T12:26:20+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R 0.9949), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -291324,7 +291398,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.20 at correlation +0.15 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:12:01+00:00",
       "shadow_exp": 0.08401292176648649,
       "family": "formula",
@@ -291363,7 +291437,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-17T12:26:20+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=18, cum R -0.1695), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -291818,7 +291894,7 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "excluded_at": "2026-12-17T00:22:29+00:00",
       "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=18, cum R -0.58), which stands as this record's one probe candidate"
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=18, cum R -0.58), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -292248,7 +292324,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.20 at correlation +0.15 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:12:06+00:00",
       "shadow_exp": 0.07473848370663701,
       "family": "formula",
@@ -292286,7 +292362,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-17T12:26:20+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R -0.1056), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['max', 'spread', 2]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -292458,7 +292536,7 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "excluded_at": "2026-12-17T00:22:29+00:00",
       "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=18, cum R -0.5976), which stands as this record's one probe candidate"
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=18, cum R -0.58), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -292571,7 +292649,7 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "excluded_at": "2026-12-17T00:22:29+00:00",
       "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R -0.1056), which stands as this record's one probe candidate"
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R -0.1056), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -292963,7 +293041,7 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "excluded_at": "2026-12-17T00:22:29+00:00",
       "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=17, cum R 0.9034), which stands as this record's one probe candidate"
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=18, cum R 0.8738), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -293266,7 +293344,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.20 at correlation +0.15 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:12:12+00:00",
       "shadow_exp": 0.045492450779622766,
       "family": "formula",
@@ -293305,7 +293383,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-17T12:26:20+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=18, cum R -0.58), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -293884,7 +293964,7 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "excluded_at": "2026-12-17T00:22:29+00:00",
       "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=12, cum R -3.8632), which stands as this record's one probe candidate"
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=12, cum R -3.8725), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -305018,7 +305098,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "unmeasured"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -306555,7 +306635,7 @@
         "joined": "joined on 'audchf|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'ensemble', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T01:06:24+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -306583,7 +306663,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-17T12:26:20+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'AUDCHF.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23' (n=5, cum R 2.3186), which stands as this record's one probe candidate"
     },
     {
       "name": "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -364671,7 +364753,7 @@
         "joined": "no allocator row answers to any of [\"cadchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['sum', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"cadchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['sum', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-10T12:31:41+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -364705,8 +364787,8 @@
         "timeframe": "M30"
       },
       "exec": "family_market",
-      "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "current_standby_reason_at": "2026-12-16T23:58:32+00:00",
+      "current_standby_reason": "no allocator row answers to any of [\"cadchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['sum', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-17T12:26:20+00:00",
       "cell_id": "CADCHF@M30.formula.p=cecfbc46b3f35d53",
       "cert_key": "external.CADCHF@M30.formula.p=cecfbc46b3f35d53",
       "cell_id_how": "forward clock key",
@@ -364725,9 +364807,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "demoted_at": "2026-12-16T23:56:08+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['mean', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=4, cum R 2.5557), which stands as this record's one probe candidate"
+      "standby_class": "unmeasured"
     },
     {
       "name": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=96_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -365119,7 +365199,7 @@
         "joined": "no allocator row answers to any of [\"cadchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['mean', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"cadchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['mean', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-10T12:31:45+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -365152,8 +365232,8 @@
         "timeframe": "M30"
       },
       "exec": "family_market",
-      "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "current_standby_reason_at": "2026-12-16T23:58:32+00:00",
+      "current_standby_reason": "no allocator row answers to any of [\"cadchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['mean', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-17T12:26:20+00:00",
       "cell_id": "CADCHF@M30.formula.p=d047201ab8606ffc",
       "cert_key": "external.CADCHF@M30.formula.p=d047201ab8606ffc",
       "cell_id_how": "forward clock key",
@@ -365172,9 +365252,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "demoted_at": "2026-12-16T23:56:08+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['mean', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=4, cum R 2.5557), which stands as this record's one probe candidate"
+      "standby_class": "unmeasured"
     },
     {
       "name": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -370207,7 +370285,7 @@
         "joined": "no allocator row answers to any of [\"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T12:46:48+00:00",
       "shadow_exp": 0.31458119164333226,
       "family": "formula",
@@ -370256,7 +370334,9 @@
       },
       "demoted_at": "2026-12-16T19:22:29+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdchf|asia' prices 'ensemble', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-17T12:26:20+00:00",
+      "excluded_class": "duplicate_of_live",
+      "excluded_reason": "forward record identical to LIVE \"NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=18, cum R 4.2368, 2026-12-07 01:00:00+00:00 .. 2026-12-17 06:00:00+00:00): the same bet under a second name"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=3_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -371503,7 +371583,7 @@
         "joined": "no allocator row answers to any of [\"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T12:46:58+00:00",
       "shadow_exp": 0.168776289773038,
       "family": "formula",
@@ -371541,7 +371621,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "nzdchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-17T12:26:20+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\" (n=11, cum R 1.7846), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -372816,7 +372898,7 @@
         "joined": "no allocator row answers to any of [\"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T12:47:10+00:00",
       "shadow_exp": 0.31458119164333226,
       "family": "formula",
@@ -372866,7 +372948,9 @@
       },
       "demoted_at": "2026-12-16T23:16:48+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdchf|asia' prices 'ensemble', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-17T12:26:20+00:00",
+      "excluded_class": "duplicate_of_live",
+      "excluded_reason": "forward record identical to LIVE \"NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=18, cum R 4.2368, 2026-12-07 01:00:00+00:00 .. 2026-12-17 06:00:00+00:00): the same bet under a second name"
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['max', ['mean', 'spread', 8], 48]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -399136,7 +399220,7 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -424080,7 +424164,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.20 at correlation +0.15 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-13T10:21:30+00:00",
       "shadow_exp": 0.08912120706235115,
       "family": "formula",
@@ -424117,7 +424201,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-17T12:26:20+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=18, cum R 0.8738), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -424840,7 +424926,7 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "excluded_at": "2026-12-17T00:22:29+00:00",
       "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=17, cum R -0.1399), which stands as this record's one probe candidate"
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=18, cum R -0.1695), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -463920,7 +464006,7 @@
       },
       "demoted_at": "2026-12-17T12:16:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'ensemble', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "allocator_zero"
+      "standby_class": "unpriced_mechanism"
     },
     {
       "name": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
@@ -483148,8 +483234,8 @@
       "name": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
       "symbol": "CADCHF",
       "lot": "auto_ramp",
-      "risk_frac": 0.006923,
-      "risk_frac_source": "probe_tier",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
       "admission": {
         "status": "UNMEASURED",
         "risk_frac": 0.0,
@@ -483159,7 +483245,7 @@
         "joined": "no allocator row answers to any of [\"cadchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"cadchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "LIVE",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T08:51:36+00:00",
       "shadow_exp": 0.3267159752665691,
       "family": "formula",
@@ -483167,7 +483253,7 @@
       "certificate": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
       "sleeve_id": "652c71f6aeec5d4a92e4",
       "probe": true,
-      "probe_status": "LIVE",
+      "probe_status": "DEMOTED",
       "probe_n": 15,
       "probe_shrink": 0.230769,
       "probe_admitted_at": "2026-12-17T06:11:15+00:00",
@@ -483207,7 +483293,12 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "m20_probe_cap": 0.006923
+      "m20_probe_cap": 0.006923,
+      "demoted_at": "2026-12-17T12:26:19+00:00",
+      "demote_reason": "clock status 'BLOCKED_SLEEVE_ERROR'",
+      "excluded_at": "2026-12-17T12:26:20+00:00",
+      "excluded_class": "probe_demoted",
+      "excluded_reason": "probe tier DEMOTED: clock status 'BLOCKED_SLEEVE_ERROR' -- back to forward test, re-admitted by the tier's own test"
     }
   ]
 }
