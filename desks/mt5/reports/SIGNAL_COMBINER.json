@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-17T06:28:22.358509+00:00",
+ "generated_at": "2026-12-17T07:58:38.141017+00:00",
  "source": "signal_combiner",
  "status": "OK",
  "n_targets": 71,
  "n_groups": 355,
  "n_combined": 246,
  "n_cost_blocked": 46,
- "n_proposed": 15,
+ "n_proposed": 14,
  "by_status": {
   "COMBINED": 246,
   "NO_WEIGHTS": 63,
@@ -14,7 +14,7 @@
  },
  "not_proposed_because": {
   "n_full<30": 34,
-  "holdout fold net <= 0": 74,
+  "holdout fold net <= 0": 75,
   "OOS net <= 0": 32,
   "no dE[log W] over the best single member": 22,
   "inner-fold growth <= 0": 39,
@@ -33,7 +33,7 @@
   "bar": 0.9,
   "min_days": 60,
   "by_verdict": {
-   "INDEPENDENT": 3
+   "INDEPENDENT": 2
   },
   "rule": "a proposal whose executable daily net series has |corr| >= bar with any live column on its symbol or any single member is refused as DUPLICATE; a fixed declared screen, never indexed to volume (M20)"
  },
@@ -44,60 +44,60 @@
   "population": 24,
   "top_configs": [
    {
-    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 1870,
-    "score": 0.77939,
-    "g_inner_sum": -1904.488481,
-    "selected": 107
-   },
-   {
     "key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
-    "n": 1870,
-    "score": 0.7159,
-    "g_inner_sum": -253.28128,
-    "selected": 139
-   },
-   {
-    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 1870,
-    "score": 0.70927,
-    "g_inner_sum": -740.268505,
-    "selected": 21
+    "n": 1875,
+    "score": 0.75023,
+    "g_inner_sum": -252.811531,
+    "selected": 140
    },
    {
     "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 1870,
-    "score": 0.70041,
-    "g_inner_sum": -283.800221,
+    "n": 1875,
+    "score": 0.7455,
+    "g_inner_sum": -283.185513,
     "selected": 68
    },
    {
+    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 1875,
+    "score": 0.65134,
+    "g_inner_sum": -740.887063,
+    "selected": 21
+   },
+   {
+    "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 1875,
+    "score": 0.64574,
+    "g_inner_sum": -57657.481262,
+    "selected": 44
+   },
+   {
+    "key": "{\"comb\": \"equal\", \"hold\": 24, \"kmax\": 16, \"m\": 1.25, \"tilt\": 0.0}",
+    "n": 1875,
+    "score": 0.63651,
+    "g_inner_sum": -463.367292,
+    "selected": 16
+   },
+   {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 115.6, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 1870,
-    "score": 0.69221,
-    "g_inner_sum": -842.215697,
+    "n": 1875,
+    "score": 0.58621,
+    "g_inner_sum": -843.104948,
     "selected": 1
    },
    {
+    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
+    "n": 1875,
+    "score": 0.56113,
+    "g_inner_sum": -1906.290799,
+    "selected": 107
+   },
+   {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 148.4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 1870,
-    "score": 0.68372,
-    "g_inner_sum": -832.785051,
+    "n": 1875,
+    "score": 0.55413,
+    "g_inner_sum": -833.767286,
     "selected": 28
-   },
-   {
-    "key": "{\"comb\": \"enet\", \"hold\": 12, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.03, \"m\": 1.5, \"tilt\": 0.0}",
-    "n": 1870,
-    "score": 0.66549,
-    "g_inner_sum": -651.25153,
-    "selected": 15
-   },
-   {
-    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 16, \"m\": 1.75, \"tilt\": 0.0}",
-    "n": 1870,
-    "score": 0.62195,
-    "g_inner_sum": -615.397681,
-    "selected": 59
    }
   ],
   "last_evolution": {
@@ -133,7 +133,7 @@
   }
  },
  "yield": {
-  "proposed_current_books": 15,
+  "proposed_current_books": 14,
   "proposed_lifetime_groups": 31,
   "proposed_last_24h": 9,
   "funnel": {
@@ -1552,6 +1552,21 @@
      "bars": "own"
     },
     {
+     "symbol": "CADJPY",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 64,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "session": "ny_open",
+      "stamp_hour": 1
+     },
+     "cell": "CADJPY.clock_transition.p=e7310de68b05f36e",
+     "kind": "certified",
+     "bars": "own"
+    },
+    {
      "symbol": "AUDJPY",
      "family": "clock_transition",
      "params": {
@@ -1582,10 +1597,10 @@
       "lead_bars": 1,
       "mode": "into",
       "regime": "high_vol",
-      "session": "london_am",
+      "session": "ny_open",
       "stamp_hour": 1
      },
-     "cell": "CHFJPY.clock_transition.p=ab13a528643f5464",
+     "cell": "CHFJPY.clock_transition.p=52ee3c44bb880a72",
      "kind": "certified",
      "bars": "own"
     },
@@ -1598,58 +1613,11 @@
       "lead_bars": 1,
       "mode": "into",
       "regime": "high_vol",
-      "session": "ny_open",
+      "session": "london_am",
       "stamp_hour": 1
      },
-     "cell": "CHFJPY.clock_transition.p=52ee3c44bb880a72",
+     "cell": "CHFJPY.clock_transition.p=ab13a528643f5464",
      "kind": "certified",
-     "bars": "own"
-    },
-    {
-     "symbol": "CADJPY",
-     "family": "entry_conditioned",
-     "params": {
-      "base_family": "clock_transition",
-      "base_params": {
-       "hold_bars": 32,
-       "label": "cme_fx_close",
-       "lead_bars": 1,
-       "mode": "into",
-       "session": "asia",
-       "stamp_hour": 1
-      },
-      "dows": [
-       0
-      ],
-      "session": "asia",
-      "symbol": "GBPJPY",
-      "timeframe": "M15"
-     },
-     "cell": "external.CADJPY@M15.entry_conditioned.p=59d9de2e85b99693",
-     "kind": "certificate",
-     "bars": "own"
-    },
-    {
-     "symbol": "CADJPY",
-     "family": "entry_conditioned",
-     "params": {
-      "base_family": "clock_transition",
-      "base_params": {
-       "hold_bars": 32,
-       "label": "cme_fx_close",
-       "lead_bars": 1,
-       "mode": "into",
-       "session": "asia",
-       "stamp_hour": 1
-      },
-      "dows": [
-       0
-      ],
-      "symbol": "GBPJPY",
-      "timeframe": "M15"
-     },
-     "cell": "external.CADJPY@M15.entry_conditioned.p=2a835c7be819c5bf",
-     "kind": "certificate",
      "bars": "own"
     },
     {
@@ -1726,22 +1694,21 @@
      "kind": "failed_positive"
     }
    ],
-   "n_members": 11,
+   "n_members": 10,
    "weights": [
-    9.94618e-05,
-    9.94618e-05,
-    9.93867e-05,
-    0.0001505032,
-    0.0001505032,
-    0.0005206633,
-    0.0005206633,
-    0.000199197,
-    0.000199197,
-    0.0002359318,
-    0.0003998368
+    7.66493e-05,
+    7.66493e-05,
+    7.66493e-05,
+    7.66248e-05,
+    0.0001258406,
+    0.0001258406,
+    0.0001942035,
+    0.0001942035,
+    0.0002309774,
+    0.0003974675
    ],
    "hold_bars": 24,
-   "threshold": 0.02015344,
+   "threshold": 0.03422408,
    "combiner": {
     "comb": "mincorr",
     "hold": 24,
@@ -1749,7 +1716,7 @@
     "kmax": 16,
     "tilt": 0.0
    },
-   "n_exotic_or_cross_inputs": 6,
+   "n_exotic_or_cross_inputs": 5,
    "capacity": {
     "median_ticks_per_bar": 5339.0,
     "participation_1pct_ticks": 53.39,
@@ -1758,499 +1725,6 @@
    "proposed": true,
    "proposal_verdict": "ok",
    "throttled": "changed book; re-proposal waits out REPROPOSE_S"
-  },
-  {
-   "symbol": "EURJPY",
-   "n_members_offered": 48,
-   "n_members_built": 48,
-   "cost_frac": 5.390654892881149e-05,
-   "cell": "EURJPY.ensemble.all",
-   "session": "all",
-   "train_hours": null,
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-07-04 12:00:00+00:00",
-   "cost_surface": {
-    "base": 5.390654892881149e-05,
-    "fusion_hour_ratio_max": 37.125,
-    "ftmo_refused_hours": 1,
-    "ftmo_hours_lifted": 23,
-    "max_over_base": 37.125
-   },
-   "status": "COMBINED",
-   "n_configs": 24,
-   "pbo": 0.0,
-   "selected": {
-    "comb": "hrp",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 24,
-    "tilt": 0.0
-   },
-   "selected_key": "{\"comb\": \"hrp\", \"hold\": 24, \"kmax\": 24, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.853137,
-   "g_full": 0.600915,
-   "g_best_member": -0.039701,
-   "d_elogw": 0.640616,
-   "n_full": 1199,
-   "t_full": 2.394,
-   "t_deflated": 0.414,
-   "holdout_net": 0.0535967,
-   "holdout_n": 300,
-   "net_full": 0.46887183,
-   "by_regime": {
-    "high_vol": {
-     "n": 639,
-     "net": 0.25468575
-    },
-    "low_vol": {
-     "n": 560,
-     "net": 0.21418609
-    }
-   },
-   "members": [
-    {
-     "symbol": "EURJPY",
-     "family": "relative_value",
-     "params": {
-      "conditioner": "alt:fred_ust_real:y_DFII10_pct:gt:0.5",
-      "peer_symbol": "BCHUSD",
-      "regime": "low_vol",
-      "representation": "macro",
-      "session": "ny"
-     },
-     "cell": "EURJPY.relative_value.p=3eaedfaadb84b84c",
-     "kind": "failed_positive"
-    },
-    {
-     "symbol": "EURJPY",
-     "family": "relative_value",
-     "params": {
-      "peer_symbol": "XAGUSD",
-      "regime": "low_vol",
-      "session": "ny"
-     },
-     "cell": "EURJPY.relative_value.p=d51df06d2c7fe19c",
-     "kind": "failed_positive"
-    },
-    {
-     "symbol": "AUDJPY",
-     "family": "clock_transition",
-     "params": {
-      "hold_bars": 32,
-      "label": "cme_fx_close",
-      "lead_bars": 1,
-      "mode": "into",
-      "session": "asia",
-      "stamp_hour": 1
-     },
-     "cell": "external.AUDJPY.clock_transition.p=01927c8af8edef0e",
-     "kind": "certificate",
-     "bars": "own"
-    },
-    {
-     "symbol": "AUDJPY",
-     "family": "clock_transition",
-     "params": {
-      "hold_bars": 2048,
-      "label": "cme_fx_close",
-      "lead_bars": 1,
-      "mode": "into",
-      "session": "asia",
-      "stamp_hour": 1
-     },
-     "cell": "external.AUDJPY.clock_transition.p=05688b02c201e07a",
-     "kind": "certificate",
-     "bars": "own"
-    },
-    {
-     "symbol": "EURJPY",
-     "family": "macro_conditional",
-     "params": {
-      "regime_high": 0.5,
-      "side_in_high": -1,
-      "rr": 2.0,
-      "ttl_bars": 96,
-      "atr_n": 20,
-      "session": "ldn_ny"
-     },
-     "cell": "EURJPY.macro_conditional.p=befbf7a9f552570d",
-     "kind": "failed_positive"
-    },
-    {
-     "symbol": "EURJPY",
-     "family": "volatility_breakout_kr",
-     "params": {},
-     "cell": "EURJPY.volatility_breakout_kr.p=44136fa355b3678a",
-     "kind": "failed_positive"
-    },
-    {
-     "symbol": "CADJPY",
-     "family": "entry_conditioned",
-     "params": {
-      "base_family": "clock_transition",
-      "base_params": {
-       "hold_bars": 32,
-       "label": "cme_fx_close",
-       "lead_bars": 1,
-       "mode": "into",
-       "session": "asia",
-       "stamp_hour": 1
-      },
-      "dows": [
-       0
-      ],
-      "symbol": "GBPJPY",
-      "timeframe": "M15"
-     },
-     "cell": "external.CADJPY@M15.entry_conditioned.p=2a835c7be819c5bf",
-     "kind": "certificate",
-     "bars": "own"
-    },
-    {
-     "symbol": "CADJPY",
-     "family": "entry_conditioned",
-     "params": {
-      "base_family": "clock_transition",
-      "base_params": {
-       "hold_bars": 32,
-       "label": "cme_fx_close",
-       "lead_bars": 1,
-       "mode": "into",
-       "session": "asia",
-       "stamp_hour": 1
-      },
-      "dows": [
-       0
-      ],
-      "session": "asia",
-      "symbol": "GBPJPY",
-      "timeframe": "M15"
-     },
-     "cell": "external.CADJPY@M15.entry_conditioned.p=59d9de2e85b99693",
-     "kind": "certificate",
-     "bars": "own"
-    },
-    {
-     "symbol": "CHFJPY",
-     "family": "clock_transition",
-     "params": {
-      "hold_bars": 8,
-      "label": "cme_fx_close",
-      "lead_bars": 1,
-      "mode": "into",
-      "regime": "high_vol",
-      "session": "london_am",
-      "stamp_hour": 1
-     },
-     "cell": "CHFJPY.clock_transition.p=ab13a528643f5464",
-     "kind": "certified",
-     "bars": "own"
-    },
-    {
-     "symbol": "CHFJPY",
-     "family": "clock_transition",
-     "params": {
-      "hold_bars": 8,
-      "label": "cme_fx_close",
-      "lead_bars": 1,
-      "mode": "into",
-      "regime": "high_vol",
-      "session": "ny_open",
-      "stamp_hour": 1
-     },
-     "cell": "CHFJPY.clock_transition.p=52ee3c44bb880a72",
-     "kind": "certified",
-     "bars": "own"
-    },
-    {
-     "symbol": "EURJPY",
-     "family": "cross_sectional_class_reversal",
-     "params": {
-      "dispersion": "high",
-      "hold_d": 3,
-      "lookback_d": 1,
-      "symbol": "CORN"
-     },
-     "cell": "EURJPY.cross_sectional_class_reversal.p=d3916679fa0f590d",
-     "kind": "failed_positive"
-    },
-    {
-     "symbol": "EURJPY",
-     "family": "relative_value",
-     "params": {
-      "conditioner": "alt:xfer_spx_vix_levmoney:x_pct:gt:0.5",
-      "peer_symbol": "CADJPY",
-      "regime": "high_vol",
-      "representation": "cross_asset",
-      "session": "ny"
-     },
-     "cell": "EURJPY.relative_value.p=65f49ad3fda6c62f",
-     "kind": "failed_positive"
-    },
-    {
-     "symbol": "EURJPY",
-     "family": "vol_transition",
-     "params": {
-      "representation": "external_engine",
-      "session": "ny"
-     },
-     "cell": "EURJPY.vol_transition.p=9b3638e411da9148",
-     "kind": "failed_positive"
-    },
-    {
-     "symbol": "EURJPY",
-     "family": "vol_transition",
-     "params": {
-      "regime": "high_vol",
-      "representation": "price_only",
-      "session": "ny"
-     },
-     "cell": "EURJPY.vol_transition.p=cac7ef92b576701d",
-     "kind": "failed_positive"
-    },
-    {
-     "symbol": "EURJPY",
-     "family": "vol_transition",
-     "params": {
-      "representation": "price_only",
-      "session": "ny"
-     },
-     "cell": "EURJPY.vol_transition.p=388bb2374d4eadee",
-     "kind": "failed_positive"
-    },
-    {
-     "symbol": "EURJPY",
-     "family": "cross_asset_residual",
-     "params": {
-      "regime": "low_vol",
-      "session": "asia",
-      "factor_symbols": [
-       "BCHUSD",
-       "ETHUSD",
-       "BTCUSD",
-       "LTCUSD",
-       "AUDUSD",
-       "EURGBP",
-       "NZDJPY",
-       "AUDNZD"
-      ]
-     },
-     "cell": "EURJPY.cross_asset_residual.p=f55ce42f18feaa8a",
-     "kind": "failed_positive"
-    },
-    {
-     "symbol": "EURJPY",
-     "family": "cross_asset_residual",
-     "params": {
-      "regime": "low_vol",
-      "session": "asia",
-      "side_mode": "revert",
-      "factor_symbols": [
-       "BCHUSD",
-       "ETHUSD",
-       "BTCUSD",
-       "LTCUSD",
-       "AUDUSD",
-       "EURGBP",
-       "NZDJPY",
-       "AUDNZD"
-      ]
-     },
-     "cell": "EURJPY.cross_asset_residual.p=854835f984131f4b",
-     "kind": "failed_positive"
-    },
-    {
-     "symbol": "EURAUD",
-     "family": "mass_screen_clock",
-     "params": {
-      "atr_n": 20,
-      "cond_feat": "",
-      "cond_hi": 1e+300,
-      "cond_lo": -1e+300,
-      "direction": 1,
-      "feat": "",
-      "gv": 1,
-      "hold": 2,
-      "hour": 23,
-      "leader": "",
-      "op": "gt",
-      "regime": "high_vol",
-      "stop_atr": 2.5,
-      "thr": 0.0,
-      "weekday": -1
-     },
-     "cell": "EURAUD.mass_screen_clock.p=a23da7352878b6cf",
-     "kind": "certified",
-     "bars": "own"
-    },
-    {
-     "symbol": "EURJPY",
-     "family": "mass_screen_clock",
-     "params": {
-      "atr_n": 20,
-      "cond_feat": "",
-      "cond_hi": 1e+300,
-      "cond_lo": -1e+300,
-      "direction": -1,
-      "feat": "",
-      "gv": 1,
-      "hold": 2,
-      "hour": 21,
-      "leader": "",
-      "op": "gt",
-      "regime": "high_vol",
-      "session": "london_am",
-      "stop_atr": 2.5,
-      "thr": 0.0,
-      "weekday": 0
-     },
-     "cell": "EURJPY.mass_screen_clock.p=fdf6b1d8c1532edc",
-     "kind": "failed_positive"
-    },
-    {
-     "symbol": "EURJPY",
-     "family": "mass_screen_clock",
-     "params": {
-      "atr_n": 20,
-      "cond_feat": "",
-      "cond_hi": 1e+300,
-      "cond_lo": -1e+300,
-      "direction": -1,
-      "feat": "",
-      "gv": 1,
-      "hold": 2,
-      "hour": 21,
-      "leader": "",
-      "op": "gt",
-      "regime": "high_vol",
-      "session": "ny_open",
-      "stop_atr": 2.5,
-      "thr": 0.0,
-      "weekday": 0
-     },
-     "cell": "EURJPY.mass_screen_clock.p=d98521a7d28b4b38",
-     "kind": "failed_positive"
-    },
-    {
-     "symbol": "EURJPY",
-     "family": "cross_asset_residual",
-     "params": {
-      "entry_timing": "delayed",
-      "execution_style": "market",
-      "regime": "low_vol",
-      "session": "asia",
-      "factor_symbols": [
-       "BCHUSD",
-       "ETHUSD",
-       "BTCUSD",
-       "LTCUSD",
-       "AUDUSD",
-       "EURGBP",
-       "NZDJPY",
-       "AUDNZD"
-      ]
-     },
-     "cell": "EURJPY.cross_asset_residual.p=f125ea333637f2ea",
-     "kind": "failed_positive"
-    },
-    {
-     "symbol": "EURJPY",
-     "family": "cross_sectional_class_hf_moment",
-     "params": {
-      "hold_d": 20,
-      "measure": "max_ret",
-      "symbol": "XNIUSD",
-      "timeframe": "H1",
-      "window_d": 20
-     },
-     "cell": "EURJPY.cross_sectional_class_hf_moment.p=310ccba0276797c0",
-     "kind": "failed_positive"
-    },
-    {
-     "symbol": "EURJPY",
-     "family": "cross_sectional_class_ltr",
-     "params": {
-      "hold_d": 5,
-      "train_d": 1000,
-      "timeframe": "H1",
-      "symbol": "GBPCAD"
-     },
-     "cell": "EURJPY.cross_sectional_class_ltr.p=25503f989d43ff3e",
-     "kind": "failed_positive"
-    },
-    {
-     "symbol": "EURJPY",
-     "family": "cross_sectional_class_reversal",
-     "params": {
-      "dispersion": "high",
-      "hold_d": 3,
-      "lookback_d": 3,
-      "symbol": "XPDUSD"
-     },
-     "cell": "EURJPY.cross_sectional_class_reversal.p=68a0e39cc7e7770f",
-     "kind": "failed_positive"
-    }
-   ],
-   "n_members": 24,
-   "weights": [
-    0.0002222831,
-    0.0001898393,
-    1.86813e-05,
-    0.0001463164,
-    0.0001385997,
-    1.86374e-05,
-    0.0010526242,
-    0.0010526242,
-    0.0001306184,
-    7.3319e-05,
-    0.0005413676,
-    0.0002748689,
-    0.0003777642,
-    0.0005360761,
-    0.0003777642,
-    0.0001165392,
-    0.0001165392,
-    0.0001171742,
-    -0.0008085422,
-    -0.0008085422,
-    0.0002331407,
-    0.0001315975,
-    0.000186429,
-    0.0006182181
-   ],
-   "hold_bars": 24,
-   "threshold": 0.00650409,
-   "combiner": {
-    "comb": "hrp",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 24,
-    "tilt": 0.0
-   },
-   "n_exotic_or_cross_inputs": 7,
-   "capacity": {
-    "median_ticks_per_bar": 5339.0,
-    "participation_1pct_ticks": 53.39,
-    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
-   },
-   "proposed": true,
-   "proposal_verdict": "ok",
-   "independence": {
-    "bar": 0.9,
-    "min_days": 60,
-    "n_book_columns": 0,
-    "n_members": 24,
-    "max_corr_book": null,
-    "max_corr_book_column": null,
-    "max_corr_members": 0.0959,
-    "max_corr_member": "external.AUDJPY.clock_transition.p=01927c8af8edef0e",
-    "n_book_measured": 0,
-    "n_members_measured": 24,
-    "verdict": "INDEPENDENT",
-    "why": "max |corr| None to 0 of 0 live column(s) and 0.0959 to 24 member(s), all below 0.9"
-   }
   },
   {
    "symbol": "EURUSD",
@@ -11433,115 +10907,6 @@
    "throttled": "changed book; re-proposal waits out REPROPOSE_S"
   },
   {
-   "symbol": "EURJPY",
-   "n_members_offered": 48,
-   "n_members_built": 48,
-   "cost_frac": 5.390654892881149e-05,
-   "cell": "EURJPY.ensemble.all",
-   "session": "all",
-   "train_hours": null,
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-07-04 12:00:00+00:00",
-   "cost_surface": {
-    "base": 5.390654892881149e-05,
-    "fusion_hour_ratio_max": 37.125,
-    "ftmo_refused_hours": 1,
-    "ftmo_hours_lifted": 23,
-    "max_over_base": 37.125
-   },
-   "status": "COMBINED",
-   "n_configs": 24,
-   "pbo": 0.0,
-   "selected": {
-    "comb": "hrp",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 24,
-    "tilt": 0.0
-   },
-   "selected_key": "{\"comb\": \"hrp\", \"hold\": 24, \"kmax\": 24, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.853137,
-   "g_full": 0.600915,
-   "g_best_member": -0.039701,
-   "d_elogw": 0.640616,
-   "n_full": 1199,
-   "t_full": 2.394,
-   "t_deflated": 0.414,
-   "holdout_net": 0.0535967,
-   "holdout_n": 300,
-   "net_full": 0.46887183,
-   "by_regime": {
-    "high_vol": {
-     "n": 639,
-     "net": 0.25468575
-    },
-    "low_vol": {
-     "n": 560,
-     "net": 0.21418609
-    }
-   },
-   "n_members": 24,
-   "weights": [
-    0.0002222831,
-    0.0001898393,
-    1.86813e-05,
-    0.0001463164,
-    0.0001385997,
-    1.86374e-05,
-    0.0010526242,
-    0.0010526242,
-    0.0001306184,
-    7.3319e-05,
-    0.0005413676,
-    0.0002748689,
-    0.0003777642,
-    0.0005360761,
-    0.0003777642,
-    0.0001165392,
-    0.0001165392,
-    0.0001171742,
-    -0.0008085422,
-    -0.0008085422,
-    0.0002331407,
-    0.0001315975,
-    0.000186429,
-    0.0006182181
-   ],
-   "hold_bars": 24,
-   "threshold": 0.00650409,
-   "combiner": {
-    "comb": "hrp",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 24,
-    "tilt": 0.0
-   },
-   "n_exotic_or_cross_inputs": 7,
-   "capacity": {
-    "median_ticks_per_bar": 5339.0,
-    "participation_1pct_ticks": 53.39,
-    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
-   },
-   "proposed": true,
-   "proposal_verdict": "ok",
-   "independence": {
-    "bar": 0.9,
-    "min_days": 60,
-    "n_book_columns": 0,
-    "n_members": 24,
-    "max_corr_book": null,
-    "max_corr_book_column": null,
-    "max_corr_members": 0.0959,
-    "max_corr_member": "external.AUDJPY.clock_transition.p=01927c8af8edef0e",
-    "n_book_measured": 0,
-    "n_members_measured": 24,
-    "verdict": "INDEPENDENT",
-    "why": "max |corr| None to 0 of 0 live column(s) and 0.0959 to 24 member(s), all below 0.9"
-   }
-  },
-  {
    "symbol": "USDCAD",
    "n_members_offered": 48,
    "n_members_built": 46,
@@ -13593,6 +12958,101 @@
    },
    "proposed": false,
    "proposal_verdict": "OOS net <= 0"
+  },
+  {
+   "symbol": "EURJPY",
+   "n_members_offered": 48,
+   "n_members_built": 48,
+   "cost_frac": 5.390654892881149e-05,
+   "cell": "EURJPY.ensemble.all",
+   "session": "all",
+   "train_hours": null,
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-07-04 12:00:00+00:00",
+   "cost_surface": {
+    "base": 5.390654892881149e-05,
+    "fusion_hour_ratio_max": 37.125,
+    "ftmo_refused_hours": 1,
+    "ftmo_hours_lifted": 23,
+    "max_over_base": 37.125
+   },
+   "status": "COMBINED",
+   "n_configs": 24,
+   "pbo": 0.0,
+   "selected": {
+    "comb": "hrp",
+    "hold": 24,
+    "m": 1.0,
+    "kmax": 24,
+    "tilt": 0.0
+   },
+   "selected_key": "{\"comb\": \"hrp\", \"hold\": 24, \"kmax\": 24, \"m\": 1.0, \"tilt\": 0.0}",
+   "g_inner": 0.826492,
+   "g_full": 0.308349,
+   "g_best_member": -0.039701,
+   "d_elogw": 0.34805,
+   "n_full": 1197,
+   "t_full": 1.715,
+   "t_deflated": -0.265,
+   "holdout_net": -0.07110926,
+   "holdout_n": 300,
+   "net_full": 0.3376512,
+   "by_regime": {
+    "high_vol": {
+     "n": 652,
+     "net": 0.18401073
+    },
+    "low_vol": {
+     "n": 545,
+     "net": 0.15364047
+    }
+   },
+   "n_members": 24,
+   "weights": [
+    0.0002836347,
+    0.0002422546,
+    1.91453e-05,
+    1.91453e-05,
+    0.0001767905,
+    3.82704e-05,
+    2.37579e-05,
+    7.65528e-05,
+    4.67568e-05,
+    0.0004373659,
+    0.0003507054,
+    0.0004818078,
+    0.0012026033,
+    0.0004818078,
+    0.0001312717,
+    0.0001312717,
+    -0.0008514928,
+    -0.0008514928,
+    0.0002626118,
+    4.13996e-05,
+    0.0001323722,
+    0.0004089928,
+    4.13837e-05,
+    0.0001184239
+   ],
+   "hold_bars": 24,
+   "threshold": 0.00786806,
+   "combiner": {
+    "comb": "hrp",
+    "hold": 24,
+    "m": 1.0,
+    "kmax": 24,
+    "tilt": 0.0
+   },
+   "n_exotic_or_cross_inputs": 5,
+   "capacity": {
+    "median_ticks_per_bar": 5339.0,
+    "participation_1pct_ticks": 53.39,
+    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
+   },
+   "proposed": false,
+   "proposal_verdict": "holdout fold net <= 0"
   },
   {
    "symbol": "HK50",
@@ -16111,22 +15571,21 @@
      "net": 0.1768332
     }
    },
-   "n_members": 11,
+   "n_members": 10,
    "weights": [
-    9.94618e-05,
-    9.94618e-05,
-    9.93867e-05,
-    0.0001505032,
-    0.0001505032,
-    0.0005206633,
-    0.0005206633,
-    0.000199197,
-    0.000199197,
-    0.0002359318,
-    0.0003998368
+    7.66493e-05,
+    7.66493e-05,
+    7.66493e-05,
+    7.66248e-05,
+    0.0001258406,
+    0.0001258406,
+    0.0001942035,
+    0.0001942035,
+    0.0002309774,
+    0.0003974675
    ],
    "hold_bars": 24,
-   "threshold": 0.02015344,
+   "threshold": 0.03422408,
    "combiner": {
     "comb": "mincorr",
     "hold": 24,
@@ -16134,7 +15593,7 @@
     "kmax": 16,
     "tilt": 0.0
    },
-   "n_exotic_or_cross_inputs": 6,
+   "n_exotic_or_cross_inputs": 5,
    "capacity": {
     "median_ticks_per_bar": 5339.0,
     "participation_1pct_ticks": 53.39,
@@ -20229,16 +19688,16 @@
   },
   "ledger_cursor": 1018750722,
   "ledger_size": 1018750722,
-  "seconds": 10.0
+  "seconds": 134.0
  },
  "resident": {
-  "pid": 33592,
-  "started_at": "2026-12-17T00:15:02.240097+00:00",
-  "steps": 55,
-  "proposed_this_process": 6,
+  "pid": 14792,
+  "started_at": "2026-12-17T07:39:20.916502+00:00",
+  "steps": 1,
+  "proposed_this_process": 0,
   "priority": "BELOW_NORMAL",
   "duty": {
-   "busy_s": 22051.0,
+   "busy_s": 1151.5,
    "idle_s": 0.0,
    "duty_lifetime": 1.0,
    "duty_last_hour": 1.0,
