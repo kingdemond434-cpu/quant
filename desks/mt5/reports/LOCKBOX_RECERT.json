@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-17T11:39:39+00:00",
+ "generated_utc": "2026-12-17T12:44:19+00:00",
  "attestation_in_force": "mt5-original-universal-10-v3-reserved-lockbox",
  "canon_attestation": "mt5-original-universal-10-v3-reserved-lockbox",
  "report_attestation": "mt5-original-universal-10-v3-reserved-lockbox",
@@ -10,14 +10,14 @@
  },
  "n_certificates": 52,
  "counts": {
-  "REMINTED": 13,
+  "REMINTED": 3,
   "RETIRED": 39,
-  "PENDING": 0,
+  "PENDING": 10,
   "RESTAMPED": 0,
   "ABSENT": 0
  },
  "before_lockbox_equals_wf": 52,
- "after_lockbox_equals_wf": 4,
+ "after_lockbox_equals_wf": 0,
  "restamped": 0,
  "done": false,
  "done_rule": "every certificate REMINTED or RETIRED under the attestation in force, none RESTAMPED, and 0 REMINTED rows with lockbox Sharpe == WF Sharpe",
@@ -166,11 +166,11 @@
     "state": "REMINTED",
     "store": "canon",
     "key": "external.AUDCHF.overnight_gap_decay.p=44136fa355b3678a",
-    "lockbox_sharpe": 0.5311,
-    "wf_sharpe": 0.8244,
+    "lockbox_sharpe": 0.5284,
+    "wf_sharpe": 0.6032,
     "lockbox_passed": true,
     "lockbox_equals_wf": false,
-    "gated_at": "2026-12-16T22:04:33.426598+00:00",
+    "gated_at": "2026-12-17T05:04:34.671226+00:00",
     "attestation": "mt5-original-universal-10-v3-reserved-lockbox"
    }
   },
@@ -397,11 +397,11 @@
     "state": "REMINTED",
     "store": "canon",
     "key": "external.CADCHF.overnight_gap_decay.p=44136fa355b3678a",
-    "lockbox_sharpe": 0.6847,
-    "wf_sharpe": 0.6847,
+    "lockbox_sharpe": 0.6853,
+    "wf_sharpe": 0.7005,
     "lockbox_passed": true,
-    "lockbox_equals_wf": true,
-    "gated_at": "2026-09-24T23:59:27.788277+00:00",
+    "lockbox_equals_wf": false,
+    "gated_at": "2026-12-17T05:04:36.970520+00:00",
     "attestation": "mt5-original-universal-10-v3-reserved-lockbox"
    }
   },
@@ -530,15 +530,10 @@
     "source": "baseline"
    },
    "after": {
-    "state": "REMINTED",
+    "state": "PENDING",
     "store": "canon",
     "key": "external.CHFDKK.overnight_gap_decay.p=44136fa355b3678a",
-    "lockbox_sharpe": 0.5366,
-    "wf_sharpe": 0.5598,
-    "lockbox_passed": true,
-    "lockbox_equals_wf": false,
-    "gated_at": "2026-11-22T20:08:38.224472+00:00",
-    "attestation": "mt5-original-universal-10-v3-reserved-lockbox"
+    "why": "in pending_rejudge: not yet reached by a sweep under the new header"
    }
   },
   "external.CHFNOK.carry.p=98d776f3e210d3e2": {
@@ -563,15 +558,10 @@
     "source": "baseline"
    },
    "after": {
-    "state": "REMINTED",
+    "state": "PENDING",
     "store": "canon",
     "key": "external.CHFNOK.carry.p=98d776f3e210d3e2",
-    "lockbox_sharpe": 0.6191,
-    "wf_sharpe": 0.6191,
-    "lockbox_passed": true,
-    "lockbox_equals_wf": true,
-    "gated_at": "2026-09-27T02:15:47.082106+00:00",
-    "attestation": "mt5-original-universal-10-v3-reserved-lockbox"
+    "why": "in pending_rejudge: not yet reached by a sweep under the new header"
    }
   },
   "external.EURCHF.discovered.p=16bd35526c7f3515": {
@@ -1099,15 +1089,10 @@
     "source": "baseline"
    },
    "after": {
-    "state": "REMINTED",
+    "state": "PENDING",
     "store": "canon",
     "key": "external.EURNOK.overnight_gap_decay.p=44136fa355b3678a",
-    "lockbox_sharpe": 0.4069,
-    "wf_sharpe": 0.4862,
-    "lockbox_passed": true,
-    "lockbox_equals_wf": false,
-    "gated_at": "2026-10-28T23:33:43.514527+00:00",
-    "attestation": "mt5-original-universal-10-v3-reserved-lockbox"
+    "why": "in pending_rejudge: not yet reached by a sweep under the new header"
    }
   },
   "external.EURUSD.discovered.p=6d034b421914e1a2": {
@@ -1210,15 +1195,10 @@
     "source": "baseline"
    },
    "after": {
-    "state": "REMINTED",
+    "state": "PENDING",
     "store": "canon",
     "key": "external.EURZAR.overnight_gap_decay.p=44136fa355b3678a",
-    "lockbox_sharpe": 0.4657,
-    "wf_sharpe": 0.4657,
-    "lockbox_passed": true,
-    "lockbox_equals_wf": true,
-    "gated_at": "2026-09-27T02:15:54.802508+00:00",
-    "attestation": "mt5-original-universal-10-v3-reserved-lockbox"
+    "why": "in pending_rejudge: not yet reached by a sweep under the new header"
    }
   },
   "external.GBPCHF.overnight_gap_decay.p=44136fa355b3678a": {
@@ -1244,11 +1224,11 @@
     "state": "REMINTED",
     "store": "canon",
     "key": "external.GBPCHF.overnight_gap_decay.p=44136fa355b3678a",
-    "lockbox_sharpe": 0.7568,
-    "wf_sharpe": 0.7568,
+    "lockbox_sharpe": 0.7741,
+    "wf_sharpe": 0.3527,
     "lockbox_passed": true,
-    "lockbox_equals_wf": true,
-    "gated_at": "2026-09-27T02:15:55.091142+00:00",
+    "lockbox_equals_wf": false,
+    "gated_at": "2026-12-17T05:04:38.254225+00:00",
     "attestation": "mt5-original-universal-10-v3-reserved-lockbox"
    }
   },
@@ -1342,15 +1322,10 @@
     "source": "baseline"
    },
    "after": {
-    "state": "REMINTED",
+    "state": "PENDING",
     "store": "canon",
     "key": "external.GBPMXN.overnight_gap_decay.p=44136fa355b3678a",
-    "lockbox_sharpe": 0.7003,
-    "wf_sharpe": 0.6996,
-    "lockbox_passed": true,
-    "lockbox_equals_wf": false,
-    "gated_at": "2026-10-28T23:33:50.600230+00:00",
-    "attestation": "mt5-original-universal-10-v3-reserved-lockbox"
+    "why": "in pending_rejudge: not yet reached by a sweep under the new header"
    }
   },
   "external.GBPNOK.overnight_gap_decay.p=44136fa355b3678a": {
@@ -1373,15 +1348,10 @@
     "source": "baseline"
    },
    "after": {
-    "state": "REMINTED",
+    "state": "PENDING",
     "store": "canon",
     "key": "external.GBPNOK.overnight_gap_decay.p=44136fa355b3678a",
-    "lockbox_sharpe": 0.3785,
-    "wf_sharpe": 0.6154,
-    "lockbox_passed": true,
-    "lockbox_equals_wf": false,
-    "gated_at": "2026-10-28T23:33:52.114546+00:00",
-    "attestation": "mt5-original-universal-10-v3-reserved-lockbox"
+    "why": "in pending_rejudge: not yet reached by a sweep under the new header"
    }
   },
   "external.GBPSEK.overnight_gap_decay.p=44136fa355b3678a": {
@@ -1404,15 +1374,10 @@
     "source": "baseline"
    },
    "after": {
-    "state": "REMINTED",
+    "state": "PENDING",
     "store": "canon",
     "key": "external.GBPSEK.overnight_gap_decay.p=44136fa355b3678a",
-    "lockbox_sharpe": 0.4848,
-    "wf_sharpe": 0.4051,
-    "lockbox_passed": true,
-    "lockbox_equals_wf": false,
-    "gated_at": "2026-10-28T23:33:53.901968+00:00",
-    "attestation": "mt5-original-universal-10-v3-reserved-lockbox"
+    "why": "in pending_rejudge: not yet reached by a sweep under the new header"
    }
   },
   "external.GBPZAR.overnight_gap_decay.p=44136fa355b3678a": {
@@ -1435,15 +1400,10 @@
     "source": "baseline"
    },
    "after": {
-    "state": "REMINTED",
+    "state": "PENDING",
     "store": "canon",
     "key": "external.GBPZAR.overnight_gap_decay.p=44136fa355b3678a",
-    "lockbox_sharpe": 0.4481,
-    "wf_sharpe": 0.5894,
-    "lockbox_passed": true,
-    "lockbox_equals_wf": false,
-    "gated_at": "2026-11-18T07:12:57.514100+00:00",
-    "attestation": "mt5-original-universal-10-v3-reserved-lockbox"
+    "why": "in pending_rejudge: not yet reached by a sweep under the new header"
    }
   },
   "external.NZDCAD.discovered.p=0ffb1e19a04f260e": {
@@ -1731,15 +1691,10 @@
     "source": "baseline"
    },
    "after": {
-    "state": "REMINTED",
+    "state": "PENDING",
     "store": "canon",
     "key": "external.USDMXN.overnight_gap_decay.p=44136fa355b3678a",
-    "lockbox_sharpe": 0.7961,
-    "wf_sharpe": 0.5858,
-    "lockbox_passed": true,
-    "lockbox_equals_wf": false,
-    "gated_at": "2026-11-22T20:08:38.690169+00:00",
-    "attestation": "mt5-original-universal-10-v3-reserved-lockbox"
+    "why": "in pending_rejudge: not yet reached by a sweep under the new header"
    }
   },
   "external.USDZAR.overnight_gap_decay.p=44136fa355b3678a": {
@@ -1762,15 +1717,10 @@
     "source": "baseline"
    },
    "after": {
-    "state": "REMINTED",
+    "state": "PENDING",
     "store": "canon",
     "key": "external.USDZAR.overnight_gap_decay.p=44136fa355b3678a",
-    "lockbox_sharpe": 0.4585,
-    "wf_sharpe": 0.5388,
-    "lockbox_passed": true,
-    "lockbox_equals_wf": false,
-    "gated_at": "2026-10-28T23:34:10.696969+00:00",
-    "attestation": "mt5-original-universal-10-v3-reserved-lockbox"
+    "why": "in pending_rejudge: not yet reached by a sweep under the new header"
    }
   },
   "external.XAUUSD.session_range_breakout.rr=1.5_wb=12": {
