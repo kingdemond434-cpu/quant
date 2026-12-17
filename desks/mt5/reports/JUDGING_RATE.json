@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T01:33:56+00:00",
+ "at": "2026-12-17T02:02:57+00:00",
  "status": "MEASURED",
  "verdicts": {
   "status": "MEASURED",
@@ -7,32 +7,32 @@
   "rows_unstamped": 0,
   "last_verdict_at": "2026-12-17T01:17:54+00:00",
   "counts": {
-   "1h": 1586,
+   "1h": 1266,
    "24h": 30636,
    "7d": 572826,
    "build_step_lo": 7320,
-   "build_step_hi": 1586
+   "build_step_hi": 0
   },
   "count_basis": "changed verdict events; unchanged retests do not append",
   "first_terminal_counts": {
-   "1h": 74,
+   "1h": 6,
    "24h": 12475,
    "7d": 243558,
    "build_step_lo": 1922,
-   "build_step_hi": 74
+   "build_step_hi": 0
   },
   "first_terminal_cells": 1329168,
   "first_terminal_per_hour": {
-   "1h": 74.0,
+   "1h": 6.0,
    "24h": 519.792,
    "7d": 1449.75
   },
   "per_hour": {
-   "1h": 1586.0,
+   "1h": 1266.0,
    "24h": 1276.5,
    "7d": 3409.679
   },
-  "resumed_from_row": 3051945,
+  "resumed_from_row": 3053211,
   "checkpoint": "saved",
   "classes": {
    "status": "MEASURED",
@@ -116,12 +116,12 @@
  "created": {
   "status": "MEASURED",
   "counts": {
-   "24h": 989,
-   "7d": 408837
+   "24h": 1363,
+   "7d": 408810
   },
   "per_hour": {
-   "24h": 41.208,
-   "7d": 2433.554
+   "24h": 56.792,
+   "7d": 2433.393
   }
  },
  "verdicts_per_hour": 1276.5,
@@ -130,17 +130,17 @@
  "first_judged_per_day": 12475.0,
  "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
  "coverage_backlog_fresh": false,
- "created_per_day": 989.0,
+ "created_per_day": 1363.0,
  "backlog": "UNMEASURED",
  "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
  "eta_to_drain": {
   "status": "UNMEASURED",
-  "why": "JUDGE_COVERAGE.json: stale: 29.2h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
+  "why": "JUDGE_COVERAGE.json: stale: 29.7h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
   "missing_inputs": [
    "JUDGE_COVERAGE.json",
    "GAUNTLET_BACKPRESSURE.json"
   ],
-  "unmeasured_readings": 28,
+  "unmeasured_readings": 29,
   "unmeasured_since": "2026-12-15T22:28:52+00:00"
  },
  "workers_planned": 15,
@@ -148,7 +148,7 @@
  "cores_basis": "fixed_reservation",
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-17T01:33:27+00:00",
-  "pid": 27024
+  "started_at": "2026-12-17T02:02:29+00:00",
+  "pid": 31152
  }
 }

@@ -1,71 +1,74 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
+                    "STACKED moat_silver: killed duplicate pid 5736 (kept oldest 13252)",
+                    "STACKED moat_silver: killed duplicate pid 28084 (kept oldest 13252)",
                     "DISABLED MT5-UniversalGate: re-enabled",
                     "DISABLED MT5-QQuantGatesCertify: re-enabled",
+                    "TASK CENSUS UNMEASURED: MT5-Shadow could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.1h old but origin\u0027s newest box-published state is never -- delivery is broken, the desk is not idle | unpushed local commits: 3445 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-16T20:38:05.9407558+01:00 ABORT: box state was not handed to the forge state stage this pass; the next slot retries",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 5.6h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 668.2h old -- delivery is broken, the desk is not idle",
-                    "FEED LAG: 2 CLOCKED symbol(s) \u003e6h stale: NAS100,NZDCAD",
-                    "FEED LAG fixer: re-selected 2 symbol(s) in MarketWatch"
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 6.1h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 668.7h old -- delivery is broken, the desk is not idle",
+                    "FEED LAG: 25 CLOCKED symbol(s) \u003e6h stale: AUDUSD,BTCUSD,EURJPY,EURUSD,GBPJPY,GBPNZD,GBPUSD,NAS100,NZDCAD,NZDCHF,NZDJPY,NZDUSD,US30,USCOCOA,USDCHF,XAGEUR,XAGUSD,XAUAUD,XAUEUR,XAUUSD,XBRUSD,XCUUSD,XNGUSD,XPTUSD,XTIUSD",
+                    "FEED LAG fixer: re-selected 25 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "fail.MT5-MoatSilver":  {
-                                              "cpu":  -1,
-                                              "at":  "2026-12-17T02:20:03.4408702+01:00"
-                                          },
-                  "shadow_cycle.tree2.31532":  {
-                                                   "cpu":  165.265625,
-                                                   "at":  "2026-12-17T02:20:03.4408702+01:00"
+                  "moat_silver.tree2.13252":  {
+                                                  "cpu":  0.46875,
+                                                  "at":  "2026-12-17T02:50:02.7440480+01:00"
+                                              },
+                  "shadow_cycle.tree2.29232":  {
+                                                   "cpu":  169.984375,
+                                                   "at":  "2026-12-17T02:50:02.7440480+01:00"
                                                }
               },
     "alerts_line":  null,
-    "free_gb":  310,
+    "free_gb":  300.7,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  25516,
+                   "free_phys_mb":  27319,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  23828,
-                                          "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  16035,
-                                          "rss_mb":  14864
-                                      },
-                                      {
-                                          "pid":  27236,
-                                          "name":  "miner_candidate_compiler.py",
-                                          "commit_mb":  9808,
-                                          "rss_mb":  8382
+                                          "pid":  2692,
+                                          "name":  "negative_knowledge.py",
+                                          "commit_mb":  16338,
+                                          "rss_mb":  103
                                       },
                                       {
                                           "pid":  28756,
                                           "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  9154,
-                                          "rss_mb":  8037
+                                          "commit_mb":  13723,
+                                          "rss_mb":  12568
+                                      },
+                                      {
+                                          "pid":  1588,
+                                          "name":  "miner_candidate_compiler.py",
+                                          "commit_mb":  8221,
+                                          "rss_mb":  6982
                                       },
                                       {
                                           "pid":  24320,
                                           "name":  "research_tree.py",
                                           "commit_mb":  5732,
-                                          "rss_mb":  97
+                                          "rss_mb":  124
                                       },
                                       {
                                           "pid":  41784,
                                           "name":  "producer.py",
                                           "commit_mb":  4380,
-                                          "rss_mb":  101
+                                          "rss_mb":  102
                                       },
                                       {
-                                          "pid":  27500,
-                                          "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  3803,
-                                          "rss_mb":  3719
+                                          "pid":  23112,
+                                          "name":  "run_sharded_gauntlet.py",
+                                          "commit_mb":  4340,
+                                          "rss_mb":  3282
                                       }
                                   ],
-                   "free_commit_mb":  84666
+                   "free_commit_mb":  61631
                },
     "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-17T01:22:33.0621972Z"
+    "checked_at":  "2026-12-17T01:54:09.9536695Z"
 }
