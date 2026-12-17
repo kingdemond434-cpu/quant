@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-17T00:16:10+00:00",
- "at": "2026-12-17T00:16:10+00:00",
+ "generated_utc": "2026-12-17T05:31:49+00:00",
+ "at": "2026-12-17T05:31:49+00:00",
  "host": "vmi3571445",
  "trading_host": "vmi3571445",
  "machine_id": "bd8613f9-2e5f-4bfa-863a-de86dba8e6a8",
@@ -17,191 +17,194 @@
  },
  "counts_toward_done": false,
  "counts_toward_done_why": "no trading-box id is recorded in config/trading_host.json -- hostname fallback: vmi3571445 matches vmi3571445, reported, never taken as the identity",
- "n_ok": 3,
+ "n_ok": 17,
  "layers": {
   "S01": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/TRUTH_KERNEL.json",
-   "age_h": 193.96,
+   "age_h": 199.22,
    "verdict": "UNMEASURED",
-   "why": "artifact 193.96h old (limit 6.0h)"
+   "why": "artifact 199.22h old (limit 6.0h)"
   },
   "S02": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/DATA_OS.json",
+   "age_h": 5.26,
    "verdict": "UNMEASURED",
-   "why": "artifact absent on this host"
+   "why": "fresh artifact, contract not rejected"
   },
   "S03": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/WORLD_SCIENCE.json",
-   "age_h": 210.86,
+   "age_h": 5.26,
    "verdict": "UNMEASURED",
    "why": "the organ raised: its artifact is an ERROR record"
   },
   "S04": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/MARKET.json",
-   "age_h": 218.97,
+   "age_h": 224.23,
    "verdict": "UNMEASURED",
-   "why": "artifact 218.97h old (limit 6.0h)"
+   "why": "artifact 224.23h old (limit 6.0h)"
   },
   "S05": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/GENOMES.json",
-   "age_h": 208.0,
+   "age_h": 213.26,
    "verdict": "UNMEASURED",
-   "why": "artifact 208.0h old (limit 6.0h)"
+   "why": "artifact 213.26h old (limit 6.0h)"
   },
   "S06": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/QD.json",
-   "age_h": 208.0,
+   "age_h": 213.26,
    "verdict": "UNMEASURED",
-   "why": "artifact 208.0h old (limit 6.0h)"
+   "why": "artifact 213.26h old (limit 6.0h)"
   },
   "S07": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/GENOMES.json",
-   "age_h": 208.0,
+   "age_h": 213.26,
    "verdict": "UNMEASURED",
-   "why": "artifact 208.0h old (limit 6.0h)"
+   "why": "artifact 213.26h old (limit 6.0h)"
   },
   "S08": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/MARKET.json",
-   "age_h": 218.97,
+   "age_h": 224.23,
    "verdict": "UNMEASURED",
-   "why": "artifact 218.97h old (limit 6.0h)"
+   "why": "artifact 224.23h old (limit 6.0h)"
   },
   "S09": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/RED_QUEEN.json",
-   "age_h": 193.96,
+   "age_h": 199.22,
    "verdict": "UNMEASURED",
-   "why": "artifact 193.96h old (limit 6.0h)"
+   "why": "artifact 199.22h old (limit 6.0h)"
   },
   "S10": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/IMMUNE.json",
-   "age_h": 126.97,
+   "age_h": 5.26,
    "verdict": "UNMEASURED",
-   "why": "artifact 126.97h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S11": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/ONLINE_FDR.json",
-   "age_h": 126.97,
+   "age_h": 5.26,
    "verdict": "UNMEASURED",
-   "why": "artifact 126.97h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S12": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/FIREWALL.json",
-   "age_h": 193.96,
+   "age_h": 199.22,
    "verdict": "UNMEASURED",
-   "why": "artifact 193.96h old (limit 6.0h)"
+   "why": "artifact 199.22h old (limit 6.0h)"
   },
   "S13": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/FAILURE_MEMORY.json",
-   "age_h": 218.97,
+   "age_h": 5.26,
    "verdict": "UNMEASURED",
-   "why": "artifact 218.97h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S14": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/TOPOLOGY.json",
-   "age_h": 347.5,
+   "age_h": 352.76,
    "verdict": "UNMEASURED",
-   "why": "artifact 347.5h old (limit 6.0h)"
+   "why": "artifact 352.76h old (limit 6.0h)"
   },
   "S15": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/TOPOLOGY.json",
-   "age_h": 347.5,
+   "age_h": 352.76,
    "verdict": "UNMEASURED",
-   "why": "artifact 347.5h old (limit 6.0h)"
+   "why": "artifact 352.76h old (limit 6.0h)"
   },
   "S16": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/WORLD_SCIENCE.json",
-   "age_h": 210.86,
+   "age_h": 5.26,
    "verdict": "UNMEASURED",
    "why": "the organ raised: its artifact is an ERROR record"
   },
   "S17": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/THEORY.json",
-   "age_h": 208.0,
+   "age_h": 213.26,
    "verdict": "UNMEASURED",
-   "why": "artifact 208.0h old (limit 6.0h)"
+   "why": "artifact 213.26h old (limit 6.0h)"
   },
   "S18": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/THEORY.json",
-   "age_h": 208.0,
+   "age_h": 213.26,
    "verdict": "UNMEASURED",
-   "why": "artifact 208.0h old (limit 6.0h)"
+   "why": "artifact 213.26h old (limit 6.0h)"
   },
   "S19": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/WORLD_SCIENCE.json",
-   "age_h": 210.86,
+   "age_h": 5.26,
    "verdict": "UNMEASURED",
    "why": "the organ raised: its artifact is an ERROR record"
   },
   "S20": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/REVIEW.json",
-   "age_h": 0.48,
+   "age_h": 0.13,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S21": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/TEST_INVENTION.json",
-   "age_h": 208.0,
+   "age_h": 213.26,
    "verdict": "UNMEASURED",
-   "why": "artifact 208.0h old (limit 6.0h)"
+   "why": "artifact 213.26h old (limit 6.0h)"
   },
   "S22": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/GRAMMAR.json",
-   "age_h": 208.0,
+   "age_h": 213.26,
    "verdict": "UNMEASURED",
-   "why": "artifact 208.0h old (limit 6.0h)"
+   "why": "artifact 213.26h old (limit 6.0h)"
   },
   "S23": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/EXECUTION_SCIENCE.json",
-   "age_h": 9.75,
+   "age_h": 0.04,
    "verdict": "UNMEASURED",
-   "why": "artifact 9.75h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S24": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/EXCHANGE.json",
+   "age_h": 5.26,
    "verdict": "UNMEASURED",
-   "why": "artifact absent on this host"
+   "why": "fresh artifact, contract not rejected"
   },
   "S25": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/EXCHANGE.json",
+   "age_h": 5.26,
    "verdict": "UNMEASURED",
-   "why": "artifact absent on this host"
+   "why": "fresh artifact, contract not rejected"
   },
   "S26": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/PREDICTIONS.json",
-   "age_h": 629.54,
+   "age_h": 634.8,
    "verdict": "UNMEASURED",
    "why": "the organ raised: its artifact is an ERROR record"
   },
   "S27": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/PREDICTIONS.json",
-   "age_h": 629.54,
+   "age_h": 634.8,
    "verdict": "UNMEASURED",
    "why": "the organ raised: its artifact is an ERROR record"
   },
@@ -224,38 +227,39 @@
    "why": "artifact absent on this host"
   },
   "S31": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/FORMAL_CLAIM.json",
-   "age_h": 218.97,
+   "age_h": 5.26,
    "verdict": "UNMEASURED",
-   "why": "artifact 218.97h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S32": {
    "ok": true,
    "artifact": "desks/mt5/reports/tier_s/REVIEW.json",
-   "age_h": 0.48,
+   "age_h": 0.13,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S33": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/RED_QUEEN.json",
-   "age_h": 193.96,
+   "age_h": 199.22,
    "verdict": "UNMEASURED",
-   "why": "artifact 193.96h old (limit 6.0h)"
+   "why": "artifact 199.22h old (limit 6.0h)"
   },
   "S34": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/IMMUNE.json",
-   "age_h": 126.97,
+   "age_h": 5.26,
    "verdict": "UNMEASURED",
-   "why": "artifact 126.97h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S35": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/DATA_OS.json",
+   "age_h": 5.26,
    "verdict": "UNMEASURED",
-   "why": "artifact absent on this host"
+   "why": "fresh artifact, contract not rejected"
   },
   "S36": {
    "ok": false,
@@ -272,105 +276,106 @@
   "S38": {
    "ok": true,
    "artifact": "desks/mt5/reports/REPLICATION.json",
-   "age_h": 1.69,
+   "age_h": 0.05,
    "verdict": "UNMEASURED",
    "why": "fresh artifact, contract not rejected"
   },
   "S39": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/FORMAL.json",
-   "age_h": 218.97,
+   "age_h": 5.26,
    "verdict": "UNMEASURED",
-   "why": "artifact 218.97h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S40": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/MARKET.json",
-   "age_h": 218.97,
+   "age_h": 224.23,
    "verdict": "UNMEASURED",
-   "why": "artifact 218.97h old (limit 6.0h)"
+   "why": "artifact 224.23h old (limit 6.0h)"
   },
   "S41": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/REPLAY.json",
-   "age_h": 211.96,
+   "age_h": 5.26,
    "verdict": "UNMEASURED",
-   "why": "artifact 211.96h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S42": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/CHAOS.json",
+   "age_h": 5.26,
    "verdict": "UNMEASURED",
-   "why": "artifact absent on this host"
+   "why": "fresh artifact, contract not rejected"
   },
   "S43": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/WORLD_SCIENCE.json",
-   "age_h": 210.86,
+   "age_h": 5.26,
    "verdict": "UNMEASURED",
    "why": "the organ raised: its artifact is an ERROR record"
   },
   "S44": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/GRAMMAR.json",
-   "age_h": 208.0,
+   "age_h": 213.26,
    "verdict": "UNMEASURED",
-   "why": "artifact 208.0h old (limit 6.0h)"
+   "why": "artifact 213.26h old (limit 6.0h)"
   },
   "S45": {
-   "ok": false,
+   "ok": true,
    "artifact": "desks/mt5/reports/tier_s/FAILURE_MEMORY.json",
-   "age_h": 218.97,
+   "age_h": 5.26,
    "verdict": "UNMEASURED",
-   "why": "artifact 218.97h old (limit 6.0h)"
+   "why": "fresh artifact, contract not rejected"
   },
   "S46": {
    "ok": false,
    "artifact": "desks/mt5/reports/tier_s/TRUTH_KERNEL.json",
-   "age_h": 193.96,
+   "age_h": 199.22,
    "verdict": "UNMEASURED",
-   "why": "artifact 193.96h old (limit 6.0h)"
+   "why": "artifact 199.22h old (limit 6.0h)"
   }
  },
  "published": {
   "TIER_S": {
    "exists": true,
-   "bytes": 270,
-   "sha256": "2458a0dd259d69504fc2f32c5c9b641220e5fa60ea92641fc598ddc7121b60b4",
-   "stamp": "2026-12-11T17:18:10+00:00",
+   "bytes": 690,
+   "sha256": "72c4cf6df4c01c10b6e591e12c4d268b196e33d6a9c4a0d2ee03b4a2e8dba214",
+   "stamp": "2026-12-17T00:16:08+00:00",
    "head": {
-    "generated_utc": "2026-12-11T17:18:10.558558+00:00",
+    "generated_utc": "2026-12-17T00:16:08.537759+00:00",
     "complete": false,
-    "partial_through": "immune",
-    "n_organs": 2,
-    "n_seconds": 2,
-    "total_seconds": 2517.91,
-    "n_errors": 0
+    "partial_through": "worlds",
+    "n_organs": 11,
+    "n_seconds": 11,
+    "total_seconds": 8306.61,
+    "n_errors": 1
    }
   },
   "ALPHA_RANK": {
    "exists": true,
-   "bytes": 2402333,
-   "sha256": "270aaa95c44c422eaf38acad3598237ed5c13ded2e279fa9de554bd5d280d92e",
-   "stamp": "2026-12-15T20:37:42+00:00",
+   "bytes": 427744,
+   "sha256": "9f0b274803221a258292ef9ac866dfaa9cc885bb9031ef74d39c1cfc640b3892",
+   "stamp": "2026-12-17T00:21:22+00:00",
    "head": {
     "schema_version": "alpha_rank/1",
     "graph_schema": "independence_graph/1",
-    "at": "2026-12-15T20:34:12+00:00",
+    "at": "2026-12-17T00:20:51+00:00",
     "certificate_source": "UNIVERSAL_SURVIVORS.json",
-    "n_certificates": 18644,
-    "live_book_effective_breadth": 2.728,
+    "n_certificates": 3861,
+    "live_book_effective_breadth": 2.723,
     "n_channels_declared": 8,
     "status": "MEASURED",
     "n_north_star": 5,
     "n_channels": 8,
     "n_pnl_basis_pairs": 3,
     "n_pairs_assumed_dependent": 0,
-    "n_realised_joins": 2729,
+    "n_realised_joins": 0,
     "n_instruments_without_bars": 0,
     "n_instruments_dropped_from_panel": 0,
     "n_clusters": 1,
-    "n_marginal_rank": 18644,
+    "n_marginal_rank": 3861,
     "n_producer_independent_alpha": 1,
     "n_unattributed_certificates": 0,
     "combination": "statistical = max(pnl_corr, tail_corr, regime_corr); structural = mean(factor_exposure, feature_ancestry, timestamp_overlap, same_mechanism, execution_exposure); D = max(statistical, structural); a pa",
@@ -381,24 +386,24 @@
   },
   "ONLINE_FDR_ROWS": {
    "exists": true,
-   "bytes": 6739803,
-   "sha256": "458eb47cd03e76ded92e6260e1dff1c49e75d3b0df298ac4b3935bb9b59a4981",
-   "stamp": "2026-12-11T17:18:10+00:00",
+   "bytes": 1454142,
+   "sha256": "c4b48c09559d27a4e853c9bc7c071894be2fc74eec2f3d871f7b43b0336599fc",
+   "stamp": "2026-12-17T00:16:08+00:00",
    "head": {
-    "generated_utc": "2026-12-11T17:18:10.558558+00:00",
-    "n_over_budget": 500,
-    "n_certified": 17290
+    "generated_utc": "2026-12-17T00:16:08.537759+00:00",
+    "n_over_budget": 95,
+    "n_certified": 3861
    }
   },
   "IMMUNE": {
    "exists": true,
-   "bytes": 8261,
-   "sha256": "49ddba2f02bba81762b169dbf3915261653689036a362876fd6edb4a3cae64a1",
-   "stamp": "2026-12-11T17:18:10+00:00",
+   "bytes": 8191,
+   "sha256": "c42a031af9999d4caad43cee93004420c1137b626c1d69d445889e5a878095e7",
+   "stamp": "2026-12-17T00:16:08+00:00",
    "head": {
     "n_score": 6,
     "n_production": 11,
-    "judge": "production:a1f0e9bf87e25261",
+    "judge": "reference_validator",
     "seal": "364b38d592df1e6e55e0c4ccfec5b4a4dbe2ccc033a62b914d090bf40446a7ca",
     "n_verdict": 3,
     "power_alarm": null,
@@ -406,20 +411,308 @@
     "floor": 0.9,
     "n_validator": 20,
     "n_metric": 9,
-    "generated_utc": "2026-12-11T17:18:10.558558+00:00",
-    "seconds": 537.671
+    "generated_utc": "2026-12-17T00:16:08.537759+00:00",
+    "seconds": 2212.334
    }
   },
   "allocator_tilts": {
-   "exists": false
+   "exists": true,
+   "bytes": 8918,
+   "sha256": "e832aaee39e59987af9865a13a175c5e3fd7d71acc78ea1fddcea530c7559880",
+   "stamp": "2026-12-17T00:16:08+00:00",
+   "head": {
+    "kind": "tier_s_tilts",
+    "generated_utc": "2026-12-17T00:16:08.537759+00:00",
+    "n_sleeves": 27,
+    "freeze": false,
+    "consumer": "research/pf_allocator.py via libs/portfolio/allocator_evidence.tier_s_factors"
+   },
+   "doc": {
+    "kind": "tier_s_tilts",
+    "generated_utc": "2026-12-17T00:16:08.537759+00:00",
+    "sleeves": {
+     "EURCHF_carry_asia": {
+      "group": "EURCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.01789,
+      "held_out": false
+     },
+     "NZDCHF_clock_transition_asia": {
+      "group": "NZDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.10353,
+      "held_out": false
+     },
+     "NAS100_mass_screen_lead_asia": {
+      "group": "NAS100.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.039922,
+      "held_out": false
+     },
+     "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=4_hour=19_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1": {
+      "group": "NZDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.089361,
+      "held_out": true
+     },
+     "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
+      "group": "NZDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.07548,
+      "held_out": false
+     },
+     "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
+      "group": "NZDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.016368,
+      "held_out": false
+     },
+     "NZDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
+      "group": "NZDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.02633,
+      "held_out": true
+     },
+     "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0": {
+      "group": "CADCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.045238,
+      "held_out": false
+     },
+     "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 2]_hold_bars=24_norm=240_regime=low_vol_rr=1.5_side_mode=fade_stop_atr=2.0": {
+      "group": "AUDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.001415,
+      "held_out": false
+     },
+     "xaueur_cross_asset_residual_asia_p_29786a0ba00587d4": {
+      "group": "XAUEUR.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.000643,
+      "held_out": false
+     },
+     "USDCHF.clock_transition.asia#label=tokyo_open_session=asia_stamp_hour=0": {
+      "group": "USDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.002571,
+      "held_out": false
+     },
+     "audnzd_cross_asset_residual_asia_p_b4c1ed19cbf562dc": {
+      "group": "AUDNZD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.001737,
+      "held_out": false
+     },
+     "EURAUD_mass_screen_clock_asia": {
+      "group": "EURAUD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.00052,
+      "held_out": false
+     },
+     "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
+      "group": "NZDJPY.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.001861,
+      "held_out": false
+     },
+     "NZDCAD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1": {
+      "group": "NZDCAD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.002975,
+      "held_out": true
+     },
+     "audnzd_cross_asset_residual_asia_p_684a68d3d4a11cab": {
+      "group": "AUDNZD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.001612,
+      "held_out": false
+     },
+     "GBPJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
+      "group": "GBPJPY.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.001946,
+      "held_out": false
+     },
+     "btcusd_cross_asset_residual_asia_p_a79b8c37bb2ff6e4": {
+      "group": "BTCUSD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.001039,
+      "held_out": false
+     },
+     "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=32_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
+      "group": "NZDJPY.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.00462,
+      "held_out": false
+     },
+     "GBPNZD.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
+      "group": "GBPNZD.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.000258,
+      "held_out": false
+     },
+     "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=48_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
+      "group": "AUDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.001149,
+      "held_out": false
+     },
+     "GBPCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 5]]_hold_bars=24_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
+      "group": "GBPCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.000418,
+      "held_out": true
+     },
+     "EURGBP.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
+      "group": "EURGBP.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.00129,
+      "held_out": false
+     },
+     "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['mean', 'spread', 3], 3]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
+      "group": "AUDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.001061,
+      "held_out": false
+     },
+     "EURGBP.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
+      "group": "EURGBP.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.001275,
+      "held_out": false
+     },
+     "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=48_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
+      "group": "AUDCHF.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.000135,
+      "held_out": true
+     },
+     "EURGBP_formula_asia": {
+      "group": "EURGBP.asia",
+      "exchange_factor": 1.0,
+      "capture_factor": 1.0,
+      "freeze_factor": 1.0,
+      "tilt": 1.0,
+      "tilt_clipped_raw": 1.0,
+      "heat": 0.001348,
+      "held_out": true
+     }
+    },
+    "freeze": false,
+    "consumer": "research/pf_allocator.py via libs/portfolio/allocator_evidence.tier_s_factors"
+   }
   },
   "research_budget": {
    "exists": true,
-   "bytes": 1825,
-   "sha256": "ed21ea0cbf18ecd4b4f1ff9a426a4f4389af53a0867ab20e8412ea760a28ef64",
-   "stamp": "2026-12-16T10:56:14+00:00",
+   "bytes": 1963,
+   "sha256": "40573103809f0e90b92d65ad4605824164cd1a4d25890b76e0b69b753ea77c15",
+   "stamp": "2026-12-17T02:02:55+00:00",
    "head": {
-    "generated_utc": "2026-12-16T10:56:14.179371+00:00",
+    "generated_utc": "2026-12-17T02:02:55.675386+00:00",
     "controller_variant": "A",
     "n_shares": 11,
     "authoritative": false,
@@ -431,12 +724,12 @@
   },
   "door_verdicts": {
    "exists": true,
-   "bytes": 950569,
-   "sha256": "a9c6a2a882392239ce635eba32595b7b3d3c86eca99ba29898ffc741eeca7589",
-   "stamp": "2026-12-16T23:47:37+00:00",
+   "bytes": 1803662,
+   "sha256": "9b0038d6bb5e378a1c0499ec1c4f1432e682564aac6a4949dd7b2365c9ec5fee",
+   "stamp": "2026-12-17T05:24:19+00:00",
    "head": {
-    "generated_utc": "2026-12-16T23:47:37.164755+00:00",
-    "n_rows": 3861,
+    "generated_utc": "2026-12-17T05:24:19.017353+00:00",
+    "n_rows": 7201,
     "consumer": "libs/tiers/promotion_authority.py block()"
    }
   },
@@ -445,29 +738,29 @@
   },
   "live_door": {
    "exists": true,
-   "bytes": 430528,
-   "sha256": "8abd2ddeaf6de8f19175b2cb96679f19841e8b96810179664cef4b55ead43cd6",
-   "stamp": "2026-12-16T23:47:37+00:00",
+   "bytes": 186,
+   "sha256": "3ac47d5089555959cbd20de70fda7458054f962a0361e0511d39cdf79b7c8f13",
+   "stamp": "2026-12-17T05:24:19+00:00",
    "head": {
-    "generated_utc": "2026-12-16T23:47:37.164755+00:00",
-    "n_live": 1335,
-    "n_rows": 1335,
+    "generated_utc": "2026-12-17T05:24:19.017353+00:00",
+    "n_live": 45,
+    "n_rows": 0,
     "consumer": "research/promoter.py automatic retirement (desktop batch: promoter.py is sealed)"
    }
   },
   "PROMOTION_FREEZE": {
    "exists": true,
-   "bytes": 389,
-   "sha256": "f594754dc4f3b574c93a8c76f6e01400aea149fcdc1c5a7697bd17dbfda60571",
-   "stamp": "2026-12-11T17:58:04+00:00",
+   "bytes": 388,
+   "sha256": "24fc5885d0807d0311fbdd3f4f9af31d9a24c444dedb3925bfe3f9dc2c94d2fa",
+   "stamp": "2026-12-17T00:44:58+00:00",
    "head": {
     "verdict": "OK",
     "why": null,
-    "at": "2026-12-11T17:18:10.558558+00:00",
-    "judge": "production:a1f0e9bf87e25261",
+    "at": "2026-12-17T00:16:08.537759+00:00",
+    "judge": "reference_validator",
     "consumer": "research/promoter.py tier_s_block (libs/tiers/promotion_authority.py): a production-judged DROP withholds new live rows",
-    "immune_score": 1.0,
-    "seal": "364b38d592df1e6e55e0c4ccfec5b4a4dbe2ccc033a62b914d090bf40446a7ca|production:a1f0e9bf87e25261"
+    "immune_score": 0.9019047619047619,
+    "seal": "364b38d592df1e6e55e0c4ccfec5b4a4dbe2ccc033a62b914d090bf40446a7ca|reference_validator"
    }
   },
   "RELEASE_STOP": {
@@ -475,11 +768,11 @@
   },
   "REPLICATION": {
    "exists": true,
-   "bytes": 48526,
-   "sha256": "7f2d33159cacdc9de3ce470f472f61b0775f1aad8a446205f4e08d80dccf258f",
-   "stamp": "2026-12-16T22:34:35+00:00",
+   "bytes": 33052,
+   "sha256": "d13d3fa6a89fd522ed35bb9530e0dfc160112c0289e3e6699948b20af58eaa29",
+   "stamp": "2026-12-17T05:28:54+00:00",
    "head": {
-    "at": "2026-12-16T22:34:34+00:00",
+    "at": "2026-12-17T05:28:54+00:00",
     "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
     "dry_run": false,
     "sharpe_metric_version": "daily-r-per-period-v2",
@@ -487,14 +780,14 @@
     "n": 16,
     "n_counts": 3,
     "n_verdicts": 16,
-    "n_quarantined": 9,
-    "n_unmeasured": 0,
+    "n_quarantined": 8,
+    "n_unmeasured": 8,
     "n_recorded": 4,
     "n_cursor": 3,
-    "n_notes": 1,
+    "n_notes": 0,
     "n_independence": 3,
-    "seconds": 1076.58,
-    "slowest_item_s": 40.42,
+    "seconds": 248.07,
+    "slowest_item_s": 26.21,
     "reserve_s": 600.0
    }
   }
