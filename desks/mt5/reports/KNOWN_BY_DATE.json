@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-16T05:30:09+00:00",
+ "generated_utc": "2026-12-17T09:29:06+00:00",
  "trees": [
   "desks/mt5/research",
   "desks/mt5/mt5desk",
@@ -30,7 +30,7 @@
   "wgc_goldhub",
   "xauusd_scalp_bars"
  ],
- "readers": 81,
+ "readers": 82,
  "routed": {
   "desks/mt5/research/alt_proxies.py": [
    "gdelt",
@@ -180,6 +180,9 @@
    ],
    "desks/mt5/research/feature_roi.py": [
     "event_calendar"
+   ],
+   "desks/mt5/research/flow_sources.py": [
+    "cot_fx"
    ],
    "desks/mt5/research/fund_playbook.py": [
     "event_calendar"
@@ -399,14 +402,14 @@
   ]
  },
  "accounting": {
-  "readers": 81,
+  "readers": 82,
   "joining": 22,
   "joining_routed": 22,
-  "no_join_routed_in_code": 41,
+  "no_join_routed_in_code": 42,
   "no_join_declared": 15,
   "undeclared": 3,
   "offenders": 0,
-  "routed_or_declared": 78
+  "routed_or_declared": 79
  },
  "floor": [],
  "arrived": [],
