@@ -39326,7 +39326,8 @@
       "cert_key": "external.CADCHF.formula.p=9a741960f344c2c8",
       "cell_id_how": "survivor key",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'cadchf|asia' prices 'spread_state', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T23:20:12+00:00"
+      "current_standby_reason_at": "2026-12-17T23:20:12+00:00",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "cadchf_formula_asia_p_ae824242c174aa2a",
@@ -94768,7 +94769,8 @@
       "cell_id": "AUDCHF@M30.clock_transition.p=df2fadee9d66bba1",
       "cert_key": "external.AUDCHF@M30.clock_transition.p=df2fadee9d66bba1",
       "cell_id_how": "forward clock key",
-      "restore_reason": "already funded by the allocator at 0.58% heat; the allocator's current solve gives this sleeve 0.58% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'audchf.clock_transition.asia@m30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))"
+      "restore_reason": "already funded by the allocator at 0.58% heat; the allocator's current solve gives this sleeve 0.58% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'audchf.clock_transition.asia@m30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -123194,7 +123196,7 @@
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T08:51:38+00:00",
       "restore_reason": "already funded by the allocator at 0.89% heat; the allocator's current solve gives this sleeve 0.89% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))",
-      "m20_probe_cap": 0.005
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_session=asia_side=1_stamp_hour=0",
@@ -141744,7 +141746,8 @@
       "cell_id_how": "forward clock key",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "restore_reason": "already funded by the allocator at 1.47% heat; the allocator's current solve gives this sleeve 1.47% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdcad.clock_transition.asia@m30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))"
+      "restore_reason": "already funded by the allocator at 1.47% heat; the allocator's current solve gives this sleeve 1.47% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdcad.clock_transition.asia@m30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCAD.clock_transition.asia@M30#entry_timing=delayed_execution_style=market_label=tokyo_open_session=asia_side=1_stamp_hour=0",
@@ -143321,7 +143324,8 @@
       "cell_id_how": "forward clock key",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "restore_reason": "already funded by the allocator at 0.56% heat; the allocator's current solve gives this sleeve 0.56% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))"
+      "restore_reason": "already funded by the allocator at 0.56% heat; the allocator's current solve gives this sleeve 0.56% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -143800,7 +143804,8 @@
       "cell_id_how": "forward clock key",
       "current_standby_reason": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
       "current_standby_reason_at": "2026-12-17T06:21:41+00:00",
-      "restore_reason": "already funded by the allocator at 0.89% heat; the allocator's current solve gives this sleeve 0.89% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))"
+      "restore_reason": "already funded by the allocator at 0.89% heat; the allocator's current solve gives this sleeve 0.89% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -143918,7 +143923,8 @@
       "cell_id_how": "forward clock key",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "restore_reason": "already funded by the allocator at 0.94% heat; the allocator's current solve gives this sleeve 0.94% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))"
+      "restore_reason": "already funded by the allocator at 0.94% heat; the allocator's current solve gives this sleeve 0.94% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -144150,7 +144156,8 @@
       "cell_id_how": "forward clock key",
       "current_standby_reason": "no allocator row answers to any of ['nzdchf.clock_transition.asia@m30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1', 'nzdchf|clock_transition|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
       "current_standby_reason_at": "2026-12-17T15:11:33+00:00",
-      "restore_reason": "already funded by the allocator at 2.04% heat; the allocator's current solve gives this sleeve 2.04% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))"
+      "restore_reason": "already funded by the allocator at 2.04% heat; the allocator's current solve gives this sleeve 2.04% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -144263,7 +144270,8 @@
       "cell_id_how": "forward clock key",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "restore_reason": "already funded by the allocator at 0.60% heat; the allocator's current solve gives this sleeve 0.60% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))"
+      "restore_reason": "already funded by the allocator at 0.60% heat; the allocator's current solve gives this sleeve 0.60% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDJPY.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -148566,7 +148574,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T23:03:17+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -148609,7 +148617,9 @@
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-18T01:11:30+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=afternoon_stamp_hour=1",
@@ -242979,7 +242989,8 @@
         "version_hash": "15bca70e0892739a",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -245002,7 +245013,8 @@
         "version_hash": "f6e362effda11053",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -246645,7 +246657,8 @@
         "version_hash": "60982cefe7fc2f22",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -247178,7 +247191,8 @@
         "version_hash": "8a05f38f35cb6bfb",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "GBPCAD.clock_transition.asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -258812,7 +258826,7 @@
       "current_standby_reason_at": "2026-12-17T07:05:12+00:00",
       "restored_at": "2026-12-17T08:51:15+00:00",
       "restore_reason": "already funded by the allocator at 1.86% heat; the allocator's current solve gives this sleeve 1.86% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_side=-1_stamp_hour=21' (funded book))",
-      "m20_probe_cap": 0.003214
+      "m20_probe_cap": 0.003684
     },
     {
       "name": "GBPCHF.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=128",
@@ -312728,7 +312742,7 @@
         "ok": true,
         "problems": []
       },
-      "m20_probe_cap": 0.002727
+      "m20_probe_cap": 0.003214
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
@@ -312986,7 +313000,8 @@
         "version_hash": "7f0ef17605c8dcc9",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
@@ -354698,7 +354713,8 @@
         "version_hash": "0bc4ec662b180338",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_session=asia_stamp_hour=1",
@@ -360216,7 +360232,8 @@
         "version_hash": "af934b8c273e4863",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.000588
     },
     {
       "name": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0",
@@ -368659,7 +368676,8 @@
         "version_hash": "4b7f49dbbc308b53",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -368893,7 +368911,8 @@
         "version_hash": "e3427795d6fcb5f2",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.000588
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -369516,7 +369535,8 @@
         "version_hash": "9653b917677dd369",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -370263,7 +370283,8 @@
         "version_hash": "91125829b25a361d",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.000588
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -371570,7 +371591,8 @@
         "version_hash": "ba4ee56d2fb03de2",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.000588
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -371984,7 +372006,8 @@
         "version_hash": "b65d2fa5280b49b3",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['delta', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -379651,7 +379674,8 @@
         "version_hash": "ce5574a540ae804a",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=1_norm=240_regime=low_vol_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -385612,7 +385636,8 @@
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T19:21:30+00:00",
       "restored_at": "2026-12-18T00:31:28+00:00",
-      "restore_reason": "already funded by the allocator at 0.58% heat; the allocator's current solve gives this sleeve 0.58% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"cadchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book))"
+      "restore_reason": "already funded by the allocator at 0.58% heat; the allocator's current solve gives this sleeve 0.58% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"cadchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['std', 'spread', 12], 3], 120]_hold_bars=4_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -386028,7 +386053,8 @@
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'cadchf|asia' prices 'spread_state', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "current_standby_reason_at": "2026-12-17T23:20:12+00:00",
       "restored_at": "2026-12-18T00:31:28+00:00",
-      "restore_reason": "already funded by the allocator at 1.96% heat; the allocator's current solve gives this sleeve 1.96% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"cadchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['sum', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book))"
+      "restore_reason": "already funded by the allocator at 1.96% heat; the allocator's current solve gives this sleeve 1.96% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"cadchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['sum', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['sum', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -410566,7 +410592,8 @@
         "version_hash": "8345f291e6b8d1a1",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDJPY.formula.asia@H4#atr_n=20_entry_z=1.5_expr=['neg', 'activity']_hold_bars=1_norm=240_rr=1.5_session=ny_side_mode=follow_stop_atr=2.0",
@@ -412769,7 +412796,8 @@
         "version_hash": "145053c4c50c09d9",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
@@ -445413,7 +445441,7 @@
         "ok": true,
         "problems": []
       },
-      "m20_probe_cap": 0.001154
+      "m20_probe_cap": 0.001698
     },
     {
       "name": "GBPCHF.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=london_am_stamp_hour=1",
@@ -463058,7 +463086,8 @@
         "version_hash": "2027a5ab6fe79de5",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NAS100.mass_screen_lead.asia@M5#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=lead_ret_1_gv=1_hold=24_hour=-1_leader=GER40_op=gt_stop_atr=2.5_thr=0.767606_weekday=-1",
@@ -463120,7 +463149,8 @@
         "version_hash": "2562bbcb216c8fa9",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDCHF.mass_screen_thresh.asia@M15#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=ret_1_gv=1_hold=8_hour=-1_leader=_op=gt_stop_atr=2.5_thr=1.09277_weekday=-1",
@@ -476504,7 +476534,8 @@
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
       "restored_at": "2026-12-17T23:19:41+00:00",
-      "restore_reason": "already funded by the allocator at 0.92% heat; the allocator's current solve gives this sleeve 0.92% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (funded book))"
+      "restore_reason": "already funded by the allocator at 0.92% heat; the allocator's current solve gives this sleeve 0.92% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -476556,7 +476587,8 @@
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
       "restored_at": "2026-12-17T23:19:41+00:00",
-      "restore_reason": "already funded by the allocator at 1.20% heat; the allocator's current solve gives this sleeve 1.20% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (funded book))"
+      "restore_reason": "already funded by the allocator at 1.20% heat; the allocator's current solve gives this sleeve 1.20% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -476608,7 +476640,8 @@
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
       "restored_at": "2026-12-17T23:19:41+00:00",
-      "restore_reason": "already funded by the allocator at 0.97% heat; the allocator's current solve gives this sleeve 0.97% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (funded book))"
+      "restore_reason": "already funded by the allocator at 0.97% heat; the allocator's current solve gives this sleeve 0.97% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -477337,7 +477370,8 @@
         "version_hash": "6e1f62d148fbb6f8",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -477502,7 +477536,8 @@
         "version_hash": "302859eae2b95c56",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=32_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -477617,7 +477652,8 @@
         "version_hash": "d6eddf9dcd2cd0b1",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=128_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -479039,7 +479075,8 @@
         "version_hash": "7130352c27779f71",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -479898,7 +479935,8 @@
         "version_hash": "c279ca3295422351",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
