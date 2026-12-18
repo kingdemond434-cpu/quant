@@ -148562,7 +148562,7 @@
         "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-06T23:03:17+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -148605,9 +148605,7 @@
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
-      "excluded_at": "2026-12-18T01:11:30+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "unpriced_mechanism"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=afternoon_stamp_hour=1",
@@ -452533,7 +452531,7 @@
         "joined": "joined on 'nzdchf.clock_transition.asia@m30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-15T07:26:47+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -452573,7 +452571,9 @@
       "m20_probe_cap": 0.0,
       "demoted_at": "2026-12-17T03:31:33+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "NZDCAD.joint_genome.asia@M30#atr_n=20_base_family=formula_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_state_band=active_stop_atr=2.0",
@@ -476523,7 +476523,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=48_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:36:16+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -476564,7 +476564,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -476740,7 +476742,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:36:21+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -476774,7 +476776,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=48_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -476848,7 +476852,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 5], 3]]_hold_bars=48_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:36:23+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -476889,7 +476893,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -476906,7 +476912,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:36:23+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -476947,7 +476953,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=48_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -476964,7 +476972,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=48_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:36:24+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -477005,7 +477013,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=48_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -477520,7 +477530,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:39:53+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -477557,7 +477567,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -477809,7 +477821,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:39:56+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -477850,7 +477862,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -477867,7 +477881,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:39:56+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -477904,7 +477918,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -477977,7 +477993,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:39:58+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -478014,7 +478030,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -478084,7 +478102,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:39:59+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -478121,7 +478139,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -478138,7 +478158,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:40:00+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -478175,7 +478195,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -478245,7 +478267,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:40:01+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -478286,7 +478308,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -478303,7 +478327,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:40:02+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -478340,7 +478364,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -478357,7 +478383,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:40:03+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -478391,7 +478417,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -478673,7 +478701,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:40:07+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -478710,7 +478738,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -478727,7 +478757,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:40:07+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -478768,7 +478798,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -478785,7 +478817,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:40:08+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -478822,7 +478854,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -478892,7 +478926,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:40:09+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -478934,7 +478968,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -479175,7 +479211,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:40:12+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -479216,7 +479252,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=128_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -479286,7 +479324,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:40:13+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -479323,7 +479361,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=32_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -479596,7 +479636,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:40:17+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -479633,7 +479673,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -479703,7 +479745,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:40:18+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -479737,7 +479779,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=12_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -479807,7 +479851,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:40:19+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -479844,7 +479888,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=128_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -480088,7 +480134,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:43:18+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -480126,7 +480172,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -480749,7 +480797,7 @@
         "joined": "joined on \"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-17T02:43:40+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -480790,7 +480838,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-17T20:41:41+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T03:51:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -482324,6 +482374,114 @@
       "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-18T00:32:32+00:00"
+    },
+    {
+      "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "NZDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-18T03:56:24+00:00",
+      "shadow_exp": 0.30319514308082895,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "1b8ace15a8a9375265eb",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "decay",
+            "spread",
+            24
+          ],
+          3
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "M30"
+      },
+      "exec": "family_market",
+      "standby_class": "unmeasured",
+      "current_standby_reason": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-18T03:56:32+00:00",
+      "cell_id": "NZDCHF@M30.formula.p=ad6fda466844237d",
+      "cert_key": "external.NZDCHF@M30.formula.p=ad6fda466844237d",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-17T08:28:45.595288+00:00"
+    },
+    {
+      "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "NZDCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-18T03:56:24+00:00",
+      "shadow_exp": 1.438360775862098,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "7a0d94c448e28fee5782",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "decay",
+            "spread",
+            24
+          ],
+          3
+        ],
+        "hold_bars": 32,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "M30"
+      },
+      "exec": "family_market",
+      "standby_class": "unmeasured",
+      "current_standby_reason": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-18T03:56:32+00:00",
+      "cell_id": "NZDCHF@M30.formula.p=b46d08bb8f0cc54b",
+      "cert_key": "external.NZDCHF@M30.formula.p=b46d08bb8f0cc54b",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-17T08:28:45.595288+00:00"
     }
   ]
 }
