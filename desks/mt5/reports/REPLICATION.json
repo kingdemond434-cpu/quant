@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T14:46:20+00:00",
+ "at": "2026-12-18T14:58:28+00:00",
  "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
  "dry_run": false,
  "sharpe_metric_version": "daily-r-per-period-v2",
@@ -22,211 +22,26 @@
  },
  "n": 16,
  "counts": {
-  "REPLICATED": 4,
+  "REPLICATED": 1,
   "MISMATCH": 8,
-  "UNMEASURED": 4
+  "UNMEASURED": 7
  },
  "verdicts": [
   {
    "lane": "certificate",
-   "key": "GBPJPY@M15.clock_transition.p=f2a4937b73750601",
-   "certificate": "external.GBPJPY@M15.clock_transition.p=f2a4937b73750601",
-   "fp": "c065cc87cddfa851",
-   "symbol": "GBPJPY",
-   "family": "clock_transition",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'clock_transition'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "GBPJPY@M15.entry_conditioned.p=360f8227329dc80e",
-   "certificate": "external.GBPJPY@M15.entry_conditioned.p=360f8227329dc80e",
-   "fp": "63fd428ce2030efb",
-   "symbol": "GBPJPY",
-   "family": "entry_conditioned",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'entry_conditioned'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "GBPJPY@M15.entry_conditioned.p=59d9de2e85b99693",
-   "certificate": "external.GBPJPY@M15.entry_conditioned.p=59d9de2e85b99693",
-   "fp": "f4936ca20e4ed829",
-   "symbol": "GBPJPY",
-   "family": "entry_conditioned",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'entry_conditioned'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "GBPJPY@M15.entry_conditioned.p=7c21989e32075da9",
-   "certificate": "external.GBPJPY@M15.entry_conditioned.p=7c21989e32075da9",
-   "fp": "d54833a4ea4e2cca",
-   "symbol": "GBPJPY",
-   "family": "entry_conditioned",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'entry_conditioned'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "GBPJPY@M15.formula.p=08f07b1304a3efdc",
-   "certificate": "external.GBPJPY@M15.formula.p=08f07b1304a3efdc",
-   "fp": "d99b50e947f2c0b8",
+   "key": "GBPJPY@M15.formula.p=f6eafe4fca08abec",
+   "certificate": "external.GBPJPY@M15.formula.p=f6eafe4fca08abec",
+   "fp": "be2f0327da3601b1",
    "symbol": "GBPJPY",
    "family": "formula",
    "verdict": "REPLICATED",
    "why": [
-    "in-sample Sharpe comes back: rebuilt +0.314 vs recorded +0.249 on 1125 fill(s)"
+    "in-sample Sharpe comes back: rebuilt +0.324 vs recorded +0.268 on 1128 fill(s)"
    ],
    "ours": {
-    "sharpe": 0.3142,
-    "n_fills": 1125,
-    "n_days": 1005,
-    "cost_price_units": 0.00838292,
-    "cost_basis": "universe_registry",
-    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside.",
-    "params": {
-     "expr": [
-      "max",
-      [
-       "decay",
-       "spread",
-       3
-      ],
-      3
-     ],
-     "norm": 240,
-     "entry_z": 1.5,
-     "side_mode": "follow",
-     "hold_bars": 4,
-     "atr_n": 20,
-     "stop_atr": 2.0,
-     "rr": 1.5
-    }
-   },
-   "theirs": {
-    "sharpe": 0.2492,
-    "days": 801
-   }
-  },
-  {
-   "lane": "certificate",
-   "key": "GBPJPY@M15.formula.p=0f5c6d7b79cbd413",
-   "certificate": "external.GBPJPY@M15.formula.p=0f5c6d7b79cbd413",
-   "fp": "3b2a6f544efc989f",
-   "symbol": "GBPJPY",
-   "family": "formula",
-   "verdict": "REPLICATED",
-   "why": [
-    "in-sample Sharpe comes back: rebuilt +0.237 vs recorded +0.248 on 1151 fill(s)"
-   ],
-   "ours": {
-    "sharpe": 0.2369,
-    "n_fills": 1151,
-    "n_days": 1007,
-    "cost_price_units": 0.00838292,
-    "cost_basis": "universe_registry",
-    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside.",
-    "params": {
-     "expr": [
-      "abs",
-      [
-       "std",
-       [
-        "decay",
-        "spread",
-        2
-       ],
-       3
-      ]
-     ],
-     "norm": 240,
-     "entry_z": 1.5,
-     "side_mode": "follow",
-     "hold_bars": 4,
-     "atr_n": 20,
-     "stop_atr": 2.0,
-     "rr": 1.5
-    }
-   },
-   "theirs": {
-    "sharpe": 0.248,
-    "days": 802
-   }
-  },
-  {
-   "lane": "certificate",
-   "key": "GBPJPY@M15.formula.p=1716c0e2e465afb0",
-   "certificate": "external.GBPJPY@M15.formula.p=1716c0e2e465afb0",
-   "fp": "47f95b111822cb75",
-   "symbol": "GBPJPY",
-   "family": "formula",
-   "verdict": "REPLICATED",
-   "why": [
-    "in-sample Sharpe comes back: rebuilt +0.259 vs recorded +0.273 on 1138 fill(s)"
-   ],
-   "ours": {
-    "sharpe": 0.2592,
-    "n_fills": 1138,
-    "n_days": 1009,
-    "cost_price_units": 0.00838292,
-    "cost_basis": "universe_registry",
-    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside.",
-    "params": {
-     "expr": [
-      "ts_backfill",
-      [
-       "delta",
-       "spread",
-       3
-      ],
-      8
-     ],
-     "norm": 240,
-     "entry_z": 1.5,
-     "side_mode": "follow",
-     "hold_bars": 4,
-     "atr_n": 20,
-     "stop_atr": 2.0,
-     "rr": 1.5
-    }
-   },
-   "theirs": {
-    "sharpe": 0.2731,
-    "days": 804
-   }
-  },
-  {
-   "lane": "certificate",
-   "key": "GBPJPY@M15.formula.p=1968ca681b4366f9",
-   "certificate": "external.GBPJPY@M15.formula.p=1968ca681b4366f9",
-   "fp": "eb6bef7e8fa277b4",
-   "symbol": "GBPJPY",
-   "family": "formula",
-   "verdict": "REPLICATED",
-   "why": [
-    "in-sample Sharpe comes back: rebuilt +0.251 vs recorded +0.249 on 1149 fill(s)"
-   ],
-   "ours": {
-    "sharpe": 0.2509,
-    "n_fills": 1149,
-    "n_days": 1008,
+    "sharpe": 0.3242,
+    "n_fills": 1128,
+    "n_days": 992,
     "cost_price_units": 0.00838292,
     "cost_basis": "universe_registry",
     "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside.",
@@ -234,13 +49,9 @@
      "expr": [
       "neg",
       [
-       "std",
-       [
-        "decay",
-        "spread",
-        3
-       ],
-       3
+       "max",
+       "spread",
+       5
       ]
      ],
      "norm": 240,
@@ -253,432 +64,538 @@
     }
    },
    "theirs": {
-    "sharpe": 0.2489,
-    "days": 804
+    "sharpe": 0.2675,
+    "days": 792
    }
   },
   {
+   "lane": "certificate",
+   "key": "GBPJPY@M30.clock_transition.p=05a173e24e009a25",
+   "certificate": "external.GBPJPY@M30.clock_transition.p=05a173e24e009a25",
+   "fp": "4ebdfa9c4b205538",
+   "symbol": "GBPJPY",
+   "family": "clock_transition",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'clock_transition'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "GBPJPY@M30.clock_transition.p=20d208808da51034",
+   "certificate": "external.GBPJPY@M30.clock_transition.p=20d208808da51034",
+   "fp": "6b1deb927d5f1341",
+   "symbol": "GBPJPY",
+   "family": "clock_transition",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'clock_transition'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "GBPJPY@M30.clock_transition.p=28bf1775d4d9d6a0",
+   "certificate": "external.GBPJPY@M30.clock_transition.p=28bf1775d4d9d6a0",
+   "fp": "64a163b541413842",
+   "symbol": "GBPJPY",
+   "family": "clock_transition",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'clock_transition'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "GBPJPY@M30.clock_transition.p=397f1bc366c68b6d",
+   "certificate": "external.GBPJPY@M30.clock_transition.p=397f1bc366c68b6d",
+   "fp": "58ed0cfd38b7a9be",
+   "symbol": "GBPJPY",
+   "family": "clock_transition",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'clock_transition'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "GBPJPY@M30.clock_transition.p=44aacac8f6ce9413",
+   "certificate": "external.GBPJPY@M30.clock_transition.p=44aacac8f6ce9413",
+   "fp": "0d114a36c0092260",
+   "symbol": "GBPJPY",
+   "family": "clock_transition",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'clock_transition'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "GBPJPY@M30.clock_transition.p=5b1b6c4634e5dab4",
+   "certificate": "external.GBPJPY@M30.clock_transition.p=5b1b6c4634e5dab4",
+   "fp": "ca9958de18e76fb4",
+   "symbol": "GBPJPY",
+   "family": "clock_transition",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'clock_transition'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "GBPJPY@M30.clock_transition.p=70e5d82a7df90a6e",
+   "certificate": "external.GBPJPY@M30.clock_transition.p=70e5d82a7df90a6e",
+   "fp": "3d8385a313359ea6",
+   "symbol": "GBPJPY",
+   "family": "clock_transition",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'clock_transition'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
    "lane": "forward",
-   "key": "AUDNZD.overnight_gap_decay.asia#representation=cross_asset_session=asia",
-   "symbol": "AUDNZD",
+   "key": "AUDCAD.overnight_gap_decay.asia#regime=high_vol_representation=price_only",
+   "symbol": "AUDCAD",
    "family": "overnight_gap_decay",
    "verdict": "MISMATCH",
    "why": [
-    "FILLS disagree: 2 rebuilt vs 17 in the ledger",
-    "only 0/17 ledger trades have a rebuilt fill on the same bar and side",
-    "COST term spread_per_lot disagrees: rebuilt 1 vs frozen 3"
+    "FILLS disagree: 2 rebuilt vs 7 in the ledger",
+    "only 0/7 ledger trades have a rebuilt fill on the same bar and side",
+    "COST term spread_per_lot disagrees: rebuilt 1 vs frozen 4"
    ],
    "ours": {
     "n_fills": 2,
-    "pnl_R": 0.497,
+    "pnl_R": 0.873,
     "cost": {
      "spread_per_lot": 1.0,
      "commission_per_lot": 2.0,
-     "quote_per_account": 1.96166,
+     "quote_per_account": 1.54844,
      "basis": "universe_registry"
     },
     "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session."
    },
    "theirs": {
-    "n_trades": 17,
+    "n_trades": 7,
     "cost_fields": {
-     "spread_per_lot": 3.0,
+     "spread_per_lot": 4.0,
      "commission_per_lot": 2.0,
      "contract_oz": 100000.0,
-     "quote_per_account": 1.96166,
-     "swap_per_lot_per_night": 9.3,
-     "spread_pts": 3.0
+     "quote_per_account": 1.54844,
+     "spread_basis": "fill_hour_01",
+     "spread_pts": 4.0
     },
-    "forward_start": "2026-12-09T21:48:32+00:00"
+    "forward_start": "2026-12-09T00:49:37.155872+00:00"
    },
    "divergence": {
-    "n_ledger": 17,
+    "n_ledger": 7,
     "n_rebuilt": 2,
     "matched": 0,
     "match_share": 0.0,
-    "fill_ratio": 0.118,
-    "pnl_ledger_R": 2.505,
-    "pnl_rebuilt_R": 0.497,
+    "fill_ratio": 0.286,
+    "pnl_ledger_R": -0.612,
+    "pnl_rebuilt_R": 0.873,
     "open_ledger": false,
     "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 0.333,
+    "cost_ratio_spread_per_lot": 0.25,
     "cost_ratio_commission_per_lot": 1.0,
     "cost_ratio_quote_per_account": 1.0
    }
   },
   {
    "lane": "forward",
-   "key": "AUDNZD.overnight_gap_decay.asia#representation=cross_asset",
-   "symbol": "AUDNZD",
+   "key": "AUDCAD.overnight_gap_decay.asia#regime=low_vol_representation=price_only",
+   "symbol": "AUDCAD",
    "family": "overnight_gap_decay",
    "verdict": "MISMATCH",
    "why": [
-    "FILLS disagree: 2 rebuilt vs 19 in the ledger",
-    "only 2/19 ledger trades have a rebuilt fill on the same bar and side",
-    "COST term spread_per_lot disagrees: rebuilt 1 vs frozen 3"
+    "COST term spread_per_lot disagrees: rebuilt 1 vs frozen 4"
    ],
    "ours": {
     "n_fills": 2,
-    "pnl_R": 0.497,
+    "pnl_R": 0.873,
     "cost": {
      "spread_per_lot": 1.0,
      "commission_per_lot": 2.0,
-     "quote_per_account": 1.96166,
+     "quote_per_account": 1.54844,
      "basis": "universe_registry"
     },
     "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session."
    },
    "theirs": {
-    "n_trades": 19,
+    "n_trades": 3,
     "cost_fields": {
-     "spread_per_lot": 3.0,
+     "spread_per_lot": 4.0,
      "commission_per_lot": 2.0,
      "contract_oz": 100000.0,
-     "quote_per_account": 1.96166,
-     "swap_per_lot_per_night": 9.3,
-     "spread_pts": 3.0
+     "quote_per_account": 1.54844,
+     "spread_basis": "fill_hour_01",
+     "spread_pts": 4.0
     },
-    "forward_start": "2026-12-09T21:50:35.210425+00:00"
+    "forward_start": "2026-12-09T00:49:47.423093+00:00"
    },
    "divergence": {
-    "n_ledger": 19,
+    "n_ledger": 3,
     "n_rebuilt": 2,
     "matched": 2,
-    "match_share": 0.105,
-    "fill_ratio": 0.105,
-    "median_abs_dR": 0.0072,
-    "pnl_ledger_R": 2.987,
-    "pnl_rebuilt_R": 0.497,
+    "match_share": 0.667,
+    "fill_ratio": 0.667,
+    "median_abs_dR": 0.0139,
+    "pnl_ledger_R": 1.52,
+    "pnl_rebuilt_R": 0.873,
     "open_ledger": false,
     "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 0.333,
+    "cost_ratio_spread_per_lot": 0.25,
     "cost_ratio_commission_per_lot": 1.0,
     "cost_ratio_quote_per_account": 1.0
    }
   },
   {
    "lane": "forward",
-   "key": "AUDNZD.overnight_gap_decay.asia#representation=macro_session=asia",
-   "symbol": "AUDNZD",
+   "key": "AUDCAD.overnight_gap_decay.asia#representation=cross_asset_session=asia",
+   "symbol": "AUDCAD",
    "family": "overnight_gap_decay",
    "verdict": "MISMATCH",
    "why": [
-    "FILLS disagree: 2 rebuilt vs 19 in the ledger",
-    "only 2/19 ledger trades have a rebuilt fill on the same bar and side",
-    "COST term spread_per_lot disagrees: rebuilt 1 vs frozen 3"
+    "FILLS disagree: 2 rebuilt vs 8 in the ledger",
+    "only 0/8 ledger trades have a rebuilt fill on the same bar and side",
+    "COST term spread_per_lot disagrees: rebuilt 1 vs frozen 4"
    ],
    "ours": {
     "n_fills": 2,
-    "pnl_R": 0.497,
+    "pnl_R": 0.873,
     "cost": {
      "spread_per_lot": 1.0,
      "commission_per_lot": 2.0,
-     "quote_per_account": 1.96166,
+     "quote_per_account": 1.54844,
      "basis": "universe_registry"
     },
     "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session."
    },
    "theirs": {
-    "n_trades": 19,
+    "n_trades": 8,
     "cost_fields": {
-     "spread_per_lot": 3.0,
+     "spread_per_lot": 4.0,
      "commission_per_lot": 2.0,
      "contract_oz": 100000.0,
-     "quote_per_account": 1.96166,
-     "swap_per_lot_per_night": 9.3,
-     "spread_pts": 3.0
+     "quote_per_account": 1.54844,
+     "spread_basis": "fill_hour_01",
+     "spread_pts": 4.0
     },
-    "forward_start": "2026-12-09T21:50:41+00:00"
+    "forward_start": "2026-12-10T21:28:30+00:00"
    },
    "divergence": {
-    "n_ledger": 19,
-    "n_rebuilt": 2,
-    "matched": 2,
-    "match_share": 0.105,
-    "fill_ratio": 0.105,
-    "median_abs_dR": 0.0072,
-    "pnl_ledger_R": 2.987,
-    "pnl_rebuilt_R": 0.497,
-    "open_ledger": false,
-    "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 0.333,
-    "cost_ratio_commission_per_lot": 1.0,
-    "cost_ratio_quote_per_account": 1.0
-   }
-  },
-  {
-   "lane": "forward",
-   "key": "AUDNZD.overnight_gap_decay.asia#representation=macro",
-   "symbol": "AUDNZD",
-   "family": "overnight_gap_decay",
-   "verdict": "MISMATCH",
-   "why": [
-    "FILLS disagree: 2 rebuilt vs 17 in the ledger",
-    "only 0/17 ledger trades have a rebuilt fill on the same bar and side",
-    "COST term spread_per_lot disagrees: rebuilt 1 vs frozen 3"
-   ],
-   "ours": {
-    "n_fills": 2,
-    "pnl_R": 0.497,
-    "cost": {
-     "spread_per_lot": 1.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 1.96166,
-     "basis": "universe_registry"
-    },
-    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session."
-   },
-   "theirs": {
-    "n_trades": 17,
-    "cost_fields": {
-     "spread_per_lot": 3.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 100000.0,
-     "quote_per_account": 1.96166,
-     "swap_per_lot_per_night": 9.3,
-     "spread_pts": 3.0
-    },
-    "forward_start": "2026-12-09T21:50:42.839824+00:00"
-   },
-   "divergence": {
-    "n_ledger": 17,
+    "n_ledger": 8,
     "n_rebuilt": 2,
     "matched": 0,
     "match_share": 0.0,
-    "fill_ratio": 0.118,
-    "pnl_ledger_R": 2.505,
-    "pnl_rebuilt_R": 0.497,
+    "fill_ratio": 0.25,
+    "pnl_ledger_R": 0.067,
+    "pnl_rebuilt_R": 0.873,
     "open_ledger": false,
     "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 0.333,
+    "cost_ratio_spread_per_lot": 0.25,
     "cost_ratio_commission_per_lot": 1.0,
     "cost_ratio_quote_per_account": 1.0
    }
   },
   {
    "lane": "forward",
-   "key": "AUDNZD.overnight_gap_decay.asia#representation=price_only_session=overlap",
-   "symbol": "AUDNZD",
+   "key": "AUDCAD.overnight_gap_decay.asia#representation=macro",
+   "symbol": "AUDCAD",
    "family": "overnight_gap_decay",
    "verdict": "MISMATCH",
    "why": [
-    "only 5/17 ledger trades have a rebuilt fill on the same bar and side",
-    "COST term spread_per_lot disagrees: rebuilt 1 vs frozen 3"
-   ],
-   "ours": {
-    "n_fills": 9,
-    "pnl_R": 0.448,
-    "cost": {
-     "spread_per_lot": 1.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 1.96166,
-     "basis": "universe_registry"
-    },
-    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session."
-   },
-   "theirs": {
-    "n_trades": 17,
-    "cost_fields": {
-     "spread_per_lot": 3.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 100000.0,
-     "quote_per_account": 1.96166,
-     "swap_per_lot_per_night": 9.3,
-     "spread_pts": 3.0
-    },
-    "forward_start": "2026-10-17T03:08:05.461624+00:00"
-   },
-   "divergence": {
-    "n_ledger": 17,
-    "n_rebuilt": 9,
-    "matched": 5,
-    "match_share": 0.294,
-    "fill_ratio": 0.529,
-    "median_abs_dR": 0.0076,
-    "pnl_ledger_R": 2.524,
-    "pnl_rebuilt_R": 0.448,
-    "open_ledger": false,
-    "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 0.333,
-    "cost_ratio_commission_per_lot": 1.0,
-    "cost_ratio_quote_per_account": 1.0
-   }
-  },
-  {
-   "lane": "forward",
-   "key": "AUDNZD.overnight_gap_decay.asia#representation=price_only",
-   "symbol": "AUDNZD",
-   "family": "overnight_gap_decay",
-   "verdict": "MISMATCH",
-   "why": [
-    "FILLS disagree: 2 rebuilt vs 17 in the ledger",
-    "only 0/17 ledger trades have a rebuilt fill on the same bar and side",
-    "COST term spread_per_lot disagrees: rebuilt 1 vs frozen 3"
+    "FILLS disagree: 2 rebuilt vs 8 in the ledger",
+    "only 0/8 ledger trades have a rebuilt fill on the same bar and side",
+    "COST term spread_per_lot disagrees: rebuilt 1 vs frozen 4"
    ],
    "ours": {
     "n_fills": 2,
-    "pnl_R": 0.497,
+    "pnl_R": 0.873,
     "cost": {
      "spread_per_lot": 1.0,
      "commission_per_lot": 2.0,
-     "quote_per_account": 1.96166,
+     "quote_per_account": 1.54844,
      "basis": "universe_registry"
     },
     "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session."
    },
    "theirs": {
-    "n_trades": 17,
+    "n_trades": 8,
     "cost_fields": {
-     "spread_per_lot": 3.0,
+     "spread_per_lot": 4.0,
      "commission_per_lot": 2.0,
      "contract_oz": 100000.0,
-     "quote_per_account": 1.96166,
-     "swap_per_lot_per_night": 9.3,
-     "spread_pts": 3.0
+     "quote_per_account": 1.54844,
+     "spread_basis": "fill_hour_01",
+     "spread_pts": 4.0
     },
-    "forward_start": "2026-12-09T21:50:47.714115+00:00"
+    "forward_start": "2026-12-10T21:28:36.856732+00:00"
    },
    "divergence": {
-    "n_ledger": 17,
+    "n_ledger": 8,
     "n_rebuilt": 2,
     "matched": 0,
     "match_share": 0.0,
-    "fill_ratio": 0.118,
-    "pnl_ledger_R": 2.505,
-    "pnl_rebuilt_R": 0.497,
+    "fill_ratio": 0.25,
+    "pnl_ledger_R": 0.063,
+    "pnl_rebuilt_R": 0.873,
     "open_ledger": false,
     "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 0.333,
+    "cost_ratio_spread_per_lot": 0.25,
     "cost_ratio_commission_per_lot": 1.0,
     "cost_ratio_quote_per_account": 1.0
    }
   },
   {
    "lane": "forward",
-   "key": "AUDNZD.overnight_gap_decay.asia#session=afternoon",
-   "symbol": "AUDNZD",
+   "key": "AUDCAD.overnight_gap_decay.asia#representation=macro_session=asia",
+   "symbol": "AUDCAD",
    "family": "overnight_gap_decay",
    "verdict": "MISMATCH",
    "why": [
-    "FILLS disagree: 2 rebuilt vs 17 in the ledger",
-    "only 0/17 ledger trades have a rebuilt fill on the same bar and side",
-    "COST term spread_per_lot disagrees: rebuilt 1 vs frozen 3"
+    "FILLS disagree: 2 rebuilt vs 8 in the ledger",
+    "only 0/8 ledger trades have a rebuilt fill on the same bar and side",
+    "COST term spread_per_lot disagrees: rebuilt 1 vs frozen 4"
    ],
    "ours": {
     "n_fills": 2,
-    "pnl_R": 0.497,
+    "pnl_R": 0.873,
     "cost": {
      "spread_per_lot": 1.0,
      "commission_per_lot": 2.0,
-     "quote_per_account": 1.96166,
+     "quote_per_account": 1.54844,
      "basis": "universe_registry"
     },
     "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session."
    },
    "theirs": {
-    "n_trades": 17,
+    "n_trades": 8,
     "cost_fields": {
-     "spread_per_lot": 3.0,
+     "spread_per_lot": 4.0,
      "commission_per_lot": 2.0,
      "contract_oz": 100000.0,
-     "quote_per_account": 1.96166,
-     "swap_per_lot_per_night": 9.3,
-     "spread_pts": 3.0
+     "quote_per_account": 1.54844,
+     "spread_basis": "fill_hour_01",
+     "spread_pts": 4.0
     },
-    "forward_start": "2026-12-09T21:50:50.108930+00:00"
+    "forward_start": "2026-12-10T21:28:33+00:00"
    },
    "divergence": {
-    "n_ledger": 17,
+    "n_ledger": 8,
     "n_rebuilt": 2,
     "matched": 0,
     "match_share": 0.0,
-    "fill_ratio": 0.118,
-    "pnl_ledger_R": 2.524,
-    "pnl_rebuilt_R": 0.497,
+    "fill_ratio": 0.25,
+    "pnl_ledger_R": 0.062,
+    "pnl_rebuilt_R": 0.873,
     "open_ledger": false,
     "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 0.333,
+    "cost_ratio_spread_per_lot": 0.25,
     "cost_ratio_commission_per_lot": 1.0,
     "cost_ratio_quote_per_account": 1.0
    }
   },
   {
    "lane": "forward",
-   "key": "AUDNZD.overnight_gap_decay.asia#session=asia",
-   "symbol": "AUDNZD",
+   "key": "AUDCAD.overnight_gap_decay.asia#representation=price_only_session=overlap",
+   "symbol": "AUDCAD",
    "family": "overnight_gap_decay",
    "verdict": "MISMATCH",
    "why": [
-    "FILLS disagree: 2 rebuilt vs 19 in the ledger",
-    "only 2/19 ledger trades have a rebuilt fill on the same bar and side",
-    "COST term spread_per_lot disagrees: rebuilt 1 vs frozen 3"
+    "FILLS disagree: 2 rebuilt vs 8 in the ledger",
+    "only 0/8 ledger trades have a rebuilt fill on the same bar and side",
+    "COST term spread_per_lot disagrees: rebuilt 1 vs frozen 4"
    ],
    "ours": {
     "n_fills": 2,
-    "pnl_R": 0.497,
+    "pnl_R": 0.873,
     "cost": {
      "spread_per_lot": 1.0,
      "commission_per_lot": 2.0,
-     "quote_per_account": 1.96166,
+     "quote_per_account": 1.54844,
      "basis": "universe_registry"
     },
     "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session."
    },
    "theirs": {
-    "n_trades": 19,
+    "n_trades": 8,
     "cost_fields": {
-     "spread_per_lot": 3.0,
+     "spread_per_lot": 4.0,
      "commission_per_lot": 2.0,
      "contract_oz": 100000.0,
-     "quote_per_account": 1.96166,
-     "swap_per_lot_per_night": 9.3,
-     "spread_pts": 3.0
+     "quote_per_account": 1.54844,
+     "spread_basis": "fill_hour_01",
+     "spread_pts": 4.0
     },
-    "forward_start": "2026-12-09T21:50:59+00:00"
+    "forward_start": "2026-12-10T21:28:49.708745+00:00"
    },
    "divergence": {
-    "n_ledger": 19,
+    "n_ledger": 8,
     "n_rebuilt": 2,
-    "matched": 2,
-    "match_share": 0.105,
-    "fill_ratio": 0.105,
-    "median_abs_dR": 0.0072,
-    "pnl_ledger_R": 2.987,
-    "pnl_rebuilt_R": 0.497,
+    "matched": 0,
+    "match_share": 0.0,
+    "fill_ratio": 0.25,
+    "pnl_ledger_R": 0.063,
+    "pnl_rebuilt_R": 0.873,
     "open_ledger": false,
     "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 0.333,
+    "cost_ratio_spread_per_lot": 0.25,
+    "cost_ratio_commission_per_lot": 1.0,
+    "cost_ratio_quote_per_account": 1.0
+   }
+  },
+  {
+   "lane": "forward",
+   "key": "AUDCAD.overnight_gap_decay.asia#session=asia",
+   "symbol": "AUDCAD",
+   "family": "overnight_gap_decay",
+   "verdict": "MISMATCH",
+   "why": [
+    "FILLS disagree: 2 rebuilt vs 8 in the ledger",
+    "only 0/8 ledger trades have a rebuilt fill on the same bar and side",
+    "COST term spread_per_lot disagrees: rebuilt 1 vs frozen 4"
+   ],
+   "ours": {
+    "n_fills": 2,
+    "pnl_R": 0.873,
+    "cost": {
+     "spread_per_lot": 1.0,
+     "commission_per_lot": 2.0,
+     "quote_per_account": 1.54844,
+     "basis": "universe_registry"
+    },
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session."
+   },
+   "theirs": {
+    "n_trades": 8,
+    "cost_fields": {
+     "spread_per_lot": 4.0,
+     "commission_per_lot": 2.0,
+     "contract_oz": 100000.0,
+     "quote_per_account": 1.54844,
+     "spread_basis": "fill_hour_01",
+     "spread_pts": 4.0
+    },
+    "forward_start": "2026-12-10T21:28:56+00:00"
+   },
+   "divergence": {
+    "n_ledger": 8,
+    "n_rebuilt": 2,
+    "matched": 0,
+    "match_share": 0.0,
+    "fill_ratio": 0.25,
+    "pnl_ledger_R": 0.063,
+    "pnl_rebuilt_R": 0.873,
+    "open_ledger": false,
+    "open_rebuilt": false,
+    "cost_ratio_spread_per_lot": 0.25,
+    "cost_ratio_commission_per_lot": 1.0,
+    "cost_ratio_quote_per_account": 1.0
+   }
+  },
+  {
+   "lane": "forward",
+   "key": "AUDCAD.overnight_gap_decay.asia#session=overlap",
+   "symbol": "AUDCAD",
+   "family": "overnight_gap_decay",
+   "verdict": "MISMATCH",
+   "why": [
+    "FILLS disagree: 2 rebuilt vs 8 in the ledger",
+    "only 0/8 ledger trades have a rebuilt fill on the same bar and side",
+    "COST term spread_per_lot disagrees: rebuilt 1 vs frozen 4"
+   ],
+   "ours": {
+    "n_fills": 2,
+    "pnl_R": 0.873,
+    "cost": {
+     "spread_per_lot": 1.0,
+     "commission_per_lot": 2.0,
+     "quote_per_account": 1.54844,
+     "basis": "universe_registry"
+    },
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session."
+   },
+   "theirs": {
+    "n_trades": 8,
+    "cost_fields": {
+     "spread_per_lot": 4.0,
+     "commission_per_lot": 2.0,
+     "contract_oz": 100000.0,
+     "quote_per_account": 1.54844,
+     "spread_basis": "fill_hour_01",
+     "spread_pts": 4.0
+    },
+    "forward_start": "2026-12-10T21:29:02.469304+00:00"
+   },
+   "divergence": {
+    "n_ledger": 8,
+    "n_rebuilt": 2,
+    "matched": 0,
+    "match_share": 0.0,
+    "fill_ratio": 0.25,
+    "pnl_ledger_R": 0.063,
+    "pnl_rebuilt_R": 0.873,
+    "open_ledger": false,
+    "open_rebuilt": false,
+    "cost_ratio_spread_per_lot": 0.25,
     "cost_ratio_commission_per_lot": 1.0,
     "cost_ratio_quote_per_account": 1.0
    }
   }
  ],
  "quarantined": [
-  "AUDNZD.overnight_gap_decay.asia#representation=cross_asset_session=asia",
-  "AUDNZD.overnight_gap_decay.asia#representation=cross_asset",
-  "AUDNZD.overnight_gap_decay.asia#representation=macro_session=asia",
-  "AUDNZD.overnight_gap_decay.asia#representation=macro",
-  "AUDNZD.overnight_gap_decay.asia#representation=price_only_session=overlap",
-  "AUDNZD.overnight_gap_decay.asia#representation=price_only",
-  "AUDNZD.overnight_gap_decay.asia#session=afternoon",
-  "AUDNZD.overnight_gap_decay.asia#session=asia"
+  "AUDCAD.overnight_gap_decay.asia#regime=high_vol_representation=price_only",
+  "AUDCAD.overnight_gap_decay.asia#regime=low_vol_representation=price_only",
+  "AUDCAD.overnight_gap_decay.asia#representation=cross_asset_session=asia",
+  "AUDCAD.overnight_gap_decay.asia#representation=macro",
+  "AUDCAD.overnight_gap_decay.asia#representation=macro_session=asia",
+  "AUDCAD.overnight_gap_decay.asia#representation=price_only_session=overlap",
+  "AUDCAD.overnight_gap_decay.asia#session=asia",
+  "AUDCAD.overnight_gap_decay.asia#session=overlap"
  ],
  "unmeasured": [
   {
-   "what": "GBPJPY@M15.clock_transition.p=f2a4937b73750601",
+   "what": "GBPJPY@M30.clock_transition.p=05a173e24e009a25",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "GBPJPY@M15.entry_conditioned.p=360f8227329dc80e",
-   "why": "no written specification in the spec book for family 'entry_conditioned'"
+   "what": "GBPJPY@M30.clock_transition.p=20d208808da51034",
+   "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "GBPJPY@M15.entry_conditioned.p=59d9de2e85b99693",
-   "why": "no written specification in the spec book for family 'entry_conditioned'"
+   "what": "GBPJPY@M30.clock_transition.p=28bf1775d4d9d6a0",
+   "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "GBPJPY@M15.entry_conditioned.p=7c21989e32075da9",
-   "why": "no written specification in the spec book for family 'entry_conditioned'"
+   "what": "GBPJPY@M30.clock_transition.p=397f1bc366c68b6d",
+   "why": "no written specification in the spec book for family 'clock_transition'"
+  },
+  {
+   "what": "GBPJPY@M30.clock_transition.p=44aacac8f6ce9413",
+   "why": "no written specification in the spec book for family 'clock_transition'"
+  },
+  {
+   "what": "GBPJPY@M30.clock_transition.p=5b1b6c4634e5dab4",
+   "why": "no written specification in the spec book for family 'clock_transition'"
+  },
+  {
+   "what": "GBPJPY@M30.clock_transition.p=70e5d82a7df90a6e",
+   "why": "no written specification in the spec book for family 'clock_transition'"
   }
  ],
  "recorded": {
@@ -688,12 +605,12 @@
   "registry_error": "OperationalError: database is locked"
  },
  "cursor": {
-  "forward": 3205,
-  "at": "2026-12-18T14:41:33+00:00",
+  "forward": 3221,
+  "at": "2026-12-18T14:51:34+00:00",
   "certificates": 1411
  },
  "notes": [
-  "ranker priority: ranker list is 8.7 h old (limit 6 h): not used"
+  "ranker priority: ranker list is 8.9 h old (limit 6 h): not used"
  ],
  "independence": {
   "forbidden_imports": [
@@ -717,25 +634,25 @@
   ],
   "bars_read_by_this_module": [
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDNZD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDNZD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDNZD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDNZD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDNZD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDNZD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDNZD_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDNZD_H1.parquet"
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\GBPJPY_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDCAD_H1.parquet"
   ],
   "why": "the lane is handed the written rule, the parameters, the data name and the cost terms; signal, fills, exits and costs are rebuilt here and never imported"
  },
- "seconds": 176.11,
- "slowest_item_s": 1.71,
+ "seconds": 197.57,
+ "slowest_item_s": 9.23,
  "reserve_s": 600.0
 }
