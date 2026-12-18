@@ -1,6 +1,6 @@
 {
  "source": "formula_library",
- "generated_at": "2026-12-17T18:10:36+00:00",
+ "generated_at": "2026-12-18T04:40:57+00:00",
  "dry_run": false,
  "budget_s": 480.0,
  "family": "formula",
@@ -706,28 +706,51 @@
   "id_rule": "fl_ + sha256(formula_key|symbol|timeframe|horizon)[:24]"
  },
  "pass": {
-  "scanned": 0,
-  "new": 0,
+  "scanned": 2,
+  "new": 2,
   "already_charged": 0,
   "unevaluable": 0,
-  "new_by_library": {},
+  "new_by_library": {
+   "alpha158": 2
+  },
   "unevaluable_by_reason": {},
-  "symbols_with_new_cells": [],
+  "symbols_with_new_cells": [
+   "E35",
+   "EUSTX50"
+  ],
   "stop": "budget_spent",
   "cursor_from": "fl_2bf3baa9f9ae3f3bc5615bb3",
-  "cursor_to": "fl_2bf3baa9f9ae3f3bc5615bb3",
+  "cursor_to": "fl_2bf5d71b6766a5dc15b9a7f2",
   "donate_chunk": 100,
-  "chunk_s": 267.3,
+  "chunk_s": 479.4,
   "rule": "every donated cell is charged as a trial once, through family_donation's per-family tests_run (post chart x session expansion); a cell already in its ledger is skipped, never re-offered and never charged twice"
  },
- "donation": {},
- "trials_charged": 0,
+ "donation": {
+  "offered": 2,
+  "already_charged": 0,
+  "incomplete": 0,
+  "tests_run_by_family": {
+   "formula": 2
+  },
+  "tests_run_total": 2,
+  "donated_by_family": {
+   "formula": 1
+  },
+  "donated_total": 1,
+  "refused_wrong_lane": {
+   "formula": 0
+  },
+  "files": [
+   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261218_0453_formula.json"
+  ]
+ },
+ "trials_charged": 2,
  "charged_by_library": {
   "alpha101": 750,
-  "alpha158": 4226,
+  "alpha158": 4228,
   "gtja191": 3527
  },
- "seconds": 823.3,
+ "seconds": 961.2,
  "volume_proxy": "every formula reading VOLUME/$volume reads the broker's TICK count (Fusion publishes no exchange volume); the cell's lineage carries volume_proxy='tick'",
  "live_yield": "UNMEASURED until the gauntlet judges the donated cells on the box's own bars"
 }
