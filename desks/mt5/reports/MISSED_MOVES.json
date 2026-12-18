@@ -313,7 +313,7 @@
   "forex_cross": {
    "coverage_floor": 37.7766,
    "coverage_pct": 41.974,
-   "live_coverage_pct": 27.45,
+   "live_coverage_pct": 26.872,
    "mass_atr": 16066.412,
    "n_moves": 3530,
    "stale": true,
@@ -563,7 +563,7 @@
   "asia": {
    "coverage_floor": 9.5319,
    "coverage_pct": 10.591,
-   "live_coverage_pct": 3.448,
+   "live_coverage_pct": 3.422,
    "mass_atr": 17706.1,
    "n_moves": 3943,
    "stale": true,
@@ -635,7 +635,7 @@
   "london": {
    "coverage_floor": 14.4243,
    "coverage_pct": 16.027,
-   "live_coverage_pct": 8.945,
+   "live_coverage_pct": 8.736,
    "mass_atr": 22530.581,
    "n_moves": 4775,
    "stale": true,
@@ -707,7 +707,7 @@
   "ny": {
    "coverage_floor": 3.6927,
    "coverage_pct": 4.103,
-   "live_coverage_pct": 1.618,
+   "live_coverage_pct": 1.595,
    "mass_atr": 56253.054,
    "n_moves": 11434,
    "stale": true,
@@ -779,7 +779,7 @@
   "overlap": {
    "coverage_floor": 15.5538,
    "coverage_pct": 17.282,
-   "live_coverage_pct": 9.075,
+   "live_coverage_pct": 8.97,
    "mass_atr": 23519.649,
    "n_moves": 5118,
    "stale": true,
@@ -5669,7 +5669,7 @@
    "coverage_pct": 46.441,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 40.743,
+   "live_coverage_pct": 31.45,
    "mass_atr": 998.389,
    "n_moves": 219,
    "stale": true,
@@ -12782,7 +12782,7 @@
   "D1": {
    "coverage_floor": 1.9404,
    "coverage_pct": 2.156,
-   "live_coverage_pct": 0.458,
+   "live_coverage_pct": 0.403,
    "mass_atr": 6303.594,
    "n_moves": 1456,
    "stale": true,
@@ -12844,7 +12844,7 @@
   "H1": {
    "coverage_floor": 10.0116,
    "coverage_pct": 11.124,
-   "live_coverage_pct": 5.641,
+   "live_coverage_pct": 5.555,
    "mass_atr": 96944.175,
    "n_moves": 20264,
    "stale": true,
@@ -12906,7 +12906,7 @@
   "H4": {
    "coverage_floor": 4.194,
    "coverage_pct": 4.66,
-   "live_coverage_pct": 0.875,
+   "live_coverage_pct": 0.851,
    "mass_atr": 23065.209,
    "n_moves": 5006,
    "stale": true,
@@ -13121,7 +13121,7 @@
   "mean_reversion": {
    "coverage_floor": 18.8586,
    "coverage_pct": 20.115,
-   "live_coverage_pct": 3.139,
+   "live_coverage_pct": 2.38,
    "mass_atr": 19423.73,
    "n_moves": 3972,
    "stale": true,
@@ -13382,7 +13382,7 @@
    "H4": 6
   }
  },
- "elapsed_s": 7.39,
+ "elapsed_s": 3.25,
  "gap_targets": {
   "classes": [
    {
@@ -14412,7 +14412,7 @@
   ],
   "rule": "hunt a GENERAL mechanism of this type on this symbol / class and timeframe; no move, date or price is given on purpose -- the judge and forward clocks decide, every trial is charged"
  },
- "generated_at": "2026-12-18T11:43:04+00:00",
+ "generated_at": "2026-12-18T14:22:44+00:00",
  "inputs": {
   "certificates": "READ",
   "family_map": "READ",
@@ -14488,7 +14488,7 @@
  "summary": {
   "deferred_by_budget": 0,
   "desk_coverage_pct": 9.496,
-  "n_edges": 19474,
+  "n_edges": 19500,
   "relabelled_this_pass": 0,
   "symbols_measured": 190,
   "symbols_set_aside": {
@@ -14500,24 +14500,24 @@
  "unmapped_families": {
   "asia": 2,
   "carry": 11,
-  "conditioning_model": 1,
+  "conditioning_model": 2,
   "dav_range_filter_adx": 1,
   "dav_supertrend_trail": 1,
   "dow_effect": 1,
-  "ensemble": 13,
+  "ensemble": 14,
   "entry_conditioned": 426,
   "exit_operated": 13,
   "exogenous_conditioner": 1,
-  "formula": 14089,
+  "formula": 14112,
   "gotobi_tokyo_fix": 2,
   "joint_genome": 99,
   "lead_lag": 3,
   "macro_conditional": 44,
-  "mass_screen_clock": 270,
+  "mass_screen_clock": 269,
   "mass_screen_cond": 18,
   "mass_screen_lead": 6,
   "mass_screen_thresh": 3,
-  "spread_state": 44,
+  "spread_state": 43,
   "style_premia": 2,
   "triangle": 19,
   "turn_of_month": 2

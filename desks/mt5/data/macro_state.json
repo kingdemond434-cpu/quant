@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:12:21.865845+00:00",
+ "updated": "2026-12-18T14:31:43.835034+00:00",
  "cadence": {
   "interval_s": 3600,
   "max_age_h": 6.0,
@@ -295,9 +295,9 @@
     "route": "eia_xls",
     "native": "RWTC",
     "publisher": "US EIA (Cushing WTI spot, daily)",
-    "status": "UNMEASURED",
-    "reason": "OSError: www.eia.gov answered HTTP 406 (serving the cache fetched 2026-12-18T05:49:55.028201+00:00)",
-    "fetched_at": "2026-12-18T05:49:55.028201+00:00"
+    "status": "MEASURED",
+    "reason": "cache",
+    "fetched_at": "2026-12-18T12:54:21.363014+00:00"
    },
    "last": 77.73,
    "last_date": "2026-12-15",
@@ -476,9 +476,9 @@
    ]
   },
   "eia_xls": {
-   "status": "UNMEASURED",
-   "reason": "OSError: www.eia.gov answered HTTP 406 (serving the cache fetched 2026-12-18T05:49:55.028201+00:00)",
-   "fetched_at": "2026-12-18T05:49:55.028201+00:00",
+   "status": "MEASURED",
+   "reason": "cache",
+   "fetched_at": "2026-12-18T12:54:21.363014+00:00",
    "series": [
     "DCOILWTICO"
    ]
