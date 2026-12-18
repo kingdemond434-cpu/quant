@@ -1,5 +1,5 @@
 {
-  "swept_at": "2026-12-18T20:46:10.673693+00:00",
+  "swept_at": "2026-12-18T21:00:47.623817+00:00",
   "sleeves": {
     "AUDCAD|carry_risk_off_asia@M5#hold_d=5_mode=harvest_risk_symbol=US500_symbol=EURUSD_z_thr=1_0": {
       "n": 0,
@@ -11767,8 +11767,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 83,
-      "shadow_exp_r": 0.296,
+      "shadow_n": 84,
+      "shadow_exp_r": 0.3049,
       "woke_on_shadow": false
     },
     "AUDCHF|formula_asia#atr_n=20_entry_z=1_5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1_5_session=london_am_side_mode=fade_stop_atr=2_0": {
@@ -11844,8 +11844,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 88,
-      "shadow_exp_r": 0.3361,
+      "shadow_n": 90,
+      "shadow_exp_r": 0.3374,
       "woke_on_shadow": false
     },
     "AUDCHF|formula_asia#atr_n=20_entry_z=1_5_expr=['neg', ['ts_backfill', ['decay', 'spread', 2], 3]]_hold_bars=16_norm=240_regime=high_vol_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
@@ -11889,7 +11889,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": 0.2919,
+      "shadow_exp_r": 0.2884,
       "woke_on_shadow": false
     },
     "AUDCHF|formula_asia#atr_n=20_entry_z=1_5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1_5_session=london_am_side_mode=fade_stop_atr=2_0": {
@@ -12064,8 +12064,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 86,
-      "shadow_exp_r": 0.335,
+      "shadow_n": 90,
+      "shadow_exp_r": 0.3374,
       "woke_on_shadow": false
     },
     "AUDCHF|formula_asia#atr_n=20_entry_z=1_5_expr=['neg', ['ts_backfill', ['ts_backfill', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1_5_side_mode=fade_stop_atr=2_0": {
@@ -12097,8 +12097,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 89,
-      "shadow_exp_r": 0.3278,
+      "shadow_n": 90,
+      "shadow_exp_r": 0.3406,
       "woke_on_shadow": false
     },
     "AUDCHF|formula_asia#atr_n=20_entry_z=1_5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=1_norm=240_rr=1_5_session=asia_si#h9fe3749ea066fe9c": {
@@ -12119,8 +12119,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 89,
-      "shadow_exp_r": 0.3385,
+      "shadow_n": 90,
+      "shadow_exp_r": 0.3376,
       "woke_on_shadow": false
     },
     "AUDCHF|formula_asia#atr_n=20_entry_z=1_5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=2_norm=240_rr=1_5_session=asia_si#hee2b58839d5b5e33": {
@@ -130135,8 +130135,8 @@
   "hibernate_filter_value": {
     "verdict": "STALE_INPUT",
     "stale_verdict": null,
-    "age_h": 1.4,
-    "input_age_h": 1192.6,
+    "age_h": 1.7,
+    "input_age_h": 1192.8,
     "decisions_last_at": "2026-10-30T04:12:06+00:00",
     "why": "the report is fresh but data/decision_ledger.jsonl (the gateway's decisions) has recorded nothing new; the verdict is old evidence"
   }
