@@ -1476,7 +1476,7 @@
       "cell_id": "GBPCHF.overnight_gap_decay.p=44136fa355b3678a",
       "cert_key": "external.GBPCHF.overnight_gap_decay.p=44136fa355b3678a",
       "cell_id_how": "survivor key",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "unmeasured"
     },
     {
       "name": "gbpjpy_session_range_breakout_asia_session_range_breakout",
@@ -37672,7 +37672,7 @@
       "cell_id_how": "unresolved: no certificate in the survivor store answers to this row",
       "demoted_at": "2026-12-16T07:01:26+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'gbpchf|asia' prices 'cross_asset_residual', not 'spread_state'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "unmeasured"
     },
     {
       "name": "gbpmxn_formula_asia_p_1438f41876142275",
@@ -257856,7 +257856,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "gbpnzd|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unmeasured"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -307721,7 +307721,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "standby_class": "unmeasured"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "EURGBP.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -311643,7 +311643,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "GBPAUD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -311986,7 +311986,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "GBPAUD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -324912,7 +324912,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "GBPCAD.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
@@ -360990,7 +360990,7 @@
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
       "canonical_identity": "gbpchf|mass_screen_clock|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "unmeasured"
     },
     {
       "name": "GBPCHF.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
@@ -361101,7 +361101,7 @@
       "m20_probe_cap": 0.000588,
       "demoted_at": "2026-12-18T15:21:20+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'gbpchf|asia' prices 'conditioning_model', not 'mass_screen_clock'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "unmeasured"
     },
     {
       "name": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0",
@@ -364142,7 +364142,7 @@
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
       "canonical_identity": "chfjpy|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unmeasured"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=4_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
@@ -444505,7 +444505,7 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "unmeasured"
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
@@ -447385,7 +447385,7 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "unmeasured"
     },
     {
       "name": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 5], 3]]_hold_bars=4_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
@@ -447731,7 +447731,7 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "standby_class": "unmeasured"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=48_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",

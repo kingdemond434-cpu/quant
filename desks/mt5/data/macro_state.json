@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:01:59.969244+00:00",
+ "updated": "2026-12-18T16:51:31.556878+00:00",
  "cadence": {
   "interval_s": 3600,
   "max_age_h": 6.0,
@@ -15,8 +15,8 @@
     "native": "CES0000000001",
     "publisher": "US BLS (CES)",
     "status": "MEASURED",
-    "reason": "cache",
-    "fetched_at": "2026-12-18T09:53:35.708495+00:00"
+    "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+    "fetched_at": "2026-12-18T16:34:03.910318+00:00"
    },
    "last": 159209.0,
    "last_date": "2026-11-30",
@@ -33,8 +33,8 @@
     "native": "LNS14000000",
     "publisher": "US BLS (CPS)",
     "status": "MEASURED",
-    "reason": "cache",
-    "fetched_at": "2026-12-18T09:53:35.708495+00:00"
+    "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+    "fetched_at": "2026-12-18T16:34:03.910318+00:00"
    },
    "last": 4.0,
    "last_date": "2026-11-30",
@@ -92,8 +92,8 @@
     "native": "CUSR0000SA0",
     "publisher": "US BLS (CPI-U SA)",
     "status": "MEASURED",
-    "reason": "cache",
-    "fetched_at": "2026-12-18T09:53:35.708495+00:00"
+    "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+    "fetched_at": "2026-12-18T16:34:03.910318+00:00"
    },
    "last": 337.196,
    "last_date": "2026-11-30",
@@ -110,8 +110,8 @@
     "native": "CUSR0000SA0L1E",
     "publisher": "US BLS (CPI-U core SA)",
     "status": "MEASURED",
-    "reason": "cache",
-    "fetched_at": "2026-12-18T09:53:35.708495+00:00"
+    "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+    "fetched_at": "2026-12-18T16:34:03.910318+00:00"
    },
    "last": 340.732,
    "last_date": "2026-11-30",
@@ -347,7 +347,7 @@
     "native": "ICP.M.U2.N.000000.4.INX",
     "publisher": "Eurostat HICP via ECB Data Portal",
     "status": "MEASURED",
-    "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+    "reason": "cache",
     "fetched_at": "2026-12-18T15:32:23.746280+00:00"
    },
    "last": 129.54,
@@ -466,8 +466,8 @@
  "sources": {
   "bls": {
    "status": "MEASURED",
-   "reason": "cache",
-   "fetched_at": "2026-12-18T09:53:35.708495+00:00",
+   "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+   "fetched_at": "2026-12-18T16:34:03.910318+00:00",
    "series": [
     "PAYEMS",
     "UNRATE",
@@ -485,7 +485,7 @@
   },
   "ecb_sdmx": {
    "status": "MEASURED",
-   "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+   "reason": "cache",
    "fetched_at": "2026-12-18T15:32:23.746280+00:00",
    "series": [
     "CP0000EZ19M086NEST"
