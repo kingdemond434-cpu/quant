@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T01:49:21+00:00",
+ "at": "2026-12-18T09:29:22+00:00",
  "attestation_in_force": {
   "version": "mt5-original-universal-10-v3-reserved-lockbox",
   "fingerprint": "1d037d9fa4c0acca",
@@ -15,8 +15,8 @@
   "version": "mt5-original-universal-10-v3-reserved-lockbox",
   "fingerprint": "1d037d9fa4c0acca",
   "differs_in": [],
-  "swept_at": "2026-12-17T23:10:27.370648+00:00",
-  "n": 8985,
+  "swept_at": "2026-12-18T08:30:44.810617+00:00",
+  "n": 9146,
   "restamped_not_rejudged": [],
   "undated_unmeasured": [],
   "pending_rejudge": 7327,
@@ -28,11 +28,11 @@
   "version": "mt5-original-universal-10-v3-reserved-lockbox",
   "fingerprint": "1d037d9fa4c0acca",
   "differs_in": [],
-  "swept_at": "2026-12-17T23:10:27.370648+00:00",
-  "n": 9323,
+  "swept_at": "2026-12-18T08:30:44.810617+00:00",
+  "n": 9484,
   "restamped_not_rejudged": [],
   "undated_unmeasured": [],
-  "pending_rejudge": 9153,
+  "pending_rejudge": 8998,
   "n_stale": 0
  },
  "match": {
@@ -43,16 +43,16 @@
  "enrolment_frozen": false,
  "authorized_runs": {
   "status": "MEASURED",
-  "n": 8985
+  "n": 9146
  },
- "certificates_pending_rejudge": 9321,
- "queueable_cells": 9321,
+ "certificates_pending_rejudge": 9166,
+ "queueable_cells": 9166,
  "not_queueable": [],
  "restamped_not_rejudged": [],
  "lockbox_restamped": [],
  "restamp_holds": {
   "status": "MEASURED",
-  "n": 1035,
+  "n": 801,
   "oldest_held_since": "2026-12-16T17:33:52+00:00",
   "clocks": [
    {
@@ -448,14 +448,6 @@
     "held_since": "2026-12-16T17:36:02+00:00"
    },
    {
-    "key": "AUDCHF.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_label=broker_rollover_stamp_hour=0",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=8b9d34b73b3d4ebd",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:20+00:00"
-   },
-   {
     "key": "AUDCHF.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_label=tokyo_open_regime=high_vol_side=1_stamp_hour=0",
     "certificate": "external.AUDCHF@M15.clock_transition.p=15fb45e9e263fb1c",
     "status": "PROMOTION CANDIDATE",
@@ -528,14 +520,6 @@
     "held_since": "2026-12-17T04:14:34+00:00"
    },
    {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=e7a4b26a507789ae",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 9,
-    "exp_r": -0.08697440400851808,
-    "held_since": "2026-12-17T04:15:21+00:00"
-   },
-   {
     "key": "AUDCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
     "certificate": "external.AUDCHF@M15.clock_transition.p=a057dcbc5dc07faf",
     "status": "PROMOTION CANDIDATE",
@@ -566,14 +550,6 @@
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T04:14:26+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=038c73c299b0c592",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 9,
-    "exp_r": 0.35012404455716856,
-    "held_since": "2026-12-17T04:15:22+00:00"
    },
    {
     "key": "AUDCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
@@ -616,14 +592,6 @@
     "held_since": "2026-12-17T04:14:34+00:00"
    },
    {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=d73a1c2a01d9963a",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:21+00:00"
-   },
-   {
     "key": "AUDCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_session=asia_stamp_hour=1",
     "certificate": "external.AUDCHF@M15.clock_transition.p=73add0e34e1a45e8",
     "status": "PROMOTION CANDIDATE",
@@ -638,14 +606,6 @@
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T04:12:27+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=b323986ab84de55c",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 9,
-    "exp_r": 0.35012404455716856,
-    "held_since": "2026-12-17T04:15:21+00:00"
    },
    {
     "key": "AUDCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1",
@@ -720,22 +680,6 @@
     "held_since": "2026-12-17T04:14:53+00:00"
    },
    {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=edc319927da4e678",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:22+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_side=1_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=354b280066a1e7c3",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:22+00:00"
-   },
-   {
     "key": "AUDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_stamp_hour=1",
     "certificate": "external.AUDCHF@M15.clock_transition.p=7b3137613e2534f2",
     "status": "PROMOTION CANDIDATE",
@@ -758,22 +702,6 @@
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T04:14:48+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_session=asia_side=1_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=c6ca608c91d9511b",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:22+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_side=1_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=4bc976a50e4de8ab",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:22+00:00"
    },
    {
     "key": "AUDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
@@ -808,22 +736,6 @@
     "held_since": "2026-12-17T04:14:53+00:00"
    },
    {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=2144a597749f0051",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:22+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=afternoon_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=c7a0f4cfeb033458",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:23+00:00"
-   },
-   {
     "key": "AUDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1",
     "certificate": "external.AUDCHF@M15.clock_transition.p=38cff2c534dc7e97",
     "status": "PROMOTION CANDIDATE",
@@ -848,14 +760,6 @@
     "held_since": "2026-12-17T04:14:41+00:00"
    },
    {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_session=afternoon_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=0135538fa2229f7d",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:23+00:00"
-   },
-   {
     "key": "AUDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
     "certificate": "external.AUDCHF@M15.clock_transition.p=570e82b728fc2b76",
     "status": "PROMOTION CANDIDATE",
@@ -864,28 +768,12 @@
     "held_since": "2026-12-17T04:14:53+00:00"
    },
    {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_side=1_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=87d53326ae8cbcab",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:25:49+00:00"
-   },
-   {
     "key": "AUDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
     "certificate": "external.AUDCHF@M15.clock_transition.p=b71ed7c793407a8c",
     "status": "PROMOTION CANDIDATE",
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T04:14:36+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=b642870460a1c8f6",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:23+00:00"
    },
    {
     "key": "AUDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_session=asia_stamp_hour=1",
@@ -902,46 +790,6 @@
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T04:14:53+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=4273e711960bf285",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 9,
-    "exp_r": 0.35012404455716856,
-    "held_since": "2026-12-17T04:15:23+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=a08ae2ccfb92c227",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:27+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=e0758e764f54cda3",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:28+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_side=1_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=693864be674c5810",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:28+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=caeb270d47a4c42f",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:29+00:00"
    },
    {
     "key": "AUDCHF.clock_transition.asia@M15#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1",
@@ -1016,14 +864,6 @@
     "held_since": "2026-12-17T04:14:42+00:00"
    },
    {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=afternoon_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=062e0ac1be5113d8",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:29+00:00"
-   },
-   {
     "key": "AUDCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
     "certificate": "external.AUDCHF@M15.clock_transition.p=1f6bcad269c85cff",
     "status": "PROMOTION CANDIDATE",
@@ -1038,22 +878,6 @@
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T04:14:37+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=london_am_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=51305f1130f60ea4",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:29+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=afternoon_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=bbc9924540b6f0ea",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:30+00:00"
    },
    {
     "key": "AUDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
@@ -1080,212 +904,12 @@
     "held_since": "2026-12-17T04:14:54+00:00"
    },
    {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=0241ab2b053a6cc8",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 9,
-    "exp_r": 0.35012404455716856,
-    "held_since": "2026-12-17T04:15:30+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=afternoon_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=5cbdc75aa159b22e",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:30+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_side=1_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=3a06575652f0bd50",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:30+00:00"
-   },
-   {
     "key": "AUDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_regime=month_end_session=asia_side=1_stamp_hour=1",
     "certificate": "external.AUDCHF@M15.clock_transition.p=0332131ed9abfffe",
     "status": "PROMOTION CANDIDATE",
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T04:14:48+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_session=asia_side=1_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=565addaa8588b6fb",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:31+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_side=1_stamp_hour=1",
-    "certificate": "external.AUDCHF@M15.clock_transition.p=6bb143b4c3af5471",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:31+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_session=asia_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=da7faf893e27fe3b",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:49+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=21470def2401fa12",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:28+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=54e2f43a9235d99b",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:11:54+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=df2fadee9d66bba1",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:23+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=be6c70016e2c4e50",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:12:40+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=fa7a1b3f05473cb3",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:23+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=6c8f057cb607a17a",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:11:54+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=39628ee3b2028d93",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:23+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=fbb8fc2d6b86396b",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:49+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=fc8c5f60adae89a2",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:12:47+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=745429939ab7aa3d",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:11:54+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=4adaf5ad8c6cd883",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:23+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=565343dbfe8dfbf3",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:26:07+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=b7898dd85cb4424e",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:11:54+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=2e149c45ff22c69b",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:23+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=f04e0d40e3a4a91f",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:11:54+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=cc6cd8fc44e01fe0",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:23+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=9f2fc8d7d3202a31",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:12:40+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=f268852d02b7c51b",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:23+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=701f8d337b5c7170",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:23+00:00"
    },
    {
     "key": "AUDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_side=1_stamp_hour=1",
@@ -1296,68 +920,12 @@
     "held_since": "2026-12-17T04:25:49+00:00"
    },
    {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=4170ac3ce12053b7",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:33+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=4f36fa38b2ab32bb",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:11:54+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=43436d3585a67239",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:23+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=5c65a4e1ce3cc66e",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:12:40+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=1e8bf5a9bf648416",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:24+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=afternoon_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=2bb3d2364e576bcd",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:09+00:00"
-   },
-   {
     "key": "AUDCHF.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1",
     "certificate": "external.AUDCHF@M30.clock_transition.p=4172a8e5ffa4b56c",
     "status": "RETIRED_ORPHAN",
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T04:25:47+00:00"
-   },
-   {
-    "key": "AUDCHF.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-    "certificate": "external.AUDCHF@M30.clock_transition.p=4d2a992d00717402",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:11:54+00:00"
    },
    {
     "key": "AUDCHF.clock_transition.asia@M5#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1",
@@ -2176,14 +1744,6 @@
     "held_since": "2026-12-17T04:14:39+00:00"
    },
    {
-    "key": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M15.formula.p=54bc34a7b2b6ebf2",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:25:46+00:00"
-   },
-   {
     "key": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
     "certificate": "external.AUDCHF@M15.formula.p=fd88eb306d264f61",
     "status": "PROMOTION CANDIDATE",
@@ -2232,14 +1792,6 @@
     "held_since": "2026-12-17T04:14:42+00:00"
    },
    {
-    "key": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=8_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M15.formula.p=d2bf9524d7224a06",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:25:46+00:00"
-   },
-   {
     "key": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=128_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
     "certificate": "external.AUDCHF@M15.formula.p=4185dd3f919e7b5b",
     "status": "PROMOTION CANDIDATE",
@@ -2286,14 +1838,6 @@
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T04:14:44+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M15.formula.p=c7719ebdc6886222",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 4,
-    "exp_r": -0.04103636994561269,
-    "held_since": "2026-12-17T04:25:46+00:00"
    },
    {
     "key": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
@@ -2414,14 +1958,6 @@
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T04:14:20+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=3_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M15.formula.p=ea7b14baa6de29ee",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:25:50+00:00"
    },
    {
     "key": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=48_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -2600,14 +2136,6 @@
     "held_since": "2026-12-17T04:14:47+00:00"
    },
    {
-    "key": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M15.formula.p=ab548c527b49a5dd",
-    "status": "HELD_REVIVED_UNCERTIFIED",
-    "n": 5,
-    "exp_r": -0.4256169544273244,
-    "held_since": "2026-12-17T04:25:47+00:00"
-   },
-   {
     "key": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
     "certificate": "external.AUDCHF@M15.formula.p=7f41de34c9408f74",
     "status": "RETIRED_ORPHAN",
@@ -2768,14 +2296,6 @@
     "held_since": "2026-12-17T04:12:41+00:00"
    },
    {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=6764ef8782fcfd6f",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:26:07+00:00"
-   },
-   {
     "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=48_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
     "certificate": "external.AUDCHF@M30.formula.p=6cfccea664bbc7fb",
     "status": "RETIRED_ORPHAN",
@@ -2802,34 +2322,10 @@
    {
     "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
     "certificate": "external.AUDCHF@M30.formula.p=12a2ce93d88cf55d",
-    "status": "ACTIVE",
+    "status": "IDENTITY_BROKEN",
     "n": 1,
     "exp_r": -1.0257612188365532,
     "held_since": "2026-12-17T04:59:41+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=046c673a2db3f463",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:50+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['max', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=b055c8949e5a4331",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:15:11+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=409a211727a0d7cc",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:26:07+00:00"
    },
    {
     "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=128_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -2864,68 +2360,12 @@
     "held_since": "2026-12-16T17:36:22+00:00"
    },
    {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=128_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=60606aab705d7cc2",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:13:37+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=12_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=05edd1e2b82d88d2",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:13:06+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=16_norm=240_regime=high_vol_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=2d8da37102ac4b08",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:26:08+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=2600f7dfe6026305",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:13:58+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=4a644e325f3d8989",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:13:59+00:00"
-   },
-   {
     "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
     "certificate": "external.AUDCHF@M30.formula.p=5d1016626266c069",
     "status": "BLOCKED_SLEEVE_ERROR",
     "n": 15,
     "exp_r": 0.330643492879535,
     "held_since": "2026-12-17T01:38:01+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=525e31f44da02812",
-    "status": "RETIRED_ORPHAN",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:09:43+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=32_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=c0f37ae39e4f6c56",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:13:59+00:00"
    },
    {
     "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -2936,36 +2376,12 @@
     "held_since": "2026-12-17T01:36:59+00:00"
    },
    {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=48_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=ad1f8fd5038730fc",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:00+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=208e02199e372d3f",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:13:52+00:00"
-   },
-   {
     "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
     "certificate": "external.AUDCHF@M30.formula.p=a3e4189ca881e93f",
     "status": "RETIRED_ORPHAN",
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T04:14:01+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=aeeae73fb86b2401",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:00+00:00"
    },
    {
     "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0",
@@ -2976,76 +2392,12 @@
     "held_since": "2026-12-17T04:25:47+00:00"
    },
    {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['delta', 'spread', 5], 5]]_hold_bars=4_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=875c071c1a5a057c",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:50+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=128_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=70ca534d86e52f16",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:03+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=12_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=2bd736435f59d5e4",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:26+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=79fe45a5e34b1162",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:04+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=f5b10d68b589d95a",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:05+00:00"
-   },
-   {
     "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
     "certificate": "external.AUDCHF@M30.formula.p=8185e10d49cb4390",
     "status": "BLOCKED_SLEEVE_ERROR",
     "n": 15,
     "exp_r": 0.330643492879535,
     "held_since": "2026-12-17T01:37:00+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=5694d939911f5d77",
-    "status": "RETIRED_ORPHAN",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:09:39+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=32_norm=240_regime=low_vol_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=3b63b7a0a117a45a",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:26:08+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=32_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=7a88c4f55050be9f",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:07+00:00"
    },
    {
     "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -3056,36 +2408,12 @@
     "held_since": "2026-12-17T01:37:00+00:00"
    },
    {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=48_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=a8e4c07ae36f579c",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:10+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=0a426be66fb8ce0d",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:09+00:00"
-   },
-   {
     "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
     "certificate": "external.AUDCHF@M30.formula.p=6f7cd93090363079",
     "status": "RETIRED_ORPHAN",
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T04:14:26+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=0efe5e552abecaef",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:10+00:00"
    },
    {
     "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -3096,60 +2424,12 @@
     "held_since": "2026-12-17T04:25:47+00:00"
    },
    {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=128_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=8944362b5f61fc53",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:12+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=b003238495923ed0",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:13+00:00"
-   },
-   {
     "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
     "certificate": "external.AUDCHF@M30.formula.p=8d13ed8cd772686f",
     "status": "BLOCKED_SLEEVE_ERROR",
     "n": 15,
     "exp_r": 0.330643492879535,
     "held_since": "2026-12-17T01:37:01+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=6279e399adf1d7cd",
-    "status": "RETIRED_ORPHAN",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:09:41+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=32_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=bc768535857e58af",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:14+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=085d62a212e9dfcb",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:14+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=1f55b8dd887430d0",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:15+00:00"
    },
    {
     "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -3166,14 +2446,6 @@
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T04:14:15+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=ef763d28fa88fe7f",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:16+00:00"
    },
    {
     "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=64_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -3200,28 +2472,12 @@
     "held_since": "2026-12-17T04:25:48+00:00"
    },
    {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=d1c17f3f472f752d",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:26:08+00:00"
-   },
-   {
     "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=128_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
     "certificate": "external.AUDCHF@M30.formula.p=c3ae2e192c5bada1",
     "status": "RETIRED_ORPHAN",
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T04:14:16+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=512_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=8c6773fc313412fa",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:14:17+00:00"
    },
    {
     "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -3528,44 +2784,12 @@
     "held_since": "2026-12-16T22:16:28+00:00"
    },
    {
-    "key": "AUDJPY.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
-    "certificate": "external.AUDJPY.clock_transition.p=2defe48a0461e548",
-    "status": "PROMOTION CANDIDATE",
-    "n": 11,
-    "exp_r": 0.03208442545113132,
-    "held_since": "2026-12-16T22:16:27+00:00"
-   },
-   {
-    "key": "AUDJPY.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
-    "certificate": "external.AUDJPY.clock_transition.p=b95e974aac459e97",
-    "status": "PROMOTION CANDIDATE",
-    "n": 11,
-    "exp_r": 0.03208442545113132,
-    "held_since": "2026-12-16T22:16:27+00:00"
-   },
-   {
-    "key": "AUDJPY.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
-    "certificate": "external.AUDJPY.clock_transition.p=cc7629f4faa911ea",
-    "status": "PROMOTION CANDIDATE",
-    "n": 11,
-    "exp_r": 0.03208442545113132,
-    "held_since": "2026-12-16T22:16:28+00:00"
-   },
-   {
     "key": "AUDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 5], 3]]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
     "certificate": "external.AUDJPY@M15.formula.p=fee12b4c82a9b03b",
     "status": "PROMOTION CANDIDATE",
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T04:08:47+00:00"
-   },
-   {
-    "key": "AUDJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
-    "certificate": "external.AUDJPY.mass_screen_clock.p=7fb0014254115444",
-    "status": "PROMOTION CANDIDATE",
-    "n": 11,
-    "exp_r": 0.025667312209016576,
-    "held_since": "2026-12-16T22:16:28+00:00"
    },
    {
     "key": "AUDNZD.clock_transition.asia#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -3608,52 +2832,12 @@
     "held_since": "2026-12-17T11:46:35+00:00"
    },
    {
-    "key": "AUDNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21",
-    "certificate": "external.AUDNZD.clock_transition.p=39ec47e132030e47",
-    "status": "PROMOTION CANDIDATE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T12:54:34+00:00"
-   },
-   {
-    "key": "AUDNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_side=-1_stamp_hour=21",
-    "certificate": "external.AUDNZD.clock_transition.p=1a33e1828790f75c",
-    "status": "PROMOTION CANDIDATE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T12:54:34+00:00"
-   },
-   {
-    "key": "AUDNZD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
-    "certificate": "external.AUDNZD.clock_transition.p=b95e974aac459e97",
-    "status": "PROMOTION CANDIDATE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T12:54:34+00:00"
-   },
-   {
     "key": "AUDNZD.clock_transition.asia#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
     "certificate": "external.AUDNZD.clock_transition.p=8bcc6d3371256066",
     "status": "PROMOTION CANDIDATE",
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T11:46:37+00:00"
-   },
-   {
-    "key": "AUDNZD.clock_transition.asia@H4#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_side=-1_stamp_hour=12",
-    "certificate": "external.AUDNZD@H4.clock_transition.p=1382bc9623fcb456",
-    "status": "PROMOTION CANDIDATE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T06:00:58+00:00"
-   },
-   {
-    "key": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.AUDNZD.formula.p=993428941a1f6129",
-    "status": "PROMOTION CANDIDATE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T12:54:35+00:00"
    },
    {
     "key": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
@@ -3664,36 +2848,12 @@
     "held_since": "2026-12-17T11:46:11+00:00"
    },
    {
-    "key": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.AUDNZD.formula.p=e1cbc6064720a2f1",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T12:54:30+00:00"
-   },
-   {
     "key": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
     "certificate": "external.AUDNZD.formula.p=0e90a6716b5ef1f1",
     "status": "RETIRED_ORPHAN",
     "n": 3,
     "exp_r": 0.8293522476850095,
     "held_since": "2026-12-17T06:00:50+00:00"
-   },
-   {
-    "key": "AUDNZD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.AUDNZD@M30.formula.p=bcce3ab416d9445f",
-    "status": "PROMOTION CANDIDATE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T12:54:36+00:00"
-   },
-   {
-    "key": "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=afternoon_stop_atr=2.5_thr=0.0_weekday=-1",
-    "certificate": "external.AUDNZD.mass_screen_clock.p=51466f4eff839fe1",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T12:54:28+00:00"
    },
    {
     "key": "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=-1",
@@ -3709,14 +2869,6 @@
     "status": "RETIRED_ORPHAN",
     "n": 3,
     "exp_r": -0.14247801275802266,
-    "held_since": "2026-12-17T06:00:39+00:00"
-   },
-   {
-    "key": "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_session=london_am_stop_atr=2.5_thr=0.0_weekday=0",
-    "certificate": "external.AUDNZD.mass_screen_clock.p=fdf6b1d8c1532edc",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
     "held_since": "2026-12-17T06:00:39+00:00"
    },
    {
@@ -3742,46 +2894,6 @@
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T11:45:43+00:00"
-   },
-   {
-    "key": "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=1",
-    "certificate": "external.AUDNZD.mass_screen_clock.p=2f7076fa89186372",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T12:54:28+00:00"
-   },
-   {
-    "key": "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=0",
-    "certificate": "external.AUDNZD.mass_screen_clock.p=f0b3e02916f98b97",
-    "status": "PROMOTION CANDIDATE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T12:54:35+00:00"
-   },
-   {
-    "key": "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=3",
-    "certificate": "external.AUDNZD.mass_screen_clock.p=b824a5249ea62554",
-    "status": "PROMOTION CANDIDATE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T12:54:35+00:00"
-   },
-   {
-    "key": "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=2",
-    "certificate": "external.AUDNZD.mass_screen_clock.p=23e4e273f06dd5ab",
-    "status": "PROMOTION CANDIDATE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T12:54:35+00:00"
-   },
-   {
-    "key": "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=4_hour=19_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
-    "certificate": "external.AUDNZD.mass_screen_clock.p=f40dfa24d134e831",
-    "status": "PROMOTION CANDIDATE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T12:54:35+00:00"
    },
    {
     "key": "AUDNZD.overnight_gap_decay.asia#representation=cross_asset",
@@ -4016,212 +3128,12 @@
     "held_since": "2026-12-16T17:36:54+00:00"
    },
    {
-    "key": "CADJPY.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
-    "certificate": "external.CADJPY@M30.clock_transition.p=2746db5c07b52b3f",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:32+00:00"
-   },
-   {
-    "key": "CADJPY.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
-    "certificate": "external.CADJPY@M30.clock_transition.p=9289c2afa9face18",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:34+00:00"
-   },
-   {
-    "key": "CADJPY.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1",
-    "certificate": "external.CADJPY@M30.clock_transition.p=44aacac8f6ce9413",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:36+00:00"
-   },
-   {
-    "key": "CADJPY.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
-    "certificate": "external.CADJPY@M30.clock_transition.p=fbb8fc2d6b86396b",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:30+00:00"
-   },
-   {
     "key": "CADJPY.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
     "certificate": "external.CADJPY@M30.clock_transition.p=745429939ab7aa3d",
-    "status": "ACTIVE",
+    "status": "IDENTITY_BROKEN",
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T04:30:46+00:00"
-   },
-   {
-    "key": "CADJPY.clock_transition.asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
-    "certificate": "external.CADJPY@M30.clock_transition.p=a636fce9840680a9",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:40+00:00"
-   },
-   {
-    "key": "CADJPY.clock_transition.asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
-    "certificate": "external.CADJPY@M30.clock_transition.p=510c4bbf4c5e5029",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:42+00:00"
-   },
-   {
-    "key": "CADJPY.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
-    "certificate": "external.CADJPY@M30.clock_transition.p=00874972548186e0",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:44+00:00"
-   },
-   {
-    "key": "CADJPY.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
-    "certificate": "external.CADJPY@M30.clock_transition.p=be30b9792d5f11b9",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:45+00:00"
-   },
-   {
-    "key": "CADJPY.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
-    "certificate": "external.CADJPY@M30.clock_transition.p=8a88560a047b88cd",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:38+00:00"
-   },
-   {
-    "key": "CADJPY.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
-    "certificate": "external.CADJPY@M30.clock_transition.p=2043e72f1e42adb3",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:47+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.CADJPY@M15.formula.p=4a27669a51068a53",
-    "status": "ACTIVE",
-    "n": 1,
-    "exp_r": 0.07758287292805238,
-    "held_since": "2026-12-17T05:15:24+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.CADJPY@M15.formula.p=bf393c09a8e00bea",
-    "status": "ACTIVE",
-    "n": 1,
-    "exp_r": 0.07758287292805238,
-    "held_since": "2026-12-17T05:15:26+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.CADJPY@M15.formula.p=fd88eb306d264f61",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:26+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.CADJPY@M15.formula.p=b1eea7f90f0700f4",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:26+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.CADJPY@M15.formula.p=986e9a0b0b3dfd7e",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:26+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=3_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.CADJPY@M15.formula.p=8c99f4a451c8e7fe",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:27+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.CADJPY@M15.formula.p=a1dd01b8835b723b",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:27+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.CADJPY@M15.formula.p=8ba9d1b73f1f89dc",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:27+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.CADJPY@M15.formula.p=dca63c18571d7af7",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:27+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.CADJPY@M15.formula.p=618d6bca5a38d7ec",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:27+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.CADJPY@M30.formula.p=1750e51749a34d80",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:28+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.CADJPY@M30.formula.p=967d2b5df3e35f20",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:28+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.CADJPY@M30.formula.p=53fbb43da9894731",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:28+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.CADJPY@M30.formula.p=f75b6557f137ac3d",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:28+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.CADJPY@M30.formula.p=d30d2bd85580cce9",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T16:24:36+00:00"
    },
    {
     "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
@@ -4232,76 +3144,12 @@
     "held_since": "2026-12-17T04:23:46+00:00"
    },
    {
-    "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.CADJPY@M30.formula.p=0dafe4e6d8765ad5",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:28+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.CADJPY@M30.formula.p=ed575dd1c4956ce1",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:28+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.CADJPY@M30.formula.p=c3b1c69c23d5ee7b",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:28+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.CADJPY@M30.formula.p=3d5f3dd8e27a9abc",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T16:24:36+00:00"
-   },
-   {
     "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
     "certificate": "external.CADJPY@M30.formula.p=7cf0d9dbc72ea989",
     "status": "RETIRED_ORPHAN",
     "n": 4,
     "exp_r": -0.1436054295103077,
     "held_since": "2026-12-17T04:23:46+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.CADJPY@M30.formula.p=6f462d54381c2cb7",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:29+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.CADJPY@M30.formula.p=f35cc294358bfd45",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:29+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.CADJPY@M30.formula.p=f722eeb1ae0608f6",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:29+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.CADJPY@M30.formula.p=a710ee2c72061dab",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T16:24:36+00:00"
    },
    {
     "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
@@ -4312,76 +3160,12 @@
     "held_since": "2026-12-17T04:23:46+00:00"
    },
    {
-    "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.CADJPY@M30.formula.p=32f0260eee1c5441",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:29+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.CADJPY@M30.formula.p=91a46644e0a43513",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:29+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.CADJPY@M30.formula.p=3b1d821935309dac",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:29+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.CADJPY@M30.formula.p=acc9569be7fb7a39",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:29+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.CADJPY@M30.formula.p=56012de034de5d54",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:30+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.CADJPY@M30.formula.p=c741e8dd9cdc01e6",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:30+00:00"
-   },
-   {
-    "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.CADJPY@M30.formula.p=9bd9b2bbc41a4906",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T05:15:30+00:00"
-   },
-   {
     "key": "CADJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=afternoon_stop_atr=2.5_thr=0.0_weekday=-1",
     "certificate": "external.CADJPY.mass_screen_clock.p=51466f4eff839fe1",
     "status": "RETIRED_ORPHAN",
     "n": 3,
     "exp_r": -0.09205894429377974,
     "held_since": "2026-12-17T14:11:05+00:00"
-   },
-   {
-    "key": "CADJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=-1",
-    "certificate": "external.CADJPY.mass_screen_clock.p=95c8a580a38bc4b3",
-    "status": "ACTIVE",
-    "n": 3,
-    "exp_r": -0.09205894429377974,
-    "held_since": "2026-12-17T16:24:35+00:00"
    },
    {
     "key": "CHFJPY.asia#rr=1.5_session=asia_vol_filter=high",
@@ -4456,14 +3240,6 @@
     "held_since": "2026-12-17T01:32:42+00:00"
    },
    {
-    "key": "EURCAD.macro_conditional.asia@M5#atr_n=20_regime_high=0.7_side_in_high=1_ttl_bars=96",
-    "certificate": "external.EURCAD@M5.macro_conditional.p=1d7d88be4b8940fa",
-    "status": "KILL",
-    "n": 788,
-    "exp_r": -0.1495021035949255,
-    "held_since": "2026-12-17T01:32:49+00:00"
-   },
-   {
     "key": "EURCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=afternoon_stop_atr=2.5_thr=0.0_weekday=-1",
     "certificate": "external.EURCAD.mass_screen_clock.p=51466f4eff839fe1",
     "status": "RETIRED_ORPHAN",
@@ -4536,14 +3312,6 @@
     "held_since": "2026-12-17T03:59:44+00:00"
    },
    {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=529a1ed8f02023aa",
-    "status": "IDENTITY_BROKEN",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:07:56+00:00"
-   },
-   {
     "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
     "certificate": "external.EURCHF.formula.p=4b2109595f41771e",
     "status": "PROMOTION CANDIDATE",
@@ -4610,15 +3378,7 @@
    {
     "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
     "certificate": "external.EURCHF.formula.p=44cfe8013d142358",
-    "status": "RETIRED_ORPHAN",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:59:45+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=456158f5e8775fe9",
-    "status": "RETIRED_ORPHAN",
+    "status": "IDENTITY_BROKEN",
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T03:59:45+00:00"
@@ -4768,30 +3528,6 @@
     "held_since": "2026-12-17T03:59:50+00:00"
    },
    {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=5d9d8b8352a6f1b5",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:41:53+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=19473f19bb8bac5f",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:41:57+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=be7a732a0c124bd7",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:42:00+00:00"
-   },
-   {
     "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
     "certificate": "external.EURCHF.formula.p=eb1dd71c0238bd86",
     "status": "HELD_REVIVED_UNCERTIFIED",
@@ -4806,22 +3542,6 @@
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T12:19:02+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=f884c226dfddba57",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:42:09+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=d6d30ff9808fb230",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:42:12+00:00"
    },
    {
     "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -4856,14 +3576,6 @@
     "held_since": "2026-12-17T03:42:24+00:00"
    },
    {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=fe1a3a36344e263a",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:42:26+00:00"
-   },
-   {
     "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
     "certificate": "external.EURCHF.formula.p=6afaba78c622d202",
     "status": "RETIRED_ORPHAN",
@@ -4896,156 +3608,12 @@
     "held_since": "2026-12-17T03:42:39+00:00"
    },
    {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['sum', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=901b22e696f1b03f",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:42:41+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', ['abs', 'spread'], 12], 3]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=391eb63eb1263918",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:42:43+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', ['abs', 'spread'], 12], 3]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=dfa160e78077b707",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:42:46+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', ['abs', 'spread'], 12], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=5d09ec0364995124",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:42:48+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', ['abs', 'spread'], 12], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=23cee13ad91641b2",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:42:50+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', ['abs', 'spread'], 12], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=3fecb7d19e81a158",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:42:53+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_rank', 'spread', 240]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=02e26f56224c196c",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:42:58+00:00"
-   },
-   {
     "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_rank', 'spread', 240]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
     "certificate": "external.EURCHF.formula.p=98b1d3961d4f5c2b",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T12:19:27+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_rank', 'spread', 240]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=5f89a8b2f2f81138",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:42:56+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_rank', 'spread', 240]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=75a0d22b35c83e96",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:43:01+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_rank', 'spread', 240]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=c296a8621f2d9dfd",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:43:05+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_rank', 'spread', 240]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=3e7232a8e71d3e0e",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:43:08+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_rank', 'spread', 240]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=f03005b88795473c",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:43:12+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_rank', 'spread', 240]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=baefa3f6a5e55c2a",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:43:15+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=d61f0be1d0c10f09",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:43:25+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=0c776895e010e528",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:43:29+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=b99ee46dd230745e",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:43:19+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=50ffcb7bff23c69a",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:43:23+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=51c25f621c24d896",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:43:33+00:00"
    },
    {
     "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -5078,46 +3646,6 @@
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T03:59:44+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=23bfd695203b99b4",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:43:37+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=220b785f4344fb92",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:43:44+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=a13c8cbfcb08f3b4",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:43:48+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=cbb617abeb4d0e15",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:43:52+00:00"
-   },
-   {
-    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.EURCHF.formula.p=7e4cd1775e8c1a48",
-    "status": "HELD_SPREAD_UNMEASURED",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:43:56+00:00"
    },
    {
     "key": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -5320,14 +3848,6 @@
     "held_since": "2026-12-16T20:19:45+00:00"
    },
    {
-    "key": "EURNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_regime=high_vol_session=ny_side=-1_stamp_hour=21",
-    "certificate": "external.EURNZD.clock_transition.p=87c7b16b2cdd58a5",
-    "status": "PROMOTION CANDIDATE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:59:54+00:00"
-   },
-   {
     "key": "EURNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21",
     "certificate": "external.EURNZD.clock_transition.p=39ec47e132030e47",
     "status": "IDENTITY_BROKEN",
@@ -5336,68 +3856,12 @@
     "held_since": "2026-12-17T05:06:47+00:00"
    },
    {
-    "key": "EURNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_side=-1_stamp_hour=21",
-    "certificate": "external.EURNZD.clock_transition.p=1a33e1828790f75c",
-    "status": "PROMOTION CANDIDATE",
-    "n": 6,
-    "exp_r": 0.08468612257336994,
-    "held_since": "2026-12-17T03:59:56+00:00"
-   },
-   {
-    "key": "EURNZD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
-    "certificate": "external.EURNZD.clock_transition.p=b95e974aac459e97",
-    "status": "PROMOTION CANDIDATE",
-    "n": 6,
-    "exp_r": -0.04897602357314645,
-    "held_since": "2026-12-17T03:59:56+00:00"
-   },
-   {
-    "key": "EURNZD.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_regime=month_end_side=-1_stamp_hour=23",
-    "certificate": "external.EURNZD.clock_transition.p=5f86028033eda3c0",
-    "status": "PROMOTION CANDIDATE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:59:56+00:00"
-   },
-   {
-    "key": "EURNZD.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
-    "certificate": "external.EURNZD.clock_transition.p=cc7629f4faa911ea",
-    "status": "PROMOTION CANDIDATE",
-    "n": 6,
-    "exp_r": -0.04897602357314645,
-    "held_since": "2026-12-17T03:59:56+00:00"
-   },
-   {
-    "key": "EURNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_regime=month_end_stop_atr=2.5_thr=0.0_weekday=-1",
-    "certificate": "external.EURNZD.mass_screen_clock.p=123c94ad144770f2",
-    "status": "PROMOTION CANDIDATE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:59:57+00:00"
-   },
-   {
-    "key": "EURNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
-    "certificate": "external.EURNZD.mass_screen_clock.p=7fb0014254115444",
-    "status": "PROMOTION CANDIDATE",
-    "n": 10,
-    "exp_r": 0.06056141479662812,
-    "held_since": "2026-12-17T03:59:56+00:00"
-   },
-   {
     "key": "EURNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=1",
     "certificate": "external.EURNZD.mass_screen_clock.p=fbf5b6e7a2e556c2",
     "status": "RETIRED_ORPHAN",
     "n": 1,
     "exp_r": 0.0873173333333166,
     "held_since": "2026-12-17T03:59:56+00:00"
-   },
-   {
-    "key": "EURNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=1",
-    "certificate": "external.EURNZD.mass_screen_clock.p=832de4037be9cf08",
-    "status": "PROMOTION CANDIDATE",
-    "n": 2,
-    "exp_r": 0.15171782171706777,
-    "held_since": "2026-12-17T03:59:57+00:00"
    },
    {
     "key": "GBPAUD.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_session=afternoon_side=-1_stamp_hour=23",
@@ -5510,14 +3974,6 @@
     "n": 1,
     "exp_r": -0.15781072606303614,
     "held_since": "2026-12-17T03:38:45+00:00"
-   },
-   {
-    "key": "GBPCAD.turn_of_month.asia@M15#session=asia",
-    "certificate": "external.GBPCAD@M15.turn_of_month.p=dd57d3a4a1855f7a",
-    "status": "IDENTITY_BROKEN",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:22:23+00:00"
    },
    {
     "key": "GBPCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_side=1_stamp_hour=1",
@@ -5648,14 +4104,6 @@
     "held_since": "2026-12-17T03:40:13+00:00"
    },
    {
-    "key": "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.GBPCHF@M30.formula.p=8be85485cf80e969",
-    "status": "ACTIVE",
-    "n": 1,
-    "exp_r": 0.1989640350878079,
-    "held_since": "2026-12-17T03:39:53+00:00"
-   },
-   {
     "key": "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
     "certificate": "external.GBPCHF@M30.formula.p=64689ad3f32cc592",
     "status": "PROMOTION CANDIDATE",
@@ -5728,22 +4176,6 @@
     "held_since": "2026-12-17T03:40:14+00:00"
    },
    {
-    "key": "GBPCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['neg', 'spread']_hold_bars=24_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.GBPCHF@M5.formula.p=0b21bea2201c390d",
-    "status": "RETIRED_ORPHAN",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:40:05+00:00"
-   },
-   {
-    "key": "GBPCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 5]]_hold_bars=24_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.GBPCHF@M5.formula.p=5d43d6d0e01bab64",
-    "status": "RETIRED_ORPHAN",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:40:05+00:00"
-   },
-   {
     "key": "GBPCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 2]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
     "certificate": "external.GBPCHF@M5.formula.p=a9e5f61dbf209337",
     "status": "RETIRED_ORPHAN",
@@ -5774,14 +4206,6 @@
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T03:40:08+00:00"
-   },
-   {
-    "key": "GBPCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=spread_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.GBPCHF@M5.formula.p=4f8841504607c179",
-    "status": "RETIRED_ORPHAN",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:40:09+00:00"
    },
    {
     "key": "GBPCHF.spread_state.asia#hold_bars=4_min_move_atr=0.5_mode=spike_reversion_spike_pct=0.95",
@@ -5824,22 +4248,6 @@
     "held_since": "2026-12-17T11:38:28+00:00"
    },
    {
-    "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.GBPJPY.formula.p=20c1c2518aab5d24",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T12:54:01+00:00"
-   },
-   {
-    "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=1_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.GBPJPY.formula.p=b3390861cc8a538a",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T12:54:01+00:00"
-   },
-   {
     "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=1_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
     "certificate": "external.GBPJPY.formula.p=0d39e643d432534a",
     "status": "RETIRED_ORPHAN",
@@ -5870,14 +4278,6 @@
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T11:38:35+00:00"
-   },
-   {
-    "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 5], 3]]_hold_bars=2_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.GBPJPY.formula.p=e6ed86c45b23c6b8",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T12:54:02+00:00"
    },
    {
     "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['ts_backfill', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -6136,14 +4536,6 @@
     "held_since": "2026-12-17T06:00:31+00:00"
    },
    {
-    "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=1_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.GBPJPY.formula.p=478d27554fe35832",
-    "status": "ACTIVE",
-    "n": 5,
-    "exp_r": -0.010229231804298789,
-    "held_since": "2026-12-17T06:00:02+00:00"
-   },
-   {
     "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
     "certificate": "external.GBPJPY.formula.p=b0bed33685bad5c0",
     "status": "RETIRED_ORPHAN",
@@ -6160,22 +4552,6 @@
     "held_since": "2026-12-17T06:00:01+00:00"
    },
    {
-    "key": "GBPJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=afternoon_stop_atr=2.5_thr=0.0_weekday=1",
-    "certificate": "external.GBPJPY.mass_screen_clock.p=1e46639384b544d2",
-    "status": "ACTIVE",
-    "n": 1,
-    "exp_r": 0.15690958993097234,
-    "held_since": "2026-12-17T06:00:01+00:00"
-   },
-   {
-    "key": "GBPNZD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
-    "certificate": "external.GBPNZD.clock_transition.p=b95e974aac459e97",
-    "status": "PROMOTION CANDIDATE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T12:20:22+00:00"
-   },
-   {
     "key": "GBPNZD.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_session=afternoon_side=-1_stamp_hour=23",
     "certificate": "external.GBPNZD.clock_transition.p=4228eeefa6dc54c7",
     "status": "RETIRED_ORPHAN",
@@ -6190,14 +4566,6 @@
     "n": 2,
     "exp_r": -0.44515841596900785,
     "held_since": "2026-12-17T06:01:26+00:00"
-   },
-   {
-    "key": "GBPNZD.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_session=ny_open_side=-1_stamp_hour=23",
-    "certificate": "external.GBPNZD.clock_transition.p=0e109963c643971d",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T11:56:45+00:00"
    },
    {
     "key": "GBPNZD.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
@@ -6232,14 +4600,6 @@
     "held_since": "2026-12-17T06:01:26+00:00"
    },
    {
-    "key": "GBPNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=-1",
-    "certificate": "external.GBPNZD.mass_screen_clock.p=64a8ccd4abab1053",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T11:56:46+00:00"
-   },
-   {
     "key": "GBPNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=-1",
     "certificate": "external.GBPNZD.mass_screen_clock.p=95c8a580a38bc4b3",
     "status": "RETIRED_ORPHAN",
@@ -6256,14 +4616,6 @@
     "held_since": "2026-12-16T22:06:43+00:00"
    },
    {
-    "key": "GBPNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0",
-    "certificate": "external.GBPNZD.mass_screen_clock.p=302f6e4e5dccde41",
-    "status": "PROMOTION CANDIDATE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T12:20:25+00:00"
-   },
-   {
     "key": "GBPNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=1",
     "certificate": "external.GBPNZD.mass_screen_clock.p=fbf5b6e7a2e556c2",
     "status": "RETIRED_ORPHAN",
@@ -6278,14 +4630,6 @@
     "n": 1,
     "exp_r": 0.03968068851375697,
     "held_since": "2026-12-17T06:01:26+00:00"
-   },
-   {
-    "key": "GBPNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=1",
-    "certificate": "external.GBPNZD.mass_screen_clock.p=a15f79d1cc06a2c1",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T11:56:48+00:00"
    },
    {
     "key": "GBPNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=1",
@@ -6342,14 +4686,6 @@
     "n": 95,
     "exp_r": 0.14199605719082736,
     "held_since": "2026-12-16T17:41:54+00:00"
-   },
-   {
-    "key": "NZDCAD.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_session=ny_side_mode=revert_ttl_bars=72",
-    "certificate": "external.NZDCAD@M5.cross_asset_residual.p=aa8934bebbf9ed69",
-    "status": "KILL",
-    "n": 90,
-    "exp_r": 0.04183853436988251,
-    "held_since": "2026-12-16T17:40:43+00:00"
    },
    {
     "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -6710,22 +5046,6 @@
     "n": 10,
     "exp_r": -0.1493081183361034,
     "held_since": "2026-12-16T17:40:56+00:00"
-   },
-   {
-    "key": "NZDCAD.macro_conditional.asia@M5",
-    "certificate": "external.NZDCAD@M5.macro_conditional.p=f83412948ea922b5",
-    "status": "KILL",
-    "n": 783,
-    "exp_r": -0.22989786083841435,
-    "held_since": "2026-12-16T17:41:52+00:00"
-   },
-   {
-    "key": "NZDCAD.macro_conditional.asia@M5#session=ny",
-    "certificate": "external.NZDCAD@M5.macro_conditional.p=ff35bb7c8427d66f",
-    "status": "KILL",
-    "n": 283,
-    "exp_r": -0.3515026383572844,
-    "held_since": "2026-12-16T17:41:04+00:00"
    },
    {
     "key": "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_session=ny_open_stop_atr=2.5_thr=0.0_weekday=0",
@@ -7386,71 +5706,39 @@
    {
     "key": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
     "certificate": "external.NZDCHF@M30.formula.p=dd77fcf0ffb26a84",
-    "status": "ACTIVE",
+    "status": "IDENTITY_BROKEN",
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T03:27:04+00:00"
    },
    {
-    "key": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.NZDCHF@M30.formula.p=ad6fda466844237d",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:27:17+00:00"
-   },
-   {
     "key": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
     "certificate": "external.NZDCHF@M30.formula.p=e1bee36cfdcf0ed2",
-    "status": "ACTIVE",
+    "status": "IDENTITY_BROKEN",
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T03:27:44+00:00"
    },
    {
-    "key": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.NZDCHF@M30.formula.p=b46d08bb8f0cc54b",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:27:51+00:00"
-   },
-   {
     "key": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
     "certificate": "external.NZDCHF@M30.formula.p=ea2a533674439b0f",
-    "status": "ACTIVE",
+    "status": "IDENTITY_BROKEN",
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T03:27:53+00:00"
    },
    {
-    "key": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.NZDCHF@M30.formula.p=4ac958e37c69fcce",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:27:55+00:00"
-   },
-   {
     "key": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
     "certificate": "external.NZDCHF@M30.formula.p=d1d9f7b335614153",
-    "status": "ACTIVE",
+    "status": "IDENTITY_BROKEN",
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T03:37:00+00:00"
    },
    {
-    "key": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=64_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.NZDCHF@M30.formula.p=f3d22acf399c1c4c",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T03:37:05+00:00"
-   },
-   {
     "key": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
     "certificate": "external.NZDCHF@M30.formula.p=bdcd8535d09fc6e9",
-    "status": "ACTIVE",
+    "status": "IDENTITY_BROKEN",
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T03:37:07+00:00"
@@ -7528,14 +5816,6 @@
     "held_since": "2026-12-16T17:39:39+00:00"
    },
    {
-    "key": "NZDJPY.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_side_mode=revert_ttl_bars=72",
-    "certificate": "external.NZDJPY@M15.cross_asset_residual.p=6403309d7977b134",
-    "status": "KILL",
-    "n": 100,
-    "exp_r": -0.0725489124382949,
-    "held_since": "2026-12-16T17:39:40+00:00"
-   },
-   {
     "key": "NZDJPY.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
     "certificate": "external.NZDJPY@M15.cross_asset_residual.p=0cc427ddfd20f447",
     "status": "RETIRED_ORPHAN",
@@ -7560,52 +5840,12 @@
     "held_since": "2026-12-16T17:38:44+00:00"
    },
    {
-    "key": "NZDJPY.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_side_mode=revert_ttl_bars=8",
-    "certificate": "external.NZDJPY@M5.cross_asset_residual.p=1fa92b6be25bdab5",
-    "status": "KILL",
-    "n": 443,
-    "exp_r": -0.0660073578801729,
-    "held_since": "2026-12-16T17:37:20+00:00"
-   },
-   {
-    "key": "NZDJPY.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_session=london_side_mode=revert_ttl_bars=72",
-    "certificate": "external.NZDJPY@M5.cross_asset_residual.p=13564f5fb14882e5",
-    "status": "KILL",
-    "n": 88,
-    "exp_r": -0.17464827350690643,
-    "held_since": "2026-12-16T17:37:31+00:00"
-   },
-   {
-    "key": "NZDJPY.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_session=ny_side_mode=revert_ttl_bars=72",
-    "certificate": "external.NZDJPY@M5.cross_asset_residual.p=aa8934bebbf9ed69",
-    "status": "KILL",
-    "n": 102,
-    "exp_r": -0.13799133466404853,
-    "held_since": "2026-12-16T17:37:33+00:00"
-   },
-   {
-    "key": "NZDJPY.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_side_mode=revert_ttl_bars=72",
-    "certificate": "external.NZDJPY@M5.cross_asset_residual.p=d05f9c02d4f27093",
-    "status": "KILL",
-    "n": 309,
-    "exp_r": -0.03286620794622281,
-    "held_since": "2026-12-16T17:37:34+00:00"
-   },
-   {
     "key": "NZDJPY.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=london_side_mode=revert_ttl_bars=8",
     "certificate": "external.NZDJPY@M5.cross_asset_residual.p=b3a79f17d1268b3e",
     "status": "RETIRED_ORPHAN",
     "n": 50,
     "exp_r": -0.14678377029235853,
     "held_since": "2026-12-16T17:38:41+00:00"
-   },
-   {
-    "key": "NZDJPY.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
-    "certificate": "external.NZDJPY@M5.cross_asset_residual.p=0052fbfc522a4c69",
-    "status": "KILL",
-    "n": 49,
-    "exp_r": -0.015635592784488506,
-    "held_since": "2026-12-16T17:39:24+00:00"
    },
    {
     "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['delta', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -7896,14 +6136,6 @@
     "held_since": "2026-12-16T17:37:18+00:00"
    },
    {
-    "key": "NZDJPY.macro_conditional.asia@M5#session=ny",
-    "certificate": "external.NZDJPY@M5.macro_conditional.p=ff35bb7c8427d66f",
-    "status": "KILL",
-    "n": 296,
-    "exp_r": -0.3657918745790626,
-    "held_since": "2026-12-16T17:39:27+00:00"
-   },
-   {
     "key": "NZDJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=1",
     "certificate": "external.NZDJPY.mass_screen_clock.p=fbf5b6e7a2e556c2",
     "status": "RETIRED_ORPHAN",
@@ -7920,28 +6152,12 @@
     "held_since": "2026-12-16T20:46:30+00:00"
    },
    {
-    "key": "XAGEUR.clock_transition.asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1",
-    "certificate": "external.XAGEUR.clock_transition.p=0a03530293895f94",
-    "status": "ACTIVE",
-    "n": 2,
-    "exp_r": -0.11091068254768663,
-    "held_since": "2026-12-17T14:09:43+00:00"
-   },
-   {
     "key": "XAGEUR.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=london_am_stamp_hour=1",
     "certificate": "external.XAGEUR.clock_transition.p=7ec8038fd9f03086",
     "status": "RETIRED_ORPHAN",
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-16T20:46:31+00:00"
-   },
-   {
-    "key": "XAGEUR.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=ny_open_stamp_hour=1",
-    "certificate": "external.XAGEUR.clock_transition.p=5d6f2fab903ebdeb",
-    "status": "ACTIVE",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T14:09:47+00:00"
    },
    {
     "key": "XAGEUR.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_side=1_stamp_hour=1",
@@ -8160,38 +6376,6 @@
     "held_since": "2026-12-17T01:32:20+00:00"
    },
    {
-    "key": "XAUEUR.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=asia_side_mode=revert_ttl_bars=8",
-    "certificate": "external.XAUEUR@M5.cross_asset_residual.p=428518b71bf7faed",
-    "status": "KILL",
-    "n": 155,
-    "exp_r": -0.010246555618418605,
-    "held_since": "2026-12-17T01:32:21+00:00"
-   },
-   {
-    "key": "XAUEUR.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=london_side_mode=revert_ttl_bars=8",
-    "certificate": "external.XAUEUR@M5.cross_asset_residual.p=b4c1ed19cbf562dc",
-    "status": "KILL",
-    "n": 117,
-    "exp_r": 0.005416130083559423,
-    "held_since": "2026-12-17T01:32:22+00:00"
-   },
-   {
-    "key": "XAUEUR.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
-    "certificate": "external.XAUEUR@M5.cross_asset_residual.p=2479d0d883199a4b",
-    "status": "KILL",
-    "n": 126,
-    "exp_r": -0.0035771138908907586,
-    "held_since": "2026-12-17T01:32:23+00:00"
-   },
-   {
-    "key": "XAUEUR.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_side_mode=revert_ttl_bars=8",
-    "certificate": "external.XAUEUR@M5.cross_asset_residual.p=1fa92b6be25bdab5",
-    "status": "KILL",
-    "n": 429,
-    "exp_r": -0.012212469557439463,
-    "held_since": "2026-12-17T01:32:24+00:00"
-   },
-   {
     "key": "XAUEUR.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['USDX', 'UST10Y']_lookback=240_session=asia_side_mode=revert_ttl_bars=72",
     "certificate": "external.XAUEUR@M5.cross_asset_residual.p=1d7341dd7c11b9dd",
     "status": "RETIRED_ORPHAN",
@@ -8224,14 +6408,6 @@
     "held_since": "2026-12-17T01:32:27+00:00"
    },
    {
-    "key": "XAUEUR.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=asia_side_mode=revert_ttl_bars=8",
-    "certificate": "external.XAUEUR@M5.cross_asset_residual.p=171d202d8328458d",
-    "status": "KILL",
-    "n": 59,
-    "exp_r": -0.04701697403015784,
-    "held_since": "2026-12-17T01:32:04+00:00"
-   },
-   {
     "key": "XAUEUR.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=london_side_mode=revert_ttl_bars=8",
     "certificate": "external.XAUEUR@M5.cross_asset_residual.p=b3a79f17d1268b3e",
     "status": "RETIRED_ORPHAN",
@@ -8240,60 +6416,12 @@
     "held_since": "2026-12-17T01:32:27+00:00"
    },
    {
-    "key": "XAUEUR.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=ny_side_mode=revert_ttl_bars=8",
-    "certificate": "external.XAUEUR@M5.cross_asset_residual.p=0052fbfc522a4c69",
-    "status": "KILL",
-    "n": 56,
-    "exp_r": 0.10511649537490556,
-    "held_since": "2026-12-17T01:32:05+00:00"
-   },
-   {
-    "key": "XAUEUR.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_side_mode=revert_ttl_bars=8",
-    "certificate": "external.XAUEUR@M5.cross_asset_residual.p=474bd5a40ccde0c6",
-    "status": "KILL",
-    "n": 169,
-    "exp_r": 0.029103165792839714,
-    "held_since": "2026-12-17T01:32:06+00:00"
-   },
-   {
-    "key": "XAUEUR.macro_conditional.asia@M5#atr_n=20_regime_high=0.5_session=ny_side_in_high=-1_ttl_bars=96",
-    "certificate": "external.XAUEUR@M5.macro_conditional.p=b80628b50742ad6e",
-    "status": "KILL",
-    "n": 316,
-    "exp_r": 0.046277837053002195,
-    "held_since": "2026-12-17T01:32:09+00:00"
-   },
-   {
     "key": "XAUEUR.macro_conditional.asia@M5#atr_n=20_regime_high=0.5_side_in_high=-1_ttl_bars=96",
     "certificate": "external.XAUEUR@M5.macro_conditional.p=5fa26e224170b851",
     "status": "RETIRED_ORPHAN",
     "n": 790,
     "exp_r": 0.032197983055167655,
     "held_since": "2026-12-17T01:31:58+00:00"
-   },
-   {
-    "key": "XAUEUR.macro_conditional.asia@M5#atr_n=20_regime_high=0.7_session=ny_side_in_high=-1_ttl_bars=96",
-    "certificate": "external.XAUEUR@M5.macro_conditional.p=b5c19268694ada21",
-    "status": "KILL",
-    "n": 308,
-    "exp_r": -0.020870535684602426,
-    "held_since": "2026-12-17T01:32:12+00:00"
-   },
-   {
-    "key": "XAUEUR.macro_conditional.asia@M5#atr_n=20_regime_high=0.7_side_in_high=-1_ttl_bars=96",
-    "certificate": "external.XAUEUR@M5.macro_conditional.p=c4d0f0303a0c9cb4",
-    "status": "KILL",
-    "n": 788,
-    "exp_r": -0.037878155435404536,
-    "held_since": "2026-12-17T01:32:16+00:00"
-   },
-   {
-    "key": "XAUEUR.range_reversion.asia@M5",
-    "certificate": "external.XAUEUR@M5.range_reversion.p=f83412948ea922b5",
-    "status": "KILL",
-    "n": 126,
-    "exp_r": -0.2531528415021981,
-    "held_since": "2026-12-17T01:32:06+00:00"
    },
    {
     "key": "XAUEUR.style_premia.asia@M15",
@@ -8306,7 +6434,7 @@
    {
     "key": "XPTUSD.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1",
     "certificate": "external.XPTUSD.clock_transition.p=80edb2de64e30a71",
-    "status": "HELD_SPREAD_UNMEASURED",
+    "status": "BLOCKED_NO_BARS",
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T04:23:35+00:00"
@@ -8314,7 +6442,7 @@
    {
     "key": "XPTUSD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=2_mode=out_of_regime=high_vol_stamp_hour=23",
     "certificate": "external.XPTUSD.clock_transition.p=1c49e5110cfb8d4d",
-    "status": "HELD_REVIVED_UNCERTIFIED",
+    "status": "BLOCKED_NO_BARS",
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T04:23:35+00:00"
@@ -8322,7 +6450,7 @@
    {
     "key": "XPTUSD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=2_mode=out_of_regime=low_vol_stamp_hour=23",
     "certificate": "external.XPTUSD.clock_transition.p=93ae768d6a5e0150",
-    "status": "HELD_REVIVED_UNCERTIFIED",
+    "status": "BLOCKED_NO_BARS",
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T13:54:44+00:00"
@@ -8330,7 +6458,7 @@
    {
     "key": "XPTUSD.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
     "certificate": "external.XPTUSD.clock_transition.p=321e171ca414eaa6",
-    "status": "HELD_SPREAD_UNMEASURED",
+    "status": "BLOCKED_NO_BARS",
     "n": 0,
     "exp_r": 0.0,
     "held_since": "2026-12-17T04:23:35+00:00"
@@ -8338,26 +6466,26 @@
   ]
  },
  "oldest_pending_since": "2026-12-16T06:10:17+00:00",
- "oldest_pending_age_hours": 43.65,
+ "oldest_pending_age_hours": 51.32,
  "oldest_pending_evidence_at": "2026-09-24T18:32:14+00:00",
  "sealed_patch_applied": true,
  "eta": {
   "status": "FRONT_OF_DOCKET",
-  "hours": 8.14,
+  "hours": 7.35,
   "basis": "pending certificates / measured verdicts per hour; they are judged first, so the next sweep reaches them before any other cell",
   "rate": {
    "status": "MEASURED",
-   "verdicts_per_hour": 1145.125,
-   "measured_at": "2026-12-18T01:11:03+00:00",
+   "verdicts_per_hour": 1246.958,
+   "measured_at": "2026-12-18T09:09:25+00:00",
    "backlog": "UNMEASURED",
    "eta_to_drain": {
     "status": "UNMEASURED",
-    "why": "JUDGE_COVERAGE.json: stale: 52.9h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
+    "why": "JUDGE_COVERAGE.json: stale: 60.8h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
     "missing_inputs": [
      "JUDGE_COVERAGE.json",
      "GAUNTLET_BACKPRESSURE.json"
     ],
-    "unmeasured_readings": 54,
+    "unmeasured_readings": 61,
     "unmeasured_since": "2026-12-15T22:28:52+00:00"
    },
    "source": "JUDGING_RATE.json verdicts_per_hour (24h window of the gate ledger)"
@@ -8365,8 +6493,8 @@
  },
  "frozen_at": null,
  "first_sweep_started_after_freeze": null,
- "last_sweep_started_at": "2026-12-18T00:02:48+00:00",
- "last_sweep_completed_at": "2026-12-17T22:56:07+00:00",
+ "last_sweep_started_at": "2026-12-18T04:38:30+00:00",
+ "last_sweep_completed_at": "2026-12-18T08:20:58+00:00",
  "reminted_at": null,
  "frozen_hours": 0.0,
  "breach": false,
@@ -8374,7 +6502,7 @@
  "rule": "a certificate whose gates predate the attestation in force is re-JUDGED under it, at the front of the next sweep, never re-stamped; enrolment may stay frozen for at most one sweep",
  "applied": {
   "queued": 0,
-  "already_on_docket": 9321,
+  "already_on_docket": 9166,
   "priority": "C:\\opt\\quant\\desks\\mt5\\data\\hypotheses\\priority_remint.json"
  },
  "queued_cells": [
@@ -9142,13 +7270,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.AUDCAD@M15.formula.p=ef4d57578cdf735c",
-   "symbol": "AUDCAD",
-   "family": "formula",
-   "cell_id": "AUDCAD@M15.formula.p=ef4d57578cdf735c",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.AUDCAD@M30.clock_transition.p=95aab5b6c86358d7",
    "symbol": "AUDCAD",
    "family": "clock_transition",
@@ -9247,20 +7368,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.AUDCAD@M30.formula.p=085d62a212e9dfcb",
-   "symbol": "AUDCAD",
-   "family": "formula",
-   "cell_id": "AUDCAD@M30.formula.p=085d62a212e9dfcb",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.AUDCAD@M30.formula.p=0a426be66fb8ce0d",
-   "symbol": "AUDCAD",
-   "family": "formula",
-   "cell_id": "AUDCAD@M30.formula.p=0a426be66fb8ce0d",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.AUDCAD@M30.formula.p=0d40e84d7cb3d3fc",
    "symbol": "AUDCAD",
    "family": "formula",
@@ -9268,24 +7375,10 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.AUDCAD@M30.formula.p=0dafe4e6d8765ad5",
-   "symbol": "AUDCAD",
-   "family": "formula",
-   "cell_id": "AUDCAD@M30.formula.p=0dafe4e6d8765ad5",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.AUDCAD@M30.formula.p=132a7c81f0b0ef03",
    "symbol": "AUDCAD",
    "family": "formula",
    "cell_id": "AUDCAD@M30.formula.p=132a7c81f0b0ef03",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.AUDCAD@M30.formula.p=1750e51749a34d80",
-   "symbol": "AUDCAD",
-   "family": "formula",
-   "cell_id": "AUDCAD@M30.formula.p=1750e51749a34d80",
    "identity_matches_certificate": true
   },
   {
@@ -9328,20 +7421,6 @@
    "symbol": "AUDCAD",
    "family": "formula",
    "cell_id": "AUDCAD@M30.formula.p=321e63b4902d8c79",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.AUDCAD@M30.formula.p=32f0260eee1c5441",
-   "symbol": "AUDCAD",
-   "family": "formula",
-   "cell_id": "AUDCAD@M30.formula.p=32f0260eee1c5441",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.AUDCAD@M30.formula.p=3b1d821935309dac",
-   "symbol": "AUDCAD",
-   "family": "formula",
-   "cell_id": "AUDCAD@M30.formula.p=3b1d821935309dac",
    "identity_matches_certificate": true
   },
   {
@@ -9394,20 +7473,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.AUDCAD@M30.formula.p=6b2a4db461f1d63b",
-   "symbol": "AUDCAD",
-   "family": "formula",
-   "cell_id": "AUDCAD@M30.formula.p=6b2a4db461f1d63b",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.AUDCAD@M30.formula.p=6f462d54381c2cb7",
-   "symbol": "AUDCAD",
-   "family": "formula",
-   "cell_id": "AUDCAD@M30.formula.p=6f462d54381c2cb7",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.AUDCAD@M30.formula.p=75a35b145d99162c",
    "symbol": "AUDCAD",
    "family": "formula",
@@ -9457,13 +7522,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.AUDCAD@M30.formula.p=93bfddd0dc68672f",
-   "symbol": "AUDCAD",
-   "family": "formula",
-   "cell_id": "AUDCAD@M30.formula.p=93bfddd0dc68672f",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.AUDCAD@M30.formula.p=9fd0c5359eb3da85",
    "symbol": "AUDCAD",
    "family": "formula",
@@ -9506,13 +7564,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.AUDCAD@M30.formula.p=b31e08002ebc0be5",
-   "symbol": "AUDCAD",
-   "family": "formula",
-   "cell_id": "AUDCAD@M30.formula.p=b31e08002ebc0be5",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.AUDCAD@M30.formula.p=b46d08bb8f0cc54b",
    "symbol": "AUDCAD",
    "family": "formula",
@@ -9548,13 +7599,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.AUDCAD@M30.formula.p=e195fcace4d9e8af",
-   "symbol": "AUDCAD",
-   "family": "formula",
-   "cell_id": "AUDCAD@M30.formula.p=e195fcace4d9e8af",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.AUDCAD@M30.formula.p=e1bee36cfdcf0ed2",
    "symbol": "AUDCAD",
    "family": "formula",
@@ -9583,13 +7627,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.AUDCAD@M30.formula.p=ed575dd1c4956ce1",
-   "symbol": "AUDCAD",
-   "family": "formula",
-   "cell_id": "AUDCAD@M30.formula.p=ed575dd1c4956ce1",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.AUDCAD@M30.formula.p=f02de1b67155f724",
    "symbol": "AUDCAD",
    "family": "formula",
@@ -9608,13 +7645,6 @@
    "symbol": "AUDCAD",
    "family": "formula",
    "cell_id": "AUDCAD@M30.formula.p=f27aa816957254b8",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.AUDCAD@M30.formula.p=f35cc294358bfd45",
-   "symbol": "AUDCAD",
-   "family": "formula",
-   "cell_id": "AUDCAD@M30.formula.p=f35cc294358bfd45",
    "identity_matches_certificate": true
   },
   {
@@ -10220,24 +8250,10 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.AUDCHF@M30.formula.p=525e31f44da02812",
-   "symbol": "AUDCHF",
-   "family": "formula",
-   "cell_id": "AUDCHF@M30.formula.p=525e31f44da02812",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.AUDCHF@M30.formula.p=53960653bdd02888",
    "symbol": "AUDCHF",
    "family": "formula",
    "cell_id": "AUDCHF@M30.formula.p=53960653bdd02888",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.AUDCHF@M30.formula.p=5694d939911f5d77",
-   "symbol": "AUDCHF",
-   "family": "formula",
-   "cell_id": "AUDCHF@M30.formula.p=5694d939911f5d77",
    "identity_matches_certificate": true
   },
   {
@@ -10252,13 +8268,6 @@
    "symbol": "AUDCHF",
    "family": "formula",
    "cell_id": "AUDCHF@M30.formula.p=61467821621877ca",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.AUDCHF@M30.formula.p=6279e399adf1d7cd",
-   "symbol": "AUDCHF",
-   "family": "formula",
-   "cell_id": "AUDCHF@M30.formula.p=6279e399adf1d7cd",
    "identity_matches_certificate": true
   },
   {
@@ -11939,13 +9948,6 @@
    "symbol": "AUDJPY",
    "family": "formula",
    "cell_id": "AUDJPY@M15.formula.p=1a0a70a8663c67c2",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.AUDJPY@M15.formula.p=1f7035180e1d8cab",
-   "symbol": "AUDJPY",
-   "family": "formula",
-   "cell_id": "AUDJPY@M15.formula.p=1f7035180e1d8cab",
    "identity_matches_certificate": true
   },
   {
@@ -21735,13 +19737,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.CADCHF.formula.p=5291f3ca418a78bc",
-   "symbol": "CADCHF",
-   "family": "formula",
-   "cell_id": "CADCHF.formula.p=5291f3ca418a78bc",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.CADCHF.formula.p=60ac7ff0320708ff",
    "symbol": "CADCHF",
    "family": "formula",
@@ -21753,13 +19748,6 @@
    "symbol": "CADCHF",
    "family": "formula",
    "cell_id": "CADCHF.formula.p=6acfc6493fb13106",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADCHF.formula.p=6c7a8582ff5f9c4c",
-   "symbol": "CADCHF",
-   "family": "formula",
-   "cell_id": "CADCHF.formula.p=6c7a8582ff5f9c4c",
    "identity_matches_certificate": true
   },
   {
@@ -21798,13 +19786,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.CADCHF.formula.p=c1da4985442cffd0",
-   "symbol": "CADCHF",
-   "family": "formula",
-   "cell_id": "CADCHF.formula.p=c1da4985442cffd0",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.CADCHF.formula.p=c5fd02584c2c6145",
    "symbol": "CADCHF",
    "family": "formula",
@@ -21823,20 +19804,6 @@
    "symbol": "CADCHF",
    "family": "formula",
    "cell_id": "CADCHF.formula.p=d8e98d19a5c7a3b4",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADCHF.formula.p=ff963259474d3c97",
-   "symbol": "CADCHF",
-   "family": "formula",
-   "cell_id": "CADCHF.formula.p=ff963259474d3c97",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADCHF.joint_genome.p=968b179152e0ca7f",
-   "symbol": "CADCHF",
-   "family": "joint_genome",
-   "cell_id": "CADCHF.joint_genome.p=968b179152e0ca7f",
    "identity_matches_certificate": true
   },
   {
@@ -21889,31 +19856,10 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.CADCHF.spread_state.p=b783295f76eeb40b",
-   "symbol": "CADCHF",
-   "family": "spread_state",
-   "cell_id": "CADCHF.spread_state.p=b783295f76eeb40b",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.CADCHF.spread_state.p=d5704450503830f3",
    "symbol": "CADCHF",
    "family": "spread_state",
    "cell_id": "CADCHF.spread_state.p=d5704450503830f3",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADCHF@M15.clock_transition.p=094be6e0397efce4",
-   "symbol": "CADCHF",
-   "family": "clock_transition",
-   "cell_id": "CADCHF@M15.clock_transition.p=094be6e0397efce4",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADCHF@M15.clock_transition.p=7d360a5e1def0678",
-   "symbol": "CADCHF",
-   "family": "clock_transition",
-   "cell_id": "CADCHF@M15.clock_transition.p=7d360a5e1def0678",
    "identity_matches_certificate": true
   },
   {
@@ -22057,13 +20003,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.CADCHF@M15.formula.p=29ff2489b03d5a52",
-   "symbol": "CADCHF",
-   "family": "formula",
-   "cell_id": "CADCHF@M15.formula.p=29ff2489b03d5a52",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.CADCHF@M15.formula.p=2e89a873695114d6",
    "symbol": "CADCHF",
    "family": "formula",
@@ -22141,13 +20080,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.CADCHF@M15.formula.p=a27d305c5efe2582",
-   "symbol": "CADCHF",
-   "family": "formula",
-   "cell_id": "CADCHF@M15.formula.p=a27d305c5efe2582",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.CADCHF@M15.formula.p=a9c973907f96430d",
    "symbol": "CADCHF",
    "family": "formula",
@@ -22159,20 +20091,6 @@
    "symbol": "CADCHF",
    "family": "formula",
    "cell_id": "CADCHF@M15.formula.p=c1e5be3b87b4cae8",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADCHF@M15.formula.p=db5391f056bc1840",
-   "symbol": "CADCHF",
-   "family": "formula",
-   "cell_id": "CADCHF@M15.formula.p=db5391f056bc1840",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADCHF@M15.formula.p=e1ac18444845a479",
-   "symbol": "CADCHF",
-   "family": "formula",
-   "cell_id": "CADCHF@M15.formula.p=e1ac18444845a479",
    "identity_matches_certificate": true
   },
   {
@@ -22211,31 +20129,10 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.CADCHF@M30.formula.p=2beec970520b6c4f",
-   "symbol": "CADCHF",
-   "family": "formula",
-   "cell_id": "CADCHF@M30.formula.p=2beec970520b6c4f",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.CADCHF@M30.formula.p=361868eb9ca33cd2",
    "symbol": "CADCHF",
    "family": "formula",
    "cell_id": "CADCHF@M30.formula.p=361868eb9ca33cd2",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADCHF@M30.formula.p=4e1251e90d437c68",
-   "symbol": "CADCHF",
-   "family": "formula",
-   "cell_id": "CADCHF@M30.formula.p=4e1251e90d437c68",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADCHF@M30.formula.p=6fdfbae31adb67a5",
-   "symbol": "CADCHF",
-   "family": "formula",
-   "cell_id": "CADCHF@M30.formula.p=6fdfbae31adb67a5",
    "identity_matches_certificate": true
   },
   {
@@ -22257,13 +20154,6 @@
    "symbol": "CADCHF",
    "family": "formula",
    "cell_id": "CADCHF@M30.formula.p=c3ae2e192c5bada1",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADCHF@M30.formula.p=ce241aa3eb8671b7",
-   "symbol": "CADCHF",
-   "family": "formula",
-   "cell_id": "CADCHF@M30.formula.p=ce241aa3eb8671b7",
    "identity_matches_certificate": true
   },
   {
@@ -22309,45 +20199,10 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.CADJPY.formula.p=223c9fe32b71a458",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=223c9fe32b71a458",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.CADJPY.formula.p=2d13954f8826c160",
    "symbol": "CADJPY",
    "family": "formula",
    "cell_id": "CADJPY.formula.p=2d13954f8826c160",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=2e58c292985d9546",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=2e58c292985d9546",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=456d080c5d0799c1",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=456d080c5d0799c1",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=49084fe784b308c9",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=49084fe784b308c9",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=492d84976ff87292",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=492d84976ff87292",
    "identity_matches_certificate": true
   },
   {
@@ -22365,41 +20220,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.CADJPY.formula.p=5b5a3c780e7e8f2f",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=5b5a3c780e7e8f2f",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=5b681864f2d0b258",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=5b681864f2d0b258",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=5d03fcff7936ab97",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=5d03fcff7936ab97",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=679fdd373e223d0a",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=679fdd373e223d0a",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=6a63b71dee5a24fd",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=6a63b71dee5a24fd",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.CADJPY.formula.p=6e1609299a9f76e7",
    "symbol": "CADJPY",
    "family": "formula",
@@ -22407,31 +20227,10 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.CADJPY.formula.p=79e4d930caf54f3b",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=79e4d930caf54f3b",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=7cec5df200bc0a4c",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=7cec5df200bc0a4c",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.CADJPY.formula.p=8509ccceb6839044",
    "symbol": "CADJPY",
    "family": "formula",
    "cell_id": "CADJPY.formula.p=8509ccceb6839044",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=8770200f1a55d1e2",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=8770200f1a55d1e2",
    "identity_matches_certificate": true
   },
   {
@@ -22449,13 +20248,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.CADJPY.formula.p=a01fa8a08b82bdc9",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=a01fa8a08b82bdc9",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.CADJPY.formula.p=a099fbcc524f7138",
    "symbol": "CADJPY",
    "family": "formula",
@@ -22463,136 +20255,10 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.CADJPY.formula.p=a565821b13b06049",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=a565821b13b06049",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=a8f93449101b8c63",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=a8f93449101b8c63",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=aafd72070e90b47c",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=aafd72070e90b47c",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=ac05a491e4243efd",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=ac05a491e4243efd",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=be2dd5f7e6c5e2c7",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=be2dd5f7e6c5e2c7",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=caf1c46ee4575ad1",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=caf1c46ee4575ad1",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=cf9962f194169708",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=cf9962f194169708",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=cfe4101eb4c827ea",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=cfe4101eb4c827ea",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=d3267695fc2c302f",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=d3267695fc2c302f",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=db640f932084ef6b",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=db640f932084ef6b",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=dfb271cd8ec46b8f",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=dfb271cd8ec46b8f",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=e6b306a7c78dc812",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=e6b306a7c78dc812",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=ede870c1feee5b68",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=ede870c1feee5b68",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=fc14503acc1efb0d",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=fc14503acc1efb0d",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M15.clock_transition.p=0241ab2b053a6cc8",
-   "symbol": "CADJPY",
-   "family": "clock_transition",
-   "cell_id": "CADJPY@M15.clock_transition.p=0241ab2b053a6cc8",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M15.clock_transition.p=038c73c299b0c592",
-   "symbol": "CADJPY",
-   "family": "clock_transition",
-   "cell_id": "CADJPY@M15.clock_transition.p=038c73c299b0c592",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.CADJPY@M15.clock_transition.p=13edee337f02692d",
    "symbol": "CADJPY",
    "family": "clock_transition",
    "cell_id": "CADJPY@M15.clock_transition.p=13edee337f02692d",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M15.clock_transition.p=1b170cff9feceac8",
-   "symbol": "CADJPY",
-   "family": "clock_transition",
-   "cell_id": "CADJPY@M15.clock_transition.p=1b170cff9feceac8",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M15.clock_transition.p=2144a597749f0051",
-   "symbol": "CADJPY",
-   "family": "clock_transition",
-   "cell_id": "CADJPY@M15.clock_transition.p=2144a597749f0051",
    "identity_matches_certificate": true
   },
   {
@@ -22610,52 +20276,10 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.CADJPY@M15.clock_transition.p=411810458f29e2a1",
-   "symbol": "CADJPY",
-   "family": "clock_transition",
-   "cell_id": "CADJPY@M15.clock_transition.p=411810458f29e2a1",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M15.clock_transition.p=4247851b4544e615",
-   "symbol": "CADJPY",
-   "family": "clock_transition",
-   "cell_id": "CADJPY@M15.clock_transition.p=4247851b4544e615",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M15.clock_transition.p=4273e711960bf285",
-   "symbol": "CADJPY",
-   "family": "clock_transition",
-   "cell_id": "CADJPY@M15.clock_transition.p=4273e711960bf285",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M15.clock_transition.p=44c43a5757bd44ce",
-   "symbol": "CADJPY",
-   "family": "clock_transition",
-   "cell_id": "CADJPY@M15.clock_transition.p=44c43a5757bd44ce",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.CADJPY@M15.clock_transition.p=4bc976a50e4de8ab",
    "symbol": "CADJPY",
    "family": "clock_transition",
    "cell_id": "CADJPY@M15.clock_transition.p=4bc976a50e4de8ab",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M15.clock_transition.p=4dcac7d1b47f551c",
-   "symbol": "CADJPY",
-   "family": "clock_transition",
-   "cell_id": "CADJPY@M15.clock_transition.p=4dcac7d1b47f551c",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M15.clock_transition.p=63bdb8e4affbdea9",
-   "symbol": "CADJPY",
-   "family": "clock_transition",
-   "cell_id": "CADJPY@M15.clock_transition.p=63bdb8e4affbdea9",
    "identity_matches_certificate": true
   },
   {
@@ -22670,20 +20294,6 @@
    "symbol": "CADJPY",
    "family": "clock_transition",
    "cell_id": "CADJPY@M15.clock_transition.p=7d360a5e1def0678",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M15.clock_transition.p=815d63cc6c4bdf1b",
-   "symbol": "CADJPY",
-   "family": "clock_transition",
-   "cell_id": "CADJPY@M15.clock_transition.p=815d63cc6c4bdf1b",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M15.clock_transition.p=847e1ec2b5219f87",
-   "symbol": "CADJPY",
-   "family": "clock_transition",
-   "cell_id": "CADJPY@M15.clock_transition.p=847e1ec2b5219f87",
    "identity_matches_certificate": true
   },
   {
@@ -22712,13 +20322,6 @@
    "symbol": "CADJPY",
    "family": "clock_transition",
    "cell_id": "CADJPY@M15.clock_transition.p=b249b43889e7dd99",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M15.clock_transition.p=b323986ab84de55c",
-   "symbol": "CADJPY",
-   "family": "clock_transition",
-   "cell_id": "CADJPY@M15.clock_transition.p=b323986ab84de55c",
    "identity_matches_certificate": true
   },
   {
@@ -22764,73 +20367,10 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.CADJPY@M15.clock_transition.p=edc319927da4e678",
-   "symbol": "CADJPY",
-   "family": "clock_transition",
-   "cell_id": "CADJPY@M15.clock_transition.p=edc319927da4e678",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M15.clock_transition.p=f0bb6fc5b39fe29d",
-   "symbol": "CADJPY",
-   "family": "clock_transition",
-   "cell_id": "CADJPY@M15.clock_transition.p=f0bb6fc5b39fe29d",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M15.clock_transition.p=f153f46cc4a1b254",
-   "symbol": "CADJPY",
-   "family": "clock_transition",
-   "cell_id": "CADJPY@M15.clock_transition.p=f153f46cc4a1b254",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M15.formula.p=1716c0e2e465afb0",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY@M15.formula.p=1716c0e2e465afb0",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.CADJPY@M15.formula.p=1f7035180e1d8cab",
    "symbol": "CADJPY",
    "family": "formula",
    "cell_id": "CADJPY@M15.formula.p=1f7035180e1d8cab",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M15.formula.p=2a291421244aeb5a",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY@M15.formula.p=2a291421244aeb5a",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M15.formula.p=2ae83766f40d7480",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY@M15.formula.p=2ae83766f40d7480",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M15.formula.p=897237afab0d34da",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY@M15.formula.p=897237afab0d34da",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M15.formula.p=c3ccecbedb949f11",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY@M15.formula.p=c3ccecbedb949f11",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M15.formula.p=dd92a768d4b73906",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY@M15.formula.p=dd92a768d4b73906",
    "identity_matches_certificate": true
   },
   {
@@ -22845,13 +20385,6 @@
    "symbol": "CADJPY",
    "family": "formula",
    "cell_id": "CADJPY@M15.formula.p=eed21c7a0c9a16f2",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M15.joint_genome.p=00bc2c45d2a049ac",
-   "symbol": "CADJPY",
-   "family": "joint_genome",
-   "cell_id": "CADJPY@M15.joint_genome.p=00bc2c45d2a049ac",
    "identity_matches_certificate": true
   },
   {
@@ -24430,24 +21963,10 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.CHFJPY@M30.formula.p=979e58d3c677804a",
-   "symbol": "CHFJPY",
-   "family": "formula",
-   "cell_id": "CHFJPY@M30.formula.p=979e58d3c677804a",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.CHFJPY@M30.formula.p=9843351a95816496",
    "symbol": "CHFJPY",
    "family": "formula",
    "cell_id": "CHFJPY@M30.formula.p=9843351a95816496",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CHFJPY@M30.formula.p=a83d953ef9cd4b97",
-   "symbol": "CHFJPY",
-   "family": "formula",
-   "cell_id": "CHFJPY@M30.formula.p=a83d953ef9cd4b97",
    "identity_matches_certificate": true
   },
   {
@@ -24476,13 +21995,6 @@
    "symbol": "CHFJPY",
    "family": "formula",
    "cell_id": "CHFJPY@M30.formula.p=f8df67cf81dbfada",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CHFJPY@M30.formula.p=fa8dd10e20e0c8b1",
-   "symbol": "CHFJPY",
-   "family": "formula",
-   "cell_id": "CHFJPY@M30.formula.p=fa8dd10e20e0c8b1",
    "identity_matches_certificate": true
   },
   {
@@ -27482,13 +24994,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.EURCHF.entry_conditioned.p=361f6b55adb1bea3",
-   "symbol": "EURCHF",
-   "family": "entry_conditioned",
-   "cell_id": "EURCHF.entry_conditioned.p=361f6b55adb1bea3",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.EURCHF.entry_conditioned.p=47d96d40950a96ba",
    "symbol": "EURCHF",
    "family": "entry_conditioned",
@@ -27503,24 +25008,10 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.EURCHF.formula.p=0054716e7145db00",
-   "symbol": "EURCHF",
-   "family": "formula",
-   "cell_id": "EURCHF.formula.p=0054716e7145db00",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.EURCHF.formula.p=00ea57e2de4e9336",
    "symbol": "EURCHF",
    "family": "formula",
    "cell_id": "EURCHF.formula.p=00ea57e2de4e9336",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.EURCHF.formula.p=02f022ec8091f076",
-   "symbol": "EURCHF",
-   "family": "formula",
-   "cell_id": "EURCHF.formula.p=02f022ec8091f076",
    "identity_matches_certificate": true
   },
   {
@@ -27535,13 +25026,6 @@
    "symbol": "EURCHF",
    "family": "formula",
    "cell_id": "EURCHF.formula.p=071dfed48d32864e",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.EURCHF.formula.p=0b42bd8354140d8b",
-   "symbol": "EURCHF",
-   "family": "formula",
-   "cell_id": "EURCHF.formula.p=0b42bd8354140d8b",
    "identity_matches_certificate": true
   },
   {
@@ -27563,20 +25047,6 @@
    "symbol": "EURCHF",
    "family": "formula",
    "cell_id": "EURCHF.formula.p=28e800fc7fa23d54",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.EURCHF.formula.p=2cceb338ac7afb23",
-   "symbol": "EURCHF",
-   "family": "formula",
-   "cell_id": "EURCHF.formula.p=2cceb338ac7afb23",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.EURCHF.formula.p=2ff8f85a25eca570",
-   "symbol": "EURCHF",
-   "family": "formula",
-   "cell_id": "EURCHF.formula.p=2ff8f85a25eca570",
    "identity_matches_certificate": true
   },
   {
@@ -27615,13 +25085,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.EURCHF.formula.p=456158f5e8775fe9",
-   "symbol": "EURCHF",
-   "family": "formula",
-   "cell_id": "EURCHF.formula.p=456158f5e8775fe9",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.EURCHF.formula.p=46b1516e266ef50c",
    "symbol": "EURCHF",
    "family": "formula",
@@ -27657,24 +25120,10 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.EURCHF.formula.p=5bf3ddfa627d5348",
-   "symbol": "EURCHF",
-   "family": "formula",
-   "cell_id": "EURCHF.formula.p=5bf3ddfa627d5348",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.EURCHF.formula.p=5c143fa442e478d2",
    "symbol": "EURCHF",
    "family": "formula",
    "cell_id": "EURCHF.formula.p=5c143fa442e478d2",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.EURCHF.formula.p=60523bac970d74b4",
-   "symbol": "EURCHF",
-   "family": "formula",
-   "cell_id": "EURCHF.formula.p=60523bac970d74b4",
    "identity_matches_certificate": true
   },
   {
@@ -27689,20 +25138,6 @@
    "symbol": "EURCHF",
    "family": "formula",
    "cell_id": "EURCHF.formula.p=6afaba78c622d202",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.EURCHF.formula.p=6b3f43b9305b1082",
-   "symbol": "EURCHF",
-   "family": "formula",
-   "cell_id": "EURCHF.formula.p=6b3f43b9305b1082",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.EURCHF.formula.p=6ec45c8daa5e25bc",
-   "symbol": "EURCHF",
-   "family": "formula",
-   "cell_id": "EURCHF.formula.p=6ec45c8daa5e25bc",
    "identity_matches_certificate": true
   },
   {
@@ -27727,24 +25162,10 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.EURCHF.formula.p=9dd99e03af62f748",
-   "symbol": "EURCHF",
-   "family": "formula",
-   "cell_id": "EURCHF.formula.p=9dd99e03af62f748",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.EURCHF.formula.p=a0a0299a636fe315",
    "symbol": "EURCHF",
    "family": "formula",
    "cell_id": "EURCHF.formula.p=a0a0299a636fe315",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.EURCHF.formula.p=a8f600881a35f94f",
-   "symbol": "EURCHF",
-   "family": "formula",
-   "cell_id": "EURCHF.formula.p=a8f600881a35f94f",
    "identity_matches_certificate": true
   },
   {
@@ -27762,24 +25183,10 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.EURCHF.formula.p=c451465a1e9fc75a",
-   "symbol": "EURCHF",
-   "family": "formula",
-   "cell_id": "EURCHF.formula.p=c451465a1e9fc75a",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.EURCHF.formula.p=c87b644725f2a7b7",
    "symbol": "EURCHF",
    "family": "formula",
    "cell_id": "EURCHF.formula.p=c87b644725f2a7b7",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.EURCHF.formula.p=cec8c744702fd411",
-   "symbol": "EURCHF",
-   "family": "formula",
-   "cell_id": "EURCHF.formula.p=cec8c744702fd411",
    "identity_matches_certificate": true
   },
   {
@@ -27797,38 +25204,10 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.EURCHF.formula.p=ebe1eff7cf31d885",
-   "symbol": "EURCHF",
-   "family": "formula",
-   "cell_id": "EURCHF.formula.p=ebe1eff7cf31d885",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.EURCHF.mass_screen_clock.p=67bfc8d5f670b877",
    "symbol": "EURCHF",
    "family": "mass_screen_clock",
    "cell_id": "EURCHF.mass_screen_clock.p=67bfc8d5f670b877",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.EURCHF.overnight_gap_decay.p=32364e878d216910",
-   "symbol": "EURCHF",
-   "family": "overnight_gap_decay",
-   "cell_id": "EURCHF.overnight_gap_decay.p=32364e878d216910",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.EURCHF.overnight_gap_decay.p=c866d78bea827c10",
-   "symbol": "EURCHF",
-   "family": "overnight_gap_decay",
-   "cell_id": "EURCHF.overnight_gap_decay.p=c866d78bea827c10",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.EURCHF.overnight_gap_decay.p=d4b774a35455eb63",
-   "symbol": "EURCHF",
-   "family": "overnight_gap_decay",
-   "cell_id": "EURCHF.overnight_gap_decay.p=d4b774a35455eb63",
    "identity_matches_certificate": true
   },
   {
@@ -28361,20 +25740,6 @@
    "symbol": "EURCHF",
    "family": "joint_genome",
    "cell_id": "EURCHF@M5.joint_genome.p=6c435abbd7f13f01",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.EURGBP.formula.p=971a3a28bb407466",
-   "symbol": "EURGBP",
-   "family": "formula",
-   "cell_id": "EURGBP.formula.p=971a3a28bb407466",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.EURGBP.formula.p=e7f49df68b38cc22",
-   "symbol": "EURGBP",
-   "family": "formula",
-   "cell_id": "EURGBP.formula.p=e7f49df68b38cc22",
    "identity_matches_certificate": true
   },
   {
@@ -33670,20 +31035,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.GBPAUD@M15.clock_transition.p=0241ab2b053a6cc8",
-   "symbol": "GBPAUD",
-   "family": "clock_transition",
-   "cell_id": "GBPAUD@M15.clock_transition.p=0241ab2b053a6cc8",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPAUD@M15.clock_transition.p=038c73c299b0c592",
-   "symbol": "GBPAUD",
-   "family": "clock_transition",
-   "cell_id": "GBPAUD@M15.clock_transition.p=038c73c299b0c592",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.GBPAUD@M15.clock_transition.p=09e63878ecbaf307",
    "symbol": "GBPAUD",
    "family": "clock_transition",
@@ -33691,31 +31042,10 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.GBPAUD@M15.clock_transition.p=4247851b4544e615",
-   "symbol": "GBPAUD",
-   "family": "clock_transition",
-   "cell_id": "GBPAUD@M15.clock_transition.p=4247851b4544e615",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPAUD@M15.clock_transition.p=44c43a5757bd44ce",
-   "symbol": "GBPAUD",
-   "family": "clock_transition",
-   "cell_id": "GBPAUD@M15.clock_transition.p=44c43a5757bd44ce",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.GBPAUD@M15.clock_transition.p=5989971e49f350c0",
    "symbol": "GBPAUD",
    "family": "clock_transition",
    "cell_id": "GBPAUD@M15.clock_transition.p=5989971e49f350c0",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPAUD@M15.clock_transition.p=63bdb8e4affbdea9",
-   "symbol": "GBPAUD",
-   "family": "clock_transition",
-   "cell_id": "GBPAUD@M15.clock_transition.p=63bdb8e4affbdea9",
    "identity_matches_certificate": true
   },
   {
@@ -33831,13 +31161,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.GBPCAD.clock_transition.p=2b4f69dc46834f81",
-   "symbol": "GBPCAD",
-   "family": "clock_transition",
-   "cell_id": "GBPCAD.clock_transition.p=2b4f69dc46834f81",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.GBPCAD.formula.p=066074abdd3bb0cb",
    "symbol": "GBPCAD",
    "family": "formula",
@@ -33915,27 +31238,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.GBPCAD@M15.clock_transition.p=38cff2c534dc7e97",
-   "symbol": "GBPCAD",
-   "family": "clock_transition",
-   "cell_id": "GBPCAD@M15.clock_transition.p=38cff2c534dc7e97",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCAD@M15.clock_transition.p=3e5ebdc42159220d",
-   "symbol": "GBPCAD",
-   "family": "clock_transition",
-   "cell_id": "GBPCAD@M15.clock_transition.p=3e5ebdc42159220d",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCAD@M15.clock_transition.p=a08ae2ccfb92c227",
-   "symbol": "GBPCAD",
-   "family": "clock_transition",
-   "cell_id": "GBPCAD@M15.clock_transition.p=a08ae2ccfb92c227",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.GBPCAD@M15.clock_transition.p=c3f9722b441ed329",
    "symbol": "GBPCAD",
    "family": "clock_transition",
@@ -33947,55 +31249,6 @@
    "symbol": "GBPCAD",
    "family": "clock_transition",
    "cell_id": "GBPCAD@M15.clock_transition.p=d3f0b16f8ab47e1e",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCAD@M15.clock_transition.p=eb55b984fcfd02df",
-   "symbol": "GBPCAD",
-   "family": "clock_transition",
-   "cell_id": "GBPCAD@M15.clock_transition.p=eb55b984fcfd02df",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCAD@M15.clock_transition.p=ee51170b8b0e90a9",
-   "symbol": "GBPCAD",
-   "family": "clock_transition",
-   "cell_id": "GBPCAD@M15.clock_transition.p=ee51170b8b0e90a9",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCAD@M15.clock_transition.p=f0bb6fc5b39fe29d",
-   "symbol": "GBPCAD",
-   "family": "clock_transition",
-   "cell_id": "GBPCAD@M15.clock_transition.p=f0bb6fc5b39fe29d",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCAD@M15.entry_conditioned.p=183a7db3e49d9973",
-   "symbol": "GBPCAD",
-   "family": "entry_conditioned",
-   "cell_id": "GBPCAD@M15.entry_conditioned.p=183a7db3e49d9973",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCAD@M15.entry_conditioned.p=2695315c4682be96",
-   "symbol": "GBPCAD",
-   "family": "entry_conditioned",
-   "cell_id": "GBPCAD@M15.entry_conditioned.p=2695315c4682be96",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCAD@M15.entry_conditioned.p=b8beed85577e6afb",
-   "symbol": "GBPCAD",
-   "family": "entry_conditioned",
-   "cell_id": "GBPCAD@M15.entry_conditioned.p=b8beed85577e6afb",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCAD@M15.entry_conditioned.p=efc290f1780d6477",
-   "symbol": "GBPCAD",
-   "family": "entry_conditioned",
-   "cell_id": "GBPCAD@M15.entry_conditioned.p=efc290f1780d6477",
    "identity_matches_certificate": true
   },
   {
@@ -34062,13 +31315,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.GBPCAD@M15.formula.p=2e2e1aaa3e97d940",
-   "symbol": "GBPCAD",
-   "family": "formula",
-   "cell_id": "GBPCAD@M15.formula.p=2e2e1aaa3e97d940",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.GBPCAD@M15.formula.p=4648189a30e41ab9",
    "symbol": "GBPCAD",
    "family": "formula",
@@ -34122,13 +31368,6 @@
    "symbol": "GBPCAD",
    "family": "formula",
    "cell_id": "GBPCAD@M15.formula.p=829cc3ec1363ca5e",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCAD@M15.formula.p=895c6b5544062f48",
-   "symbol": "GBPCAD",
-   "family": "formula",
-   "cell_id": "GBPCAD@M15.formula.p=895c6b5544062f48",
    "identity_matches_certificate": true
   },
   {
@@ -34258,20 +31497,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.GBPCAD@M15.formula.p=eed21c7a0c9a16f2",
-   "symbol": "GBPCAD",
-   "family": "formula",
-   "cell_id": "GBPCAD@M15.formula.p=eed21c7a0c9a16f2",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCAD@M15.formula.p=ef4d57578cdf735c",
-   "symbol": "GBPCAD",
-   "family": "formula",
-   "cell_id": "GBPCAD@M15.formula.p=ef4d57578cdf735c",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.GBPCAD@M15.formula.p=f6142c504ba1f603",
    "symbol": "GBPCAD",
    "family": "formula",
@@ -34391,13 +31616,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.GBPCAD@M30.formula.p=3070c9e7eb247928",
-   "symbol": "GBPCAD",
-   "family": "formula",
-   "cell_id": "GBPCAD@M30.formula.p=3070c9e7eb247928",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.GBPCAD@M30.formula.p=330816d927a7e8a7",
    "symbol": "GBPCAD",
    "family": "formula",
@@ -34423,13 +31641,6 @@
    "symbol": "GBPCAD",
    "family": "formula",
    "cell_id": "GBPCAD@M30.formula.p=4ab70fd75573d805",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCAD@M30.formula.p=4ac958e37c69fcce",
-   "symbol": "GBPCAD",
-   "family": "formula",
-   "cell_id": "GBPCAD@M30.formula.p=4ac958e37c69fcce",
    "identity_matches_certificate": true
   },
   {
@@ -34832,34 +32043,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.GBPCHF.entry_conditioned.p=47d96d40950a96ba",
-   "symbol": "GBPCHF",
-   "family": "entry_conditioned",
-   "cell_id": "GBPCHF.entry_conditioned.p=47d96d40950a96ba",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCHF.entry_conditioned.p=852b3293de48adb2",
-   "symbol": "GBPCHF",
-   "family": "entry_conditioned",
-   "cell_id": "GBPCHF.entry_conditioned.p=852b3293de48adb2",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCHF.entry_conditioned.p=bb769bb24a6039c8",
-   "symbol": "GBPCHF",
-   "family": "entry_conditioned",
-   "cell_id": "GBPCHF.entry_conditioned.p=bb769bb24a6039c8",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCHF.formula.p=0d8174054072cc79",
-   "symbol": "GBPCHF",
-   "family": "formula",
-   "cell_id": "GBPCHF.formula.p=0d8174054072cc79",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.GBPCHF.formula.p=11e4b9aa17e4ed01",
    "symbol": "GBPCHF",
    "family": "formula",
@@ -34906,13 +32089,6 @@
    "symbol": "GBPCHF",
    "family": "formula",
    "cell_id": "GBPCHF.formula.p=47bbae3c7be44515",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCHF.formula.p=4dbdefdac04851ef",
-   "symbol": "GBPCHF",
-   "family": "formula",
-   "cell_id": "GBPCHF.formula.p=4dbdefdac04851ef",
    "identity_matches_certificate": true
   },
   {
@@ -34972,13 +32148,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.GBPCHF.formula.p=8c7b15b3f1bd6d6c",
-   "symbol": "GBPCHF",
-   "family": "formula",
-   "cell_id": "GBPCHF.formula.p=8c7b15b3f1bd6d6c",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.GBPCHF.formula.p=98222c4efafe0748",
    "symbol": "GBPCHF",
    "family": "formula",
@@ -35007,20 +32176,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.GBPCHF.formula.p=b81ca85dc694a57c",
-   "symbol": "GBPCHF",
-   "family": "formula",
-   "cell_id": "GBPCHF.formula.p=b81ca85dc694a57c",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCHF.formula.p=b83de757621188d7",
-   "symbol": "GBPCHF",
-   "family": "formula",
-   "cell_id": "GBPCHF.formula.p=b83de757621188d7",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.GBPCHF.formula.p=c93d27417f9fe733",
    "symbol": "GBPCHF",
    "family": "formula",
@@ -35032,13 +32187,6 @@
    "symbol": "GBPCHF",
    "family": "formula",
    "cell_id": "GBPCHF.formula.p=d3de6cd540c4d657",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCHF.formula.p=df925a6c36e8cbb0",
-   "symbol": "GBPCHF",
-   "family": "formula",
-   "cell_id": "GBPCHF.formula.p=df925a6c36e8cbb0",
    "identity_matches_certificate": true
   },
   {
@@ -35060,55 +32208,6 @@
    "symbol": "GBPCHF",
    "family": "formula",
    "cell_id": "GBPCHF.formula.p=fab62283ef2e8f4f",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCHF.joint_genome.p=db221e0dd6301781",
-   "symbol": "GBPCHF",
-   "family": "joint_genome",
-   "cell_id": "GBPCHF.joint_genome.p=db221e0dd6301781",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCHF.overnight_gap_decay.p=325e7785fea0f490",
-   "symbol": "GBPCHF",
-   "family": "overnight_gap_decay",
-   "cell_id": "GBPCHF.overnight_gap_decay.p=325e7785fea0f490",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCHF.overnight_gap_decay.p=5fbb41d89a0f16db",
-   "symbol": "GBPCHF",
-   "family": "overnight_gap_decay",
-   "cell_id": "GBPCHF.overnight_gap_decay.p=5fbb41d89a0f16db",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCHF.overnight_gap_decay.p=61d00d3aef445344",
-   "symbol": "GBPCHF",
-   "family": "overnight_gap_decay",
-   "cell_id": "GBPCHF.overnight_gap_decay.p=61d00d3aef445344",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCHF.overnight_gap_decay.p=7019a3f336925fa9",
-   "symbol": "GBPCHF",
-   "family": "overnight_gap_decay",
-   "cell_id": "GBPCHF.overnight_gap_decay.p=7019a3f336925fa9",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCHF.overnight_gap_decay.p=7cc1602fa87fea60",
-   "symbol": "GBPCHF",
-   "family": "overnight_gap_decay",
-   "cell_id": "GBPCHF.overnight_gap_decay.p=7cc1602fa87fea60",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCHF.overnight_gap_decay.p=fcf0d7da68c7eb6a",
-   "symbol": "GBPCHF",
-   "family": "overnight_gap_decay",
-   "cell_id": "GBPCHF.overnight_gap_decay.p=fcf0d7da68c7eb6a",
    "identity_matches_certificate": true
   },
   {
@@ -35161,31 +32260,10 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.GBPCHF@M5.formula.p=0b21bea2201c390d",
-   "symbol": "GBPCHF",
-   "family": "formula",
-   "cell_id": "GBPCHF@M5.formula.p=0b21bea2201c390d",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.GBPCHF@M5.formula.p=1b37f40cb6f454a5",
    "symbol": "GBPCHF",
    "family": "formula",
    "cell_id": "GBPCHF@M5.formula.p=1b37f40cb6f454a5",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCHF@M5.formula.p=4f8841504607c179",
-   "symbol": "GBPCHF",
-   "family": "formula",
-   "cell_id": "GBPCHF@M5.formula.p=4f8841504607c179",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPCHF@M5.formula.p=5d43d6d0e01bab64",
-   "symbol": "GBPCHF",
-   "family": "formula",
-   "cell_id": "GBPCHF@M5.formula.p=5d43d6d0e01bab64",
    "identity_matches_certificate": true
   },
   {
@@ -36411,13 +33489,6 @@
    "symbol": "GBPJPY",
    "family": "clock_transition",
    "cell_id": "GBPJPY@M30.clock_transition.p=65d4870440dcec4e",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPJPY@M30.clock_transition.p=9ba2ea2f9abc5783",
-   "symbol": "GBPJPY",
-   "family": "clock_transition",
-   "cell_id": "GBPJPY@M30.clock_transition.p=9ba2ea2f9abc5783",
    "identity_matches_certificate": true
   },
   {
@@ -39382,38 +36453,10 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.GBPNZD.formula.p=37d9314ba3ae925f",
-   "symbol": "GBPNZD",
-   "family": "formula",
-   "cell_id": "GBPNZD.formula.p=37d9314ba3ae925f",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPNZD.formula.p=489cd9c3fdfba3ab",
-   "symbol": "GBPNZD",
-   "family": "formula",
-   "cell_id": "GBPNZD.formula.p=489cd9c3fdfba3ab",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.GBPNZD.formula.p=53f30a2b0d1190fb",
    "symbol": "GBPNZD",
    "family": "formula",
    "cell_id": "GBPNZD.formula.p=53f30a2b0d1190fb",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPNZD.formula.p=593c0e73feabad6a",
-   "symbol": "GBPNZD",
-   "family": "formula",
-   "cell_id": "GBPNZD.formula.p=593c0e73feabad6a",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.GBPNZD.formula.p=b7a8e20dfbd83792",
-   "symbol": "GBPNZD",
-   "family": "formula",
-   "cell_id": "GBPNZD.formula.p=b7a8e20dfbd83792",
    "identity_matches_certificate": true
   },
   {
