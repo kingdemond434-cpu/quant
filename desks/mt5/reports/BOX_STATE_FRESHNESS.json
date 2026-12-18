@@ -1,10 +1,10 @@
 {
   "schema": "box_state_freshness/1",
-  "measured_at": "2026-12-18T09:17:27+00:00",
+  "measured_at": "2026-12-18T10:15:03+00:00",
   "threshold_h": 6.0,
   "box_author": "Contabo",
-  "age_h": 1.21,
-  "box_state_age_hours": 1.21,
+  "age_h": 2.17,
+  "box_state_age_hours": 2.17,
   "box_state_flow": {
     "verdict": "STALLED",
     "why": "local state is -0.0h old but origin's newest box-published state is 698.1h old -- delivery is broken, the desk is not idle",
@@ -22,15 +22,15 @@
   },
   "box_state_flow_local": {
     "verdict": "STALLED",
-    "why": "local state is -0.0h old but origin's newest box-published state is 698.1h old -- delivery is broken, the desk is not idle",
-    "measured_at": "2026-12-18T07:13:59+00:00",
-    "published_age_h": 698.1,
+    "why": "local state is -0.0h old but origin's newest box-published state is 700.1h old -- delivery is broken, the desk is not idle",
+    "measured_at": "2026-12-18T09:16:46+00:00",
+    "published_age_h": 700.14,
     "alerts_armed": 1,
     "alerts_line": null
   },
   "stall_watch_alerts": {
     "status": "MEASURED",
-    "checked_at": "2026-12-18T08:53:51.3498516Z",
+    "checked_at": "2026-12-18T09:51:52.7835178Z",
     "state_flow": "STALLED",
     "state_flow_watch": "STALLED",
     "alerts_armed": 1,
@@ -121,6 +121,6 @@
   "newest_stamp_inside_state": "2026-12-18T08:04:58+00:00",
   "basis": "stamp_inside_state",
   "verdict": "FRESH",
-  "why": "box state on refs/remotes/origin/claude/llm-auto-upgrade-verify-gcjac3 is 1.2h old",
+  "why": "box state on refs/remotes/origin/claude/llm-auto-upgrade-verify-gcjac3 is 2.2h old",
   "alerts_line": null
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T09:51:31+00:00",
+  "updated_at": "2026-12-18T10:12:52+00:00",
   "certificate_lookup_error": null,
   "shadow_start": "2026-08-22T18:00:00+00:00",
   "source": {
@@ -71,9 +71,8 @@
       "matured": true,
       "source_trading_lag_hours": 0.0,
       "source_stale": false,
-      "promotion_authority": false,
-      "note": "Fusion-native forward shadow.",
-      "gate_reason": "no canonical ten-gate certificate; promotion authority REVOKED until certified. The sleeve keeps accruing forward evidence -- that costs nothing and is never wasted -- but it cannot promote. Certifying it needs a gauntlet on its own timeframe (register #134)."
+      "promotion_authority": true,
+      "note": "Fusion-native forward shadow."
     },
     "xau_m5_anti_momentum_ny": {
       "forward_start": "2026-08-22T18:00:00+00:00",
@@ -148,8 +147,8 @@
       "days": 118,
       "ledger_append": {
         "mode": "append",
-        "kept": 686,
-        "appended": 1,
+        "kept": 687,
+        "appended": 0,
         "drift": 656,
         "drift_fields": {
           "r": 656,
@@ -203,14 +202,14 @@
       "days": 118,
       "ledger_append": {
         "mode": "append",
-        "kept": 1101,
-        "appended": 1,
+        "kept": 1102,
+        "appended": 0,
         "drift": 1051,
         "drift_fields": {
           "r": 1051,
           "closed_at": 28,
-          "risk_allocated_r": 3,
-          "depth": 3
+          "depth": 3,
+          "risk_allocated_r": 3
         },
         "derived_not_recorded": 0,
         "recorded_not_derived": 0,

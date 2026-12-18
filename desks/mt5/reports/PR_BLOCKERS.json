@@ -1,10 +1,10 @@
 {
  "schema": "pr_blockers/1",
- "at": "2026-12-18T07:15+00:00",
+ "at": "2026-12-18T10:14+00:00",
  "open": 619,
  "by_blocker": {
-  "UNMEASURED": 603,
-  "AUDIT_MISSING": 16
+  "UNMEASURED": 602,
+  "AUDIT_MISSING": 17
  },
  "prs": [
   {
@@ -322,15 +322,19 @@
    "title": "replay_shadow: a replay that wrote into its tree is UNMEASURED",
    "head": "27dc66d54",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READ_FAILED"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1354,
@@ -405,7 +409,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1349,
