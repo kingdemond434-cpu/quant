@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T06:32:21.225196+00:00",
+ "generated_at": "2026-12-18T06:42:21.064963+00:00",
  "source": "signal_combiner",
  "status": "OK",
  "n_targets": 71,
@@ -45,59 +45,59 @@
   "top_configs": [
    {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 1900,
-    "score": 0.77313,
-    "g_inner_sum": -751.850551,
+    "n": 1905,
+    "score": 0.79318,
+    "g_inner_sum": -750.552615,
     "selected": 22
    },
    {
-    "key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
-    "n": 1900,
-    "score": 0.72108,
-    "g_inner_sum": -260.310044,
-    "selected": 141
-   },
-   {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 148.4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 1900,
-    "score": 0.71808,
-    "g_inner_sum": -853.543095,
+    "n": 1905,
+    "score": 0.76001,
+    "g_inner_sum": -852.438042,
     "selected": 28
    },
    {
-    "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 1900,
-    "score": 0.66956,
-    "g_inner_sum": -290.165254,
-    "selected": 68
-   },
-   {
     "key": "{\"comb\": \"enet\", \"hold\": 12, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.03, \"m\": 1.5, \"tilt\": 0.0}",
-    "n": 1900,
-    "score": 0.66474,
-    "g_inner_sum": -660.50227,
+    "n": 1905,
+    "score": 0.70919,
+    "g_inner_sum": -659.09279,
     "selected": 15
    },
    {
+    "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 1905,
+    "score": 0.6943,
+    "g_inner_sum": -290.105146,
+    "selected": 68
+   },
+   {
+    "key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
+    "n": 1905,
+    "score": 0.68517,
+    "g_inner_sum": -260.284394,
+    "selected": 141
+   },
+   {
+    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 115.6, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 1905,
+    "score": 0.65501,
+    "g_inner_sum": -858.994992,
+    "selected": 1
+   },
+   {
     "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 1900,
-    "score": 0.6566,
-    "g_inner_sum": -1922.950454,
+    "n": 1905,
+    "score": 0.65049,
+    "g_inner_sum": -1922.896633,
     "selected": 107
    },
    {
     "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 1900,
-    "score": 0.64787,
-    "g_inner_sum": -57671.832478,
+    "n": 1905,
+    "score": 0.62547,
+    "g_inner_sum": -57671.751936,
     "selected": 44
-   },
-   {
-    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 115.6, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 1900,
-    "score": 0.62105,
-    "g_inner_sum": -860.036885,
-    "selected": 1
    }
   ],
   "last_evolution": {
@@ -162,7 +162,7 @@
    "symbol": "AUDCHF",
    "n_members_offered": 48,
    "n_members_built": 8,
-   "cost_frac": 0.00013814680934826957,
+   "cost_frac": 0.00013813197824219867,
    "cell": "AUDCHF.ensemble.asia",
    "session": "asia",
    "train_hours": [
@@ -172,9 +172,9 @@
    "trade_hours": "all (the ensemble family has no hour gate)",
    "lockbox_frac": 0.2,
    "embargo_bars": 24,
-   "dev_end": "2025-07-07 14:00:00+00:00",
+   "dev_end": "2025-07-07 23:00:00+00:00",
    "cost_surface": {
-    "base": 0.00013814680934826957,
+    "base": 0.00013813197824219867,
     "fusion_hour_ratio_max": 1.0,
     "ftmo_refused_hours": 1,
     "ftmo_hours_lifted": 23,
@@ -191,24 +191,24 @@
     "tilt": 0.0
    },
    "selected_key": "{\"comb\": \"equal\", \"hold\": 12, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 1.159045,
-   "g_full": 0.665427,
-   "g_best_member": 0.262199,
-   "d_elogw": 0.403228,
+   "g_inner": 1.164797,
+   "g_full": 0.665426,
+   "g_best_member": 0.262224,
+   "d_elogw": 0.403202,
    "n_full": 1200,
    "t_full": 2.52,
    "t_deflated": 0.54,
-   "holdout_net": 0.01742479,
-   "holdout_n": 299,
-   "net_full": 0.38202032,
+   "holdout_net": 0.0165224,
+   "holdout_n": 298,
+   "net_full": 0.38206642,
    "by_regime": {
     "high_vol": {
      "n": 613,
-     "net": 0.268313
+     "net": 0.26833655
     },
     "low_vol": {
      "n": 587,
-     "net": 0.11370732
+     "net": 0.11372988
     }
    },
    "members": [
@@ -302,7 +302,7 @@
     0.0001801126
    ],
    "hold_bars": 12,
-   "threshold": 0.12783372,
+   "threshold": 0.12781999,
    "combiner": {
     "comb": "equal",
     "hold": 12,
@@ -12315,7 +12315,7 @@
    "symbol": "AUDCHF",
    "n_members_offered": 48,
    "n_members_built": 8,
-   "cost_frac": 0.00013814680934826957,
+   "cost_frac": 0.00013813197824219867,
    "cell": "AUDCHF.ensemble.asia",
    "session": "asia",
    "train_hours": [
@@ -12325,9 +12325,9 @@
    "trade_hours": "all (the ensemble family has no hour gate)",
    "lockbox_frac": 0.2,
    "embargo_bars": 24,
-   "dev_end": "2025-07-07 14:00:00+00:00",
+   "dev_end": "2025-07-07 23:00:00+00:00",
    "cost_surface": {
-    "base": 0.00013814680934826957,
+    "base": 0.00013813197824219867,
     "fusion_hour_ratio_max": 1.0,
     "ftmo_refused_hours": 1,
     "ftmo_hours_lifted": 23,
@@ -12344,24 +12344,24 @@
     "tilt": 0.0
    },
    "selected_key": "{\"comb\": \"equal\", \"hold\": 12, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 1.159045,
-   "g_full": 0.665427,
-   "g_best_member": 0.262199,
-   "d_elogw": 0.403228,
+   "g_inner": 1.164797,
+   "g_full": 0.665426,
+   "g_best_member": 0.262224,
+   "d_elogw": 0.403202,
    "n_full": 1200,
    "t_full": 2.52,
    "t_deflated": 0.54,
-   "holdout_net": 0.01742479,
-   "holdout_n": 299,
-   "net_full": 0.38202032,
+   "holdout_net": 0.0165224,
+   "holdout_n": 298,
+   "net_full": 0.38206642,
    "by_regime": {
     "high_vol": {
      "n": 613,
-     "net": 0.268313
+     "net": 0.26833655
     },
     "low_vol": {
      "n": 587,
-     "net": 0.11370732
+     "net": 0.11372988
     }
    },
    "n_members": 6,
@@ -12374,7 +12374,7 @@
     0.0001801126
    ],
    "hold_bars": 12,
-   "threshold": 0.12783372,
+   "threshold": 0.12781999,
    "combiner": {
     "comb": "equal",
     "hold": 12,
@@ -14756,7 +14756,7 @@
    "symbol": "AUDCHF",
    "n_members_offered": 48,
    "n_members_built": 8,
-   "cost_frac": 0.00013814680934826957,
+   "cost_frac": 0.00013813197824219867,
    "cell": "AUDCHF.ensemble.london",
    "session": "london",
    "train_hours": [
@@ -14766,9 +14766,9 @@
    "trade_hours": "all (the ensemble family has no hour gate)",
    "lockbox_frac": 0.2,
    "embargo_bars": 24,
-   "dev_end": "2025-07-07 14:00:00+00:00",
+   "dev_end": "2025-07-07 23:00:00+00:00",
    "cost_surface": {
-    "base": 0.00013814680934826957,
+    "base": 0.00013813197824219867,
     "fusion_hour_ratio_max": 1.0,
     "ftmo_refused_hours": 1,
     "ftmo_hours_lifted": 23,
@@ -14788,8 +14788,8 @@
    "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
    "g_inner": 0.0,
    "g_full": 0.0,
-   "g_best_member": -0.214883,
-   "d_elogw": 0.214883,
+   "g_best_member": -0.214748,
+   "d_elogw": 0.214748,
    "n_full": 0,
    "t_full": 0.0,
    "t_deflated": -1.98,
@@ -19650,39 +19650,39 @@
  ],
  "mode": "resident",
  "n_inputs": {
-  "certificates": 2358,
+  "certificates": 2384,
   "library": 3306,
   "targets": 71,
   "members_total": 2872
  },
  "library": {
-  "pool_cells": 27421,
+  "pool_cells": 27466,
   "by_class": {
-   "failed_positive": 24158,
-   "certified": 1016,
-   "near_miss": 2247
+   "failed_positive": 24194,
+   "certified": 1021,
+   "near_miss": 2251
   },
-  "params_indexed": 17887,
-  "params_wanted": 9582,
+  "params_indexed": 17902,
+  "params_wanted": 9597,
   "docket_scan": {
    "status": "BUDGET_EXHAUSTED",
-   "found": 30,
-   "rows": 112640,
+   "found": 15,
+   "rows": 315904,
    "vintage": "1797540856:6385257924",
-   "offset": 206994041
+   "offset": 757061369
   },
-  "ledger_cursor": 1027551506,
-  "ledger_size": 1027551506,
-  "seconds": 386.5
+  "ledger_cursor": 1027646593,
+  "ledger_size": 1027646593,
+  "seconds": 389.5
  },
  "resident": {
   "pid": 16072,
   "started_at": "2026-12-18T03:15:55.038554+00:00",
-  "steps": 1,
+  "steps": 2,
   "proposed_this_process": 0,
   "priority": "BELOW_NORMAL",
   "duty": {
-   "busy_s": 11784.3,
+   "busy_s": 12376.0,
    "idle_s": 0.0,
    "duty_lifetime": 1.0,
    "duty_last_hour": 1.0,

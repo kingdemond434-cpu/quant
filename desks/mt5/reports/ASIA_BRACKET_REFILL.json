@@ -1,7 +1,7 @@
 {
  "refill": "asia-bracket-refill-1",
- "measured_at": "2026-12-17T05:21:07+00:00",
- "elapsed_s": 189.9,
+ "measured_at": "2026-12-18T06:52:58+00:00",
+ "elapsed_s": 1045.1,
  "status": "MEASURED",
  "why": null,
  "engines": {
@@ -14,15 +14,15 @@
  "summary": {
   "clocks": 9,
   "measured": 4,
-  "mean_delta_exp_r": null,
+  "mean_delta_exp_r": 0.0021,
   "gap_days_max": 0
  },
  "bar_source": {
   "mode": "CACHE_ONLY (MetaTrader5 refused; h1_source.from_mt5 refused; EXTRA_SOURCES emptied)",
   "mt5_attempts_refused": 9,
   "cache_series": {
-   "XAUUSD:H1": 43154,
-   "XAUUSD:M15": 100409
+   "XAUUSD:H1": 43206,
+   "XAUUSD:M15": 100504
   },
   "cache_series_empty": [],
   "note": "bars come from the box's parquet cache only; a clock whose cache is missing or does not cover the window reads UNMEASURED"
@@ -31,24 +31,24 @@
   {
    "key": "XAUUSD.asia#regime=low_vol_rr=2.5_session=asia_ttl_bars=24_vol_filter=high",
    "recorded": {
-    "n": 1,
-    "exp_r": 0.19145160255091456,
+    "n": 0,
+    "exp_r": 0.0,
     "forward_t": 0.0,
-    "status": "RETIRED_ORPHAN",
-    "forward_start": "2026-12-17T01:31:23.025067+00:00"
+    "status": "PROMOTION CANDIDATE",
+    "forward_start": "2026-12-17T06:07:53.017881+00:00"
    },
-   "forward_boundary": "2026-12-17T01:31:23.025067+00:00",
+   "forward_boundary": "2026-12-17T06:07:53.017881+00:00",
    "status": "UNMEASURED",
    "why": "no H1 bars for XAUUSD in the cache covering the window",
-   "spec_source": "sleeve_registry frozen identity"
+   "spec_source": "certified_sleeves"
   },
   {
    "key": "XAUUSD.asia#representation=price_only_rr=2.5_vol_filter=high",
    "recorded": {
-    "n": 4,
-    "exp_r": 0.5348297022679276,
-    "forward_t": 1.978,
-    "status": "ACTIVE",
+    "n": 0,
+    "exp_r": 0.0,
+    "forward_t": 0.0,
+    "status": "PROMOTION CANDIDATE",
     "forward_start": "2026-12-17T01:31:22.950482+00:00"
    },
    "forward_boundary": "2026-12-17T01:31:22.950482+00:00",
@@ -59,10 +59,10 @@
   {
    "key": "XAUUSD.asia#rr=1.5_session=asia_vol_filter=high",
    "recorded": {
-    "n": 13,
-    "exp_r": 0.48545728500208213,
-    "forward_t": 2.513,
-    "status": "ACTIVE",
+    "n": 0,
+    "exp_r": 0.0,
+    "forward_t": 0.0,
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "forward_start": "2026-12-17T01:31:22.933877+00:00"
    },
    "forward_boundary": "2026-12-17T01:31:22.933877+00:00",
@@ -73,10 +73,10 @@
   {
    "key": "XAUUSD.asia#rr=2.5_session=asia_vol_filter=high",
    "recorded": {
-    "n": 13,
-    "exp_r": 0.6392286836714395,
-    "forward_t": 2.35,
-    "status": "ACTIVE",
+    "n": 0,
+    "exp_r": 0.0,
+    "forward_t": 0.0,
+    "status": "HELD_REVIVED_UNCERTIFIED",
     "forward_start": "2026-12-17T01:31:22.933873+00:00"
    },
    "forward_boundary": "2026-12-17T01:31:22.933873+00:00",
@@ -87,10 +87,10 @@
   {
    "key": "XAUUSD.asia#session=asia_vol_filter=high",
    "recorded": {
-    "n": 13,
-    "exp_r": 0.5623429843367608,
-    "forward_t": 2.444,
-    "status": "ACTIVE",
+    "n": 0,
+    "exp_r": 0.0,
+    "forward_t": 0.0,
+    "status": "PROMOTION CANDIDATE",
     "forward_start": "2026-12-17T01:31:22.933868+00:00"
    },
    "forward_boundary": "2026-12-17T01:31:22.933868+00:00",
@@ -109,18 +109,19 @@
    },
    "forward_boundary": "2026-12-17T01:31:23.010978+00:00",
    "fixed": {
-    "n": 0,
-    "exp_r": null,
+    "n": 1,
+    "exp_r": -0.0055,
     "t": null,
-    "cum_r": 0.0
+    "cum_r": -0.0055
    },
    "old": {
-    "n": 0,
-    "exp_r": null,
+    "n": 1,
+    "exp_r": -0.0068,
     "t": null,
-    "cum_r": 0.0
+    "cum_r": -0.0068
    },
-   "delta_cum_r": 0.0,
+   "delta_exp_r": 0.0013,
+   "delta_cum_r": 0.0013,
    "gap_days": 0,
    "gap_dates": [],
    "status": "MEASURED",
@@ -137,18 +138,19 @@
    },
    "forward_boundary": "2026-12-17T01:31:23.011141+00:00",
    "fixed": {
-    "n": 0,
-    "exp_r": null,
+    "n": 1,
+    "exp_r": 0.8791,
     "t": null,
-    "cum_r": 0.0
+    "cum_r": 0.8791
    },
    "old": {
-    "n": 0,
-    "exp_r": null,
+    "n": 1,
+    "exp_r": 0.8767,
     "t": null,
-    "cum_r": 0.0
+    "cum_r": 0.8767
    },
-   "delta_cum_r": 0.0,
+   "delta_exp_r": 0.0024,
+   "delta_cum_r": 0.0024,
    "gap_days": 0,
    "gap_dates": [],
    "status": "MEASURED",
@@ -157,26 +159,27 @@
   {
    "key": "XAUUSD.asia@M15#atr_n=20_midpoint_filter=off_range_filter=all_rr=1.5_session=asia_spread_gate=False_trend_filter=none_ttl_bars=48_vol_filter=all_wait_bars=16",
    "recorded": {
-    "n": 4,
-    "exp_r": 0.3470821458797677,
-    "forward_t": 1.884,
-    "status": "ACTIVE",
+    "n": 1,
+    "exp_r": 0.1126583590065899,
+    "forward_t": 0.0,
+    "status": "PROMOTION CANDIDATE",
     "forward_start": "2026-12-17T01:31:23.010756+00:00"
    },
    "forward_boundary": "2026-12-17T01:31:23.010756+00:00",
    "fixed": {
-    "n": 0,
-    "exp_r": null,
+    "n": 1,
+    "exp_r": 0.8791,
     "t": null,
-    "cum_r": 0.0
+    "cum_r": 0.8791
    },
    "old": {
-    "n": 0,
-    "exp_r": null,
+    "n": 1,
+    "exp_r": 0.8767,
     "t": null,
-    "cum_r": 0.0
+    "cum_r": 0.8767
    },
-   "delta_cum_r": 0.0,
+   "delta_exp_r": 0.0024,
+   "delta_cum_r": 0.0024,
    "gap_days": 0,
    "gap_dates": [],
    "status": "MEASURED",
@@ -193,18 +196,19 @@
    },
    "forward_boundary": "2026-12-17T01:31:23.010920+00:00",
    "fixed": {
-    "n": 0,
-    "exp_r": null,
+    "n": 1,
+    "exp_r": 0.8791,
     "t": null,
-    "cum_r": 0.0
+    "cum_r": 0.8791
    },
    "old": {
-    "n": 0,
-    "exp_r": null,
+    "n": 1,
+    "exp_r": 0.8767,
     "t": null,
-    "cum_r": 0.0
+    "cum_r": 0.8767
    },
-   "delta_cum_r": 0.0,
+   "delta_exp_r": 0.0024,
+   "delta_cum_r": 0.0024,
    "gap_days": 0,
    "gap_dates": [],
    "status": "MEASURED",
