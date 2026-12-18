@@ -3,30 +3,32 @@
  "create_time": 1797619195.912743,
  "status": "RUNNING",
  "started_utc": "2026-12-18T18:40:21+00:00",
- "beat_utc": "2026-12-18T22:20:15+00:00",
- "beats": 402,
+ "beat_utc": "2026-12-18T22:34:58+00:00",
+ "beats": 421,
  "beat_every_s": 30.0,
- "phase": "collect_and_cut",
- "phase_started_utc": "2026-12-18T22:11:51+00:00",
- "phase_elapsed_s": 504.0,
+ "phase": "merge_and_publish",
+ "phase_started_utc": "2026-12-18T22:34:15+00:00",
+ "phase_elapsed_s": 43.0,
  "phases_done": {
   "plan": 4975.3,
   "prewarm": 2.2,
-  "build_shards": 7661.9
+  "build_shards": 7661.9,
+  "collect_and_cut": 647.7,
+  "rule_shards": 696.3
  },
  "deadlines": {
   "kind": "SLOW thresholds (amber, never a kill); only no_progress_s kills",
   "run_s": 64800.0,
   "run_deadline_utc": "2026-12-19T12:40:21+00:00",
-  "phase_s": 3705.6,
-  "phase_deadline_utc": "2026-12-18T23:13:37+00:00",
+  "phase_s": 64800.0,
+  "phase_deadline_utc": "2026-12-19T16:34:15+00:00",
   "no_progress_s": 1800.0,
   "consecutive_stalls": 0
  },
  "run_deadline_utc": "2026-12-19T12:40:21+00:00",
  "slow": [],
  "shards": {
-  "phase": "build",
+  "phase": "rule",
   "total": 15,
   "done": 15,
   "failed": 0,
@@ -34,31 +36,31 @@
   "stalled": 0,
   "slow": 0,
   "retrying": 0,
-  "shard_slow_s": 42781.5,
+  "shard_slow_s": 1800.0,
   "shard_idle_kill_s": 1800.0,
-  "wave_started_utc": "2026-12-18T20:04:11+00:00",
+  "wave_started_utc": "2026-12-18T22:22:40+00:00",
   "admission": {
-   "floor": 5,
-   "widest": 10,
+   "floor": 1,
+   "widest": 4,
    "last": {
-    "running": 5,
-    "available_mb": 34081.7,
-    "wave_rss_mb": 3400.8,
-    "estimate_mb": 5055.1,
+    "running": 1,
+    "available_mb": 9406.5,
+    "wave_rss_mb": 0,
+    "estimate_mb": 401.8,
     "estimate_basis": "this_wave_peak_x_margin",
-    "room_mb": 7151.7,
+    "room_mb": 8603.0,
     "reserve_mb": 9829.8,
     "admitted": false
    }
   }
  },
  "tree": {
-  "procs": 11,
-  "rss_mb": 11900.7,
-  "cpu_s": 4300.4
+  "procs": 6,
+  "rss_mb": 13473.5,
+  "cpu_s": 4663.9
  },
  "progress": "MEASURED",
- "last_progress_utc": "2026-12-18T22:20:15+00:00",
+ "last_progress_utc": "2026-12-18T22:34:58+00:00",
  "idle_s": 0.0,
- "progress_gaps": 1
+ "progress_gaps": 2
 }
