@@ -1,83 +1,79 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "FAILING MT5-MoatSilver: last result -1 twice in a row -- re-run",
-                    "TASK CENSUS UNMEASURED: MT5-Gauntlet could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-Shadow could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-Hourly could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
+                    "STACKED moat_silver: killed duplicate pid 9644 (kept oldest 26376)",
+                    "STACKED moat_silver: killed duplicate pid 25564 (kept oldest 26376)",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 703.2h old -- delivery is broken, the desk is not idle | unpushed local commits: 3757 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-18T13:12:01.5374101+01:00 SKIP report desks/mt5/reports/CERTIFICATE_CLOCK_LAW.json: 10,012,645 bytes exceeds the 4,194,304-byte cap for this wire",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 3.0h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 706.2h old -- delivery is broken, the desk is not idle",
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 3.5h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 706.7h old -- delivery is broken, the desk is not idle",
                     "FEED LAG: 17 CLOCKED symbol(s) \u003e6h stale: AUDCAD,AUDCHF,AUDJPY,BTCUSD,CADCHF,CADJPY,CHFJPY,EURCAD,EURCHF,EURGBP,GBPAUD,GBPCAD,GBPCHF,NZDCHF,NZDJPY,XAUAUD,XAUUSD",
                     "FEED LAG fixer: re-selected 17 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "shadow_cycle.tree2.11464":  {
-                                                   "cpu":  0.03125,
-                                                   "at":  "2026-12-18T16:20:04.3252457+01:00"
-                                               },
+                  "moat_silver.tree2.26376":  {
+                                                  "cpu":  0.34375,
+                                                  "at":  "2026-12-18T16:50:02.9340009+01:00"
+                                              },
                   "external_gauntlet.tree2.7216":  {
-                                                       "cpu":  508.078125,
-                                                       "at":  "2026-12-18T16:20:04.3252457+01:00"
+                                                       "cpu":  1045.296875,
+                                                       "at":  "2026-12-18T16:50:02.9340009+01:00"
                                                    },
-                  "qquant_gates.tree2.23988":  {
-                                                   "cpu":  784.75,
-                                                   "at":  "2026-12-18T16:20:04.3252457+01:00"
+                  "shadow_cycle.tree2.37940":  {
+                                                   "cpu":  293.015625,
+                                                   "at":  "2026-12-18T16:50:02.9340009+01:00"
                                                },
-                  "fail.MT5-MoatSilver":  {
-                                              "cpu":  -1,
-                                              "at":  "2026-12-18T16:20:04.3252457+01:00"
-                                          }
+                  "qquant_gates.tree2.26944":  {
+                                                   "cpu":  1111.921875,
+                                                   "at":  "2026-12-18T16:50:02.9340009+01:00"
+                                               }
               },
     "alerts_line":  null,
-    "free_gb":  260.5,
+    "free_gb":  261.2,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  14602,
+                   "free_phys_mb":  40603,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  4832,
-                                          "name":  "research_tree.py",
-                                          "commit_mb":  13397,
-                                          "rss_mb":  98
-                                      },
-                                      {
                                           "pid":  29668,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  12977,
-                                          "rss_mb":  11881
+                                          "commit_mb":  12971,
+                                          "rss_mb":  46
                                       },
                                       {
                                           "pid":  22444,
                                           "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  12823,
-                                          "rss_mb":  11745
-                                      },
-                                      {
-                                          "pid":  17576,
-                                          "name":  "miner_candidate_compiler.py",
-                                          "commit_mb":  9715,
-                                          "rss_mb":  8422
+                                          "commit_mb":  9051,
+                                          "rss_mb":  7617
                                       },
                                       {
                                           "pid":  39032,
                                           "name":  "alpha_breadth.py",
                                           "commit_mb":  8189,
-                                          "rss_mb":  98
+                                          "rss_mb":  2
                                       },
                                       {
-                                          "pid":  40440,
+                                          "pid":  4832,
+                                          "name":  "research_tree.py",
+                                          "commit_mb":  6980,
+                                          "rss_mb":  28
+                                      },
+                                      {
+                                          "pid":  4308,
                                           "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  6262,
-                                          "rss_mb":  6186
+                                          "commit_mb":  6779,
+                                          "rss_mb":  6703
+                                      },
+                                      {
+                                          "pid":  1920,
+                                          "name":  "session_variant_remap.py",
+                                          "commit_mb":  5061,
+                                          "rss_mb":  14
                                       }
                                   ],
-                   "free_commit_mb":  39876
+                   "free_commit_mb":  59344
                },
     "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-18T15:21:24.5150145Z"
+    "checked_at":  "2026-12-18T15:52:18.8612419Z"
 }
