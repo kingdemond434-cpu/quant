@@ -1,19 +1,19 @@
 {
  "probe": "r2-cache-only/entry-timing-probe-1",
- "measured_at": "2026-12-17T05:14:39+00:00",
- "elapsed_s": 350.3,
+ "measured_at": "2026-12-18T06:34:24+00:00",
+ "elapsed_s": 396.9,
  "rows_note": null,
  "cost_basis_note": "no realised cost table exists yet (One pipe L11 is planned); arms a/b/c price on the judge's charged spread, b_bar on each bar's own recorded spread",
  "summary": {
   "H1": {
-   "cells_measured": 7,
+   "cells_measured": 8,
    "b_minus_a_backtest": 0.0,
-   "c_minus_a_backtest": 0.0047,
-   "cost_r_backtest": 0.0626,
-   "a_backtest_exp_r": 0.2144,
-   "a_forward_exp_r": null,
-   "gross_forward_exp_r": null,
-   "recorded_forward_exp_r": 0.2426
+   "c_minus_a_backtest": -0.0046,
+   "cost_r_backtest": 0.0447,
+   "a_backtest_exp_r": 0.0879,
+   "a_forward_exp_r": 0.0083,
+   "gross_forward_exp_r": 0.0533,
+   "recorded_forward_exp_r": 0.0605
   },
   "M5": {
    "cells_measured": 0,
@@ -28,10 +28,11 @@
  },
  "bar_source": {
   "mode": "CACHE_ONLY (MetaTrader5 refused; h1_source.from_mt5 refused)",
-  "mt5_attempts_refused": 7,
+  "mt5_attempts_refused": 8,
   "cache_series": {
    "EURCHF:H1": 45085,
-   "CADCHF:H1": 44291
+   "NZDCAD:H1": 45080,
+   "GBPCAD:H1": 45056
   },
   "cache_series_empty": [],
   "note": "bars come from the box's parquet cache only; a cell whose cache is missing or short reads UNMEASURED or covers fewer forward days"
@@ -65,9 +66,9 @@
    "key": "XAUUSD.macro_conditional.asia@M5#atr_n=20_regime_high=0.7_side_in_high=-1_ttl_bars=96",
    "timeframe": "M5",
    "recorded_forward": {
-    "n": 806,
-    "exp_r": -0.03902232711843742,
-    "forward_t": -0.802,
+    "n": 841,
+    "exp_r": -0.03386364437976591,
+    "forward_t": -0.71,
     "status": "KILL"
    },
    "status": "UNMEASURED",
@@ -158,24 +159,24 @@
    "why": "no certified row in shadow_forward.certified_sleeves() maps to this key"
   },
   {
-   "key": "NZDJPY.macro_conditional.asia@M5",
+   "key": "GBPAUD.macro_conditional.asia@M5",
    "timeframe": "M5",
    "recorded_forward": {
-    "n": 770,
-    "exp_r": -0.16045550950805992,
-    "forward_t": -3.183,
+    "n": 781,
+    "exp_r": -0.07519093607057478,
+    "forward_t": -1.48,
     "status": "KILL"
    },
    "status": "UNMEASURED",
    "why": "no certified row in shadow_forward.certified_sleeves() maps to this key"
   },
   {
-   "key": "GBPAUD.macro_conditional.asia@M5",
+   "key": "NZDJPY.macro_conditional.asia@M5",
    "timeframe": "M5",
    "recorded_forward": {
-    "n": 769,
-    "exp_r": -0.06717999375674137,
-    "forward_t": -1.307,
+    "n": 770,
+    "exp_r": -0.16045550950805992,
+    "forward_t": -3.183,
     "status": "KILL"
    },
    "status": "UNMEASURED",
@@ -197,9 +198,9 @@
    "key": "GBPCAD.macro_conditional.asia@M5",
    "timeframe": "M5",
    "recorded_forward": {
-    "n": 736,
-    "exp_r": -0.16961774632288354,
-    "forward_t": -2.757,
+    "n": 748,
+    "exp_r": -0.16447272660712264,
+    "forward_t": -2.699,
     "status": "KILL"
    },
    "status": "UNMEASURED",
@@ -266,12 +267,12 @@
    "why": "no certified row in shadow_forward.certified_sleeves() maps to this key"
   },
   {
-   "key": "GBPJPY.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_side_mode=revert_ttl_bars=4",
+   "key": "BTCUSD.cross_asset_residual.asia@M5#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_side_mode=revert_ttl_bars=4",
    "timeframe": "M5",
    "recorded_forward": {
     "n": 593,
-    "exp_r": -0.03015737186895934,
-    "forward_t": -0.987,
+    "exp_r": -0.05262797740040839,
+    "forward_t": -1.945,
     "status": "KILL"
    },
    "status": "UNMEASURED",
@@ -290,7 +291,7 @@
    "why": "no certified row in shadow_forward.certified_sleeves() maps to this key"
   },
   {
-   "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
    "timeframe": "H1",
    "recorded_forward": {
     "n": 58,
@@ -300,122 +301,6 @@
    },
    "status": "UNMEASURED",
    "why": "no certified row in shadow_forward.certified_sleeves() maps to this key"
-  },
-  {
-   "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "timeframe": "H1",
-   "recorded_forward": {
-    "n": 57,
-    "exp_r": 0.25349670545460834,
-    "forward_t": 2.967,
-    "status": "ACTIVE"
-   },
-   "symbol": "EURCHF",
-   "family": "formula",
-   "side": "LONG",
-   "forward_boundary": "2026-12-17 01:31:22.933318+00:00",
-   "arms": {
-    "cost_basis": "fill_hour_01_spread",
-    "a": {
-     "backtest": {
-      "n": 1350,
-      "exp_r": 0.2028,
-      "t": 13.93,
-      "sharpe": 6.07
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "a_full": {
-     "backtest": {
-      "n": 1350,
-      "exp_r": 0.2028,
-      "t": 13.94,
-      "sharpe": 6.07
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "gross": {
-     "backtest": {
-      "n": 1350,
-      "exp_r": 0.2669,
-      "t": 18.2,
-      "sharpe": 7.93
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "b": {
-     "backtest": {
-      "n": 1350,
-      "exp_r": 0.2028,
-      "t": 13.93,
-      "sharpe": 6.07
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "b_bar": {
-     "backtest": {
-      "n": 1350,
-      "exp_r": 0.2076,
-      "t": 14.16,
-      "sharpe": 6.16
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "c": {
-     "backtest": {
-      "n": 1350,
-      "exp_r": 0.2027,
-      "t": 14.2,
-      "sharpe": 6.18
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "shadow": {
-     "backtest": {
-      "n": 88,
-      "exp_r": 0.2988,
-      "t": 4.66,
-      "sharpe": 7.88
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    }
-   },
-   "status": "MEASURED"
   },
   {
    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -430,36 +315,12 @@
    "why": "no certified row in shadow_forward.certified_sleeves() maps to this key"
   },
   {
-   "key": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "key": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
    "timeframe": "H1",
    "recorded_forward": {
     "n": 54,
     "exp_r": 0.13979997191751323,
     "forward_t": 1.141,
-    "status": "RETIRED_ORPHAN"
-   },
-   "status": "UNMEASURED",
-   "why": "no certified row in shadow_forward.certified_sleeves() maps to this key"
-  },
-  {
-   "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "timeframe": "H1",
-   "recorded_forward": {
-    "n": 51,
-    "exp_r": 0.28572187034674906,
-    "forward_t": 3.054,
-    "status": "RETIRED_ORPHAN"
-   },
-   "status": "UNMEASURED",
-   "why": "no certified row in shadow_forward.certified_sleeves() maps to this key"
-  },
-  {
-   "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-   "timeframe": "H1",
-   "recorded_forward": {
-    "n": 50,
-    "exp_r": 0.22208732220139663,
-    "forward_t": 2.309,
     "status": "RETIRED_ORPHAN"
    },
    "status": "UNMEASURED",
@@ -478,361 +339,13 @@
    "why": "no certified row in shadow_forward.certified_sleeves() maps to this key"
   },
   {
-   "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-   "timeframe": "H1",
-   "recorded_forward": {
-    "n": 49,
-    "exp_r": 0.27539898535557755,
-    "forward_t": 3.377,
-    "status": "ACTIVE"
-   },
-   "symbol": "CADCHF",
-   "family": "formula",
-   "side": "LONG",
-   "forward_boundary": "2026-12-17 01:31:22.932446+00:00",
-   "arms": {
-    "cost_basis": "fill_hour_01_spread",
-    "a": {
-     "backtest": {
-      "n": 1278,
-      "exp_r": 0.2182,
-      "t": 14.91,
-      "sharpe": 6.62
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "a_full": {
-     "backtest": {
-      "n": 1278,
-      "exp_r": 0.2182,
-      "t": 14.91,
-      "sharpe": 6.62
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "gross": {
-     "backtest": {
-      "n": 1278,
-      "exp_r": 0.2781,
-      "t": 18.98,
-      "sharpe": 8.43
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "b": {
-     "backtest": {
-      "n": 1278,
-      "exp_r": 0.2182,
-      "t": 14.91,
-      "sharpe": 6.62
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "b_bar": {
-     "backtest": {
-      "n": 1278,
-      "exp_r": 0.2213,
-      "t": 14.96,
-      "sharpe": 6.64
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "c": {
-     "backtest": {
-      "n": 1278,
-      "exp_r": 0.2272,
-      "t": 15.33,
-      "sharpe": 6.81
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "shadow": {
-     "backtest": {
-      "n": 88,
-      "exp_r": 0.3717,
-      "t": 6.5,
-      "sharpe": 10.99
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    }
-   },
-   "status": "MEASURED"
-  },
-  {
-   "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "timeframe": "H1",
-   "recorded_forward": {
-    "n": 49,
-    "exp_r": 0.24805516758164195,
-    "forward_t": 2.766,
-    "status": "ACTIVE"
-   },
-   "symbol": "EURCHF",
-   "family": "formula",
-   "side": "LONG",
-   "forward_boundary": "2026-12-17 01:31:22.932483+00:00",
-   "arms": {
-    "cost_basis": "fill_hour_01_spread",
-    "a": {
-     "backtest": {
-      "n": 1336,
-      "exp_r": 0.2053,
-      "t": 14.04,
-      "sharpe": 6.1
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "a_full": {
-     "backtest": {
-      "n": 1336,
-      "exp_r": 0.2053,
-      "t": 14.04,
-      "sharpe": 6.1
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "gross": {
-     "backtest": {
-      "n": 1336,
-      "exp_r": 0.2693,
-      "t": 18.29,
-      "sharpe": 7.94
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "b": {
-     "backtest": {
-      "n": 1336,
-      "exp_r": 0.2053,
-      "t": 14.04,
-      "sharpe": 6.1
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "b_bar": {
-     "backtest": {
-      "n": 1336,
-      "exp_r": 0.2118,
-      "t": 14.41,
-      "sharpe": 6.26
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "c": {
-     "backtest": {
-      "n": 1336,
-      "exp_r": 0.2052,
-      "t": 14.32,
-      "sharpe": 6.22
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "shadow": {
-     "backtest": {
-      "n": 88,
-      "exp_r": 0.2988,
-      "t": 4.66,
-      "sharpe": 7.88
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    }
-   },
-   "status": "MEASURED"
-  },
-  {
-   "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "timeframe": "H1",
-   "recorded_forward": {
-    "n": 46,
-    "exp_r": 0.22144524862687365,
-    "forward_t": 2.753,
-    "status": "ACTIVE"
-   },
-   "symbol": "CADCHF",
-   "family": "formula",
-   "side": "LONG",
-   "forward_boundary": "2026-12-17 01:31:22.932450+00:00",
-   "arms": {
-    "cost_basis": "fill_hour_01_spread",
-    "a": {
-     "backtest": {
-      "n": 1499,
-      "exp_r": 0.209,
-      "t": 15.78,
-      "sharpe": 6.47
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "a_full": {
-     "backtest": {
-      "n": 1499,
-      "exp_r": 0.209,
-      "t": 15.78,
-      "sharpe": 6.47
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "gross": {
-     "backtest": {
-      "n": 1499,
-      "exp_r": 0.2677,
-      "t": 20.15,
-      "sharpe": 8.26
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "b": {
-     "backtest": {
-      "n": 1499,
-      "exp_r": 0.209,
-      "t": 15.78,
-      "sharpe": 6.47
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "b_bar": {
-     "backtest": {
-      "n": 1499,
-      "exp_r": 0.2129,
-      "t": 15.99,
-      "sharpe": 6.56
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "c": {
-     "backtest": {
-      "n": 1499,
-      "exp_r": 0.217,
-      "t": 16.19,
-      "sharpe": 6.64
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    },
-    "shadow": {
-     "backtest": {
-      "n": 84,
-      "exp_r": 0.3439,
-      "t": 5.95,
-      "sharpe": 10.3
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
-    }
-   },
-   "status": "MEASURED"
-  },
-  {
    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
    "timeframe": "H1",
    "recorded_forward": {
     "n": 40,
     "exp_r": 0.1487984557788969,
     "forward_t": 1.579,
-    "status": "ACTIVE"
+    "status": "BLOCKED_SLEEVE_ERROR"
    },
    "symbol": "EURCHF",
    "family": "formula",
@@ -925,18 +438,8 @@
      }
     },
     "shadow": {
-     "backtest": {
-      "n": 88,
-      "exp_r": 0.2988,
-      "t": 4.66,
-      "sharpe": 7.88
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
+     "status": "UNMEASURED",
+     "why": "no bars from the forward source"
     }
    },
    "status": "MEASURED"
@@ -948,7 +451,7 @@
     "n": 40,
     "exp_r": 0.20033359536851228,
     "forward_t": 2.443,
-    "status": "ACTIVE"
+    "status": "BLOCKED_SLEEVE_ERROR"
    },
    "symbol": "EURCHF",
    "family": "formula",
@@ -1041,18 +544,8 @@
      }
     },
     "shadow": {
-     "backtest": {
-      "n": 89,
-      "exp_r": 0.3027,
-      "t": 5.72,
-      "sharpe": 9.63
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
+     "status": "UNMEASURED",
+     "why": "no bars from the forward source"
     }
    },
    "status": "MEASURED"
@@ -1082,132 +575,110 @@
    "why": "no certified row in shadow_forward.certified_sleeves() maps to this key"
   },
   {
-   "key": "EURCHF.spread_state.asia#session=asia",
+   "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
    "timeframe": "H1",
    "recorded_forward": {
-    "n": 33,
-    "exp_r": 0.3507118975352902,
-    "forward_t": 3.336,
-    "status": "ACTIVE"
+    "n": 37,
+    "exp_r": 0.03465012668148906,
+    "forward_t": 0.475,
+    "status": "PROMOTION CANDIDATE"
    },
-   "symbol": "EURCHF",
-   "family": "spread_state",
+   "symbol": "NZDCAD",
+   "family": "formula",
    "side": "LONG",
-   "forward_boundary": "2026-12-17 01:31:22.932523+00:00",
+   "forward_boundary": "2026-12-03 00:57:34.300195+00:00",
    "arms": {
-    "cost_basis": "fill_hour_01_spread",
+    "cost_basis": "fill_hour_04_spread",
     "a": {
      "backtest": {
-      "n": 856,
-      "exp_r": 0.2488,
-      "t": 13.68,
-      "sharpe": 7.45
+      "n": 2531,
+      "exp_r": 0.0626,
+      "t": 8.9,
+      "sharpe": 5.16
      },
      "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
+      "n": 34,
+      "exp_r": 0.0304,
+      "t": 0.39,
+      "sharpe": 1.73
      }
     },
     "a_full": {
      "backtest": {
-      "n": 856,
-      "exp_r": 0.2474,
-      "t": 13.61,
-      "sharpe": 7.41
+      "n": 2531,
+      "exp_r": 0.0626,
+      "t": 8.9,
+      "sharpe": 5.16
      },
      "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
+      "n": 34,
+      "exp_r": 0.0304,
+      "t": 0.39,
+      "sharpe": 1.73
      }
     },
     "gross": {
      "backtest": {
-      "n": 857,
-      "exp_r": 0.3125,
-      "t": 16.97,
-      "sharpe": 9.29
+      "n": 2531,
+      "exp_r": 0.0995,
+      "t": 14.11,
+      "sharpe": 8.19
      },
      "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
+      "n": 34,
+      "exp_r": 0.0749,
+      "t": 0.94,
+      "sharpe": 4.32
      }
     },
     "b": {
      "backtest": {
-      "n": 856,
-      "exp_r": 0.2488,
-      "t": 13.68,
-      "sharpe": 7.45
+      "n": 2531,
+      "exp_r": 0.0626,
+      "t": 8.9,
+      "sharpe": 5.16
      },
      "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
+      "n": 34,
+      "exp_r": 0.0304,
+      "t": 0.39,
+      "sharpe": 1.73
      }
     },
     "b_bar": {
      "backtest": {
-      "n": 856,
-      "exp_r": 0.1975,
-      "t": 10.22,
-      "sharpe": 5.59
+      "n": 2531,
+      "exp_r": 0.0549,
+      "t": 7.68,
+      "sharpe": 4.22
      },
      "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
+      "n": 34,
+      "exp_r": 0.0307,
+      "t": 0.39,
+      "sharpe": 1.75
      }
     },
     "c": {
      "backtest": {
-      "n": 856,
-      "exp_r": 0.2663,
-      "t": 14.57,
-      "sharpe": 7.94
+      "n": 2533,
+      "exp_r": 0.0558,
+      "t": 8.27,
+      "sharpe": 4.77
      },
      "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
+      "n": 33,
+      "exp_r": 0.0059,
+      "t": 0.07,
+      "sharpe": 0.3
      }
     },
     "shadow": {
-     "backtest": {
-      "n": 57,
-      "exp_r": 0.4225,
-      "t": 5.52,
-      "sharpe": 11.95
-     },
-     "forward": {
-      "n": 0,
-      "exp_r": null,
-      "t": null,
-      "sharpe": null
-     }
+     "status": "UNMEASURED",
+     "why": "no bars from the forward source"
     }
    },
    "status": "MEASURED"
-  },
-  {
-   "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-   "timeframe": "H1",
-   "recorded_forward": {
-    "n": 31,
-    "exp_r": 0.02988372847508239,
-    "forward_t": 0.348,
-    "status": "RETIRED_ORPHAN"
-   },
-   "status": "UNMEASURED",
-   "why": "no certified row in shadow_forward.certified_sleeves() maps to this key"
   },
   {
    "key": "EURCHF.spread_state.asia#hold_bars=4_min_move_atr=0.5_mode=spike_reversion_spike_pct=0.95",
@@ -1244,6 +715,560 @@
    },
    "status": "UNMEASURED",
    "why": "no certified row in shadow_forward.certified_sleeves() maps to this key"
+  },
+  {
+   "key": "CADCHF.overnight_gap_decay.asia#session=overlap",
+   "timeframe": "H1",
+   "recorded_forward": {
+    "n": 25,
+    "exp_r": 0.5304452427793991,
+    "forward_t": 6.046,
+    "status": "RETIRED_ORPHAN"
+   },
+   "status": "UNMEASURED",
+   "why": "no certified row in shadow_forward.certified_sleeves() maps to this key"
+  },
+  {
+   "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "timeframe": "H1",
+   "recorded_forward": {
+    "n": 25,
+    "exp_r": 0.039446004429460675,
+    "forward_t": 0.377,
+    "status": "RETIRED_ORPHAN"
+   },
+   "status": "UNMEASURED",
+   "why": "no certified row in shadow_forward.certified_sleeves() maps to this key"
+  },
+  {
+   "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['delta', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "timeframe": "H1",
+   "recorded_forward": {
+    "n": 25,
+    "exp_r": 0.005316659832726115,
+    "forward_t": 0.057,
+    "status": "PROMOTION CANDIDATE"
+   },
+   "symbol": "NZDCAD",
+   "family": "formula",
+   "side": "LONG",
+   "forward_boundary": "2026-12-03 00:57:34.309394+00:00",
+   "arms": {
+    "cost_basis": "fill_hour_04_spread",
+    "a": {
+     "backtest": {
+      "n": 2104,
+      "exp_r": 0.0563,
+      "t": 7.3,
+      "sharpe": 4.56
+     },
+     "forward": {
+      "n": 22,
+      "exp_r": -0.0053,
+      "t": -0.05,
+      "sharpe": -0.24
+     }
+    },
+    "a_full": {
+     "backtest": {
+      "n": 2104,
+      "exp_r": 0.0563,
+      "t": 7.3,
+      "sharpe": 4.56
+     },
+     "forward": {
+      "n": 22,
+      "exp_r": -0.0053,
+      "t": -0.05,
+      "sharpe": -0.24
+     }
+    },
+    "gross": {
+     "backtest": {
+      "n": 2104,
+      "exp_r": 0.0927,
+      "t": 11.98,
+      "sharpe": 7.43
+     },
+     "forward": {
+      "n": 22,
+      "exp_r": 0.0384,
+      "t": 0.37,
+      "sharpe": 1.78
+     }
+    },
+    "b": {
+     "backtest": {
+      "n": 2104,
+      "exp_r": 0.0563,
+      "t": 7.3,
+      "sharpe": 4.56
+     },
+     "forward": {
+      "n": 22,
+      "exp_r": -0.0053,
+      "t": -0.05,
+      "sharpe": -0.24
+     }
+    },
+    "b_bar": {
+     "backtest": {
+      "n": 2104,
+      "exp_r": 0.0476,
+      "t": 6.01,
+      "sharpe": 3.63
+     },
+     "forward": {
+      "n": 22,
+      "exp_r": -0.0051,
+      "t": -0.05,
+      "sharpe": -0.23
+     }
+    },
+    "c": {
+     "backtest": {
+      "n": 2105,
+      "exp_r": 0.0504,
+      "t": 6.82,
+      "sharpe": 4.24
+     },
+     "forward": {
+      "n": 21,
+      "exp_r": -0.0374,
+      "t": -0.35,
+      "sharpe": -1.48
+     }
+    },
+    "shadow": {
+     "status": "UNMEASURED",
+     "why": "no bars from the forward source"
+    }
+   },
+   "status": "MEASURED"
+  },
+  {
+   "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "timeframe": "H1",
+   "recorded_forward": {
+    "n": 25,
+    "exp_r": 0.014287308264144009,
+    "forward_t": 0.141,
+    "status": "IDENTITY_BROKEN"
+   },
+   "symbol": "NZDCAD",
+   "family": "formula",
+   "side": "LONG",
+   "forward_boundary": "2026-12-05 21:37:25+00:00",
+   "arms": {
+    "cost_basis": "fill_hour_04_spread",
+    "a": {
+     "backtest": {
+      "n": 2517,
+      "exp_r": 0.0645,
+      "t": 9.15,
+      "sharpe": 5.32
+     },
+     "forward": {
+      "n": 28,
+      "exp_r": 0.0165,
+      "t": 0.18,
+      "sharpe": 0.89
+     }
+    },
+    "a_full": {
+     "backtest": {
+      "n": 2517,
+      "exp_r": 0.0645,
+      "t": 9.15,
+      "sharpe": 5.32
+     },
+     "forward": {
+      "n": 28,
+      "exp_r": 0.0165,
+      "t": 0.18,
+      "sharpe": 0.89
+     }
+    },
+    "gross": {
+     "backtest": {
+      "n": 2517,
+      "exp_r": 0.1015,
+      "t": 14.35,
+      "sharpe": 8.36
+     },
+     "forward": {
+      "n": 28,
+      "exp_r": 0.0601,
+      "t": 0.66,
+      "sharpe": 3.26
+     }
+    },
+    "b": {
+     "backtest": {
+      "n": 2517,
+      "exp_r": 0.0645,
+      "t": 9.15,
+      "sharpe": 5.32
+     },
+     "forward": {
+      "n": 28,
+      "exp_r": 0.0165,
+      "t": 0.18,
+      "sharpe": 0.89
+     }
+    },
+    "b_bar": {
+     "backtest": {
+      "n": 2517,
+      "exp_r": 0.0603,
+      "t": 8.51,
+      "sharpe": 4.88
+     },
+     "forward": {
+      "n": 28,
+      "exp_r": 0.0169,
+      "t": 0.19,
+      "sharpe": 0.91
+     }
+    },
+    "c": {
+     "backtest": {
+      "n": 2517,
+      "exp_r": 0.0574,
+      "t": 8.51,
+      "sharpe": 4.93
+     },
+     "forward": {
+      "n": 28,
+      "exp_r": -0.0001,
+      "t": -0.0,
+      "sharpe": -0.01
+     }
+    },
+    "shadow": {
+     "status": "UNMEASURED",
+     "why": "no bars from the forward source"
+    }
+   },
+   "status": "MEASURED"
+  },
+  {
+   "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "timeframe": "H1",
+   "recorded_forward": {
+    "n": 24,
+    "exp_r": 0.04089719469064627,
+    "forward_t": 1.421,
+    "status": "PROMOTION CANDIDATE"
+   },
+   "symbol": "GBPCAD",
+   "family": "formula",
+   "side": "LONG",
+   "forward_boundary": "2026-12-03 00:57:34.285947+00:00",
+   "arms": {
+    "cost_basis": "fill_hour_01_spread",
+    "a": {
+     "backtest": {
+      "n": 2833,
+      "exp_r": 0.0354,
+      "t": 8.66,
+      "sharpe": 3.89
+     },
+     "forward": {
+      "n": 22,
+      "exp_r": 0.0161,
+      "t": 0.52,
+      "sharpe": 2.48
+     }
+    },
+    "a_full": {
+     "backtest": {
+      "n": 2833,
+      "exp_r": 0.0354,
+      "t": 8.66,
+      "sharpe": 3.89
+     },
+     "forward": {
+      "n": 22,
+      "exp_r": 0.0161,
+      "t": 0.52,
+      "sharpe": 2.48
+     }
+    },
+    "gross": {
+     "backtest": {
+      "n": 2833,
+      "exp_r": 0.0751,
+      "t": 18.22,
+      "sharpe": 8.18
+     },
+     "forward": {
+      "n": 22,
+      "exp_r": 0.062,
+      "t": 2.0,
+      "sharpe": 9.68
+     }
+    },
+    "b": {
+     "backtest": {
+      "n": 2833,
+      "exp_r": 0.0354,
+      "t": 8.66,
+      "sharpe": 3.89
+     },
+     "forward": {
+      "n": 22,
+      "exp_r": 0.0161,
+      "t": 0.52,
+      "sharpe": 2.48
+     }
+    },
+    "b_bar": {
+     "backtest": {
+      "n": 2833,
+      "exp_r": 0.0392,
+      "t": 9.42,
+      "sharpe": 4.15
+     },
+     "forward": {
+      "n": 22,
+      "exp_r": 0.0197,
+      "t": 0.62,
+      "sharpe": 2.99
+     }
+    },
+    "c": {
+     "backtest": {
+      "n": 2834,
+      "exp_r": 0.0303,
+      "t": 7.81,
+      "sharpe": 3.51
+     },
+     "forward": {
+      "n": 21,
+      "exp_r": -0.0063,
+      "t": -0.22,
+      "sharpe": -0.97
+     }
+    },
+    "shadow": {
+     "status": "UNMEASURED",
+     "why": "no bars from the forward source"
+    }
+   },
+   "status": "MEASURED"
+  },
+  {
+   "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "timeframe": "H1",
+   "recorded_forward": {
+    "n": 24,
+    "exp_r": 0.0006882944239133566,
+    "forward_t": 0.016,
+    "status": "PROMOTION CANDIDATE"
+   },
+   "symbol": "GBPCAD",
+   "family": "formula",
+   "side": "LONG",
+   "forward_boundary": "2026-12-03 00:57:34.300501+00:00",
+   "arms": {
+    "cost_basis": "fill_hour_01_spread",
+    "a": {
+     "backtest": {
+      "n": 2818,
+      "exp_r": 0.0357,
+      "t": 7.11,
+      "sharpe": 3.17
+     },
+     "forward": {
+      "n": 22,
+      "exp_r": -0.0219,
+      "t": -0.47,
+      "sharpe": -2.07
+     }
+    },
+    "a_full": {
+     "backtest": {
+      "n": 2818,
+      "exp_r": 0.0357,
+      "t": 7.12,
+      "sharpe": 3.17
+     },
+     "forward": {
+      "n": 22,
+      "exp_r": -0.0219,
+      "t": -0.47,
+      "sharpe": -2.07
+     }
+    },
+    "gross": {
+     "backtest": {
+      "n": 2818,
+      "exp_r": 0.0753,
+      "t": 14.91,
+      "sharpe": 6.64
+     },
+     "forward": {
+      "n": 22,
+      "exp_r": 0.0241,
+      "t": 0.52,
+      "sharpe": 2.29
+     }
+    },
+    "b": {
+     "backtest": {
+      "n": 2818,
+      "exp_r": 0.0357,
+      "t": 7.11,
+      "sharpe": 3.17
+     },
+     "forward": {
+      "n": 22,
+      "exp_r": -0.0219,
+      "t": -0.47,
+      "sharpe": -2.07
+     }
+    },
+    "b_bar": {
+     "backtest": {
+      "n": 2818,
+      "exp_r": 0.0405,
+      "t": 8.06,
+      "sharpe": 3.56
+     },
+     "forward": {
+      "n": 22,
+      "exp_r": -0.0183,
+      "t": -0.39,
+      "sharpe": -1.73
+     }
+    },
+    "c": {
+     "backtest": {
+      "n": 2819,
+      "exp_r": 0.0303,
+      "t": 6.27,
+      "sharpe": 2.79
+     },
+     "forward": {
+      "n": 21,
+      "exp_r": -0.0279,
+      "t": -0.58,
+      "sharpe": -2.26
+     }
+    },
+    "shadow": {
+     "status": "UNMEASURED",
+     "why": "no bars from the forward source"
+    }
+   },
+   "status": "MEASURED"
+  },
+  {
+   "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "timeframe": "H1",
+   "recorded_forward": {
+    "n": 24,
+    "exp_r": 0.03935681232733015,
+    "forward_t": 1.45,
+    "status": "PROMOTION CANDIDATE"
+   },
+   "symbol": "GBPCAD",
+   "family": "formula",
+   "side": "LONG",
+   "forward_boundary": "2026-12-03 00:57:34.300865+00:00",
+   "arms": {
+    "cost_basis": "fill_hour_01_spread",
+    "a": {
+     "backtest": {
+      "n": 2817,
+      "exp_r": 0.0315,
+      "t": 7.54,
+      "sharpe": 3.52
+     },
+     "forward": {
+      "n": 22,
+      "exp_r": 0.014,
+      "t": 0.48,
+      "sharpe": 2.92
+     }
+    },
+    "a_full": {
+     "backtest": {
+      "n": 2817,
+      "exp_r": 0.0315,
+      "t": 7.55,
+      "sharpe": 3.52
+     },
+     "forward": {
+      "n": 22,
+      "exp_r": 0.014,
+      "t": 0.48,
+      "sharpe": 2.92
+     }
+    },
+    "gross": {
+     "backtest": {
+      "n": 2817,
+      "exp_r": 0.0713,
+      "t": 16.94,
+      "sharpe": 7.87
+     },
+     "forward": {
+      "n": 22,
+      "exp_r": 0.0602,
+      "t": 2.07,
+      "sharpe": 12.97
+     }
+    },
+    "b": {
+     "backtest": {
+      "n": 2817,
+      "exp_r": 0.0315,
+      "t": 7.54,
+      "sharpe": 3.52
+     },
+     "forward": {
+      "n": 22,
+      "exp_r": 0.014,
+      "t": 0.48,
+      "sharpe": 2.92
+     }
+    },
+    "b_bar": {
+     "backtest": {
+      "n": 2817,
+      "exp_r": 0.0354,
+      "t": 8.4,
+      "sharpe": 3.86
+     },
+     "forward": {
+      "n": 22,
+      "exp_r": 0.0177,
+      "t": 0.59,
+      "sharpe": 3.57
+     }
+    },
+    "c": {
+     "backtest": {
+      "n": 2818,
+      "exp_r": 0.0264,
+      "t": 6.64,
+      "sharpe": 3.05
+     },
+     "forward": {
+      "n": 21,
+      "exp_r": -0.0087,
+      "t": -0.33,
+      "sharpe": -1.93
+     }
+    },
+    "shadow": {
+     "status": "UNMEASURED",
+     "why": "no bars from the forward source"
+    }
+   },
+   "status": "MEASURED"
   }
  ]
 }
