@@ -65,7 +65,7 @@
   "commodities": {
    "coverage_floor": 23.859,
    "coverage_pct": 26.327,
-   "live_coverage_pct": 8.48,
+   "live_coverage_pct": 6.237,
    "mass_atr": 9112.241,
    "n_moves": 2059,
    "stale": true,
@@ -313,7 +313,7 @@
   "forex_cross": {
    "coverage_floor": 36.3609,
    "coverage_pct": 40.401,
-   "live_coverage_pct": 1.001,
+   "live_coverage_pct": 3.067,
    "mass_atr": 16066.412,
    "n_moves": 3530,
    "stale": true,
@@ -375,7 +375,7 @@
   "forex_usd": {
    "coverage_floor": 13.5387,
    "coverage_pct": 14.873,
-   "live_coverage_pct": 4.076,
+   "live_coverage_pct": 0.0,
    "mass_atr": 6841.05,
    "n_moves": 1433,
    "stale": true,
@@ -563,7 +563,7 @@
   "asia": {
    "coverage_floor": 9.0603,
    "coverage_pct": 10.063,
-   "live_coverage_pct": 0.617,
+   "live_coverage_pct": 0.924,
    "mass_atr": 17706.1,
    "n_moves": 3943,
    "stale": true,
@@ -635,7 +635,7 @@
   "london": {
    "coverage_floor": 14.1462,
    "coverage_pct": 15.718,
-   "live_coverage_pct": 1.536,
+   "live_coverage_pct": 1.078,
    "mass_atr": 22530.581,
    "n_moves": 4775,
    "stale": true,
@@ -707,7 +707,7 @@
   "ny": {
    "coverage_floor": 3.6126,
    "coverage_pct": 4.014,
-   "live_coverage_pct": 0.39,
+   "live_coverage_pct": 0.313,
    "mass_atr": 56253.054,
    "n_moves": 11434,
    "stale": true,
@@ -779,7 +779,7 @@
   "overlap": {
    "coverage_floor": 15.4539,
    "coverage_pct": 17.152,
-   "live_coverage_pct": 2.232,
+   "live_coverage_pct": 1.982,
    "mass_atr": 23519.649,
    "n_moves": 5118,
    "stale": true,
@@ -2001,7 +2001,7 @@
    "coverage_pct": 32.685,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 27.164,
    "mass_atr": 660.732,
    "n_moves": 149,
    "stale": true,
@@ -8094,7 +8094,7 @@
    "coverage_pct": 40.021,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 27.914,
    "mass_atr": 546.229,
    "n_moves": 120,
    "stale": true,
@@ -11139,7 +11139,7 @@
    "coverage_pct": 25.856,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 25.856,
+   "live_coverage_pct": 0.0,
    "mass_atr": 1078.408,
    "n_moves": 223,
    "stale": true,
@@ -12043,7 +12043,7 @@
    "coverage_pct": 61.472,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 24.735,
+   "live_coverage_pct": 0.0,
    "mass_atr": 826.17,
    "n_moves": 190,
    "stale": true,
@@ -12859,7 +12859,7 @@
   "H1": {
    "coverage_floor": 9.846,
    "coverage_pct": 10.94,
-   "live_coverage_pct": 1.151,
+   "live_coverage_pct": 0.995,
    "mass_atr": 96944.175,
    "n_moves": 20264,
    "stale": true,
@@ -13260,7 +13260,7 @@
   "session_open_close": {
    "coverage_floor": 16.6185,
    "coverage_pct": 18.317,
-   "live_coverage_pct": 2.522,
+   "live_coverage_pct": 2.095,
    "mass_atr": 35477.898,
    "n_moves": 7661,
    "stale": true,
@@ -13397,7 +13397,7 @@
    "H4": 6
   }
  },
- "elapsed_s": 5.87,
+ "elapsed_s": 12.7,
  "gap_targets": {
   "classes": [
    {
@@ -14427,7 +14427,7 @@
   ],
   "rule": "hunt a GENERAL mechanism of this type on this symbol / class and timeframe; no move, date or price is given on purpose -- the judge and forward clocks decide, every trial is charged"
  },
- "generated_at": "2026-12-17T21:46:14+00:00",
+ "generated_at": "2026-12-18T00:49:18+00:00",
  "inputs": {
   "certificates": "READ",
   "family_map": "READ",
@@ -14503,7 +14503,7 @@
  "summary": {
   "deferred_by_budget": 0,
   "desk_coverage_pct": 9.296,
-  "n_edges": 19757,
+  "n_edges": 19763,
   "relabelled_this_pass": 0,
   "symbols_measured": 190,
   "symbols_set_aside": {
@@ -14519,22 +14519,22 @@
   "dav_range_filter_adx": 1,
   "dav_supertrend_trail": 1,
   "dow_effect": 1,
-  "ensemble": 17,
-  "entry_conditioned": 467,
+  "ensemble": 16,
+  "entry_conditioned": 446,
   "exit_operated": 13,
   "exogenous_conditioner": 1,
-  "formula": 14338,
+  "formula": 14362,
   "gotobi_tokyo_fix": 2,
-  "joint_genome": 98,
+  "joint_genome": 97,
   "lead_lag": 2,
   "macro_conditional": 44,
-  "mass_screen_clock": 282,
+  "mass_screen_clock": 280,
   "mass_screen_cond": 18,
   "mass_screen_lead": 6,
   "mass_screen_thresh": 3,
   "spread_state": 44,
   "style_premia": 2,
-  "triangle": 17,
+  "triangle": 18,
   "turn_of_month": 2
  },
  "unmapped_on_purpose": {
