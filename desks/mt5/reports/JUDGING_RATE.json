@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T21:09:57+00:00",
+ "at": "2026-12-18T22:04:20+00:00",
  "status": "MEASURED",
  "verdicts": {
   "status": "MEASURED",
@@ -9,24 +9,24 @@
   "counts": {
    "1h": 0,
    "24h": 36325,
-   "7d": 476967
+   "7d": 456423
   },
   "count_basis": "changed verdict events; unchanged retests do not append",
   "first_terminal_counts": {
    "1h": 0,
    "24h": 10731,
-   "7d": 182196
+   "7d": 177135
   },
   "first_terminal_cells": 1344940,
   "first_terminal_per_hour": {
    "1h": 0.0,
    "24h": 447.125,
-   "7d": 1084.5
+   "7d": 1054.375
   },
   "per_hour": {
    "1h": 0.0,
    "24h": 1513.542,
-   "7d": 2839.089
+   "7d": 2716.804
   },
   "resumed_from_row": 3112018,
   "checkpoint": "saved",
@@ -113,11 +113,11 @@
   "status": "MEASURED",
   "counts": {
    "24h": 0,
-   "7d": 271895
+   "7d": 271765
   },
   "per_hour": {
    "24h": 0.0,
-   "7d": 1618.423
+   "7d": 1617.649
   }
  },
  "verdicts_per_hour": 1513.542,
@@ -131,20 +131,20 @@
  "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
  "eta_to_drain": {
   "status": "UNMEASURED",
-  "why": "JUDGE_COVERAGE.json: stale: 72.8h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
+  "why": "JUDGE_COVERAGE.json: stale: 73.7h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
   "missing_inputs": [
    "JUDGE_COVERAGE.json",
    "GAUNTLET_BACKPRESSURE.json"
   ],
-  "unmeasured_readings": 73,
+  "unmeasured_readings": 74,
   "unmeasured_since": "2026-12-15T22:28:52+00:00"
  },
- "workers_planned": 9,
+ "workers_planned": 18,
  "workers_last_sweep": "UNMEASURED",
  "cores_basis": "fixed_reservation",
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-18T21:08:39+00:00",
-  "pid": 41308
+  "started_at": "2026-12-18T22:03:48+00:00",
+  "pid": 33500
  }
 }
