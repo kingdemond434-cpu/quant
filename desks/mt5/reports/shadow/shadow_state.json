@@ -1,6 +1,6 @@
 {
   "last_run": "2026-12-18",
-  "updated_at": "2026-12-18T11:31:26+00:00",
+  "updated_at": "2026-12-18T11:49:46+00:00",
   "configured_sleeves": 7612,
   "gate_blocked_sleeves": 0,
   "retired_clocks": {
@@ -100466,108 +100466,98 @@
     "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "engine_pass": {
-    "started_at": "2026-12-18T11:21:19+00:00",
-    "rows_reached": 329,
+    "started_at": "2026-12-18T11:47:12+00:00",
+    "rows_reached": 41,
     "rows": 7612,
     "complete": false,
-    "budget_s": 600.0,
-    "budget_exhausted": true,
-    "finished_at": "2026-12-18T11:31:26+00:00",
     "profile": {
-      "seconds": 629.1,
-      "rows_timed": 329,
+      "seconds": 194.0,
+      "rows_timed": 41,
       "phase_seconds": {
-        "backtest": 32.4,
-        "fetch": 9.3,
-        "resolve": 0.2,
-        "signals": 101.7
+        "backtest": 3.2,
+        "fetch": 2.0,
+        "resolve": 6.5,
+        "signals": 37.2
       },
       "phase_calls": {
-        "backtest": 285,
-        "fetch": 23,
-        "resolve": 329,
-        "signals": 328
+        "backtest": 38,
+        "fetch": 8,
+        "resolve": 41,
+        "signals": 41
       },
-      "reused": {
-        "backtest": 1,
-        "signals": 1
-      },
+      "reused": {},
       "family_seconds": {
-        "formula": 563.0,
-        "clock_transition": 10.6,
-        "entry_conditioned": 10.1,
-        "conditioning_model": 6.4,
-        "relative_value": 3.5,
-        "jump": 2.0,
-        "mass_screen_clock": 1.5
+        "formula": 111.3,
+        "ensemble": 21.2,
+        "entry_conditioned": 3.2,
+        "overnight_gap_decay": 1.7,
+        "clock_transition": 1.2
       },
       "chart_seconds": {
-        "H1": 266.3,
-        "M30": 250.7,
-        "M15": 55.8,
-        "H4": 21.5,
-        "M5": 2.7
+        "H1": 134.1,
+        "M30": 4.0,
+        "M15": 0.4
       },
       "slowest_rows": [
         {
-          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 29.14
+          "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+          "seconds": 23.54
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 27.38
+          "key": "NZDCHF.ensemble.asia#hold_bars=12_members=[{'symbol': 'CHFJPY', 'family': 'entry_conditioned', 'params': {'base_family': 'clock_transition', 'base_params': {'hold_bars': 2, 'label': 'tokyo_open', 'lead_bars': 2, 'mode': 'out_of', 'side': 1, 'stamp_hour': 0, 'timeframe': 'M30'}, 'cond_lookback_d': 5, 'cond_sign': -1, 'cond_symbol': 'USDJPY', 'symbol': 'CHFJPY'}, 'cell': 'CHFJPY.entry_conditioned.p=8ba6e6486cb208ec', 'sharpe': 0.0371}, {'symbol': 'CHFJPY', 'family': 'clock_transition', 'params': {'hold_bars': 2, 'label': 'tokyo_open', 'lead_bars': 2, 'mode': 'out_of', 'session': 'asia', 'side': 1, 'stamp_hour': 0}, 'cell': 'CHFJPY.clock_transition.p=2c78693e5ddc2632', 'sharpe': 0.027}, {'symbol': 'CHFJPY', 'family': 'clock_transition', 'params': {'hold_bars': 2, 'label': 'broker_rollover', 'lead_bars': 2, 'mode': 'out_of', 'session': 'asia', 'side': 1, 'stamp_hour': 0}, 'cell': 'CHFJPY.clock_transition.p=c6e30bbd4abefa53', 'sharpe': 0.027}, {'symbol': 'CHFJPY', 'family': 'clock_transition', 'params': {'hold_bars': 2, 'label': 'broker_rollover', 'lead_bars': 2, 'mode': 'out_of', 'side': 1, 'stamp_hour': 0}, 'cell': 'CHFJPY.clock_transition.p=7f79288b204e4928', 'sharpe': 0.027}, {'symbol': 'CHFJPY', 'family': 'clock_transition', 'params': {'hold_bars': 2, 'label': 'tokyo_open', 'lead_bars': 2, 'mode': 'out_of', 'side': 1, 'stamp_hour': 0}, 'cell': 'CHFJPY.clock_transition.p=27f6de7869c87e1e', 'sharpe': 0.027}, {'symbol': 'CHFJPY', 'family': 'clock_transition', 'params': {'hold_bars': 2, 'label': 'tokyo_open', 'lead_bars': 2, 'mode': 'out_of', 'side': 1, 'stamp_hour': 0, 'timeframe': 'H1'}, 'cell': 'CHFJPY.clock_transition.p=21c6e6953fcfa711', 'sharpe': 0.027}, {'symbol': 'CHFJPY', 'family': 'clock_transition', 'params': {'hold_bars': 2, 'label': 'broker_rollover', 'lead_bars': 2, 'mode': 'out_of', 'side': 1, 'stamp_hour': 0, 'timeframe': 'H1'}, 'cell': 'CHFJPY.clock_transition.p=647b33c18cb3d33e', 'sharpe': 0.027}, {'symbol': 'CHFJPY', 'family': 'entry_conditioned', 'params': {'base_family': 'clock_transition', 'base_params': {'hold_bars': 2, 'label': 'tokyo_open', 'lead_bars': 2, 'mode': 'out_of', 'side': 1, 'stamp_hour': 0, 'timeframe': 'M30'}, 'dows': [0], 'symbol': 'CHFJPY'}, 'cell': 'CHFJPY.entry_conditioned.p=e2506e8f9f29d7fb', 'sharpe': 0.0115}]_session=asia_threshold=0.5_weights=[0.256022, 0.103144, 0.103144, 0.103144, 0.103144, 0.103144, 0.103144, 0.125112]",
+          "seconds": 21.19
         },
         {
-          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 17.86
+          "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 14.7
         },
         {
-          "key": "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 17.45
+          "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 9.94
         },
         {
-          "key": "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 16.46
+          "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 9.59
         },
         {
-          "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 12.47
+          "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 8.19
         },
         {
-          "key": "NZDJPY.formula.asia@H4#atr_n=20_entry_z=1.5_expr=['neg', 'activity']_hold_bars=1_norm=240_rr=1.5_session=ny_side_mode=follow_stop_atr=2.0",
-          "seconds": 11.32
+          "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+          "seconds": 7.15
         },
         {
-          "key": "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 11.22
+          "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 6.73
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 11.16
+          "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 3.65
         },
         {
-          "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 11.15
+          "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+          "seconds": 3.19
         },
         {
-          "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 10.87
+          "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+          "seconds": 3.01
         },
         {
-          "key": "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 10.51
+          "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 2.9
         },
         {
-          "key": "NZDJPY.formula.asia@H4#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=ny_side_mode=fade_stop_atr=2.0",
-          "seconds": 10.22
+          "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 2.47
         },
         {
-          "key": "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 9.8
+          "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 2.18
         },
         {
-          "key": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=6_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 9.6
+          "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+          "seconds": 1.73
         }
       ]
     }
@@ -100620,12 +100610,12 @@
     "runtime_contract": "contract-d65ab4faccecc78a",
     "forward_start": "2026-12-17T06:07:52.928972+00:00",
     "exp_r": 0.0,
-    "days_active": 0,
+    "days_active": 1,
     "n_historical": 19,
     "broker_offset_h": 0.0,
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 6.0->3.0000000000000004 spread per lot; round-trip charge 5.0977->3.5684 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "fd3afb8f70cb61d54b6c",
-    "last_attempt_at": "2026-12-17T11:22:16+00:00",
+    "last_attempt_at": "2026-12-18T11:49:22+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -100642,7 +100632,7 @@
     "e_status": "UNMEASURED: 0/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:22:16+00:00"
+      "at": "2026-12-18T11:49:22+00:00"
     },
     "last_error_seen_at": "2026-11-20T12:28:31+00:00",
     "last_error_cleared": "OSError: [Errno 28] No space left on device",
@@ -100681,7 +100671,7 @@
       "recorded_not_derived": 0,
       "unordered": 0
     },
-    "promotion_authority": false,
+    "promotion_authority": true,
     "promotion_hold_since": "2026-12-17T11:22:16+00:00",
     "promotion_hold_certificate": "external.AUDNZD.overnight_gap_decay.p=0dfa3f66cade1630"
   },
@@ -100700,13 +100690,13 @@
     "forward_start": "2026-12-17T06:07:52.928982+00:00",
     "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 6.0->3.0000000000000004 spread per lot; round-trip charge 5.0977->3.5684 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
     "sleeve_id": "b116456c66fa80554459",
-    "last_attempt_at": "2026-12-17T11:22:16+00:00",
+    "last_attempt_at": "2026-12-18T11:49:22+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "exp_r": 0.0,
-    "days_active": 0,
+    "days_active": 1,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
@@ -100719,7 +100709,7 @@
     "e_status": "UNMEASURED: 0/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:22:16+00:00"
+      "at": "2026-12-18T11:49:23+00:00"
     },
     "last_error_seen_at": null,
     "last_error_cleared": "no H1 bars from any source for AUDNZD covering SHADOW_START 2026-08-16",
@@ -100752,7 +100742,7 @@
       "recorded_not_derived": 0,
       "unordered": 0
     },
-    "promotion_authority": false,
+    "promotion_authority": true,
     "promotion_hold_since": "2026-12-17T11:22:16+00:00",
     "promotion_hold_certificate": "external.AUDNZD.overnight_gap_decay.p=de9ed752775ac9b5"
   },
@@ -102161,13 +102151,13 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-12-17T06:07:52.929306+00:00",
     "sleeve_id": "776b6ad023c3978d1d9f",
-    "last_attempt_at": "2026-12-17T11:22:15+00:00",
+    "last_attempt_at": "2026-12-18T11:49:21+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "exp_r": 0.0,
-    "days_active": 0,
+    "days_active": 1,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
@@ -102180,7 +102170,7 @@
     "e_status": "UNMEASURED: 0/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:22:15+00:00"
+      "at": "2026-12-18T11:49:21+00:00"
     },
     "last_error_seen_at": null,
     "last_error_cleared": "no H1 bars from any source for AUDNZD covering SHADOW_START 2026-08-16",
@@ -102213,7 +102203,7 @@
       "recorded_not_derived": 0,
       "unordered": 0
     },
-    "promotion_authority": false,
+    "promotion_authority": true,
     "promotion_hold_since": "2026-12-17T11:22:15+00:00",
     "promotion_hold_certificate": "external.AUDNZD.overnight_gap_decay.p=3088664d633bb32d"
   },
@@ -134133,17 +134123,17 @@
     ]
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.014900708974548881,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.931895+00:00",
-    "last_attempt_at": "2026-12-17T11:43:35+00:00",
+    "last_attempt_at": "2026-12-18T11:48:26+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -134152,7 +134142,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:43:35+00:00"
+      "at": "2026-12-18T11:48:27+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -134175,7 +134165,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -134189,30 +134179,34 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": true,
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": 0.014900708974548881,
+    "sum_r2": 0.00022203112794420157,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.0149
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 0,
+    "days_active": 1,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:43:35+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=f44f69ef87e628fc",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "sleeve_id": "1f77b7098adb796b639b",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "1f77b7098adb796b639b"
   },
   "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -135247,17 +135241,17 @@
     "certificate_at_revival": null
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": -1.019683416911637,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.931945+00:00",
-    "last_attempt_at": "2026-12-17T11:43:49+00:00",
+    "last_attempt_at": "2026-12-18T11:48:43+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -135266,7 +135260,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:43:49+00:00"
+      "at": "2026-12-18T11:48:43+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -135289,7 +135283,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7,
@@ -135305,31 +135299,35 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": false,
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": -1.019683416911637,
+    "sum_r2": 1.0397542707245915,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        -1.0197
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 0,
+    "days_active": 1,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:43:49+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=092ec438961f640b",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "sleeve_id": "20a9dff36148de05f8ff",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "20a9dff36148de05f8ff"
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 18,
@@ -140477,17 +140475,17 @@
     "certificate_at_revival": null
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.014900708974548881,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 88 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 88 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.932383+00:00",
-    "last_attempt_at": "2026-12-17T11:43:30+00:00",
+    "last_attempt_at": "2026-12-18T11:48:12+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -140496,7 +140494,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:43:31+00:00"
+      "at": "2026-12-18T11:48:12+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -140520,8 +140518,8 @@
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
+    "exp_r": 0.014900708974548881,
+    "days_active": 1,
     "n_historical": 88,
     "broker_offset_h": 0.0,
     "identity_drift": [
@@ -140541,7 +140539,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 88,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -140555,28 +140553,32 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": true,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "sum_r2": 0.00022203112794420157,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.0149
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:43:31+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=6b97c1447d534cc3",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "sleeve_id": "5e5a68609f5f49ac3c59",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "5e5a68609f5f49ac3c59"
   },
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 14,
@@ -142916,17 +142918,17 @@
     "certificate_at_revival": null
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.014900708974548881,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.932485+00:00",
-    "last_attempt_at": "2026-12-17T11:45:42+00:00",
+    "last_attempt_at": "2026-12-18T11:49:20+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -142935,7 +142937,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:45:42+00:00"
+      "at": "2026-12-18T11:49:20+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -142959,8 +142961,8 @@
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
+    "exp_r": 0.014900708974548881,
+    "days_active": 1,
     "n_historical": 89,
     "broker_offset_h": 0.0,
     "identity_reason": "code_hash, cost_hash changed after the clock froze",
@@ -142976,7 +142978,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -142991,29 +142993,33 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": false,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "sum_r2": 0.00022203112794420157,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.0149
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:45:42+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=7b43969d0cd47c36",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 100.0->400.0 spread per lot; round-trip charge 0.5635->2.1888 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 100.0->400.0 spread per lot; round-trip charge 0.5635->2.1888 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost."
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -151157,17 +151163,17 @@
     "certificate_at_revival": null
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": -1.019683416911637,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.932831+00:00",
-    "last_attempt_at": "2026-12-17T11:42:53+00:00",
+    "last_attempt_at": "2026-12-18T11:48:08+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -151176,7 +151182,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:42:53+00:00"
+      "at": "2026-12-18T11:48:09+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -151200,8 +151206,8 @@
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
+    "exp_r": -1.019683416911637,
+    "days_active": 1,
     "n_historical": 89,
     "broker_offset_h": 0.0,
     "identity_drift": [
@@ -151221,7 +151227,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7,
@@ -151237,29 +151243,33 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": false,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "sum_r2": 1.0397542707245915,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        -1.0197
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:42:53+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=a9ded86d58ee6218",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "sleeve_id": "b8e5ecb6b56fd0db33bb",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "b8e5ecb6b56fd0db33bb"
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -152094,17 +152104,17 @@
     "integrity_hold": "HELD_REPLICATION_MISMATCH: an independent rebuild from the written spec disagrees with the desk's implementation (Sharpe MAGNITUDE disagrees: rebuilt/recorded = 0.45 outside [0.5, 2])"
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": -1.019683416911637,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.932881+00:00",
-    "last_attempt_at": "2026-12-17T11:44:25+00:00",
+    "last_attempt_at": "2026-12-18T11:49:10+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -152113,7 +152123,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:44:25+00:00"
+      "at": "2026-12-18T11:49:10+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -152136,7 +152146,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7,
@@ -152152,31 +152162,35 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": false,
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": -1.019683416911637,
+    "sum_r2": 1.0397542707245915,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        -1.0197
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 0,
+    "days_active": 1,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:44:25+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=4d6288ded8a2d56b",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "sleeve_id": "87ec549f91852a038214",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "87ec549f91852a038214"
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 7,
@@ -183385,17 +183399,17 @@
     "promotion_hold_certificate": "external.AUDJPY@M30.clock_transition.p=39628ee3b2028d93"
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.18955054469994545,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.935359+00:00",
-    "last_attempt_at": "2026-12-17T11:42:12+00:00",
+    "last_attempt_at": "2026-12-18T11:47:49+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -183404,7 +183418,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:42:12+00:00"
+      "at": "2026-12-18T11:47:49+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -183428,8 +183442,8 @@
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
+    "exp_r": 0.18955054469994545,
+    "days_active": 1,
     "n_historical": 89,
     "broker_offset_h": 0.0,
     "identity_drift": [
@@ -183449,7 +183463,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -183463,29 +183477,33 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": false,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "sum_r2": 0.03592940899604602,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.1896
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:42:12+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=c9142122c1e6d2ef",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "sleeve_id": "cd603ad075581ce7be78",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "cd603ad075581ce7be78"
   },
   "AUDNZD.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 5]]_hold_bars=24_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 10,
@@ -184468,17 +184486,17 @@
     "certificate_at_revival": null
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', 'spread', 8]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.18955054469994545,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.935424+00:00",
-    "last_attempt_at": "2026-12-17T11:43:03+00:00",
+    "last_attempt_at": "2026-12-18T11:48:10+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -184487,7 +184505,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:43:04+00:00"
+      "at": "2026-12-18T11:48:11+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -184510,7 +184528,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -184524,30 +184542,34 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": true,
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": 0.18955054469994545,
+    "sum_r2": 0.03592940899604602,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.1896
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 0,
+    "days_active": 1,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:43:04+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=9da59a07a667212c",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "sleeve_id": "514ba3ab6fad4f834ff6",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "514ba3ab6fad4f834ff6"
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delay', 'spread', 120]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 7,
@@ -192268,17 +192290,17 @@
     "missed_growth_risk_frac": 0.0
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.18955054469994545,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.935964+00:00",
-    "last_attempt_at": "2026-12-17T11:43:51+00:00",
+    "last_attempt_at": "2026-12-18T11:48:44+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -192287,7 +192309,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:43:51+00:00"
+      "at": "2026-12-18T11:48:44+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -192311,8 +192333,8 @@
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
+    "exp_r": 0.18955054469994545,
+    "days_active": 1,
     "n_historical": 89,
     "broker_offset_h": 0.0,
     "identity_drift": [
@@ -192332,7 +192354,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -192346,28 +192368,32 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": true,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "sum_r2": 0.03592940899604602,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.1896
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:43:51+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=0ab0bb6334083cec",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "sleeve_id": "1ced62f769f42da53bf8",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "1ced62f769f42da53bf8"
   },
   "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 4,
@@ -204857,17 +204883,17 @@
     "certificate_at_revival": null
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.18955054469994545,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.937226+00:00",
-    "last_attempt_at": "2026-12-17T11:44:53+00:00",
+    "last_attempt_at": "2026-12-18T11:49:11+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -204876,7 +204902,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:44:53+00:00"
+      "at": "2026-12-18T11:49:11+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -204900,8 +204926,8 @@
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
+    "exp_r": 0.18955054469994545,
+    "days_active": 1,
     "n_historical": 89,
     "broker_offset_h": 0.0,
     "identity_drift": [
@@ -204921,7 +204947,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -204935,28 +204961,32 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": true,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "sum_r2": 0.03592940899604602,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.1896
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:44:53+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=74ae25ed0c8e7251",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "sleeve_id": "4ca20f73d43757e5a5e8",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "4ca20f73d43757e5a5e8"
   },
   "EURCHF.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
     "n": 0,
@@ -223920,17 +223950,17 @@
     "promotion_hold_certificate": "external.AUDCAD@M15.formula.p=caa4466dee94bda5"
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['ts_backfill', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.014900708974548881,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.939141+00:00",
-    "last_attempt_at": "2026-12-17T11:42:07+00:00",
+    "last_attempt_at": "2026-12-18T11:47:46+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -223939,7 +223969,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:42:07+00:00"
+      "at": "2026-12-18T11:47:46+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -223963,8 +223993,8 @@
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
+    "exp_r": 0.014900708974548881,
+    "days_active": 1,
     "n_historical": 89,
     "broker_offset_h": 0.0,
     "identity_drift": [
@@ -223984,7 +224014,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -223998,28 +224028,32 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": true,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "sum_r2": 0.00022203112794420157,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.0149
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:42:07+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=5b5a3c780e7e8f2f",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "sleeve_id": "5daa4f9b13efc07dd2d7",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "5daa4f9b13efc07dd2d7"
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 5], 3]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -236418,17 +236452,17 @@
     "promoted_instant": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": -1.019683416911637,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 88 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 88 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.940548+00:00",
-    "last_attempt_at": "2026-12-17T11:43:46+00:00",
+    "last_attempt_at": "2026-12-18T11:48:41+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -236437,7 +236471,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:43:46+00:00"
+      "at": "2026-12-18T11:48:41+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -236461,8 +236495,8 @@
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
+    "exp_r": -1.019683416911637,
+    "days_active": 1,
     "n_historical": 88,
     "broker_offset_h": 0.0,
     "identity_drift": [
@@ -236483,7 +236517,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 88,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7,
@@ -236498,29 +236532,33 @@
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "sum_r2": 1.0397542707245915,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        -1.0197
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:43:46+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=4fbc39b69ebb8059",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "integrity_hold": "HELD_REPLICATION_MISMATCH: an independent rebuild from the written spec disagrees with the desk's implementation (Sharpe MAGNITUDE disagrees: rebuilt/recorded = 0.40 outside [0.5, 2])",
-    "sleeve_id": "048ab431304be55cb092",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "048ab431304be55cb092"
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -254903,17 +254941,17 @@
     "missed_growth_risk_frac": 0.0
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.014900708974548881,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.941624+00:00",
-    "last_attempt_at": "2026-12-17T11:43:43+00:00",
+    "last_attempt_at": "2026-12-18T11:48:38+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -254922,7 +254960,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:43:43+00:00"
+      "at": "2026-12-18T11:48:39+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -254945,7 +254983,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -254959,30 +254997,34 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": true,
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": 0.014900708974548881,
+    "sum_r2": 0.00022203112794420157,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.0149
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 0,
+    "days_active": 1,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:43:43+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=fe35fec219091c22",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "sleeve_id": "a86146314f3195a0620c",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "a86146314f3195a0620c"
   },
   "NZDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
     "n": 4,
@@ -274038,17 +274080,17 @@
     "certificate_at_revival": null
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.014900708974548881,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 88 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 88 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.943054+00:00",
-    "last_attempt_at": "2026-12-17T11:43:38+00:00",
+    "last_attempt_at": "2026-12-18T11:48:36+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -274057,7 +274099,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:43:38+00:00"
+      "at": "2026-12-18T11:48:36+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -274081,8 +274123,8 @@
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
+    "exp_r": 0.014900708974548881,
+    "days_active": 1,
     "n_historical": 88,
     "broker_offset_h": 0.0,
     "identity_drift": [
@@ -274102,7 +274144,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 88,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -274116,28 +274158,32 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": true,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "sum_r2": 0.00022203112794420157,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.0149
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:43:38+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=9f34f590e11ac21f",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "sleeve_id": "372a8e5baf64192cb3d2",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "372a8e5baf64192cb3d2"
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 7,
@@ -300093,17 +300139,17 @@
     "promoted_instant": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.014900708974548881,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.945587+00:00",
-    "last_attempt_at": "2026-12-17T11:42:30+00:00",
+    "last_attempt_at": "2026-12-18T11:48:07+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -300112,7 +300158,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:42:30+00:00"
+      "at": "2026-12-18T11:48:07+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -300136,8 +300182,8 @@
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
+    "exp_r": 0.014900708974548881,
+    "days_active": 1,
     "n_historical": 89,
     "broker_offset_h": 0.0,
     "identity_drift": [
@@ -300157,7 +300203,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -300171,29 +300217,33 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": false,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "sum_r2": 0.00022203112794420157,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.0149
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:42:30+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=2793e7915c5b469c",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "sleeve_id": "eb16b79b2faa6cc724d5",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "eb16b79b2faa6cc724d5"
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['delta', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 16,
@@ -303938,17 +303988,17 @@
     "promotion_authority": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.014900708974548881,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.945771+00:00",
-    "last_attempt_at": "2026-12-17T11:44:15+00:00",
+    "last_attempt_at": "2026-12-18T11:49:09+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -303957,7 +304007,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:44:15+00:00"
+      "at": "2026-12-18T11:49:09+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -303980,7 +304030,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -303994,31 +304044,35 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": false,
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": 0.014900708974548881,
+    "sum_r2": 0.00022203112794420157,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.0149
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 0,
+    "days_active": 1,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:44:15+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=814c37342991bc10",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "sleeve_id": "319ef0196bd794067138",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "319ef0196bd794067138"
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -346324,17 +346378,17 @@
     "last_error_at": "2026-12-13T20:45:13+00:00"
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.014900708974548881,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.949498+00:00",
-    "last_attempt_at": "2026-12-17T11:44:08+00:00",
+    "last_attempt_at": "2026-12-18T11:48:52+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -346343,7 +346397,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:44:08+00:00"
+      "at": "2026-12-18T11:48:52+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -346366,7 +346420,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -346380,31 +346434,35 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": false,
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": 0.014900708974548881,
+    "sum_r2": 0.00022203112794420157,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.0149
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 0,
+    "days_active": 1,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:44:08+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=e523c386e736e26e",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "sleeve_id": "6724c1a8a4ada1d6f6ad",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "6724c1a8a4ada1d6f6ad"
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -366001,17 +366059,17 @@
     "last_error_at": "2026-12-18T05:17:44+00:00"
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": -1.019683416911637,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.950865+00:00",
-    "last_attempt_at": "2026-12-17T11:44:21+00:00",
+    "last_attempt_at": "2026-12-18T11:49:10+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -366020,7 +366078,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:44:22+00:00"
+      "at": "2026-12-18T11:49:10+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -366044,8 +366102,8 @@
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
+    "exp_r": -1.019683416911637,
+    "days_active": 1,
     "n_historical": 89,
     "broker_offset_h": 0.0,
     "identity_drift": [
@@ -366065,7 +366123,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7,
@@ -366081,29 +366139,33 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": false,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "sum_r2": 1.0397542707245915,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        -1.0197
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:44:22+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=30d8a5efb4fc6b88",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "sleeve_id": "98b0ece3786a3333ea22",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "98b0ece3786a3333ea22"
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 3,
@@ -388153,17 +388215,17 @@
     "certificate_at_revival": null
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['ts_backfill', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.014900708974548881,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.952410+00:00",
-    "last_attempt_at": "2026-12-17T11:41:51+00:00",
+    "last_attempt_at": "2026-12-18T11:47:46+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -388172,7 +388234,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:41:51+00:00"
+      "at": "2026-12-18T11:47:46+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -388196,8 +388258,8 @@
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
+    "exp_r": 0.014900708974548881,
+    "days_active": 1,
     "n_historical": 89,
     "broker_offset_h": 0.0,
     "identity_drift": [
@@ -388217,7 +388279,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -388231,28 +388293,32 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": true,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "sum_r2": 0.00022203112794420157,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.0149
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:41:51+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=deeee9063eaa5015",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "sleeve_id": "d0b2277c437641a16752",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "d0b2277c437641a16752"
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -391781,17 +391847,17 @@
     "missed_growth_risk_frac": 0.0
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.014900708974548881,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.952648+00:00",
-    "last_attempt_at": "2026-12-17T11:42:50+00:00",
+    "last_attempt_at": "2026-12-18T11:48:08+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -391800,7 +391866,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:42:50+00:00"
+      "at": "2026-12-18T11:48:08+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -391823,7 +391889,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -391837,31 +391903,35 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": false,
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": 0.014900708974548881,
+    "sum_r2": 0.00022203112794420157,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.0149
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 0,
+    "days_active": 1,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:42:50+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=5f5a35f6c0c58fd8",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "sleeve_id": "42bb8187ea64a046a86b",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "42bb8187ea64a046a86b"
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', 'spread']_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 3,
@@ -422608,17 +422678,17 @@
     "bar_file_present": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.014900708974548881,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.955104+00:00",
-    "last_attempt_at": "2026-12-17T11:43:58+00:00",
+    "last_attempt_at": "2026-12-18T11:48:50+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -422627,7 +422697,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:43:59+00:00"
+      "at": "2026-12-18T11:48:50+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -422651,8 +422721,8 @@
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
+    "exp_r": 0.014900708974548881,
+    "days_active": 1,
     "n_historical": 89,
     "broker_offset_h": 0.0,
     "identity_drift": [
@@ -422672,7 +422742,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -422686,28 +422756,32 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": true,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "sum_r2": 0.00022203112794420157,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.0149
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:43:59+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=48f47fd6d753cc1e",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "sleeve_id": "76db4ec125dbab527574",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "76db4ec125dbab527574"
   },
   "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 1,
@@ -485981,17 +486055,17 @@
     "certificate_at_revival": null
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.014900708974548881,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.959028+00:00",
-    "last_attempt_at": "2026-12-17T11:45:07+00:00",
+    "last_attempt_at": "2026-12-18T11:49:19+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -486000,7 +486074,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:45:07+00:00"
+      "at": "2026-12-18T11:49:19+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -486024,8 +486098,8 @@
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
+    "exp_r": 0.014900708974548881,
+    "days_active": 1,
     "n_historical": 89,
     "broker_offset_h": 0.0,
     "identity_drift": [
@@ -486045,7 +486119,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -486059,29 +486133,33 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": false,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "sum_r2": 0.00022203112794420157,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.0149
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:45:07+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=656a3be3b26c28fa",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "sleeve_id": "c6448c9b2ae0548a2a0d",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "c6448c9b2ae0548a2a0d"
   },
   "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -526957,17 +527035,17 @@
     "promoted_instant": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.014900708974548881,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.962278+00:00",
-    "last_attempt_at": "2026-12-17T11:42:47+00:00",
+    "last_attempt_at": "2026-12-18T11:48:07+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -526976,7 +527054,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:42:47+00:00"
+      "at": "2026-12-18T11:48:07+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -527000,8 +527078,8 @@
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
+    "exp_r": 0.014900708974548881,
+    "days_active": 1,
     "n_historical": 89,
     "broker_offset_h": 0.0,
     "identity_drift": [
@@ -527021,7 +527099,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -527035,29 +527113,33 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": false,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "sum_r2": 0.00022203112794420157,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.0149
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:42:47+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=352b7c854f3f3fc4",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "sleeve_id": "9bb11da19ff09451bcea",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "9bb11da19ff09451bcea"
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -532572,17 +532654,17 @@
     "promotion_hold_certificate": "external.NZDCAD.formula.p=c5552782586b54c3"
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.014900708974548881,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.962928+00:00",
-    "last_attempt_at": "2026-12-17T11:42:43+00:00",
+    "last_attempt_at": "2026-12-18T11:48:07+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -532591,7 +532673,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:42:43+00:00"
+      "at": "2026-12-18T11:48:07+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -532614,7 +532696,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -532628,31 +532710,35 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": false,
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": 0.014900708974548881,
+    "sum_r2": 0.00022203112794420157,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.0149
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 0,
+    "days_active": 1,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:42:43+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=e5c906661a855530",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "sleeve_id": "bbf06194b19ec9f24f2b",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "bbf06194b19ec9f24f2b"
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -550891,17 +550977,17 @@
     "certificate_at_revival": null
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', 'spread', 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.18955054469994545,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.965178+00:00",
-    "last_attempt_at": "2026-12-17T11:42:57+00:00",
+    "last_attempt_at": "2026-12-18T11:48:09+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -550910,7 +550996,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:42:57+00:00"
+      "at": "2026-12-18T11:48:09+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -550934,8 +551020,8 @@
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
+    "exp_r": 0.18955054469994545,
+    "days_active": 1,
     "n_historical": 89,
     "broker_offset_h": 0.0,
     "identity_drift": [
@@ -550955,7 +551041,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -550969,28 +551055,32 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": true,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "sum_r2": 0.03592940899604602,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.1896
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:42:57+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=fd6bea7914465df2",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
-    "sleeve_id": "a94394f01ea30dd6890f",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "a94394f01ea30dd6890f"
   },
   "NZDJPY.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1": {
     "n": 2,
@@ -578938,7 +579028,7 @@
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-17T06:07:52.970843+00:00",
-    "last_attempt_at": "2026-12-17T11:22:11+00:00",
+    "last_attempt_at": "2026-12-18T11:47:44+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -578948,11 +579038,11 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-17T11:22:11+00:00"
+      "at": "2026-12-18T11:47:44+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
-    "last_error_at": "2026-12-17T11:22:11+00:00",
+    "last_error_at": "2026-12-18T11:47:44+00:00",
     "certificate_test_id": "external.GBPJPY.formula.p=4ae597fcbdd02c86",
     "certificate_test_ids": [
       "external.GBPJPY.formula.p=4ae597fcbdd02c86"
@@ -582270,17 +582360,17 @@
     "certificate_at_revival": null
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.18955054469994545,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.971134+00:00",
-    "last_attempt_at": "2026-12-17T11:42:24+00:00",
+    "last_attempt_at": "2026-12-18T11:47:51+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -582289,7 +582379,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:42:24+00:00"
+      "at": "2026-12-18T11:47:52+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -582312,7 +582402,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -582326,31 +582416,35 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": false,
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": 0.18955054469994545,
+    "sum_r2": 0.03592940899604602,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.1896
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 0,
+    "days_active": 1,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:42:24+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=cf6d09d9ffe9ef5f",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "sleeve_id": "80ab7030e551f252e0ad",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "80ab7030e551f252e0ad"
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -583003,17 +583097,17 @@
     "last_error_at": "2026-12-18T05:30:52+00:00"
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.18955054469994545,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.971224+00:00",
-    "last_attempt_at": "2026-12-17T11:43:55+00:00",
+    "last_attempt_at": "2026-12-18T11:48:44+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -583022,7 +583116,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:43:55+00:00"
+      "at": "2026-12-18T11:48:44+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -583045,7 +583139,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -583059,31 +583153,35 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": false,
-    "exp_r": 0.0,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "exp_r": 0.18955054469994545,
+    "sum_r2": 0.03592940899604602,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.1896
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 0,
+    "days_active": 1,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:43:55+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=c82dfc67e8978fee",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "sleeve_id": "8ea3dcfffddd8d1c81f1",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "8ea3dcfffddd8d1c81f1"
   },
   "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=256_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -585961,7 +586059,7 @@
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-17T06:07:52.971461+00:00",
-    "last_attempt_at": "2026-12-17T11:21:53+00:00",
+    "last_attempt_at": "2026-12-18T11:47:41+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -585971,11 +586069,11 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-17T11:21:53+00:00"
+      "at": "2026-12-18T11:47:41+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
-    "last_error_at": "2026-12-17T11:21:53+00:00",
+    "last_error_at": "2026-12-18T11:47:41+00:00",
     "certificate_test_id": "external.GBPJPY.formula.p=47bbae3c7be44515",
     "certificate_test_ids": [
       "external.GBPJPY.formula.p=47bbae3c7be44515"
@@ -602319,7 +602417,7 @@
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "forward_start": "2026-12-17T06:07:52.972470+00:00",
-    "last_attempt_at": "2026-12-17T11:21:23+00:00",
+    "last_attempt_at": "2026-12-18T11:47:38+00:00",
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -602329,11 +602427,11 @@
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-17T11:21:23+00:00"
+      "at": "2026-12-18T11:47:38+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
-    "last_error_at": "2026-12-17T11:21:23+00:00",
+    "last_error_at": "2026-12-18T11:47:38+00:00",
     "certificate_test_id": "external.GBPJPY.formula.p=653443f3b08da0db",
     "certificate_test_ids": [
       "external.GBPJPY.formula.p=653443f3b08da0db",
@@ -604473,17 +604571,17 @@
     "promoted_instant": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.014900708974548881,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
+    "first_entry": "2026-12-18 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-02T16:52:48+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "forward_start": "2026-12-17T06:07:52.972626+00:00",
-    "last_attempt_at": "2026-12-17T11:44:12+00:00",
+    "last_attempt_at": "2026-12-18T11:48:56+00:00",
     "last_error": "no H1 bars from any source for GBPJPY covering SHADOW_START 2026-08-16",
     "bars_wanted": {
       "symbol": "GBPJPY",
@@ -604492,7 +604590,7 @@
     "bar_file_present": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:44:12+00:00"
+      "at": "2026-12-18T11:48:57+00:00"
     },
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
@@ -604516,8 +604614,8 @@
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
-    "exp_r": 0.0,
-    "days_active": 0,
+    "exp_r": 0.014900708974548881,
+    "days_active": 1,
     "n_historical": 89,
     "broker_offset_h": 0.0,
     "identity_drift": [
@@ -604538,7 +604636,7 @@
     "ledger_append": {
       "mode": "append",
       "kept": 89,
-      "appended": 0,
+      "appended": 1,
       "drift": 7,
       "drift_fields": {
         "r_multiple": 7
@@ -604552,29 +604650,33 @@
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
     "promotion_authority": false,
-    "sum_r2": 0.0,
-    "r_tail": [],
-    "entry_hours": {},
+    "sum_r2": 0.00022203112794420157,
+    "r_tail": [
+      [
+        "2026-12-18 01:00",
+        0.0149
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 0,
+    "e_n": 1,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 0/20 trades",
-    "promotion_hold_since": "2026-12-17T11:44:12+00:00",
-    "promotion_hold_certificate": "external.GBPJPY.formula.p=0febd356253537b1",
+    "e_status": "UNMEASURED: 1/20 trades",
     "promoted_instant": true,
     "certificate_drift": true,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
     "missed_growth_risk_frac": 0.0,
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "sleeve_id": "f7cbbe0bd506cc7c09d9",
-    "promotion_hold": "HELD_RESTAMPED_NOT_REJUDGED"
+    "sleeve_id": "f7cbbe0bd506cc7c09d9"
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 1,
@@ -794217,12 +794319,12 @@
     "days_active": 0,
     "n_historical": 75,
     "last_error": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_NZDCHF_entry_conditioned_asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#h092d7cef88622d1f.json\"",
-    "last_error_at": "2026-12-17T11:22:20+00:00",
-    "last_attempt_at": "2026-12-17T11:22:20+00:00",
+    "last_error_at": "2026-12-18T11:49:25+00:00",
+    "last_attempt_at": "2026-12-18T11:49:25+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_NZDCHF_entry_conditioned_asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#h092d7cef88622d1f.json\"",
-      "at": "2026-12-17T11:22:20+00:00"
+      "at": "2026-12-18T11:49:25+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -822301,7 +822403,7 @@
     "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-10T06:12:55+00:00",
     "order_authority": false,
-    "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "certificate_test_id": "external.NZDCHF.ensemble.p=b11b9de8d01d3071",
     "certificate_test_ids": [
@@ -822334,12 +822436,12 @@
     "days_active": 0,
     "n_historical": 89,
     "last_error": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_NZDCHF_ensemble_asia#hold_bars=12_members=[{'symbol': 'CHFJPY', 'family': 'entry_conditioned', 'params': {'base_family': 'clock_transition', 'base_params': {'hold_bars': #h759cca0925f89d60.json\"",
-    "last_error_at": "2026-12-17T11:22:22+00:00",
-    "last_attempt_at": "2026-12-17T11:22:22+00:00",
+    "last_error_at": "2026-12-18T11:49:45+00:00",
+    "last_attempt_at": "2026-12-18T11:49:45+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_NZDCHF_ensemble_asia#hold_bars=12_members=[{'symbol': 'CHFJPY', 'family': 'entry_conditioned', 'params': {'base_family': 'clock_transition', 'base_params': {'hold_bars': #h759cca0925f89d60.json\"",
-      "at": "2026-12-17T11:22:22+00:00"
+      "at": "2026-12-18T11:49:45+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -831799,12 +831901,12 @@
     "spread_pts_charged": 4.0,
     "n_historical": 21,
     "last_error": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_GBPJPY_entry_conditioned_asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#h6792b825a04a4c34.json\"",
-    "last_error_at": "2026-12-17T11:22:14+00:00",
-    "last_attempt_at": "2026-12-17T11:22:14+00:00",
+    "last_error_at": "2026-12-18T11:47:45+00:00",
+    "last_attempt_at": "2026-12-18T11:47:45+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_GBPJPY_entry_conditioned_asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#h6792b825a04a4c34.json\"",
-      "at": "2026-12-17T11:22:14+00:00"
+      "at": "2026-12-18T11:47:45+00:00"
     },
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
@@ -836265,12 +836367,12 @@
     "spread_pts_charged": 6.0,
     "n_historical": 33,
     "last_error": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_XAUEUR_entry_conditioned_asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#hd2a10ce81b23511a.json\"",
-    "last_error_at": "2026-12-17T11:22:14+00:00",
-    "last_attempt_at": "2026-12-17T11:22:14+00:00",
+    "last_error_at": "2026-12-18T11:49:24+00:00",
+    "last_attempt_at": "2026-12-18T11:49:24+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_XAUEUR_entry_conditioned_asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#hd2a10ce81b23511a.json\"",
-      "at": "2026-12-17T11:22:14+00:00"
+      "at": "2026-12-18T11:49:24+00:00"
     }
   },
   "AUDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -891994,12 +892096,12 @@
     "spread_pts_charged": 6.0,
     "n_historical": 4,
     "last_error": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_XAUEUR_entry_conditioned_asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#h5106f71f163ab07d.json\"",
-    "last_error_at": "2026-12-17T11:22:14+00:00",
-    "last_attempt_at": "2026-12-17T11:22:14+00:00",
+    "last_error_at": "2026-12-18T11:49:23+00:00",
+    "last_attempt_at": "2026-12-18T11:49:23+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_XAUEUR_entry_conditioned_asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#h5106f71f163ab07d.json\"",
-      "at": "2026-12-17T11:22:14+00:00"
+      "at": "2026-12-18T11:49:23+00:00"
     },
     "forward_start": "2026-12-17T06:07:53.021437+00:00",
     "revived_from": "RETIRED_ORPHAN",
@@ -1046259,27 +1046361,28 @@
     "certificate_at_revival": null
   },
   "GBPCAD.clock_transition.asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1": {
-    "n": 1,
-    "cum_r": 0.048464942716876104,
+    "n": 2,
+    "cum_r": 0.17558618117421956,
     "max_dd_r": 0.0,
     "first_entry": "2026-12-17 01:00:00+00:00",
-    "last_entry": "2026-12-17 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-16T07:57:20+00:00",
     "order_authority": false,
-    "evidence_note": "1 forward observation(s) since the clock froze; 88 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "2 forward observation(s) since the clock froze; 88 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.GBPCAD@M30.clock_transition.p=3f3e8d5f12024c16",
     "certificate_test_ids": [
       "external.GBPCAD@M30.clock_transition.p=3f3e8d5f12024c16",
       "external.GBPCAD@M30.clock_transition.p=46b177a73fa466b2",
-      "external.GBPCAD@M30.clock_transition.p=98d0a4feae425a76"
+      "external.GBPCAD@M30.clock_transition.p=98d0a4feae425a76",
+      "external.GBPCAD@M30.clock_transition.p=e9a1edcc13cb6a5e"
     ],
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 7.0,
     "n_historical": 88,
     "ledger_append": {
       "mode": "append",
-      "kept": 88,
+      "kept": 89,
       "appended": 1,
       "drift": 0,
       "drift_fields": {},
@@ -1046290,38 +1046393,42 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-12-17T00:56:34.122901+00:00",
     "sleeve_id": "9db266dd9bac50702a24",
-    "last_attempt_at": "2026-12-17T11:22:19+00:00",
+    "last_attempt_at": "2026-12-18T11:49:25+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.048464942716876104,
-    "sum_r2": 0.002348850672550082,
+    "exp_r": 0.08779309058710978,
+    "sum_r2": 0.01850865993947886,
     "r_tail": [
       [
         "2026-12-17 01:00",
         0.0485
+      ],
+      [
+        "2026-12-18 01:00",
+        0.1271
       ]
     ],
     "entry_hours": {
-      "1": 1
+      "1": 2
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 0,
-    "forward_t": 0.0,
+    "days_active": 1,
+    "forward_t": 2.232,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 1,
+    "e_n": 2,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 1/20 trades",
+    "e_status": "UNMEASURED: 2/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:22:19+00:00"
+      "at": "2026-12-18T11:49:25+00:00"
     },
     "certificate_drift": true,
     "executor_gap": "bracket window 'clock_transition' is not one the gateway runs",
@@ -1046333,7 +1046440,8 @@
     "certificate_at_revival": null,
     "promotion_authority": false,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
-    "missed_growth_risk_frac": 0.0
+    "missed_growth_risk_frac": 0.0,
+    "integrity_hold": "HELD_UNREPLICATED (UNMEASURED): no independent replication under this spec yet -- no written specification in the spec book for family 'clock_transition'"
   },
   "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -1049177,15 +1049285,15 @@
     "certificate_drift": true
   },
   "AUDNZD.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1": {
-    "n": 1,
-    "cum_r": 0.5058469902913296,
+    "n": 2,
+    "cum_r": 0.7622546580228523,
     "max_dd_r": 0.0,
     "first_entry": "2026-12-17 01:00:00+00:00",
-    "last_entry": "2026-12-17 01:00:00+00:00",
+    "last_entry": "2026-12-18 01:00:00+00:00",
     "status": "HELD_REVIVED_UNCERTIFIED",
     "enrolled_at": "2026-12-16T07:57:20+00:00",
     "order_authority": false,
-    "evidence_note": "1 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "evidence_note": "2 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.AUDNZD@M30.clock_transition.p=0b1e95cc1d471a0a",
     "certificate_test_ids": [
       "external.AUDNZD@M30.clock_transition.p=0b1e95cc1d471a0a",
@@ -1049198,7 +1049306,7 @@
     "n_historical": 89,
     "ledger_append": {
       "mode": "append",
-      "kept": 89,
+      "kept": 90,
       "appended": 1,
       "drift": 27,
       "drift_fields": {
@@ -1049211,38 +1049319,42 @@
     "broker_offset_h": 0.0,
     "forward_start": "2026-12-17T00:56:34.123160+00:00",
     "sleeve_id": "7c288dda6a5b49ffb2a3",
-    "last_attempt_at": "2026-12-17T11:22:14+00:00",
+    "last_attempt_at": "2026-12-18T11:49:21+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
     "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
-    "exp_r": 0.5058469902913296,
-    "sum_r2": 0.2558811775867965,
+    "exp_r": 0.38112732901142615,
+    "sum_r2": 0.32162606965831547,
     "r_tail": [
       [
         "2026-12-17 01:00",
         0.5058
+      ],
+      [
+        "2026-12-18 01:00",
+        0.2564
       ]
     ],
     "entry_hours": {
-      "1": 1
+      "1": 2
     },
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 0,
-    "forward_t": 0.0,
+    "days_active": 1,
+    "forward_t": 3.056,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
     "e_crossed_stamp": null,
-    "e_n": 1,
+    "e_n": 2,
     "e_alpha": 0.01,
     "e_threshold": 100.0,
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
-    "e_status": "UNMEASURED: 1/20 trades",
+    "e_status": "UNMEASURED: 2/20 trades",
     "promoted_instant": true,
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-17T11:22:15+00:00"
+      "at": "2026-12-18T11:49:21+00:00"
     },
     "certificate_drift": true,
     "executor_gap": "bracket window 'clock_transition' is not one the gateway runs",
@@ -1049254,7 +1049366,8 @@
     "certificate_at_revival": null,
     "promotion_authority": false,
     "gate_reason": "revived by heal_orphaned_clocks with no certificate at revival, and no current certificate for its exact spec without drift: UNMEASURED until re-certified (never KILL)",
-    "missed_growth_risk_frac": 0.0
+    "missed_growth_risk_frac": 0.0,
+    "integrity_hold": "HELD_UNREPLICATED (UNMEASURED): no independent replication under this spec yet -- no written specification in the spec book for family 'clock_transition'"
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=24_norm=240_regime=low_vol_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0": {
     "n": 0,
