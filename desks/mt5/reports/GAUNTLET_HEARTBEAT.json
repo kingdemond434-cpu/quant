@@ -3,30 +3,32 @@
  "create_time": 1797582892.7454755,
  "status": "RUNNING",
  "started_utc": "2026-12-18T08:35:09+00:00",
- "beat_utc": "2026-12-18T12:04:24+00:00",
- "beats": 383,
+ "beat_utc": "2026-12-18T12:33:26+00:00",
+ "beats": 398,
  "beat_every_s": 30.0,
- "phase": "collect_and_cut",
- "phase_started_utc": "2026-12-18T12:03:58+00:00",
- "phase_elapsed_s": 26.0,
+ "phase": "merge_and_publish",
+ "phase_started_utc": "2026-12-18T12:25:30+00:00",
+ "phase_elapsed_s": 476.8,
  "phases_done": {
   "plan": 5709.6,
   "prewarm": 1.7,
-  "build_shards": 6773.4
+  "build_shards": 6773.4,
+  "collect_and_cut": 1222.2,
+  "rule_shards": 69.8
  },
  "deadlines": {
   "kind": "SLOW thresholds (amber, never a kill); only no_progress_s kills",
   "run_s": 64800.0,
   "run_deadline_utc": "2026-12-19T02:35:09+00:00",
-  "phase_s": 3705.6,
-  "phase_deadline_utc": "2026-12-18T13:05:43+00:00",
+  "phase_s": 64800.0,
+  "phase_deadline_utc": "2026-12-19T06:25:30+00:00",
   "no_progress_s": 1800.0,
   "consecutive_stalls": 0
  },
  "run_deadline_utc": "2026-12-19T02:35:09+00:00",
  "slow": [],
  "shards": {
-  "phase": "build",
+  "phase": "rule",
   "total": 15,
   "done": 15,
   "failed": 0,
@@ -34,31 +36,22 @@
   "stalled": 0,
   "slow": 0,
   "retrying": 0,
-  "shard_slow_s": 42781.5,
+  "shard_slow_s": 1800.0,
   "shard_idle_kill_s": 1800.0,
-  "wave_started_utc": "2026-12-18T10:11:06+00:00",
+  "wave_started_utc": "2026-12-18T12:24:22+00:00",
   "admission": {
-   "floor": 1,
-   "widest": 11,
-   "last": {
-    "running": 6,
-    "available_mb": 47816.5,
-    "wave_rss_mb": 5974.6,
-    "estimate_mb": 5272.2,
-    "estimate_basis": "this_wave_peak_x_margin",
-    "room_mb": 16885.4,
-    "reserve_mb": 9829.8,
-    "admitted": true
-   }
+   "floor": 14,
+   "widest": 14,
+   "last": {}
   }
  },
  "tree": {
-  "procs": 8,
-  "rss_mb": 3676.6,
-  "cpu_s": 4445.8
+  "procs": 7,
+  "rss_mb": 14300.1,
+  "cpu_s": 4882.7
  },
  "progress": "MEASURED",
- "last_progress_utc": "2026-12-18T12:04:24+00:00",
+ "last_progress_utc": "2026-12-18T12:33:26+00:00",
  "idle_s": 0.0,
- "progress_gaps": 0
+ "progress_gaps": 1
 }
