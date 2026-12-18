@@ -64,25 +64,25 @@
   },
   "commodities": {
    "coverage_floor": 23.859,
-   "coverage_pct": 26.239,
-   "live_coverage_pct": 6.203,
+   "coverage_pct": 28.829,
+   "live_coverage_pct": 10.973,
    "mass_atr": 9088.461,
    "n_moves": 2054,
    "stale": true,
    "status": "STALE",
    "top_gaps": [
     {
-     "mass_share": 0.1788,
+     "mass_share": 0.1529,
      "timeframe": "H1",
      "type": "session_open_close"
     },
     {
-     "mass_share": 0.1547,
+     "mass_share": 0.1469,
      "timeframe": "H1",
      "type": "trend_continuation"
     },
     {
-     "mass_share": 0.1541,
+     "mass_share": 0.1425,
      "timeframe": "H1",
      "type": "breakout"
     },
@@ -97,14 +97,14 @@
      "type": "breakout"
     },
     {
-     "mass_share": 0.0435,
-     "timeframe": "H1",
-     "type": "regime_shift"
-    },
-    {
      "mass_share": 0.0434,
      "timeframe": "H4",
      "type": "trend_continuation"
+    },
+    {
+     "mass_share": 0.0357,
+     "timeframe": "H1",
+     "type": "regime_shift"
     },
     {
      "mass_share": 0.0156,
@@ -313,7 +313,7 @@
   "forex_cross": {
    "coverage_floor": 37.8531,
    "coverage_pct": 42.059,
-   "live_coverage_pct": 2.286,
+   "live_coverage_pct": 26.862,
    "mass_atr": 15996.38,
    "n_moves": 3514,
    "stale": true,
@@ -375,7 +375,7 @@
   "forex_usd": {
    "coverage_floor": 13.5387,
    "coverage_pct": 14.854,
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 4.147,
    "mass_atr": 6817.095,
    "n_moves": 1428,
    "stale": true,
@@ -563,7 +563,7 @@
   "asia": {
    "coverage_floor": 9.5337,
    "coverage_pct": 10.593,
-   "live_coverage_pct": 0.489,
+   "live_coverage_pct": 3.393,
    "mass_atr": 17629.884,
    "n_moves": 3926,
    "stale": true,
@@ -634,8 +634,8 @@
   },
   "london": {
    "coverage_floor": 14.4243,
-   "coverage_pct": 15.972,
-   "live_coverage_pct": 1.149,
+   "coverage_pct": 16.121,
+   "live_coverage_pct": 8.694,
    "mass_atr": 22441.184,
    "n_moves": 4755,
    "stale": true,
@@ -685,7 +685,7 @@
     },
     {
      "class": "commodities",
-     "mass_share": 0.0277,
+     "mass_share": 0.0273,
      "timeframe": "H1",
      "type": "trend_continuation"
     },
@@ -706,8 +706,8 @@
   },
   "ny": {
    "coverage_floor": 3.6954,
-   "coverage_pct": 4.106,
-   "live_coverage_pct": 0.318,
+   "coverage_pct": 4.226,
+   "live_coverage_pct": 1.602,
    "mass_atr": 56248.77,
    "n_moves": 11436,
    "stale": true,
@@ -778,8 +778,8 @@
   },
   "overlap": {
    "coverage_floor": 15.5646,
-   "coverage_pct": 17.294,
-   "live_coverage_pct": 1.681,
+   "coverage_pct": 17.868,
+   "live_coverage_pct": 8.959,
    "mass_atr": 23452.435,
    "n_moves": 5103,
    "stale": true,
@@ -834,16 +834,16 @@
      "type": "trend_continuation"
     },
     {
-     "class": "commodities",
-     "mass_share": 0.034,
-     "timeframe": "H1",
-     "type": "session_open_close"
-    },
-    {
      "class": "energy",
      "mass_share": 0.0333,
      "timeframe": "H1",
      "type": "session_open_close"
+    },
+    {
+     "class": "indices",
+     "mass_share": 0.0306,
+     "timeframe": "H1",
+     "type": "regime_shift"
     }
    ],
    "unclassified_share": 0.1158
@@ -1961,7 +1961,7 @@
    "coverage_pct": 41.146,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 26.994,
    "mass_atr": 572.048,
    "n_moves": 125,
    "stale": true,
@@ -2001,7 +2001,7 @@
    "coverage_pct": 32.887,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 32.887,
    "mass_atr": 668.414,
    "n_moves": 151,
    "stale": true,
@@ -2056,7 +2056,7 @@
    "coverage_pct": 35.261,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 22.167,
    "mass_atr": 749.246,
    "n_moves": 165,
    "stale": true,
@@ -2111,7 +2111,7 @@
    "coverage_pct": 44.546,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 26.586,
    "mass_atr": 413.119,
    "n_moves": 90,
    "stale": true,
@@ -3114,7 +3114,7 @@
    "coverage_pct": 39.055,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 22.586,
    "mass_atr": 897.738,
    "n_moves": 188,
    "stale": true,
@@ -4964,7 +4964,7 @@
    "coverage_pct": 44.711,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 35.597,
    "mass_atr": 1059.697,
    "n_moves": 228,
    "stale": true,
@@ -5009,7 +5009,7 @@
    "coverage_pct": 41.696,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 41.696,
    "mass_atr": 936.309,
    "n_moves": 208,
    "stale": true,
@@ -5064,7 +5064,7 @@
    "coverage_pct": 29.432,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 29.432,
    "mass_atr": 889.04,
    "n_moves": 195,
    "stale": true,
@@ -5129,7 +5129,7 @@
    "coverage_pct": 23.766,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 23.766,
    "mass_atr": 856.3,
    "n_moves": 183,
    "stale": true,
@@ -5194,7 +5194,7 @@
    "coverage_pct": 26.731,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 26.086,
    "mass_atr": 587.898,
    "n_moves": 135,
    "stale": true,
@@ -5249,7 +5249,7 @@
    "coverage_pct": 0.314,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 0.314,
    "mass_atr": 1224.731,
    "n_moves": 251,
    "stale": true,
@@ -5574,7 +5574,7 @@
    "coverage_pct": 65.622,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 26.037,
    "mass_atr": 673.084,
    "n_moves": 154,
    "stale": true,
@@ -5609,7 +5609,7 @@
    "coverage_pct": 34.085,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 33.661,
    "mass_atr": 1102.536,
    "n_moves": 236,
    "stale": true,
@@ -5669,7 +5669,7 @@
    "coverage_pct": 46.002,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 30.888,
    "mass_atr": 990.269,
    "n_moves": 217,
    "stale": true,
@@ -5714,7 +5714,7 @@
    "coverage_pct": 67.699,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 24.93,
    "mass_atr": 893.371,
    "n_moves": 194,
    "stale": true,
@@ -5759,7 +5759,7 @@
    "coverage_pct": 32.81,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 25.537,
    "mass_atr": 623.309,
    "n_moves": 143,
    "stale": true,
@@ -8079,7 +8079,7 @@
    "coverage_pct": 40.021,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 27.914,
    "mass_atr": 546.229,
    "n_moves": 120,
    "stale": true,
@@ -8119,7 +8119,7 @@
    "coverage_pct": 43.195,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 27.212,
    "mass_atr": 590.712,
    "n_moves": 135,
    "stale": true,
@@ -8164,7 +8164,7 @@
    "coverage_pct": 43.735,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 20.746,
    "mass_atr": 698.458,
    "n_moves": 154,
    "stale": true,
@@ -11124,7 +11124,7 @@
    "coverage_pct": 25.952,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 25.952,
    "mass_atr": 1074.445,
    "n_moves": 222,
    "stale": true,
@@ -11900,7 +11900,7 @@
   "XAGUSD": {
    "class": "commodities",
    "coverage_floor": 11.0574,
-   "coverage_pct": 12.235,
+   "coverage_pct": 38.779,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
    "live_coverage_pct": 0.0,
@@ -11910,24 +11910,14 @@
    "status": "STALE",
    "top_gaps": [
     {
-     "mass_share": 0.2654,
-     "timeframe": "H1",
-     "type": "session_open_close"
-    },
-    {
-     "mass_share": 0.2445,
-     "timeframe": "H1",
-     "type": "breakout"
-    },
-    {
-     "mass_share": 0.2229,
+     "mass_share": 0.1427,
      "timeframe": "H1",
      "type": "trend_continuation"
     },
     {
-     "mass_share": 0.1091,
+     "mass_share": 0.1252,
      "timeframe": "H1",
-     "type": "regime_shift"
+     "type": "breakout"
     },
     {
      "mass_share": 0.0706,
@@ -11938,6 +11928,11 @@
      "mass_share": 0.0391,
      "timeframe": "H4",
      "type": "trend_continuation"
+    },
+    {
+     "mass_share": 0.0296,
+     "timeframe": "H1",
+     "type": "regime_shift"
     },
     {
      "mass_share": 0.0171,
@@ -12073,7 +12068,7 @@
    "coverage_pct": 60.726,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 13.128,
+   "live_coverage_pct": 60.726,
    "mass_atr": 910.915,
    "n_moves": 203,
    "stale": true,
@@ -12782,7 +12777,7 @@
   "D1": {
    "coverage_floor": 1.998,
    "coverage_pct": 2.22,
-   "live_coverage_pct": 0.196,
+   "live_coverage_pct": 0.402,
    "mass_atr": 6315.856,
    "n_moves": 1459,
    "stale": true,
@@ -12843,8 +12838,8 @@
   },
   "H1": {
    "coverage_floor": 10.0116,
-   "coverage_pct": 11.106,
-   "live_coverage_pct": 0.846,
+   "coverage_pct": 11.349,
+   "live_coverage_pct": 5.536,
    "mass_atr": 96730.094,
    "n_moves": 20218,
    "stale": true,
@@ -12906,7 +12901,7 @@
   "H4": {
    "coverage_floor": 4.1976,
    "coverage_pct": 4.664,
-   "live_coverage_pct": 0.429,
+   "live_coverage_pct": 0.852,
    "mass_atr": 23042.178,
    "n_moves": 5002,
    "stale": true,
@@ -12970,7 +12965,7 @@
   "breakout": {
    "coverage_floor": 4.3425,
    "coverage_pct": 4.825,
-   "live_coverage_pct": 0.582,
+   "live_coverage_pct": 1.242,
    "mass_atr": 42229.022,
    "n_moves": 9149,
    "stale": true,
@@ -13059,7 +13054,7 @@
   "gap": {
    "coverage_floor": 0.9981,
    "coverage_pct": 1.106,
-   "live_coverage_pct": 0.0,
+   "live_coverage_pct": 0.344,
    "mass_atr": 3380.055,
    "n_moves": 785,
    "stale": true,
@@ -13121,7 +13116,7 @@
   "mean_reversion": {
    "coverage_floor": 18.8586,
    "coverage_pct": 20.094,
-   "live_coverage_pct": 1.313,
+   "live_coverage_pct": 2.402,
    "mass_atr": 19405.63,
    "n_moves": 3970,
    "stale": true,
@@ -13244,8 +13239,8 @@
   },
   "session_open_close": {
    "coverage_floor": 16.6185,
-   "coverage_pct": 18.246,
-   "live_coverage_pct": 1.5,
+   "coverage_pct": 19.018,
+   "live_coverage_pct": 13.728,
    "mass_atr": 35404.796,
    "n_moves": 7645,
    "stale": true,
@@ -13272,13 +13267,13 @@
      "timeframe": "H1"
     },
     {
-     "class": "commodities",
-     "mass_share": 0.0474,
+     "class": "energy",
+     "mass_share": 0.0421,
      "timeframe": "H1"
     },
     {
-     "class": "energy",
-     "mass_share": 0.0421,
+     "class": "commodities",
+     "mass_share": 0.0397,
      "timeframe": "H1"
     },
     {
@@ -13382,7 +13377,7 @@
    "H4": 6
   }
  },
- "elapsed_s": 3.09,
+ "elapsed_s": 8.4,
  "gap_targets": {
   "classes": [
    {
@@ -13522,14 +13517,6 @@
     "type": "trend_continuation"
    },
    {
-    "class": "commodities",
-    "lane": "hypothesis",
-    "level": "class",
-    "mass_share": 0.1788,
-    "timeframe": "H1",
-    "type": "session_open_close"
-   },
-   {
     "class": "equities",
     "lane": "event",
     "level": "class",
@@ -13554,28 +13541,20 @@
     "type": "session_open_close"
    },
    {
-    "class": "commodities",
-    "lane": "hypothesis",
-    "level": "class",
-    "mass_share": 0.1547,
-    "timeframe": "H1",
-    "type": "trend_continuation"
-   },
-   {
-    "class": "commodities",
-    "lane": "hypothesis",
-    "level": "class",
-    "mass_share": 0.1541,
-    "timeframe": "H1",
-    "type": "breakout"
-   },
-   {
     "class": "forex_cross",
     "lane": "hypothesis",
     "level": "class",
     "mass_share": 0.153,
     "timeframe": "H1",
     "type": "breakout"
+   },
+   {
+    "class": "commodities",
+    "lane": "hypothesis",
+    "level": "class",
+    "mass_share": 0.1529,
+    "timeframe": "H1",
+    "type": "session_open_close"
    },
    {
     "class": "equities",
@@ -13594,6 +13573,14 @@
     "type": "mean_reversion"
    },
    {
+    "class": "commodities",
+    "lane": "hypothesis",
+    "level": "class",
+    "mass_share": 0.1469,
+    "timeframe": "H1",
+    "type": "trend_continuation"
+   },
+   {
     "class": "crypto",
     "lane": "hypothesis",
     "level": "class",
@@ -13606,6 +13593,14 @@
     "lane": "hypothesis",
     "level": "class",
     "mass_share": 0.1449,
+    "timeframe": "H1",
+    "type": "breakout"
+   },
+   {
+    "class": "commodities",
+    "lane": "hypothesis",
+    "level": "class",
+    "mass_share": 0.1425,
     "timeframe": "H1",
     "type": "breakout"
    },
@@ -13797,14 +13792,6 @@
     "class": "commodities",
     "lane": "hypothesis",
     "level": "class",
-    "mass_share": 0.0435,
-    "timeframe": "H1",
-    "type": "regime_shift"
-   },
-   {
-    "class": "commodities",
-    "lane": "hypothesis",
-    "level": "class",
     "mass_share": 0.0434,
     "timeframe": "H4",
     "type": "trend_continuation"
@@ -13848,6 +13835,14 @@
     "mass_share": 0.0365,
     "timeframe": "H4",
     "type": "mean_reversion"
+   },
+   {
+    "class": "commodities",
+    "lane": "hypothesis",
+    "level": "class",
+    "mass_share": 0.0357,
+    "timeframe": "H1",
+    "type": "regime_shift"
    },
    {
     "class": "crypto",
@@ -14412,7 +14407,7 @@
   ],
   "rule": "hunt a GENERAL mechanism of this type on this symbol / class and timeframe; no move, date or price is given on purpose -- the judge and forward clocks decide, every trial is charged"
  },
- "generated_at": "2026-12-18T19:48:50+00:00",
+ "generated_at": "2026-12-18T22:36:00+00:00",
  "inputs": {
   "certificates": "READ",
   "family_map": "READ",
@@ -14487,8 +14482,8 @@
  "status": "OK",
  "summary": {
   "deferred_by_budget": 0,
-  "desk_coverage_pct": 9.484,
-  "n_edges": 25523,
+  "desk_coverage_pct": 9.67,
+  "n_edges": 28011,
   "relabelled_this_pass": 0,
   "symbols_measured": 190,
   "symbols_set_aside": {
@@ -14499,28 +14494,29 @@
  },
  "unmapped_families": {
   "asia": 5,
-  "carry": 14,
-  "conditioning_model": 3,
+  "carry": 15,
+  "conditioning_model": 5,
   "dav_range_filter_adx": 1,
   "dav_supertrend_trail": 1,
   "dow_effect": 2,
-  "ensemble": 23,
-  "entry_conditioned": 707,
+  "ensemble": 27,
+  "entry_conditioned": 700,
   "exit_operated": 14,
   "exogenous_conditioner": 2,
-  "formula": 18524,
+  "formula": 19818,
   "gotobi_tokyo_fix": 2,
-  "joint_genome": 129,
+  "joint_genome": 134,
   "lead_lag": 6,
   "macro_conditional": 48,
-  "mass_screen_clock": 301,
+  "mass_screen_clock": 387,
   "mass_screen_cond": 25,
   "mass_screen_lead": 6,
   "mass_screen_thresh": 3,
-  "spread_state": 60,
+  "neural_policy": 2,
+  "spread_state": 58,
   "style_premia": 3,
-  "triangle": 26,
-  "turn_of_month": 3
+  "triangle": 31,
+  "turn_of_month": 4
  },
  "unmapped_on_purpose": {
   "calendar_month": "a calendar drift, not one of the seven move types",
