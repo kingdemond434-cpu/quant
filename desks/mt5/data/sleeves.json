@@ -69791,7 +69791,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-02T21:59:30+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -69847,7 +69847,9 @@
       "cell_id": "AUDCHF.formula.p=4375d6e6efa5fe6e",
       "cert_key": "external.AUDCHF.formula.p=4375d6e6efa5fe6e",
       "cell_id_how": "forward clock key",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -75092,7 +75094,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 6.91 at correlation +0.39 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-02T22:01:15+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -75144,7 +75146,9 @@
       "cell_id": "AUDCHF.formula.p=97a3eefc4e6c79c3",
       "cert_key": "external.AUDCHF.formula.p=97a3eefc4e6c79c3",
       "cell_id_how": "forward clock key",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=3_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -76882,7 +76886,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-02T22:01:52+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -76946,7 +76950,9 @@
         "AUDCHF.formula.p=571a0c1143b6999b",
         "AUDCHF.formula.p=9f95e5fdce476442"
       ],
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -78518,7 +78524,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 5], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-02T22:02:20+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -78573,7 +78579,9 @@
       "cell_id": "AUDCHF.formula.p=b63fba1cb92a7d93",
       "cert_key": "external.AUDCHF.formula.p=b63fba1cb92a7d93",
       "cell_id_how": "forward clock key",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCAD.clock_transition.asia#entry_timing=delayed_execution_style=market_label=broker_rollover_representation=event_stamp_hour=23",
@@ -79313,7 +79321,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 7.59 at correlation +0.41 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-02T22:02:32+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -79368,7 +79376,9 @@
       "cell_id": "AUDCHF.formula.p=b4e411676393de1f",
       "cert_key": "external.AUDCHF.formula.p=b4e411676393de1f",
       "cell_id_how": "forward clock key",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -81368,7 +81378,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', ['delta', 'spread', 3], 24]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.59 at correlation +0.10 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-02T22:02:59+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -81423,7 +81433,9 @@
       "cell_id": "AUDCHF.formula.p=d0bf6fe07ba3f388",
       "cert_key": "external.AUDCHF.formula.p=d0bf6fe07ba3f388",
       "cell_id_how": "forward clock key",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -85979,7 +85991,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-02T22:04:18+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -86034,7 +86046,9 @@
       "cell_id": "AUDCHF.formula.p=bfaf955dbee9527e",
       "cert_key": "external.AUDCHF.formula.p=bfaf955dbee9527e",
       "cell_id_how": "forward clock key",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=32_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -90274,7 +90288,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.51 at correlation +0.14 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-02T22:06:02+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -90329,7 +90343,9 @@
       "cell_id": "AUDCHF.formula.p=e740508cfb7512c5",
       "cert_key": "external.AUDCHF.formula.p=e740508cfb7512c5",
       "cell_id_how": "forward clock key",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=GBPZAR",
@@ -92623,7 +92639,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 5.51 at correlation +0.30 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-02T22:11:37+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -92679,7 +92695,9 @@
       "cell_id": "AUDCHF.formula.p=c72939b33a84d830",
       "cert_key": "external.AUDCHF.formula.p=c72939b33a84d830",
       "cell_id_how": "forward clock key",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_label=tokyo_open_side=1_stamp_hour=0",
@@ -92955,7 +92973,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-02T22:11:43+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -93011,7 +93029,9 @@
       "cell_id": "AUDCHF.formula.p=a9ef82a4f6efe498",
       "cert_key": "external.AUDCHF.formula.p=a9ef82a4f6efe498",
       "cell_id_how": "forward clock key",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=2",
@@ -284414,7 +284434,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.18 at correlation +0.22 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T20:01:36+00:00",
       "shadow_exp": 0.014825015803453212,
       "family": "formula",
@@ -284457,7 +284477,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=48_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -329818,7 +329840,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 2], 3]]_hold_bars=16_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T06:16:29+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -329861,7 +329883,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
@@ -329925,7 +329949,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T06:16:29+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -329971,7 +329995,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['bars_since_max', ['ts_backfill', ['decay', 'spread', 3], 5], 12]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -329988,7 +330014,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['bars_since_max', ['ts_backfill', ['decay', 'spread', 3], 5], 12]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T06:16:29+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -330031,7 +330057,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "EURNZD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=16_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -330107,7 +330135,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', ['trade_when', 'range', 'spread'], 2]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T06:16:29+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -330146,7 +330174,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.overnight_gap_decay.asia#atr_n=14_gap_atr=0.8_rr=1.4_session=asia_stop_atr=1.2",
@@ -330310,7 +330340,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=1_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T06:16:29+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -330349,7 +330379,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "EURGBP.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -330536,7 +330568,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=1_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T06:16:29+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -330575,7 +330607,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "EURGBP.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1",
@@ -330638,7 +330672,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 24]_hold_bars=16_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T06:16:29+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -330674,7 +330708,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=4_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -330691,7 +330727,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=4_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T06:16:29+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -330731,7 +330767,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "EURGBP.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -330806,7 +330844,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=16_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T06:16:29+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -330846,7 +330884,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=8_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -330863,7 +330903,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=8_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T06:16:29+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -330899,7 +330939,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 2], 3]]_hold_bars=1_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -330916,7 +330958,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 2], 3]]_hold_bars=1_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T06:16:29+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -330959,7 +331001,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1",
@@ -331289,7 +331333,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T06:16:29+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -331332,7 +331376,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "EURGBP.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['max', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -331407,7 +331453,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', 'spread']_hold_bars=4_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T06:16:29+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -331442,7 +331488,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
@@ -331624,7 +331672,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=4_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T06:16:29+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -331660,7 +331708,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "EURGBP.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -331844,7 +331894,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T06:16:29+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -331887,7 +331937,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=32_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -332118,7 +332170,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=32_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T06:16:29+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -332157,7 +332209,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "EURGBP.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 5], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -332331,7 +332385,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=1_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T06:16:29+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -332375,7 +332429,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_regime=low_vol_session=asia_side=1_stamp_hour=1",
@@ -332544,7 +332600,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T06:16:29+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -332584,7 +332640,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "EURNZD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -397689,9 +397747,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=6, cum R -0.7042), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=96_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -398553,7 +398611,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T22:46:38+00:00",
       "shadow_exp": 0.2815822180199763,
       "family": "formula",
@@ -398591,7 +398649,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=24_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -398943,7 +399003,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T22:46:41+00:00",
       "shadow_exp": 0.0020246187574170745,
       "family": "formula",
@@ -398986,7 +399046,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.clock_transition.asia@M5#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
@@ -399570,9 +399632,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=6, cum R 0.0121), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -399704,7 +399766,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.60 at correlation +0.13 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T22:46:46+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -399743,7 +399805,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -399816,7 +399880,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.51 at correlation +0.14 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T22:46:47+00:00",
       "shadow_exp": 0.6079720106288785,
       "family": "formula",
@@ -399855,7 +399919,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -400041,7 +400107,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T22:46:49+00:00",
       "shadow_exp": -1.0378336242071196,
       "family": "formula",
@@ -400084,7 +400150,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -400558,9 +400626,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=6, cum R -2.5798), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -401021,7 +401089,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 5.46 at correlation +0.30 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T22:46:56+00:00",
       "shadow_exp": -0.11736593585143444,
       "family": "formula",
@@ -401067,7 +401135,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -401084,7 +401154,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T22:46:57+00:00",
       "shadow_exp": -1.0388659340659345,
       "family": "formula",
@@ -401122,7 +401192,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -401304,7 +401376,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 5], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 6.80 at correlation +0.38 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T22:46:58+00:00",
       "shadow_exp": 0.006887838786133812,
       "family": "formula",
@@ -401346,7 +401418,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -401543,7 +401617,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.00 at correlation +0.13 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T22:47:00+00:00",
       "shadow_exp": 1.5597877767936774,
       "family": "formula",
@@ -401582,7 +401656,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -401890,9 +401966,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=6, cum R -1.495), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delay', 'spread', 120]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -401947,9 +402023,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=6, cum R 1.6895), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=12_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -402068,9 +402144,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=6, cum R 1.6895), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -402141,7 +402217,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T22:47:05+00:00",
       "shadow_exp": -0.24916653324959123,
       "family": "formula",
@@ -402179,7 +402255,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -402242,9 +402320,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=6, cum R -1.495), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -402304,9 +402382,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=6, cum R 0.0121), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -402379,7 +402457,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T22:47:07+00:00",
       "shadow_exp": -0.4299635742219629,
       "family": "formula",
@@ -402414,7 +402492,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -403359,7 +403439,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-11T02:52:18+00:00",
       "shadow_exp": -0.4069078403133175,
       "family": "formula",
@@ -403402,7 +403482,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -404079,7 +404161,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-11T02:52:23+00:00",
       "shadow_exp": -0.25193894805128464,
       "family": "formula",
@@ -404129,7 +404211,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=12_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -404443,7 +404527,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', 'spread', 240], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.60 at correlation +0.15 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-11T02:52:26+00:00",
       "shadow_exp": -0.13896700742429308,
       "family": "formula",
@@ -404482,7 +404566,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -404647,9 +404733,9 @@
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R 1.4209), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=64_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -411084,7 +411170,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', ['delta', 'spread', 3], 24]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.02 at correlation +0.15 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T12:26:26+00:00",
       "shadow_exp": 0.6699737821080769,
       "family": "formula",
@@ -411126,7 +411212,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -411426,7 +411514,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T12:26:28+00:00",
       "shadow_exp": -0.24737964096974477,
       "family": "formula",
@@ -411464,7 +411552,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=128_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -411579,9 +411669,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=4, cum R -1.326), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=512_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -414801,7 +414891,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T21:22:53+00:00",
       "shadow_exp": -0.3603515815967363,
       "family": "formula",
@@ -414841,7 +414931,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -414894,9 +414986,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R -1.7317), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -414913,7 +415005,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T21:22:54+00:00",
       "shadow_exp": -0.023204725751860247,
       "family": "formula",
@@ -414949,7 +415041,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delay', 'spread', 120]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -415002,9 +415096,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R -1.7317), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -415218,9 +415312,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=7, cum R -2.5225), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -415401,7 +415495,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T21:22:58+00:00",
       "shadow_exp": -0.5153204738587692,
       "family": "formula",
@@ -415437,7 +415531,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -415454,7 +415550,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T21:22:58+00:00",
       "shadow_exp": 0.20819683845275413,
       "family": "formula",
@@ -415494,7 +415590,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -415551,9 +415649,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=7, cum R -3.6072), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -415608,9 +415706,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R -1.7317), which stands as this record's one probe candidate",
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)",
       "cell_ids": [
         "AUDCHF.formula.p=2bb5c4c648d3bc36",
         "AUDCHF.formula.p=9b5708b609901f7a"
@@ -415871,9 +415969,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=7, cum R -2.5225), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -415890,7 +415988,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T22:22:19+00:00",
       "shadow_exp": -1.0343763733646154,
       "family": "formula",
@@ -415926,7 +416024,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -416091,9 +416191,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=3, cum R -3.1031), which stands as this record's one probe candidate",
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)",
       "cell_ids": [
         "AUDCHF.formula.p=15aaf2851a9496e4",
         "AUDCHF.formula.p=8e2b60fad9e8e8b1"
@@ -416150,9 +416250,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R -1.7317), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -416225,7 +416325,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', ['delta', 'spread', 3], 24]]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.43 at correlation +0.09 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T22:22:21+00:00",
       "shadow_exp": 1.5597877767936774,
       "family": "formula",
@@ -416265,7 +416365,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', ['delta', 'spread', 3], 24]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -416282,7 +416384,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', ['delta', 'spread', 3], 24]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.64 at correlation +0.10 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T22:22:21+00:00",
       "shadow_exp": 0.14044296831891356,
       "family": "formula",
@@ -416322,7 +416424,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['delay', 'spread', 24], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -416379,9 +416483,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R -1.7317), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -416503,9 +416607,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=7, cum R -3.6072), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=32_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -416522,7 +416626,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=32_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T22:22:23+00:00",
       "shadow_exp": -0.29364661343057885,
       "family": "formula",
@@ -416560,7 +416664,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', ['delta', 'spread', 3], 24]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -416577,7 +416683,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', ['delta', 'spread', 3], 24]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.87 at correlation +0.13 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T22:22:23+00:00",
       "shadow_exp": 0.8604077945084511,
       "family": "formula",
@@ -416617,7 +416723,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=12_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -416634,7 +416742,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=12_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T22:22:24+00:00",
       "shadow_exp": -0.4787596455067329,
       "family": "formula",
@@ -416672,7 +416780,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -416689,7 +416799,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T22:22:24+00:00",
       "shadow_exp": -0.33150917857142953,
       "family": "formula",
@@ -416727,7 +416837,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -416781,9 +416893,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R -0.1624), which stands as this record's one probe candidate",
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)",
       "cell_ids": [
         "AUDCHF.formula.p=5bf67e8b5e360d02",
         "AUDCHF.formula.p=a4635e93c96bc013"
@@ -416841,9 +416953,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=3, cum R -3.1031), which stands as this record's one probe candidate",
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)",
       "cell_ids": [
         "AUDCHF.formula.p=3b7e0040f5f0a47e",
         "AUDCHF.formula.p=b8719cefce1d5258"
@@ -416864,7 +416976,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', ['delta', 'spread', 3], 24]]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.49 at correlation +0.08 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T22:22:25+00:00",
       "shadow_exp": 0.440168644818449,
       "family": "formula",
@@ -416904,7 +417016,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -416921,7 +417035,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 10.28 at correlation +0.55 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T22:22:26+00:00",
       "shadow_exp": 0.20298855303691613,
       "family": "formula",
@@ -416965,7 +417079,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -417435,9 +417551,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R -0.1624), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -417491,9 +417607,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R -1.7317), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -417602,9 +417718,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=7, cum R -2.5225), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -417678,7 +417794,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.40 at correlation +0.14 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T23:21:15+00:00",
       "shadow_exp": 1.5597877767936774,
       "family": "formula",
@@ -417714,7 +417830,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -417731,7 +417849,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.07 at correlation +0.12 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T23:21:16+00:00",
       "shadow_exp": 0.440168644818449,
       "family": "formula",
@@ -417768,7 +417886,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -417880,9 +418000,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=7, cum R -2.5225), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -418015,7 +418135,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.00 at correlation +0.13 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T23:21:18+00:00",
       "shadow_exp": 1.5597877767936774,
       "family": "formula",
@@ -418055,7 +418175,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -418112,9 +418234,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R -1.7317), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -418171,9 +418293,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=7, cum R -2.5225), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -418347,9 +418469,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R -1.7317), which stands as this record's one probe candidate",
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)",
       "cell_ids": [
         "AUDCHF.formula.p=653443f3b08da0db",
         "AUDCHF.formula.p=cfe4101eb4c827ea"
@@ -418407,9 +418529,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=7, cum R -2.5225), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -418616,9 +418738,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R 1.4209), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -418724,9 +418846,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=7, cum R -2.5225), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -418783,9 +418905,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R -0.1624), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -418906,7 +419028,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.78 at correlation +0.12 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T23:21:27+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -418944,7 +419066,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -419065,9 +419189,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=7, cum R -3.6072), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -419084,7 +419208,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.07 at correlation +0.12 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T23:21:29+00:00",
       "shadow_exp": 0.440168644818449,
       "family": "formula",
@@ -419124,7 +419248,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -419389,9 +419515,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R 1.4209), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -419408,7 +419534,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T23:21:31+00:00",
       "shadow_exp": 1.5597877767936774,
       "family": "formula",
@@ -419444,7 +419570,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -419552,9 +419680,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=7, cum R -2.5225), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -419612,9 +419740,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=7, cum R -2.5225), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -419672,9 +419800,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=7, cum R -3.6072), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -419732,9 +419860,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R 1.4209), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -419799,9 +419927,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=7, cum R -3.6072), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_label=tokyo_open_session=asia_side=1_stamp_hour=0",
@@ -419903,9 +420031,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R -1.7317), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -419963,9 +420091,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=7, cum R -3.6072), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -420073,9 +420201,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R 1.4209), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -420133,9 +420261,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R 1.4209), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -420243,9 +420371,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R -0.1624), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -420303,9 +420431,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R -1.7317), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -420322,7 +420450,7 @@
         "joined": "joined on \"audchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-13T02:21:23+00:00",
       "shadow_exp": -1.0368013143483046,
       "family": "formula",
@@ -420363,7 +420491,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -420421,9 +420551,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=7, cum R -3.6072), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -420531,9 +420661,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R -1.7317), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', 'spread', 240], 48]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -420587,9 +420717,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R 1.4209), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -420647,9 +420777,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=7, cum R -2.5225), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -420817,9 +420947,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=7, cum R -2.5225), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -420877,9 +421007,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-17T08:28:45.595288+00:00",
-      "excluded_at": "2026-12-17T07:05:11+00:00",
-      "excluded_class": "duplicate_of_standby",
-      "excluded_reason": "forward record identical to \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=7, cum R 1.4209), which stands as this record's one probe candidate"
+      "excluded_at": "2026-12-18T02:26:17+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "EURAUD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=2_hour=23_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=-1",
