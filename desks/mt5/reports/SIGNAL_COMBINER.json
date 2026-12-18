@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:45:36.325566+00:00",
+ "generated_at": "2026-12-18T22:50:53.439368+00:00",
  "source": "signal_combiner",
  "status": "OK",
  "n_targets": 71,
@@ -44,59 +44,59 @@
   "top_configs": [
    {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 1945,
-    "score": 0.80557,
-    "g_inner_sum": -748.460547,
+    "n": 1950,
+    "score": 0.79984,
+    "g_inner_sum": -761.428042,
     "selected": 24
    },
    {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 148.4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 1945,
-    "score": 0.73577,
-    "g_inner_sum": -851.50339,
+    "n": 1950,
+    "score": 0.77644,
+    "g_inner_sum": -859.699792,
     "selected": 30
    },
    {
     "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 1945,
-    "score": 0.69564,
-    "g_inner_sum": -289.795829,
+    "n": 1950,
+    "score": 0.69896,
+    "g_inner_sum": -296.561988,
     "selected": 68
    },
    {
+    "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 1950,
+    "score": 0.68048,
+    "g_inner_sum": -57679.614403,
+    "selected": 46
+   },
+   {
     "key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
-    "n": 1945,
-    "score": 0.64813,
-    "g_inner_sum": -259.555745,
+    "n": 1950,
+    "score": 0.65309,
+    "g_inner_sum": -266.321904,
     "selected": 141
    },
    {
     "key": "{\"comb\": \"enet\", \"hold\": 12, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.03, \"m\": 1.5, \"tilt\": 0.0}",
-    "n": 1945,
-    "score": 0.63852,
-    "g_inner_sum": -658.221415,
+    "n": 1950,
+    "score": 0.65065,
+    "g_inner_sum": -671.18891,
     "selected": 15
    },
    {
-    "key": "{\"comb\": \"hrp\", \"hold\": 6, \"kmax\": 16, \"m\": 1.5, \"tilt\": 0.0}",
-    "n": 2320,
-    "score": 0.61437,
-    "g_inner_sum": -1057.353136,
-    "selected": 119
-   },
-   {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 115.6, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 1945,
-    "score": 0.59322,
-    "g_inner_sum": -859.018539,
+    "n": 1950,
+    "score": 0.64171,
+    "g_inner_sum": -871.986034,
     "selected": 1
    },
    {
-    "key": "{\"comb\": \"enet\", \"hold\": 12, \"kmax\": 24, \"l1\": 0.5, \"lam\": 0.1, \"m\": 1.5, \"tilt\": 0.0}",
-    "n": 2320,
-    "score": 0.59273,
-    "g_inner_sum": -743.760046,
-    "selected": 37
+    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
+    "n": 1950,
+    "score": 0.62123,
+    "g_inner_sum": -2018.621613,
+    "selected": 107
    }
   ],
   "last_evolution": {
@@ -6759,7 +6759,7 @@
    "symbol": "CA60",
    "n_members_offered": 3,
    "n_members_built": 3,
-   "cost_frac": 0.003378336168392571,
+   "cost_frac": 0.0033328655475792085,
    "cell": "CA60.ensemble.ldn_ny",
    "session": "ldn_ny",
    "train_hours": [
@@ -6769,9 +6769,9 @@
    "trade_hours": "all (the ensemble family has no hour gate)",
    "lockbox_frac": 0.2,
    "embargo_bars": 24,
-   "dev_end": "2025-09-17 22:00:00+00:00",
+   "dev_end": "2025-09-18 16:00:00+00:00",
    "cost_surface": {
-    "base": 0.003378336168392571,
+    "base": 0.0033328655475792085,
     "fusion_hour_ratio_max": 1.333,
     "max_over_base": 1.333
    },
@@ -6789,8 +6789,8 @@
    "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
    "g_inner": 0.0,
    "g_full": 0.0,
-   "g_best_member": -13.63314,
-   "d_elogw": 13.63314,
+   "g_best_member": -13.408097,
+   "d_elogw": 13.408097,
    "n_full": 0,
    "t_full": 0.0,
    "t_deflated": -1.98,
@@ -6803,192 +6803,6 @@
     -4.36653e-05,
     -4.36653e-05,
     -4.36653e-05
-   ],
-   "hold_bars": 12,
-   "threshold": null,
-   "combiner": {
-    "comb": "ridge_1n",
-    "hold": 12,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0,
-    "k": 190.6
-   },
-   "n_exotic_or_cross_inputs": 0,
-   "proposed": false,
-   "proposal_verdict": "COST_BLOCKED"
-  },
-  {
-   "symbol": "CA60",
-   "n_members_offered": 3,
-   "n_members_built": 3,
-   "cost_frac": 0.003378336168392571,
-   "cell": "CA60.ensemble.london",
-   "session": "london",
-   "train_hours": [
-    8,
-    16
-   ],
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-09-17 22:00:00+00:00",
-   "cost_surface": {
-    "base": 0.003378336168392571,
-    "fusion_hour_ratio_max": 1.333,
-    "max_over_base": 1.333
-   },
-   "status": "COST_BLOCKED",
-   "n_configs": 24,
-   "pbo": 0.0,
-   "selected": {
-    "comb": "ridge_1n",
-    "hold": 12,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0,
-    "k": 190.6
-   },
-   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.0,
-   "g_full": 0.0,
-   "g_best_member": -13.192156,
-   "d_elogw": 13.192156,
-   "n_full": 0,
-   "t_full": 0.0,
-   "t_deflated": -1.98,
-   "holdout_net": 0.0,
-   "holdout_n": 0,
-   "net_full": 0.0,
-   "by_regime": null,
-   "n_members": 3,
-   "weights": [
-    -7.92323e-05,
-    -7.92323e-05,
-    -7.92323e-05
-   ],
-   "hold_bars": 12,
-   "threshold": null,
-   "combiner": {
-    "comb": "ridge_1n",
-    "hold": 12,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0,
-    "k": 190.6
-   },
-   "n_exotic_or_cross_inputs": 0,
-   "proposed": false,
-   "proposal_verdict": "COST_BLOCKED"
-  },
-  {
-   "symbol": "CA60",
-   "n_members_offered": 3,
-   "n_members_built": 3,
-   "cost_frac": 0.003378336168392571,
-   "cell": "CA60.ensemble.ny",
-   "session": "ny",
-   "train_hours": [
-    14,
-    22
-   ],
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-09-17 22:00:00+00:00",
-   "cost_surface": {
-    "base": 0.003378336168392571,
-    "fusion_hour_ratio_max": 1.333,
-    "max_over_base": 1.333
-   },
-   "status": "COST_BLOCKED",
-   "n_configs": 24,
-   "pbo": 0.0,
-   "selected": {
-    "comb": "ridge_1n",
-    "hold": 12,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0,
-    "k": 190.6
-   },
-   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.0,
-   "g_full": 0.0,
-   "g_best_member": -13.192156,
-   "d_elogw": 13.192156,
-   "n_full": 0,
-   "t_full": 0.0,
-   "t_deflated": -1.98,
-   "holdout_net": 0.0,
-   "holdout_n": 0,
-   "net_full": 0.0,
-   "by_regime": null,
-   "n_members": 3,
-   "weights": [
-    -8.08591e-05,
-    -8.08591e-05,
-    -8.08591e-05
-   ],
-   "hold_bars": 12,
-   "threshold": null,
-   "combiner": {
-    "comb": "ridge_1n",
-    "hold": 12,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0,
-    "k": 190.6
-   },
-   "n_exotic_or_cross_inputs": 0,
-   "proposed": false,
-   "proposal_verdict": "COST_BLOCKED"
-  },
-  {
-   "symbol": "CA60",
-   "n_members_offered": 3,
-   "n_members_built": 3,
-   "cost_frac": 0.003378336168392571,
-   "cell": "CA60.ensemble.all",
-   "session": "all",
-   "train_hours": null,
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-09-17 22:00:00+00:00",
-   "cost_surface": {
-    "base": 0.003378336168392571,
-    "fusion_hour_ratio_max": 1.333,
-    "max_over_base": 1.333
-   },
-   "status": "COST_BLOCKED",
-   "n_configs": 24,
-   "pbo": 0.0,
-   "selected": {
-    "comb": "ridge_1n",
-    "hold": 12,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0,
-    "k": 190.6
-   },
-   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.0,
-   "g_full": 0.0,
-   "g_best_member": -13.192156,
-   "d_elogw": 13.192156,
-   "n_full": 0,
-   "t_full": 0.0,
-   "t_deflated": -1.98,
-   "holdout_net": 0.0,
-   "holdout_n": 0,
-   "net_full": 0.0,
-   "by_regime": null,
-   "n_members": 3,
-   "weights": [
-    -0.0001469918,
-    -0.0001469918,
-    -0.0001469918
    ],
    "hold_bars": 12,
    "threshold": null,
@@ -7084,6 +6898,192 @@
    },
    "proposed": false,
    "proposal_verdict": "n_full<30"
+  },
+  {
+   "symbol": "CA60",
+   "n_members_offered": 3,
+   "n_members_built": 3,
+   "cost_frac": 0.0033328655475792085,
+   "cell": "CA60.ensemble.london",
+   "session": "london",
+   "train_hours": [
+    8,
+    16
+   ],
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-09-18 16:00:00+00:00",
+   "cost_surface": {
+    "base": 0.0033328655475792085,
+    "fusion_hour_ratio_max": 1.333,
+    "max_over_base": 1.333
+   },
+   "status": "COST_BLOCKED",
+   "n_configs": 24,
+   "pbo": 0.0,
+   "selected": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+   "g_inner": 0.0,
+   "g_full": 0.0,
+   "g_best_member": -12.765776,
+   "d_elogw": 12.765776,
+   "n_full": 0,
+   "t_full": 0.0,
+   "t_deflated": -1.98,
+   "holdout_net": 0.0,
+   "holdout_n": 0,
+   "net_full": 0.0,
+   "by_regime": null,
+   "n_members": 3,
+   "weights": [
+    -7.92323e-05,
+    -7.92323e-05,
+    -7.92323e-05
+   ],
+   "hold_bars": 12,
+   "threshold": null,
+   "combiner": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "n_exotic_or_cross_inputs": 0,
+   "proposed": false,
+   "proposal_verdict": "COST_BLOCKED"
+  },
+  {
+   "symbol": "CA60",
+   "n_members_offered": 3,
+   "n_members_built": 3,
+   "cost_frac": 0.0033328655475792085,
+   "cell": "CA60.ensemble.ny",
+   "session": "ny",
+   "train_hours": [
+    14,
+    22
+   ],
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-09-18 16:00:00+00:00",
+   "cost_surface": {
+    "base": 0.0033328655475792085,
+    "fusion_hour_ratio_max": 1.333,
+    "max_over_base": 1.333
+   },
+   "status": "COST_BLOCKED",
+   "n_configs": 24,
+   "pbo": 0.0,
+   "selected": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+   "g_inner": 0.0,
+   "g_full": 0.0,
+   "g_best_member": -12.765776,
+   "d_elogw": 12.765776,
+   "n_full": 0,
+   "t_full": 0.0,
+   "t_deflated": -1.98,
+   "holdout_net": 0.0,
+   "holdout_n": 0,
+   "net_full": 0.0,
+   "by_regime": null,
+   "n_members": 3,
+   "weights": [
+    -8.08591e-05,
+    -8.08591e-05,
+    -8.08591e-05
+   ],
+   "hold_bars": 12,
+   "threshold": null,
+   "combiner": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "n_exotic_or_cross_inputs": 0,
+   "proposed": false,
+   "proposal_verdict": "COST_BLOCKED"
+  },
+  {
+   "symbol": "CA60",
+   "n_members_offered": 3,
+   "n_members_built": 3,
+   "cost_frac": 0.0033328655475792085,
+   "cell": "CA60.ensemble.all",
+   "session": "all",
+   "train_hours": null,
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-09-18 16:00:00+00:00",
+   "cost_surface": {
+    "base": 0.0033328655475792085,
+    "fusion_hour_ratio_max": 1.333,
+    "max_over_base": 1.333
+   },
+   "status": "COST_BLOCKED",
+   "n_configs": 24,
+   "pbo": 0.0,
+   "selected": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+   "g_inner": 0.0,
+   "g_full": 0.0,
+   "g_best_member": -12.765776,
+   "d_elogw": 12.765776,
+   "n_full": 0,
+   "t_full": 0.0,
+   "t_deflated": -1.98,
+   "holdout_net": 0.0,
+   "holdout_n": 0,
+   "net_full": 0.0,
+   "by_regime": null,
+   "n_members": 3,
+   "weights": [
+    -0.0001469918,
+    -0.0001469918,
+    -0.0001469918
+   ],
+   "hold_bars": 12,
+   "threshold": null,
+   "combiner": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "n_exotic_or_cross_inputs": 0,
+   "proposed": false,
+   "proposal_verdict": "COST_BLOCKED"
   },
   {
    "symbol": "USDX",
@@ -8213,69 +8213,6 @@
    "proposal_verdict": "COST_BLOCKED"
   },
   {
-   "symbol": "CA60",
-   "n_members_offered": 3,
-   "n_members_built": 3,
-   "cost_frac": 0.003378336168392571,
-   "cell": "CA60.ensemble.asia",
-   "session": "asia",
-   "train_hours": [
-    0,
-    8
-   ],
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-09-17 22:00:00+00:00",
-   "cost_surface": {
-    "base": 0.003378336168392571,
-    "fusion_hour_ratio_max": 1.333,
-    "max_over_base": 1.333
-   },
-   "status": "COST_BLOCKED",
-   "n_configs": 24,
-   "pbo": 0.0,
-   "selected": {
-    "comb": "ridge_1n",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0,
-    "k": 854.1
-   },
-   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 24, \"k\": 854.1, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.0,
-   "g_full": 0.0,
-   "g_best_member": -3.421612,
-   "d_elogw": 3.421612,
-   "n_full": 0,
-   "t_full": 0.0,
-   "t_deflated": -1.98,
-   "holdout_net": 0.0,
-   "holdout_n": 0,
-   "net_full": 0.0,
-   "by_regime": null,
-   "n_members": 3,
-   "weights": [
-    -0.0006497288,
-    -0.0006497288,
-    -0.0006497288
-   ],
-   "hold_bars": 24,
-   "threshold": null,
-   "combiner": {
-    "comb": "ridge_1n",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0,
-    "k": 854.1
-   },
-   "n_exotic_or_cross_inputs": 0,
-   "proposed": false,
-   "proposal_verdict": "COST_BLOCKED"
-  },
-  {
    "symbol": "AUS200",
    "n_members_offered": 35,
    "n_members_built": 35,
@@ -8446,6 +8383,69 @@
    "proposed": true,
    "proposal_verdict": "ok",
    "throttled": "changed book; re-proposal waits out REPROPOSE_S"
+  },
+  {
+   "symbol": "CA60",
+   "n_members_offered": 3,
+   "n_members_built": 3,
+   "cost_frac": 0.0033328655475792085,
+   "cell": "CA60.ensemble.asia",
+   "session": "asia",
+   "train_hours": [
+    0,
+    8
+   ],
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-09-18 16:00:00+00:00",
+   "cost_surface": {
+    "base": 0.0033328655475792085,
+    "fusion_hour_ratio_max": 1.333,
+    "max_over_base": 1.333
+   },
+   "status": "COST_BLOCKED",
+   "n_configs": 24,
+   "pbo": 0.0,
+   "selected": {
+    "comb": "ridge_1n",
+    "hold": 24,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 854.1
+   },
+   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 24, \"k\": 854.1, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+   "g_inner": 0.0,
+   "g_full": 0.0,
+   "g_best_member": -3.203908,
+   "d_elogw": 3.203908,
+   "n_full": 0,
+   "t_full": 0.0,
+   "t_deflated": -1.98,
+   "holdout_net": 0.0,
+   "holdout_n": 0,
+   "net_full": 0.0,
+   "by_regime": null,
+   "n_members": 3,
+   "weights": [
+    -0.0006497288,
+    -0.0006497288,
+    -0.0006497288
+   ],
+   "hold_bars": 24,
+   "threshold": null,
+   "combiner": {
+    "comb": "ridge_1n",
+    "hold": 24,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 854.1
+   },
+   "n_exotic_or_cross_inputs": 0,
+   "proposed": false,
+   "proposal_verdict": "COST_BLOCKED"
   },
   {
    "symbol": "USDX",
@@ -20481,11 +20481,11 @@
  "resident": {
   "pid": 22312,
   "started_at": "2026-12-18T22:20:23.744714+00:00",
-  "steps": 6,
+  "steps": 7,
   "proposed_this_process": 0,
   "priority": "BELOW_NORMAL",
   "duty": {
-   "busy_s": 1497.0,
+   "busy_s": 1808.3,
    "idle_s": 0.0,
    "duty_lifetime": 1.0,
    "duty_last_hour": 1.0,
