@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-18T08:16:59+00:00",
+  "updated_at": "2026-12-18T08:32:36+00:00",
   "certificate_lookup_error": null,
   "shadow_start": "2026-08-22T18:00:00+00:00",
   "source": {
-    "fetched_at": "2026-12-18T07:06:12+00:00",
+    "fetched_at": "2026-12-18T08:21:22+00:00",
     "source_server": "FusionMarkets-Live",
     "source_company": "Fusion Markets Pty Ltd",
     "account_trade_allowed": true,
     "symbol": "XAUUSD",
     "rows": {
-      "M1": 1003059,
-      "M5": 432847,
-      "M15": 100510
+      "M1": 1003135,
+      "M5": 432862,
+      "M15": 100515
     },
     "promotion_authority": true
   },
@@ -67,12 +67,13 @@
       },
       "forward_t": 2.1371380120729477,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-12-18T09:05:00+00:00",
+      "last_source_bar": "2026-12-18T10:20:00+00:00",
       "matured": true,
       "source_trading_lag_hours": 0.0,
       "source_stale": false,
-      "promotion_authority": true,
-      "note": "Fusion-native forward shadow."
+      "promotion_authority": false,
+      "note": "Fusion-native forward shadow.",
+      "gate_reason": "no canonical ten-gate certificate; promotion authority REVOKED until certified. The sleeve keeps accruing forward evidence -- that costs nothing and is never wasted -- but it cannot promote. Certifying it needs a gauntlet on its own timeframe (register #134)."
     },
     "xau_m5_anti_momentum_ny": {
       "forward_start": "2026-08-22T18:00:00+00:00",
@@ -122,7 +123,7 @@
       },
       "forward_t": 1.2930810972554792,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-12-18T09:05:00+00:00",
+      "last_source_bar": "2026-12-18T10:20:00+00:00",
       "matured": true,
       "source_trading_lag_hours": 0.0,
       "source_stale": false,
@@ -142,13 +143,13 @@
         "target_atr": 1.5,
         "max_hold": 6
       },
-      "n": 685,
+      "n": 686,
       "n_historical": 0,
       "days": 118,
       "ledger_append": {
         "mode": "append",
         "kept": 685,
-        "appended": 0,
+        "appended": 1,
         "drift": 655,
         "drift_fields": {
           "r": 655,
@@ -160,24 +161,24 @@
       },
       "days_active": 118,
       "forward_empty_reason": "",
-      "expectancy_r": 0.03997500476519519,
+      "expectancy_r": 0.04004087842298136,
       "max_drawdown_r": -9.634757849854104,
       "forward_verdict": {
-        "n_eff": 669.9,
+        "n_eff": 670.93,
         "n_eff_basis": "acf_adjusted(rho_sum=0.011)",
-        "seq_lower_bound": -0.31947,
+        "seq_lower_bound": -0.319161,
         "significant": false,
         "independent": true,
-        "reason": "685 trades (n_eff 669.9), 118d, always-valid lower bound -0.3195R > 0",
-        "e_value": 0.0596,
+        "reason": "686 trades (n_eff 670.9), 118d, always-valid lower bound -0.3192R > 0",
+        "e_value": 0.0592,
         "e_crossed_at": null,
-        "e_n": 685,
+        "e_n": 686,
         "e_kill_supported": false,
         "e_status": "MEASURED"
       },
-      "forward_t": 2.130816406486898,
+      "forward_t": 2.1374325869137136,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-12-18T09:00:00+00:00",
+      "last_source_bar": "2026-12-18T10:15:00+00:00",
       "matured": true,
       "source_trading_lag_hours": 0.0,
       "source_stale": false,
@@ -208,8 +209,8 @@
         "drift_fields": {
           "r": 1051,
           "closed_at": 28,
-          "risk_allocated_r": 3,
-          "depth": 3
+          "depth": 3,
+          "risk_allocated_r": 3
         },
         "derived_not_recorded": 0,
         "recorded_not_derived": 0,
@@ -234,7 +235,7 @@
       },
       "forward_t": 0.4148607738499006,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-12-18T09:00:00+00:00",
+      "last_source_bar": "2026-12-18T10:15:00+00:00",
       "matured": true,
       "source_trading_lag_hours": 0.0,
       "source_stale": false,

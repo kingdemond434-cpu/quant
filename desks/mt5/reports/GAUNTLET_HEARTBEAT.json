@@ -1,64 +1,34 @@
 {
- "pid": 35316,
- "create_time": 1797564725.20718,
- "status": "DONE",
- "started_utc": "2026-12-18T03:32:11+00:00",
- "beat_utc": "2026-12-18T08:33:23+00:00",
- "beats": 520,
+ "pid": 30376,
+ "create_time": 1797582892.7454755,
+ "status": "RUNNING",
+ "started_utc": "2026-12-18T08:35:09+00:00",
+ "beat_utc": "2026-12-18T08:50:34+00:00",
+ "beats": 29,
  "beat_every_s": 30.0,
- "phase": "done",
- "phase_started_utc": "2026-12-18T08:33:22+00:00",
- "phase_elapsed_s": null,
- "phases_done": {
-  "plan": 5891.4,
-  "prewarm": 1.1,
-  "build_shards": 8226.8,
-  "collect_and_cut": 947.8,
-  "rule_shards": 146.9,
-  "merge_and_publish": 2757.0
- },
+ "phase": "plan",
+ "phase_started_utc": "2026-12-18T08:35:53+00:00",
+ "phase_elapsed_s": 881.0,
+ "phases_done": {},
  "deadlines": {
   "kind": "SLOW thresholds (amber, never a kill); only no_progress_s kills",
   "run_s": 64800.0,
-  "run_deadline_utc": "2026-12-18T21:32:11+00:00",
-  "phase_s": null,
-  "phase_deadline_utc": null,
+  "run_deadline_utc": "2026-12-19T02:35:09+00:00",
+  "phase_s": 42463.8,
+  "phase_deadline_utc": "2026-12-18T20:23:37+00:00",
   "no_progress_s": 1800.0,
   "consecutive_stalls": 0
  },
- "run_deadline_utc": "2026-12-18T21:32:11+00:00",
+ "run_deadline_utc": "2026-12-19T02:35:09+00:00",
  "slow": [],
- "shards": {
-  "phase": "rule",
-  "total": 15,
-  "done": 15,
-  "failed": 0,
-  "running": 0,
-  "stalled": 0,
-  "slow": 0,
-  "retrying": 0,
-  "shard_slow_s": 1800.0,
-  "shard_idle_kill_s": 1800.0,
-  "wave_started_utc": "2026-12-18T07:44:59+00:00",
-  "admission": {
-   "floor": 1,
-   "widest": 10,
-   "last": {
-    "running": 5,
-    "available_mb": 36225.3,
-    "wave_rss_mb": 4719.2,
-    "estimate_mb": 4717.1,
-    "estimate_basis": "this_wave_peak_x_margin",
-    "room_mb": 12641.7,
-    "reserve_mb": 9829.8,
-    "admitted": true
-   }
-  }
+ "shards": {},
+ "tree": {
+  "procs": 12,
+  "rss_mb": 11194.3,
+  "cpu_s": 1056.6
  },
- "tree": null,
  "progress": "MEASURED",
- "last_progress_utc": "2026-12-18T08:33:23+00:00",
+ "last_progress_utc": "2026-12-18T08:50:34+00:00",
  "idle_s": 0.0,
- "progress_gaps": 5,
- "rc": 0
+ "progress_gaps": 0
 }
