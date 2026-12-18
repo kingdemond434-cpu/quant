@@ -4603,9 +4603,9 @@
         "timeframe": "H1"
       },
       "lot": "auto_ramp",
-      "risk_frac": 1.1e-05,
-      "status": "LIVE",
-      "risk_frac_source": "allocator_probe",
+      "risk_frac": 0.0,
+      "status": "RETIRED",
+      "risk_frac_source": "none",
       "certificate": {
         "source": "UNIVERSAL_SURVIVORS",
         "cell": "external.AUDCHF.overnight_gap_decay.p=4e3e7963cfc9ce12",
@@ -4673,7 +4673,9 @@
         "problems": []
       },
       "decay_faded": "2026-12-18T11:55:35+00:00",
-      "decay_fade_basis": "own"
+      "decay_fade_basis": "own",
+      "retired_at": "2026-12-18T14:06:17+00:00",
+      "retire_reason": "Tier S door: IDENTITY_MISMATCH: the gateway trades a spec research did not certify (params)"
     },
     {
       "name": "audnzd_cross_asset_residual_asia_p_cd305328d4d3f7f5",
@@ -20850,9 +20852,9 @@
         "timeframe": "M15"
       },
       "lot": "auto_ramp",
-      "risk_frac": 1.1e-05,
-      "status": "LIVE",
-      "risk_frac_source": "allocator_probe",
+      "risk_frac": 0.0,
+      "status": "RETIRED",
+      "risk_frac_source": "none",
       "certificate": {
         "source": "UNIVERSAL_SURVIVORS",
         "cell": "external.GBPCHF@M15.cross_asset_residual.p=49eee8b22060afb7",
@@ -20918,7 +20920,9 @@
         "version_hash": "e3382f7da873ca67",
         "ok": true,
         "problems": []
-      }
+      },
+      "retired_at": "2026-12-18T14:06:17+00:00",
+      "retire_reason": "Tier S door: IDENTITY_MISMATCH: the gateway trades a spec research did not certify (params)"
     },
     {
       "name": "gbpchf_clock_transition_asia_p_caebb3dcbda3756e",
@@ -40520,9 +40524,9 @@
         "timeframe": "H1"
       },
       "lot": "auto_ramp",
-      "risk_frac": 1.1e-05,
-      "status": "LIVE",
-      "risk_frac_source": "allocator_probe",
+      "risk_frac": 0.0,
+      "status": "RETIRED",
+      "risk_frac_source": "none",
       "certificate": {
         "source": "UNIVERSAL_SURVIVORS",
         "cell": "external.EURCHF.spread_state.p=db20cbc22a628573",
@@ -40590,7 +40594,9 @@
         "heat": 1.1e-05,
         "exp_r": null,
         "source": "pf_allocator explore lend"
-      }
+      },
+      "retired_at": "2026-12-18T14:06:17+00:00",
+      "retire_reason": "Tier S door: IDENTITY_MISMATCH: the gateway trades a spec research did not certify (params)"
     },
     {
       "name": "eurzar_formula_asia_p_4ab7a304c977a7b0",
@@ -41828,9 +41834,9 @@
         "timeframe": "H1"
       },
       "lot": "auto_ramp",
-      "risk_frac": 1.1e-05,
-      "status": "LIVE",
-      "risk_frac_source": "allocator_probe",
+      "risk_frac": 0.0,
+      "status": "RETIRED",
+      "risk_frac_source": "none",
       "certificate": {
         "source": "UNIVERSAL_SURVIVORS",
         "cell": "external.AUDCHF.formula.p=dd27f59de50f8892",
@@ -41896,7 +41902,9 @@
         "version_hash": "d34daad5f860ffd5",
         "ok": true,
         "problems": []
-      }
+      },
+      "retired_at": "2026-12-18T14:06:17+00:00",
+      "retire_reason": "Tier S door: IDENTITY_MISMATCH: the gateway trades a spec research did not certify (params)"
     },
     {
       "name": "chfdkk_formula_asia_p_5ce49aa1e4fe3447",
@@ -67221,7 +67229,7 @@
         "joined": "joined on 'audchf|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.52 at correlation +0.32 to the held book"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-02T21:58:36+00:00",
       "shadow_exp": 0.1960168969315477,
       "family": "formula",
@@ -67266,14 +67274,12 @@
       "demote_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.34 at correlation +0.43 to the held book",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "current_standby_reason": "standby on the current reading -- the only allocator row on 'audchf|asia' prices 'ensemble', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-16T07:02:36+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.52 at correlation +0.32 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:06:23+00:00",
       "cell_id": "AUDCHF.formula.p=dd27f59de50f8892",
       "cert_key": "external.AUDCHF.formula.p=dd27f59de50f8892",
       "cell_id_how": "forward clock key",
-      "excluded_at": "2026-12-17T00:22:29+00:00",
-      "excluded_class": "duplicate_certificate",
-      "excluded_reason": "second roster row on its certificate cell; the cell is held as 'audchf_formula_asia_p_dd27f59de50f8892'"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -72028,7 +72034,7 @@
         "joined": "joined on 'audcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.96 at correlation +0.12 to the held book"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-02T22:00:08+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -72074,14 +72080,12 @@
       "demote_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.68 at correlation +0.06 to the held book",
       "canonical_identity": "audcad|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "current_standby_reason": "no allocator row answers to any of [\"audcad.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'audcad|formula|asia', 'audcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
-      "current_standby_reason_at": "2026-12-16T23:58:32+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.96 at correlation +0.12 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:19:56+00:00",
       "cell_id": "AUDCAD.formula.p=388124fb646a1f5d",
       "cert_key": "external.AUDCAD.formula.p=388124fb646a1f5d",
       "cell_id_how": "forward clock key",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity (no H1 bars from any source for AUDCAD covering SHADOW_START 2026-08-16)"
+      "standby_class": "unmeasured"
     },
     {
       "name": "AUDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=12_norm=240_regime=low_vol_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -72654,7 +72658,7 @@
         "joined": "joined on 'audcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.96 at correlation +0.12 to the held book"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-02T22:00:23+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -72699,14 +72703,12 @@
       "demote_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.68 at correlation +0.06 to the held book",
       "canonical_identity": "audcad|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "current_standby_reason": "standby on the current reading -- the only allocator row on 'audcad|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.96 at correlation +0.12 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "cell_id": "AUDCAD.formula.p=4b689bd0bfaf9a08",
       "cert_key": "external.AUDCAD.formula.p=4b689bd0bfaf9a08",
       "cell_id_how": "forward clock key",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity (no H1 bars from any source for AUDCAD covering SHADOW_START 2026-08-16)"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "AUDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=CADCHF",
@@ -91255,14 +91257,14 @@
       "demote_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.68 at correlation +0.06 to the held book",
       "canonical_identity": "audcad|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "current_standby_reason": "standby on the current reading -- the only allocator row on 'audcad|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.96 at correlation +0.12 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "cell_id": "AUDCAD.formula.p=19473f19bb8bac5f",
       "cert_key": "external.AUDCAD.formula.p=19473f19bb8bac5f",
       "cell_id_how": "forward clock key",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
+      "excluded_at": "2026-12-18T14:19:55+00:00",
       "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCAD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=1",
@@ -172412,14 +172414,14 @@
       "demote_reason": "standby on the current reading -- the only allocator row on 'cadchf|asia' prices 'formula', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "canonical_identity": "cadchf|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 10.07 at correlation +0.50 to the held book",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "no allocator row answers to any of ['cadchf.clock_transition.asia@m5#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1', 'cadchf|clock_transition|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "cell_id": "CADCHF@M5.clock_transition.p=ea3673aced103eeb",
       "cert_key": "external.CADCHF@M5.clock_transition.p=ea3673aced103eeb",
       "cell_id_how": "forward clock key",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
+      "excluded_at": "2026-12-18T14:16:30+00:00",
       "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "AUDCHF.clock_transition.asia@M5#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
@@ -184145,11 +184147,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.67 at correlation +0.25 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
+      "excluded_at": "2026-12-18T14:16:30+00:00",
       "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16)"
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -186095,9 +186097,9 @@
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16)"
+      "excluded_at": "2026-12-18T14:11:29+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" (n=3, cum R 0.4209), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -196696,11 +196698,11 @@
       "cell_id_how": "forward clock key",
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.67 at correlation +0.25 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
+      "excluded_at": "2026-12-18T14:19:55+00:00",
       "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16)"
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCAD covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -219317,7 +219319,7 @@
         "joined": "joined on 'eurcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.92 at correlation +0.10 to the held book"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-09T17:06:36+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -219345,8 +219347,8 @@
         "stop_atr": 2.0
       },
       "exec": "family_market",
-      "current_standby_reason": "standby on the current reading -- the only allocator row on 'eurcad|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.92 at correlation +0.10 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
       "cell_id": "EURCAD.formula.p=fab62283ef2e8f4f",
@@ -219354,9 +219356,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "eurcad|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "CADJPY.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -225991,7 +225991,7 @@
         "joined": "joined on 'eurcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.92 at correlation +0.10 to the held book"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-09T17:06:45+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -226027,8 +226027,8 @@
         "stop_atr": 2.0
       },
       "exec": "family_market",
-      "current_standby_reason": "standby on the current reading -- the only allocator row on 'eurcad|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.92 at correlation +0.10 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
       "cell_id": "EURCAD.formula.p=6aad22e6d25cfe18",
@@ -226036,9 +226036,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "eurcad|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['delay', 'spread', 24], 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -228327,7 +228325,7 @@
         "joined": "joined on 'eurcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.92 at correlation +0.10 to the held book"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-09T17:06:49+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -228361,8 +228359,8 @@
         "stop_atr": 2.0
       },
       "exec": "family_market",
-      "current_standby_reason": "standby on the current reading -- the only allocator row on 'eurcad|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.92 at correlation +0.10 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
       "cell_id": "EURCAD.formula.p=f0847d846cad8a63",
@@ -228370,9 +228368,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "eurcad|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -237815,7 +237811,7 @@
         "joined": "joined on 'eurcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.92 at correlation +0.10 to the held book"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-09T17:07:03+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -237855,8 +237851,8 @@
         "stop_atr": 2.0
       },
       "exec": "family_market",
-      "current_standby_reason": "standby on the current reading -- the only allocator row on 'eurcad|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.92 at correlation +0.10 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
       "cell_id": "EURCAD.formula.p=7e4cd1775e8c1a48",
@@ -237864,9 +237860,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "eurcad|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 24]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -250744,7 +250738,7 @@
         "joined": "joined on 'gbpaud|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 5.56 at correlation +0.06 to the held book"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-09T17:15:37+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -250764,8 +250758,8 @@
         "timeframe": "M30"
       },
       "exec": "family_market",
-      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 5.61 at correlation +0.11 to the held book",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 5.56 at correlation +0.06 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
       "cell_id": "GBPAUD@M30.clock_transition.p=4f36fa38b2ab32bb",
@@ -250773,9 +250767,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "gbpaud|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -257825,7 +257817,7 @@
         "joined": "no allocator row answers to any of [\"gbpnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['max', 'spread', 2]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'gbpnzd|formula|asia', 'gbpnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"gbpnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['max', 'spread', 2]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'gbpnzd|formula|asia', 'gbpnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-09T17:41:19+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -257851,8 +257843,8 @@
         "stop_atr": 2.0
       },
       "exec": "family_market",
-      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.92 at correlation +0.16 to the held book",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "no allocator row answers to any of [\"gbpnzd.formula.asia#atr_n=20_entry_z=1.5_expr=['max', 'spread', 2]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'gbpnzd|formula|asia', 'gbpnzd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
       "cell_id": "GBPNZD.formula.p=53f30a2b0d1190fb",
@@ -257860,9 +257852,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "gbpnzd|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "unmeasured"
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -258554,7 +258544,7 @@
         "joined": "joined on 'nzdchf|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.67 at correlation +0.44 to the held book"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-09T17:41:19+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -258584,8 +258574,8 @@
         "regime": "low_vol"
       },
       "exec": "family_market",
-      "current_standby_reason": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=64_norm=240_regime=low_vol_rr=1.5_side_mode=fade_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.67 at correlation +0.44 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
       "cell_id": "NZDCHF@M30.formula.p=8f05c237bf88724c",
@@ -258593,9 +258583,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "nzdchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -266243,7 +266231,7 @@
         "joined": "joined on 'nzdjpy|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.43 at correlation +0.34 to the held book"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-09T17:51:20+00:00",
       "shadow_exp": 0.13094968770502652,
       "family": "formula",
@@ -266271,8 +266259,8 @@
         "stop_atr": 2.0
       },
       "exec": "family_market",
-      "current_standby_reason": "no allocator row answers to any of [\"nzdjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\", 'nzdjpy|formula|asia', 'nzdjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
-      "current_standby_reason_at": "2026-12-16T23:58:32+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.43 at correlation +0.34 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:16:31+00:00",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
       "cell_id": "NZDJPY.formula.p=39ec91a72be93fc1",
@@ -266280,9 +266268,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "nzdjpy|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 5], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -268661,7 +268647,7 @@
         "joined": "joined on 'nzdjpy|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.43 at correlation +0.34 to the held book"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-09T17:51:26+00:00",
       "shadow_exp": 0.13218244948226118,
       "family": "formula",
@@ -268689,8 +268675,8 @@
         "stop_atr": 2.0
       },
       "exec": "family_market",
-      "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdjpy|asia' prices 'overnight_gap_decay', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.43 at correlation +0.34 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
       "cell_id": "NZDJPY.formula.p=18cf21fcedbbe3ea",
@@ -268698,9 +268684,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "nzdjpy|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['add', 'spread', 'spread']]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -268993,7 +268977,7 @@
         "joined": "joined on 'nzdjpy|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.43 at correlation +0.34 to the held book"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-09T17:52:08+00:00",
       "shadow_exp": 0.13094968770502652,
       "family": "formula",
@@ -269018,8 +269002,8 @@
         "stop_atr": 2.0
       },
       "exec": "family_market",
-      "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdjpy|asia' prices 'overnight_gap_decay', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.43 at correlation +0.34 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
       "cell_id": "NZDJPY.formula.p=45d225d774e4b8d6",
@@ -269027,9 +269011,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "nzdjpy|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -275436,7 +275418,7 @@
         "joined": "joined on 'nzdjpy|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.43 at correlation +0.34 to the held book"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-09T18:03:50+00:00",
       "shadow_exp": 0.13094968770502652,
       "family": "formula",
@@ -275465,8 +275447,8 @@
         "stop_atr": 2.0
       },
       "exec": "family_market",
-      "current_standby_reason": "no allocator row answers to any of [\"nzdjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'nzdjpy|formula|asia', 'nzdjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
-      "current_standby_reason_at": "2026-12-16T23:58:32+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.43 at correlation +0.34 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:16:31+00:00",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
       "cell_id": "NZDJPY.formula.p=000445d8dbe85662",
@@ -275474,9 +275456,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "nzdjpy|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -307687,7 +307667,7 @@
         "joined": "no allocator row answers to any of [\"eurchf.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=8_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'eurchf|formula|asia', 'eurchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"eurchf.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=8_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'eurchf|formula|asia', 'eurchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-10T01:11:20+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -307718,8 +307698,8 @@
         "stop_atr": 2.0
       },
       "exec": "family_market",
-      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.62 at correlation +0.27 to the held book",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "no allocator row answers to any of [\"eurchf.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=8_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'eurchf|formula|asia', 'eurchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "cell_id": "EURCHF.formula.p=071dfed48d32864e",
       "cert_key": "external.EURCHF.formula.p=071dfed48d32864e",
       "cell_id_how": "forward clock key",
@@ -307727,9 +307707,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "unmeasured"
     },
     {
       "name": "EURGBP.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -309646,7 +309624,7 @@
         "joined": "joined on 'eurcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.92 at correlation +0.10 to the held book"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-10T01:11:36+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -309680,8 +309658,8 @@
         "stop_atr": 2.0
       },
       "exec": "family_market",
-      "current_standby_reason": "standby on the current reading -- the only allocator row on 'eurcad|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.92 at correlation +0.10 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "cell_id": "EURCAD.formula.p=a9ac5986ab57b81f",
       "cert_key": "external.EURCAD.formula.p=a9ac5986ab57b81f",
       "cell_id_how": "forward clock key",
@@ -309689,9 +309667,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -311614,7 +311590,7 @@
         "joined": "joined on 'gbpaud|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'gbpaud|asia' prices 'session_range_breakout', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-10T03:06:29+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -311644,8 +311620,8 @@
         "stop_atr": 2.0
       },
       "exec": "family_market",
-      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.62 at correlation +0.02 to the held book",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "standby on the current reading -- the only allocator row on 'gbpaud|asia' prices 'session_range_breakout', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "cell_id": "GBPAUD.formula.p=0ab0bb6334083cec",
       "cert_key": "external.GBPAUD.formula.p=0ab0bb6334083cec",
       "cell_id_how": "forward clock key",
@@ -311653,9 +311629,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity (no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16)"
+      "standby_class": "unpriced_mechanism"
     },
     {
       "name": "GBPAUD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -311959,7 +311933,7 @@
         "joined": "joined on 'gbpaud|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'gbpaud|asia' prices 'session_range_breakout', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-10T03:06:30+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -311989,8 +311963,8 @@
         "stop_atr": 2.0
       },
       "exec": "family_market",
-      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.62 at correlation +0.02 to the held book",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "standby on the current reading -- the only allocator row on 'gbpaud|asia' prices 'session_range_breakout', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "cell_id": "GBPAUD.formula.p=48f47fd6d753cc1e",
       "cert_key": "external.GBPAUD.formula.p=48f47fd6d753cc1e",
       "cell_id_how": "forward clock key",
@@ -311998,9 +311972,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity (no H1 bars from any source for GBPAUD covering SHADOW_START 2026-08-16)"
+      "standby_class": "unpriced_mechanism"
     },
     {
       "name": "GBPAUD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -324882,7 +324854,7 @@
         "joined": "joined on 'gbpcad|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'gbpcad|asia' prices 'turn_of_month', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-10T05:16:26+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -324917,8 +324889,8 @@
         "timeframe": "M30"
       },
       "exec": "family_market",
-      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.20 at correlation +0.15 to the held book",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "standby on the current reading -- the only allocator row on 'gbpcad|asia' prices 'turn_of_month', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "cell_id": "GBPCAD@M30.formula.p=9baf52445388c96a",
       "cert_key": "external.GBPCAD@M30.formula.p=9baf52445388c96a",
       "cell_id_how": "forward clock key",
@@ -324926,9 +324898,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "unpriced_mechanism"
     },
     {
       "name": "GBPCAD.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
@@ -325822,8 +325792,8 @@
         "streak": 0,
         "delta_elogw_per_day": null,
         "heat_earned": 0.0,
-        "joined": "joined on 'gbpcad.clock_transition.asia@m15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1' (zeroed by this solve)",
-        "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
+        "joined": "joined on 'gbpcad|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpcad|asia' prices 'turn_of_month', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
       "status": "STANDBY",
       "promoted_at": "2026-12-10T05:16:29+00:00",
@@ -325846,8 +325816,8 @@
         "timeframe": "M15"
       },
       "exec": "family_market",
-      "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "current_standby_reason_at": "2026-12-18T13:21:31+00:00",
+      "current_standby_reason": "standby on the current reading -- the only allocator row on 'gbpcad|asia' prices 'turn_of_month', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "cell_id": "GBPCAD@M15.clock_transition.p=a08ae2ccfb92c227",
       "cert_key": "external.GBPCAD@M15.clock_transition.p=a08ae2ccfb92c227",
       "cell_id_how": "forward clock key",
@@ -325855,7 +325825,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "standby_class": "allocator_zero"
+      "standby_class": "unpriced_mechanism"
     },
     {
       "name": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=32_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -348392,7 +348362,7 @@
         "joined": "joined on 'nzdjpy|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.43 at correlation +0.34 to the held book"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-10T09:31:24+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -348423,8 +348393,8 @@
         "timeframe": "M30"
       },
       "exec": "family_market",
-      "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdjpy|asia' prices 'overnight_gap_decay', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.43 at correlation +0.34 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "cell_id": "NZDJPY@M30.formula.p=e8509e20f04043f0",
       "cert_key": "external.NZDJPY@M30.formula.p=e8509e20f04043f0",
       "cell_id_how": "forward clock key",
@@ -348432,9 +348402,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -364114,7 +364082,7 @@
         "joined": "no allocator row answers to any of [\"chfjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_regime=low_vol_rr=1.5_side_mode=fade_stop_atr=2.0\", 'chfjpy|formula|asia', 'chfjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"chfjpy.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_regime=low_vol_rr=1.5_side_mode=fade_stop_atr=2.0\", 'chfjpy|formula|asia', 'chfjpy|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-10T12:26:27+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -364153,9 +364121,7 @@
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
       "canonical_identity": "chfjpy|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "unmeasured"
     },
     {
       "name": "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=4_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
@@ -365069,7 +365035,7 @@
         "joined": "joined on 'cadchf|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.73 at correlation +0.55 to the held book"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-10T12:31:41+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -365104,8 +365070,8 @@
         "timeframe": "M30"
       },
       "exec": "family_market",
-      "current_standby_reason": "no allocator row answers to any of [\"cadchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.73 at correlation +0.55 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "cell_id": "CADCHF@M30.formula.p=dc88dadb6d8e400b",
       "cert_key": "external.CADCHF@M30.formula.p=dc88dadb6d8e400b",
       "cell_id_how": "forward clock key",
@@ -365124,9 +365090,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "demoted_at": "2026-12-16T23:56:08+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['sum', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -408092,7 +408056,7 @@
         "joined": "joined on 'gbpchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.17 at correlation +0.31 to the held book"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-11T22:36:29+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -408113,8 +408077,8 @@
         "timeframe": "M15"
       },
       "exec": "family_market",
-      "current_standby_reason": "no allocator row answers to any of ['gbpchf.clock_transition.asia@m15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_session=asia_stamp_hour=1', 'gbpchf|clock_transition|asia', 'gbpchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.17 at correlation +0.31 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "cell_id": "GBPCHF@M15.clock_transition.p=73add0e34e1a45e8",
       "cert_key": "external.GBPCHF@M15.clock_transition.p=73add0e34e1a45e8",
       "cell_id_how": "forward clock key",
@@ -408122,9 +408086,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -429081,9 +429043,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
+      "excluded_at": "2026-12-18T14:19:55+00:00",
       "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -429684,9 +429646,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
+      "excluded_at": "2026-12-18T14:19:55+00:00",
       "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -447373,13 +447335,13 @@
       "risk_frac": 0.0,
       "risk_frac_source": "none",
       "admission": {
-        "status": "UNMEASURED",
+        "status": "STANDBY",
         "risk_frac": 0.0,
         "streak": 0,
         "delta_elogw_per_day": null,
-        "heat_earned": null,
-        "joined": "no allocator row answers to any of ['gbpchf.overnight_gap_decay.asia#gap_atr=1.0_session=ny_open_ttl_bars=1', 'gbpchf|overnight_gap_decay|asia', 'gbpchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
-        "why": "no allocator row answers to any of ['gbpchf.overnight_gap_decay.asia#gap_atr=1.0_session=ny_open_ttl_bars=1', 'gbpchf|overnight_gap_decay|asia', 'gbpchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpchf.overnight_gap_decay.asia#gap_atr=1.0_session=ny_open_ttl_bars=1' (zeroed by this solve)",
+        "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
       "status": "EXCLUDED",
       "promoted_at": "2026-12-15T07:21:39+00:00",
@@ -447714,7 +447676,7 @@
         "joined": "no allocator row answers to any of [\"eurchf.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=8_norm=240_regime=low_vol_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0\", 'eurchf|formula|asia', 'eurchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"eurchf.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=8_norm=240_regime=low_vol_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0\", 'eurchf|formula|asia', 'eurchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-15T07:21:46+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -447745,16 +447707,14 @@
         "session": "afternoon"
       },
       "exec": "family_market",
-      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.62 at correlation +0.27 to the held book",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "no allocator row answers to any of [\"eurchf.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=8_norm=240_regime=low_vol_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0\", 'eurchf|formula|asia', 'eurchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "cell_id": "EURCHF.formula.p=21bf3d525fcf9001",
       "cert_key": "external.EURCHF.formula.p=21bf3d525fcf9001",
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "unmeasured"
     },
     {
       "name": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=48_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
@@ -455062,16 +455022,16 @@
         "timeframe": "M30"
       },
       "exec": "family_market",
-      "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.67 at correlation +0.25 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "cell_id": "NZDCAD@M30.formula.p=ac247053b2930cd7",
       "cert_key": "external.NZDCAD@M30.formula.p=ac247053b2930cd7",
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
+      "excluded_at": "2026-12-18T14:19:55+00:00",
       "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=4096_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
@@ -460399,16 +460359,16 @@
         "regime": "month_end"
       },
       "exec": "family_market",
-      "current_standby_reason": "no allocator row answers to any of [\"gbpchf.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'gbpchf|formula|asia', 'gbpchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.28 at correlation +0.08 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "cell_id": "GBPCHF.formula.p=11e4b9aa17e4ed01",
       "cert_key": "external.GBPCHF.formula.p=11e4b9aa17e4ed01",
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
+      "excluded_at": "2026-12-18T14:19:55+00:00",
       "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=8_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -460511,16 +460471,16 @@
         "regime": "low_vol"
       },
       "exec": "family_market",
-      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.45 at correlation +0.07 to the held book",
-      "current_standby_reason_at": "2026-12-17T20:56:34+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.44 at correlation +0.08 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
       "cell_id": "USDCHF.formula.p=136eb55d844eb633",
       "cert_key": "external.USDCHF.formula.p=136eb55d844eb633",
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
+      "excluded_at": "2026-12-18T14:19:55+00:00",
       "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -464344,11 +464304,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.042284,
+        "heat_earned": 0.042438,
         "joined": "joined on 'nas100|mass_screen_lead|asia' (funded book)",
-        "allocator_heat": 0.042284,
+        "allocator_heat": 0.042438,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 4.23% heat; the allocator's current solve gives this sleeve 4.23% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nas100|mass_screen_lead|asia' (funded book))"
+        "why": "already funded by the allocator at 4.24% heat; the allocator's current solve gives this sleeve 4.24% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nas100|mass_screen_lead|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-16T13:52:16+00:00",
@@ -464407,11 +464367,11 @@
         "risk_frac": 0.03,
         "streak": 1,
         "delta_elogw_per_day": null,
-        "heat_earned": 0.042284,
+        "heat_earned": 0.042438,
         "joined": "joined on 'nas100|mass_screen_lead|asia' (funded book)",
-        "allocator_heat": 0.042284,
+        "allocator_heat": 0.042438,
         "written_at_promoter_ceiling": true,
-        "why": "already funded by the allocator at 4.23% heat; the allocator's current solve gives this sleeve 4.23% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nas100|mass_screen_lead|asia' (funded book))"
+        "why": "already funded by the allocator at 4.24% heat; the allocator's current solve gives this sleeve 4.24% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nas100|mass_screen_lead|asia' (funded book))"
       },
       "status": "LIVE",
       "promoted_at": "2026-12-16T13:52:17+00:00",
@@ -479241,11 +479201,11 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "current_standby_reason": "no allocator row answers to any of [\"nzdchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
-      "current_standby_reason_at": "2026-12-17T06:21:41+00:00",
-      "excluded_at": "2026-12-17T21:41:22+00:00",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.67 at correlation +0.44 to the held book",
+      "current_standby_reason_at": "2026-12-18T14:11:29+00:00",
+      "excluded_at": "2026-12-18T14:19:55+00:00",
       "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
+      "excluded_reason": "forward clock IDENTITY_BROKEN: it cannot evaluate this spec, so trading it would trade an unverified identity (no M30 bars from any source for NZDCHF covering SHADOW_START 2026-08-16)"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -483629,8 +483589,8 @@
       "name": "XAUUSD.asia#rr=1.5_session=asia_vol_filter=high",
       "symbol": "XAUUSD",
       "lot": 0.01,
-      "risk_frac": 1.1e-05,
-      "risk_frac_source": "allocator_probe",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
       "admission": {
         "status": "LIVE",
         "risk_frac": 1.1e-05,
@@ -483642,7 +483602,7 @@
         "allocator_heat": 1.1e-05,
         "why": "allocator probe: the published book lends it 0.0011% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission"
       },
-      "status": "LIVE",
+      "status": "RETIRED",
       "promoted_at": "2026-12-17T23:20:11+00:00",
       "shadow_exp": 0.0,
       "family": "session_range_breakout",
@@ -483678,7 +483638,9 @@
         "source": "pf_allocator explore lend"
       },
       "restored_at": "2026-12-18T11:34:31+00:00",
-      "restore_reason": "allocator probe: the published book lends it 0.0011% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission"
+      "restore_reason": "allocator probe: the published book lends it 0.0011% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission",
+      "retired_at": "2026-12-18T14:06:17+00:00",
+      "retire_reason": "Tier S door: REPLICATION_MISMATCH: re-execution of XAUUSD.asia#rr=1.5_session=asia_vol_filter=high returned MISMATCH"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
