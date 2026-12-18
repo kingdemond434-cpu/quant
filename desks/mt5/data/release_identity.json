@@ -1,27 +1,24 @@
 {
- "ok": false,
- "running_sha": "880b8cebbb7c593f74f1c0983be57cb4e943b801",
- "release_sha": "2d3a1693dfd4dd978d524ba9a4e452b42250858d",
- "reason": "running 880b8cebbb7c carries 2 path(s) the sealed release 2d3a1693dfd4 never named: ['desks/mt5/research/venue_transfer.py', 'desks/mt5/tests/test_venue_transfer.py']",
- "age_h": 4.948,
+ "ok": true,
+ "running_sha": "3051caf4021b8a135d3613660d4274bfc2bcf6c1",
+ "release_sha": "880b8cebbb7c593f74f1c0983be57cb4e943b801",
+ "reason": "running 3051caf4021b is the sealed code 880b8cebbb7c plus seal/state commits only (1 path(s))",
+ "age_h": 1.078,
  "stale": false,
  "measured": true,
  "stale_refuses": false,
  "source": "git",
- "release_id": "618847f9d462",
- "changed_paths": [
-  "desks/mt5/research/venue_transfer.py",
-  "desks/mt5/tests/test_venue_transfer.py"
- ],
+ "release_id": "30082abcdc0b",
+ "changed_paths": [],
  "drift": [],
  "report": [
   "survivor canon on disk differs from the sealed one (reported only)"
  ],
- "at": "2026-12-18T00:48:37+00:00",
- "tested_sha": "2d3a1693dfd4dd978d524ba9a4e452b42250858d",
+ "at": "2026-12-18T01:53:11+00:00",
+ "tested_sha": "UNMEASURED",
  "tested_gates": "UNMEASURED",
- "allocator_certificate": "2a15b77b9adb849d@2026-12-18T00:28:49.107390+00:00 proof=FAILED book=mean_variance",
+ "allocator_certificate": "1bc1c98b5a91a708@2026-12-18T01:43:42.684809+00:00 proof=FAILED book=mean_variance",
  "ci_run_id": "UNMEASURED",
- "allows_new_risk": false,
- "verdict": "REFUSED"
+ "allows_new_risk": true,
+ "verdict": "OK"
 }

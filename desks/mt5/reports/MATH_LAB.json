@@ -1,14 +1,130 @@
 {
- "at": "2026-12-18T01:50:10.033490+00:00",
+ "at": "2026-12-18T01:56:51.913815+00:00",
  "partial": true,
- "phase": "panels",
+ "phase": "donated",
  "dry_run": false,
- "elapsed_s": 162.88,
+ "elapsed_s": 564.76,
  "objects": {
-  "admitted": 0
+  "admitted": 94
  },
  "donation": {
-  "status": "NOT_YET: the pass is past its panels"
+  "donated": 0,
+  "path": null,
+  "refused_untradeable": 43,
+  "refusal_classes": {
+   "NON_BAR_SERIES": 30,
+   "UNIT_ALGEBRA_OR_DEPTH": 4,
+   "NO_TRADE_OPERATOR": 3,
+   "CONSTANT_LEAF": 6
+  },
+  "offered_rows": 0,
+  "refusals": [
+   {
+    "object_id": "math_e42c111cbc8f2c489f3e",
+    "canonical": "curv(pc1, 24)",
+    "why": "reads pc1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_8508c8d53c247fccdaef",
+    "canonical": "z(pc1, 240)",
+    "why": "reads pc1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_09857a777d6dfa8f4ddc",
+    "canonical": "z(pc1, 240)",
+    "why": "reads pc1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_c1adc88d8860131e1bf4",
+    "canonical": "z(pc1, 240)",
+    "why": "reads pc1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_cb14b9fdac0b81c5b23f",
+    "canonical": "neg(z(positioning_net_noncommercial, 240))",
+    "why": "reads positioning_net_noncommercial, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_164cee042b493d1af8ce",
+    "canonical": "(sign(diff(positioning_net_noncommercial, 24)) * z(ret, 48))",
+    "why": "reads positioning_net_noncommercial, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_9444795286ddaab1c308",
+    "canonical": "z(sig_S1_close, 240)",
+    "why": "reads sig_S1_close, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_dd1ccfc92444f7fe9097",
+    "canonical": "z(sig_levy_area, 240)",
+    "why": "reads sig_levy_area, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_b2feff7dfa6c2a92f7f4",
+    "canonical": "z(sig_levy_area, 240)",
+    "why": "reads sig_levy_area, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_1d77137731d2ae877875",
+    "canonical": "z(sig_levy_area, 240)",
+    "why": "reads sig_levy_area, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_f8686cbb559ab19e790b",
+    "canonical": "(rmean(abs((rmean(abs((rmean(ret, 2) - lag(rmean(ret, 2), 2))), 8) - lag(rmean(abs((rmean(ret, 2) - lag(rmean(ret, 2), 2))), 8), 8))), 120) / rmean(abs((rmean(ret, 2) - lag(rmean(ret, 2), 2))), 120))",
+    "why": "alpha_grammar.is_valid refuses it: structure, type or the unit algebra (a price added to a tick count is not constructible there)"
+   },
+   {
+    "object_id": "math_1e8ce8c5402c92a33590",
+    "canonical": "(sign(diff(close, 2)) * z(hmm_p_high_var, 48))",
+    "why": "reads hmm_p_high_var, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_ecc1804e1bb65ae7f858",
+    "canonical": "z(hmm_p_high_var, 48)",
+    "why": "reads hmm_p_high_var, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_cf0feb3b354d57792f47",
+    "canonical": "(sign(diff(close, 2)) * z(kalman_slope, 120))",
+    "why": "reads kalman_slope, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_5166a159313808ae1e04",
+    "canonical": "z(kalman_slope, 120)",
+    "why": "reads kalman_slope, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_426eaf1a4d833502978d",
+    "canonical": "(-1 * z(kalman_innovation_z, 24))",
+    "why": "reads kalman_innovation_z, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_d9571c731793f208a899",
+    "canonical": "(sign(diff(close, 2)) * z(amihud_illiq, 48))",
+    "why": "reads amihud_illiq, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_6582e9c7effcac0fa1e0",
+    "canonical": "z(amihud_illiq, 48)",
+    "why": "reads amihud_illiq, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_72b5b3dd16190ad57ee0",
+    "canonical": "z(roll_spread, 48)",
+    "why": "reads roll_spread, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_cbaf2f4e4d41d850a5bf",
+    "canonical": "z(rmean((((ret * ret) * lag(ret, 2)) - ((lag(ret, 2) * lag(ret, 2)) * ret)), 48), 240)",
+    "why": "alpha_grammar.is_valid refuses it: structure, type or the unit algebra (a price added to a tick count is not constructible there)"
+   }
+  ],
+  "already_donated_in_a_previous_pass": 51,
+  "ledger": {
+   "ledger": "v2"
+  },
+  "status": "NOTHING_NEW"
  },
  "completed_at": "2026-12-17T08:37:52.527504+00:00"
 }
