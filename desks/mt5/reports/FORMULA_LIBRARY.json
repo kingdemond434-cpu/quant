@@ -1,6 +1,6 @@
 {
  "source": "formula_library",
- "generated_at": "2026-12-18T16:51:58+00:00",
+ "generated_at": "2026-12-18T17:43:15+00:00",
  "dry_run": false,
  "budget_s": 480.0,
  "family": "formula",
@@ -706,38 +706,40 @@
   "id_rule": "fl_ + sha256(formula_key|symbol|timeframe|horizon)[:24]"
  },
  "pass": {
-  "scanned": 109,
-  "new": 89,
+  "scanned": 113,
+  "new": 100,
   "already_charged": 0,
-  "unevaluable": 20,
+  "unevaluable": 13,
   "new_by_library": {
-   "gtja191": 34,
-   "alpha158": 44,
-   "alpha101": 11
+   "gtja191": 46,
+   "alpha158": 41,
+   "alpha101": 13
   },
   "unevaluable_by_reason": {
-   "mostly_nan": 17,
-   "z_never_reaches_entry": 3
+   "mostly_nan": 11,
+   "z_never_reaches_entry": 2
   },
   "symbols_with_new_cells": [
-   "AUDCAD",
+   "ADAUSD",
    "AUDCHF",
    "AUDJPY",
    "AUDNZD",
+   "AUDUSD",
+   "AUS200",
    "AVAXUSD",
    "BCHUSD",
    "BNBUSD",
    "CA60",
    "CADCHF",
+   "CADJPY",
+   "CHFJPY",
    "CHINAH",
-   "COFARA",
+   "COFROB",
    "CORN",
    "COTTON",
    "DOGEUSD",
-   "EOSUSD",
-   "ETHUSD",
-   "EURCHF",
-   "EURJPY",
+   "E35",
+   "EURAUD",
    "EURNZD",
    "EURUSD",
    "EUSTX50",
@@ -746,6 +748,8 @@
    "GBPCAD",
    "GBPCHF",
    "GBPJPY",
+   "GBPNZD",
+   "GBPUSD",
    "GER40",
    "HK50",
    "MATICUSD",
@@ -753,63 +757,69 @@
    "NETH25",
    "NZDCAD",
    "NZDCHF",
-   "NZDJPY",
+   "OJ",
    "SOLUSD",
    "SOYBEAN",
    "SUGAR",
    "SUGARRAW",
+   "UK100",
    "UKCOCOA",
    "US2000",
-   "US30",
    "US500",
-   "USCOCOA",
+   "USDCAD",
    "USDCHF",
    "USDJPY",
    "USDX",
    "UST05Y",
+   "UST10Y",
    "WHEAT",
    "XALUSD",
    "XAUEUR",
+   "XAUUSD",
    "XBRUSD",
    "XCUUSD",
    "XLMUSD",
    "XNGUSD",
+   "XNIUSD",
    "XPBUSD",
-   "XPTUSD"
+   "XPDUSD",
+   "XPTUSD",
+   "XTIUSD",
+   "XZNUSD"
   ],
-  "stop": "deadline_reserve",
-  "cursor_from": "fl_2c6e18e102e84b018605dc46",
-  "cursor_to": "fl_2cd16dc09f96faf0692058a0",
+  "stop": "budget_spent",
+  "cursor_from": "fl_2cd16dc09f96faf0692058a0",
+  "cursor_to": "fl_2d4a92ae63519ecd1bc0e204",
   "donate_chunk": 100,
-  "chunk_s": 444.8,
+  "chunk_s": 1151.9,
   "rule": "every donated cell is charged as a trial once, through family_donation's per-family tests_run (post chart x session expansion); a cell already in its ledger is skipped, never re-offered and never charged twice"
  },
  "donation": {
-  "offered": 89,
+  "offered": 100,
   "already_charged": 0,
   "incomplete": 0,
   "tests_run_by_family": {
-   "formula": 89
+   "formula": 100
   },
-  "tests_run_total": 89,
+  "tests_run_total": 100,
   "donated_by_family": {
-   "formula": 80
+   "formula": 88
   },
-  "donated_total": 80,
+  "donated_total": 88,
   "refused_wrong_lane": {
    "formula": 0
   },
   "files": [
-   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261218_1702_formula.json"
+   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261218_1802_formula.json"
   ]
  },
- "trials_charged": 89,
+ "trials_charged": 100,
  "charged_by_library": {
-  "alpha101": 776,
-  "alpha158": 4318,
-  "gtja191": 3600
+  "alpha101": 789,
+  "alpha158": 4359,
+  "gtja191": 3646
  },
- "seconds": 817.7,
+ "seconds": 1354.8,
  "volume_proxy": "every formula reading VOLUME/$volume reads the broker's TICK count (Fusion publishes no exchange volume); the cell's lineage carries volume_proxy='tick'",
  "live_yield": "UNMEASURED until the gauntlet judges the donated cells on the box's own bars"
 }
