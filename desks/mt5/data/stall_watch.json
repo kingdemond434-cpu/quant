@@ -1,79 +1,71 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "STACKED moat_silver: killed duplicate pid 6292 (kept oldest 39008)",
-                    "STACKED moat_silver: killed duplicate pid 14460 (kept oldest 39008)",
-                    "FAILING MT5-MoatSilver: last result -1, but its work is ALREADY RUNNING -- not re-run (a stale result is not an idle task)",
-                    "TASK CENSUS UNMEASURED: MT5-Hourly could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-MoatRecorder could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
+                    "FAILING MT5-MoatSilver: last result -1 twice in a row -- re-run",
+                    "TASK CENSUS UNMEASURED: MT5-Gauntlet could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Shadow could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 703.2h old -- delivery is broken, the desk is not idle | unpushed local commits: 3757 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-18T13:12:01.5374101+01:00 SKIP report desks/mt5/reports/CERTIFICATE_CLOCK_LAW.json: 10,012,645 bytes exceeds the 4,194,304-byte cap for this wire",
-                    "FEED LAG: 17 CLOCKED symbol(s) \u003e6h stale: AUDJPY,AUDNZD,BTCUSD,CADCHF,CADJPY,CHFJPY,EURCAD,EURCHF,EURGBP,GBPAUD,GBPCAD,GBPCHF,NZDCAD,NZDCHF,NZDJPY,XAUAUD,XAUUSD",
-                    "FEED LAG fixer: re-selected 17 symbol(s) in MarketWatch"
+                    "FEED LAG: 15 CLOCKED symbol(s) \u003e6h stale: AUDJPY,BTCUSD,CADCHF,CADJPY,CHFJPY,EURCAD,EURCHF,EURGBP,GBPAUD,GBPCAD,GBPCHF,NZDCHF,NZDJPY,XAUAUD,XAUUSD",
+                    "FEED LAG fixer: re-selected 15 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "qquant_gates.tree2.32660":  {
-                                                   "cpu":  149.546875,
-                                                   "at":  "2026-12-18T13:50:13.6137714+01:00"
-                                               },
-                  "moat_silver.tree2.39008":  {
-                                                  "cpu":  0.390625,
-                                                  "at":  "2026-12-18T13:50:13.6137714+01:00"
-                                              },
                   "fail.MT5-MoatSilver":  {
                                               "cpu":  -1,
-                                              "at":  "2026-12-18T13:50:13.6137714+01:00"
-                                          }
+                                              "at":  "2026-12-18T14:20:06.0264416+01:00"
+                                          },
+                  "shadow_cycle.tree2.27084":  {
+                                                   "cpu":  169.203125,
+                                                   "at":  "2026-12-18T14:20:06.0264416+01:00"
+                                               }
               },
     "alerts_line":  null,
-    "free_gb":  265.4,
+    "free_gb":  267,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  9361,
+                   "free_phys_mb":  14793,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  30376,
-                                          "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  16254,
-                                          "rss_mb":  12862
-                                      },
-                                      {
-                                          "pid":  36236,
-                                          "name":  "check_candidate_conservation.py",
-                                          "commit_mb":  16064,
-                                          "rss_mb":  15987
-                                      },
-                                      {
                                           "pid":  4832,
                                           "name":  "research_tree.py",
                                           "commit_mb":  13397,
-                                          "rss_mb":  4
+                                          "rss_mb":  100
                                       },
                                       {
-                                          "pid":  29664,
-                                          "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  8926,
-                                          "rss_mb":  7786
+                                          "pid":  23624,
+                                          "name":  "credit_assignment.py",
+                                          "commit_mb":  11470,
+                                          "rss_mb":  11436
                                       },
                                       {
-                                          "pid":  17488,
+                                          "pid":  30376,
+                                          "name":  "run_sharded_gauntlet.py",
+                                          "commit_mb":  9408,
+                                          "rss_mb":  6744
+                                      },
+                                      {
+                                          "pid":  7040,
+                                          "name":  "merge_hypotheses.py",
+                                          "commit_mb":  9072,
+                                          "rss_mb":  7676
+                                      },
+                                      {
+                                          "pid":  19040,
                                           "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  7208,
-                                          "rss_mb":  7131
+                                          "commit_mb":  9023,
+                                          "rss_mb":  8870
                                       },
                                       {
-                                          "pid":  39032,
-                                          "name":  "alpha_breadth.py",
-                                          "commit_mb":  7169,
-                                          "rss_mb":  1
+                                          "pid":  36948,
+                                          "name":  "warm_gauntlet_cache.py",
+                                          "commit_mb":  8898,
+                                          "rss_mb":  7751
                                       }
                                   ],
-                   "free_commit_mb":  43608
+                   "free_commit_mb":  42934
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-18T12:51:34.0688461Z"
+    "checked_at":  "2026-12-18T13:23:45.3425960Z"
 }
