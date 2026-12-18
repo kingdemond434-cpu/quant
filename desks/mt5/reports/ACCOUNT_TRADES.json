@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-18T04:01:20+00:00",
- "at": "2026-12-18T04:01:20+00:00",
+ "generated_utc": "2026-12-18T04:16:25+00:00",
+ "at": "2026-12-18T04:16:25+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
@@ -17,7 +17,7 @@
     "volume": 0.04,
     "r_multiple": -1.021
    },
-   "days_since_last_deal": 0.58,
+   "days_since_last_deal": 0.59,
    "symbols_30d": [
     "AUDCAD",
     "AUDCHF",
@@ -81,11 +81,11 @@
    "r_sum_30d": -16.3637,
    "allocator_join_30d": {
     "status": "MEASURED",
-    "allocator_generated_at": "2026-12-18T03:53:12+00:00",
+    "allocator_generated_at": "2026-12-18T04:09:10+00:00",
     "join": "allocator column (row sleeve, else parsed from the certificate key), never the certificate id",
     "deals_30d": 88,
     "in_priced_columns_now": 44,
-    "in_funded_columns_now": 8,
+    "in_funded_columns_now": 7,
     "no_column_by_lane": {
      "e8_gold": 8
     },
@@ -109,7 +109,7 @@
   "ftmo": {
    "status": "MEASURED",
    "deals_24h": 25,
-   "deals_7d": 122,
+   "deals_7d": 118,
    "deals_30d": 238,
    "last_deal_utc": "2026-12-18T05:55:36+00:00",
    "last_deal": {
@@ -119,7 +119,7 @@
     "volume": 0.7,
     "r_multiple": -0.1468
    },
-   "days_since_last_deal": -0.08,
+   "days_since_last_deal": -0.07,
    "symbols_30d": [
     "AUDCAD",
     "AUDCHF",
@@ -205,11 +205,11 @@
    "r_sum_30d": -23.3192,
    "allocator_join_30d": {
     "status": "MEASURED",
-    "allocator_generated_at": "2026-12-18T03:56:02+00:00",
+    "allocator_generated_at": "2026-12-18T04:13:05+00:00",
     "join": "allocator column (row sleeve, else parsed from the certificate key), never the certificate id",
     "deals_30d": 238,
     "in_priced_columns_now": 145,
-    "in_funded_columns_now": 81,
+    "in_funded_columns_now": 83,
     "no_column_by_lane": {},
     "columns_not_priced_now": {
      "NZDJPY_macro_conditional_asia": 3,
@@ -256,7 +256,7 @@
      "RV5_NZDCAD_formula": 1,
      "NZDUSD_gotobi_tokyo_fix_asia": 1
     },
-    "certificate_equals_spec_key": 22
+    "certificate_equals_spec_key": 23
    }
   }
  },
@@ -264,7 +264,7 @@
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-18T04:01:20+00:00",
+   "measured_at": "2026-12-18T04:16:25+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-17T14:11:20+00:00",
    "deals_24h": 2,
@@ -274,11 +274,11 @@
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-18T04:01:20+00:00",
+   "measured_at": "2026-12-18T04:16:25+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-18T05:55:36+00:00",
    "deals_24h": 25,
-   "deals_7d": 122,
+   "deals_7d": 118,
    "deals_30d": 238
   }
  }
