@@ -1,66 +1,77 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "STACKED moat_silver: killed duplicate pid 31704 (kept oldest 18144)",
-                    "STACKED moat_silver: killed duplicate pid 25756 (kept oldest 18144)",
-                    "CPU UNMEASURED moat_silver: process tree changed or was unreadable; no stall inferred",
-                    "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 717.7h old -- delivery is broken, the desk is not idle | unpushed local commits: 3787 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-19T03:42:48.8210925+01:00 SKIP report desks/mt5/reports/CERTIFICATE_CLOCK_LAW.json: 17,120,734 bytes exceeds the 4,194,304-byte cap for this wire",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 3.5h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 721.2h old -- delivery is broken, the desk is not idle"
+                    "STACKED moat_silver: killed duplicate pid 37632 (kept oldest 32248)",
+                    "STACKED moat_silver: killed duplicate pid 20448 (kept oldest 32248)",
+                    "FAILING MT5-MoatSilver: last result -1, but its work is ALREADY RUNNING -- not re-run (a stale result is not an idle task)",
+                    "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 721.4h old -- delivery is broken, the desk is not idle | unpushed local commits: 3796 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-19T07:23:25.8246159+01:00 SKIP report desks/mt5/reports/CERTIFICATE_CLOCK_LAW.json: 16,979,282 bytes exceeds the 4,194,304-byte cap for this wire"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
+                  "qquant_gates.tree2.8332":  {
+                                                  "cpu":  999.703125,
+                                                  "at":  "2026-12-19T07:50:02.1554331+01:00"
+                                              },
+                  "moat_silver.tree2.32248":  {
+                                                  "cpu":  0.265625,
+                                                  "at":  "2026-12-19T07:50:02.1554331+01:00"
+                                              },
+                  "shadow_cycle.tree2.26572":  {
+                                                   "cpu":  0.09375,
+                                                   "at":  "2026-12-19T07:50:02.1554331+01:00"
+                                               },
                   "fail.MT5-MoatSilver":  {
                                               "cpu":  -1,
-                                              "at":  "2026-12-19T07:20:04.6301043+01:00"
+                                              "at":  "2026-12-19T07:50:02.1554331+01:00"
                                           }
               },
     "alerts_line":  null,
-    "free_gb":  262.9,
+    "free_gb":  261.5,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  2056,
+                   "free_phys_mb":  34087,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  31960,
-                                          "name":  "research_live_identity.py",
-                                          "commit_mb":  19605,
-                                          "rss_mb":  19527
-                                      },
-                                      {
                                           "pid":  4832,
                                           "name":  "research_tree.py",
                                           "commit_mb":  19183,
-                                          "rss_mb":  71
+                                          "rss_mb":  135
                                       },
                                       {
                                           "pid":  3732,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  16701,
-                                          "rss_mb":  15602
-                                      },
-                                      {
-                                          "pid":  29788,
-                                          "name":  "merge_hypotheses.py",
-                                          "commit_mb":  8977,
-                                          "rss_mb":  7593
+                                          "commit_mb":  13059,
+                                          "rss_mb":  10204
                                       },
                                       {
                                           "pid":  15392,
                                           "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  8914,
-                                          "rss_mb":  7769
+                                          "commit_mb":  8417,
+                                          "rss_mb":  7227
                                       },
                                       {
                                           "pid":  39032,
                                           "name":  "alpha_breadth.py",
                                           "commit_mb":  8189,
-                                          "rss_mb":  10
+                                          "rss_mb":  15
+                                      },
+                                      {
+                                          "pid":  13796,
+                                          "name":  "prop_challenge_allocator.py",
+                                          "commit_mb":  6984,
+                                          "rss_mb":  6690
+                                      },
+                                      {
+                                          "pid":  3468,
+                                          "name":  "swarm_producer.py",
+                                          "commit_mb":  5125,
+                                          "rss_mb":  157
                                       }
                                   ],
-                   "free_commit_mb":  13609
+                   "free_commit_mb":  47700
                },
-    "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-19T06:20:56.3071371Z"
+    "state_flow_watch":  "STALLED",
+    "checked_at":  "2026-12-19T06:51:56.7196553Z"
 }
