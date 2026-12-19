@@ -1,70 +1,77 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "TASK CENSUS UNMEASURED: MT5-Hourly could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-Universe could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
+                    "STACKED moat_silver: killed duplicate pid 30796 (kept oldest 24604)",
+                    "STACKED moat_silver: killed duplicate pid 7776 (kept oldest 24604)",
+                    "TASK CENSUS UNMEASURED: MT5-Shadow could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-MoatRecorder could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 717.7h old -- delivery is broken, the desk is not idle | unpushed local commits: 3787 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-19T03:42:48.8210925+01:00 SKIP report desks/mt5/reports/CERTIFICATE_CLOCK_LAW.json: 17,120,734 bytes exceeds the 4,194,304-byte cap for this wire",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 2.5h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 720.2h old -- delivery is broken, the desk is not idle"
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 3.0h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 720.7h old -- delivery is broken, the desk is not idle"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "shadow_cycle.tree2.33312":  {
-                                                   "cpu":  75.796875,
-                                                   "at":  "2026-12-19T06:20:06.3256598+01:00"
+                  "moat_silver.tree2.24604":  {
+                                                  "cpu":  0.234375,
+                                                  "at":  "2026-12-19T06:50:04.1107433+01:00"
+                                              },
+                  "shadow_cycle.tree2.28324":  {
+                                                   "cpu":  69.203125,
+                                                   "at":  "2026-12-19T06:50:04.1107433+01:00"
                                                },
-                  "fail.MT5-MoatSilver":  {
-                                              "cpu":  -1,
-                                              "at":  "2026-12-19T06:20:06.3256598+01:00"
-                                          }
+                  "qquant_gates.tree2.31324":  {
+                                                   "cpu":  163.734375,
+                                                   "at":  "2026-12-19T06:50:04.1107433+01:00"
+                                               }
               },
     "alerts_line":  null,
-    "free_gb":  260.5,
+    "free_gb":  260,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  36968,
+                   "free_phys_mb":  23990,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
                                           "pid":  4832,
                                           "name":  "research_tree.py",
-                                          "commit_mb":  13081,
-                                          "rss_mb":  105
+                                          "commit_mb":  19183,
+                                          "rss_mb":  98
+                                      },
+                                      {
+                                          "pid":  3732,
+                                          "name":  "run_sharded_gauntlet.py",
+                                          "commit_mb":  10135,
+                                          "rss_mb":  9049
                                       },
                                       {
                                           "pid":  21180,
                                           "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  9338,
-                                          "rss_mb":  8142
+                                          "commit_mb":  9225,
+                                          "rss_mb":  8027
                                       },
                                       {
-                                          "pid":  35808,
+                                          "pid":  22452,
                                           "name":  "merge_hypotheses.py",
-                                          "commit_mb":  8970,
-                                          "rss_mb":  7601
+                                          "commit_mb":  8716,
+                                          "rss_mb":  7474
                                       },
                                       {
                                           "pid":  39032,
                                           "name":  "alpha_breadth.py",
                                           "commit_mb":  8189,
-                                          "rss_mb":  96
+                                          "rss_mb":  56
                                       },
                                       {
                                           "pid":  3468,
                                           "name":  "swarm_producer.py",
                                           "commit_mb":  5125,
-                                          "rss_mb":  98
-                                      },
-                                      {
-                                          "pid":  27304,
-                                          "name":  "session_variant_remap.py",
-                                          "commit_mb":  4900,
-                                          "rss_mb":  3838
+                                          "rss_mb":  97
                                       }
                                   ],
-                   "free_commit_mb":  53296
+                   "free_commit_mb":  35448
                },
     "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-19T05:22:00.5574657Z"
+    "checked_at":  "2026-12-19T05:52:19.5617274Z"
 }
