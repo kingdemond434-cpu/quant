@@ -1,24 +1,86 @@
 {
- "at": "2026-12-19T16:44:26.047238+00:00",
+ "at": "2026-12-19T20:01:35.851296+00:00",
  "partial": true,
  "phase": "donated",
  "dry_run": false,
- "elapsed_s": 1577.84,
+ "elapsed_s": 731.98,
  "objects": {
-  "admitted": 0
+  "admitted": 119
  },
  "donation": {
-  "donated": 0,
-  "path": null,
-  "refused_untradeable": 0,
-  "refusal_classes": {},
-  "offered_rows": 0,
+  "donated": 1,
+  "path": "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\mathlab\\discoveries_20261219_1958.json",
+  "refused_untradeable": 57,
+  "refusal_classes": {
+   "NO_TRADE_OPERATOR": 5,
+   "NON_BAR_SERIES": 43,
+   "CONSTANT_LEAF": 6,
+   "UNIT_ALGEBRA_OR_DEPTH": 3
+  },
+  "offered_rows": 2,
   "refusals": [],
-  "already_donated_in_a_previous_pass": 0,
+  "already_donated_in_a_previous_pass": 60,
   "ledger": {
    "ledger": "v2"
   },
-  "status": "NO_SURVIVORS"
+  "source": "mathlab",
+  "refused_unstamped": 0,
+  "refused_wrong_lane": 0,
+  "lane_refusals": [],
+  "blinded": {
+   "rows": 2,
+   "violations": 2,
+   "fields_stripped": 4
+  },
+  "spec_validator": {
+   "status": "APPLIED",
+   "judge": "sealed external_gauntlet.modifier_preflight",
+   "offered": 2,
+   "ok": 2
+  },
+  "dedup": {
+   "n_in": 2,
+   "already_judged": 1,
+   "in_batch": 0,
+   "unkeyed": 0,
+   "judged_set": "MEASURED",
+   "novelty": {
+    "n_in": 1,
+    "queue": 0,
+    "docket": 0,
+    "judged": 0,
+    "mutated": 0,
+    "n_out": 1,
+    "measured": true
+   },
+   "already_held": 0,
+   "mutated_to_unexplored": 0,
+   "n_out": 1,
+   "duplicate_share": 0.5
+  },
+  "failure_feedback": {
+   "source": "mathlab",
+   "n": 1,
+   "status": "MEASURED",
+   "dying": 0,
+   "reviving": 1,
+   "table_at": "2026-12-19T19:45:47+00:00",
+   "why": "ordered by the failure prior, dying structures last; nothing dropped"
+  },
+  "llm_stamped": 0,
+  "llm_unattributed": 0,
+  "prereg": {
+   "preregistered": 1,
+   "failed": 0,
+   "already": 0,
+   "reasons": {},
+   "failures": []
+  },
+  "registry_error": "OperationalError: database is locked",
+  "by_tradition": {
+   "monte_carlo_abm": 1
+  },
+  "status": "DONATED"
  },
  "completed_at": "2026-12-18T15:03:44.572312+00:00"
 }
