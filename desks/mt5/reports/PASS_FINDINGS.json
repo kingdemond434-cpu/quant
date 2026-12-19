@@ -1,47 +1,32 @@
 {
  "schema": "pass_findings/1",
- "at": "2026-12-19T15:19:29+00:00",
+ "at": "2026-12-19T17:55:55+00:00",
  "measured": true,
  "board": {
   "counts": {
    "NOT_LIVE": 37,
-   "BROKEN": 82,
+   "BROKEN": 22,
    "OFF_BY_DESIGN": 2,
-   "UNCONTRACTED": 106,
-   "LIVE": 96
+   "UNCONTRACTED": 156,
+   "LIVE": 106
   },
   "new": [],
   "changed": [
-   "MT5-AsiaMarkets",
-   "MT5-CostState",
-   "MT5-DashboardFence",
-   "MT5-Deepening",
-   "MT5-DeskState",
-   "MT5-Forest-Africa",
-   "MT5-Forest-Europe",
-   "MT5-Forest-Korea",
-   "MT5-Forest-Mena",
-   "MT5-Forest-Oceania",
-   "MT5-Forest-RussiaCis",
-   "MT5-GateAttest",
-   "MT5-LawGate",
-   "MT5-MoatSilver",
-   "MT5-PushBacklog",
-   "Quant-BreadthLLMQueue",
-   "Quant-ComponentSweeper",
-   "Quant-ResearchFeeds",
-   "Quant-SignTrain",
-   "Quant-WorkflowGate",
-   "QuantLiveTreeUntracked",
-   "MT5-Hourly (swarm producer)",
-   "MT5-LocalConvert",
+   "MT5-Dept-Macro (world lab)",
+   "MT5-MoatRecorder"
+  ],
+  "fixed": [
    "Claude-Bridge-Watchdog",
    "Claude-RC-Door",
    "Claude-RemoteControl-Admin",
    "MT5-AllocatorEvolution",
+   "MT5-AsiaMarkets",
    "MT5-ClockFixer",
    "MT5-CoreScheduler",
+   "MT5-CostState",
    "MT5-Daily",
+   "MT5-DashboardFence",
+   "MT5-Deepening",
    "MT5-Dept-Data",
    "MT5-Dept-Execution",
    "MT5-Dept-Forward",
@@ -53,27 +38,47 @@
    "MT5-Dept-Rest",
    "MT5-Dept-Validate",
    "MT5-E8-AllocatorQuick",
+   "MT5-GateAttest",
    "MT5-IndependenceIntake",
+   "MT5-LawGate",
    "MT5-LocalDashboard",
    "MT5-MoatRecorder-Watchdog",
    "MT5-ProducerCensus",
+   "MT5-PushBacklog",
    "MT5-SignalCombiner",
    "MT5-SourceCiv",
    "MT5-TierS",
+   "Quant-BreadthLLMQueue",
+   "Quant-ComponentSweeper",
    "Quant-CpuBudgets",
    "Quant-DataBackfill",
    "Quant-IoPriority",
    "Quant-JobSupervisor",
    "Quant-OpsBrain",
    "Quant-OptionsFlow",
+   "Quant-ResearchFeeds",
    "Quant-RiskEngine",
+   "Quant-SignTrain",
    "Quant-SixHourBuilder",
    "Quant-SwarmSupervisor",
+   "Quant-WorkflowGate",
    "QuantForge-CI",
    "QuantForge-Loop",
-   "QuantForge-Pin"
+   "QuantForge-Pin",
+   "QuantLiveTreeUntracked",
+   "MT5-DeskState",
+   "MT5-Forest-Africa",
+   "MT5-Forest-Europe",
+   "MT5-Forest-Korea",
+   "MT5-Forest-Mena",
+   "MT5-Forest-Oceania",
+   "MT5-Forest-RussiaCis",
+   "MT5-Hourly (swarm producer)",
+   "MT5-HourlyCore (effective breadth)",
+   "MT5-HourlyCore (forward session mix)",
+   "MT5-MoatSilver",
+   "MT5-ResearchSupervisor"
   ],
-  "fixed": [],
   "escalate": [
    "MT5-CertHygiene",
    "MT5-AuditLane (research tree)",
@@ -94,7 +99,6 @@
    "MT5-Hourly (source breadth floor)",
    "MT5-HourlyCore (free model routes)",
    "MT5-HourlyCore (funnel)",
-   "MT5-ResearchSupervisor",
    "MT5-TickIntegrity",
    "Codex-H1-Diagnostic",
    "MT5-AdoptRelease",
@@ -146,14 +150,14 @@
    "verdict": "UNMEASURED: every fill-proven candidate is live on E8, FTMO and Fusion -- One pipe's organ has not written desks/mt5/reports/INVARIANT_I2.json on this box"
   },
   "I3": {
-   "ok": false,
+   "ok": true,
    "unmeasured": false,
-   "verdict": "no task reports OK while its output is stale: VIOLATED by MT5-AxisIngest"
+   "verdict": "no task reports OK while its output is stale: holds"
   },
   "I4": {
    "ok": false,
    "unmeasured": false,
-   "verdict": "cleared code reaches the box within 6h: running 755e1acf7, seal 17.424h old, ok=True (running 755e1acf7189 is the sealed code 74532554b5ad plus seal/state commits only (99330 path(s)))"
+   "verdict": "cleared code reaches the box within 6h: running 8de23b44b, seal 19.698h old, ok=True (running 8de23b44b58f is the sealed code 74532554b5ad plus seal/state commits only (99330 path(s)))"
   },
   "I5": {
    "ok": false,
@@ -163,52 +167,52 @@
   "I6": {
    "ok": false,
    "unmeasured": false,
-   "verdict": "the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.0% used (line 75%), days to the 80% recorder pause: None"
+   "verdict": "the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.1% used (line 75%), days to the 80% recorder pause: None"
   },
   "I7": {
    "ok": false,
    "unmeasured": false,
-   "verdict": "RAM, CPU, MT5 terminals and LLM relay quotas stay inside their lines: terminals: live recorder(s) in a research priority class: moat_recorder pid 7884 NORMAL_PRIORITY_CLASS, moat_recorder pid 10136 NORMAL_PRIORITY_CLASS (MT5-LivePriority sh"
+   "verdict": "RAM, CPU, MT5 terminals and LLM relay quotas stay inside their lines: cpu: CPU 97% busy; terminals: live recorder(s) in a research priority class: moat_recorder pid 7884 NORMAL_PRIORITY_CLASS, moat_recorder pid 10136 NORMAL_PRIORITY_CLASS ("
   },
   "I8": {
    "ok": false,
    "unmeasured": false,
-   "verdict": "every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: moat_recorder.py pid 7884 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 10136 NORMAL_PRIORITY_CLASS, run_desk_self_heal.py pid 11360 NO"
+   "verdict": "every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: run_desk_self_heal.py pid 6468 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 7884 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 10136 NOR"
   }
  },
  "prevention": {
   "BOX": 0,
-  "BUILT": 82,
-  "SPECCED": 37,
+  "BUILT": 59,
+  "SPECCED": 0,
   "MISSING": 0,
   "UNCLASSIFIED": []
  },
  "lens": {
-  "Q1_live_share": 0.447,
-  "Q2_stale_ok": 1,
+  "Q1_live_share": 0.642,
+  "Q2_stale_ok": 0,
   "Q3_prevention_box_share": 0.0,
   "Q4_headroom": {
-   "disk": "78.0% used (line 75%), days to the 80% recorder pause: None",
+   "disk": "78.1% used (line 75%), days to the 80% recorder pause: None",
    "ram": "holds",
-   "cpu": "holds",
+   "cpu": "CPU 97% busy",
    "terminals": "live recorder(s) in a research priority class: moat_recorder pid 7884 NORMAL_PRIORITY_CLASS, moat_recorder pid 10136 NORMAL_PRIORITY_CLASS (MT5-LivePriority should hold them ABOVE_NORMAL)",
    "quotas": "holds"
   },
-  "Q5_invariants_holding": 0,
-  "Q6_uncontracted": 106,
+  "Q5_invariants_holding": 1,
+  "Q6_uncontracted": 156,
   "Q9_release": {
    "verdict": "OK",
-   "running": "755e1acf7",
+   "running": "8de23b44b",
    "allows_new_risk": true
   },
   "Q11_live_sleeves_by_account": {
-   "unknown": 137
+   "unknown": 141
   }
  },
- "lens_at": "2026-12-19T15:19:29+00:00",
+ "lens_at": "2026-12-19T17:55:55+00:00",
  "redteam": [
   {
-   "component": "Quant-FTMOSundayOpen",
+   "component": "QuantGuard-RunAs",
    "probes": {
     "has_contract": false,
     "artifact_fresh": false,
@@ -218,10 +222,10 @@
    },
    "verdict": "FAIL",
    "finding": "has_contract, artifact_fresh, verdict_ok",
-   "owner": "One pipe"
+   "owner": "Autonomy"
   },
   {
-   "component": "MT5-Hourly (tick features)",
+   "component": "Quant-TradeBrain (trade-management shadow)",
    "probes": {
     "has_contract": true,
     "artifact_fresh": true,
@@ -231,20 +235,20 @@
    },
    "verdict": "PASS",
    "finding": "all probes pass",
-   "owner": "Autonomy"
+   "owner": "One pipe"
   },
   {
-   "component": "MT5-Dept-Rest",
+   "component": "MT5-FrontierAudit (credit assignment)",
    "probes": {
-    "has_contract": false,
-    "artifact_fresh": false,
-    "result_ok": false,
-    "verdict_ok": false,
+    "has_contract": true,
+    "artifact_fresh": true,
+    "result_ok": true,
+    "verdict_ok": true,
     "verdict_agrees": true
    },
-   "verdict": "FAIL",
-   "finding": "has_contract, artifact_fresh, result_ok, verdict_ok",
-   "owner": "Autonomy"
+   "verdict": "PASS",
+   "finding": "all probes pass",
+   "owner": "Research"
   }
  ],
  "ledger": {
@@ -253,56 +257,90 @@
  },
  "autofixed": [
   {
+   "action": "run MT5-Hourly",
+   "ok": true
+  },
+  {
+   "action": "run MT5-Gauntlet",
+   "ok": true
+  },
+  {
+   "action": "run MT5-Gauntlet",
+   "ok": true
+  },
+  {
+   "action": "run MT5-DeepSeek",
+   "ok": true
+  },
+  {
+   "action": "run MT5-DeepSeek",
+   "ok": true
+  },
+  {
    "action": "run MT5-Forest-China",
    "ok": true
   },
   {
-   "action": "run MT5-AsiaMarkets",
+   "action": "run MT5-Forest-Europe",
    "ok": true
   },
   {
-   "action": "run MT5-CostState",
+   "action": "run MT5-Forest-Korea",
    "ok": true
   },
   {
-   "action": "run MT5-DashboardFence",
+   "action": "run MT5-Forest-Mena",
    "ok": true
   },
   {
-   "action": "run MT5-Deepening",
+   "action": "run MT5-Forest-Oceania",
    "ok": true
   },
   {
-   "action": "run MT5-DeskState",
+   "action": "run MT5-Forest-RussiaCis",
    "ok": true
   },
   {
-   "action": "run MT5-GateAttest",
+   "action": "run MT5-AxisIngest",
    "ok": true
   },
   {
-   "action": "run MT5-LawGate",
+   "action": "run MT5-Shadow",
    "ok": true
   },
   {
-   "action": "run MT5-MoatSilver",
+   "action": "run MT5-IndependenceIntake",
    "ok": true
   },
   {
-   "action": "run MT5-PushBacklog",
+   "action": "run MT5-MergeDocket",
+   "ok": true
+  },
+  {
+   "action": "run MT5-AxisIngest",
+   "ok": true
+  },
+  {
+   "action": "run MT5-ConvertSwarm",
+   "ok": true
+  },
+  {
+   "action": "run MT5-DeepSeek",
+   "ok": true
+  },
+  {
+   "action": "run MT5-LocalConvert",
    "ok": true
   }
  ],
  "needs_claude": [
-  "redteam Quant-FTMOSundayOpen: has_contract, artifact_fresh, verdict_ok",
-  "redteam MT5-Dept-Rest: has_contract, artifact_fresh, result_ok, verdict_ok",
+  "redteam QuantGuard-RunAs: has_contract, artifact_fresh, verdict_ok",
   "invariant I1: UNMEASURED: every certified survivor is on a fresh forward clock -- Research's organ has not written desks/mt5/reports/INVARIANT_I1.json on this box",
   "invariant I2: UNMEASURED: every fill-proven candidate is live on E8, FTMO and Fusion -- One pipe's organ has not written desks/mt5/reports/INVARIANT_I2.json on this box",
-  "invariant I3: no task reports OK while its output is stale: VIOLATED by MT5-AxisIngest",
-  "invariant I4: cleared code reaches the box within 6h: running 755e1acf7, seal 17.424h old, ok=True (running 755e1acf7189 is the sealed code 74532554b5ad plus seal/state commits only (99330 path(s)))",
+  "invariant I4: cleared code reaches the box within 6h: running 8de23b44b, seal 19.698h old, ok=True (running 8de23b44b58f is the sealed code 74532554b5ad plus seal/state commits only (99330 path(s)))",
   "invariant I5: every box alert reaches Claude: VIOLATED -- desks/mt5/reports/ALERT_ROUTING.json absent, so no box artifact proves an alert reached Claude",
-  "invariant I6: the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.0% used (line 75%), days to the 80% recorder pause: None",
-  "invariant I7: RAM, CPU, MT5 terminals and LLM relay quotas stay inside their lines: terminals: live recorder(s) in a research priority class: moat_recorder pid 7884 NORMAL_PRIORITY_CLASS, moat_recorder pid 10136 NORMAL_PRIORITY_CLASS (MT5-LivePriority sh",
-  "invariant I8: every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: moat_recorder.py pid 7884 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 10136 NORMAL_PRIORITY_CLASS, run_desk_self_heal.py pid 11360 NO"
+  "invariant I6: the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.1% used (line 75%), days to the 80% recorder pause: None",
+  "invariant I7: RAM, CPU, MT5 terminals and LLM relay quotas stay inside their lines: cpu: CPU 97% busy; terminals: live recorder(s) in a research priority class: moat_recorder pid 7884 NORMAL_PRIORITY_CLASS, moat_recorder pid 10136 NORMAL_PRIORITY_CLASS (",
+  "invariant I8: every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: run_desk_self_heal.py pid 6468 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 7884 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 10136 NOR"
  ]
 }
