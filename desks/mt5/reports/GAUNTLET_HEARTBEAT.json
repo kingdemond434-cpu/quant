@@ -3,24 +3,25 @@
  "create_time": 1797701756.4757624,
  "status": "RUNNING",
  "started_utc": "2026-12-19T17:36:01+00:00",
- "beat_utc": "2026-12-19T20:19:21+00:00",
- "beats": 301,
+ "beat_utc": "2026-12-19T20:43:05+00:00",
+ "beats": 345,
  "beat_every_s": 30.0,
- "phase": "rule_shards",
- "phase_started_utc": "2026-12-19T20:11:57+00:00",
- "phase_elapsed_s": 443.6,
+ "phase": "merge_and_publish",
+ "phase_started_utc": "2026-12-19T20:21:20+00:00",
+ "phase_elapsed_s": 1304.5,
  "phases_done": {
   "plan": 4845.5,
   "prewarm": 0.7,
   "build_shards": 4248.7,
-  "collect_and_cut": 206.5
+  "collect_and_cut": 206.5,
+  "rule_shards": 563.2
  },
  "deadlines": {
   "kind": "SLOW thresholds (amber, never a kill); only no_progress_s kills",
   "run_s": 64800.0,
   "run_deadline_utc": "2026-12-20T11:36:01+00:00",
-  "phase_s": 3600.0,
-  "phase_deadline_utc": "2026-12-19T21:11:57+00:00",
+  "phase_s": 64800.0,
+  "phase_deadline_utc": "2026-12-20T14:21:20+00:00",
   "no_progress_s": 1800.0,
   "consecutive_stalls": 0
  },
@@ -29,7 +30,7 @@
  "shards": {
   "phase": "rule",
   "total": 16,
-  "done": 10,
+  "done": 16,
   "failed": 0,
   "running": 0,
   "stalled": 0,
@@ -39,27 +40,27 @@
   "shard_idle_kill_s": 1800.0,
   "wave_started_utc": "2026-12-19T20:11:58+00:00",
   "admission": {
-   "floor": 9,
-   "widest": 16,
+   "floor": 1,
+   "widest": 4,
    "last": {
-    "running": 15,
-    "available_mb": 43866.8,
-    "wave_rss_mb": 6024.0,
-    "estimate_mb": 2172.9,
-    "estimate_basis": "historic_peak",
-    "room_mb": 15124.4,
+    "running": 2,
+    "available_mb": 29204.8,
+    "wave_rss_mb": 389.3,
+    "estimate_mb": 383.0,
+    "estimate_basis": "this_wave_peak_x_margin",
+    "room_mb": 28445.1,
     "reserve_mb": 9829.8,
     "admitted": true
    }
   }
  },
  "tree": {
-  "procs": 4,
-  "rss_mb": 14005.3,
-  "cpu_s": 4366.0
+  "procs": 9,
+  "rss_mb": 19667.5,
+  "cpu_s": 5967.2
  },
  "progress": "MEASURED",
- "last_progress_utc": "2026-12-19T20:19:21+00:00",
+ "last_progress_utc": "2026-12-19T20:43:05+00:00",
  "idle_s": 0.0,
- "progress_gaps": 0
+ "progress_gaps": 1
 }
