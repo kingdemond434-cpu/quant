@@ -2338,7 +2338,7 @@
       "at": "2026-12-18T21:58:01+00:00"
     }
   },
-  "updated_at": "2026-12-19T17:31:55+00:00",
+  "updated_at": "2026-12-19T17:49:14+00:00",
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=128_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
     "cum_r": 0.0,
@@ -3629,110 +3629,36 @@
     }
   },
   "engine_pass": {
-    "started_at": "2026-12-19T17:21:31+00:00",
-    "rows_reached": 411,
-    "rows": 8472,
+    "started_at": "2026-12-19T17:47:58+00:00",
+    "rows_reached": 1,
+    "rows": 8481,
     "complete": false,
-    "budget_s": 600.0,
-    "budget_exhausted": true,
-    "finished_at": "2026-12-19T17:31:55+00:00",
     "profile": {
-      "seconds": 671.6,
-      "rows_timed": 411,
+      "seconds": 531.5,
+      "rows_timed": 1,
       "phase_seconds": {
-        "backtest": 10.4,
-        "fetch": 5.7,
-        "resolve": 0.7,
-        "signals": 71.0
+        "backtest": 1.8,
+        "fetch": 16.5,
+        "resolve": 0.0,
+        "signals": 8.9
       },
       "phase_calls": {
-        "backtest": 249,
-        "fetch": 30,
-        "resolve": 411,
-        "signals": 409
+        "backtest": 1,
+        "fetch": 1,
+        "resolve": 1,
+        "signals": 1
       },
-      "reused": {
-        "backtest": 2,
-        "signals": 2
-      },
+      "reused": {},
       "family_seconds": {
-        "formula": 561.9,
-        "conditioning_model": 24.5,
-        "clock_transition": 12.6,
-        "mass_screen_clock": 12.3,
-        "relative_value": 5.2,
-        "ensemble": 2.5,
-        "carry_risk_off": 2.1,
-        "carry": 0.6,
-        "jump": 0.0
+        "overnight_gap_decay": 30.9
       },
       "chart_seconds": {
-        "M30": 374.3,
-        "H1": 198.7,
-        "M15": 40.2,
-        "M5": 5.7,
-        "H4": 2.6
+        "M15": 30.9
       },
       "slowest_rows": [
         {
-          "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 31.75
-        },
-        {
-          "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 31.3
-        },
-        {
-          "key": "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 19.99
-        },
-        {
-          "key": "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 18.48
-        },
-        {
-          "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['sum', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 16.26
-        },
-        {
-          "key": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 13.81
-        },
-        {
-          "key": "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 11.03
-        },
-        {
-          "key": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['max', ['mean', 'spread', 8], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 10.85
-        },
-        {
-          "key": "AUDCHF.conditioning_model.asia#backend=heavy_features=['ts_rank:{\"of\": \"range_frac\", \"w\": 240}', 'ts_rank:{\"of\": \"column\", \"of_params\": {\"col\": \"tick_volume\"}, \"w\": 240}', 'hour:{}']_horizon=6_island=nonlinear_prior_model_family=neural_net_gain=0.08005",
-          "seconds": 9.85
-        },
-        {
-          "key": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 9.79
-        },
-        {
-          "key": "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 9.44
-        },
-        {
-          "key": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['mean', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 9.37
-        },
-        {
-          "key": "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 9.04
-        },
-        {
-          "key": "CADCHF.conditioning_model.asia#backend=heavy_features=['ts_rank:{\"of\": \"column\", \"of_params\": {\"col\": \"tick_volume\"}, \"w\": 240}', 'hour:{}']_horizon=6_island=nonlinear_prior_model_family=neural_net_gain=0.003465",
-          "seconds": 7.59
-        },
-        {
-          "key": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-          "seconds": 6.95
+          "key": "AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_regime=low_vol",
+          "seconds": 30.93
         }
       ]
     }
@@ -10806,7 +10732,7 @@
       "at": "2026-12-18T21:58:22+00:00"
     }
   },
-  "configured_sleeves": 8472,
+  "configured_sleeves": 8481,
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
     "cum_r": 0.0,
@@ -523154,5 +523080,149 @@
       "at": "2026-12-19T12:32:02+00:00"
     },
     "alias_of": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=16_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0"
+  },
+  "XAUAUD.cross_asset_residual.continuous@M15#conditioner=alt:fred_ust_real:y_DFII10_pct:gt:0.5_factor_symbols=['XAUUSD', 'AUDUSD']_session=asia": {
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "ACTIVE",
+    "enrolled_at": "2026-12-19T17:48:00+00:00",
+    "promotion_authority": false,
+    "order_authority": false,
+    "evidence_note": "clock enrolled; forward replay pending"
+  },
+  "CHFJPY.triangle.continuous@M30#conditioner=alt:cz_season_CHFJPY:season_pct:gt:0.5_leg_b_symbol=USDCHF_leg_c_symbol=USDJPY_session=asia_sign_b=-1_sign_c=1": {
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "ACTIVE",
+    "enrolled_at": "2026-12-19T17:48:00+00:00",
+    "promotion_authority": false,
+    "order_authority": false,
+    "evidence_note": "clock enrolled; forward replay pending"
+  },
+  "XAGEUR.cross_asset_residual.continuous@M30#beta_win=240_conditioner=alt:cz_season_XAGEUR:season_pct:gt:0.5_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_regime=low_vol_representation=seasonality_side_mode=revert_ttl_bars=8": {
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "ACTIVE",
+    "enrolled_at": "2026-12-19T17:48:00+00:00",
+    "promotion_authority": false,
+    "order_authority": false,
+    "evidence_note": "clock enrolled; forward replay pending"
+  },
+  "GBPAUD.monday_gap.asia@H4#conditioner=alt:xfer_spx_vix_levmoney:x_pct:gt:0.5_representation=cross_asset": {
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "ACTIVE",
+    "enrolled_at": "2026-12-19T17:48:00+00:00",
+    "promotion_authority": false,
+    "order_authority": false,
+    "evidence_note": "clock enrolled; forward replay pending",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
+    "certificate_test_id": "external.GBPAUD@H4.monday_gap.p=f3291274c8df49b6",
+    "certificate_test_ids": [
+      "external.GBPAUD@H4.monday_gap.p=f3291274c8df49b6"
+    ]
+  },
+  "CHFJPY.triangle.asia#conditioner=alt:cz_season_CHFJPY:season_pct:gt:0.5_leg_b_symbol=USDCHF_leg_c_symbol=USDJPY_representation=seasonality_session=asia_sign_b=-1_sign_c=1": {
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "ACTIVE",
+    "enrolled_at": "2026-12-19T17:48:00+00:00",
+    "promotion_authority": false,
+    "order_authority": false,
+    "evidence_note": "clock enrolled; forward replay pending",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
+    "certificate_test_id": "external.CHFJPY.triangle.p=2230cb4ed303e97e",
+    "certificate_test_ids": [
+      "external.CHFJPY.triangle.p=2230cb4ed303e97e"
+    ]
+  },
+  "CHFJPY.triangle.continuous@M30#conditioner=alt:cz_season_CHFJPY:season_pct:gt:0.5_leg_b_symbol=USDCHF_leg_c_symbol=USDJPY_representation=seasonality_session=ny_sign_b=-1_sign_c=1": {
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "ACTIVE",
+    "enrolled_at": "2026-12-19T17:48:00+00:00",
+    "promotion_authority": false,
+    "order_authority": false,
+    "evidence_note": "clock enrolled; forward replay pending"
+  },
+  "AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_regime=low_vol": {
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "BLOCKED_SLEEVE_ERROR",
+    "enrolled_at": "2026-12-19T17:48:00+00:00",
+    "promotion_authority": false,
+    "order_authority": false,
+    "evidence_note": "0 forward observation(s) since the clock froze; 9 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
+    "certificate_test_id": "external.AUDUSD@M15.overnight_gap_decay.p=53ab1c0e04ca176e",
+    "certificate_test_ids": [
+      "external.AUDUSD@M15.overnight_gap_decay.p=53ab1c0e04ca176e"
+    ],
+    "spread_basis": "fill_hour_00",
+    "spread_pts_charged": 9.0,
+    "n_historical": 9,
+    "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_AUDUSD_overnight_gap_decay_asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0_5_regime=low_vol.json'",
+    "last_error_at": "2026-12-19T17:49:14+00:00",
+    "last_attempt_at": "2026-12-19T17:49:14+00:00",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_AUDUSD_overnight_gap_decay_asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0_5_regime=low_vol.json'",
+      "at": "2026-12-19T17:49:14+00:00"
+    }
+  },
+  "AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_session=asia": {
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "ACTIVE",
+    "enrolled_at": "2026-12-19T17:48:00+00:00",
+    "promotion_authority": false,
+    "order_authority": false,
+    "evidence_note": "clock enrolled; forward replay pending",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
+    "certificate_test_id": "external.AUDUSD@M15.overnight_gap_decay.p=3281cecd41f6c951",
+    "certificate_test_ids": [
+      "external.AUDUSD@M15.overnight_gap_decay.p=3281cecd41f6c951"
+    ]
+  },
+  "AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5": {
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "ACTIVE",
+    "enrolled_at": "2026-12-19T17:48:00+00:00",
+    "promotion_authority": false,
+    "order_authority": false,
+    "evidence_note": "clock enrolled; forward replay pending",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
+    "certificate_test_id": "external.AUDUSD@M15.overnight_gap_decay.p=a7e91eaf4fe3e843",
+    "certificate_test_ids": [
+      "external.AUDUSD@M15.overnight_gap_decay.p=a7e91eaf4fe3e843"
+    ]
   }
 }

@@ -52,14 +52,14 @@
    "yield_why": null
   },
   "fx_cross": {
-   "candidates": 4849,
-   "certificates": 10494,
+   "candidates": 4856,
+   "certificates": 10496,
    "tier": 1,
    "weekly": {
-    "floor": 12176,
-    "floor_after": 12312,
+    "floor": 12312,
+    "floor_after": 12327,
     "status": "OK",
-    "value": 13681
+    "value": 13697
    },
    "yield": 0.007157,
    "yield_basis": "FUNNEL asset_classes[fx_cross] NON_EXOTIC_CERTIFIED / JUDGED",
@@ -67,10 +67,10 @@
   },
   "fx_major": {
    "candidates": 36,
-   "certificates": 103,
+   "certificates": 106,
    "tier": 1,
    "weekly": {
-    "floor": 65,
+    "floor": 67,
     "floor_after": 67,
     "status": "OK",
     "value": 75
@@ -123,7 +123,7 @@
   }
  },
  "certificates": {
-  "distinct": 10696,
+  "distinct": 10701,
   "event_lane": {
    "distinct": 0
   },
@@ -139,29 +139,29 @@
   "non_exotic": {
    "by_class": {
     "crypto": 4,
-    "fx_cross": 10494,
-    "fx_major": 103,
+    "fx_cross": 10496,
+    "fx_major": 106,
     "indices": 2,
     "metals": 93
    },
-   "distinct": 10696,
+   "distinct": 10701,
    "distinct_mechanisms_by_class": {
     "crypto": 4,
-    "fx_cross": 10494,
-    "fx_major": 103,
+    "fx_cross": 10496,
+    "fx_major": 106,
     "indices": 2,
     "metals": 93
    },
-   "trade_streams": 10696,
+   "trade_streams": 10701,
    "trade_streams_by_class": {
     "crypto": 4,
-    "fx_cross": 10494,
-    "fx_major": 103,
+    "fx_cross": 10496,
+    "fx_major": 106,
     "indices": 2,
     "metals": 93
    }
   },
-  "rows": 10696,
+  "rows": 10701,
   "unclassified": {
    "distinct": 0
   }
@@ -178,7 +178,7 @@
    "verdict": "DEAD_SUPPLY: exotics are banned from trading"
   }
  },
- "generated_at": "2026-12-19T15:09:36+00:00",
+ "generated_at": "2026-12-19T17:46:27+00:00",
  "held_families": {
   "discovered": "banned: permanently banned by the principal: certificate discovery itself is banned and every discovery certificate, clock and candidate is discarded. 85 live closes ac"
  },
@@ -253,7 +253,7 @@
   }
  },
  "promotion_candidates": {
-  "distinct": 4905,
+  "distinct": 4912,
   "event_lane": {
    "distinct": 0
   },
@@ -268,24 +268,24 @@
   },
   "non_exotic": {
    "by_class": {
-    "fx_cross": 4849,
+    "fx_cross": 4856,
     "fx_major": 36,
     "metals": 20
    },
-   "distinct": 4905,
+   "distinct": 4912,
    "distinct_mechanisms_by_class": {
     "fx_cross": 196,
     "fx_major": 10,
     "metals": 9
    },
-   "trade_streams": 4543,
+   "trade_streams": 4462,
    "trade_streams_by_class": {
-    "fx_cross": 4488,
+    "fx_cross": 4407,
     "fx_major": 35,
     "metals": 20
    }
   },
-  "rows": 4905,
+  "rows": 4912,
   "unclassified": {
    "distinct": 0
   }
@@ -294,15 +294,15 @@
  "targets": {
   "classes": [
    {
-    "candidates": 4849,
-    "certificates": 10494,
+    "candidates": 4856,
+    "certificates": 10496,
     "class": "fx_cross",
-    "floor": 12176,
+    "floor": 12312,
     "floor_status": "OK",
     "lane": "hypothesis",
     "rank": 1,
     "share": 0.845811,
-    "supply_7d": 13681,
+    "supply_7d": 13697,
     "tier": 1,
     "yield": 0.007157,
     "yield_status": "MEASURED"
@@ -351,9 +351,9 @@
    },
    {
     "candidates": 36,
-    "certificates": 103,
+    "certificates": 106,
     "class": "fx_major",
-    "floor": 65,
+    "floor": 67,
     "floor_status": "OK",
     "lane": "hypothesis",
     "rank": 5,
@@ -437,13 +437,13 @@
     "value": 6
    },
    "fx_cross": {
-    "floor": 12176,
-    "floor_after": 12312,
+    "floor": 12312,
+    "floor_after": 12327,
     "status": "OK",
-    "value": 13681
+    "value": 13697
    },
    "fx_major": {
-    "floor": 65,
+    "floor": 67,
     "floor_after": 67,
     "status": "OK",
     "value": 75
@@ -467,11 +467,11 @@
     "value": 0
    }
   },
-  "floor": 12375,
-  "floor_after": 12523,
+  "floor": 12523,
+  "floor_after": 12537,
   "rule": "distinct non-exotic promotable trade streams (symbol, n, cum_r) seen in the trailing window; the floor rises to 90% of a met reading (funnel.ratchet_one) and never falls",
   "status": "OK",
-  "value": 13915,
+  "value": 13931,
   "window_days": 7
  }
 }
