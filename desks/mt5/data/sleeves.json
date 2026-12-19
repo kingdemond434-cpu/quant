@@ -245609,7 +245609,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T17:15:32+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -245644,7 +245644,9 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "gbpcad|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T10:31:49+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=7, cum R -1.5574), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -551203,7 +551205,9 @@
       "current_standby_reason_at": "2026-12-19T10:17:06+00:00",
       "cell_id": "GBPCAD.formula.p=30566154fd2e6037",
       "cert_key": "external.GBPCAD.formula.p=30566154fd2e6037",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -551255,7 +551259,9 @@
       "cell_ids": [
         "GBPCAD.formula.p=6c234af0ce1e246e",
         "GBPCAD.formula.p=8c0239bd4d6f4146"
-      ]
+      ],
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=6_norm=240_regime=high_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
@@ -551304,7 +551310,9 @@
       "current_standby_reason_at": "2026-12-19T10:17:06+00:00",
       "cell_id": "GBPCAD.formula.p=3733c375e2bd9406",
       "cert_key": "external.GBPCAD.formula.p=3733c375e2bd9406",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -551352,7 +551360,9 @@
       "current_standby_reason_at": "2026-12-19T10:17:06+00:00",
       "cell_id": "GBPCAD.formula.p=90a13460e8a6efa6",
       "cert_key": "external.GBPCAD.formula.p=90a13460e8a6efa6",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -551401,7 +551411,9 @@
       "current_standby_reason_at": "2026-12-19T10:17:06+00:00",
       "cell_id": "GBPCAD.formula.p=21415d28ee07f54f",
       "cert_key": "external.GBPCAD.formula.p=21415d28ee07f54f",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -551452,7 +551464,9 @@
       "current_standby_reason_at": "2026-12-19T10:17:06+00:00",
       "cell_id": "GBPCAD.formula.p=8509ccceb6839044",
       "cert_key": "external.GBPCAD.formula.p=8509ccceb6839044",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -551499,7 +551513,9 @@
       "current_standby_reason_at": "2026-12-19T10:17:06+00:00",
       "cell_id": "GBPCAD.formula.p=ecd9db222a1576fb",
       "cert_key": "external.GBPCAD.formula.p=ecd9db222a1576fb",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -551550,7 +551566,9 @@
       "current_standby_reason_at": "2026-12-19T10:17:06+00:00",
       "cell_id": "GBPCAD.formula.p=8a6afced77d12e5d",
       "cert_key": "external.GBPCAD.formula.p=8a6afced77d12e5d",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -551603,7 +551621,9 @@
       "cell_ids": [
         "GBPCAD.formula.p=8a9918b1c5f2716c",
         "GBPCAD.formula.p=b04942b4bac9da35"
-      ]
+      ],
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=12_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -551650,7 +551670,9 @@
       "current_standby_reason_at": "2026-12-19T10:17:06+00:00",
       "cell_id": "GBPCAD.formula.p=bcfa4983d8aa0b4b",
       "cert_key": "external.GBPCAD.formula.p=bcfa4983d8aa0b4b",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -551698,7 +551720,9 @@
       "current_standby_reason_at": "2026-12-19T10:17:06+00:00",
       "cell_id": "GBPCAD.formula.p=2b255e6daba83a52",
       "cert_key": "external.GBPCAD.formula.p=2b255e6daba83a52",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -551746,7 +551770,9 @@
       "current_standby_reason_at": "2026-12-19T10:17:06+00:00",
       "cell_id": "GBPCAD.formula.p=67ba98e864d5643b",
       "cert_key": "external.GBPCAD.formula.p=67ba98e864d5643b",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -551793,7 +551819,9 @@
       "current_standby_reason_at": "2026-12-19T10:17:06+00:00",
       "cell_id": "GBPCAD.formula.p=c333f467b3c2dfb7",
       "cert_key": "external.GBPCAD.formula.p=c333f467b3c2dfb7",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -551843,7 +551871,9 @@
       "current_standby_reason_at": "2026-12-19T10:17:06+00:00",
       "cell_id": "GBPCAD.formula.p=d08c651ea6433f87",
       "cert_key": "external.GBPCAD.formula.p=d08c651ea6433f87",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=3_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -551890,7 +551920,9 @@
       "current_standby_reason_at": "2026-12-19T10:17:06+00:00",
       "cell_id": "GBPCAD.formula.p=adc029a950214edc",
       "cert_key": "external.GBPCAD.formula.p=adc029a950214edc",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -551938,7 +551970,9 @@
       "current_standby_reason_at": "2026-12-19T10:17:06+00:00",
       "cell_id": "GBPCAD.formula.p=e2fc750890f68214",
       "cert_key": "external.GBPCAD.formula.p=e2fc750890f68214",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -551986,7 +552020,9 @@
       "current_standby_reason_at": "2026-12-19T10:17:06+00:00",
       "cell_id": "GBPCAD.formula.p=f66fa704deb6edea",
       "cert_key": "external.GBPCAD.formula.p=f66fa704deb6edea",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -552034,7 +552070,9 @@
       "current_standby_reason_at": "2026-12-19T10:17:06+00:00",
       "cell_id": "GBPCAD.formula.p=5db07166c6446c20",
       "cert_key": "external.GBPCAD.formula.p=5db07166c6446c20",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=6_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -552081,7 +552119,9 @@
       "current_standby_reason_at": "2026-12-19T10:17:06+00:00",
       "cell_id": "GBPCAD.formula.p=e5682f36cf2aa44f",
       "cert_key": "external.GBPCAD.formula.p=e5682f36cf2aa44f",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -552129,7 +552169,9 @@
       "current_standby_reason_at": "2026-12-19T10:17:06+00:00",
       "cell_id": "GBPCAD.formula.p=bc1e8ec76cabc808",
       "cert_key": "external.GBPCAD.formula.p=bc1e8ec76cabc808",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -552176,6 +552218,3238 @@
       "current_standby_reason_at": "2026-12-19T10:17:06+00:00",
       "cell_id": "GBPCAD.formula.p=c5fd02584c2c6145",
       "cert_key": "external.GBPCAD.formula.p=c5fd02584c2c6145",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:29+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "a560ba0d5c2ad39871a2",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "decay",
+            "spread",
+            3
+          ],
+          5
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=6ac0f359d2c9b64d",
+      "cert_key": "external.GBPCAD.formula.p=6ac0f359d2c9b64d",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=8_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:30+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=8_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "30e8fbeb1eaf0ad475fd",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          "spread",
+          5
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "session": "london_am"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=b5ad7dd8201e2436",
+      "cert_key": "external.GBPCAD.formula.p=b5ad7dd8201e2436",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:31+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "c45465d32ef29e8d49df",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "abs",
+            "spread"
+          ],
+          3
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "session": "ny_open"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=65a6293337ddc315",
+      "cert_key": "external.GBPCAD.formula.p=65a6293337ddc315",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['max', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:32+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['max', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "1735067f22e65bbbf57d",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "max",
+            "spread",
+            3
+          ],
+          3
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=d3643ffb6862f4c0",
+      "cert_key": "external.GBPCAD.formula.p=d3643ffb6862f4c0",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:33+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "0d63ef1295b805c285c4",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "trade_when",
+          "range",
+          "spread"
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=b12d1295c68442fc",
+      "cert_key": "external.GBPCAD.formula.p=b12d1295c68442fc",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:34+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "a9d9b45c86609b0687ed",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          "spread",
+          5
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=5740e76408dac5aa",
+      "cert_key": "external.GBPCAD.formula.p=5740e76408dac5aa",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=4_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:35+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=4_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "7fea685326bced5e4b4f",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "trade_when",
+          "range",
+          "spread"
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "session": "afternoon"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=6a4eb3586fd243d1",
+      "cert_key": "external.GBPCAD.formula.p=6a4eb3586fd243d1",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:36+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "a113db6d4d31f7d76739",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "std",
+            [
+              "neg",
+              "spread"
+            ],
+            12
+          ],
+          2
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=99418fd16389ad7b",
+      "cert_key": "external.GBPCAD.formula.p=99418fd16389ad7b",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:37+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "afc2200a3a3c9e1d8aca",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "decay",
+            "spread",
+            3
+          ],
+          5
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=81888e515d5cc04b",
+      "cert_key": "external.GBPCAD.formula.p=81888e515d5cc04b",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:38+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "2ee6598f9ac0566d9f7e",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "std",
+            "spread",
+            12
+          ],
+          3
+        ],
+        "hold_bars": 16,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=899b5981cf3aaad9",
+      "cert_key": "external.GBPCAD.formula.p=899b5981cf3aaad9",
+      "cell_id_how": "forward clock key",
+      "cell_ids": [
+        "GBPCAD.formula.p=899b5981cf3aaad9",
+        "GBPCAD.formula.p=cdc2160e33f4b51f"
+      ],
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:39+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "2cfb75db64a9195104af",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "std",
+            "spread",
+            3
+          ],
+          3
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=388124fb646a1f5d",
+      "cert_key": "external.GBPCAD.formula.p=388124fb646a1f5d",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:40+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "e9ea95ef1e13dd393402",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "std",
+            [
+              "neg",
+              "spread"
+            ],
+            12
+          ],
+          2
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=6401d18005199c2a",
+      "cert_key": "external.GBPCAD.formula.p=6401d18005199c2a",
+      "cell_id_how": "forward clock key",
+      "cell_ids": [
+        "GBPCAD.formula.p=6401d18005199c2a",
+        "GBPCAD.formula.p=a0a0299a636fe315"
+      ],
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:41+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "372b1de70db800140806",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "abs",
+            "spread"
+          ],
+          3
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=b97d2d38c3dc9a06",
+      "cert_key": "external.GBPCAD.formula.p=b97d2d38c3dc9a06",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:42+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "b28617edcb5bae27e865",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "min2",
+            [
+              "max",
+              "spread",
+              12
+            ],
+            [
+              "delta",
+              "spread",
+              2
+            ]
+          ],
+          3
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=d02ff5deb3c25dfe",
+      "cert_key": "external.GBPCAD.formula.p=d02ff5deb3c25dfe",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 2]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:42+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 2]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "40e6f67b6a7ec6f7b986",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "decay",
+            "spread",
+            3
+          ],
+          2
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=3a86202f7b6911ad",
+      "cert_key": "external.GBPCAD.formula.p=3a86202f7b6911ad",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 2]_hold_bars=4_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:43+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 2]_hold_bars=4_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "b8cd8d08d7188f22d5a9",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "decay",
+            "spread",
+            3
+          ],
+          2
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "session": "ny_open"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=6913edde8a17a2a2",
+      "cert_key": "external.GBPCAD.formula.p=6913edde8a17a2a2",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:44+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "eaded1ae40a4f8e30ef2",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "std",
+            "spread",
+            3
+          ],
+          3
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=d6d30ff9808fb230",
+      "cert_key": "external.GBPCAD.formula.p=d6d30ff9808fb230",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:45+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "bfd7c89ec40a012cc854",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "decay",
+            "spread",
+            3
+          ],
+          3
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=3b15620f62892a95",
+      "cert_key": "external.GBPCAD.formula.p=3b15620f62892a95",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:46+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "0e86aaecdfbf715c2cb5",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "std",
+            "spread",
+            12
+          ],
+          3
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=22a3bd0c144a5cb3",
+      "cert_key": "external.GBPCAD.formula.p=22a3bd0c144a5cb3",
+      "cell_id_how": "forward clock key",
+      "cell_ids": [
+        "GBPCAD.formula.p=22a3bd0c144a5cb3",
+        "GBPCAD.formula.p=33f2d50c5f2a4e14"
+      ],
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:47+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "f5cb0a9277dd171177e2",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          "spread",
+          8
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=c479b640699a9c25",
+      "cert_key": "external.GBPCAD.formula.p=c479b640699a9c25",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:48+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "9e920b840bf4053ff794",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "delta",
+            "spread",
+            5
+          ],
+          8
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=754d7ad8a4888951",
+      "cert_key": "external.GBPCAD.formula.p=754d7ad8a4888951",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:49+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "438990a93abeb533d514",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "delta",
+            "spread",
+            3
+          ],
+          8
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=c38c94b4a6bc0919",
+      "cert_key": "external.GBPCAD.formula.p=c38c94b4a6bc0919",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:50+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "3d1c0a7d92fe27673139",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          "spread",
+          3
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=12c697e4058b0aea",
+      "cert_key": "external.GBPCAD.formula.p=12c697e4058b0aea",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=8_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:51+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=8_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "ee2adb5848358e071126",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "std",
+            "spread",
+            12
+          ],
+          3
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "session": "afternoon"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=08452e180548becf",
+      "cert_key": "external.GBPCAD.formula.p=08452e180548becf",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:52+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "f784b71271d23f2fd396",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "delta",
+            "spread",
+            3
+          ],
+          3
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=7c63ebf657fcf1f3",
+      "cert_key": "external.GBPCAD.formula.p=7c63ebf657fcf1f3",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['max', 'spread', 3], 3]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:53+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['max', 'spread', 3], 3]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "7426929975a5c42d0e59",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "max",
+            "spread",
+            3
+          ],
+          3
+        ],
+        "hold_bars": 16,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=ce738fb58245169d",
+      "cert_key": "external.GBPCAD.formula.p=ce738fb58245169d",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:54+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "3b7df29f8dc1043133bb",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "std",
+          [
+            "neg",
+            "spread"
+          ],
+          8
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=0d9d14b09d97de6d",
+      "cert_key": "external.GBPCAD.formula.p=0d9d14b09d97de6d",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:21:55+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "d65c8af9292985e48e49",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "std",
+          [
+            "neg",
+            "spread"
+          ],
+          8
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:22:02+00:00",
+      "cell_id": "GBPCAD.formula.p=1782d76f4f6e8d9b",
+      "cert_key": "external.GBPCAD.formula.p=1782d76f4f6e8d9b",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:13+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "57cb7c239498821ba563",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          [
+            "ts_backfill",
+            [
+              "trade_when",
+              "range",
+              "spread"
+            ],
+            120
+          ],
+          24
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "regime": "high_vol",
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "session": "afternoon"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=37dba9df6b912db1",
+      "cert_key": "external.GBPCAD.formula.p=37dba9df6b912db1",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:14+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "93cbe8708eab510fcf49",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          "spread",
+          48
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=724e0e852822692e",
+      "cert_key": "external.GBPCAD.formula.p=724e0e852822692e",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:15+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "8dfe32d8fded9b62f9b4",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          "spread",
+          240
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=49e675bbb215b3b5",
+      "cert_key": "external.GBPCAD.formula.p=49e675bbb215b3b5",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:16+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "6bb9b88ddadfe608955c",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          "spread",
+          48
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=4648eaaeb3aa035c",
+      "cert_key": "external.GBPCAD.formula.p=4648eaaeb3aa035c",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:17+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "fc3d722faed64e249482",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          "spread",
+          48
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=8d6a6335feb7b6ef",
+      "cert_key": "external.GBPCAD.formula.p=8d6a6335feb7b6ef",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:18+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "10893b5b5f055d8abdae",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          "spread",
+          240
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=34102cbdd9a159f3",
+      "cert_key": "external.GBPCAD.formula.p=34102cbdd9a159f3",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:19+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "6b03c4e56d464f6bcc65",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          [
+            "scale",
+            [
+              "trade_when",
+              "range",
+              "spread"
+            ],
+            240
+          ],
+          24
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=8de280da04255bfe",
+      "cert_key": "external.GBPCAD.formula.p=8de280da04255bfe",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:20+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "896d36bd6d12f7fdf302",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          [
+            "ts_backfill",
+            [
+              "trade_when",
+              "range",
+              "spread"
+            ],
+            120
+          ],
+          24
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=e8af583df3bbeed9",
+      "cert_key": "external.GBPCAD.formula.p=e8af583df3bbeed9",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:21+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "1b4774da69bf3425970d",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          "spread",
+          240
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=2e5e77a98af7d128",
+      "cert_key": "external.GBPCAD.formula.p=2e5e77a98af7d128",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:22+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "2ed37ecd09f48b9bf1a4",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          "spread",
+          240
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=298c0656a899c045",
+      "cert_key": "external.GBPCAD.formula.p=298c0656a899c045",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:23+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "b65355106f081d692a9e",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          [
+            "ts_backfill",
+            [
+              "trade_when",
+              "range",
+              "spread"
+            ],
+            240
+          ],
+          24
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=91c4c08bdd795788",
+      "cert_key": "external.GBPCAD.formula.p=91c4c08bdd795788",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:24+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "2eec7f8bfa9e582b0107",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          [
+            "ts_backfill",
+            [
+              "trade_when",
+              "range",
+              "spread"
+            ],
+            240
+          ],
+          24
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=494964b273059ae1",
+      "cert_key": "external.GBPCAD.formula.p=494964b273059ae1",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:25+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "bdbe16d552de98463ec5",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          [
+            "ts_backfill",
+            [
+              "decay",
+              "spread",
+              3
+            ],
+            3
+          ],
+          48
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=5de89dfc4cf07de7",
+      "cert_key": "external.GBPCAD.formula.p=5de89dfc4cf07de7",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:26+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "bad77c4aa72658339e52",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          [
+            "ts_backfill",
+            [
+              "trade_when",
+              "range",
+              "spread"
+            ],
+            240
+          ],
+          24
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=42eaa7ff4e910c03",
+      "cert_key": "external.GBPCAD.formula.p=42eaa7ff4e910c03",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:27+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "eb29e66503f7103e7281",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          "spread",
+          240
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=6e6d300c9ba3944f",
+      "cert_key": "external.GBPCAD.formula.p=6e6d300c9ba3944f",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:27+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "f5f897ecf8eb50556f80",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          "spread",
+          48
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=8da38f89fb69cc5a",
+      "cert_key": "external.GBPCAD.formula.p=8da38f89fb69cc5a",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:28+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "89975de0ffced4cead7d",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          "spread",
+          240
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "regime": "high_vol",
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "session": "ny_open"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=27f3def02343b754",
+      "cert_key": "external.GBPCAD.formula.p=27f3def02343b754",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:29+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "43b29d7a9e4d0e639b74",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          "spread",
+          24
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "session": "ny_open"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=00af58d19fe9ec9d",
+      "cert_key": "external.GBPCAD.formula.p=00af58d19fe9ec9d",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:30+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "021f9492047a19e9a47e",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          [
+            "scale",
+            [
+              "trade_when",
+              "range",
+              "spread"
+            ],
+            240
+          ],
+          24
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=a2b24634622368e6",
+      "cert_key": "external.GBPCAD.formula.p=a2b24634622368e6",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_representation=price_only_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:32+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_representation=price_only_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "c8b9e36022640cba51f5",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          [
+            "ts_backfill",
+            [
+              "trade_when",
+              "range",
+              "spread"
+            ],
+            240
+          ],
+          24
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "representation": "price_only",
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=00dc55ceb72348ce",
+      "cert_key": "external.GBPCAD.formula.p=00dc55ceb72348ce",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:33+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "999dd9e74369bef20c62",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          "spread",
+          240
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=8f248c3aa3069f0a",
+      "cert_key": "external.GBPCAD.formula.p=8f248c3aa3069f0a",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:34+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "2207d699e1c4baa2c800",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          "spread",
+          240
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=91a9192c532f157c",
+      "cert_key": "external.GBPCAD.formula.p=91a9192c532f157c",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:35+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "23893544dde477bc95a8",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          "spread",
+          240
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=eb51754f3b0f6a6d",
+      "cert_key": "external.GBPCAD.formula.p=eb51754f3b0f6a6d",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:36+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "136522a6315af321df0f",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          "spread",
+          48
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=c4fb99ea08ec4071",
+      "cert_key": "external.GBPCAD.formula.p=c4fb99ea08ec4071",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:37+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "23b7f756303716a9bad0",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          "spread",
+          48
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=221220f2f1832a4d",
+      "cert_key": "external.GBPCAD.formula.p=221220f2f1832a4d",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:38+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "186876237dfcdc9155f5",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          [
+            "ts_backfill",
+            [
+              "trade_when",
+              "range",
+              "spread"
+            ],
+            120
+          ],
+          24
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=c790f253b692f85f",
+      "cert_key": "external.GBPCAD.formula.p=c790f253b692f85f",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:39+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "feaf257afe42b7834be3",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          [
+            "ts_backfill",
+            [
+              "decay",
+              "spread",
+              3
+            ],
+            3
+          ],
+          48
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=50ffcb7bff23c69a",
+      "cert_key": "external.GBPCAD.formula.p=50ffcb7bff23c69a",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:40+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "2d365e0c526625846c2d",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          "spread",
+          48
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=4ec6f8fe932cbbf6",
+      "cert_key": "external.GBPCAD.formula.p=4ec6f8fe932cbbf6",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:41+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "df690d0748e28f2f4e37",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          [
+            "ts_backfill",
+            [
+              "decay",
+              "spread",
+              3
+            ],
+            3
+          ],
+          48
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=131fb872662699e4",
+      "cert_key": "external.GBPCAD.formula.p=131fb872662699e4",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:42+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "de0de52fdb57ff5f839d",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          [
+            "scale",
+            [
+              "trade_when",
+              "range",
+              "spread"
+            ],
+            240
+          ],
+          24
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=5b01cbefa18eedc5",
+      "cert_key": "external.GBPCAD.formula.p=5b01cbefa18eedc5",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:42+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "3fe2252314e67980a176",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          [
+            "scale",
+            [
+              "trade_when",
+              "range",
+              "spread"
+            ],
+            240
+          ],
+          24
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=fc8b978be1e86d2f",
+      "cert_key": "external.GBPCAD.formula.p=fc8b978be1e86d2f",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:43+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "99218b305d7b79c8daa4",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          [
+            "ts_backfill",
+            [
+              "trade_when",
+              "range",
+              "spread"
+            ],
+            120
+          ],
+          24
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=15de5626e01cbd47",
+      "cert_key": "external.GBPCAD.formula.p=15de5626e01cbd47",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:44+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "c08632adfd9406fd2950",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          "spread",
+          48
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=2eac2415b2de58a3",
+      "cert_key": "external.GBPCAD.formula.p=2eac2415b2de58a3",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 0.0,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T10:31:45+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "2548b507d6c3baa9d5fa",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          [
+            "ts_backfill",
+            [
+              "decay",
+              "spread",
+              3
+            ],
+            3
+          ],
+          48
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
+      "current_standby_reason_at": "2026-12-19T10:31:50+00:00",
+      "cell_id": "GBPCAD.formula.p=a2c1be5ce222fa45",
+      "cert_key": "external.GBPCAD.formula.p=a2c1be5ce222fa45",
       "cell_id_how": "forward clock key"
     }
   ]
