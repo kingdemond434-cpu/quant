@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-19T11:46:35+00:00",
- "at": "2026-12-19T11:46:35+00:00",
+ "generated_utc": "2026-12-19T12:01:32+00:00",
+ "at": "2026-12-19T12:01:32+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
   "e8": {
    "status": "MEASURED",
-   "deals_24h": 3,
+   "deals_24h": 2,
    "deals_7d": 30,
    "deals_30d": 93,
    "last_deal_utc": "2026-12-18T15:16:31+00:00",
@@ -17,7 +17,7 @@
     "volume": 0.15,
     "r_multiple": 0.8965
    },
-   "days_since_last_deal": 0.85,
+   "days_since_last_deal": 0.86,
    "symbols_30d": [
     "AUDCAD",
     "AUDCHF",
@@ -120,7 +120,7 @@
     "volume": 0.15,
     "r_multiple": -0.0822
    },
-   "days_since_last_deal": 0.68,
+   "days_since_last_deal": 0.69,
    "symbols_30d": [
     "AUDCAD",
     "AUDCHF",
@@ -206,11 +206,11 @@
    "r_sum_30d": -23.0911,
    "allocator_join_30d": {
     "status": "MEASURED",
-    "allocator_generated_at": "2026-12-19T11:39:59+00:00",
+    "allocator_generated_at": "2026-12-19T11:57:01+00:00",
     "join": "allocator column (row sleeve, else parsed from the certificate key), never the certificate id",
     "deals_30d": 245,
     "in_priced_columns_now": 154,
-    "in_funded_columns_now": 59,
+    "in_funded_columns_now": 60,
     "no_column_by_lane": {},
     "columns_not_priced_now": {
      "NZDJPY_macro_conditional_asia": 3,
@@ -266,17 +266,17 @@
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-19T11:46:35+00:00",
+   "measured_at": "2026-12-19T12:01:32+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-18T15:16:31+00:00",
-   "deals_24h": 3,
+   "deals_24h": 2,
    "deals_7d": 30,
    "deals_30d": 93
   },
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-19T11:46:35+00:00",
+   "measured_at": "2026-12-19T12:01:32+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-18T19:31:04+00:00",
    "deals_24h": 2,
