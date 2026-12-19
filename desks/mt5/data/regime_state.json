@@ -1,5 +1,5 @@
 {
-  "swept_at": "2026-12-19T06:17:12.877247+00:00",
+  "swept_at": "2026-12-19T06:32:51.050310+00:00",
   "sleeves": {
     "AUDCAD|carry_risk_off_asia@M5#hold_d=5_mode=harvest_risk_symbol=US500_symbol=EURUSD_z_thr=1_0": {
       "n": 0,
@@ -40525,6 +40525,17 @@
       "shadow_exp_r": 0.09,
       "woke_on_shadow": false
     },
+    "CADCHF|clock_transition_asia@M5#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_session=afternoon_stamp_hour=1": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 90,
+      "shadow_exp_r": 0.102,
+      "woke_on_shadow": false
+    },
     "CADCHF|cross_asset_residual_asia@M15#beta_win=240_entry_z=2_0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'EURUSD', 'EURGBP', 'AUDUSD', 'USDSGD']_lookback=240#h3ed821d95e1f71a7": {
       "n": 0,
       "exp_r": 0.0,
@@ -46626,8 +46637,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 80,
-      "shadow_exp_r": 0.4533,
+      "shadow_n": 81,
+      "shadow_exp_r": 0.4335,
       "woke_on_shadow": false
     },
     "CADCHF|formula_asia@M5#atr_n=20_entry_z=1_5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=24_norm=240_rr=1_5_session=afternoon_side_mode=follow_stop_atr=2_0": {
@@ -46649,7 +46660,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": 0.4161,
+      "shadow_exp_r": 0.3309,
       "woke_on_shadow": false
     },
     "CADCHF|formula_asia@M5#atr_n=20_entry_z=1_5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=24_norm=240_rr=1_5_session=ny_open_side_mode=follow_stop_atr=2_0": {
@@ -46681,8 +46692,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 81,
-      "shadow_exp_r": 0.447,
+      "shadow_n": 82,
+      "shadow_exp_r": 0.4276,
       "woke_on_shadow": false
     },
     "CADCHF|formula_asia@M5#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=16_norm=240_regime=high_vol_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": {
@@ -48661,8 +48672,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 79,
-      "shadow_exp_r": 0.0326,
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0274,
       "woke_on_shadow": false
     },
     "CADJPY|formula_asia#atr_n=20_entry_z=1_5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": {
@@ -132247,8 +132258,8 @@
   "hibernate_filter_value": {
     "verdict": "STALE_INPUT",
     "stale_verdict": null,
-    "age_h": 2.5,
-    "input_age_h": 1202.1,
+    "age_h": 0.2,
+    "input_age_h": 1202.3,
     "decisions_last_at": "2026-10-30T04:12:06+00:00",
     "why": "the report is fresh but data/decision_ledger.jsonl (the gateway's decisions) has recorded nothing new; the verdict is old evidence"
   }
