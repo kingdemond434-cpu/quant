@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T19:55:51+00:00",
+ "generated_at": "2026-12-19T20:22:21+00:00",
  "budget_s": 420.0,
  "dry_run": false,
  "family": "formula",
@@ -9,31 +9,23 @@
    "seat": "gplearn_factory",
    "symbols": [
     {
-     "symbol": "CADCHF",
+     "symbol": "CHFJPY",
      "found": 4,
      "donated": 4,
      "programs_evaluated": 1500,
      "episodes": null,
      "rows": 2000
-    },
-    {
-     "symbol": "CADJPY",
-     "found": 8,
-     "donated": 8,
-     "programs_evaluated": 600,
-     "episodes": null,
-     "rows": 2000
     }
    ],
-   "cells": 12,
-   "trials": 12,
+   "cells": 4,
+   "trials": 4,
    "status": "RAN",
    "failure_feedback": {
     "source": "gplearn_factory",
-    "n": 8,
+    "n": 4,
     "status": "MEASURED",
     "dying": 0,
-    "reviving": 8,
+    "reviving": 4,
     "table_at": "2026-12-19T19:45:47+00:00",
     "why": "ordered by the failure prior, dying structures last; nothing dropped"
    }
@@ -87,20 +79,20 @@
   "alpha101_alpha054",
   "alpha101_alpha101"
  ],
- "horizon": 24,
+ "horizon": 8,
  "alphagen_policy": {
   "kind": "PPO GRU over the typed grammar (UM10)",
-  "episodes": 606263,
+  "episodes": 610839,
   "updates": null,
   "entropy_norm": null,
   "ent_coef": null,
   "report": "reports/ALPHAGEN_RL.json"
  },
  "alphalens": {
-  "tearsheets": 12,
-  "median_abs_ic_h8": 0.0866,
+  "tearsheets": 4,
+  "median_abs_ic_h8": 0.10597,
   "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen"
  },
- "cells_total": 12,
- "seconds": 578.0
+ "cells_total": 4,
+ "seconds": 1867.0
 }
