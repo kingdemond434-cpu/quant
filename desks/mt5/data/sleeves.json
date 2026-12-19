@@ -521325,6 +521325,61 @@
       "current_standby_reason_at": "2026-12-19T02:41:45+00:00",
       "cell_id": "GBPCHF@M30.formula.p=4229b4c3b240cb54",
       "cert_key": "external.GBPCHF@M30.formula.p=4229b4c3b240cb54",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-18T11:09:48.921364+00:00"
+    },
+    {
+      "name": "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=6_norm=240_regime=month_end_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0",
+      "symbol": "GBPCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": -0.0002620222,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpchf|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.28 at correlation +0.08 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T02:45:14+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=6_norm=240_regime=month_end_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "edc8b183dd7c7fdefe91",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "mean",
+            "spread",
+            5
+          ]
+        ],
+        "hold_bars": 6,
+        "norm": 240,
+        "regime": "month_end",
+        "rr": 1.5,
+        "session": "afternoon",
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "M30"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.28 at correlation +0.08 to the held book",
+      "current_standby_reason_at": "2026-12-19T02:47:30+00:00",
+      "cell_id": "GBPCHF@M30.formula.p=f764e236214c4e4e",
+      "cert_key": "external.GBPCHF@M30.formula.p=f764e236214c4e4e",
       "cell_id_how": "forward clock key"
     }
   ]
