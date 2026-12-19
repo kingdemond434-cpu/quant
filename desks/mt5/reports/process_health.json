@@ -49,12 +49,31 @@
   }
  ],
  "scheduler_retry": {
-  "state": "SPAWNED",
+  "state": "NO_BETTER",
+  "at": "2026-12-19T02:33:44+00:00",
   "bounds_s": [
    180,
    300
   ],
-  "priority": "below_normal"
+  "priority": "cpu below_normal, io low",
+  "for_report_at": "2026-12-19T02:30:52+00:00",
+  "scheduler_status": "UNMEASURED: schtasks /query /fo csv TimeoutExpired: timed out at its 180 s bound on UNMEASURED (13,041 MB free of 98,298 MB physical, commit 249,523 MB)",
+  "timeouts": [
+   {
+    "read": "schtasks /query /fo csv",
+    "bound_s": 180,
+    "memory": {
+     "host": "UNMEASURED",
+     "source": "psutil",
+     "at": "2026-12-19T02:36:57+00:00",
+     "total_phys_mb": 98298,
+     "free_phys_mb": 13041,
+     "commit_charge_mb": 249523,
+     "commit_limit_mb": 262138,
+     "commit_source": "exact: commit limit minus available (GlobalMemoryStatusEx via psutil)"
+    }
+   }
+  ]
  },
  "processes": [
   {
