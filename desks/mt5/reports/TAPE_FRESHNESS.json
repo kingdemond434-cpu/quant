@@ -1,6 +1,6 @@
 {
  "schema": "tape_freshness/2",
- "generated_at": "2026-12-19T10:57:57+00:00",
+ "generated_at": "2026-12-19T18:32:08+00:00",
  "max_age_h": 2.0,
  "status": "RED",
  "red": [
@@ -11,8 +11,8 @@
  "cause": "the terminal link is up and the recorder reports no pause: it is not running or not advancing -- read desks/mt5/logs/MT5-TickRecorder.log",
  "terminal_link": {
   "status": "UP",
-  "last_ok": "2026-12-19T10:50:13.655355+00:00",
-  "age_h": 0.13,
+  "last_ok": "2026-12-19T18:30:19.311684+00:00",
+  "age_h": 0.03,
   "why": ""
  },
  "tapes": [
@@ -34,7 +34,7 @@
     "FRESH": 13,
     "UNMEASURED": 25
    },
-   "newest_tick_venue": "2026-12-19T12:57:16.887000",
+   "newest_tick_venue": "2026-12-19T20:31:33.725000",
    "stale": [],
    "unmeasured": [
     "ASML",
@@ -65,107 +65,107 @@
    ],
    "symbols": {
     "ADAUSD": {
-     "last_tick_ms": 1797685021149,
+     "last_tick_ms": 1797712269119,
      "age_h": 0.02,
      "open_age_h": 0.02,
      "status": "FRESH"
     },
     "ASML": {
      "last_tick_ms": 1797634799877,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "AVAXUSD": {
-     "last_tick_ms": 1797685036836,
+     "last_tick_ms": 1797712292373,
      "age_h": 0.01,
      "open_age_h": 0.01,
      "status": "FRESH"
     },
     "AbbVie": {
      "last_tick_ms": 1797634799629,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "Anthropic": {
      "last_tick_ms": 1797634799875,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "ArmHoldings": {
      "last_tick_ms": 1797634799879,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "BCHUSD": {
-     "last_tick_ms": 1797685034606,
+     "last_tick_ms": 1797712293701,
      "age_h": 0.01,
      "open_age_h": 0.01,
      "status": "FRESH"
     },
     "BNBUSD": {
-     "last_tick_ms": 1797685021675,
+     "last_tick_ms": 1797712260248,
      "age_h": 0.02,
      "open_age_h": 0.02,
      "status": "FRESH"
     },
     "BTCUSD": {
-     "last_tick_ms": 1797685036887,
+     "last_tick_ms": 1797712293725,
      "age_h": 0.01,
      "open_age_h": 0.01,
      "status": "FRESH"
     },
     "Blackstone": {
      "last_tick_ms": 1797634799961,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "Cloudflare": {
      "last_tick_ms": 1797634799435,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "DOGEUSD": {
-     "last_tick_ms": 1797685033427,
+     "last_tick_ms": 1797712293325,
      "age_h": 0.01,
      "open_age_h": 0.01,
      "status": "FRESH"
     },
     "DOTUSD": {
-     "last_tick_ms": 1797685021425,
+     "last_tick_ms": 1797712263028,
      "age_h": 0.02,
      "open_age_h": 0.02,
      "status": "FRESH"
     },
     "Dell": {
      "last_tick_ms": 1797634799935,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "DraftKings": {
      "last_tick_ms": 1797634799136,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
@@ -175,165 +175,165 @@
      "why": "no tick stamp for this symbol"
     },
     "ETHUSD": {
-     "last_tick_ms": 1797685035358,
+     "last_tick_ms": 1797712292373,
      "age_h": 0.01,
      "open_age_h": 0.01,
      "status": "FRESH"
     },
     "EliLilly": {
      "last_tick_ms": 1797638211458,
-     "age_h": 13.02,
-     "open_age_h": 13.02,
+     "age_h": 20.59,
+     "open_age_h": 20.59,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "JDcom": {
      "last_tick_ms": 1797634793289,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "LNKUSD": {
-     "last_tick_ms": 1797685036860,
+     "last_tick_ms": 1797712293475,
      "age_h": 0.01,
      "open_age_h": 0.01,
      "status": "FRESH"
     },
     "LTCUSD": {
-     "last_tick_ms": 1797685035333,
+     "last_tick_ms": 1797712293425,
      "age_h": 0.01,
      "open_age_h": 0.01,
      "status": "FRESH"
     },
     "LamResearch": {
      "last_tick_ms": 1797634799918,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "LockheedMartin": {
      "last_tick_ms": 1797634799926,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "Lululemon": {
      "last_tick_ms": 1797634799993,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "MATICUSD": {
-     "last_tick_ms": 1797685033754,
+     "last_tick_ms": 1797712292248,
      "age_h": 0.01,
      "open_age_h": 0.01,
      "status": "FRESH"
     },
     "Marvell": {
      "last_tick_ms": 1797634799910,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "NovoNordisk": {
      "last_tick_ms": 1797634799668,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "Palantir": {
      "last_tick_ms": 1797634799972,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "RTX": {
      "last_tick_ms": 1797634799866,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "Reddit": {
      "last_tick_ms": 1797634799929,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "RioTinto": {
      "last_tick_ms": 1797634799335,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "Roblox": {
      "last_tick_ms": 1797634799340,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "SAP": {
      "last_tick_ms": 1797634799775,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "SOLUSD": {
-     "last_tick_ms": 1797685036685,
+     "last_tick_ms": 1797712293275,
      "age_h": 0.01,
      "open_age_h": 0.01,
      "status": "FRESH"
     },
     "SpaceX": {
      "last_tick_ms": 1797638279127,
-     "age_h": 13.0,
-     "open_age_h": 13.0,
+     "age_h": 20.57,
+     "open_age_h": 20.57,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "Strategy": {
      "last_tick_ms": 1797634799927,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "TheTradeDesk": {
      "last_tick_ms": 1797634799904,
-     "age_h": 13.97,
-     "open_age_h": 13.97,
+     "age_h": 21.54,
+     "open_age_h": 21.54,
      "status": "UNMEASURED",
      "why": "not in data/universe/universe.json, so its session cannot be judged, and it has no tick within the last 2 h -- register it or it stays RED",
      "unregistered": true
     },
     "XLMUSD": {
-     "last_tick_ms": 1797685034756,
+     "last_tick_ms": 1797712293449,
      "age_h": 0.01,
      "open_age_h": 0.01,
      "status": "FRESH"
@@ -362,86 +362,86 @@
     "CLOSED": 230,
     "FRESH": 13
    },
-   "newest_tick_venue": "2026-12-19T12:08:13.927000",
+   "newest_tick_venue": "2026-12-19T20:08:08.826000",
    "stale": [],
    "unmeasured": [],
    "symbols": {
     "ADAUSD": {
-     "last_tick_ms": 1797682020431,
-     "age_h": 0.85,
-     "open_age_h": 0.85,
+     "last_tick_ms": 1797710862690,
+     "age_h": 0.41,
+     "open_age_h": 0.41,
      "status": "FRESH"
     },
     "AVAXUSD": {
-     "last_tick_ms": 1797682091196,
-     "age_h": 0.83,
-     "open_age_h": 0.83,
+     "last_tick_ms": 1797710877700,
+     "age_h": 0.4,
+     "open_age_h": 0.4,
      "status": "FRESH"
     },
     "BCHUSD": {
-     "last_tick_ms": 1797682081472,
-     "age_h": 0.83,
-     "open_age_h": 0.83,
+     "last_tick_ms": 1797710885443,
+     "age_h": 0.4,
+     "open_age_h": 0.4,
      "status": "FRESH"
     },
     "BNBUSD": {
-     "last_tick_ms": 1797682083127,
-     "age_h": 0.83,
-     "open_age_h": 0.83,
+     "last_tick_ms": 1797710880633,
+     "age_h": 0.4,
+     "open_age_h": 0.4,
      "status": "FRESH"
     },
     "BTCUSD": {
-     "last_tick_ms": 1797682093927,
-     "age_h": 0.83,
-     "open_age_h": 0.83,
+     "last_tick_ms": 1797710888826,
+     "age_h": 0.4,
+     "open_age_h": 0.4,
      "status": "FRESH"
     },
     "DOGEUSD": {
-     "last_tick_ms": 1797682085808,
-     "age_h": 0.83,
-     "open_age_h": 0.83,
+     "last_tick_ms": 1797710883314,
+     "age_h": 0.4,
+     "open_age_h": 0.4,
      "status": "FRESH"
     },
     "DOTUSD": {
-     "last_tick_ms": 1797682082675,
-     "age_h": 0.83,
-     "open_age_h": 0.83,
+     "last_tick_ms": 1797710851238,
+     "age_h": 0.41,
+     "open_age_h": 0.41,
      "status": "FRESH"
     },
     "ETHUSD": {
-     "last_tick_ms": 1797682092023,
-     "age_h": 0.83,
-     "open_age_h": 0.83,
+     "last_tick_ms": 1797710880357,
+     "age_h": 0.4,
+     "open_age_h": 0.4,
      "status": "FRESH"
     },
     "LNKUSD": {
-     "last_tick_ms": 1797682075860,
-     "age_h": 0.83,
-     "open_age_h": 0.83,
+     "last_tick_ms": 1797710882160,
+     "age_h": 0.4,
+     "open_age_h": 0.4,
      "status": "FRESH"
     },
     "LTCUSD": {
-     "last_tick_ms": 1797682092423,
-     "age_h": 0.83,
-     "open_age_h": 0.83,
+     "last_tick_ms": 1797710887449,
+     "age_h": 0.4,
+     "open_age_h": 0.4,
      "status": "FRESH"
     },
     "MATICUSD": {
-     "last_tick_ms": 1797682031633,
-     "age_h": 0.85,
-     "open_age_h": 0.85,
+     "last_tick_ms": 1797710884491,
+     "age_h": 0.4,
+     "open_age_h": 0.4,
      "status": "FRESH"
     },
     "SOLUSD": {
-     "last_tick_ms": 1797682093076,
-     "age_h": 0.83,
-     "open_age_h": 0.83,
+     "last_tick_ms": 1797710880557,
+     "age_h": 0.4,
+     "open_age_h": 0.4,
      "status": "FRESH"
     },
     "XLMUSD": {
-     "last_tick_ms": 1797682090320,
-     "age_h": 0.83,
-     "open_age_h": 0.83,
+     "last_tick_ms": 1797710881634,
+     "age_h": 0.4,
+     "open_age_h": 0.4,
      "status": "FRESH"
     }
    },
