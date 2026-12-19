@@ -3,7 +3,7 @@
  "running_sha": "2dbcd70e220be52e6616bebf6f4af3eea319cfed",
  "release_sha": "74532554b5adfecc6e654e17576ae68bba7aeb8a",
  "reason": "running 2dbcd70e220b is the sealed code 74532554b5ad plus seal/state commits only (99330 path(s))",
- "age_h": 5.207,
+ "age_h": 5.823,
  "stale": false,
  "measured": true,
  "stale_refuses": false,
@@ -14,10 +14,10 @@
  "report": [
   "survivor canon on disk differs from the sealed one (reported only)"
  ],
- "at": "2026-12-19T02:58:17+00:00",
+ "at": "2026-12-19T03:35:14+00:00",
  "tested_sha": "74532554b5adfecc6e654e17576ae68bba7aeb8a",
  "tested_gates": "UNMEASURED",
- "allocator_certificate": "e9dda50c101fd710@2026-12-19T01:58:51.057043+00:00 proof=PASSED book=dynamic",
+ "allocator_certificate": "dc7db0c41f2e0662@2026-12-19T03:18:59.456238+00:00 proof=FAILED book=multiperiod",
  "ci_run_id": "UNMEASURED",
  "allows_new_risk": true,
  "verdict": "OK"

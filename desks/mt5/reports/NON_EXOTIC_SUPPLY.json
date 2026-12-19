@@ -16,7 +16,7 @@
   },
   "crypto": {
    "candidates": 0,
-   "certificates": 3,
+   "certificates": 4,
    "tier": 2,
    "weekly": {
     "floor": 6,
@@ -52,14 +52,14 @@
    "yield_why": null
   },
   "fx_cross": {
-   "candidates": 1029,
-   "certificates": 9907,
+   "candidates": 2212,
+   "certificates": 10393,
    "tier": 1,
    "weekly": {
-    "floor": 10963,
-    "floor_after": 11139,
+    "floor": 11139,
+    "floor_after": 11342,
     "status": "OK",
-    "value": 12377
+    "value": 12603
    },
    "yield": 0.007157,
    "yield_basis": "FUNNEL asset_classes[fx_cross] NON_EXOTIC_CERTIFIED / JUDGED",
@@ -94,14 +94,14 @@
    "yield_why": null
   },
   "metals": {
-   "candidates": 1,
+   "candidates": 10,
    "certificates": 89,
    "tier": 1,
    "weekly": {
     "floor": 133,
     "floor_after": 133,
-    "status": "BELOW_FLOOR",
-    "value": 128
+    "status": "OK",
+    "value": 134
    },
    "yield": 0.00025275,
    "yield_basis": "FUNNEL asset_classes[commodity] NON_EXOTIC_CERTIFIED / JUDGED (shared with energy, softs)",
@@ -123,7 +123,7 @@
   }
  },
  "certificates": {
-  "distinct": 10098,
+  "distinct": 10585,
   "event_lane": {
    "distinct": 0
   },
@@ -138,30 +138,30 @@
   },
   "non_exotic": {
    "by_class": {
-    "crypto": 3,
-    "fx_cross": 9907,
+    "crypto": 4,
+    "fx_cross": 10393,
     "fx_major": 97,
     "indices": 2,
     "metals": 89
    },
-   "distinct": 10098,
+   "distinct": 10585,
    "distinct_mechanisms_by_class": {
-    "crypto": 3,
-    "fx_cross": 9907,
+    "crypto": 4,
+    "fx_cross": 10393,
     "fx_major": 97,
     "indices": 2,
     "metals": 89
    },
-   "trade_streams": 10098,
+   "trade_streams": 10585,
    "trade_streams_by_class": {
-    "crypto": 3,
-    "fx_cross": 9907,
+    "crypto": 4,
+    "fx_cross": 10393,
     "fx_major": 97,
     "indices": 2,
     "metals": 89
    }
   },
-  "rows": 10098,
+  "rows": 10585,
   "unclassified": {
    "distinct": 0
   }
@@ -178,7 +178,7 @@
    "verdict": "DEAD_SUPPLY: exotics are banned from trading"
   }
  },
- "generated_at": "2026-12-19T00:49:59+00:00",
+ "generated_at": "2026-12-19T03:25:59+00:00",
  "held_families": {
   "discovered": "banned: permanently banned by the principal: certificate discovery itself is banned and every discovery certificate, clock and candidate is discarded. 85 live closes ac"
  },
@@ -212,7 +212,7 @@
  "law": "promotion supply is counted by what can reach the book: exotic FX is dead supply, held / banned families are counted apart, and producers are steered to majors, metals, indices and energy first by MEASURED non-exotic yield; an absent input is UNMEASURED, never 0; no gate, certificate or clock is touched",
  "organ": "non_exotic_supply",
  "promoted_in_window": {
-  "distinct": 1954,
+  "distinct": 2053,
   "event_lane": {
    "distinct": 0
   },
@@ -227,33 +227,33 @@
   },
   "non_exotic": {
    "by_class": {
-    "fx_cross": 1926,
+    "fx_cross": 2023,
     "fx_major": 22,
     "indices": 2,
-    "metals": 4
+    "metals": 6
    },
-   "distinct": 1954,
+   "distinct": 2053,
    "distinct_mechanisms_by_class": {
-    "fx_cross": 156,
+    "fx_cross": 158,
     "fx_major": 5,
     "indices": 1,
-    "metals": 3
+    "metals": 4
    },
-   "trade_streams": 1954,
+   "trade_streams": 2053,
    "trade_streams_by_class": {
-    "fx_cross": 1926,
+    "fx_cross": 2023,
     "fx_major": 22,
     "indices": 2,
-    "metals": 4
+    "metals": 6
    }
   },
-  "rows": 1954,
+  "rows": 2053,
   "unclassified": {
    "distinct": 0
   }
  },
  "promotion_candidates": {
-  "distinct": 1030,
+  "distinct": 2222,
   "event_lane": {
    "distinct": 0
   },
@@ -268,21 +268,21 @@
   },
   "non_exotic": {
    "by_class": {
-    "fx_cross": 1029,
-    "metals": 1
+    "fx_cross": 2212,
+    "metals": 10
    },
-   "distinct": 1030,
+   "distinct": 2222,
    "distinct_mechanisms_by_class": {
-    "fx_cross": 36,
-    "metals": 1
+    "fx_cross": 63,
+    "metals": 4
    },
-   "trade_streams": 917,
+   "trade_streams": 2046,
    "trade_streams_by_class": {
-    "fx_cross": 916,
-    "metals": 1
+    "fx_cross": 2036,
+    "metals": 10
    }
   },
-  "rows": 1030,
+  "rows": 2222,
   "unclassified": {
    "distinct": 0
   }
@@ -291,15 +291,15 @@
  "targets": {
   "classes": [
    {
-    "candidates": 1029,
-    "certificates": 9907,
+    "candidates": 2212,
+    "certificates": 10393,
     "class": "fx_cross",
-    "floor": 10963,
+    "floor": 11139,
     "floor_status": "OK",
     "lane": "hypothesis",
     "rank": 1,
     "share": 0.845811,
-    "supply_7d": 12377,
+    "supply_7d": 12603,
     "tier": 1,
     "yield": 0.007157,
     "yield_status": "MEASURED"
@@ -319,15 +319,15 @@
     "yield_status": "MEASURED"
    },
    {
-    "candidates": 1,
+    "candidates": 10,
     "certificates": 89,
     "class": "metals",
     "floor": 133,
-    "floor_status": "BELOW_FLOOR",
+    "floor_status": "OK",
     "lane": "hypothesis",
     "rank": 3,
     "share": 0.02987,
-    "supply_7d": 128,
+    "supply_7d": 134,
     "tier": 1,
     "yield": 0.00025275,
     "yield_status": "MEASURED"
@@ -376,7 +376,7 @@
    },
    {
     "candidates": 0,
-    "certificates": 3,
+    "certificates": 4,
     "class": "crypto",
     "floor": 6,
     "floor_status": "OK",
@@ -434,10 +434,10 @@
     "value": 6
    },
    "fx_cross": {
-    "floor": 10963,
-    "floor_after": 11139,
+    "floor": 11139,
+    "floor_after": 11342,
     "status": "OK",
-    "value": 12377
+    "value": 12603
    },
    "fx_major": {
     "floor": 65,
@@ -454,8 +454,8 @@
    "metals": {
     "floor": 133,
     "floor_after": 133,
-    "status": "BELOW_FLOOR",
-    "value": 128
+    "status": "OK",
+    "value": 134
    },
    "softs": {
     "floor": 0,
@@ -464,11 +464,11 @@
     "value": 0
    }
   },
-  "floor": 11157,
-  "floor_after": 11332,
+  "floor": 11332,
+  "floor_after": 11541,
   "rule": "distinct non-exotic promotable trade streams (symbol, n, cum_r) seen in the trailing window; the floor rises to 90% of a met reading (funnel.ratchet_one) and never falls",
   "status": "OK",
-  "value": 12592,
+  "value": 12824,
   "window_days": 7
  }
 }
