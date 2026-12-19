@@ -63,7 +63,7 @@
    "unclassified_share": 0.1928
   },
   "commodities": {
-   "coverage_floor": 23.859,
+   "coverage_floor": 25.9461,
    "coverage_pct": 28.829,
    "live_coverage_pct": 10.973,
    "mass_atr": 9088.461,
@@ -633,7 +633,7 @@
    "unclassified_share": 0.1962
   },
   "london": {
-   "coverage_floor": 14.4243,
+   "coverage_floor": 14.5089,
    "coverage_pct": 16.121,
    "live_coverage_pct": 8.694,
    "mass_atr": 22441.184,
@@ -705,7 +705,7 @@
    "unclassified_share": 0.2667
   },
   "ny": {
-   "coverage_floor": 3.6954,
+   "coverage_floor": 3.8034,
    "coverage_pct": 4.226,
    "live_coverage_pct": 1.602,
    "mass_atr": 56248.77,
@@ -777,7 +777,7 @@
    "unclassified_share": 0.1433
   },
   "overlap": {
-   "coverage_floor": 15.5646,
+   "coverage_floor": 16.0812,
    "coverage_pct": 17.868,
    "live_coverage_pct": 8.959,
    "mass_atr": 23452.435,
@@ -11899,7 +11899,7 @@
   },
   "XAGUSD": {
    "class": "commodities",
-   "coverage_floor": 11.0574,
+   "coverage_floor": 34.9011,
    "coverage_pct": 38.779,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -12837,7 +12837,7 @@
    "unclassified_share": 0.1824
   },
   "H1": {
-   "coverage_floor": 10.0116,
+   "coverage_floor": 10.2141,
    "coverage_pct": 11.349,
    "live_coverage_pct": 5.536,
    "mass_atr": 96730.094,
@@ -13238,7 +13238,7 @@
    "unclassified_share": 0.0
   },
   "session_open_close": {
-   "coverage_floor": 16.6185,
+   "coverage_floor": 17.1162,
    "coverage_pct": 19.018,
    "live_coverage_pct": 13.728,
    "mass_atr": 35404.796,
@@ -13377,7 +13377,7 @@
    "H4": 6
   }
  },
- "elapsed_s": 8.4,
+ "elapsed_s": 2.39,
  "gap_targets": {
   "classes": [
    {
@@ -14407,7 +14407,7 @@
   ],
   "rule": "hunt a GENERAL mechanism of this type on this symbol / class and timeframe; no move, date or price is given on purpose -- the judge and forward clocks decide, every trial is charged"
  },
- "generated_at": "2026-12-18T22:36:00+00:00",
+ "generated_at": "2026-12-19T01:20:17+00:00",
  "inputs": {
   "certificates": "READ",
   "family_map": "READ",
@@ -14483,7 +14483,7 @@
  "summary": {
   "deferred_by_budget": 0,
   "desk_coverage_pct": 9.67,
-  "n_edges": 28011,
+  "n_edges": 26229,
   "relabelled_this_pass": 0,
   "symbols_measured": 190,
   "symbols_set_aside": {
@@ -14500,23 +14500,24 @@
   "dav_supertrend_trail": 1,
   "dow_effect": 2,
   "ensemble": 27,
-  "entry_conditioned": 700,
+  "entry_conditioned": 679,
   "exit_operated": 14,
   "exogenous_conditioner": 2,
-  "formula": 19818,
+  "formula": 18641,
   "gotobi_tokyo_fix": 2,
-  "joint_genome": 134,
+  "joint_genome": 135,
   "lead_lag": 6,
   "macro_conditional": 48,
-  "mass_screen_clock": 387,
-  "mass_screen_cond": 25,
+  "mass_screen_clock": 310,
+  "mass_screen_cond": 24,
   "mass_screen_lead": 6,
   "mass_screen_thresh": 3,
-  "neural_policy": 2,
+  "neural_policy": 1,
+  "rule_builder": 1,
   "spread_state": 58,
   "style_premia": 3,
-  "triangle": 31,
-  "turn_of_month": 4
+  "triangle": 29,
+  "turn_of_month": 5
  },
  "unmapped_on_purpose": {
   "calendar_month": "a calendar drift, not one of the seven move types",

@@ -411941,7 +411941,7 @@
         "joined": "joined on 'audchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 5.00 at correlation +0.44 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T21:21:37+00:00",
       "shadow_exp": 0.20298855303691613,
       "family": "clock_transition",
@@ -411967,7 +411967,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T01:31:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'AUDCHF.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=5, cum R 2.2214), which stands as this record's one probe candidate"
     },
     {
       "name": "AUDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=asia_symbol=GBPZAR",
@@ -412044,7 +412046,7 @@
         "joined": "joined on 'audchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 5.00 at correlation +0.44 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T21:21:38+00:00",
       "shadow_exp": 0.20298855303691613,
       "family": "clock_transition",
@@ -412070,7 +412072,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T01:31:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'AUDCHF.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=5, cum R 2.2214), which stands as this record's one probe candidate"
     },
     {
       "name": "AUDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPMXN",
@@ -412130,7 +412134,7 @@
         "joined": "joined on 'audchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 5.00 at correlation +0.44 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-12T21:21:39+00:00",
       "shadow_exp": 0.20298855303691613,
       "family": "clock_transition",
@@ -412156,7 +412160,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T01:31:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'AUDCHF.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=5, cum R 2.2214), which stands as this record's one probe candidate"
     },
     {
       "name": "AUDCHF.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -513588,6 +513594,63 @@
       "current_standby_reason_at": "2026-12-19T01:06:37+00:00",
       "cell_id": "NZDCAD.clock_transition.p=e7310de68b05f36e",
       "cert_key": "external.NZDCAD.clock_transition.p=e7310de68b05f36e",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-18T11:09:48.921364+00:00"
+    },
+    {
+      "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0",
+      "symbol": "NZDCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": -0.0003638936,
+        "heat_earned": 0.0,
+        "joined": "joined on 'nzdcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.67 at correlation +0.25 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T01:21:13+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "99716471b097adf18aff",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "ts_backfill",
+            [
+              "decay",
+              "spread",
+              3
+            ],
+            2
+          ]
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "afternoon",
+        "side_mode": "fade",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.67 at correlation +0.25 to the held book",
+      "current_standby_reason_at": "2026-12-19T01:21:15+00:00",
+      "cell_id": "NZDCAD.formula.p=104df17b6359bd54",
+      "cert_key": "external.NZDCAD.formula.p=104df17b6359bd54",
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00"
