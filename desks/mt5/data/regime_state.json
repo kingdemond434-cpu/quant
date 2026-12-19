@@ -1,5 +1,5 @@
 {
-  "swept_at": "2026-12-19T03:46:42.271525+00:00",
+  "swept_at": "2026-12-19T04:01:41.181978+00:00",
   "sleeves": {
     "AUDCAD|carry_risk_off_asia@M5#hold_d=5_mode=harvest_risk_symbol=US500_symbol=EURUSD_z_thr=1_0": {
       "n": 0,
@@ -18085,6 +18085,17 @@
       "shadow_exp_r": 0.7296,
       "woke_on_shadow": false
     },
+    "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1_5_session=afternoon_side_mode=fade_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 89,
+      "shadow_exp_r": 0.4728,
+      "woke_on_shadow": false
+    },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
       "n": 0,
       "exp_r": 0.0,
@@ -18127,6 +18138,17 @@
       "flag": "ok",
       "shadow_n": 88,
       "shadow_exp_r": 0.4883,
+      "woke_on_shadow": false
+    },
+    "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1_5_session=ny_open_side_mode=fade_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 89,
+      "shadow_exp_r": 0.4988,
       "woke_on_shadow": false
     },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1_5_side_mode=fade_stop_atr=2_0": {
@@ -18268,8 +18290,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 50,
-      "shadow_exp_r": 0.4634,
+      "shadow_n": 51,
+      "shadow_exp_r": 0.4664,
       "woke_on_shadow": false
     },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=4_norm=240_regime=low_vol_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
@@ -18448,6 +18470,17 @@
       "shadow_exp_r": 0.2729,
       "woke_on_shadow": false
     },
+    "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1_5_session=afternoon_side_mode=follow_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 90,
+      "shadow_exp_r": 0.2756,
+      "woke_on_shadow": false
+    },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['sum', 'spread', 24]_hold_bars=128_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": {
       "n": 0,
       "exp_r": 0.0,
@@ -18610,7 +18643,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": 0.371,
+      "shadow_exp_r": 0.3735,
       "woke_on_shadow": false
     },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['sum', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1_5_session=ny_open_side_mode=follow_stop_atr=2_0": {
@@ -18830,7 +18863,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": 0.4438,
+      "shadow_exp_r": 0.4461,
       "woke_on_shadow": false
     },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": {
@@ -19039,7 +19072,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": 0.2375,
+      "shadow_exp_r": 0.249,
       "woke_on_shadow": false
     },
     "AUDCHF|formula_asia@M5#atr_n=20_entry_z=1_5_expr=['std', 'spread', 12]_hold_bars=8_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": {
@@ -19050,7 +19083,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": 0.1454,
+      "shadow_exp_r": 0.1541,
       "woke_on_shadow": false
     },
     "AUDCHF|formula_asia@M5#atr_n=20_entry_z=1_5_expr=['sum', 'spread', 24]_hold_bars=8_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": {
@@ -19720,8 +19753,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 88,
-      "shadow_exp_r": 0.0501,
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0481,
       "woke_on_shadow": false
     },
     "AUDJPY|clock_transition_asia#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
@@ -19731,8 +19764,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 86,
-      "shadow_exp_r": 0.0529,
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0481,
       "woke_on_shadow": false
     },
     "AUDJPY|clock_transition_asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
@@ -19742,8 +19775,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 88,
-      "shadow_exp_r": 0.0488,
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0469,
       "woke_on_shadow": false
     },
     "AUDJPY|clock_transition_asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
@@ -19753,8 +19786,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 86,
-      "shadow_exp_r": 0.0516,
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0469,
       "woke_on_shadow": false
     },
     "AUDJPY|clock_transition_asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
@@ -19764,8 +19797,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 88,
-      "shadow_exp_r": 0.0488,
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0469,
       "woke_on_shadow": false
     },
     "AUDJPY|clock_transition_asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
@@ -19775,8 +19808,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 86,
-      "shadow_exp_r": 0.0516,
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0469,
       "woke_on_shadow": false
     },
     "AUDJPY|clock_transition_asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1": {
@@ -19786,8 +19819,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 41,
-      "shadow_exp_r": 0.0661,
+      "shadow_n": 43,
+      "shadow_exp_r": 0.0632,
       "woke_on_shadow": false
     },
     "AUDJPY|clock_transition_asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1": {
@@ -19808,8 +19841,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 88,
-      "shadow_exp_r": 0.0501,
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0481,
       "woke_on_shadow": false
     },
     "AUDJPY|clock_transition_asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
@@ -19819,8 +19852,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 86,
-      "shadow_exp_r": 0.0529,
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0481,
       "woke_on_shadow": false
     },
     "AUDJPY|clock_transition_asia#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
@@ -19830,8 +19863,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 88,
-      "shadow_exp_r": 0.0501,
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0481,
       "woke_on_shadow": false
     },
     "AUDJPY|clock_transition_asia#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
@@ -19841,8 +19874,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 86,
-      "shadow_exp_r": 0.0529,
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0481,
       "woke_on_shadow": false
     },
     "AUDJPY|clock_transition_asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23": {
@@ -19863,8 +19896,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 86,
-      "shadow_exp_r": 0.0516,
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0469,
       "woke_on_shadow": false
     },
     "AUDJPY|clock_transition_asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
@@ -19874,8 +19907,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 86,
-      "shadow_exp_r": 0.0516,
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0469,
       "woke_on_shadow": false
     },
     "AUDJPY|clock_transition_asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1": {
@@ -19885,8 +19918,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 42,
-      "shadow_exp_r": 0.0676,
+      "shadow_n": 43,
+      "shadow_exp_r": 0.0632,
       "woke_on_shadow": false
     },
     "AUDJPY|clock_transition_asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
@@ -19896,8 +19929,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 88,
-      "shadow_exp_r": 0.0488,
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0469,
       "woke_on_shadow": false
     },
     "AUDJPY|clock_transition_asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1": {
@@ -19907,8 +19940,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 85,
-      "shadow_exp_r": 0.0503,
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0469,
       "woke_on_shadow": false
     },
     "AUDJPY|clock_transition_asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
@@ -19951,8 +19984,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 88,
-      "shadow_exp_r": 0.0488,
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0469,
       "woke_on_shadow": false
     },
     "AUDJPY|clock_transition_asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
@@ -19962,8 +19995,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 86,
-      "shadow_exp_r": 0.0516,
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0469,
       "woke_on_shadow": false
     },
     "AUDJPY|clock_transition_asia#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
@@ -131477,8 +131510,8 @@
   "hibernate_filter_value": {
     "verdict": "STALE_INPUT",
     "stale_verdict": null,
-    "age_h": 2.6,
-    "input_age_h": 1199.6,
+    "age_h": 0.2,
+    "input_age_h": 1199.8,
     "decisions_last_at": "2026-10-30T04:12:06+00:00",
     "why": "the report is fresh but data/decision_ledger.jsonl (the gateway's decisions) has recorded nothing new; the verdict is old evidence"
   }
