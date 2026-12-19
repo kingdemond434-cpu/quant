@@ -63,7 +63,7 @@
    "unclassified_share": 0.1928
   },
   "commodities": {
-   "coverage_floor": 25.9461,
+   "coverage_floor": 25.9839,
    "coverage_pct": 28.871,
    "live_coverage_pct": 4.886,
    "mass_atr": 9089.016,
@@ -311,7 +311,7 @@
    "unclassified_share": 0.1641
   },
   "forex_cross": {
-   "coverage_floor": 37.8531,
+   "coverage_floor": 37.8594,
    "coverage_pct": 42.066,
    "live_coverage_pct": 28.289,
    "mass_atr": 15995.296,
@@ -497,7 +497,7 @@
    "unclassified_share": 0.1732
   },
   "soft_commodity": {
-   "coverage_floor": 0.9108,
+   "coverage_floor": 0.9639,
    "coverage_pct": 1.071,
    "live_coverage_pct": 0.0,
    "mass_atr": 6982.437,
@@ -705,7 +705,7 @@
    "unclassified_share": 0.2665
   },
   "ny": {
-   "coverage_floor": 3.8034,
+   "coverage_floor": 3.8412,
    "coverage_pct": 4.268,
    "live_coverage_pct": 1.397,
    "mass_atr": 56363.121,
@@ -777,7 +777,7 @@
    "unclassified_share": 0.1433
   },
   "overlap": {
-   "coverage_floor": 16.0812,
+   "coverage_floor": 16.0974,
    "coverage_pct": 17.886,
    "live_coverage_pct": 7.797,
    "mass_atr": 23455.134,
@@ -2935,7 +2935,7 @@
   },
   "BTCUSD": {
    "class": "crypto",
-   "coverage_floor": 11.0745,
+   "coverage_floor": 11.1285,
    "coverage_pct": 12.365,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5005,7 +5005,7 @@
   },
   "EURCHF": {
    "class": "forex_cross",
-   "coverage_floor": 37.5264,
+   "coverage_floor": 37.7523,
    "coverage_pct": 41.947,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5190,7 +5190,7 @@
   },
   "EURNZD": {
    "class": "forex_cross",
-   "coverage_floor": 24.0579,
+   "coverage_floor": 24.21,
    "coverage_pct": 26.9,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5245,7 +5245,7 @@
   },
   "EURUSD": {
    "class": "forex_usd",
-   "coverage_floor": 0.2826,
+   "coverage_floor": 0.2835,
    "coverage_pct": 0.315,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5710,7 +5710,7 @@
   },
   "GBPJPY": {
    "class": "forex_cross",
-   "coverage_floor": 60.9291,
+   "coverage_floor": 61.3503,
    "coverage_pct": 68.167,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -10990,7 +10990,7 @@
   },
   "USCOCOA": {
    "class": "soft_commodity",
-   "coverage_floor": 11.7486,
+   "coverage_floor": 12.3417,
    "coverage_pct": 13.713,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -11450,7 +11450,7 @@
    "event_measured_share": 0.0,
    "lane": "event",
    "live_coverage_pct": 0.0,
-   "mass_atr": 532.117,
+   "mass_atr": 532.116,
    "n_moves": 115,
    "stale": true,
    "status": "STALE",
@@ -11899,7 +11899,7 @@
   },
   "XAGUSD": {
    "class": "commodities",
-   "coverage_floor": 34.9011,
+   "coverage_floor": 35.3367,
    "coverage_pct": 39.263,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -12064,7 +12064,7 @@
   },
   "XAUEUR": {
    "class": "commodities",
-   "coverage_floor": 54.9027,
+   "coverage_floor": 55.0575,
    "coverage_pct": 61.175,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -12837,7 +12837,7 @@
    "unclassified_share": 0.1822
   },
   "H1": {
-   "coverage_floor": 10.2141,
+   "coverage_floor": 10.2213,
    "coverage_pct": 11.357,
    "live_coverage_pct": 4.967,
    "mass_atr": 96772.476,
@@ -13052,7 +13052,7 @@
    "unclassified_share": 0.0
   },
   "gap": {
-   "coverage_floor": 0.9981,
+   "coverage_floor": 1.0071,
    "coverage_pct": 1.119,
    "live_coverage_pct": 0.369,
    "mass_atr": 3342.525,
@@ -13238,7 +13238,7 @@
    "unclassified_share": 0.0
   },
   "session_open_close": {
-   "coverage_floor": 17.1162,
+   "coverage_floor": 17.1243,
    "coverage_pct": 19.027,
    "live_coverage_pct": 12.096,
    "mass_atr": 35405.962,
@@ -13377,7 +13377,7 @@
    "H4": 6
   }
  },
- "elapsed_s": 54.61,
+ "elapsed_s": 3.61,
  "gap_targets": {
   "classes": [
    {
@@ -14407,7 +14407,7 @@
   ],
   "rule": "hunt a GENERAL mechanism of this type on this symbol / class and timeframe; no move, date or price is given on purpose -- the judge and forward clocks decide, every trial is charged"
  },
- "generated_at": "2026-12-19T13:26:00+00:00",
+ "generated_at": "2026-12-19T15:56:07+00:00",
  "inputs": {
   "certificates": "READ",
   "family_map": "READ",
@@ -14483,8 +14483,8 @@
  "summary": {
   "deferred_by_budget": 0,
   "desk_coverage_pct": 9.668,
-  "n_edges": 23675,
-  "relabelled_this_pass": 570,
+  "n_edges": 23359,
+  "relabelled_this_pass": 0,
   "symbols_measured": 190,
   "symbols_set_aside": {
    "exotic": 58,
@@ -14493,29 +14493,29 @@
   "symbols_unmeasured": 3
  },
  "unmapped_families": {
-  "asia": 7,
+  "asia": 4,
   "carry": 14,
   "conditioning_model": 5,
   "dav_range_filter_adx": 1,
   "dav_supertrend_trail": 1,
   "dow_effect": 2,
-  "ensemble": 26,
-  "entry_conditioned": 520,
+  "ensemble": 23,
+  "entry_conditioned": 490,
   "exit_operated": 15,
   "exogenous_conditioner": 2,
-  "formula": 16177,
+  "formula": 15858,
   "gotobi_tokyo_fix": 2,
-  "joint_genome": 97,
+  "joint_genome": 98,
   "lead_lag": 5,
   "macro_conditional": 48,
-  "mass_screen_clock": 315,
+  "mass_screen_clock": 312,
   "mass_screen_cond": 26,
   "mass_screen_lead": 6,
   "mass_screen_thresh": 3,
   "neural_policy": 1,
   "rule_builder": 7,
-  "spread_state": 53,
-  "style_premia": 3,
+  "spread_state": 58,
+  "style_premia": 2,
   "triangle": 20,
   "turn_of_month": 5
  },
