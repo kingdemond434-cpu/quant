@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T04:03:44+00:00",
+ "at": "2026-12-19T04:14:04+00:00",
  "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
  "dry_run": false,
  "sharpe_metric_version": "daily-r-per-period-v2",
@@ -23,15 +23,15 @@
  "n": 16,
  "counts": {
   "REPLICATED": 0,
-  "MISMATCH": 0,
-  "UNMEASURED": 16
+  "MISMATCH": 7,
+  "UNMEASURED": 9
  },
  "verdicts": [
   {
    "lane": "certificate",
-   "key": "AUDCAD@M30.clock_transition.p=7d4bc3136b0531ce",
-   "certificate": "external.AUDCAD@M30.clock_transition.p=7d4bc3136b0531ce",
-   "fp": "88a786ab72136f30",
+   "key": "AUDCAD@M30.clock_transition.p=eb5770833f8bec7c",
+   "certificate": "external.AUDCAD@M30.clock_transition.p=eb5770833f8bec7c",
+   "fp": "04a938f293ac6102",
    "symbol": "AUDCAD",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -43,9 +43,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDCAD@M30.clock_transition.p=808474eedeaf8407",
-   "certificate": "external.AUDCAD@M30.clock_transition.p=808474eedeaf8407",
-   "fp": "fafa33fe062bdeee",
+   "key": "AUDCAD@M30.clock_transition.p=f268852d02b7c51b",
+   "certificate": "external.AUDCAD@M30.clock_transition.p=f268852d02b7c51b",
+   "fp": "8aa78b41b2feca6c",
    "symbol": "AUDCAD",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -57,9 +57,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDCAD@M30.clock_transition.p=8a88560a047b88cd",
-   "certificate": "external.AUDCAD@M30.clock_transition.p=8a88560a047b88cd",
-   "fp": "2e81a58e49f76529",
+   "key": "AUDCAD@M30.clock_transition.p=f60a1b008e6dc980",
+   "certificate": "external.AUDCAD@M30.clock_transition.p=f60a1b008e6dc980",
+   "fp": "96359483d7f0e45b",
    "symbol": "AUDCAD",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -71,9 +71,9 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDCAD@M30.clock_transition.p=8b0b5ae4db2aae0a",
-   "certificate": "external.AUDCAD@M30.clock_transition.p=8b0b5ae4db2aae0a",
-   "fp": "e7862a22a07f9789",
+   "key": "AUDCAD@M30.clock_transition.p=fa7a1b3f05473cb3",
+   "certificate": "external.AUDCAD@M30.clock_transition.p=fa7a1b3f05473cb3",
+   "fp": "ff3af81b015536d5",
    "symbol": "AUDCAD",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -85,244 +85,457 @@
   },
   {
    "lane": "certificate",
-   "key": "AUDCAD@M30.clock_transition.p=8d48a62200758f79",
-   "certificate": "external.AUDCAD@M30.clock_transition.p=8d48a62200758f79",
-   "fp": "3bb686192b8fb791",
+   "key": "AUDCAD@M30.entry_conditioned.p=064e53bc746903a8",
+   "certificate": "external.AUDCAD@M30.entry_conditioned.p=064e53bc746903a8",
+   "fp": "f93dfb0e328f128e",
    "symbol": "AUDCAD",
-   "family": "clock_transition",
+   "family": "entry_conditioned",
    "verdict": "UNMEASURED",
    "why": [
-    "no written specification in the spec book for family 'clock_transition'"
+    "no written specification in the spec book for family 'entry_conditioned'"
    ],
    "ours": {},
    "theirs": {}
   },
   {
    "lane": "certificate",
-   "key": "AUDCAD@M30.clock_transition.p=93d40107558c1d4d",
-   "certificate": "external.AUDCAD@M30.clock_transition.p=93d40107558c1d4d",
-   "fp": "87d5bf0cba71027c",
+   "key": "AUDCAD@M30.entry_conditioned.p=25a93446485b442a",
+   "certificate": "external.AUDCAD@M30.entry_conditioned.p=25a93446485b442a",
+   "fp": "d44c7328afbef53b",
    "symbol": "AUDCAD",
-   "family": "clock_transition",
+   "family": "entry_conditioned",
    "verdict": "UNMEASURED",
    "why": [
-    "no written specification in the spec book for family 'clock_transition'"
+    "no written specification in the spec book for family 'entry_conditioned'"
    ],
    "ours": {},
    "theirs": {}
   },
   {
    "lane": "certificate",
-   "key": "AUDCAD@M30.clock_transition.p=9d951578769ca685",
-   "certificate": "external.AUDCAD@M30.clock_transition.p=9d951578769ca685",
-   "fp": "ec500a719824bfb5",
+   "key": "AUDCAD@M30.entry_conditioned.p=6951d2c22b1294cc",
+   "certificate": "external.AUDCAD@M30.entry_conditioned.p=6951d2c22b1294cc",
+   "fp": "1af18bba32d331d0",
    "symbol": "AUDCAD",
-   "family": "clock_transition",
+   "family": "entry_conditioned",
    "verdict": "UNMEASURED",
    "why": [
-    "no written specification in the spec book for family 'clock_transition'"
+    "no written specification in the spec book for family 'entry_conditioned'"
    ],
    "ours": {},
    "theirs": {}
   },
   {
    "lane": "certificate",
-   "key": "AUDCAD@M30.clock_transition.p=a636fce9840680a9",
-   "certificate": "external.AUDCAD@M30.clock_transition.p=a636fce9840680a9",
-   "fp": "6e1fedaadf54942e",
+   "key": "AUDCAD@M30.entry_conditioned.p=94a60548909eb1c4",
+   "certificate": "external.AUDCAD@M30.entry_conditioned.p=94a60548909eb1c4",
+   "fp": "7de78920db7c43de",
    "symbol": "AUDCAD",
-   "family": "clock_transition",
+   "family": "entry_conditioned",
    "verdict": "UNMEASURED",
    "why": [
-    "no written specification in the spec book for family 'clock_transition'"
+    "no written specification in the spec book for family 'entry_conditioned'"
    ],
    "ours": {},
    "theirs": {}
   },
   {
    "lane": "forward",
-   "key": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
+   "key": "NZDCHF.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=16",
    "symbol": "NZDCHF",
-   "family": "mass_screen_clock",
-   "verdict": "UNMEASURED",
+   "family": "overnight_gap_decay",
+   "verdict": "MISMATCH",
    "why": [
-    "no written specification in the spec book for family 'mass_screen_clock'"
+    "FILLS disagree: 4 rebuilt vs 15 in the ledger",
+    "only 1/15 ledger trades have a rebuilt fill on the same bar and side"
    ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
+   "ours": {
+    "n_fills": 4,
+    "pnl_R": 1.162,
+    "cost": {
+     "spread_per_lot": 2.0,
+     "commission_per_lot": 2.0,
+     "quote_per_account": 0.93003,
+     "basis": "universe_registry"
+    },
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session."
+   },
+   "theirs": {
+    "n_trades": 15,
+    "cost_fields": {
+     "spread_per_lot": 2.0,
+     "commission_per_lot": 2.0,
+     "contract_oz": 100000.0,
+     "quote_per_account": 0.93003
+    },
+    "forward_start": "2026-12-03T00:57:34.309210+00:00"
+   },
+   "divergence": {
+    "n_ledger": 15,
+    "n_rebuilt": 4,
+    "matched": 1,
+    "match_share": 0.067,
+    "fill_ratio": 0.267,
+    "median_abs_dR": 0.0002,
+    "pnl_ledger_R": 9.531,
+    "pnl_rebuilt_R": 1.162,
+    "open_ledger": false,
+    "open_rebuilt": false,
+    "cost_ratio_spread_per_lot": 1.0,
+    "cost_ratio_commission_per_lot": 1.0,
+    "cost_ratio_quote_per_account": 1.0
+   }
   },
   {
    "lane": "forward",
-   "key": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0",
+   "key": "NZDCHF.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=32",
    "symbol": "NZDCHF",
-   "family": "mass_screen_clock",
-   "verdict": "UNMEASURED",
+   "family": "overnight_gap_decay",
+   "verdict": "MISMATCH",
    "why": [
-    "no written specification in the spec book for family 'mass_screen_clock'"
+    "FILLS disagree: 4 rebuilt vs 15 in the ledger",
+    "only 1/15 ledger trades have a rebuilt fill on the same bar and side"
    ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
+   "ours": {
+    "n_fills": 4,
+    "pnl_R": 1.162,
+    "cost": {
+     "spread_per_lot": 2.0,
+     "commission_per_lot": 2.0,
+     "quote_per_account": 0.93003,
+     "basis": "universe_registry"
+    },
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session."
+   },
+   "theirs": {
+    "n_trades": 15,
+    "cost_fields": {
+     "spread_per_lot": 2.0,
+     "commission_per_lot": 2.0,
+     "contract_oz": 100000.0,
+     "quote_per_account": 0.93003
+    },
+    "forward_start": "2026-12-03T00:57:34.307772+00:00"
+   },
+   "divergence": {
+    "n_ledger": 15,
+    "n_rebuilt": 4,
+    "matched": 1,
+    "match_share": 0.067,
+    "fill_ratio": 0.267,
+    "median_abs_dR": 0.0002,
+    "pnl_ledger_R": 9.531,
+    "pnl_rebuilt_R": 1.162,
+    "open_ledger": false,
+    "open_rebuilt": false,
+    "cost_ratio_spread_per_lot": 1.0,
+    "cost_ratio_commission_per_lot": 1.0,
+    "cost_ratio_quote_per_account": 1.0
+   }
   },
   {
    "lane": "forward",
-   "key": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=1",
+   "key": "NZDCHF.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=64",
    "symbol": "NZDCHF",
-   "family": "mass_screen_clock",
-   "verdict": "UNMEASURED",
+   "family": "overnight_gap_decay",
+   "verdict": "MISMATCH",
    "why": [
-    "no written specification in the spec book for family 'mass_screen_clock'"
+    "FILLS disagree: 4 rebuilt vs 15 in the ledger",
+    "only 1/15 ledger trades have a rebuilt fill on the same bar and side"
    ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
+   "ours": {
+    "n_fills": 4,
+    "pnl_R": 1.162,
+    "cost": {
+     "spread_per_lot": 2.0,
+     "commission_per_lot": 2.0,
+     "quote_per_account": 0.93003,
+     "basis": "universe_registry"
+    },
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session."
+   },
+   "theirs": {
+    "n_trades": 15,
+    "cost_fields": {
+     "spread_per_lot": 2.0,
+     "commission_per_lot": 2.0,
+     "contract_oz": 100000.0,
+     "quote_per_account": 0.93003
+    },
+    "forward_start": "2026-12-03T00:57:34.309333+00:00"
+   },
+   "divergence": {
+    "n_ledger": 15,
+    "n_rebuilt": 4,
+    "matched": 1,
+    "match_share": 0.067,
+    "fill_ratio": 0.267,
+    "median_abs_dR": 0.0002,
+    "pnl_ledger_R": 9.531,
+    "pnl_rebuilt_R": 1.162,
+    "open_ledger": false,
+    "open_rebuilt": false,
+    "cost_ratio_spread_per_lot": 1.0,
+    "cost_ratio_commission_per_lot": 1.0,
+    "cost_ratio_quote_per_account": 1.0
+   }
   },
   {
    "lane": "forward",
-   "key": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=0",
+   "key": "NZDCHF.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=8",
    "symbol": "NZDCHF",
-   "family": "mass_screen_clock",
-   "verdict": "UNMEASURED",
+   "family": "overnight_gap_decay",
+   "verdict": "MISMATCH",
    "why": [
-    "no written specification in the spec book for family 'mass_screen_clock'"
+    "FILLS disagree: 4 rebuilt vs 15 in the ledger",
+    "only 1/15 ledger trades have a rebuilt fill on the same bar and side"
    ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
+   "ours": {
+    "n_fills": 4,
+    "pnl_R": 1.162,
+    "cost": {
+     "spread_per_lot": 2.0,
+     "commission_per_lot": 2.0,
+     "quote_per_account": 0.93003,
+     "basis": "universe_registry"
+    },
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session."
+   },
+   "theirs": {
+    "n_trades": 15,
+    "cost_fields": {
+     "spread_per_lot": 2.0,
+     "commission_per_lot": 2.0,
+     "contract_oz": 100000.0,
+     "quote_per_account": 0.93003
+    },
+    "forward_start": "2026-12-03T00:57:34.291881+00:00"
+   },
+   "divergence": {
+    "n_ledger": 15,
+    "n_rebuilt": 4,
+    "matched": 1,
+    "match_share": 0.067,
+    "fill_ratio": 0.267,
+    "median_abs_dR": 0.0002,
+    "pnl_ledger_R": 9.531,
+    "pnl_rebuilt_R": 1.162,
+    "open_ledger": false,
+    "open_rebuilt": false,
+    "cost_ratio_spread_per_lot": 1.0,
+    "cost_ratio_commission_per_lot": 1.0,
+    "cost_ratio_quote_per_account": 1.0
+   }
   },
   {
    "lane": "forward",
-   "key": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=3",
+   "key": "NZDCHF.overnight_gap_decay.asia#regime=low_vol_representation=macro",
    "symbol": "NZDCHF",
-   "family": "mass_screen_clock",
-   "verdict": "UNMEASURED",
+   "family": "overnight_gap_decay",
+   "verdict": "MISMATCH",
    "why": [
-    "no written specification in the spec book for family 'mass_screen_clock'"
+    "FILLS disagree: 6 rebuilt vs 13 in the ledger",
+    "only 4/13 ledger trades have a rebuilt fill on the same bar and side"
    ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
+   "ours": {
+    "n_fills": 6,
+    "pnl_R": 6.323,
+    "cost": {
+     "spread_per_lot": 2.0,
+     "commission_per_lot": 2.0,
+     "quote_per_account": 0.93003,
+     "basis": "universe_registry"
+    },
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session."
+   },
+   "theirs": {
+    "n_trades": 13,
+    "cost_fields": {
+     "spread_per_lot": 2.0,
+     "commission_per_lot": 2.0,
+     "contract_oz": 100000.0,
+     "quote_per_account": 0.93003,
+     "spread_basis": "fill_hour_01",
+     "spread_pts": 2.0
+    },
+    "forward_start": "2026-12-03T00:57:34.302784+00:00"
+   },
+   "divergence": {
+    "n_ledger": 13,
+    "n_rebuilt": 6,
+    "matched": 4,
+    "match_share": 0.308,
+    "fill_ratio": 0.462,
+    "median_abs_dR": 0.0,
+    "pnl_ledger_R": 12.003,
+    "pnl_rebuilt_R": 6.323,
+    "open_ledger": false,
+    "open_rebuilt": false,
+    "cost_ratio_spread_per_lot": 1.0,
+    "cost_ratio_commission_per_lot": 1.0,
+    "cost_ratio_quote_per_account": 1.0
+   }
   },
   {
    "lane": "forward",
-   "key": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=4_hour=19_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
+   "key": "NZDCHF.overnight_gap_decay.asia#representation=price_only_session=overlap",
    "symbol": "NZDCHF",
-   "family": "mass_screen_clock",
-   "verdict": "UNMEASURED",
+   "family": "overnight_gap_decay",
+   "verdict": "MISMATCH",
    "why": [
-    "no written specification in the spec book for family 'mass_screen_clock'"
+    "FILLS disagree: 5 rebuilt vs 26 in the ledger",
+    "only 4/26 ledger trades have a rebuilt fill on the same bar and side"
    ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
+   "ours": {
+    "n_fills": 5,
+    "pnl_R": 5.827,
+    "cost": {
+     "spread_per_lot": 2.0,
+     "commission_per_lot": 2.0,
+     "quote_per_account": 0.93003,
+     "basis": "universe_registry"
+    },
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session."
+   },
+   "theirs": {
+    "n_trades": 26,
+    "cost_fields": {
+     "spread_per_lot": 2.0,
+     "commission_per_lot": 2.0,
+     "contract_oz": 100000.0,
+     "quote_per_account": 0.93003,
+     "spread_basis": "fill_hour_01",
+     "spread_pts": 2.0
+    },
+    "forward_start": "2026-12-06T11:50:06.823978+00:00"
+   },
+   "divergence": {
+    "n_ledger": 26,
+    "n_rebuilt": 5,
+    "matched": 4,
+    "match_share": 0.154,
+    "fill_ratio": 0.192,
+    "median_abs_dR": 0.0,
+    "pnl_ledger_R": 17.557,
+    "pnl_rebuilt_R": 5.827,
+    "open_ledger": false,
+    "open_rebuilt": false,
+    "cost_ratio_spread_per_lot": 1.0,
+    "cost_ratio_commission_per_lot": 1.0,
+    "cost_ratio_quote_per_account": 1.0
+   }
   },
   {
    "lane": "forward",
-   "key": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_regime=low_vol_stop_atr=2.5_thr=0.0_weekday=4",
+   "key": "NZDCHF.overnight_gap_decay.asia#session=asia",
    "symbol": "NZDCHF",
-   "family": "mass_screen_clock",
-   "verdict": "UNMEASURED",
+   "family": "overnight_gap_decay",
+   "verdict": "MISMATCH",
    "why": [
-    "no written specification in the spec book for family 'mass_screen_clock'"
+    "the rebuild produced NO fill against 27 ledger trade(s)"
    ],
-   "ours": {},
-   "theirs": {},
-   "divergence": {}
+   "ours": {
+    "n_fills": 0,
+    "pnl_R": 0,
+    "cost": {
+     "spread_per_lot": 2.0,
+     "commission_per_lot": 2.0,
+     "quote_per_account": 0.93003,
+     "basis": "universe_registry"
+    },
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session."
+   },
+   "theirs": {
+    "n_trades": 27,
+    "cost_fields": {
+     "spread_per_lot": 2.0,
+     "commission_per_lot": 2.0,
+     "contract_oz": 100000.0,
+     "quote_per_account": 0.93003,
+     "spread_basis": "fill_hour_01",
+     "spread_pts": 2.0
+    },
+    "forward_start": "2026-12-19T00:14:45+00:00"
+   },
+   "divergence": {
+    "n_ledger": 27,
+    "n_rebuilt": 0
+   }
   },
   {
    "lane": "forward",
-   "key": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_session=asia_stop_atr=2.5_thr=0.0_weekday=4",
+   "key": "NZDCHF.relative_value.asia@M15#peer_symbol=NZDJPY_session=asia",
    "symbol": "NZDCHF",
-   "family": "mass_screen_clock",
+   "family": "relative_value",
    "verdict": "UNMEASURED",
    "why": [
-    "no written specification in the spec book for family 'mass_screen_clock'"
+    "no written specification in the spec book for family 'relative_value'"
    ],
    "ours": {},
    "theirs": {},
    "divergence": {}
   }
  ],
- "quarantined": [],
+ "quarantined": [
+  "NZDCHF.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=16",
+  "NZDCHF.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=32",
+  "NZDCHF.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=64",
+  "NZDCHF.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=8",
+  "NZDCHF.overnight_gap_decay.asia#regime=low_vol_representation=macro",
+  "NZDCHF.overnight_gap_decay.asia#representation=price_only_session=overlap",
+  "NZDCHF.overnight_gap_decay.asia#session=asia"
+ ],
  "unmeasured": [
   {
-   "what": "AUDCAD@M30.clock_transition.p=7d4bc3136b0531ce",
+   "what": "AUDCAD@M30.clock_transition.p=eb5770833f8bec7c",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "AUDCAD@M30.clock_transition.p=808474eedeaf8407",
+   "what": "AUDCAD@M30.clock_transition.p=f268852d02b7c51b",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "AUDCAD@M30.clock_transition.p=8a88560a047b88cd",
+   "what": "AUDCAD@M30.clock_transition.p=f60a1b008e6dc980",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "AUDCAD@M30.clock_transition.p=8b0b5ae4db2aae0a",
+   "what": "AUDCAD@M30.clock_transition.p=fa7a1b3f05473cb3",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "AUDCAD@M30.clock_transition.p=8d48a62200758f79",
-   "why": "no written specification in the spec book for family 'clock_transition'"
+   "what": "AUDCAD@M30.entry_conditioned.p=064e53bc746903a8",
+   "why": "no written specification in the spec book for family 'entry_conditioned'"
   },
   {
-   "what": "AUDCAD@M30.clock_transition.p=93d40107558c1d4d",
-   "why": "no written specification in the spec book for family 'clock_transition'"
+   "what": "AUDCAD@M30.entry_conditioned.p=25a93446485b442a",
+   "why": "no written specification in the spec book for family 'entry_conditioned'"
   },
   {
-   "what": "AUDCAD@M30.clock_transition.p=9d951578769ca685",
-   "why": "no written specification in the spec book for family 'clock_transition'"
+   "what": "AUDCAD@M30.entry_conditioned.p=6951d2c22b1294cc",
+   "why": "no written specification in the spec book for family 'entry_conditioned'"
   },
   {
-   "what": "AUDCAD@M30.clock_transition.p=a636fce9840680a9",
-   "why": "no written specification in the spec book for family 'clock_transition'"
+   "what": "AUDCAD@M30.entry_conditioned.p=94a60548909eb1c4",
+   "why": "no written specification in the spec book for family 'entry_conditioned'"
   },
   {
-   "what": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
-   "why": "no written specification in the spec book for family 'mass_screen_clock'"
-  },
-  {
-   "what": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0",
-   "why": "no written specification in the spec book for family 'mass_screen_clock'"
-  },
-  {
-   "what": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=1",
-   "why": "no written specification in the spec book for family 'mass_screen_clock'"
-  },
-  {
-   "what": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=0",
-   "why": "no written specification in the spec book for family 'mass_screen_clock'"
-  },
-  {
-   "what": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=3",
-   "why": "no written specification in the spec book for family 'mass_screen_clock'"
-  },
-  {
-   "what": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=4_hour=19_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
-   "why": "no written specification in the spec book for family 'mass_screen_clock'"
-  },
-  {
-   "what": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_regime=low_vol_stop_atr=2.5_thr=0.0_weekday=4",
-   "why": "no written specification in the spec book for family 'mass_screen_clock'"
-  },
-  {
-   "what": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_session=asia_stop_atr=2.5_thr=0.0_weekday=4",
-   "why": "no written specification in the spec book for family 'mass_screen_clock'"
+   "what": "NZDCHF.relative_value.asia@M15#peer_symbol=NZDJPY_session=asia",
+   "why": "no written specification in the spec book for family 'relative_value'"
   }
  ],
  "recorded": {
-  "quarantined": 0,
+  "quarantined": 7,
   "memory": 0,
-  "candidates": 0
+  "candidates": 0,
+  "registry_error": "OperationalError: database is locked"
  },
  "cursor": {
-  "forward": 3941,
-  "at": "2026-12-19T04:01:29+00:00",
+  "forward": 3957,
+  "at": "2026-12-19T04:08:33+00:00",
   "certificates": 1411
  },
  "notes": [
-  "ranker priority: ranker list is 22.1 h old (limit 6 h): not used"
+  "ranker priority: ranker list is 22.2 h old (limit 6 h): not used"
  ],
  "independence": {
   "forbidden_imports": [
@@ -360,11 +573,11 @@
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCHF_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCHF_H1.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCHF_H1.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCHF_H1.parquet"
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCHF_M15.parquet"
   ],
   "why": "the lane is handed the written rule, the parameters, the data name and the cost terms; signal, fills, exits and costs are rebuilt here and never imported"
  },
- "seconds": 10.31,
- "slowest_item_s": 1.87,
+ "seconds": 162.08,
+ "slowest_item_s": 1.35,
  "reserve_s": 600.0
 }

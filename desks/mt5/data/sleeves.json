@@ -462166,7 +462166,7 @@
         "joined": "joined on 'audjpy|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.11 at correlation +0.25 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-16T23:11:16+00:00",
       "shadow_exp": -0.05444373428132807,
       "family": "clock_transition",
@@ -462192,9 +462192,11 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "standby_class": "allocator_refused_zero_heat",
       "canonical_identity": "audjpy|clock_transition|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "excluded_at": "2026-12-19T04:17:03+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'AUDJPY.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=12, cum R -0.6186), which stands as this record's one probe candidate"
     },
     {
       "name": "AUDJPY.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -462258,7 +462260,7 @@
         "joined": "joined on 'audjpy|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.11 at correlation +0.25 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-16T23:11:17+00:00",
       "shadow_exp": -0.05444373428132807,
       "family": "clock_transition",
@@ -462284,9 +462286,11 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "standby_class": "allocator_refused_zero_heat",
       "canonical_identity": "audjpy|clock_transition|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "excluded_at": "2026-12-19T04:17:03+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'AUDJPY.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=12, cum R -0.6186), which stands as this record's one probe candidate"
     },
     {
       "name": "AUDJPY.clock_transition.asia#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -462303,7 +462307,7 @@
         "joined": "joined on 'audjpy|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.11 at correlation +0.25 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-16T23:11:18+00:00",
       "shadow_exp": -0.05444373428132807,
       "family": "clock_transition",
@@ -462329,9 +462333,11 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "standby_class": "allocator_refused_zero_heat",
       "canonical_identity": "audjpy|clock_transition|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "excluded_at": "2026-12-19T04:17:03+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'AUDJPY.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=12, cum R -0.6186), which stands as this record's one probe candidate"
     },
     {
       "name": "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -463949,7 +463955,7 @@
         "joined": "joined on 'audjpy|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.11 at correlation +0.25 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-16T23:16:36+00:00",
       "shadow_exp": -0.05444373428132807,
       "family": "clock_transition",
@@ -463975,9 +463981,11 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "standby_class": "allocator_refused_zero_heat",
       "canonical_identity": "audjpy|clock_transition|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "excluded_at": "2026-12-19T04:17:03+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'AUDJPY.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=12, cum R -0.6186), which stands as this record's one probe candidate"
     },
     {
       "name": "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=12_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -522880,6 +522888,157 @@
       "current_standby_reason_at": "2026-12-19T04:02:32+00:00",
       "cell_id": "AUDCHF@M30.formula.p=520d7e750d571de6",
       "cert_key": "external.AUDCHF@M30.formula.p=520d7e750d571de6",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-18T11:09:48.921364+00:00"
+    },
+    {
+      "name": "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "AUDJPY",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": -0.0002642117,
+        "heat_earned": 0.0,
+        "joined": "joined on 'audjpy|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.00 at correlation +0.27 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T04:16:18+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "8820c49a05493b28099c",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "abs",
+          [
+            "std",
+            [
+              "decay",
+              "spread",
+              2
+            ],
+            3
+          ]
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.00 at correlation +0.27 to the held book",
+      "current_standby_reason_at": "2026-12-19T04:17:07+00:00",
+      "cell_id": "AUDJPY.formula.p=8e8a4edd9c6737cf",
+      "cert_key": "external.AUDJPY.formula.p=8e8a4edd9c6737cf",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "AUDJPY.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
+      "symbol": "AUDJPY",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": -0.0003031453,
+        "heat_earned": 0.0,
+        "joined": "joined on 'audjpy|clock_transition|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.11 at correlation +0.25 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T04:16:20+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDJPY.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
+      "sleeve_id": "881119c5540c32dbdb73",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 32,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "session": "london_am",
+        "stamp_hour": 1
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.11 at correlation +0.25 to the held book",
+      "current_standby_reason_at": "2026-12-19T04:17:07+00:00",
+      "cell_id": "AUDJPY.clock_transition.p=b38a4e5528f5c34e",
+      "cert_key": "external.AUDJPY.clock_transition.p=b38a4e5528f5c34e",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "AUDJPY",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": -0.0002642117,
+        "heat_earned": 0.0,
+        "joined": "joined on 'audjpy|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.00 at correlation +0.27 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T04:16:21+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "38c4e70e041ab9d27436",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "abs",
+          [
+            "std",
+            [
+              "decay",
+              "spread",
+              3
+            ],
+            3
+          ]
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.00 at correlation +0.27 to the held book",
+      "current_standby_reason_at": "2026-12-19T04:17:07+00:00",
+      "cell_id": "AUDJPY.formula.p=ef1d3033811b51cb",
+      "cert_key": "external.AUDJPY.formula.p=ef1d3033811b51cb",
       "cell_id_how": "forward clock key"
     }
   ]
