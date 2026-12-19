@@ -1483,7 +1483,8 @@
       "cost_hash": "62547e217b148efa",
       "cost_basis_source": "row",
       "decay_faded": "2026-12-19T10:04:32+00:00",
-      "decay_fade_basis": "own"
+      "decay_fade_basis": "own",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "gbpjpy_session_range_breakout_asia_session_range_breakout",
@@ -89632,7 +89633,8 @@
         "exp_r": 0.0,
         "source": "pf_allocator explore lend"
       },
-      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission"
+      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -90381,7 +90383,8 @@
         "exp_r": 0.0,
         "source": "pf_allocator explore lend"
       },
-      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission"
+      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -97511,7 +97514,8 @@
         "exp_r": 0.0,
         "source": "pf_allocator explore lend"
       },
-      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission"
+      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDJPY.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
@@ -102886,7 +102890,7 @@
       "cell_id": null,
       "cert_key": null,
       "cell_id_how": "unresolved: no certificate in the survivor store answers to this row",
-      "standby_class": "allocator_refused_zero_heat"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "AUDUSD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=2_hour=23_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
@@ -103172,7 +103176,7 @@
       "cell_id": "CADCHF@M15.relative_value.p=fa5430370057a06d",
       "cert_key": "external.CADCHF@M15.relative_value.p=fa5430370057a06d",
       "cell_id_how": "forward clock key",
-      "standby_class": "allocator_zero"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "AUDUSD.overnight_gap_decay.asia@M15#selector=asia_session=asia",
@@ -103255,7 +103259,7 @@
       "cell_id": "CADCHF.relative_value.p=b25703b5a34b7f42",
       "cert_key": "external.CADCHF.relative_value.p=b25703b5a34b7f42",
       "cell_id_how": "forward clock key",
-      "standby_class": "unmeasured"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "BTCUSD.monday_gap.asia#regime=low_vol",
@@ -106077,7 +106081,8 @@
         "version_hash": "1bba440adb6acf02",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "EURCHF.clock_transition.asia#atr_n=179_label=tokyo_open_side=1_stamp_hour=0",
@@ -108379,7 +108384,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-04T23:21:57+00:00",
       "shadow_exp": 0.029966955238757732,
       "family": "formula",
@@ -108428,9 +108433,11 @@
       "m20_probe_cap": 0.008571,
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'gbpcad|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "allocator_refused_zero_heat",
       "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
-      "current_standby_reason_at": "2026-12-19T09:48:24+00:00"
+      "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
+      "excluded_at": "2026-12-19T17:06:27+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=24, cum R 1.1822), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -108447,7 +108454,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-04T23:22:01+00:00",
       "shadow_exp": -0.016100064984960142,
       "family": "formula",
@@ -108496,9 +108503,11 @@
       "m20_probe_cap": 0.008571,
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'gbpcad|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "allocator_refused_zero_heat",
       "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book",
-      "current_standby_reason_at": "2026-12-19T09:48:24+00:00"
+      "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
+      "excluded_at": "2026-12-19T17:06:27+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=24, cum R -0.3666), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -112149,7 +112158,8 @@
         "exp_r": 0.0,
         "source": "pf_allocator explore lend"
       },
-      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission"
+      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -117293,7 +117303,8 @@
         "version_hash": "b93c111de3b4baaf",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCAD.clock_transition.asia#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -118747,7 +118758,8 @@
         "version_hash": "760a88d5d4b4601c",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=CADCHF",
@@ -123999,7 +124011,8 @@
         "exp_r": 0.0,
         "source": "pf_allocator explore lend"
       },
-      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission"
+      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPMXN",
@@ -124403,7 +124416,8 @@
       "cell_id_how": "forward clock key",
       "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.58 at correlation +0.30 to the held book",
       "current_standby_reason_at": "2026-12-18T22:55:07+00:00",
-      "restore_reason": "already funded by the allocator at 0.05% heat; the allocator's current solve gives this sleeve 0.05% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21' (funded book))"
+      "restore_reason": "already funded by the allocator at 0.05% heat; the allocator's current solve gives this sleeve 0.05% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21' (funded book))",
+      "m20_probe_cap": 0.005
     },
     {
       "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_base_params={}_dows=[0]_symbol=CADCHF",
@@ -127928,7 +127942,8 @@
         "exp_r": 0.4092572740315587,
         "source": "pf_allocator explore lend"
       },
-      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission"
+      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission",
+      "m20_probe_cap": 0.001698
     },
     {
       "name": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0",
@@ -130131,7 +130146,8 @@
         "exp_r": 0.0,
         "source": "pf_allocator explore lend"
       },
-      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission"
+      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=0",
@@ -132406,7 +132422,8 @@
         "exp_r": 0.0,
         "source": "pf_allocator explore lend"
       },
-      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission"
+      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -142664,7 +142681,8 @@
         "heat": 1.6e-05,
         "exp_r": 0.5207397807552203,
         "source": "pf_allocator explore lend"
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -142782,7 +142800,8 @@
       "cell_id_how": "forward clock key",
       "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.58 at correlation +0.30 to the held book",
       "current_standby_reason_at": "2026-12-18T17:21:21+00:00",
-      "restore_reason": "already funded by the allocator at 0.03% heat; the allocator's current solve gives this sleeve 0.03% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (funded book))"
+      "restore_reason": "already funded by the allocator at 0.03% heat; the allocator's current solve gives this sleeve 0.03% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -142839,7 +142858,7 @@
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
       "restore_reason": "already funded by the allocator at 0.59% heat; the allocator's current solve gives this sleeve 0.59% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))",
-      "m20_probe_cap": 0.000588
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -143012,7 +143031,7 @@
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
       "restore_reason": "already funded by the allocator at 0.33% heat; the allocator's current solve gives this sleeve 0.33% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))",
-      "m20_probe_cap": 0.000588
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -143248,7 +143267,8 @@
       "cell_id_how": "forward clock key",
       "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.58 at correlation +0.30 to the held book",
       "current_standby_reason_at": "2026-12-18T11:40:38+00:00",
-      "restore_reason": "already funded by the allocator at 2.43% heat; the allocator's current solve gives this sleeve 2.43% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))"
+      "restore_reason": "already funded by the allocator at 2.43% heat; the allocator's current solve gives this sleeve 2.43% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -143307,7 +143327,7 @@
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
       "restore_reason": "already funded by the allocator at 9.97% heat; the allocator's current solve gives this sleeve 9.97% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))",
-      "m20_probe_cap": 0.000588
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -143421,7 +143441,8 @@
       "cell_id_how": "forward clock key",
       "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.58 at correlation +0.30 to the held book",
       "current_standby_reason_at": "2026-12-18T11:40:38+00:00",
-      "restore_reason": "already funded by the allocator at 2.96% heat; the allocator's current solve gives this sleeve 2.96% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))"
+      "restore_reason": "already funded by the allocator at 2.96% heat; the allocator's current solve gives this sleeve 2.96% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -143535,7 +143556,7 @@
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
       "restore_reason": "already funded by the allocator at 9.09% heat; the allocator's current solve gives this sleeve 9.09% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))",
-      "m20_probe_cap": 0.000588
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -143592,7 +143613,7 @@
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
       "restore_reason": "already funded by the allocator at 0.03% heat; the allocator's current solve gives this sleeve 0.03% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' (funded book))",
-      "m20_probe_cap": 0.000588
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDJPY.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -145690,7 +145711,7 @@
       "cell_id": "EURNZD.clock_transition.p=39ec47e132030e47",
       "cert_key": "external.EURNZD.clock_transition.p=39ec47e132030e47",
       "cell_id_how": "forward clock key",
-      "standby_class": "allocator_refused_zero_heat"
+      "standby_class": "unpriced_mechanism"
     },
     {
       "name": "EURCHF.spread_state.asia#hold_bars=8_min_move_atr=0.5_mode=spike_reversion_session=asia_spike_pct=0.95",
@@ -145931,7 +145952,8 @@
         "exp_r": 0.0,
         "source": "pf_allocator explore lend"
       },
-      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission"
+      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "EURCHF.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -160788,7 +160810,8 @@
         "exp_r": 0.0,
         "source": "pf_allocator explore lend"
       },
-      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission"
+      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=3_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -203483,7 +203506,8 @@
         "exp_r": 0.0,
         "source": "pf_allocator explore lend"
       },
-      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission"
+      "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "GBPJPY.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -207300,7 +207324,8 @@
         "version_hash": "42f9655fd03f966d",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "GBPJPY.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -212215,7 +212240,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "audchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "standby_class": "unmeasured"
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -228022,7 +228047,7 @@
         "joined": "no allocator row answers to any of [\"cadchf.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"cadchf.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-09T17:06:51+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -228065,9 +228090,7 @@
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason": "no allocator row answers to any of [\"cadchf.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
       "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
-      "excluded_at": "2026-12-19T15:31:26+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "unmeasured"
     },
     {
       "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -234253,7 +234276,8 @@
         "version_hash": "0c15d4f7882da4bc",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -234557,7 +234581,8 @@
         "version_hash": "c1921338ba62ae60",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -234672,7 +234697,8 @@
         "version_hash": "5b72dcc7155c72d5",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.001154
     },
     {
       "name": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -239258,7 +239284,8 @@
         "version_hash": "1bead3b9b474f995",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "EURGBP.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -246699,7 +246726,8 @@
         "version_hash": "718f013f6b37ad17",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.003684
     },
     {
       "name": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -249106,7 +249134,8 @@
         "version_hash": "bddbe0c3ace9944e",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.003684
     },
     {
       "name": "GBPAUD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -249563,7 +249592,8 @@
         "version_hash": "ff705d54f274ba43",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.003684
     },
     {
       "name": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -253435,7 +253465,8 @@
         "version_hash": "6aecbb4ebee04a88",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -258543,7 +258574,8 @@
         "version_hash": "a2f207534370522f",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -262574,7 +262606,8 @@
         "version_hash": "7b3426c432bad98b",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDJPY.overnight_gap_decay.asia@M30#entry_timing=delayed_execution_style=market",
@@ -279823,7 +279856,8 @@
         "version_hash": "f1e1d349a03a222f",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.000588
     },
     {
       "name": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -280561,7 +280595,8 @@
         "version_hash": "7585ccbad4f41538",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=0",
@@ -280630,7 +280665,8 @@
         "version_hash": "3923dde9232e7575",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.001154
     },
     {
       "name": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -287079,7 +287115,8 @@
         "version_hash": "72894ed754e4a321",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -288074,7 +288111,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:11:49+00:00",
       "shadow_exp": 0.07473848370663701,
       "family": "formula",
@@ -288111,7 +288148,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T17:06:27+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=24, cum R 0.0122), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -288128,7 +288167,7 @@
         "joined": "joined on \"gbpcad.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.98 at correlation +0.09 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:11:49+00:00",
       "shadow_exp": 0.0696953427364685,
       "family": "formula",
@@ -288166,7 +288205,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T17:06:27+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=24, cum R 0.9815), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['max', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -288183,7 +288224,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:11:49+00:00",
       "shadow_exp": 0.005834865887763519,
       "family": "formula",
@@ -288224,7 +288265,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T17:06:27+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=11, cum R -0.3688), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -288304,7 +288347,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:11:50+00:00",
       "shadow_exp": 0.005834865887763519,
       "family": "formula",
@@ -288342,7 +288385,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T17:06:27+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=11, cum R -0.3688), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -288429,7 +288474,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:11:51+00:00",
       "shadow_exp": 0.04408774083912426,
       "family": "formula",
@@ -288467,7 +288512,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T17:06:27+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=24, cum R -0.3666), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -288543,7 +288590,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:11:52+00:00",
       "shadow_exp": 0.005834865887763519,
       "family": "formula",
@@ -288581,7 +288628,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T17:06:27+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=11, cum R -0.3688), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -289051,7 +289100,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:11:54+00:00",
       "shadow_exp": -0.4060503785945488,
       "family": "formula",
@@ -289092,7 +289141,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T17:06:27+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=13, cum R -3.9389), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['sum', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -289215,7 +289266,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:11:55+00:00",
       "shadow_exp": 0.08448350468870369,
       "family": "formula",
@@ -289253,7 +289304,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T17:06:27+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=24, cum R 1.1822), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -289560,7 +289613,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:11:56+00:00",
       "shadow_exp": 0.005834865887763519,
       "family": "formula",
@@ -289598,7 +289651,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T17:06:27+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=11, cum R -0.3688), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -290502,7 +290557,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:12:02+00:00",
       "shadow_exp": 0.0696953427364685,
       "family": "formula",
@@ -290540,7 +290595,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T17:06:27+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=24, cum R 0.9815), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -290838,7 +290895,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:12:04+00:00",
       "shadow_exp": 0.07426573808684062,
       "family": "formula",
@@ -290876,7 +290933,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T17:06:27+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=22, cum R 0.613), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPJPY.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 5]]_hold_bars=24_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -291249,7 +291308,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:12:06+00:00",
       "shadow_exp": 0.07473848370663701,
       "family": "formula",
@@ -291287,7 +291346,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T17:06:27+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=24, cum R 0.0122), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['max', 'spread', 2]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -291476,7 +291537,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:12:07+00:00",
       "shadow_exp": 0.0696953427364685,
       "family": "formula",
@@ -291513,7 +291574,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T17:06:27+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=24, cum R 0.9815), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -291530,7 +291593,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:12:08+00:00",
       "shadow_exp": 0.07473848370663701,
       "family": "formula",
@@ -291568,7 +291631,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T17:06:27+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=24, cum R 0.0122), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -292820,7 +292885,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:12:17+00:00",
       "shadow_exp": -0.4060503785945488,
       "family": "formula",
@@ -292857,7 +292922,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T17:06:27+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=13, cum R -3.9389), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -292929,7 +292996,7 @@
         "joined": "joined on 'gbpcad|formula|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.87 at correlation +0.14 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:12:17+00:00",
       "shadow_exp": 0.005834865887763519,
       "family": "formula",
@@ -292966,7 +293033,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T17:06:27+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (n=11, cum R -0.3688), which stands as this record's one probe candidate"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -303654,7 +303723,8 @@
         "version_hash": "fb0a2203f6fa3805",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -312249,7 +312319,7 @@
         "ok": true,
         "problems": []
       },
-      "m20_probe_cap": 0.003214
+      "m20_probe_cap": 0.000588
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
@@ -312511,7 +312581,7 @@
         "ok": true,
         "problems": []
       },
-      "m20_probe_cap": 0.001154
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
@@ -312968,7 +313038,8 @@
         "version_hash": "5e255dd25263735e",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=64_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -322173,7 +322244,8 @@
         "version_hash": "f5828cff98bc075f",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "GBPCAD.clock_transition.asia@M15#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -329974,7 +330046,8 @@
         "version_hash": "b25608ce6b868a03",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.001698
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -336465,7 +336538,8 @@
         "version_hash": "fddd0a8d58e28d57",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -338215,7 +338289,8 @@
         "version_hash": "ae055e399739fa6e",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -343681,7 +343756,8 @@
         "version_hash": "bdb2d72662a23386",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -349162,7 +349238,8 @@
         "heat": 1.6e-05,
         "exp_r": 0.0,
         "source": "pf_allocator explore lend"
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "USDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -349567,7 +349644,8 @@
         "version_hash": "294147163855eea4",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "USDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -357315,7 +357393,8 @@
         "version_hash": "ba5d7dece1a909ce",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.001698
     },
     {
       "name": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -362079,7 +362158,8 @@
         "version_hash": "357f429bebe7a228",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -363190,7 +363270,7 @@
         "joined": "joined on \"gbpcad.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 3.10 at correlation +0.10 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T11:58:55+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -363229,7 +363309,9 @@
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
       "canonical_identity": "gbpcad|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T17:06:27+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_side_mode=fade_stop_atr=2.0\" (n=11, cum R 0.2636), which stands as this record's one probe candidate"
     },
     {
       "name": "EURCAD.clock_transition.asia#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
@@ -366274,7 +366356,8 @@
         "problems": []
       },
       "canonical_identity": "cadchf|formula|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=12_norm=240_regime=low_vol_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -366794,7 +366877,8 @@
         "problems": []
       },
       "canonical_identity": "cadchf|formula|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
@@ -370556,7 +370640,7 @@
         "ok": true,
         "problems": []
       },
-      "m20_probe_cap": 0.001698
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -371862,7 +371946,7 @@
         "ok": true,
         "problems": []
       },
-      "m20_probe_cap": 0.001698
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -375449,7 +375533,8 @@
         "version_hash": "3b46c31f0e5a2d3a",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.002222
     },
     {
       "name": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=6_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -379340,7 +379425,8 @@
         "version_hash": "711aab06b2377210",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -379628,7 +379714,8 @@
         "version_hash": "3e171451f867c2b1",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_regime=high_vol_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
@@ -387031,7 +387118,8 @@
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
       "restored_at": "2026-12-19T10:51:49+00:00",
-      "restore_reason": "already funded by the allocator at 0.06% heat; the allocator's current solve gives this sleeve 0.06% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"cadchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0\" (funded book))"
+      "restore_reason": "already funded by the allocator at 0.06% heat; the allocator's current solve gives this sleeve 0.06% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"cadchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0\" (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "CADJPY.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1",
@@ -395211,7 +395299,8 @@
         "version_hash": "2dff18a7cabe102c",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "EURCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -408533,7 +408622,8 @@
         "version_hash": "bb12cb7ed98e35e6",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -411499,7 +411589,8 @@
         "version_hash": "e0e0bed982e1b1ed",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -411695,7 +411786,8 @@
         "version_hash": "b8bfe0773317cae8",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -422489,7 +422581,8 @@
         "version_hash": "dfbaeaf665bcb76c",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "GBPCHF.clock_transition.asia#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
@@ -426300,7 +426393,8 @@
         "version_hash": "31121d898e715e9f",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDCAD.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -432018,7 +432112,8 @@
         "version_hash": "7b92a215d09bd407",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.001154
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -441716,7 +441811,7 @@
         "joined": "no allocator row answers to any of [\"cadchf.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"cadchf.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-15T01:22:16+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -441767,7 +441862,9 @@
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "canonical_identity": "cadchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-19T17:06:27+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=1_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0",
@@ -442243,7 +442340,8 @@
         "version_hash": "739034857df08621",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=16_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0",
@@ -449399,7 +449497,8 @@
         "version_hash": "52c4b42460948efa",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "GBPNZD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -454902,7 +455001,8 @@
         "version_hash": "0ef0040396418f96",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=128_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -458178,7 +458278,8 @@
         "version_hash": "7e5c00d55b4bb713",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.003214
     },
     {
       "name": "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=32_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -460630,7 +460731,8 @@
         "version_hash": "f6b320f77eae1053",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['ts_backfill', 'spread', 3], 3]]_hold_bars=1_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -464451,7 +464553,8 @@
         "version_hash": "4d13549461d84875",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "GBPCAD.joint_genome.asia#base_family=clock_transition_hold_bars=4096_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1_state_band=calm",
@@ -465094,7 +465197,8 @@
         "version_hash": "0ed0825686265be6",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=32_norm=240_regime=high_vol_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0",
@@ -465902,7 +466006,8 @@
         "heat": 1.6e-05,
         "exp_r": 0.0,
         "source": "pf_allocator explore lend"
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NAS100.mass_screen_lead.asia@M5#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=lead_ret_1_gv=1_hold=24_hour=-1_leader=GER40_op=gt_stop_atr=2.5_thr=0.767606_weekday=-1",
@@ -480599,7 +480704,8 @@
         "problems": []
       },
       "canonical_identity": "nzdchf|formula|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -482348,7 +482454,8 @@
         "version_hash": "8bf54ad197bd58f0",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -483610,7 +483717,7 @@
         "ok": true,
         "problems": []
       },
-      "m20_probe_cap": 0.000588,
+      "m20_probe_cap": 0.0,
       "canonical_identity": "nzdchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
     },
@@ -483795,7 +483902,7 @@
         "ok": true,
         "problems": []
       },
-      "m20_probe_cap": 0.000588,
+      "m20_probe_cap": 0.0,
       "canonical_identity": "nzdchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
     },
@@ -484032,7 +484139,8 @@
         "version_hash": "c81c89846757d37e",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -484316,7 +484424,8 @@
         "version_hash": "fac9d6b26441f247",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -485965,7 +486074,8 @@
         "version_hash": "10abc388fc1517f9",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "EURAUD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -486725,7 +486835,8 @@
         "version_hash": "43d1f37c4eb88de1",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -506847,7 +506958,8 @@
         "version_hash": "3c72f39178db3ba0",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.005
     },
     {
       "name": "NZDCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=afternoon_stamp_hour=1",
@@ -515129,7 +515241,8 @@
         "version_hash": "aa0801949b50d459",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
@@ -515697,7 +515810,8 @@
         "version_hash": "d807437fdf6a22fd",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=24_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -518313,7 +518427,8 @@
         "version_hash": "3cf4a9f3a2b4ca71",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "CHFJPY.asia#rr=1.5_session=asia_vol_filter=high",
@@ -518584,7 +518699,8 @@
         "version_hash": "d7fc0791ad024124",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "CHFJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -522065,7 +522181,8 @@
         "version_hash": "f4f1d53b759b35b5",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCAD.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1",
@@ -524566,7 +524683,8 @@
         "version_hash": "a1dca8d0a8b4fb65",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDCAD.overnight_gap_decay.asia#representation=price_only_session=afternoon",
@@ -527835,7 +527953,8 @@
         "version_hash": "7020bea23e9370f8",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.000588
     },
     {
       "name": "AUDJPY.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_side=1_stamp_hour=1",
@@ -528844,7 +528963,8 @@
         "version_hash": "6b38e40744025a6d",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDJPY.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
@@ -529557,7 +529677,8 @@
         "version_hash": "902a3d0443e43594",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_session=ny_open_stop_atr=2.5_thr=0.0_weekday=0",
@@ -529626,7 +529747,8 @@
         "version_hash": "61b33bf4d51a2d80",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDNZD.overnight_gap_decay.asia#selector=asia_session=asia",
@@ -530258,7 +530380,8 @@
         "version_hash": "665a35abb8b8e3a4",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDNZD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_regime=high_vol_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
@@ -530562,7 +530685,8 @@
         "version_hash": "4eed60b9d0aff3da",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDNZD.clock_transition.asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
@@ -532019,7 +532143,8 @@
         "version_hash": "d3483aa7d179236e",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "CADCHF.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_label=broker_rollover_session=asia_stamp_hour=0",
@@ -532668,7 +532793,8 @@
         "version_hash": "8fc11bb44e798bcd",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "CADCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=london_am_stamp_hour=1",
@@ -533493,7 +533619,8 @@
         "version_hash": "f39fa73728c2bc1e",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "CADCHF.clock_transition.asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
@@ -534215,7 +534342,8 @@
         "version_hash": "89cecae8440e8ee5",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=32_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
@@ -534441,7 +534569,8 @@
         "version_hash": "847b3a0302152f7b",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
@@ -537412,7 +537541,8 @@
         "version_hash": "7a0fa77c4fd8892e",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "EURAUD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=8_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
@@ -537836,7 +537966,8 @@
         "version_hash": "b95e3fa1b2f698f9",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
@@ -539829,7 +539960,8 @@
         "version_hash": "e3ac60a2b658955f",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
@@ -571835,7 +571967,8 @@
         "version_hash": "68a86bc666a4a8bf",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_side=1_stamp_hour=1",
@@ -571934,7 +572067,8 @@
         "version_hash": "0e3364c00fcf1e5f",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=256_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",

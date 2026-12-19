@@ -1,0 +1,53 @@
+{
+ "generated_at": "2026-12-19T17:07:17.718112+00:00",
+ "host": "vmi3571445",
+ "python": "3.14.0",
+ "pandas": "2.3.3",
+ "numpy": "2.5.3",
+ "mode_as_found": {
+  "env": "MT5_VECTOR_FAMILIES",
+  "raw": null,
+  "enabled": true,
+  "env_enabled": true,
+  "mismatch_marker": false,
+  "marker_path": "C:\\opt\\quant\\desks\\mt5\\data\\VECTOR_FAMILIES_MISMATCH.json",
+  "fallbacks": {}
+ },
+ "charts": [
+  "EURUSD_H1",
+  "XAUUSD_H1",
+  "AUDCAD_M15"
+ ],
+ "cases": 177,
+ "signals": 304436,
+ "mismatches": [],
+ "verdict": "IDENTICAL",
+ "unreadable": [],
+ "fast_path_engaged": {
+  "_atr": 115,
+  "session_range_breakout": 9,
+  "failed_breakout": 6,
+  "ict_fvg": 6,
+  "multi_speed_trend": 6,
+  "formula": 8,
+  "level_breakout": 6,
+  "engulfing_reversal": 3,
+  "momentum_volgate": 3,
+  "adx_channel_hybrid": 3,
+  "mean_reversion_rsi": 3,
+  "mean_reversion_bollinger": 3,
+  "trend_ma_cross": 3,
+  "pullback_entry": 3,
+  "range_reversion": 3,
+  "vol_transition": 3,
+  "vol_mean_reversion": 3,
+  "spread_state": 6,
+  "htf_anchor_trend": 6,
+  "regime_transition": 3,
+  "forced_flow": 6
+ },
+ "not_engaged": [],
+ "unmeasured_because": [],
+ "fast_path_exceptions": {},
+ "seconds": 755.9
+}
