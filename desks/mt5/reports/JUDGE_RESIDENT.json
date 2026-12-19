@@ -16,7 +16,7 @@
  "last_sweep_s": 18002.3,
  "uptime_s": 140408.6,
  "last_sweep_ended_utc": "2026-12-18T23:39:23+00:00",
- "heartbeat_utc": "2026-12-19T00:35:12+00:00",
+ "heartbeat_utc": "2026-12-19T00:49:45+00:00",
  "sweep_phase": {
   "pid": 38488,
   "sweep_started_utc": "2026-12-18T23:41:24+00:00",
@@ -38,42 +38,42 @@
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 300,
+     "samples": 375,
      "top": [
       {
        "stack": "__init__.py:unlink:1047 < external_gauntlet.py:_bounded_cache_prune:2822 < external_gauntlet.py:main:4800 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
-       "n": 38,
-       "share": 0.127
+       "n": 42,
+       "share": 0.112
       },
       {
        "stack": "decoder.py:raw_decode:361 < external_gauntlet.py:iter_json_array:4568 < external_gauntlet.py:main:4727 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
        "n": 21,
-       "share": 0.07
+       "share": 0.056
       },
       {
        "stack": "external_gauntlet.py:refill:4538 < external_gauntlet.py:iter_json_array:4572 < external_gauntlet.py:main:4672 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
        "n": 13,
-       "share": 0.043
+       "share": 0.035
       },
       {
        "stack": "external_gauntlet.py:refill:4538 < external_gauntlet.py:iter_json_array:4572 < external_gauntlet.py:main:4727 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
        "n": 12,
-       "share": 0.04
+       "share": 0.032
       },
       {
        "stack": "decoder.py:raw_decode:361 < external_gauntlet.py:iter_json_array:4568 < external_gauntlet.py:main:4672 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
        "n": 10,
-       "share": 0.033
+       "share": 0.027
       }
      ],
      "process": {
-      "cpu_s": 994.7,
-      "page_faults": 34251880.0,
-      "read_bytes": 18594968364.0,
-      "write_bytes": 336689.0,
-      "sampled_s": 2990.0,
-      "rss_mb_max": 9172.9,
-      "cpu_share_of_wall": 0.333
+      "cpu_s": 1425.6,
+      "page_faults": 36644865.0,
+      "read_bytes": 19321466335.0,
+      "write_bytes": 99322532.0,
+      "sampled_s": 3740.0,
+      "rss_mb_max": 11314.3,
+      "cpu_share_of_wall": 0.381
      }
     }
    }
@@ -83,6 +83,6 @@
    "unique_cells": 3671634,
    "gate0_advance": 3671574
   },
-  "plan_last_marker": "CACHE PRUNE: removed 95324 of 690541 examined in 470.8s (budget 600s, complete)"
+  "plan_last_marker": "  breadth: 61 chart x session bucket(s) judged so far; least covered ('D1', 'overlap') (2), most ('H1', 'all') (156082)"
  }
 }
