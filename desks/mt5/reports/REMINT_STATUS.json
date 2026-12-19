@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T17:17:50+00:00",
+ "at": "2026-12-19T01:49:00+00:00",
  "attestation_in_force": {
   "version": "mt5-original-universal-10-v3-reserved-lockbox",
   "fingerprint": "1d037d9fa4c0acca",
@@ -15,8 +15,8 @@
   "version": "mt5-original-universal-10-v3-reserved-lockbox",
   "fingerprint": "1d037d9fa4c0acca",
   "differs_in": [],
-  "swept_at": "2026-12-18T13:20:35.754542+00:00",
-  "n": 9209,
+  "swept_at": "2026-12-18T23:36:22.961888+00:00",
+  "n": 10098,
   "restamped_not_rejudged": [],
   "undated_unmeasured": [],
   "pending_rejudge": 7327,
@@ -28,11 +28,11 @@
   "version": "mt5-original-universal-10-v3-reserved-lockbox",
   "fingerprint": "1d037d9fa4c0acca",
   "differs_in": [],
-  "swept_at": "2026-12-18T13:20:35.754542+00:00",
-  "n": 9547,
+  "swept_at": "2026-12-18T23:36:22.961888+00:00",
+  "n": 10436,
   "restamped_not_rejudged": [],
   "undated_unmeasured": [],
-  "pending_rejudge": 8937,
+  "pending_rejudge": 8906,
   "n_stale": 0
  },
  "match": {
@@ -43,233 +43,40 @@
  "enrolment_frozen": false,
  "authorized_runs": {
   "status": "MEASURED",
-  "n": 9209
+  "n": 10098
  },
- "certificates_pending_rejudge": 9105,
- "queueable_cells": 9105,
+ "certificates_pending_rejudge": 9074,
+ "queueable_cells": 9074,
  "not_queueable": [],
  "restamped_not_rejudged": [],
  "lockbox_restamped": [],
  "restamp_holds": {
   "status": "MEASURED",
-  "n": 24,
-  "oldest_held_since": "2026-12-17T01:34:18+00:00",
-  "clocks": [
-   {
-    "key": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.AUDCHF.formula.p=3673b2e539f6a5f7",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 21,
-    "exp_r": -0.6353279897079969,
-    "held_since": "2026-12-17T06:11:08+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.AUDCHF.formula.p=6ebb48552cf7ee75",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 21,
-    "exp_r": -0.6353279897079969,
-    "held_since": "2026-12-17T06:11:14+00:00"
-   },
-   {
-    "key": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.AUDCHF@M30.formula.p=3b912e3e6ae86912",
-    "status": "IDENTITY_BROKEN",
-    "n": 1,
-    "exp_r": 0.6699730027547999,
-    "held_since": "2026-12-17T04:00:21+00:00"
-   },
-   {
-    "key": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.CADCHF@M30.formula.p=8225524073500797",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 15,
-    "exp_r": 0.3267159752665691,
-    "held_since": "2026-12-17T01:38:34+00:00"
-   },
-   {
-    "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.NZDCAD.formula.p=f3eefb4e869b9dca",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 21,
-    "exp_r": 0.16991468982648777,
-    "held_since": "2026-12-17T06:06:33+00:00"
-   },
-   {
-    "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.NZDCAD.formula.p=8b75e5bcf3313df3",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 21,
-    "exp_r": 0.103914552319212,
-    "held_since": "2026-12-17T06:05:03+00:00"
-   },
-   {
-    "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.NZDCAD.formula.p=69a286b8bc4e2563",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 21,
-    "exp_r": -0.12794154863166127,
-    "held_since": "2026-12-17T06:05:23+00:00"
-   },
-   {
-    "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['delta', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.NZDCAD.formula.p=aad4e4f49a9069b0",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 22,
-    "exp_r": -0.005315073529322456,
-    "held_since": "2026-12-17T06:05:33+00:00"
-   },
-   {
-    "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['delta', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.NZDCAD.formula.p=2242122f4748d786",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 14,
-    "exp_r": 0.15746147183017853,
-    "held_since": "2026-12-17T06:06:03+00:00"
-   },
-   {
-    "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.NZDCAD.formula.p=02a130abf24c0b3a",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 22,
-    "exp_r": 0.1456318195512888,
-    "held_since": "2026-12-17T06:05:37+00:00"
-   },
-   {
-    "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.NZDCAD.formula.p=9fa9e7c5c93564a0",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 14,
-    "exp_r": -0.1067040543720412,
-    "held_since": "2026-12-17T06:05:43+00:00"
-   },
-   {
-    "key": "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.NZDCAD.formula.p=e3afd8baf1c7003b",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 22,
-    "exp_r": 0.1456318195512888,
-    "held_since": "2026-12-17T06:05:50+00:00"
-   },
-   {
-    "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.NZDCAD@M30.formula.p=9d49cc22c527fa40",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 1,
-    "exp_r": -0.32506374228924284,
-    "held_since": "2026-12-17T06:04:49+00:00"
-   },
-   {
-    "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.NZDCAD@M30.formula.p=f081590a5c84ebf0",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T06:04:50+00:00"
-   },
-   {
-    "key": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.NZDCHF.formula.p=69a286b8bc4e2563",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 21,
-    "exp_r": 0.14747097568247217,
-    "held_since": "2026-12-17T06:09:33+00:00"
-   },
-   {
-    "key": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.NZDCHF.formula.p=2d13954f8826c160",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 11,
-    "exp_r": 0.16223270956901664,
-    "held_since": "2026-12-17T06:09:54+00:00"
-   },
-   {
-    "key": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.NZDCHF.formula.p=cb7de80f3dbaefc5",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 21,
-    "exp_r": 0.23190155040978905,
-    "held_since": "2026-12-17T06:10:05+00:00"
-   },
-   {
-    "key": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.NZDCHF@M15.formula.p=5f740f19830630c4",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 19,
-    "exp_r": 0.3538830315580858,
-    "held_since": "2026-12-17T06:09:58+00:00"
-   },
-   {
-    "key": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.NZDCHF@M15.formula.p=9b3e6cba7b9cd572",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T01:34:18+00:00"
-   },
-   {
-    "key": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.NZDCHF@M30.formula.p=fae8549ca6b51a37",
-    "status": "IDENTITY_BROKEN",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T04:06:16+00:00"
-   },
-   {
-    "key": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "certificate": "external.NZDCHF@M30.formula.p=71c46849801bd03a",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 1,
-    "exp_r": -0.3640707607699485,
-    "held_since": "2026-12-17T01:34:45+00:00"
-   },
-   {
-    "key": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.NZDCHF@M30.formula.p=330816d927a7e8a7",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T01:34:47+00:00"
-   },
-   {
-    "key": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.NZDCHF@M30.formula.p=8c12f69d9db86228",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T01:34:49+00:00"
-   },
-   {
-    "key": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "certificate": "external.NZDCHF@M30.formula.p=7b6b77a667a2857e",
-    "status": "BLOCKED_SLEEVE_ERROR",
-    "n": 0,
-    "exp_r": 0.0,
-    "held_since": "2026-12-17T01:34:58+00:00"
-   }
-  ]
+  "n": 0,
+  "oldest_held_since": null,
+  "clocks": []
  },
  "oldest_pending_since": "2026-12-16T06:10:17+00:00",
- "oldest_pending_age_hours": 59.13,
+ "oldest_pending_age_hours": 67.65,
  "oldest_pending_evidence_at": "2026-09-24T18:32:14+00:00",
  "sealed_patch_applied": true,
  "eta": {
   "status": "FRONT_OF_DOCKET",
-  "hours": 7.99,
+  "hours": 4.95,
   "basis": "pending certificates / measured verdicts per hour; they are judged first, so the next sweep reaches them before any other cell",
   "rate": {
    "status": "MEASURED",
-   "verdicts_per_hour": 1139.375,
-   "measured_at": "2026-12-18T17:09:18+00:00",
+   "verdicts_per_hour": 1834.083,
+   "measured_at": "2026-12-19T01:07:58+00:00",
    "backlog": "UNMEASURED",
    "eta_to_drain": {
     "status": "UNMEASURED",
-    "why": "JUDGE_COVERAGE.json: stale: 68.8h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
+    "why": "JUDGE_COVERAGE.json: stale: 76.8h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
     "missing_inputs": [
      "JUDGE_COVERAGE.json",
      "GAUNTLET_BACKPRESSURE.json"
     ],
-    "unmeasured_readings": 69,
+    "unmeasured_readings": 77,
     "unmeasured_since": "2026-12-15T22:28:52+00:00"
    },
    "source": "JUDGING_RATE.json verdicts_per_hour (24h window of the gate ledger)"
@@ -277,8 +84,8 @@
  },
  "frozen_at": null,
  "first_sweep_started_after_freeze": null,
- "last_sweep_started_at": "2026-12-18T14:09:34+00:00",
- "last_sweep_completed_at": "2026-12-18T13:13:57+00:00",
+ "last_sweep_started_at": "2026-12-19T00:47:56+00:00",
+ "last_sweep_completed_at": "2026-12-18T23:19:22+00:00",
  "reminted_at": null,
  "frozen_hours": 0.0,
  "breach": false,
@@ -286,7 +93,7 @@
  "rule": "a certificate whose gates predate the attestation in force is re-JUDGED under it, at the front of the next sweep, never re-stamped; enrolment may stay frozen for at most one sweep",
  "applied": {
   "queued": 0,
-  "already_on_docket": 9105,
+  "already_on_docket": 9074,
   "priority": "C:\\opt\\quant\\desks\\mt5\\data\\hypotheses\\priority_remint.json"
  },
  "queued_cells": [
@@ -1957,13 +1764,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.AUDCHF@M30.formula.p=308fc657277e880e",
-   "symbol": "AUDCHF",
-   "family": "formula",
-   "cell_id": "AUDCHF@M30.formula.p=308fc657277e880e",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.AUDCHF@M30.formula.p=36510984c171e445",
    "symbol": "AUDCHF",
    "family": "formula",
@@ -2930,13 +2730,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.AUDJPY.formula.p=8a6afced77d12e5d",
-   "symbol": "AUDJPY",
-   "family": "formula",
-   "cell_id": "AUDJPY.formula.p=8a6afced77d12e5d",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.AUDJPY.formula.p=8b75e5bcf3313df3",
    "symbol": "AUDJPY",
    "family": "formula",
@@ -3137,13 +2930,6 @@
    "symbol": "AUDJPY",
    "family": "formula",
    "cell_id": "AUDJPY.formula.p=e64ddeed5e0fbb30",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.AUDJPY.formula.p=ef1d3033811b51cb",
-   "symbol": "AUDJPY",
-   "family": "formula",
-   "cell_id": "AUDJPY.formula.p=ef1d3033811b51cb",
    "identity_matches_certificate": true
   },
   {
@@ -13801,13 +13587,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.CADCHF@M30.formula.p=796feafa411ee3c8",
-   "symbol": "CADCHF",
-   "family": "formula",
-   "cell_id": "CADCHF@M30.formula.p=796feafa411ee3c8",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.CADCHF@M30.formula.p=b7beffd2d7024cdb",
    "symbol": "CADCHF",
    "family": "formula",
@@ -13829,13 +13608,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.CADCHF@M30.formula.p=f22ba37d78d64682",
-   "symbol": "CADCHF",
-   "family": "formula",
-   "cell_id": "CADCHF@M30.formula.p=f22ba37d78d64682",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.CADCHF@M30.monday_gap.p=bbba927598696010",
    "symbol": "CADCHF",
    "family": "monday_gap",
@@ -13854,13 +13626,6 @@
    "symbol": "CADJPY",
    "family": "formula",
    "cell_id": "CADJPY.formula.p=2d13954f8826c160",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=56a5bb90bb9e4c53",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=56a5bb90bb9e4c53",
    "identity_matches_certificate": true
   },
   {
@@ -13896,13 +13661,6 @@
    "symbol": "CADJPY",
    "family": "formula",
    "cell_id": "CADJPY.formula.p=9fa9e7c5c93564a0",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY.formula.p=a099fbcc524f7138",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY.formula.p=a099fbcc524f7138",
    "identity_matches_certificate": true
   },
   {
@@ -14078,13 +13836,6 @@
    "symbol": "CADJPY",
    "family": "formula",
    "cell_id": "CADJPY@M30.formula.p=23d456a2c17c29a0",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.CADJPY@M30.formula.p=308fc657277e880e",
-   "symbol": "CADJPY",
-   "family": "formula",
-   "cell_id": "CADJPY@M30.formula.p=308fc657277e880e",
    "identity_matches_certificate": true
   },
   {
@@ -18204,13 +17955,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.EURCAD.formula.p=36e65859c850106a",
-   "symbol": "EURCAD",
-   "family": "formula",
-   "cell_id": "EURCAD.formula.p=36e65859c850106a",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.EURCAD.formula.p=414f52cba43d3bdd",
    "symbol": "EURCAD",
    "family": "formula",
@@ -18582,13 +18326,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.EURCHF.formula.p=36e65859c850106a",
-   "symbol": "EURCHF",
-   "family": "formula",
-   "cell_id": "EURCHF.formula.p=36e65859c850106a",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.EURCHF.formula.p=3dde7a8d54d0e642",
    "symbol": "EURCHF",
    "family": "formula",
@@ -18656,13 +18393,6 @@
    "symbol": "EURCHF",
    "family": "formula",
    "cell_id": "EURCHF.formula.p=5c143fa442e478d2",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.EURCHF.formula.p=622e7556961db238",
-   "symbol": "EURCHF",
-   "family": "formula",
-   "cell_id": "EURCHF.formula.p=622e7556961db238",
    "identity_matches_certificate": true
   },
   {
@@ -18817,20 +18547,6 @@
    "symbol": "EURCHF",
    "family": "entry_conditioned",
    "cell_id": "EURCHF@M15.entry_conditioned.p=1584fa28ca6c9859",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.EURCHF@M15.entry_conditioned.p=2a835c7be819c5bf",
-   "symbol": "EURCHF",
-   "family": "entry_conditioned",
-   "cell_id": "EURCHF@M15.entry_conditioned.p=2a835c7be819c5bf",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.EURCHF@M15.entry_conditioned.p=59d9de2e85b99693",
-   "symbol": "EURCHF",
-   "family": "entry_conditioned",
-   "cell_id": "EURCHF@M15.entry_conditioned.p=59d9de2e85b99693",
    "identity_matches_certificate": true
   },
   {
@@ -37692,13 +37408,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.NZDCAD@M30.formula.p=74a5e58abda7d013",
-   "symbol": "NZDCAD",
-   "family": "formula",
-   "cell_id": "NZDCAD@M30.formula.p=74a5e58abda7d013",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.NZDCAD@M30.formula.p=8185e10d49cb4390",
    "symbol": "NZDCAD",
    "family": "formula",
@@ -37710,13 +37419,6 @@
    "symbol": "NZDCAD",
    "family": "formula",
    "cell_id": "NZDCAD@M30.formula.p=8d13ed8cd772686f",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.NZDCAD@M30.formula.p=8dc7bceec56dd161",
-   "symbol": "NZDCAD",
-   "family": "formula",
-   "cell_id": "NZDCAD@M30.formula.p=8dc7bceec56dd161",
    "identity_matches_certificate": true
   },
   {
@@ -37769,13 +37471,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.NZDCAD@M30.formula.p=c3ae2e192c5bada1",
-   "symbol": "NZDCAD",
-   "family": "formula",
-   "cell_id": "NZDCAD@M30.formula.p=c3ae2e192c5bada1",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.NZDCAD@M30.formula.p=d1d9f7b335614153",
    "symbol": "NZDCAD",
    "family": "formula",
@@ -37801,13 +37496,6 @@
    "symbol": "NZDCAD",
    "family": "formula",
    "cell_id": "NZDCAD@M30.formula.p=e44ed2ee4fdc6a38",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.NZDCAD@M30.formula.p=ea07f751b18dd2e4",
-   "symbol": "NZDCAD",
-   "family": "formula",
-   "cell_id": "NZDCAD@M30.formula.p=ea07f751b18dd2e4",
    "identity_matches_certificate": true
   },
   {
@@ -37923,38 +37611,10 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.NZDCHF.formula.p=1599535bf1487103",
-   "symbol": "NZDCHF",
-   "family": "formula",
-   "cell_id": "NZDCHF.formula.p=1599535bf1487103",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.NZDCHF.formula.p=1c410470b877a4e5",
    "symbol": "NZDCHF",
    "family": "formula",
    "cell_id": "NZDCHF.formula.p=1c410470b877a4e5",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.NZDCHF.formula.p=266cc8f13828014e",
-   "symbol": "NZDCHF",
-   "family": "formula",
-   "cell_id": "NZDCHF.formula.p=266cc8f13828014e",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.NZDCHF.formula.p=28e800fc7fa23d54",
-   "symbol": "NZDCHF",
-   "family": "formula",
-   "cell_id": "NZDCHF.formula.p=28e800fc7fa23d54",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.NZDCHF.formula.p=523535614c0808a9",
-   "symbol": "NZDCHF",
-   "family": "formula",
-   "cell_id": "NZDCHF.formula.p=523535614c0808a9",
    "identity_matches_certificate": true
   },
   {
@@ -38217,13 +37877,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.NZDCHF@M30.formula.p=4136f891f920008a",
-   "symbol": "NZDCHF",
-   "family": "formula",
-   "cell_id": "NZDCHF@M30.formula.p=4136f891f920008a",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.NZDCHF@M30.formula.p=451126485643e307",
    "symbol": "NZDCHF",
    "family": "formula",
@@ -38252,20 +37905,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.NZDCHF@M30.formula.p=525e31f44da02812",
-   "symbol": "NZDCHF",
-   "family": "formula",
-   "cell_id": "NZDCHF@M30.formula.p=525e31f44da02812",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.NZDCHF@M30.formula.p=5694d939911f5d77",
-   "symbol": "NZDCHF",
-   "family": "formula",
-   "cell_id": "NZDCHF@M30.formula.p=5694d939911f5d77",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.NZDCHF@M30.formula.p=5d76f34093caa4a6",
    "symbol": "NZDCHF",
    "family": "formula",
@@ -38277,13 +37916,6 @@
    "symbol": "NZDCHF",
    "family": "formula",
    "cell_id": "NZDCHF@M30.formula.p=60adf21b3cf692c5",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.NZDCHF@M30.formula.p=6279e399adf1d7cd",
-   "symbol": "NZDCHF",
-   "family": "formula",
-   "cell_id": "NZDCHF@M30.formula.p=6279e399adf1d7cd",
    "identity_matches_certificate": true
   },
   {
@@ -38315,13 +37947,6 @@
    "identity_matches_certificate": true
   },
   {
-   "key": "external.NZDCHF@M30.formula.p=84f88cf248005c5f",
-   "symbol": "NZDCHF",
-   "family": "formula",
-   "cell_id": "NZDCHF@M30.formula.p=84f88cf248005c5f",
-   "identity_matches_certificate": true
-  },
-  {
    "key": "external.NZDCHF@M30.formula.p=85d244b49eaad1ff",
    "symbol": "NZDCHF",
    "family": "formula",
@@ -38340,13 +37965,6 @@
    "symbol": "NZDCHF",
    "family": "formula",
    "cell_id": "NZDCHF@M30.formula.p=8f49d50d7eab0c64",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.NZDCHF@M30.formula.p=90845f6e9bcfcb4a",
-   "symbol": "NZDCHF",
-   "family": "formula",
-   "cell_id": "NZDCHF@M30.formula.p=90845f6e9bcfcb4a",
    "identity_matches_certificate": true
   },
   {
@@ -38396,20 +38014,6 @@
    "symbol": "NZDCHF",
    "family": "formula",
    "cell_id": "NZDCHF@M30.formula.p=b8358807c1fba7ef",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.NZDCHF@M30.formula.p=d30d2bd85580cce9",
-   "symbol": "NZDCHF",
-   "family": "formula",
-   "cell_id": "NZDCHF@M30.formula.p=d30d2bd85580cce9",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.NZDCHF@M30.formula.p=d737b696ccd988e6",
-   "symbol": "NZDCHF",
-   "family": "formula",
-   "cell_id": "NZDCHF@M30.formula.p=d737b696ccd988e6",
    "identity_matches_certificate": true
   },
   {
@@ -46978,20 +46582,6 @@
    "symbol": "USDCHF",
    "family": "formula",
    "cell_id": "USDCHF.formula.p=6c6175164146d31b",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.USDCHF.formula.p=c38da3c30cbe4aa3",
-   "symbol": "USDCHF",
-   "family": "formula",
-   "cell_id": "USDCHF.formula.p=c38da3c30cbe4aa3",
-   "identity_matches_certificate": true
-  },
-  {
-   "key": "external.USDCHF.formula.p=ee472590e605318d",
-   "symbol": "USDCHF",
-   "family": "formula",
-   "cell_id": "USDCHF.formula.p=ee472590e605318d",
    "identity_matches_certificate": true
   },
   {

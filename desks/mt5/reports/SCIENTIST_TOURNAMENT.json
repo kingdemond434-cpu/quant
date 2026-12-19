@@ -1,11 +1,11 @@
 {
- "at": "2026-12-18T00:30:08+00:00",
+ "at": "2026-12-19T00:30:14+00:00",
  "status": "OK",
  "n_critics_answered": 7,
  "n_subjects_with_a_panel": 1,
  "n_subjects": 1,
  "calls_made": 14,
- "free_budget_left_after": 814,
+ "free_budget_left_after": 876,
  "roles": [
   "causal_critic",
   "statistician",
@@ -84,89 +84,643 @@
  "results": [
   {
    "subject": {
-    "key": "external.AUDCHF.triangle.p=6d11087aa1c07811",
-    "symbol": "AUDCHF",
-    "family": "triangle",
+    "key": "external.EURCHF@M30.ensemble.p=35bd1a2d996ec863",
+    "symbol": "EURCHF",
+    "family": "ensemble",
     "params": {
-     "conditioner": "alt:bis_rdiff_audchf:diff_pct:gt:0.5",
-     "leg_b_symbol": "AUDUSD",
-     "leg_c_symbol": "USDCHF",
-     "sign_b": 1,
-     "sign_c": 1
+     "members": [
+      {
+       "symbol": "GBPCAD",
+       "family": "formula",
+       "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+         "neg",
+         [
+          "mean",
+          "spread",
+          5
+         ]
+        ],
+        "hold_bars": 6,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+       },
+       "cell": "GBPCAD.formula.p=79c92792aa23d9bc",
+       "sharpe": 0.2116
+      },
+      {
+       "symbol": "GBPCAD",
+       "family": "formula",
+       "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+         "neg",
+         [
+          "sum",
+          "spread",
+          5
+         ]
+        ],
+        "hold_bars": 6,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+       },
+       "cell": "GBPCAD.formula.p=6056b1c689844a47",
+       "sharpe": 0.2116
+      },
+      {
+       "symbol": "GBPCAD",
+       "family": "formula",
+       "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+         "decay",
+         "spread",
+         12
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+       },
+       "cell": "GBPCAD.formula.p=050f3252434ab473",
+       "sharpe": 0.2107
+      },
+      {
+       "symbol": "GBPCAD",
+       "family": "formula",
+       "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+         "neg",
+         [
+          "ts_backfill",
+          [
+           "mean",
+           "spread",
+           5
+          ],
+          2
+         ]
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+       },
+       "cell": "GBPCAD.formula.p=e3afd8baf1c7003b",
+       "sharpe": 0.2012
+      },
+      {
+       "symbol": "GBPCAD",
+       "family": "formula",
+       "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+         "neg",
+         [
+          "mean",
+          "spread",
+          5
+         ]
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+       },
+       "cell": "GBPCAD.formula.p=96077f66ef5330a3",
+       "sharpe": 0.2012
+      },
+      {
+       "symbol": "GBPCAD",
+       "family": "formula",
+       "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+         "neg",
+         [
+          "sum",
+          "spread",
+          5
+         ]
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+       },
+       "cell": "GBPCAD.formula.p=02a130abf24c0b3a",
+       "sharpe": 0.2012
+      },
+      {
+       "symbol": "GBPCAD",
+       "family": "formula",
+       "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+         "neg",
+         [
+          "mean",
+          "spread",
+          5
+         ]
+        ],
+        "hold_bars": 3,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+       },
+       "cell": "GBPCAD.formula.p=5706b4f8f132404a",
+       "sharpe": 0.1937
+      },
+      {
+       "symbol": "GBPCAD",
+       "family": "formula",
+       "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+         "neg",
+         [
+          "sum",
+          "spread",
+          5
+         ]
+        ],
+        "hold_bars": 3,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+       },
+       "cell": "GBPCAD.formula.p=6e1609299a9f76e7",
+       "sharpe": 0.1937
+      },
+      {
+       "symbol": "GBPCAD",
+       "family": "formula",
+       "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+         "neg",
+         [
+          "mean",
+          "spread",
+          5
+         ]
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+       },
+       "cell": "GBPCAD.formula.p=92874672324c0380",
+       "sharpe": 0.1932
+      },
+      {
+       "symbol": "GBPCAD",
+       "family": "formula",
+       "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+         "neg",
+         [
+          "sum",
+          "spread",
+          5
+         ]
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+       },
+       "cell": "GBPCAD.formula.p=a53eedef818f3ca1",
+       "sharpe": 0.1932
+      },
+      {
+       "symbol": "GBPCAD",
+       "family": "formula",
+       "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+         "neg",
+         [
+          "ts_backfill",
+          [
+           "mean",
+           "spread",
+           5
+          ],
+          2
+         ]
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+       },
+       "cell": "GBPCAD.formula.p=c13459f4f084e890",
+       "sharpe": 0.1932
+      },
+      {
+       "symbol": "GBPCAD",
+       "family": "formula",
+       "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+         "neg",
+         [
+          "ts_backfill",
+          [
+           "mean",
+           "spread",
+           5
+          ],
+          2
+         ]
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+       },
+       "cell": "GBPCAD.formula.p=30694ca7a22bf540",
+       "sharpe": 0.1909
+      },
+      {
+       "symbol": "GBPCAD",
+       "family": "formula",
+       "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+         "neg",
+         [
+          "mean",
+          "spread",
+          5
+         ]
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+       },
+       "cell": "GBPCAD.formula.p=3175a6097d785c81",
+       "sharpe": 0.1909
+      },
+      {
+       "symbol": "GBPCAD",
+       "family": "formula",
+       "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+         "neg",
+         [
+          "sum",
+          "spread",
+          5
+         ]
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+       },
+       "cell": "GBPCAD.formula.p=49a9a96547df0067",
+       "sharpe": 0.1909
+      },
+      {
+       "symbol": "GBPCAD",
+       "family": "mass_screen_clock",
+       "params": {
+        "atr_n": 20,
+        "cond_feat": "",
+        "cond_hi": 1e+300,
+        "cond_lo": -1e+300,
+        "direction": -1,
+        "feat": "",
+        "gv": 1,
+        "hold": 2,
+        "hour": 21,
+        "leader": "",
+        "op": "gt",
+        "stop_atr": 2.5,
+        "thr": 0.0,
+        "weekday": 0
+       },
+       "cell": "GBPCAD.mass_screen_clock.p=f0b3e02916f98b97",
+       "sharpe": 0.1833
+      },
+      {
+       "symbol": "GBPCAD",
+       "family": "formula",
+       "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+         "neg",
+         [
+          "mean",
+          "spread",
+          5
+         ]
+        ],
+        "hold_bars": 3,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+       },
+       "cell": "GBPCAD.formula.p=2d13954f8826c160",
+       "sharpe": 0.181
+      },
+      {
+       "symbol": "GBPCAD",
+       "family": "formula",
+       "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+         "neg",
+         [
+          "sum",
+          "spread",
+          5
+         ]
+        ],
+        "hold_bars": 3,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+       },
+       "cell": "GBPCAD.formula.p=9fa9e7c5c93564a0",
+       "sharpe": 0.181
+      },
+      {
+       "symbol": "GBPCAD",
+       "family": "formula",
+       "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+         "ts_backfill",
+         [
+          "std",
+          "spread",
+          12
+         ],
+         3
+        ],
+        "hold_bars": 64,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+       },
+       "cell": "GBPCAD.formula.p=984ac056d8cf0309",
+       "sharpe": 0.1751
+      },
+      {
+       "symbol": "GBPCAD",
+       "family": "formula",
+       "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+         "neg",
+         [
+          "ts_backfill",
+          [
+           "mean",
+           "spread",
+           5
+          ],
+          2
+         ]
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+       },
+       "cell": "GBPCAD.formula.p=9c4c89ddfecd2512",
+       "sharpe": 0.1746
+      },
+      {
+       "symbol": "GBPCAD",
+       "family": "formula",
+       "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+         "neg",
+         [
+          "mean",
+          "spread",
+          5
+         ]
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+       },
+       "cell": "GBPCAD.formula.p=f6beabd0b6869252",
+       "sharpe": 0.1746
+      },
+      {
+       "symbol": "GBPCAD",
+       "family": "formula",
+       "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+         "neg",
+         [
+          "sum",
+          "spread",
+          5
+         ]
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "asia",
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "H1"
+       },
+       "cell": "GBPCAD.formula.p=812150eb7e693724",
+       "sharpe": 0.1746
+      }
+     ],
+     "weights": [
+      0.055669,
+      0.055669,
+      0.044519,
+      0.044322,
+      0.044322,
+      0.044322,
+      0.057431,
+      0.057431,
+      0.046513,
+      0.046513,
+      0.046513,
+      0.044322,
+      0.044322,
+      0.044322,
+      0.018304,
+      0.057431,
+      0.057431,
+      0.042427,
+      0.049406,
+      0.049406,
+      0.049406
+     ],
+     "threshold": 0.5,
+     "hold_bars": 12,
+     "timeframe": "M30",
+     "session": "asia"
     },
     "selector": "asia",
-    "gated_at": "2026-12-17T23:10:25.668516+00:00",
-    "days": 480,
+    "gated_at": "2026-12-18T23:36:20.281266+00:00",
+    "days": 187,
     "gates": {
      "economic_prior": {
       "passed": true,
-      "message": "named registered family",
+      "message": "source supplied exact recipe",
       "mechanism_status": "NAMED"
      },
      "in_sample_screen": {
       "passed": true,
-      "sharpe": 0.176
+      "sharpe": 0.4528
      },
      "deflated_sharpe": {
       "passed": true,
-      "dsr": 0.9997,
+      "dsr": 1.0,
       "sr0": 0.0362,
       "sr0_frozen_charge": 0.0362,
       "sr0_basis": "frozen campaign charge",
-      "sr_observed": 0.176036,
-      "n_obs": 480,
-      "psr_denom": 0.802697,
+      "sr_observed": 0.452821,
+      "n_obs": 187,
+      "psr_denom": 1.350434,
       "n_trials": 109,
       "campaign_trials": 109,
       "lifetime_basis": "frozen campaign charge 109 (M20: lifetime and family trial counts are reported beside the verdict, never charged)",
       "variance_of_sharpes": 0.0002,
       "variance_basis": "fixed_variance_of_sharpes(0.0002)",
-      "variance_measured_this_sweep": 0.366132,
-      "lifetime_trials_reported": 2221146052
+      "variance_measured_this_sweep": 0.693913,
+      "lifetime_trials_reported": 2221329128
      },
      "pbo": {
       "passed": true,
-      "pbo": 0.0028,
+      "pbo": 0.0,
       "basis": "cell_cscv(16)",
-      "program_pbo_reported": 0.0647
+      "program_pbo_reported": 0.0004
      },
      "reality_check_spa": {
       "passed": true,
-      "p_value": 0.001,
+      "p_value": 0.0,
       "basis": "cell_spa(n_boot=1000)",
       "program_spa_p_reported": 0.0
      },
      "cpcv": {
       "passed": true,
-      "mean_oos_sharpe": 0.1731,
+      "mean_oos_sharpe": 0.4808,
       "folds": 15
      },
      "walk_forward": {
       "passed": true,
-      "oos_sharpe": 0.1453,
-      "stability": 0.75
+      "oos_sharpe": 0.6172,
+      "stability": 1.0
      },
      "stress_costs": {
       "passed": true,
-      "exp_x3": 0.1927
+      "exp_x3": 0.2988
      },
      "lockbox": {
       "passed": true,
-      "lockbox_sharpe": 0.3724,
-      "n_days": 121,
+      "lockbox_sharpe": 0.4361,
+      "n_days": 1121,
       "hurdle_sr0": 0.0362,
-      "tail_sharpe": 0.3437,
-      "half_degradation_z": -2.0542,
+      "tail_sharpe": 0.6358,
+      "half_degradation_z": -1.6855,
       "basis": "reserved_final_calendar_fraction_carved_before_program_matrix; held, recent-tail and half-split reads all clear the cell's deflated hurdle sr0 (v4)",
-      "cut": "2026-06-08 00:00:00",
-      "cut_basis": "cell_own_tail (history begins after the campaign cut)"
+      "cut": "2021-12-22 00:00:00",
+      "cut_basis": "campaign"
      },
      "expected_value": {
       "passed": true,
-      "ev": 0.2172,
-      "ev_per_trade": 0.202,
-      "n_trades": 516,
-      "trades_per_active_day": 1.075,
+      "ev": 0.2988,
+      "ev_per_trade": 0.2982,
+      "n_trades": 187,
+      "trades_per_active_day": 1.002,
       "ev_unit": "ev = R per active trade-day; ev_per_trade = R per trade"
      },
      "swap_cost": {
@@ -217,7 +771,7 @@
       "construction"
      ],
      "verdict": "UNPARSED",
-     "text": "**CONCRETE LEAKAGE VECTORS FROM THE CONSTRUCTION ALONE**\n\n1. **Conditioner uses synthetic AUDCHF (`bis_rdiff_audchf`)** \u2014 the differential % is derived from the cross of the two legs. If the cross is built from *mid* prices of AUDUSD/USDCHF at the *same* bar timestamp, it is only leak-free if (a) both legs have a printed tick at that exact second, (b) no forward-fill or interpolation occurs, and (c) the `diff_pct` window does not include the current forming bar. The spec does not state the cross construction rule or the lookback window.\n\n2. **Bar timestamp convention unspecified** \u2014 \u201cCLOSED hourly bars\u201d does not tell whether the bar label is open-time or close-time. If the conditioner reads a bar labelled *t* but that bar\u2019s close is *t+1h*, and the signal fires at *t+1h* for entry at *t+2h* open, the conditioner has seen one hour of future price action.\n\n3. **ATR window for stops/targets** \u2014 exits are \u201cin ATR units\u201d. If the ATR calculation includes the signal bar (the bar that triggers the condition), the range of that bar is not fully known until its close, yet the signal is generated *at* that close for the *next* open. Using that bar\u2019s range in ATR is leakage.\n\n4. **Parameter values fixed in the spec** \u2014 `gt:0.5`, `sign_b:1`, `sign_c:1`, leg symbols. The construction does not reveal whether these were chosen by optimisation on the same data that will later be used for gauntlet testing. If they were, the gauntlet is not independent.\n\n5. **Resting-trigger exception** \u2014 \u201cunless a resting trigger is specified\u201d leaves an open path for a trigger that references intra-bar prices (e.g., \u201center if next bar touches X\u201d). Any such trigger would use future information relative to the decision timestamp.\n\n6. **Symbol-list survivorship** \u2014 only two majors are used, so survivorship bias is low, but the conditioner\u2019s `alt:` namespace could pull from a broader universe that was filtered on survival. Not verifiable from the given text.\n\n**",
+     "text": "**LEAKAGE VECTORS FOUND**\n\n1. **Weight fitting on in-sample Sharpe**: 21 weights (0.018\u20130.058) explicitly tied to each member's in-sample Sharpe (0.17\u20130.21). No evidence of walk-forward weight optimization or regularization.\n\n2. **Member selection bias**: 21/21 members are GBPCAD H1 `formula` (plus one `mass_screen_clock`), all sharing `atr_n=20, entry_z=1.5, rr=1.5, stop_atr=2.0`. Only `expr`, `hold_bars`, `session`, `side_mode` vary \u2014 a grid search where survivors were kept; no multiple-testing correction",
      "intake": {
       "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
@@ -251,7 +805,7 @@
     {
      "role": "portfolio_critic",
      "status": "ERROR",
-     "why": "breaker open on openrouter|z-ai/glm-5.3:free (429 x2) until 2026-12-18T01:15:29+00:00",
+     "why": "breaker open on openrouter|z-ai/glm-5.3:free (429 x6) until 2026-12-19T06:33:05+00:00",
      "saw": [
       "portfolio"
      ]
@@ -264,12 +818,12 @@
       "mechanism",
       "known_families"
      ],
-     "verdict": "UNDERMINES",
-     "text": "The mechanism is not genuinely new. \u201cFamily: triangle\u201d is already present in the known-families list, so this is a re-parameterisation of the triangle family rather than a new mechanism. The additional tags (AUDCHF, external_discoveries, asia, hourly bars) do not introduce a separate mechanism category in the provided evidence. It collapses into triangle. No other known family matches. Therefore novelty is undermined.\nVERDICT: UNDERMINES",
+     "verdict": "UNPARSED",
+     "text": "",
      "intake": {
-      "verdict": "ADMIT",
-      "matched": "new mechanism",
-      "why": "names a bottleneck, a wiring gap or an additive capability -- the class of recommendation that can be implemented into the system."
+      "verdict": "NOT_A_RECOMMENDATION",
+      "matched": null,
+      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
      }
     },
     {
@@ -297,12 +851,12 @@
      "saw": [
       "forward"
      ],
-     "verdict": "UNPARSED",
-     "text": "",
+     "verdict": "CANNOT_JUDGE",
+     "text": "The forward\u2011lane snapshot gives raw counts (9\u202f685 clocks, 5\u202f324 active, 581 with trades, 4\u202f450 forward trades reported) but lacks the essential ingredients for a noise\u2011promotion fraction: per\u2011clock pass/fail rates, the underlying return dispersion, trade\u2011frequency control, and whether any candidates were truly out\u2011of\u2011sample. With `observed_pass_rate` null and no definition of \u201cpure noise\u201d versus signal, we cannot compute what share of the 4\u202f450 forward trades is driven by random dispersion alone. Moreover, without knowing the effective sample size of *eligible* candidates or the survival envelope\u2019s impact on those trades, the forward record offers no basis to separate true edge from noise.  \n\nTo make a forward pass informative, the desk must publish: (1) per\u2011clock success probabilities, (2) realized volatility/E[log\u202fW] for each lane, (3) out\u2011of\u2011sample shadow\u2011clock performance, and (4) a clear estimator of baseline noise level. Only then can we assess whether the observed 4\u202f450 forward trades exceed the expected noise floor at the desk\u2019s measured dispersion.  \n\nVERDICT: CANNOT_JUDGE",
      "intake": {
-      "verdict": "NOT_A_RECOMMENDATION",
-      "matched": null,
-      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
+      "verdict": "ADMIT",
+      "matched": "e[log",
+      "why": "names a bottleneck, a wiring gap or an additive capability -- the class of recommendation that can be implemented into the system."
      }
     },
     {
@@ -314,7 +868,7 @@
       "frontier"
      ],
      "verdict": "CANNOT_JUDGE",
-     "text": "RIVAL MECHANISM: causal_residual / AUDJPY / london_open / 15m\n\nENTRY: At London open (08:00 UTC), compute 15m shock to AUDUSD and 30m shock to USDJPY. Propagate along observational arcs (AUDUSD\u2192AUDJPY lag 15m, USDJPY\u2192AUDJPY lag 30m) using participant response operators: carry-trader delta-hedge (linear, 0.6 weight), central-bank reserve rebalancer (step at 0.5% move, 0.3 weight), option-barrier cluster (gamma squeeze at 25-delta strikes, 0.1 weight). Direct arc prediction = sum(operator_i * shock_i * lag_i). Residual = AUDJPY_15m_return - direct_arc_prediction. Go LONG if residual > +1.5 * rolling_30d_residual_std AND residual * AUDJPY_point_value > round_trip_cost (spread + commission + 0.5 pip slippage). Go SHORT if residual < -1.5 * rolling_30d_residual_std AND |residual| * point_value > round_trip_cost.\n\nEXIT: Residual crosses back within 0.5 * rolling_residual_std OR 8 bars (2h) max hold.\n\nFALSIFIER: Residual mean-reversion half-life > 4 bars on 15m bars in forward walk; or round-trip cost > 75th percentile of |residual| distribution.\n\nVERDICT: CANNOT_JUDGE",
+     "text": "Rival mechanism: **shock_residual** family on **CHFJPY**, **M15** timeframe, **london** selector, **external_discoveries** hunt.  \nEntry: on bar close, compute the EURCHF\u2192CHFJPY shock arc lagged 2 bars (from observational graph); if the CHFJPY residual (observed return minus arc-propagated shock) exceeds 1.5\u00d7 its 50-bar rolling MAD *and* the residual sign opposes the prior 3-bar CHFJPY drift, enter limit at mid-price with 8-pip round-trip target. Exit: residual reverts to within 0.5\u00d7 MAD or 12 bars max. Falsifier: residual autocorrelation at lag 1 > 0.15 on walk-forward.  \nThis occupies a distinct (instrument, horizon, selector, family) cell and directly implements the WORLD_LAB residual-clearing rule on a correlated leg where the shock propagates with a different lag structure.\n\nVERDICT: CANNOT_JUDGE",
      "intake": {
       "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
@@ -340,19 +894,19 @@
    ],
    "tally": {
     "supports": 0,
-    "undermines": 1,
-    "cannot_judge": 1,
+    "undermines": 0,
+    "cannot_judge": 2,
     "errors": 5
    },
    "dissent_pairs": [],
    "n_dissent_pairs": 0,
    "review": {
     "status": "OK",
-    "text": "AGREEMENTS: No point was addressed by more than one critic. The leakage_hunter detailed six concrete leakage vectors (synthetic cross construction, timestamp convention, ATR window, fixed parameters, resting-trigger exception, symbol survivorship). The novelty_critic assessed mechanism novelty, concluding the spec collapses into the existing \"triangle\" family. The generation critic proposed a rival causal_residual mechanism on AUDJPY. No critic overlapped on the same criterion.\n\nDISSENTS: None. Critics operated on disjoint evidence slices (construction, mechanism, frontier) and issued non-overlapping findings. The leakage_hunter returned UNPARSED with leakage warnings, the novelty_critic returned UNDERMINES on novelty, and the generation critic returned CANNOT_JUDGE with a rival spec. No two critics contradicted each other on a shared point.\n\nVERDICT: CANNOT_JUDGE"
+    "text": "AGREEMENTS: None \u2014 no point was addressed by more than one critic.\n\nDISSENTS: None \u2014 no point was addressed by two critics with conflicting statements.\n\nVERDICT: CANNOT_JUDGE"
    },
    "meta_review": {
     "status": "OK",
-    "text": "The review drops four UNPARSED verdicts with empty text (statistician, data_pit_critic, forward_critic, simulation) without comment, treating silence as agreement. It re-labels leakage_hunter's UNPARSED + warnings as a substantive finding rather than a parse failure. It overrides novelty_critic's UNDERMINES with a final CANNOT_JUDGE without explaining why the novelty judgment is discarded. It claims \"no two critics contradicted\" when four critics provided no evaluable output at all. The generation critic's CANNOT_JUDGE + rival spec is noted but not weighed against the UNDERMINES.\n\nVERDICT: UNDERMINES"
+    "text": "The review drops the leakage_hunter's two specific leakage vectors (weight fitting on in-sample Sharpe; member selection bias from grid search without multiple-testing correction) and the generation critic's concrete rival mechanism (shock_residual on CHFJPY M15). The review claims \"no point was addressed by more than one critic\" but four verdicts are UNPARSED with empty text, making that claim unverifiable. The review also fails to carry forward any of the forward_critic's four specific data requirements for a forward pass.\n\nVERDICT: UNDERMINES"
    },
    "refused_by_standing_order": []
   }
