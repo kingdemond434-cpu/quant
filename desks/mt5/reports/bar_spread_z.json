@@ -3,7 +3,7 @@
  "idea_row": 225,
  "report_only": true,
  "veto_wired": false,
- "generated_at_utc": "2026-12-19T14:19:28+00:00",
+ "generated_at_utc": "2026-12-19T21:04:05+00:00",
  "bar_clock": "broker (NY+7)",
  "bar_clock_note": "bar and leg timestamps are broker wall-clock (NY+7), not UTC",
  "login_fence": "libs.ops.login_fence.is_login_key",
@@ -58,29 +58,29 @@
    "symbol": "EURUSD",
    "clock": "broker (NY+7)",
    "first_bar_broker": "2025-08-12T04:38",
-   "last_bar_broker": "2026-12-17T07:34",
-   "n_bars": 501791,
+   "last_bar_broker": "2026-12-18T23:57",
+   "n_bars": 504207,
    "rows_truncated_to_budget": false,
-   "n_z": 473035,
+   "n_z": 475451,
    "scale_floor_share": 0.9817,
    "spread_points_median": 0.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 459825,
-    "spearman_z_vs_range": -0.0029,
+    "n_pairs": 462202,
+    "spearman_z_vs_range": -0.003,
     "by_z_bucket": {
      "z<1": {
-      "n": 458002,
-      "mean_range_bps": 4.974
+      "n": 460373,
+      "mean_range_bps": 4.979
      },
      "1<=z<2": {
-      "n": 602,
-      "mean_range_bps": 3.326
+      "n": 604,
+      "mean_range_bps": 3.322
      },
      "z>=2": {
-      "n": 1221,
-      "mean_range_bps": 3.79
+      "n": 1225,
+      "mean_range_bps": 3.786
      }
     },
     "min_bucket": 30
@@ -186,5 +186,5 @@
   "spearman_zpre_vs_r": "UNMEASURED"
  },
  "status": "PARTIAL",
- "elapsed_s": 139.996
+ "elapsed_s": 139.934
 }
