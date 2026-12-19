@@ -300544,7 +300544,7 @@
       },
       "demoted_at": "2026-12-19T12:44:53+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'mass_screen_clock', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "allocator_zero"
     },
     {
       "name": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -317049,7 +317049,7 @@
       "restored_at": "2026-12-19T13:31:13+00:00",
       "restore_reason": "already funded by the allocator at 2.46% heat; the allocator's current solve gives this sleeve 2.46% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"eurchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=6_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (funded book))",
       "cost_hash": "c7f5e3896cd4bff1",
-      "cost_basis_source": "clock identity EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=6_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "cost_basis_source": "row",
       "artifact": {
         "version_hash": "99145a7b43455b43",
         "ok": true,
@@ -534032,7 +534032,7 @@
       "restored_at": "2026-12-19T13:31:13+00:00",
       "restore_reason": "already funded by the allocator at 3.05% heat; the allocator's current solve gives this sleeve 3.05% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"cadchf.formula.asia@m30#atr_n=20_entry_z=1.5_expr=['sum', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0\" (funded book))",
       "cost_hash": "aa2034eed7e30e9c",
-      "cost_basis_source": "clock identity CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
+      "cost_basis_source": "row",
       "artifact": {
         "version_hash": "847b3a0302152f7b",
         "ok": true,
@@ -543052,7 +543052,7 @@
       "restored_at": "2026-12-19T13:31:13+00:00",
       "restore_reason": "already funded by the allocator at 3.50% heat; the allocator's current solve gives this sleeve 3.50% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"eurchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0\" (funded book))",
       "cost_hash": "c7f5e3896cd4bff1",
-      "cost_basis_source": "clock identity EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0",
+      "cost_basis_source": "row",
       "artifact": {
         "version_hash": "58d749398cf8be88",
         "ok": true,
@@ -563211,7 +563211,7 @@
         "timeframe": "M15"
       },
       "exec": "family_market",
-      "standby_class": "unmeasured",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "GBPJPY@M15.joint_genome.p=a9dd7dff610ddb90",
@@ -565867,7 +565867,7 @@
         "session": "ny_open"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD.formula.p=013769b5552dee53",
@@ -565911,7 +565911,7 @@
         "timeframe": "M15"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD@M15.clock_transition.p=b323986ab84de55c",
@@ -565950,7 +565950,7 @@
         "session": "ny_open"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD.overnight_gap_decay.p=b785665f95b721b9",
@@ -566146,7 +566146,7 @@
         "representation": "cross_asset"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD.overnight_gap_decay.p=4e5d71761a63c8d0",
@@ -566185,7 +566185,7 @@
         "session": "asia"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD.overnight_gap_decay.p=0dfa3f66cade1630",
@@ -566223,7 +566223,7 @@
         "selector": "asia"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD.overnight_gap_decay.p=de9ed752775ac9b5",
@@ -566267,7 +566267,7 @@
         "timeframe": "M15"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD@M15.clock_transition.p=4273e711960bf285",
@@ -566312,7 +566312,7 @@
         "timeframe": "M15"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD@M15.clock_transition.p=0cfd0a86718f6893",
@@ -566356,7 +566356,7 @@
         "timeframe": "M15"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD@M15.clock_transition.p=2144a597749f0051",
@@ -566401,7 +566401,7 @@
         "timeframe": "M15"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD@M15.clock_transition.p=a78a65bf74334ce7",
@@ -566456,7 +566456,7 @@
         "timeframe": "M15"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD@M15.formula.p=cf324ff2e6a61a6e",
@@ -566511,7 +566511,7 @@
         "session": "london_am"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD@M15.formula.p=ed84d3f7e77b82cc",
@@ -566556,7 +566556,7 @@
         "timeframe": "M15"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD@M15.clock_transition.p=74bcbd6dbab8c039",
@@ -566608,7 +566608,7 @@
         "timeframe": "M15"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD@M15.formula.p=310752a8a36a3183",
@@ -566664,7 +566664,7 @@
         "timeframe": "M15"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD@M15.formula.p=ddac3872eaf8ee46",
@@ -566709,7 +566709,7 @@
         "session": "ny_open"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD@M30.clock_transition.p=7ecdb64f79fb1f08",
@@ -566753,7 +566753,7 @@
         "timeframe": "M30"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD@M30.clock_transition.p=5b1b6c4634e5dab4",
@@ -566798,7 +566798,7 @@
         "timeframe": "M30"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD@M30.clock_transition.p=05a173e24e009a25",
@@ -566842,7 +566842,7 @@
         "timeframe": "M30"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD@M30.clock_transition.p=2dcdfd881b7dab34",
@@ -566887,7 +566887,7 @@
         "timeframe": "M30"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD@M30.clock_transition.p=e1075168e086fd36",
@@ -566932,7 +566932,7 @@
         "timeframe": "M30"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD@M30.clock_transition.p=b8079d1821f98588",
@@ -566991,7 +566991,7 @@
         "timeframe": "M30"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD@M30.formula.p=7000d78ec93a7d1c",
@@ -567035,7 +567035,7 @@
         "timeframe": "M30"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD@M30.clock_transition.p=70e20a02b3639774",
@@ -567080,7 +567080,7 @@
         "timeframe": "M30"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD@M30.clock_transition.p=5ec121d1bc4bf701",
@@ -567132,7 +567132,7 @@
         "timeframe": "M30"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD@M30.formula.p=4321dd45bac2ce9d",
@@ -567177,7 +567177,7 @@
         "timeframe": "M30"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCAD@M30.clock_transition.p=9695dba475e18ea0",
@@ -571064,7 +571064,9 @@
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCHF.formula.p=8cc78a875890eb1f",
       "cert_key": "external.NZDCHF.formula.p=8cc78a875890eb1f",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -571118,7 +571120,9 @@
       "current_standby_reason_at": "2026-12-19T13:31:19+00:00",
       "cell_id": "NZDCHF.formula.p=a0a0299a636fe315",
       "cert_key": "external.NZDCHF.formula.p=a0a0299a636fe315",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     }
   ]
 }
