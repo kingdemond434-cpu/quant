@@ -1,6 +1,6 @@
 {
  "schema": "critical-slowing/1",
- "generated_at": "2026-12-18T15:46:17+00:00",
+ "generated_at": "2026-12-19T11:21:21+00:00",
  "report_only": true,
  "clock": "broker (NY+7)",
  "params": {
@@ -16,35 +16,35 @@
   "XAUUSD": {
    "status": "MEASURED",
    "state": "NORMAL",
-   "last_bar_broker": "2026-12-18T17:20",
+   "last_bar_broker": "2026-12-18T23:50",
    "prediction": {
     "status": "MEASURED",
     "quintiles": [
      {
-      "n": 48589,
-      "mean_range_bps": 45.916484662924184
+      "n": 48605,
+      "mean_range_bps": 45.91464162989222
      },
      {
-      "n": 48589,
-      "mean_range_bps": 47.42472891365067
+      "n": 48604,
+      "mean_range_bps": 47.424007056726005
      },
      {
-      "n": 48588,
-      "mean_range_bps": 47.89634867876437
+      "n": 48604,
+      "mean_range_bps": 47.89881012488771
      },
      {
-      "n": 48589,
-      "mean_range_bps": 48.59206487313129
+      "n": 48604,
+      "mean_range_bps": 48.59242985322383
      },
      {
-      "n": 48588,
-      "mean_range_bps": 52.23268131049842
+      "n": 48604,
+      "mean_range_bps": 52.23275604224163
      }
     ],
-    "ratio_top_bottom": 1.1375583669773903,
+    "ratio_top_bottom": 1.137605656672186,
     "verdict": "FAIL"
    },
-   "ratio_hour_controlled": 1.0924401408972038
+   "ratio_hour_controlled": 1.0924434442784765
   },
   "EURUSD": {
    "status": "MEASURED",
@@ -82,35 +82,35 @@
   "USDJPY": {
    "status": "MEASURED",
    "state": "NORMAL",
-   "last_bar_broker": "2026-12-16T11:50",
+   "last_bar_broker": "2026-12-18T23:50",
    "prediction": {
     "status": "MEASURED",
     "quintiles": [
      {
-      "n": 82307,
-      "mean_range_bps": 20.318947151576666
+      "n": 82451,
+      "mean_range_bps": 20.300084457562352
      },
      {
-      "n": 82306,
-      "mean_range_bps": 20.925010679531418
+      "n": 82450,
+      "mean_range_bps": 20.920766881290568
      },
      {
-      "n": 82307,
-      "mean_range_bps": 21.31462656105661
+      "n": 82451,
+      "mean_range_bps": 21.3042276474378
      },
      {
-      "n": 82306,
-      "mean_range_bps": 21.657221702447444
+      "n": 82450,
+      "mean_range_bps": 21.636755135710462
      },
      {
-      "n": 82306,
-      "mean_range_bps": 23.359104694146538
+      "n": 82450,
+      "mean_range_bps": 23.351581037958397
      }
     ],
-    "ratio_top_bottom": 1.1496218047072368,
+    "ratio_top_bottom": 1.1503194031914126,
     "verdict": "FAIL"
    },
-   "ratio_hour_controlled": 1.1357793227180868
+   "ratio_hour_controlled": 1.1361843686097979
   },
   "GBPUSD": {
    "status": "MEASURED",
@@ -148,7 +148,7 @@
  },
  "prediction": {
   "verdict": "PASS",
-  "median_ratio": 1.302189849963707,
+  "median_ratio": 1.3025386492057949,
   "n_symbols": 4
  }
 }
