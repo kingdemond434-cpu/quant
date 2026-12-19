@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T17:58:26.834348+00:00",
+ "generated_at": "2026-12-19T21:19:18.009504+00:00",
  "status": "MEASURED",
  "rule": "a meter: per-trade realised R from each clock's own ledger, tagged by the US/UK/JP holiday, half-day and eve calendars on each market's local date; never a gate, never a sizing input; candidate rules are two-sided and unwired",
  "calendar": "libs/regime/holiday_calendar.py (by rule, stdlib only)",
@@ -46,8 +46,8 @@
    "sd_r": 0.7617,
    "n_clocks": 9552,
    "spread": {
-    "n": 356094,
-    "ratio_to_ordinary_median": 6.571
+    "n": 356202,
+    "ratio_to_ordinary_median": 6.579
    }
   },
   "UK_EVE": {
@@ -136,8 +136,8 @@
    "sd_r": 0.605,
    "n_clocks": 4905,
    "spread": {
-    "n": 11854,
-    "ratio_to_ordinary_median": 8.4414
+    "n": 11881,
+    "ratio_to_ordinary_median": 8.4809
    }
   },
   "US_EVE": {

@@ -575745,6 +575745,87 @@
       "cell_id_how": "unresolved: no certificate in the survivor store answers to this row",
       "admit_streak": 0,
       "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "AUDNZD.overnight_gap_decay.asia@M30#entry_timing=delayed_execution_style=market",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": 0.0,
+        "joined": "joined on 'audnzd|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'audnzd|asia' prices 'carry', not 'overnight_gap_decay'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T21:26:12+00:00",
+      "shadow_exp": 0.0,
+      "family": "overnight_gap_decay",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.overnight_gap_decay.asia@M30#entry_timing=delayed_execution_style=market",
+      "sleeve_id": "b7e0c329db7da2451b92",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "entry_timing": "delayed",
+        "execution_style": "market",
+        "timeframe": "M30"
+      },
+      "exec": "family_market",
+      "standby_class": "unpriced_mechanism",
+      "current_standby_reason": "standby on the current reading -- the only allocator row on 'audnzd|asia' prices 'carry', not 'overnight_gap_decay'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
+      "current_standby_reason_at": "2026-12-19T21:26:18+00:00",
+      "cell_id": "AUDNZD@M30.overnight_gap_decay.p=e15216860f665dd7",
+      "cert_key": "external.AUDNZD@M30.overnight_gap_decay.p=e15216860f665dd7",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
+    },
+    {
+      "name": "AUDNZD.overnight_gap_decay.asia@M30#entry_timing=delayed_execution_style=market_session=asia",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": 0.0,
+        "joined": "joined on 'audnzd|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'audnzd|asia' prices 'carry', not 'overnight_gap_decay'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T21:26:13+00:00",
+      "shadow_exp": 0.7872221532866173,
+      "family": "overnight_gap_decay",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.overnight_gap_decay.asia@M30#entry_timing=delayed_execution_style=market_session=asia",
+      "sleeve_id": "a8ba0bdc45f8ab368388",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "entry_timing": "delayed",
+        "execution_style": "market",
+        "session": "asia",
+        "timeframe": "M30"
+      },
+      "exec": "family_market",
+      "standby_class": "unpriced_mechanism",
+      "current_standby_reason": "standby on the current reading -- the only allocator row on 'audnzd|asia' prices 'carry', not 'overnight_gap_decay'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
+      "current_standby_reason_at": "2026-12-19T21:26:18+00:00",
+      "cell_id": "AUDNZD@M30.overnight_gap_decay.p=bc2f691d5996fb65",
+      "cert_key": "external.AUDNZD@M30.overnight_gap_decay.p=bc2f691d5996fb65",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     }
   ]
 }
