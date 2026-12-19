@@ -1,7 +1,7 @@
 {
  "schema": "judge_calibration/v1",
- "generated_at": "2026-12-19T15:37:11+00:00",
- "build_id": "d65028c6421fd918",
+ "generated_at": "2026-12-19T18:16:52+00:00",
+ "build_id": "feb7331095dc3868",
  "status": "PROPOSED_NOT_APPLIED",
  "sealed_call_site": {
   "file": "desks/mt5/research/gate_policy.py",
@@ -30,31 +30,31 @@
    "after": 0.95,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 15,
-   "lofo_error_after": 15,
+   "lofo_error_before": 37,
+   "lofo_error_after": 37,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
   "pbo": {
    "before": 0.5,
-   "after": 0.0059,
-   "move": "TIGHTEN",
+   "after": 0.5,
+   "move": "QUEUED",
    "direction": "lower",
-   "lofo_error_before": 15,
-   "lofo_error_after": 12,
+   "lofo_error_before": 37,
+   "lofo_error_after": 34,
    "missed_growth": {
     "keepers_rejected": 3,
     "forward_r_per_trade_forgone": 0.702421
    },
-   "why": null
+   "why": "one move per build (R3): attributable, the rest wait"
   },
   "reality_check_spa": {
    "before": 0.05,
    "after": 0.05,
    "move": "QUEUED",
    "direction": "lower",
-   "lofo_error_before": 15,
-   "lofo_error_after": 14,
+   "lofo_error_before": 37,
+   "lofo_error_after": 36,
    "missed_growth": {
     "keepers_rejected": 1,
     "forward_r_per_trade_forgone": 0.125303
@@ -66,8 +66,8 @@
    "after": 0.0,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 15,
-   "lofo_error_after": 15,
+   "lofo_error_before": 37,
+   "lofo_error_after": 37,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -76,8 +76,8 @@
    "after": 0.0,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 15,
-   "lofo_error_after": 15,
+   "lofo_error_before": 37,
+   "lofo_error_after": 54,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -86,8 +86,8 @@
    "after": 0.0,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 15,
-   "lofo_error_after": 25,
+   "lofo_error_before": 37,
+   "lofo_error_after": 53,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -96,20 +96,23 @@
    "after": 0.0,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 15,
+   "lofo_error_before": 37,
    "lofo_error_after": 50,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
   "expected_value": {
    "before": 0.0,
-   "after": 0.0,
-   "move": "NONE",
+   "after": 0.1131,
+   "move": "TIGHTEN",
    "direction": "higher",
-   "lofo_error_before": 15,
-   "lofo_error_after": 27,
-   "missed_growth": null,
-   "why": "no candidate bar beats today's leave-one-family-out"
+   "lofo_error_before": 37,
+   "lofo_error_after": 30,
+   "missed_growth": {
+    "keepers_rejected": 9,
+    "forward_r_per_trade_forgone": 1.022892
+   },
+   "why": null
   }
  },
  "priors": {
@@ -125,13 +128,13 @@
    "why": "held unchanged this week as a control"
   },
   "formula": {
-   "prior_before": null,
-   "prior": 0.7236,
+   "prior_before": 0.7236,
+   "prior": 0.4985,
    "published": true,
    "status": "PUBLISHED",
-   "n_clocks": 53,
-   "forward_error_before": 0.025969,
-   "forward_error_after": 0.025245,
+   "n_clocks": 75,
+   "forward_error_before": 0.027193,
+   "forward_error_after": 0.026957,
    "control": false,
    "why": null
   },
@@ -147,13 +150,13 @@
    "why": "1 matured clock(s) < 2"
   },
   "session_range_breakout": {
-   "prior_before": 0.5716,
-   "prior": 0.6351,
+   "prior_before": 0.6351,
+   "prior": 0.5076,
    "published": true,
    "status": "PUBLISHED",
    "n_clocks": 2,
-   "forward_error_before": 0.000456,
-   "forward_error_after": 0.001005,
+   "forward_error_before": 0.000759,
+   "forward_error_after": 0.000337,
    "control": false,
    "why": null
   },
@@ -3564,6 +3567,13 @@
    "family": "triangle",
    "status": "PROVISIONAL",
    "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
+  },
+  {
+   "cert_id": "external.CHFJPY.triangle.p=2230cb4ed303e97e",
+   "clock": "CHFJPY.triangle.asia#conditioner=alt:cz_season_CHFJPY:season_pct:gt:0.5_leg_b_symbol=USDCHF_leg_c_symbol=USDJPY_representation=seasonality_session=asia_sign_b=-1_sign_c=1",
+   "family": "triangle",
+   "status": "PROVISIONAL",
+   "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
   }
  ],
  "provisional_families": [
@@ -4014,6 +4024,15 @@
    "published": {
     "formula": 0.7236,
     "session_range_breakout": 0.6351
+   },
+   "reverted": []
+  },
+  {
+   "build_id": "feb7331095dc3868",
+   "at": "2026-12-19T18:16:52+00:00",
+   "published": {
+    "formula": 0.4985,
+    "session_range_breakout": 0.5076
    },
    "reverted": []
   }
