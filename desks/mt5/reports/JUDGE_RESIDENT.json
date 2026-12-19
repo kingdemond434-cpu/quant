@@ -17,7 +17,7 @@
  "uptime_s": 204974.9,
  "last_sweep_ended_utc": "2026-12-19T17:35:29+00:00",
  "backoff_s": 15,
- "heartbeat_utc": "2026-12-19T20:43:17+00:00",
+ "heartbeat_utc": "2026-12-19T20:50:18+00:00",
  "sweep_phase": {
   "pid": 10312,
   "sweep_started_utc": "2026-12-19T17:36:56+00:00",
@@ -336,42 +336,42 @@
      "process": {}
     },
     "merge_and_publish": {
-     "samples": 121,
+     "samples": 157,
      "top": [
       {
        "stack": "bootstrap.py:stationary_block_indices:36 < cell_tests.py:_boot_weights:41 < cell_tests.py:cell_spa:62 < external_gauntlet.py:run_gauntlet:4357 < external_gauntlet.py:main:5263 < external_gauntlet.py:run_sharded:6690",
-       "n": 58,
-       "share": 0.479
+       "n": 71,
+       "share": 0.452
       },
       {
        "stack": "cell_tests.py:_boot_weights:42 < cell_tests.py:cell_spa:62 < external_gauntlet.py:run_gauntlet:4357 < external_gauntlet.py:main:5263 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654",
-       "n": 14,
-       "share": 0.116
+       "n": 23,
+       "share": 0.146
       },
       {
        "stack": "bootstrap.py:stationary_block_indices:34 < cell_tests.py:_boot_weights:41 < cell_tests.py:cell_spa:62 < external_gauntlet.py:run_gauntlet:4357 < external_gauntlet.py:main:5263 < external_gauntlet.py:run_sharded:6690",
-       "n": 11,
-       "share": 0.091
+       "n": 19,
+       "share": 0.121
       },
       {
        "stack": "cell_tests.py:cell_spa:62 < external_gauntlet.py:run_gauntlet:4357 < external_gauntlet.py:main:5263 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
        "n": 5,
-       "share": 0.041
+       "share": 0.032
       },
       {
        "stack": "_methods.py:_clip:113 < fromnumeric.py:_wrapfunc:54 < fromnumeric.py:clip:2334 < cell_tests.py:_boot_weights:42 < cell_tests.py:cell_spa:62 < external_gauntlet.py:run_gauntlet:4357",
-       "n": 3,
+       "n": 4,
        "share": 0.025
       }
      ],
      "process": {
-      "cpu_s": 650.3,
-      "page_faults": 4951069.0,
-      "read_bytes": 142405464.0,
-      "write_bytes": 433338228.0,
-      "sampled_s": 1200.0,
+      "cpu_s": 790.2,
+      "page_faults": 5893269.0,
+      "read_bytes": 149798029.0,
+      "write_bytes": 433435362.0,
+      "sampled_s": 1560.0,
       "rss_mb_max": 13836.3,
-      "cpu_share_of_wall": 0.542
+      "cpu_share_of_wall": 0.507
      }
     },
     "merge_and_publish#workers": {
