@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-19T15:38:33.442569+00:00",
+ "generated_at": "2026-12-19T15:59:49.854609+00:00",
  "source": "signal_combiner",
  "status": "OK",
  "n_targets": 71,
  "n_groups": 355,
- "n_combined": 242,
+ "n_combined": 243,
  "n_cost_blocked": 49,
  "n_proposed": 18,
  "by_status": {
-  "COMBINED": 242,
-  "NO_WEIGHTS": 64,
+  "COMBINED": 243,
+  "NO_WEIGHTS": 63,
   "COST_BLOCKED": 49
  },
  "not_proposed_because": {
-  "n_full<30": 34,
+  "n_full<30": 35,
   "no dE[log W] over the best single member": 19,
   "holdout fold net <= 0": 74,
   "OOS net <= 0": 30,
@@ -21,9 +21,9 @@
   "inner-fold growth <= 0": 38
  },
  "selected_combiners": {
-  "ridge_1n": 56,
+  "ridge_1n": 59,
   "hrp": 78,
-  "enet": 44,
+  "enet": 42,
   "ic_weight": 29,
   "equal": 24,
   "mincorr": 11
@@ -43,60 +43,60 @@
   "population": 24,
   "top_configs": [
    {
-    "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 1975,
-    "score": 0.82071,
-    "g_inner_sum": -296.412845,
-    "selected": 68
-   },
-   {
     "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 1975,
-    "score": 0.76423,
+    "n": 1980,
+    "score": 0.83386,
     "g_inner_sum": -2007.82913,
     "selected": 107
    },
    {
+    "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 1980,
+    "score": 0.82457,
+    "g_inner_sum": -296.420608,
+    "selected": 68
+   },
+   {
+    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 148.4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
+    "n": 1980,
+    "score": 0.77648,
+    "g_inner_sum": -860.94039,
+    "selected": 30
+   },
+   {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 1975,
-    "score": 0.70852,
+    "n": 1980,
+    "score": 0.76536,
     "g_inner_sum": -764.249251,
     "selected": 25
    },
    {
     "key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
-    "n": 1975,
-    "score": 0.69998,
-    "g_inner_sum": -267.9258,
+    "n": 1980,
+    "score": 0.73547,
+    "g_inner_sum": -267.933563,
     "selected": 141
    },
    {
-    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 148.4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 1975,
-    "score": 0.69719,
-    "g_inner_sum": -860.94039,
-    "selected": 30
+    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 115.6, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 1980,
+    "score": 0.67597,
+    "g_inner_sum": -875.216463,
+    "selected": 1
    },
    {
     "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 16, \"m\": 1.75, \"tilt\": 0.0}",
-    "n": 1975,
-    "score": 0.64149,
+    "n": 1980,
+    "score": 0.65457,
     "g_inner_sum": -616.500836,
     "selected": 65
    },
    {
-    "key": "{\"comb\": \"equal\", \"hold\": 24, \"kmax\": 16, \"m\": 1.25, \"tilt\": 0.0}",
-    "n": 1975,
-    "score": 0.63021,
-    "g_inner_sum": -470.913159,
-    "selected": 16
-   },
-   {
-    "key": "{\"comb\": \"hrp\", \"hold\": 12, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2350,
-    "score": 0.62816,
-    "g_inner_sum": -1124.767171,
-    "selected": 91
+    "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 1980,
+    "score": 0.6388,
+    "g_inner_sum": -57693.154134,
+    "selected": 46
    }
   ],
   "last_evolution": {
@@ -21399,22 +21399,22 @@
   "docket_scan": {
    "status": "BUDGET_EXHAUSTED",
    "found": 0,
-   "rows": 39936,
+   "rows": 78336,
    "vintage": "1797540856:6385257924",
-   "offset": 4666892360
+   "offset": 4800369277
   },
   "ledger_cursor": 1053555364,
   "ledger_size": 1053555364,
-  "seconds": 950.7
+  "seconds": 302.3
  },
  "resident": {
   "pid": 36288,
   "started_at": "2026-12-19T13:35:16.166765+00:00",
-  "steps": 1,
+  "steps": 2,
   "proposed_this_process": 0,
   "priority": "BELOW_NORMAL",
   "duty": {
-   "busy_s": 7397.3,
+   "busy_s": 8516.5,
    "idle_s": 0.0,
    "duty_lifetime": 1.0,
    "duty_last_hour": 1.0,
