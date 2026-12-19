@@ -202404,7 +202404,7 @@
       "current_standby_reason_at": "2026-12-18T18:58:23+00:00",
       "excluded_at": "2026-12-19T09:32:39+00:00",
       "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (ValueError: EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=6_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0: cannot"
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=6_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -459684,7 +459684,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "excluded_at": "2026-12-19T08:31:34+00:00",
       "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (ValueError: EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0: cannot r"
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "EURCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['sum', 'spread', 3], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -574898,7 +574898,9 @@
       "current_standby_reason_at": "2026-12-19T15:02:11+00:00",
       "cell_id": "XAGEUR@M30.clock_transition.p=34f02dc232b6455d",
       "cert_key": "external.XAGEUR@M30.clock_transition.p=34f02dc232b6455d",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "XAUEUR.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=ny_open_stamp_hour=1",
@@ -574941,7 +574943,9 @@
       "current_standby_reason_at": "2026-12-19T15:02:11+00:00",
       "cell_id": "XAUEUR@M30.clock_transition.p=5ec121d1bc4bf701",
       "cert_key": "external.XAUEUR@M30.clock_transition.p=5ec121d1bc4bf701",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "XAGUSD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1",
@@ -574984,7 +574988,9 @@
       "current_standby_reason_at": "2026-12-19T15:02:11+00:00",
       "cell_id": "XAGUSD@M30.clock_transition.p=0277dfd8ff00ed26",
       "cert_key": "external.XAGUSD@M30.clock_transition.p=0277dfd8ff00ed26",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "XAGEUR.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=afternoon_stamp_hour=1",
@@ -575027,7 +575033,9 @@
       "current_standby_reason_at": "2026-12-19T15:02:11+00:00",
       "cell_id": "XAGEUR@M30.clock_transition.p=f884c16dd7ad1216",
       "cert_key": "external.XAGEUR@M30.clock_transition.p=f884c16dd7ad1216",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "USDCHF.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1",
@@ -575070,7 +575078,9 @@
       "current_standby_reason_at": "2026-12-19T15:02:11+00:00",
       "cell_id": "USDCHF@M30.clock_transition.p=44aacac8f6ce9413",
       "cert_key": "external.USDCHF@M30.clock_transition.p=44aacac8f6ce9413",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "XAGEUR.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1",
@@ -575113,7 +575123,9 @@
       "current_standby_reason_at": "2026-12-19T15:02:11+00:00",
       "cell_id": "XAGEUR@M30.clock_transition.p=0277dfd8ff00ed26",
       "cert_key": "external.XAGEUR@M30.clock_transition.p=0277dfd8ff00ed26",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "USDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_side=1_stamp_hour=1",
@@ -575156,7 +575168,9 @@
       "current_standby_reason_at": "2026-12-19T15:02:11+00:00",
       "cell_id": "USDCHF@M15.clock_transition.p=1a9684f9dc95e468",
       "cert_key": "external.USDCHF@M15.clock_transition.p=1a9684f9dc95e468",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "XAUUSD.asia@M30#rr=1.5",
@@ -575193,7 +575207,9 @@
       "current_standby_reason_at": "2026-12-19T15:02:11+00:00",
       "cell_id": null,
       "cert_key": null,
-      "cell_id_how": "unresolved: no certificate in the survivor store answers to this row"
+      "cell_id_how": "unresolved: no certificate in the survivor store answers to this row",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "XAUUSD.asia@M30#wait_bars=8",
@@ -575230,7 +575246,9 @@
       "current_standby_reason_at": "2026-12-19T15:02:11+00:00",
       "cell_id": null,
       "cert_key": null,
-      "cell_id_how": "unresolved: no certificate in the survivor store answers to this row"
+      "cell_id_how": "unresolved: no certificate in the survivor store answers to this row",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     },
     {
       "name": "XAUUSD.asia@M30#rr=2.5_wait_bars=8",
@@ -575267,7 +575285,9 @@
       "current_standby_reason_at": "2026-12-19T15:02:11+00:00",
       "cell_id": null,
       "cert_key": null,
-      "cell_id_how": "unresolved: no certificate in the survivor store answers to this row"
+      "cell_id_how": "unresolved: no certificate in the survivor store answers to this row",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     }
   ]
 }

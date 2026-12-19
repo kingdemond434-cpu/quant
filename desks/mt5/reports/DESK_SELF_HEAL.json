@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T12:57:46+00:00",
+ "at": "2026-12-19T15:19:29+00:00",
  "status": "DEGRADED",
  "applied": true,
  "findings": [
@@ -12,7 +12,7 @@
   {
    "check": "shadow",
    "ok": true,
-   "detail": "598 sleeve(s) accruing, 1 missing, ENROLMENT_GAP",
+   "detail": "673 sleeve(s) accruing, 1 missing, ENROLMENT_GAP",
    "fixable": false
   },
   {
@@ -30,7 +30,7 @@
   {
    "check": "export",
    "ok": false,
-   "detail": "last written 9.0d ago against a daily export",
+   "detail": "last written 9.1d ago against a daily export",
    "fixable": true
   },
   {
@@ -42,7 +42,7 @@
   {
    "check": "disk",
    "ok": true,
-   "detail": "256.3GB free (floor 5GB)",
+   "detail": "264.0GB free (floor 5GB)",
    "fixable": false
   },
   {
@@ -54,19 +54,19 @@
   {
    "check": "judge stall",
    "ok": false,
-   "detail": "first_verdicts_low: 20,946 cells got their first verdict in the last 24h (floor 100,000)",
+   "detail": "first_verdicts_low: 19,223 cells got their first verdict in the last 24h (floor 100,000); cores_idle: judge tree at 2.04 cores (others 12.37) with a docket pending (resident SWEEPING, queue depth 3666772); floor 4; under the floor on every reading for 2.1h (limi",
    "fixable": false
   },
   {
    "check": "tape",
    "ok": false,
-   "detail": "1 tape(s) RED: the terminal link is up and the recorder reports no pause: it is not running or not advancing -- read desks/mt5/logs/MT5-TickRecorder.log",
-   "fixable": true
+   "detail": "TAPE_FRESHNESS.json itself is 4.4h old: the freshness check (MT5-TickIntegrity) is not running",
+   "fixable": false
   },
   {
    "check": "deepening_lock",
    "ok": false,
-   "detail": "LOCK_HUNG: deepening lock held 191957s by pid 3248 (alive), > 4x the 2100s run budget: one run that never ends starves every lane",
+   "detail": "LOCK_HUNG: deepening lock held 200460s by pid 3248 (alive), > 4x the 2100s run budget: one run that never ends starves every lane",
    "fixable": false
   },
   {
@@ -78,25 +78,25 @@
   {
    "check": "judge throughput",
    "ok": false,
-   "detail": "first verdicts/day 20,946; last verdict 1.3h ago; floor 100,000/day",
+   "detail": "first verdicts/day 19,223; last verdict 3.1h ago; floor 100,000/day",
    "fixable": true
   },
   {
    "check": "llm throughput",
    "ok": true,
-   "detail": "282 completions by 11:32Z against a pace of 322 (670/day); waste 0.0844",
+   "detail": "335 completions by 14:15Z against a pace of 398 (670/day); waste 0.0",
    "fixable": false
   },
   {
    "check": "moneypath allocator",
    "ok": true,
-   "detail": "book 0.3h old (limit 2.0h)",
+   "detail": "book 0.8h old (limit 2.0h)",
    "fixable": false
   },
   {
    "check": "moneypath gateway",
    "ok": true,
-   "detail": "reading -0min old",
+   "detail": "reading 0min old",
    "fixable": false
   },
   {
@@ -108,157 +108,157 @@
   {
    "check": "lane cn model ensemble",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/CN_MODEL_ENSEMBLE.json is 13.1h old (limit 1.5h)",
+   "detail": "idle: desks/mt5/reports/CN_MODEL_ENSEMBLE.json is 15.4h old (limit 1.5h)",
    "fixable": true
   },
   {
    "check": "lane deepseek research",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/DEEPSEEK_RESEARCH.json is 15.2h old (limit 1.5h)",
+   "detail": "idle: desks/mt5/reports/DEEPSEEK_RESEARCH.json is 17.6h old (limit 1.5h)",
    "fixable": true
   },
   {
    "check": "lane llm budget census",
    "ok": true,
-   "detail": "1.4h old (limit 1.5h)",
+   "detail": "1.1h old (limit 1.5h)",
    "fixable": false
   },
   {
    "check": "lane judging throughput",
    "ok": true,
-   "detail": "0.9h old (limit 1.5h)",
+   "detail": "0.3h old (limit 1.5h)",
    "fixable": false
   },
   {
    "check": "lane deepening queue",
    "ok": true,
-   "detail": "0.2h old (limit 1.0h)",
+   "detail": "0.1h old (limit 1.0h)",
    "fixable": false
   },
   {
    "check": "lane forest frontier",
    "ok": true,
-   "detail": "0.1h old (limit 3.0h)",
+   "detail": "-0.0h old (limit 3.0h)",
    "fixable": false
   },
   {
    "check": "lane forest africa",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/FOREST_AFRICA.json is 44.0h old (limit 2.0h)",
+   "detail": "idle: desks/mt5/reports/FOREST_AFRICA.json is 46.4h old (limit 2.0h)",
    "fixable": true
   },
   {
    "check": "lane forest asean",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/FOREST_ASEAN.json is 22.9h old (limit 2.0h)",
+   "detail": "idle: desks/mt5/reports/FOREST_ASEAN.json is 25.2h old (limit 2.0h)",
    "fixable": true
   },
   {
    "check": "lane forest china",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/FOREST_CHINA.json is 20.3h old (limit 2.0h)",
+   "detail": "idle: desks/mt5/reports/FOREST_CHINA.json is 22.7h old (limit 2.0h)",
    "fixable": true
   },
   {
    "check": "lane forest europe",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/FOREST_EUROPE.json is 54.2h old (limit 2.0h)",
+   "detail": "idle: desks/mt5/reports/FOREST_EUROPE.json is 56.6h old (limit 2.0h)",
    "fixable": true
   },
   {
    "check": "lane forest korea",
-   "ok": false,
-   "detail": "idle: desks/mt5/reports/FOREST_KOREA.json is 75.9h old (limit 2.0h)",
-   "fixable": true
+   "ok": true,
+   "detail": "1.4h old (limit 2.0h)",
+   "fixable": false
   },
   {
    "check": "lane forest latam",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/FOREST_LATAM.json is 14.3h old (limit 2.0h)",
+   "detail": "idle: desks/mt5/reports/FOREST_LATAM.json is 16.7h old (limit 2.0h)",
    "fixable": true
   },
   {
    "check": "lane forest mena",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/FOREST_MENA.json is 24.3h old (limit 2.0h)",
+   "detail": "idle: desks/mt5/reports/FOREST_MENA.json is 26.7h old (limit 2.0h)",
    "fixable": true
   },
   {
    "check": "lane forest oceania",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/FOREST_OCEANIA.json is 69.6h old (limit 2.0h)",
+   "detail": "idle: desks/mt5/reports/FOREST_OCEANIA.json is 72.0h old (limit 2.0h)",
    "fixable": true
   },
   {
    "check": "lane forest russia cis",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/FOREST_RUSSIA_CIS.json is 53.0h old (limit 2.0h)",
+   "detail": "idle: desks/mt5/reports/FOREST_RUSSIA_CIS.json is 55.4h old (limit 2.0h)",
    "fixable": true
   },
   {
    "check": "lane axis ingest",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/AXIS_INGEST.json is 160.0h old (limit 3.0h)",
+   "detail": "idle: desks/mt5/reports/AXIS_INGEST.json is 162.4h old (limit 3.0h)",
    "fixable": true
   },
   {
    "check": "lane ceo docket",
    "ok": true,
-   "detail": "0.0h old (limit 3.0h)",
+   "detail": "-0.0h old (limit 3.0h)",
    "fixable": false
   },
   {
    "check": "lane moat swarms",
    "ok": true,
-   "detail": "0.5h old (limit 1.0h)",
+   "detail": "0.1h old (limit 1.0h)",
    "fixable": false
   },
   {
    "check": "lane moat capture",
    "ok": true,
-   "detail": "0.5h old (limit 2.0h)",
+   "detail": "0.3h old (limit 2.0h)",
    "fixable": false
   },
   {
    "check": "lane universal gate",
    "ok": true,
-   "detail": "0.8h old (limit 3.0h)",
+   "detail": "0.2h old (limit 3.0h)",
    "fixable": false
   },
   {
    "check": "lane shadow discovery",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/SHADOW_DISCOVERY.json is 86.1h old (limit 3.0h)",
+   "detail": "idle: desks/mt5/reports/SHADOW_DISCOVERY.json is 88.5h old (limit 3.0h)",
    "fixable": true
   },
   {
    "check": "lane video cells",
    "ok": true,
-   "detail": "0.9h old (limit 3.0h)",
+   "detail": "0.2h old (limit 3.0h)",
    "fixable": false
   },
   {
    "check": "lane independence intake",
    "ok": true,
-   "detail": "0.2h old (limit 1.0h)",
+   "detail": "0.4h old (limit 1.0h)",
    "fixable": false
   },
   {
    "check": "lane state vector",
    "ok": false,
-   "detail": "idle: desks/mt5/data/state_vector.json is 54.0h old (limit 2.0h)",
+   "detail": "idle: desks/mt5/data/state_vector.json is 56.4h old (limit 2.0h)",
    "fixable": true
   },
   {
    "check": "lane scientist tournament",
    "ok": true,
-   "detail": "11.3h old (limit 26.0h)",
+   "detail": "13.7h old (limit 26.0h)",
    "fixable": false
   },
   {
    "check": "lane merge docket",
    "ok": false,
-   "detail": "idle: desks/mt5/data/hypotheses/external_survivors.json is 40.1h old (limit 3.0h)",
+   "detail": "idle: desks/mt5/data/hypotheses/external_survivors.json is 42.4h old (limit 3.0h)",
    "fixable": true
   },
   {
@@ -268,135 +268,603 @@
    "fixable": false
   },
   {
+   "check": "board MT5-AsiaMarkets",
+   "ok": false,
+   "detail": "FAILING: generic failure (the script itself returned 1)",
+   "fixable": true
+  },
+  {
+   "check": "board MT5-CostState",
+   "ok": false,
+   "detail": "FAILING: generic failure (the script itself returned 1)",
+   "fixable": true
+  },
+  {
+   "check": "board MT5-DashboardFence",
+   "ok": false,
+   "detail": "FAILING: generic failure (the script itself returned 1)",
+   "fixable": true
+  },
+  {
+   "check": "board MT5-Deepening",
+   "ok": false,
+   "detail": "FAILING: generic failure (the script itself returned 1)",
+   "fixable": true
+  },
+  {
+   "check": "board MT5-DeskState",
+   "ok": false,
+   "detail": "FAILING: generic failure (the script itself returned 1)",
+   "fixable": true
+  },
+  {
+   "check": "board MT5-Forest-Africa",
+   "ok": false,
+   "detail": "FAILING: generic failure (the script itself returned 1)",
+   "fixable": true
+  },
+  {
+   "check": "board MT5-Forest-Europe",
+   "ok": false,
+   "detail": "FAILING: generic failure (the script itself returned 1)",
+   "fixable": true
+  },
+  {
+   "check": "board MT5-Forest-Korea",
+   "ok": false,
+   "detail": "FAILING: generic failure (the script itself returned 1)",
+   "fixable": true
+  },
+  {
+   "check": "board MT5-Forest-Mena",
+   "ok": false,
+   "detail": "FAILING: generic failure (the script itself returned 1)",
+   "fixable": true
+  },
+  {
+   "check": "board MT5-Forest-Oceania",
+   "ok": false,
+   "detail": "FAILING: generic failure (the script itself returned 1)",
+   "fixable": true
+  },
+  {
+   "check": "board MT5-Forest-RussiaCis",
+   "ok": false,
+   "detail": "FAILING: generic failure (the script itself returned 1)",
+   "fixable": true
+  },
+  {
+   "check": "board MT5-GateAttest",
+   "ok": false,
+   "detail": "FAILING: generic failure (the script itself returned 1)",
+   "fixable": true
+  },
+  {
+   "check": "board MT5-LawGate",
+   "ok": false,
+   "detail": "FAILING: generic failure (the script itself returned 1)",
+   "fixable": true
+  },
+  {
+   "check": "board MT5-MoatSilver",
+   "ok": false,
+   "detail": "FAILING: exit code 4294967295",
+   "fixable": true
+  },
+  {
+   "check": "board MT5-PushBacklog",
+   "ok": false,
+   "detail": "FAILING: generic failure (the script itself returned 1)",
+   "fixable": true
+  },
+  {
+   "check": "moneypath board Quant-BreadthLLMQueue",
+   "ok": false,
+   "detail": "FAILING: generic failure (the script itself returned 1)",
+   "fixable": false
+  },
+  {
+   "check": "moneypath board Quant-ComponentSweeper",
+   "ok": false,
+   "detail": "FAILING: generic failure (the script itself returned 1)",
+   "fixable": false
+  },
+  {
+   "check": "moneypath board Quant-ResearchFeeds",
+   "ok": false,
+   "detail": "FAILING: terminated by the scheduler (time limit or Stop)",
+   "fixable": false
+  },
+  {
+   "check": "moneypath board Quant-SignTrain",
+   "ok": false,
+   "detail": "FAILING: generic failure (the script itself returned 1)",
+   "fixable": false
+  },
+  {
+   "check": "moneypath board Quant-WorkflowGate",
+   "ok": false,
+   "detail": "FAILING: exit code 3",
+   "fixable": false
+  },
+  {
+   "check": "moneypath board QuantLiveTreeUntracked",
+   "ok": false,
+   "detail": "FAILING: generic failure (the script itself returned 1)",
+   "fixable": false
+  },
+  {
    "check": "moneypath board MT5-AuditLane (research tree)",
    "ok": false,
-   "detail": "STALE: 4174 min old against a 180 min contract",
+   "detail": "STALE: 4322 min old against a 180 min contract",
    "fixable": false
   },
   {
    "check": "board MT5-AxisIngest",
    "ok": false,
-   "detail": "STALE: 9591 min old against a 1560 min contract",
+   "detail": "STALE_OUTPUT: 9739 min old against a 1560 min contract",
    "fixable": true
   },
   {
    "check": "board MT5-ConvertSwarm",
    "ok": false,
-   "detail": "STALE: 9836 min old against a 360 min contract",
+   "detail": "STALE: 9984 min old against a 360 min contract",
    "fixable": true
   },
   {
    "check": "board MT5-DeepSeek",
    "ok": false,
-   "detail": "STALE: 904 min old against a 180 min contract",
+   "detail": "STALE: 1052 min old against a 180 min contract",
    "fixable": true
   },
   {
    "check": "moneypath board MT5-Dept-Mathlab (coevolution)",
    "ok": false,
-   "detail": "STALE: 10993 min old against a 360 min contract",
+   "detail": "STALE: 11141 min old against a 360 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-Dept-Mathlab (expression factory)",
    "ok": false,
-   "detail": "STALE: 5338 min old against a 180 min contract",
+   "detail": "STALE: 5485 min old against a 180 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-Dept-Mathlab (math lab)",
    "ok": false,
-   "detail": "STALE: 1304 min old against a 180 min contract",
+   "detail": "STALE: 1452 min old against a 180 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-Dept-Mathlab (physics lab)",
    "ok": false,
-   "detail": "STALE: 10714 min old against a 180 min contract",
+   "detail": "STALE: 10862 min old against a 180 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-FrontierAudit (budget market)",
    "ok": false,
-   "detail": "STALE: 4306 min old against a 1560 min contract",
+   "detail": "STALE: 4454 min old against a 1560 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-FrontierAudit (formal invariants)",
    "ok": false,
-   "detail": "STALE: 3508 min old against a 1560 min contract",
+   "detail": "STALE: 3656 min old against a 1560 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-FrontierAudit (frontier map)",
    "ok": false,
-   "detail": "STALE: 10610 min old against a 1560 min contract",
+   "detail": "STALE: 10758 min old against a 1560 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-FrontierAudit (information value)",
    "ok": false,
-   "detail": "STALE: 2209 min old against a 1560 min contract",
+   "detail": "STALE: 2357 min old against a 1560 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-FrontierAudit (joint evolution)",
    "ok": false,
-   "detail": "STALE: 11129 min old against a 1560 min contract",
+   "detail": "STALE: 11277 min old against a 1560 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-FrontierAudit (modifier counterfactuals)",
    "ok": false,
-   "detail": "STALE: 3969 min old against a 1560 min contract",
+   "detail": "STALE: 4116 min old against a 1560 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-FrontierAudit (negative knowledge)",
    "ok": false,
-   "detail": "STALE: 16105 min old against a 1560 min contract",
+   "detail": "STALE: 16253 min old against a 1560 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-Hourly (source breadth floor)",
    "ok": false,
-   "detail": "STALE: 983 min old against a 360 min contract",
+   "detail": "STALE: 1131 min old against a 360 min contract",
+   "fixable": false
+  },
+  {
+   "check": "moneypath board MT5-Hourly (swarm producer)",
+   "ok": false,
+   "detail": "STALE: 495 min old against a 360 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-HourlyCore (effective breadth)",
    "ok": false,
-   "detail": "STALE: 221 min old against a 180 min contract",
+   "detail": "STALE: 369 min old against a 180 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-HourlyCore (forward session mix)",
    "ok": false,
-   "detail": "STALE: 224 min old against a 180 min contract",
+   "detail": "STALE: 372 min old against a 180 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-HourlyCore (free model routes)",
    "ok": false,
-   "detail": "STALE: 14238 min old against a 180 min contract",
+   "detail": "STALE: 14386 min old against a 180 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-HourlyCore (funnel)",
    "ok": false,
-   "detail": "STALE: 16349 min old against a 180 min contract",
+   "detail": "STALE: 16497 min old against a 180 min contract",
    "fixable": false
+  },
+  {
+   "check": "board MT5-LocalConvert",
+   "ok": false,
+   "detail": "STALE: 196 min old against a 180 min contract",
+   "fixable": true
   },
   {
    "check": "board MT5-ResearchSupervisor",
    "ok": false,
-   "detail": "STALE: 241 min old against a 60 min contract",
+   "detail": "STALE: 389 min old against a 60 min contract",
    "fixable": true
   },
   {
    "check": "moneypath board MT5-TickIntegrity",
    "ok": false,
-   "detail": "STALE: 16221 min old against a 360 min contract",
+   "detail": "STALE: 16369 min old against a 360 min contract",
+   "fixable": false
+  },
+  {
+   "check": "board Claude-RC-Door",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board Claude-RemoteControl-Admin",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-AllocatorEvolution",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "moneypath board MT5-ClockFixer",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-CoreScheduler",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Daily",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Dept-Data",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Dept-Execution",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Dept-Forward",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Dept-Intel",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Dept-Japan",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Dept-Macro",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Dept-Meta",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Dept-Regions",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Dept-Rest",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Dept-Validate",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-E8-AllocatorQuick",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-IndependenceIntake",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-LocalDashboard",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-MoatRecorder-Watchdog",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-ProducerCensus",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-SignalCombiner",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-SourceCiv",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-TierS",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board Quant-CpuBudgets",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board Quant-DataBackfill",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board Quant-IoPriority",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board Quant-JobSupervisor",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board Quant-OpsBrain",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board Quant-OptionsFlow",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board Quant-RiskEngine",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board Quant-SixHourBuilder",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board Quant-SwarmSupervisor",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board QuantForge-CI",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board QuantForge-Loop",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board QuantForge-Pin",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-AllocatorFast",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Dept-Mathlab",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Forest-Asean",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Forest-China",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Forest-GlobalData",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Forest-GlobalLayers",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Forest-Latam",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Forest-NorthAmerica",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Forest-SouthAsia",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-FrontierAudit",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Gauntlet",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Hourly",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-IdentityHealer",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-MoatMiner",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-ResearchReports",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Shadow",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK",
+   "fixable": false
+  },
+  {
+   "check": "moneypath board MT5-TickRecorder",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK",
+   "fixable": false
+  },
+  {
+   "check": "board MT5-Universe",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK",
+   "fixable": false
+  },
+  {
+   "check": "board Quant-SideChannelMiners",
+   "ok": false,
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK",
    "fixable": false
   },
   {
@@ -413,14 +881,14 @@
   },
   {
    "check": "invariant I3",
-   "ok": true,
-   "detail": "no task reports OK while its output is stale: holds",
+   "ok": false,
+   "detail": "no task reports OK while its output is stale: VIOLATED by MT5-AxisIngest",
    "fixable": false
   },
   {
    "check": "invariant I4",
    "ok": false,
-   "detail": "cleared code reaches the box within 6h: running e30b56395, seal 14.571h old, ok=True (running e30b563950c2 is the sealed code 74532554b5ad plus seal/state commits only (99330 path(s)))",
+   "detail": "cleared code reaches the box within 6h: running 755e1acf7, seal 17.424h old, ok=True (running 755e1acf7189 is the sealed code 74532554b5ad plus seal/state commits only (99330 path(s)))",
    "fixable": false
   },
   {
@@ -432,19 +900,19 @@
   {
    "check": "invariant I6",
    "ok": false,
-   "detail": "the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.6% used (line 75%), days to the 80% recorder pause: None",
+   "detail": "the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.0% used (line 75%), days to the 80% recorder pause: None",
    "fixable": false
   },
   {
    "check": "invariant I7",
    "ok": false,
-   "detail": "RAM, CPU, MT5 terminals and LLM relay quotas stay inside their lines: terminals: live recorder(s) in a research priority class: moat_recorder pid 1364 NORMAL_PRIORITY_CLASS, moat_recorder pid 28248 NORMAL_PRIORITY_CLASS (MT5-LivePriority should hold them ABOVE_NORMAL)",
+   "detail": "RAM, CPU, MT5 terminals and LLM relay quotas stay inside their lines: terminals: live recorder(s) in a research priority class: moat_recorder pid 7884 NORMAL_PRIORITY_CLASS, moat_recorder pid 10136 NORMAL_PRIORITY_CLASS (MT5-LivePriority should hold them ABOVE_NORMAL)",
    "fixable": false
   },
   {
    "check": "invariant I8",
    "ok": false,
-   "detail": "every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: moat_recorder.py pid 1364 NORMAL_PRIORITY_CLASS, run_desk_self_heal.py pid 17644 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 28248 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: department_resident.py pid 444 NORMAL_PRIORI",
+   "detail": "every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: moat_recorder.py pid 7884 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 10136 NORMAL_PRIORITY_CLASS, run_desk_self_heal.py pid 11360 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: department_resident.py pid 444 NORMAL_PRIORI",
    "fixable": false
   }
  ],
@@ -456,10 +924,6 @@
   {
    "action": "run MT5-Gauntlet",
    "ok": false
-  },
-  {
-   "action": "run MT5-TickRecorder",
-   "ok": true
   },
   {
    "action": "run MT5-Gauntlet",
@@ -483,23 +947,19 @@
   },
   {
    "action": "run MT5-Forest-China",
-   "ok": false
+   "ok": true
   },
   {
    "action": "run MT5-Forest-Europe",
    "ok": false
   },
   {
-   "action": "run MT5-Forest-Korea",
+   "action": "run MT5-Forest-Latam",
    "ok": false
   },
   {
-   "action": "run MT5-Forest-Latam",
-   "ok": true
-  },
-  {
    "action": "run MT5-Forest-Mena",
-   "ok": true
+   "ok": false
   },
   {
    "action": "run MT5-Forest-Oceania",
@@ -526,6 +986,66 @@
    "ok": false
   },
   {
+   "action": "run MT5-AsiaMarkets",
+   "ok": true
+  },
+  {
+   "action": "run MT5-CostState",
+   "ok": true
+  },
+  {
+   "action": "run MT5-DashboardFence",
+   "ok": true
+  },
+  {
+   "action": "run MT5-Deepening",
+   "ok": true
+  },
+  {
+   "action": "run MT5-DeskState",
+   "ok": true
+  },
+  {
+   "action": "run MT5-Forest-Africa",
+   "ok": false
+  },
+  {
+   "action": "run MT5-Forest-Europe",
+   "ok": false
+  },
+  {
+   "action": "run MT5-Forest-Korea",
+   "ok": false
+  },
+  {
+   "action": "run MT5-Forest-Mena",
+   "ok": false
+  },
+  {
+   "action": "run MT5-Forest-Oceania",
+   "ok": false
+  },
+  {
+   "action": "run MT5-Forest-RussiaCis",
+   "ok": false
+  },
+  {
+   "action": "run MT5-GateAttest",
+   "ok": true
+  },
+  {
+   "action": "run MT5-LawGate",
+   "ok": true
+  },
+  {
+   "action": "run MT5-MoatSilver",
+   "ok": true
+  },
+  {
+   "action": "run MT5-PushBacklog",
+   "ok": true
+  },
+  {
    "action": "run MT5-AxisIngest",
    "ok": false
   },
@@ -538,6 +1058,10 @@
    "ok": false
   },
   {
+   "action": "run MT5-LocalConvert",
+   "ok": false
+  },
+  {
    "action": "run MT5-ResearchSupervisor",
    "ok": false
   }
@@ -545,11 +1069,15 @@
  "unrepaired": [
   {
    "check": "judge stall",
-   "detail": "first_verdicts_low: 20,946 cells got their first verdict in the last 24h (floor 100,000)"
+   "detail": "first_verdicts_low: 19,223 cells got their first verdict in the last 24h (floor 100,000); cores_idle: judge tree at 2.04 cores (others 12.37) with a docket pending (resident SWEEPING, queue depth 3666772); floor 4; under the floor on every reading for 2.1h (limi"
+  },
+  {
+   "check": "tape",
+   "detail": "TAPE_FRESHNESS.json itself is 4.4h old: the freshness check (MT5-TickIntegrity) is not running"
   },
   {
    "check": "deepening_lock",
-   "detail": "LOCK_HUNG: deepening lock held 191957s by pid 3248 (alive), > 4x the 2100s run budget: one run that never ends starves every lane"
+   "detail": "LOCK_HUNG: deepening lock held 200460s by pid 3248 (alive), > 4x the 2100s run budget: one run that never ends starves every lane"
   },
   {
    "check": "deep_forest_regions",
@@ -560,80 +1088,332 @@
    "detail": "NOT_SCHEDULED: this organ has a contract but no scheduled task on this box -- it cannot run at all"
   },
   {
+   "check": "moneypath board Quant-BreadthLLMQueue",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
+   "check": "moneypath board Quant-ComponentSweeper",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
+   "check": "moneypath board Quant-ResearchFeeds",
+   "detail": "FAILING: terminated by the scheduler (time limit or Stop)"
+  },
+  {
+   "check": "moneypath board Quant-SignTrain",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
+   "check": "moneypath board Quant-WorkflowGate",
+   "detail": "FAILING: exit code 3"
+  },
+  {
+   "check": "moneypath board QuantLiveTreeUntracked",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
    "check": "moneypath board MT5-AuditLane (research tree)",
-   "detail": "STALE: 4174 min old against a 180 min contract"
+   "detail": "STALE: 4322 min old against a 180 min contract"
   },
   {
    "check": "moneypath board MT5-Dept-Mathlab (coevolution)",
-   "detail": "STALE: 10993 min old against a 360 min contract"
+   "detail": "STALE: 11141 min old against a 360 min contract"
   },
   {
    "check": "moneypath board MT5-Dept-Mathlab (expression factory)",
-   "detail": "STALE: 5338 min old against a 180 min contract"
+   "detail": "STALE: 5485 min old against a 180 min contract"
   },
   {
    "check": "moneypath board MT5-Dept-Mathlab (math lab)",
-   "detail": "STALE: 1304 min old against a 180 min contract"
+   "detail": "STALE: 1452 min old against a 180 min contract"
   },
   {
    "check": "moneypath board MT5-Dept-Mathlab (physics lab)",
-   "detail": "STALE: 10714 min old against a 180 min contract"
+   "detail": "STALE: 10862 min old against a 180 min contract"
   },
   {
    "check": "moneypath board MT5-FrontierAudit (budget market)",
-   "detail": "STALE: 4306 min old against a 1560 min contract"
+   "detail": "STALE: 4454 min old against a 1560 min contract"
   },
   {
    "check": "moneypath board MT5-FrontierAudit (formal invariants)",
-   "detail": "STALE: 3508 min old against a 1560 min contract"
+   "detail": "STALE: 3656 min old against a 1560 min contract"
   },
   {
    "check": "moneypath board MT5-FrontierAudit (frontier map)",
-   "detail": "STALE: 10610 min old against a 1560 min contract"
+   "detail": "STALE: 10758 min old against a 1560 min contract"
   },
   {
    "check": "moneypath board MT5-FrontierAudit (information value)",
-   "detail": "STALE: 2209 min old against a 1560 min contract"
+   "detail": "STALE: 2357 min old against a 1560 min contract"
   },
   {
    "check": "moneypath board MT5-FrontierAudit (joint evolution)",
-   "detail": "STALE: 11129 min old against a 1560 min contract"
+   "detail": "STALE: 11277 min old against a 1560 min contract"
   },
   {
    "check": "moneypath board MT5-FrontierAudit (modifier counterfactuals)",
-   "detail": "STALE: 3969 min old against a 1560 min contract"
+   "detail": "STALE: 4116 min old against a 1560 min contract"
   },
   {
    "check": "moneypath board MT5-FrontierAudit (negative knowledge)",
-   "detail": "STALE: 16105 min old against a 1560 min contract"
+   "detail": "STALE: 16253 min old against a 1560 min contract"
   },
   {
    "check": "moneypath board MT5-Hourly (source breadth floor)",
-   "detail": "STALE: 983 min old against a 360 min contract"
+   "detail": "STALE: 1131 min old against a 360 min contract"
+  },
+  {
+   "check": "moneypath board MT5-Hourly (swarm producer)",
+   "detail": "STALE: 495 min old against a 360 min contract"
   },
   {
    "check": "moneypath board MT5-HourlyCore (effective breadth)",
-   "detail": "STALE: 221 min old against a 180 min contract"
+   "detail": "STALE: 369 min old against a 180 min contract"
   },
   {
    "check": "moneypath board MT5-HourlyCore (forward session mix)",
-   "detail": "STALE: 224 min old against a 180 min contract"
+   "detail": "STALE: 372 min old against a 180 min contract"
   },
   {
    "check": "moneypath board MT5-HourlyCore (free model routes)",
-   "detail": "STALE: 14238 min old against a 180 min contract"
+   "detail": "STALE: 14386 min old against a 180 min contract"
   },
   {
    "check": "moneypath board MT5-HourlyCore (funnel)",
-   "detail": "STALE: 16349 min old against a 180 min contract"
+   "detail": "STALE: 16497 min old against a 180 min contract"
   },
   {
    "check": "moneypath board MT5-TickIntegrity",
-   "detail": "STALE: 16221 min old against a 360 min contract"
+   "detail": "STALE: 16369 min old against a 360 min contract"
+  },
+  {
+   "check": "board Claude-RC-Door",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board Claude-RemoteControl-Admin",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-AllocatorEvolution",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "moneypath board MT5-ClockFixer",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-CoreScheduler",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-Daily",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-Dept-Data",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-Dept-Execution",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-Dept-Forward",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-Dept-Intel",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-Dept-Japan",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-Dept-Macro",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-Dept-Meta",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-Dept-Regions",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-Dept-Rest",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-Dept-Validate",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-E8-AllocatorQuick",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-IndependenceIntake",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-LocalDashboard",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-MoatRecorder-Watchdog",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-ProducerCensus",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-SignalCombiner",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-SourceCiv",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-TierS",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board Quant-CpuBudgets",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board Quant-DataBackfill",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board Quant-IoPriority",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board Quant-JobSupervisor",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board Quant-OpsBrain",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board Quant-OptionsFlow",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board Quant-RiskEngine",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board Quant-SixHourBuilder",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board Quant-SwarmSupervisor",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board QuantForge-CI",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board QuantForge-Loop",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board QuantForge-Pin",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "check": "board MT5-AllocatorFast",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "check": "board MT5-Dept-Mathlab",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "check": "board MT5-Forest-Asean",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "check": "board MT5-Forest-China",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "check": "board MT5-Forest-GlobalData",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "check": "board MT5-Forest-GlobalLayers",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "check": "board MT5-Forest-Latam",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "check": "board MT5-Forest-NorthAmerica",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "check": "board MT5-Forest-SouthAsia",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "check": "board MT5-FrontierAudit",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "check": "board MT5-Gauntlet",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "check": "board MT5-Hourly",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "check": "board MT5-IdentityHealer",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "check": "board MT5-MoatMiner",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "check": "board MT5-ResearchReports",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "check": "board MT5-Shadow",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "check": "moneypath board MT5-TickRecorder",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "check": "board MT5-Universe",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "check": "board Quant-SideChannelMiners",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "check": "invariant I3",
+   "detail": "no task reports OK while its output is stale: VIOLATED by MT5-AxisIngest"
   },
   {
    "check": "invariant I4",
-   "detail": "cleared code reaches the box within 6h: running e30b56395, seal 14.571h old, ok=True (running e30b563950c2 is the sealed code 74532554b5ad plus seal/state commits only (99330 path(s)))"
+   "detail": "cleared code reaches the box within 6h: running 755e1acf7, seal 17.424h old, ok=True (running 755e1acf7189 is the sealed code 74532554b5ad plus seal/state commits only (99330 path(s)))"
   },
   {
    "check": "invariant I5",
@@ -641,15 +1421,15 @@
   },
   {
    "check": "invariant I6",
-   "detail": "the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.6% used (line 75%), days to the 80% recorder pause: None"
+   "detail": "the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.0% used (line 75%), days to the 80% recorder pause: None"
   },
   {
    "check": "invariant I7",
-   "detail": "RAM, CPU, MT5 terminals and LLM relay quotas stay inside their lines: terminals: live recorder(s) in a research priority class: moat_recorder pid 1364 NORMAL_PRIORITY_CLASS, moat_recorder pid 28248 NORMAL_PRIORITY_CLASS (MT5-LivePriority should hold them ABOVE_NORMAL)"
+   "detail": "RAM, CPU, MT5 terminals and LLM relay quotas stay inside their lines: terminals: live recorder(s) in a research priority class: moat_recorder pid 7884 NORMAL_PRIORITY_CLASS, moat_recorder pid 10136 NORMAL_PRIORITY_CLASS (MT5-LivePriority should hold them ABOVE_NORMAL)"
   },
   {
    "check": "invariant I8",
-   "detail": "every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: moat_recorder.py pid 1364 NORMAL_PRIORITY_CLASS, run_desk_self_heal.py pid 17644 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 28248 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: department_resident.py pid 444 NORMAL_PRIORI"
+   "detail": "every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: moat_recorder.py pid 7884 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 10136 NORMAL_PRIORITY_CLASS, run_desk_self_heal.py pid 11360 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: department_resident.py pid 444 NORMAL_PRIORI"
   }
  ],
  "bounded": [
@@ -682,16 +1462,16 @@
    "why": "MT5-Forest-Asean re-run 4x in 24h (cap 4)"
   },
   {
-   "task": "MT5-Forest-China",
-   "why": "MT5-Forest-China re-run 4x in 24h (cap 4)"
-  },
-  {
    "task": "MT5-Forest-Europe",
    "why": "MT5-Forest-Europe re-run 4x in 24h (cap 4)"
   },
   {
-   "task": "MT5-Forest-Korea",
-   "why": "MT5-Forest-Korea re-run 4x in 24h (cap 4)"
+   "task": "MT5-Forest-Latam",
+   "why": "MT5-Forest-Latam re-run 4x in 24h (cap 4)"
+  },
+  {
+   "task": "MT5-Forest-Mena",
+   "why": "MT5-Forest-Mena re-run 4x in 24h (cap 4)"
   },
   {
    "task": "MT5-Forest-Oceania",
@@ -718,6 +1498,30 @@
    "why": "MT5-MergeDocket re-run 4x in 24h (cap 4)"
   },
   {
+   "task": "MT5-Forest-Africa",
+   "why": "MT5-Forest-Africa re-run 4x in 24h (cap 4)"
+  },
+  {
+   "task": "MT5-Forest-Europe",
+   "why": "MT5-Forest-Europe re-run 4x in 24h (cap 4)"
+  },
+  {
+   "task": "MT5-Forest-Korea",
+   "why": "MT5-Forest-Korea re-run 4x in 24h (cap 4)"
+  },
+  {
+   "task": "MT5-Forest-Mena",
+   "why": "MT5-Forest-Mena re-run 4x in 24h (cap 4)"
+  },
+  {
+   "task": "MT5-Forest-Oceania",
+   "why": "MT5-Forest-Oceania re-run 4x in 24h (cap 4)"
+  },
+  {
+   "task": "MT5-Forest-RussiaCis",
+   "why": "MT5-Forest-RussiaCis re-run 4x in 24h (cap 4)"
+  },
+  {
    "task": "MT5-AxisIngest",
    "why": "MT5-AxisIngest re-run 4x in 24h (cap 4)"
   },
@@ -730,13 +1534,23 @@
    "why": "MT5-DeepSeek re-run 4x in 24h (cap 4)"
   },
   {
+   "task": "MT5-LocalConvert",
+   "why": "MT5-LocalConvert re-run 4x in 24h (cap 4)"
+  },
+  {
    "task": "MT5-ResearchSupervisor",
    "why": "MT5-ResearchSupervisor re-run 4x in 24h (cap 4)"
   }
  ],
  "deferred_to_next_pass": [],
  "headroom_skipped": null,
- "ended": [],
+ "ended": [
+  {
+   "task": "MT5-Forest-China",
+   "at": "2026-12-19T15:19:29+00:00",
+   "ended": true
+  }
+ ],
  "reaped": [],
  "bounds": {
   "min_gap_s": 7200,
@@ -745,15 +1559,17 @@
  "boundary": "research evidence producers may be re-run; promotion, capital, gates, deadman state and orders are outside this actuator",
  "board": {
   "measured": true,
-  "at": "2026-12-19T12:45:04+00:00",
+  "at": "2026-12-19T15:15:03+00:00",
   "counts": {
    "NOT_SCHEDULED": 1,
-   "STALE": 22,
+   "FAILING": 21,
+   "STALE": 24,
    "DISABLED": 38,
-   "UNCONTRACTED": 156,
-   "OK": 106
+   "UNCONTRACTED": 143,
+   "OK": 96
   },
-  "uncontracted": 156
+  "uncontracted": 143,
+  "refused": 55
  },
  "invariants": [
   {
@@ -768,13 +1584,13 @@
   },
   {
    "invariant": "I3",
-   "holds": true,
-   "detail": "no task reports OK while its output is stale: holds"
+   "holds": false,
+   "detail": "no task reports OK while its output is stale: VIOLATED by MT5-AxisIngest"
   },
   {
    "invariant": "I4",
    "holds": false,
-   "detail": "cleared code reaches the box within 6h: running e30b56395, seal 14.571h old, ok=True (running e30b563950c2 is the sealed code 74532554b5ad plus seal/state commits only (99330 path(s)))"
+   "detail": "cleared code reaches the box within 6h: running 755e1acf7, seal 17.424h old, ok=True (running 755e1acf7189 is the sealed code 74532554b5ad plus seal/state commits only (99330 path(s)))"
   },
   {
    "invariant": "I5",
@@ -784,17 +1600,17 @@
   {
    "invariant": "I6",
    "holds": false,
-   "detail": "the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.6% used (line 75%), days to the 80% recorder pause: None"
+   "detail": "the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.0% used (line 75%), days to the 80% recorder pause: None"
   },
   {
    "invariant": "I7",
    "holds": false,
-   "detail": "RAM, CPU, MT5 terminals and LLM relay quotas stay inside their lines: terminals: live recorder(s) in a research priority class: moat_recorder pid 1364 NORMAL_PRIORITY_CLASS, moat_recorder pid 28248 NORMAL_PRIORITY_CLASS (MT5-LivePriority should hold them ABOVE_NORMAL)"
+   "detail": "RAM, CPU, MT5 terminals and LLM relay quotas stay inside their lines: terminals: live recorder(s) in a research priority class: moat_recorder pid 7884 NORMAL_PRIORITY_CLASS, moat_recorder pid 10136 NORMAL_PRIORITY_CLASS (MT5-LivePriority should hold them ABOVE_NORMAL)"
   },
   {
    "invariant": "I8",
    "holds": false,
-   "detail": "every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: moat_recorder.py pid 1364 NORMAL_PRIORITY_CLASS, run_desk_self_heal.py pid 17644 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 28248 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: department_resident.py pid 444 NORMAL_PRIORI"
+   "detail": "every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: moat_recorder.py pid 7884 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 10136 NORMAL_PRIORITY_CLASS, run_desk_self_heal.py pid 11360 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: department_resident.py pid 444 NORMAL_PRIORI"
   }
  ],
  "moneypath_alerts": [
@@ -803,96 +1619,412 @@
    "detail": "NOT_SCHEDULED: this organ has a contract but no scheduled task on this box -- it cannot run at all"
   },
   {
+   "organ": "board MT5-AsiaMarkets",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
+   "organ": "board MT5-CostState",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
+   "organ": "board MT5-DashboardFence",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
+   "organ": "board MT5-Deepening",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
+   "organ": "board MT5-DeskState",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
+   "organ": "board MT5-Forest-Africa",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
+   "organ": "board MT5-Forest-Europe",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
+   "organ": "board MT5-Forest-Korea",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
+   "organ": "board MT5-Forest-Mena",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
+   "organ": "board MT5-Forest-Oceania",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
+   "organ": "board MT5-Forest-RussiaCis",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
+   "organ": "board MT5-GateAttest",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
+   "organ": "board MT5-LawGate",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
+   "organ": "board MT5-MoatSilver",
+   "detail": "FAILING: exit code 4294967295"
+  },
+  {
+   "organ": "board MT5-PushBacklog",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
+   "organ": "moneypath board Quant-BreadthLLMQueue",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
+   "organ": "moneypath board Quant-ComponentSweeper",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
+   "organ": "moneypath board Quant-ResearchFeeds",
+   "detail": "FAILING: terminated by the scheduler (time limit or Stop)"
+  },
+  {
+   "organ": "moneypath board Quant-SignTrain",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
+   "organ": "moneypath board Quant-WorkflowGate",
+   "detail": "FAILING: exit code 3"
+  },
+  {
+   "organ": "moneypath board QuantLiveTreeUntracked",
+   "detail": "FAILING: generic failure (the script itself returned 1)"
+  },
+  {
    "organ": "moneypath board MT5-AuditLane (research tree)",
-   "detail": "STALE: 4174 min old against a 180 min contract"
+   "detail": "STALE: 4322 min old against a 180 min contract"
   },
   {
    "organ": "board MT5-AxisIngest",
-   "detail": "STALE: 9591 min old against a 1560 min contract"
+   "detail": "STALE_OUTPUT: 9739 min old against a 1560 min contract"
   },
   {
    "organ": "board MT5-ConvertSwarm",
-   "detail": "STALE: 9836 min old against a 360 min contract"
+   "detail": "STALE: 9984 min old against a 360 min contract"
   },
   {
    "organ": "board MT5-DeepSeek",
-   "detail": "STALE: 904 min old against a 180 min contract"
+   "detail": "STALE: 1052 min old against a 180 min contract"
   },
   {
    "organ": "moneypath board MT5-Dept-Mathlab (coevolution)",
-   "detail": "STALE: 10993 min old against a 360 min contract"
+   "detail": "STALE: 11141 min old against a 360 min contract"
   },
   {
    "organ": "moneypath board MT5-Dept-Mathlab (expression factory)",
-   "detail": "STALE: 5338 min old against a 180 min contract"
+   "detail": "STALE: 5485 min old against a 180 min contract"
   },
   {
    "organ": "moneypath board MT5-Dept-Mathlab (math lab)",
-   "detail": "STALE: 1304 min old against a 180 min contract"
+   "detail": "STALE: 1452 min old against a 180 min contract"
   },
   {
    "organ": "moneypath board MT5-Dept-Mathlab (physics lab)",
-   "detail": "STALE: 10714 min old against a 180 min contract"
+   "detail": "STALE: 10862 min old against a 180 min contract"
   },
   {
    "organ": "moneypath board MT5-FrontierAudit (budget market)",
-   "detail": "STALE: 4306 min old against a 1560 min contract"
+   "detail": "STALE: 4454 min old against a 1560 min contract"
   },
   {
    "organ": "moneypath board MT5-FrontierAudit (formal invariants)",
-   "detail": "STALE: 3508 min old against a 1560 min contract"
+   "detail": "STALE: 3656 min old against a 1560 min contract"
   },
   {
    "organ": "moneypath board MT5-FrontierAudit (frontier map)",
-   "detail": "STALE: 10610 min old against a 1560 min contract"
+   "detail": "STALE: 10758 min old against a 1560 min contract"
   },
   {
    "organ": "moneypath board MT5-FrontierAudit (information value)",
-   "detail": "STALE: 2209 min old against a 1560 min contract"
+   "detail": "STALE: 2357 min old against a 1560 min contract"
   },
   {
    "organ": "moneypath board MT5-FrontierAudit (joint evolution)",
-   "detail": "STALE: 11129 min old against a 1560 min contract"
+   "detail": "STALE: 11277 min old against a 1560 min contract"
   },
   {
    "organ": "moneypath board MT5-FrontierAudit (modifier counterfactuals)",
-   "detail": "STALE: 3969 min old against a 1560 min contract"
+   "detail": "STALE: 4116 min old against a 1560 min contract"
   },
   {
    "organ": "moneypath board MT5-FrontierAudit (negative knowledge)",
-   "detail": "STALE: 16105 min old against a 1560 min contract"
+   "detail": "STALE: 16253 min old against a 1560 min contract"
   },
   {
    "organ": "moneypath board MT5-Hourly (source breadth floor)",
-   "detail": "STALE: 983 min old against a 360 min contract"
+   "detail": "STALE: 1131 min old against a 360 min contract"
+  },
+  {
+   "organ": "moneypath board MT5-Hourly (swarm producer)",
+   "detail": "STALE: 495 min old against a 360 min contract"
   },
   {
    "organ": "moneypath board MT5-HourlyCore (effective breadth)",
-   "detail": "STALE: 221 min old against a 180 min contract"
+   "detail": "STALE: 369 min old against a 180 min contract"
   },
   {
    "organ": "moneypath board MT5-HourlyCore (forward session mix)",
-   "detail": "STALE: 224 min old against a 180 min contract"
+   "detail": "STALE: 372 min old against a 180 min contract"
   },
   {
    "organ": "moneypath board MT5-HourlyCore (free model routes)",
-   "detail": "STALE: 14238 min old against a 180 min contract"
+   "detail": "STALE: 14386 min old against a 180 min contract"
   },
   {
    "organ": "moneypath board MT5-HourlyCore (funnel)",
-   "detail": "STALE: 16349 min old against a 180 min contract"
+   "detail": "STALE: 16497 min old against a 180 min contract"
+  },
+  {
+   "organ": "board MT5-LocalConvert",
+   "detail": "STALE: 196 min old against a 180 min contract"
   },
   {
    "organ": "board MT5-ResearchSupervisor",
-   "detail": "STALE: 241 min old against a 60 min contract"
+   "detail": "STALE: 389 min old against a 60 min contract"
   },
   {
    "organ": "moneypath board MT5-TickIntegrity",
-   "detail": "STALE: 16221 min old against a 360 min contract"
+   "detail": "STALE: 16369 min old against a 360 min contract"
+  },
+  {
+   "organ": "board Claude-RC-Door",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board Claude-RemoteControl-Admin",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-AllocatorEvolution",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "moneypath board MT5-ClockFixer",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-CoreScheduler",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-Daily",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-Dept-Data",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-Dept-Execution",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-Dept-Forward",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-Dept-Intel",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-Dept-Japan",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-Dept-Macro",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-Dept-Meta",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-Dept-Regions",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-Dept-Rest",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-Dept-Validate",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-E8-AllocatorQuick",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-IndependenceIntake",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-LocalDashboard",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-MoatRecorder-Watchdog",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-ProducerCensus",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-SignalCombiner",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-SourceCiv",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-TierS",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board Quant-CpuBudgets",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board Quant-DataBackfill",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board Quant-IoPriority",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board Quant-JobSupervisor",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board Quant-OpsBrain",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board Quant-OptionsFlow",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board Quant-RiskEngine",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board Quant-SixHourBuilder",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board Quant-SwarmSupervisor",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board QuantForge-CI",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board QuantForge-Loop",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board QuantForge-Pin",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict UNCONTRACTED"
+  },
+  {
+   "organ": "board MT5-AllocatorFast",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "organ": "board MT5-Dept-Mathlab",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "organ": "board MT5-Forest-Asean",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "organ": "board MT5-Forest-China",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "organ": "board MT5-Forest-GlobalData",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "organ": "board MT5-Forest-GlobalLayers",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "organ": "board MT5-Forest-Latam",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "organ": "board MT5-Forest-NorthAmerica",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "organ": "board MT5-Forest-SouthAsia",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "organ": "board MT5-FrontierAudit",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "organ": "board MT5-Gauntlet",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "organ": "board MT5-Hourly",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "organ": "board MT5-IdentityHealer",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "organ": "board MT5-MoatMiner",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "organ": "board MT5-ResearchReports",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "organ": "board MT5-Shadow",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "organ": "moneypath board MT5-TickRecorder",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "organ": "board MT5-Universe",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "organ": "board Quant-SideChannelMiners",
+   "detail": "TASK_REFUSED: last run 0x800710E0 (the scheduler refused to start it); board verdict OK"
+  },
+  {
+   "organ": "invariant I3",
+   "detail": "no task reports OK while its output is stale: VIOLATED by MT5-AxisIngest"
   },
   {
    "organ": "invariant I4",
-   "detail": "cleared code reaches the box within 6h: running e30b56395, seal 14.571h old, ok=True (running e30b563950c2 is the sealed code 74532554b5ad plus seal/state commits only (99330 path(s)))"
+   "detail": "cleared code reaches the box within 6h: running 755e1acf7, seal 17.424h old, ok=True (running 755e1acf7189 is the sealed code 74532554b5ad plus seal/state commits only (99330 path(s)))"
   },
   {
    "organ": "invariant I5",
@@ -900,19 +2032,96 @@
   },
   {
    "organ": "invariant I6",
-   "detail": "the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.6% used (line 75%), days to the 80% recorder pause: None"
+   "detail": "the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.0% used (line 75%), days to the 80% recorder pause: None"
   },
   {
    "organ": "invariant I7",
-   "detail": "RAM, CPU, MT5 terminals and LLM relay quotas stay inside their lines: terminals: live recorder(s) in a research priority class: moat_recorder pid 1364 NORMAL_PRIORITY_CLASS, moat_recorder pid 28248 NORMAL_PRIORITY_CLASS (MT5-LivePriority should hold them ABOVE_NORMAL)"
+   "detail": "RAM, CPU, MT5 terminals and LLM relay quotas stay inside their lines: terminals: live recorder(s) in a research priority class: moat_recorder pid 7884 NORMAL_PRIORITY_CLASS, moat_recorder pid 10136 NORMAL_PRIORITY_CLASS (MT5-LivePriority should hold them ABOVE_NORMAL)"
   },
   {
    "organ": "invariant I8",
-   "detail": "every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: moat_recorder.py pid 1364 NORMAL_PRIORITY_CLASS, run_desk_self_heal.py pid 17644 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 28248 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: department_resident.py pid 444 NORMAL_PRIORI"
+   "detail": "every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: moat_recorder.py pid 7884 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 10136 NORMAL_PRIORITY_CLASS, run_desk_self_heal.py pid 11360 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: department_resident.py pid 444 NORMAL_PRIORI"
   }
  ],
  "moneypath_paged": [
-  "moneypath board MT5-HourlyCore (effective breadth)",
-  "moneypath board MT5-HourlyCore (forward session mix)"
+  "board MT5-AsiaMarkets",
+  "board MT5-CostState",
+  "board MT5-DashboardFence",
+  "board MT5-Deepening",
+  "board MT5-DeskState",
+  "board MT5-Forest-Africa",
+  "board MT5-Forest-Europe",
+  "board MT5-Forest-Korea",
+  "board MT5-Forest-Mena",
+  "board MT5-Forest-Oceania",
+  "board MT5-Forest-RussiaCis",
+  "board MT5-GateAttest",
+  "board MT5-LawGate",
+  "board MT5-MoatSilver",
+  "board MT5-PushBacklog",
+  "moneypath board Quant-BreadthLLMQueue",
+  "moneypath board Quant-ComponentSweeper",
+  "moneypath board Quant-ResearchFeeds",
+  "moneypath board Quant-SignTrain",
+  "moneypath board Quant-WorkflowGate",
+  "moneypath board QuantLiveTreeUntracked",
+  "moneypath board MT5-Hourly (swarm producer)",
+  "board MT5-LocalConvert",
+  "board Claude-RC-Door",
+  "board Claude-RemoteControl-Admin",
+  "board MT5-AllocatorEvolution",
+  "moneypath board MT5-ClockFixer",
+  "board MT5-CoreScheduler",
+  "board MT5-Daily",
+  "board MT5-Dept-Data",
+  "board MT5-Dept-Execution",
+  "board MT5-Dept-Forward",
+  "board MT5-Dept-Intel",
+  "board MT5-Dept-Japan",
+  "board MT5-Dept-Macro",
+  "board MT5-Dept-Meta",
+  "board MT5-Dept-Regions",
+  "board MT5-Dept-Rest",
+  "board MT5-Dept-Validate",
+  "board MT5-E8-AllocatorQuick",
+  "board MT5-IndependenceIntake",
+  "board MT5-LocalDashboard",
+  "board MT5-MoatRecorder-Watchdog",
+  "board MT5-ProducerCensus",
+  "board MT5-SignalCombiner",
+  "board MT5-SourceCiv",
+  "board MT5-TierS",
+  "board Quant-CpuBudgets",
+  "board Quant-DataBackfill",
+  "board Quant-IoPriority",
+  "board Quant-JobSupervisor",
+  "board Quant-OpsBrain",
+  "board Quant-OptionsFlow",
+  "board Quant-RiskEngine",
+  "board Quant-SixHourBuilder",
+  "board Quant-SwarmSupervisor",
+  "board QuantForge-CI",
+  "board QuantForge-Loop",
+  "board QuantForge-Pin",
+  "board MT5-AllocatorFast",
+  "board MT5-Dept-Mathlab",
+  "board MT5-Forest-Asean",
+  "board MT5-Forest-China",
+  "board MT5-Forest-GlobalData",
+  "board MT5-Forest-GlobalLayers",
+  "board MT5-Forest-Latam",
+  "board MT5-Forest-NorthAmerica",
+  "board MT5-Forest-SouthAsia",
+  "board MT5-FrontierAudit",
+  "board MT5-Gauntlet",
+  "board MT5-Hourly",
+  "board MT5-IdentityHealer",
+  "board MT5-MoatMiner",
+  "board MT5-ResearchReports",
+  "board MT5-Shadow",
+  "moneypath board MT5-TickRecorder",
+  "board MT5-Universe",
+  "board Quant-SideChannelMiners",
+  "invariant I3"
  ]
 }
