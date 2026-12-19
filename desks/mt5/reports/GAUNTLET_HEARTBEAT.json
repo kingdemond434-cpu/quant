@@ -3,12 +3,12 @@
  "create_time": 1797637211.4097404,
  "status": "RUNNING",
  "started_utc": "2026-12-18T23:40:26+00:00",
- "beat_utc": "2026-12-19T03:05:12+00:00",
- "beats": 384,
+ "beat_utc": "2026-12-19T03:20:25+00:00",
+ "beats": 413,
  "beat_every_s": 30.0,
  "phase": "build_shards",
  "phase_started_utc": "2026-12-19T01:17:25+00:00",
- "phase_elapsed_s": 6466.6,
+ "phase_elapsed_s": 7379.9,
  "phases_done": {
   "plan": 5760.3,
   "prewarm": 0.6
@@ -27,23 +27,37 @@
  "shards": {
   "phase": "build",
   "total": 18,
-  "done": 12,
+  "done": 16,
   "failed": 2,
-  "running": 4,
+  "running": 2,
   "stalled": 0,
   "slow": 0,
-  "retrying": 0,
+  "retrying": 2,
   "shard_slow_s": 42781.5,
   "shard_idle_kill_s": 1800.0,
-  "wave_started_utc": "2026-12-19T01:17:26+00:00"
+  "wave_started_utc": "2026-12-19T01:17:26+00:00",
+  "admission": {
+   "floor": 3,
+   "widest": 12,
+   "last": {
+    "running": 6,
+    "available_mb": 45351.4,
+    "wave_rss_mb": 6743.7,
+    "estimate_mb": 4769.6,
+    "estimate_basis": "this_wave_peak_x_margin",
+    "room_mb": 18707.7,
+    "reserve_mb": 9829.8,
+    "admitted": true
+   }
+  }
  },
  "tree": {
-  "procs": 20,
-  "rss_mb": 24415.9,
-  "cpu_s": 6418.3
+  "procs": 16,
+  "rss_mb": 22451.9,
+  "cpu_s": 5982.5
  },
  "progress": "MEASURED",
- "last_progress_utc": "2026-12-19T03:05:12+00:00",
+ "last_progress_utc": "2026-12-19T03:20:25+00:00",
  "idle_s": 0.0,
  "progress_gaps": 0
 }
