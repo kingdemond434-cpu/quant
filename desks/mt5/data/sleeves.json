@@ -568127,7 +568127,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.78 at correlation +0.65 to the held book"
       },
-      "status": "EXCLUDED",
+      "status": "STANDBY",
       "promoted_at": "2026-12-19T12:36:39+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -568156,9 +568156,7 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
-      "excluded_at": "2026-12-19T18:06:21+00:00",
-      "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+      "standby_class": "allocator_refused_zero_heat"
     },
     {
       "name": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=6_norm=240_regime=high_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
