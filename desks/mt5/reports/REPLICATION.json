@@ -1,11 +1,11 @@
 {
- "at": "2026-12-19T00:02:50+00:00",
+ "at": "2026-12-19T00:14:03+00:00",
  "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
  "dry_run": false,
  "sharpe_metric_version": "daily-r-per-period-v2",
  "population": {
   "certificates": 10098,
-  "forward_rows": 10892,
+  "forward_rows": 10893,
   "spec_book": [
    "carry",
    "cross_asset_residual",
@@ -22,58 +22,16 @@
  },
  "n": 16,
  "counts": {
-  "REPLICATED": 1,
-  "MISMATCH": 8,
-  "UNMEASURED": 7
+  "REPLICATED": 0,
+  "MISMATCH": 1,
+  "UNMEASURED": 15
  },
  "verdicts": [
   {
    "lane": "certificate",
-   "key": "EURCAD@M15.formula.p=ed438565d8729fe8",
-   "certificate": "external.EURCAD@M15.formula.p=ed438565d8729fe8",
-   "fp": "ba9b545e7456281f",
-   "symbol": "EURCAD",
-   "family": "formula",
-   "verdict": "REPLICATED",
-   "why": [
-    "in-sample Sharpe comes back: rebuilt +0.362 vs recorded +0.335 on 1644 fill(s)"
-   ],
-   "ours": {
-    "sharpe": 0.3618,
-    "n_fills": 1644,
-    "n_days": 1543,
-    "cost_price_units": 7.19408e-05,
-    "cost_basis": "universe_registry",
-    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside.",
-    "params": {
-     "expr": [
-      "delay",
-      [
-       "decay",
-       "spread",
-       3
-      ],
-      3
-     ],
-     "norm": 240,
-     "entry_z": 1.5,
-     "side_mode": "follow",
-     "hold_bars": 3,
-     "atr_n": 20,
-     "stop_atr": 2.0,
-     "rr": 1.5
-    }
-   },
-   "theirs": {
-    "sharpe": 0.3348,
-    "days": 110
-   }
-  },
-  {
-   "lane": "certificate",
-   "key": "EURCHF@M15.clock_transition.p=9158c0f2d4883109",
-   "certificate": "external.EURCHF@M15.clock_transition.p=9158c0f2d4883109",
-   "fp": "1f5e435851747fa3",
+   "key": "EURCHF@M15.clock_transition.p=907471787966b1eb",
+   "certificate": "external.EURCHF@M15.clock_transition.p=907471787966b1eb",
+   "fp": "6a3781ae793e9b60",
    "symbol": "EURCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -85,9 +43,9 @@
   },
   {
    "lane": "certificate",
-   "key": "EURCHF@M15.clock_transition.p=e9ea8f301dbaf4cb",
-   "certificate": "external.EURCHF@M15.clock_transition.p=e9ea8f301dbaf4cb",
-   "fp": "adb6fbef42ddffdf",
+   "key": "EURCHF@M15.clock_transition.p=b249b43889e7dd99",
+   "certificate": "external.EURCHF@M15.clock_transition.p=b249b43889e7dd99",
+   "fp": "979e53751cb70591",
    "symbol": "EURCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -99,9 +57,9 @@
   },
   {
    "lane": "certificate",
-   "key": "EURCHF@M15.clock_transition.p=24c9010548429def",
-   "certificate": "external.EURCHF@M15.clock_transition.p=24c9010548429def",
-   "fp": "5e7de68cf9887d86",
+   "key": "EURCHF@M15.clock_transition.p=09e63878ecbaf307",
+   "certificate": "external.EURCHF@M15.clock_transition.p=09e63878ecbaf307",
+   "fp": "3e0c979a9ae5cff9",
    "symbol": "EURCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -113,9 +71,9 @@
   },
   {
    "lane": "certificate",
-   "key": "EURCHF@M15.clock_transition.p=272ed9b76231de0f",
-   "certificate": "external.EURCHF@M15.clock_transition.p=272ed9b76231de0f",
-   "fp": "b0bfc78028c597f6",
+   "key": "EURCHF@M15.clock_transition.p=065a16779e018970",
+   "certificate": "external.EURCHF@M15.clock_transition.p=065a16779e018970",
+   "fp": "70d1c961652b17a8",
    "symbol": "EURCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -127,9 +85,9 @@
   },
   {
    "lane": "certificate",
-   "key": "EURCHF@M15.clock_transition.p=a7681124d0650ffb",
-   "certificate": "external.EURCHF@M15.clock_transition.p=a7681124d0650ffb",
-   "fp": "4fd15169cc30ce82",
+   "key": "EURCHF@M15.clock_transition.p=a6a1a0f28b9b66dc",
+   "certificate": "external.EURCHF@M15.clock_transition.p=a6a1a0f28b9b66dc",
+   "fp": "f3a61f115706a931",
    "symbol": "EURCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -141,9 +99,9 @@
   },
   {
    "lane": "certificate",
-   "key": "EURCHF@M15.clock_transition.p=b71ed7c793407a8c",
-   "certificate": "external.EURCHF@M15.clock_transition.p=b71ed7c793407a8c",
-   "fp": "f3cecac47c10d682",
+   "key": "EURCHF@M15.clock_transition.p=c3f9722b441ed329",
+   "certificate": "external.EURCHF@M15.clock_transition.p=c3f9722b441ed329",
+   "fp": "38e986133a05d54a",
    "symbol": "EURCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -155,9 +113,23 @@
   },
   {
    "lane": "certificate",
-   "key": "EURCHF@M15.clock_transition.p=5989971e49f350c0",
-   "certificate": "external.EURCHF@M15.clock_transition.p=5989971e49f350c0",
-   "fp": "21ef05adeb353619",
+   "key": "EURCHF@M15.clock_transition.p=d43f22ec3ad27aff",
+   "certificate": "external.EURCHF@M15.clock_transition.p=d43f22ec3ad27aff",
+   "fp": "18537d7be95bcdf6",
+   "symbol": "EURCHF",
+   "family": "clock_transition",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'clock_transition'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "EURCHF@M15.clock_transition.p=c6ca608c91d9511b",
+   "certificate": "external.EURCHF@M15.clock_transition.p=c6ca608c91d9511b",
+   "fp": "1ee9e6a8bca63b41",
    "symbol": "EURCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -169,384 +141,135 @@
   },
   {
    "lane": "forward",
-   "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "key": "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=1",
    "symbol": "NZDCAD",
-   "family": "formula",
+   "family": "mass_screen_clock",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'mass_screen_clock'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=0",
+   "symbol": "NZDCAD",
+   "family": "mass_screen_clock",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'mass_screen_clock'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=4_hour=19_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
+   "symbol": "NZDCAD",
+   "family": "mass_screen_clock",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'mass_screen_clock'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_regime=low_vol_stop_atr=2.5_thr=0.0_weekday=4",
+   "symbol": "NZDCAD",
+   "family": "mass_screen_clock",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'mass_screen_clock'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_session=asia_stop_atr=2.5_thr=0.0_weekday=4",
+   "symbol": "NZDCAD",
+   "family": "mass_screen_clock",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'mass_screen_clock'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_stop_atr=1.0_thr=0.0_weekday=4",
+   "symbol": "NZDCAD",
+   "family": "mass_screen_clock",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'mass_screen_clock'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=4",
+   "symbol": "NZDCAD",
+   "family": "mass_screen_clock",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'mass_screen_clock'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=1",
+   "symbol": "NZDCAD",
+   "family": "overnight_gap_decay",
    "verdict": "MISMATCH",
    "why": [
-    "FILLS disagree: 11 rebuilt vs 102 in the ledger",
-    "only 11/102 ledger trades have a rebuilt fill on the same bar and side"
+    "FILLS disagree: 2 rebuilt vs 8 in the ledger",
+    "only 1/8 ledger trades have a rebuilt fill on the same bar and side"
    ],
    "ours": {
-    "n_fills": 11,
-    "pnl_R": 1.098,
+    "n_fills": 2,
+    "pnl_R": 0.413,
     "cost": {
      "spread_per_lot": 2.0,
      "commission_per_lot": 2.0,
      "quote_per_account": 1.6067,
      "basis": "universe_registry"
     },
-    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside."
+    "spec": "On the first bar of each day, if |open - previous close| >= gap_atr x ATR(atr_n), fade the gap: side against it, entry at the NEXT bar's open, stop stop_atr x ATR from the signal bar's open, target the signal bar's open plus |gap| x rr in the trade's favour, time exit after ttl_bars. Signals are kept only in the cell's own session parameter (asia [0,8), london [8,16), ny [14,22) broker hours; none or any other name: every hour) and in a selector parameter's session when the cell carries one; the certificate's stamped selector is never a session."
    },
    "theirs": {
-    "n_trades": 102,
+    "n_trades": 8,
     "cost_fields": {
      "spread_per_lot": 2.0,
      "commission_per_lot": 2.0,
      "contract_oz": 100000.0,
      "quote_per_account": 1.6067
     },
-    "forward_start": "2026-12-06T16:14:50+00:00"
+    "forward_start": "2026-12-06T11:18:40+00:00"
    },
    "divergence": {
-    "n_ledger": 102,
-    "n_rebuilt": 11,
-    "matched": 11,
-    "match_share": 0.108,
-    "fill_ratio": 0.108,
-    "median_abs_dR": 0.1237,
-    "pnl_ledger_R": 23.451,
-    "pnl_rebuilt_R": 1.098,
-    "open_ledger": false,
-    "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 1.0,
-    "cost_ratio_commission_per_lot": 1.0,
-    "cost_ratio_quote_per_account": 1.0
-   }
-  },
-  {
-   "lane": "forward",
-   "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "symbol": "NZDCAD",
-   "family": "formula",
-   "verdict": "MISMATCH",
-   "why": [
-    "FILLS disagree: 14 rebuilt vs 102 in the ledger",
-    "only 14/102 ledger trades have a rebuilt fill on the same bar and side"
-   ],
-   "ours": {
-    "n_fills": 14,
-    "pnl_R": 0.881,
-    "cost": {
-     "spread_per_lot": 2.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 1.6067,
-     "basis": "universe_registry"
-    },
-    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside."
-   },
-   "theirs": {
-    "n_trades": 102,
-    "cost_fields": {
-     "spread_per_lot": 2.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 100000.0,
-     "quote_per_account": 1.6067,
-     "spread_basis": "fill_hour_05",
-     "spread_pts": 2.0
-    },
-    "forward_start": "2026-12-03T00:57:34.311847+00:00"
-   },
-   "divergence": {
-    "n_ledger": 102,
-    "n_rebuilt": 14,
-    "matched": 14,
-    "match_share": 0.137,
-    "fill_ratio": 0.137,
-    "median_abs_dR": 0.0,
-    "pnl_ledger_R": 23.451,
-    "pnl_rebuilt_R": 0.881,
-    "open_ledger": false,
-    "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 1.0,
-    "cost_ratio_commission_per_lot": 1.0,
-    "cost_ratio_quote_per_account": 1.0
-   }
-  },
-  {
-   "lane": "forward",
-   "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "symbol": "NZDCAD",
-   "family": "formula",
-   "verdict": "MISMATCH",
-   "why": [
-    "FILLS disagree: 8 rebuilt vs 70 in the ledger",
-    "only 8/70 ledger trades have a rebuilt fill on the same bar and side",
-    "per-trade R disagrees: median |dR| = 0.382 > 0.25",
-    "summed P&L disagrees in SIGN: ledger +13.64R, rebuilt -0.40R"
-   ],
-   "ours": {
-    "n_fills": 8,
-    "pnl_R": -0.397,
-    "cost": {
-     "spread_per_lot": 2.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 1.6067,
-     "basis": "universe_registry"
-    },
-    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside."
-   },
-   "theirs": {
-    "n_trades": 70,
-    "cost_fields": {
-     "spread_per_lot": 2.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 100000.0,
-     "quote_per_account": 1.6067
-    },
-    "forward_start": "2026-12-06T16:14:58+00:00"
-   },
-   "divergence": {
-    "n_ledger": 70,
-    "n_rebuilt": 8,
-    "matched": 8,
-    "match_share": 0.114,
-    "fill_ratio": 0.114,
-    "median_abs_dR": 0.382,
-    "pnl_ledger_R": 13.639,
-    "pnl_rebuilt_R": -0.397,
-    "open_ledger": false,
-    "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 1.0,
-    "cost_ratio_commission_per_lot": 1.0,
-    "cost_ratio_quote_per_account": 1.0
-   }
-  },
-  {
-   "lane": "forward",
-   "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "symbol": "NZDCAD",
-   "family": "formula",
-   "verdict": "MISMATCH",
-   "why": [
-    "FILLS disagree: 10 rebuilt vs 70 in the ledger",
-    "only 10/70 ledger trades have a rebuilt fill on the same bar and side",
-    "summed P&L disagrees in SIGN: ledger +13.64R, rebuilt -1.86R"
-   ],
-   "ours": {
-    "n_fills": 10,
-    "pnl_R": -1.861,
-    "cost": {
-     "spread_per_lot": 2.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 1.6067,
-     "basis": "universe_registry"
-    },
-    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside."
-   },
-   "theirs": {
-    "n_trades": 70,
-    "cost_fields": {
-     "spread_per_lot": 2.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 100000.0,
-     "quote_per_account": 1.6067,
-     "spread_basis": "fill_hour_05",
-     "spread_pts": 2.0
-    },
-    "forward_start": "2026-12-03T00:57:34.288277+00:00"
-   },
-   "divergence": {
-    "n_ledger": 70,
-    "n_rebuilt": 10,
-    "matched": 10,
-    "match_share": 0.143,
-    "fill_ratio": 0.143,
-    "median_abs_dR": 0.1655,
-    "pnl_ledger_R": 13.639,
-    "pnl_rebuilt_R": -1.861,
-    "open_ledger": false,
-    "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 1.0,
-    "cost_ratio_commission_per_lot": 1.0,
-    "cost_ratio_quote_per_account": 1.0
-   }
-  },
-  {
-   "lane": "forward",
-   "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "symbol": "NZDCAD",
-   "family": "formula",
-   "verdict": "MISMATCH",
-   "why": [
-    "FILLS disagree: 11 rebuilt vs 102 in the ledger",
-    "only 11/102 ledger trades have a rebuilt fill on the same bar and side"
-   ],
-   "ours": {
-    "n_fills": 11,
-    "pnl_R": 1.098,
-    "cost": {
-     "spread_per_lot": 2.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 1.6067,
-     "basis": "universe_registry"
-    },
-    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside."
-   },
-   "theirs": {
-    "n_trades": 102,
-    "cost_fields": {
-     "spread_per_lot": 2.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 100000.0,
-     "quote_per_account": 1.6067
-    },
-    "forward_start": "2026-12-06T16:15:12+00:00"
-   },
-   "divergence": {
-    "n_ledger": 102,
-    "n_rebuilt": 11,
-    "matched": 11,
-    "match_share": 0.108,
-    "fill_ratio": 0.108,
-    "median_abs_dR": 0.1237,
-    "pnl_ledger_R": 23.451,
-    "pnl_rebuilt_R": 1.098,
-    "open_ledger": false,
-    "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 1.0,
-    "cost_ratio_commission_per_lot": 1.0,
-    "cost_ratio_quote_per_account": 1.0
-   }
-  },
-  {
-   "lane": "forward",
-   "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "symbol": "NZDCAD",
-   "family": "formula",
-   "verdict": "MISMATCH",
-   "why": [
-    "FILLS disagree: 14 rebuilt vs 102 in the ledger",
-    "only 14/102 ledger trades have a rebuilt fill on the same bar and side"
-   ],
-   "ours": {
-    "n_fills": 14,
-    "pnl_R": 0.881,
-    "cost": {
-     "spread_per_lot": 2.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 1.6067,
-     "basis": "universe_registry"
-    },
-    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside."
-   },
-   "theirs": {
-    "n_trades": 102,
-    "cost_fields": {
-     "spread_per_lot": 2.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 100000.0,
-     "quote_per_account": 1.6067,
-     "spread_basis": "fill_hour_05",
-     "spread_pts": 2.0
-    },
-    "forward_start": "2026-12-03T00:57:34.297708+00:00"
-   },
-   "divergence": {
-    "n_ledger": 102,
-    "n_rebuilt": 14,
-    "matched": 14,
-    "match_share": 0.137,
-    "fill_ratio": 0.137,
-    "median_abs_dR": 0.0,
-    "pnl_ledger_R": 23.451,
-    "pnl_rebuilt_R": 0.881,
-    "open_ledger": false,
-    "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 1.0,
-    "cost_ratio_commission_per_lot": 1.0,
-    "cost_ratio_quote_per_account": 1.0
-   }
-  },
-  {
-   "lane": "forward",
-   "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "symbol": "NZDCAD",
-   "family": "formula",
-   "verdict": "MISMATCH",
-   "why": [
-    "FILLS disagree: 8 rebuilt vs 70 in the ledger",
-    "only 8/70 ledger trades have a rebuilt fill on the same bar and side",
-    "per-trade R disagrees: median |dR| = 0.467 > 0.25",
-    "summed P&L disagrees in SIGN: ledger +13.81R, rebuilt -0.40R"
-   ],
-   "ours": {
-    "n_fills": 8,
-    "pnl_R": -0.397,
-    "cost": {
-     "spread_per_lot": 2.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 1.6067,
-     "basis": "universe_registry"
-    },
-    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside."
-   },
-   "theirs": {
-    "n_trades": 70,
-    "cost_fields": {
-     "spread_per_lot": 2.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 100000.0,
-     "quote_per_account": 1.6067
-    },
-    "forward_start": "2026-12-06T16:15:26+00:00"
-   },
-   "divergence": {
-    "n_ledger": 70,
-    "n_rebuilt": 8,
-    "matched": 8,
-    "match_share": 0.114,
-    "fill_ratio": 0.114,
-    "median_abs_dR": 0.4667,
-    "pnl_ledger_R": 13.809,
-    "pnl_rebuilt_R": -0.397,
-    "open_ledger": false,
-    "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 1.0,
-    "cost_ratio_commission_per_lot": 1.0,
-    "cost_ratio_quote_per_account": 1.0
-   }
-  },
-  {
-   "lane": "forward",
-   "key": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "symbol": "NZDCAD",
-   "family": "formula",
-   "verdict": "MISMATCH",
-   "why": [
-    "FILLS disagree: 10 rebuilt vs 98 in the ledger",
-    "only 9/98 ledger trades have a rebuilt fill on the same bar and side"
-   ],
-   "ours": {
-    "n_fills": 10,
-    "pnl_R": 2.97,
-    "cost": {
-     "spread_per_lot": 2.0,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 1.6067,
-     "basis": "universe_registry"
-    },
-    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside."
-   },
-   "theirs": {
-    "n_trades": 98,
-    "cost_fields": {
-     "spread_per_lot": 2.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 100000.0,
-     "quote_per_account": 1.6067
-    },
-    "forward_start": "2026-12-06T16:15:37+00:00"
-   },
-   "divergence": {
-    "n_ledger": 98,
-    "n_rebuilt": 10,
-    "matched": 9,
-    "match_share": 0.092,
-    "fill_ratio": 0.102,
-    "median_abs_dR": 0.0075,
-    "pnl_ledger_R": 21.379,
-    "pnl_rebuilt_R": 2.97,
+    "n_ledger": 8,
+    "n_rebuilt": 2,
+    "matched": 1,
+    "match_share": 0.125,
+    "fill_ratio": 0.25,
+    "median_abs_dR": 0.0046,
+    "pnl_ledger_R": 1.267,
+    "pnl_rebuilt_R": 0.413,
     "open_ledger": false,
     "open_rebuilt": false,
     "cost_ratio_spread_per_lot": 1.0,
@@ -556,58 +279,83 @@
   }
  ],
  "quarantined": [
-  "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-  "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-  "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-  "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-  "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-  "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-  "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-  "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0"
+  "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=1"
  ],
  "unmeasured": [
   {
-   "what": "EURCHF@M15.clock_transition.p=9158c0f2d4883109",
+   "what": "EURCHF@M15.clock_transition.p=907471787966b1eb",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "EURCHF@M15.clock_transition.p=e9ea8f301dbaf4cb",
+   "what": "EURCHF@M15.clock_transition.p=b249b43889e7dd99",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "EURCHF@M15.clock_transition.p=24c9010548429def",
+   "what": "EURCHF@M15.clock_transition.p=09e63878ecbaf307",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "EURCHF@M15.clock_transition.p=272ed9b76231de0f",
+   "what": "EURCHF@M15.clock_transition.p=065a16779e018970",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "EURCHF@M15.clock_transition.p=a7681124d0650ffb",
+   "what": "EURCHF@M15.clock_transition.p=a6a1a0f28b9b66dc",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "EURCHF@M15.clock_transition.p=b71ed7c793407a8c",
+   "what": "EURCHF@M15.clock_transition.p=c3f9722b441ed329",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "EURCHF@M15.clock_transition.p=5989971e49f350c0",
+   "what": "EURCHF@M15.clock_transition.p=d43f22ec3ad27aff",
    "why": "no written specification in the spec book for family 'clock_transition'"
+  },
+  {
+   "what": "EURCHF@M15.clock_transition.p=c6ca608c91d9511b",
+   "why": "no written specification in the spec book for family 'clock_transition'"
+  },
+  {
+   "what": "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=1",
+   "why": "no written specification in the spec book for family 'mass_screen_clock'"
+  },
+  {
+   "what": "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=0",
+   "why": "no written specification in the spec book for family 'mass_screen_clock'"
+  },
+  {
+   "what": "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=4_hour=19_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=-1",
+   "why": "no written specification in the spec book for family 'mass_screen_clock'"
+  },
+  {
+   "what": "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_regime=low_vol_stop_atr=2.5_thr=0.0_weekday=4",
+   "why": "no written specification in the spec book for family 'mass_screen_clock'"
+  },
+  {
+   "what": "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_session=asia_stop_atr=2.5_thr=0.0_weekday=4",
+   "why": "no written specification in the spec book for family 'mass_screen_clock'"
+  },
+  {
+   "what": "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_stop_atr=1.0_thr=0.0_weekday=4",
+   "why": "no written specification in the spec book for family 'mass_screen_clock'"
+  },
+  {
+   "what": "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=4",
+   "why": "no written specification in the spec book for family 'mass_screen_clock'"
   }
  ],
  "recorded": {
-  "quarantined": 8,
+  "quarantined": 1,
   "memory": 0,
   "candidates": 0,
   "registry_error": "OperationalError: database is locked"
  },
  "cursor": {
-  "forward": 3741,
-  "at": "2026-12-18T23:58:14+00:00",
+  "forward": 3757,
+  "at": "2026-12-19T00:07:57+00:00",
   "certificates": 1411
  },
  "notes": [
-  "ranker priority: ranker list is 18.0 h old (limit 6 h): not used"
+  "ranker priority: ranker list is 18.2 h old (limit 6 h): not used"
  ],
  "independence": {
   "forbidden_imports": [
@@ -630,7 +378,6 @@
    "mt5desk.cell_modifiers"
   ],
   "bars_read_by_this_module": [
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCAD_M15.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCHF_M15.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCHF_M15.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCHF_M15.parquet",
@@ -638,18 +385,19 @@
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCHF_M15.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCHF_M15.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCHF_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCAD_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCAD_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCAD_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCAD_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCAD_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCAD_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCAD_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCAD_M30.parquet"
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCHF_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCAD_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDCAD_H1.parquet"
   ],
   "why": "the lane is handed the written rule, the parameters, the data name and the cost terms; signal, fills, exits and costs are rebuilt here and never imported"
  },
- "seconds": 160.18,
- "slowest_item_s": 2.51,
+ "seconds": 162.64,
+ "slowest_item_s": 8.86,
  "reserve_s": 600.0
 }
