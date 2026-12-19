@@ -7905,7 +7905,7 @@
       "cell_id": null,
       "cert_key": null,
       "cell_id_how": "unresolved: no certificate in the survivor store answers to this row",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "unmeasured"
     },
     {
       "name": "eurchf_formula_asia_p_1438f41876142275",
@@ -50401,7 +50401,7 @@
       "cell_id": null,
       "cert_key": null,
       "cell_id_how": "unresolved: no certificate in the survivor store answers to this row",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "unmeasured"
     },
     {
       "name": "eurcad_macro_conditional_asia_p_1d7d88be4b8940fa",
@@ -208536,7 +208536,7 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "eurcad|overnight_gap_decay|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "unmeasured"
     },
     {
       "name": "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
@@ -295009,7 +295009,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "unmeasured"
     },
     {
       "name": "AUDNZD.overnight_gap_decay.asia#regime=low_vol",
@@ -338356,7 +338356,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "unmeasured"
     },
     {
       "name": "EURAUD.clock_transition.asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
@@ -373081,7 +373081,7 @@
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
       "canonical_identity": "eurcad|dow_effect|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unpriced_mechanism"
+      "standby_class": "unmeasured"
     },
     {
       "name": "GBPJPY.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_side=1_stamp_hour=1",
@@ -430989,7 +430989,7 @@
         "joined": "joined on \"audcad.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\"",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.91 at correlation +0.23 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-13T16:51:25+00:00",
       "shadow_exp": -0.2982947086610066,
       "family": "formula",
@@ -431022,7 +431022,9 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-18T11:09:48.921364+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-19T02:06:26+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to \"AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (n=5, cum R 2.0071), which stands as this record's one probe candidate"
     },
     {
       "name": "AUDCAD.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=2",
@@ -510163,7 +510165,7 @@
       "restored_at": "2026-12-19T02:02:42+00:00",
       "restore_reason": "already funded by the allocator at 0.23% heat; the allocator's current solve gives this sleeve 0.23% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=-1' (funded book))",
       "cost_hash": "adba4c64452c3869",
-      "cost_basis_source": "clock identity NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=-1",
+      "cost_basis_source": "row",
       "artifact": {
         "version_hash": "2d752f757c5ac9e6",
         "ok": true,
@@ -510317,7 +510319,7 @@
         "weekday": 1
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T02:02:49+00:00",
       "cell_id": "NZDCHF.mass_screen_clock.p=a15f79d1cc06a2c1",
@@ -510792,7 +510794,7 @@
       "window": "asia",
       "vs_armed": null,
       "state": null,
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T02:02:49+00:00",
       "cell_id": null,
@@ -510846,7 +510848,7 @@
         "timeframe": "H1"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T02:02:49+00:00",
       "cell_id": "CHFJPY.formula.p=bfb27363ac04abb6",
@@ -510901,7 +510903,7 @@
         "timeframe": "M15"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T02:02:49+00:00",
       "cell_id": "CHFJPY@M15.formula.p=1801c055584fc06e",
@@ -510951,7 +510953,7 @@
         "timeframe": "M30"
       },
       "exec": "family_market",
-      "standby_class": "unpriced_mechanism",
+      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T02:02:49+00:00",
       "cell_id": "CHFJPY@M30.formula.p=979e58d3c677804a",
@@ -516168,7 +516170,9 @@
       "current_standby_reason_at": "2026-12-19T02:02:49+00:00",
       "cell_id": "AUDCAD.formula.p=c1c4f5d1a97f46b3",
       "cert_key": "external.AUDCAD.formula.p=c1c4f5d1a97f46b3",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-18T11:09:48.921364+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=1_norm=240_regime=low_vol_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
@@ -516217,7 +516221,9 @@
       "current_standby_reason_at": "2026-12-19T02:02:49+00:00",
       "cell_id": "AUDCAD.formula.p=e04258c4b9537331",
       "cert_key": "external.AUDCAD.formula.p=e04258c4b9537331",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-18T11:09:48.921364+00:00"
     },
     {
       "name": "XAUAUD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_side=1_stamp_hour=1",
@@ -516260,7 +516266,9 @@
       "current_standby_reason_at": "2026-12-19T02:02:49+00:00",
       "cell_id": "XAUAUD@M30.clock_transition.p=7ecdb64f79fb1f08",
       "cert_key": "external.XAUAUD@M30.clock_transition.p=7ecdb64f79fb1f08",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-18T11:09:48.921364+00:00"
     },
     {
       "name": "XAUUSD.asia#rr=2.5_session=asia_vol_filter=high",
@@ -516297,7 +516305,9 @@
       "current_standby_reason_at": "2026-12-19T02:02:49+00:00",
       "cell_id": null,
       "cert_key": null,
-      "cell_id_how": "unresolved: no certificate in the survivor store answers to this row"
+      "cell_id_how": "unresolved: no certificate in the survivor store answers to this row",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-18T11:09:48.921364+00:00"
     },
     {
       "name": "XAUUSD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1",
@@ -516340,6 +516350,330 @@
       "current_standby_reason_at": "2026-12-19T02:02:49+00:00",
       "cell_id": "XAUUSD@M30.clock_transition.p=0277dfd8ff00ed26",
       "cert_key": "external.XAUUSD@M30.clock_transition.p=0277dfd8ff00ed26",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-18T11:09:48.921364+00:00"
+    },
+    {
+      "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
+      "symbol": "AUDCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": -0.0003058271,
+        "heat_earned": 0.0,
+        "joined": "joined on 'audcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.96 at correlation +0.12 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T02:06:17+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "3ad05f7b985d1ba9030f",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "std",
+          [
+            "decay",
+            "spread",
+            3
+          ],
+          3
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "regime": "high_vol",
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "session": "london_am"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.96 at correlation +0.12 to the held book",
+      "current_standby_reason_at": "2026-12-19T02:06:27+00:00",
+      "cell_id": "AUDCAD.formula.p=e8f281042f93a3c9",
+      "cert_key": "external.AUDCAD.formula.p=e8f281042f93a3c9",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-18T11:09:48.921364+00:00"
+    },
+    {
+      "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delay', 'spread', 120]]_hold_bars=1_norm=240_regime=low_vol_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
+      "symbol": "AUDCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": -0.0003058271,
+        "heat_earned": 0.0,
+        "joined": "joined on 'audcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.96 at correlation +0.12 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T02:06:18+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delay', 'spread', 120]]_hold_bars=1_norm=240_regime=low_vol_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "f1b18a307d8e12a06612",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "delay",
+            "spread",
+            120
+          ]
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "regime": "low_vol",
+        "rr": 1.5,
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "session": "ny_open"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.96 at correlation +0.12 to the held book",
+      "current_standby_reason_at": "2026-12-19T02:06:27+00:00",
+      "cell_id": "AUDCAD.formula.p=77541d33eebc5923",
+      "cert_key": "external.AUDCAD.formula.p=77541d33eebc5923",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-18T11:09:48.921364+00:00"
+    },
+    {
+      "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0",
+      "symbol": "AUDCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": -0.0003058271,
+        "heat_earned": 0.0,
+        "joined": "joined on 'audcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.96 at correlation +0.12 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T02:06:19+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "909b01daea371dfc5fd7",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "ts_backfill",
+            [
+              "decay",
+              "spread",
+              3
+            ],
+            2
+          ]
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "london_am",
+        "side_mode": "fade",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.96 at correlation +0.12 to the held book",
+      "current_standby_reason_at": "2026-12-19T02:06:27+00:00",
+      "cell_id": "AUDCAD.formula.p=702b887fd0310e93",
+      "cert_key": "external.AUDCAD.formula.p=702b887fd0310e93",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-18T11:09:48.921364+00:00"
+    },
+    {
+      "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
+      "symbol": "AUDCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": -0.0003058271,
+        "heat_earned": 0.0,
+        "joined": "joined on 'audcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.96 at correlation +0.12 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T02:06:20+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "d43403bfd7094522e26f",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "std",
+            "spread",
+            3
+          ],
+          3
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "regime": "low_vol",
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "session": "london_am"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.96 at correlation +0.12 to the held book",
+      "current_standby_reason_at": "2026-12-19T02:06:27+00:00",
+      "cell_id": "AUDCAD.formula.p=dbe22b36bc6f7ba3",
+      "cert_key": "external.AUDCAD.formula.p=dbe22b36bc6f7ba3",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-18T11:09:48.921364+00:00"
+    },
+    {
+      "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
+      "symbol": "AUDCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": -0.0003058271,
+        "heat_earned": 0.0,
+        "joined": "joined on 'audcad|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.96 at correlation +0.12 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T02:06:21+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "b06f4edff05d593f7ec2",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          "spread",
+          240
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "regime": "low_vol",
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "session": "ny_open"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.96 at correlation +0.12 to the held book",
+      "current_standby_reason_at": "2026-12-19T02:06:27+00:00",
+      "cell_id": "AUDCAD.formula.p=72ddc75b55a77b6d",
+      "cert_key": "external.AUDCAD.formula.p=72ddc75b55a77b6d",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-18T11:09:48.921364+00:00"
+    },
+    {
+      "name": "AUDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=-1",
+      "symbol": "AUDCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": -0.0002350332,
+        "heat_earned": 0.0,
+        "joined": "joined on 'audcad|mass_screen_clock|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.46 at correlation +0.38 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T02:09:21+00:00",
+      "shadow_exp": 0.0,
+      "family": "mass_screen_clock",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=-1",
+      "sleeve_id": "8cf046523f9ae5c11f5d",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "cond_feat": "",
+        "cond_hi": 1e+300,
+        "cond_lo": -1e+300,
+        "direction": -1,
+        "feat": "",
+        "gv": 1,
+        "hold": 1,
+        "hour": 22,
+        "leader": "",
+        "op": "gt",
+        "session": "london_am",
+        "stop_atr": 2.5,
+        "thr": 0.0,
+        "weekday": -1
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.46 at correlation +0.38 to the held book",
+      "current_standby_reason_at": "2026-12-19T02:09:30+00:00",
+      "cell_id": "AUDCAD.mass_screen_clock.p=64a8ccd4abab1053",
+      "cert_key": "external.AUDCAD.mass_screen_clock.p=64a8ccd4abab1053",
       "cell_id_how": "forward clock key"
     }
   ]

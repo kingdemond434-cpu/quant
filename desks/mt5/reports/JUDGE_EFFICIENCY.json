@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T01:09:15+00:00",
+ "at": "2026-12-19T02:08:24+00:00",
  "ladder": {
   "counts": "first terminal verdicts (JUDGING_RATE verdicts.first_terminal_counts.24h)",
   "floor_now": 100000,
@@ -17,10 +17,10 @@
  },
  "before": {
   "first_verdicts_24h": 13976.0,
-  "first_verdicts_per_day_7d": 25619.0,
+  "first_verdicts_per_day_7d": 25542.0,
   "changed_verdicts_24h": 44018.0,
   "created_24h": 0.0,
-  "created_per_day_7d": 36379.3,
+  "created_per_day_7d": 36347.3,
   "judged_cells_last_sweep": 5645.0,
   "last_sweep_s": 18002.3,
   "judged_cells_per_day": 27092.5,
@@ -30,29 +30,31 @@
   "cores": {
    "n_cpus": 18.0,
    "reserved": 6,
-   "judge_busy_sampled": 2.21,
-   "others_busy_sampled": 11.83,
-   "idle_sampled": 3.96,
-   "judge_tree_avg_this_sweep": 0.61,
+   "judge_busy_sampled": 3.21,
+   "others_busy_sampled": 10.93,
+   "idle_sampled": 3.86,
+   "judge_tree_avg_this_sweep": 0.98,
    "samples": "JUDGING_THROUGHPUT.box and JUDGE_STALL.cores_idle: two 1-s instants; judge_tree_avg = GAUNTLET_HEARTBEAT tree.cpu_s / run wall"
   },
-  "reservation_utilisation": 0.368,
+  "reservation_utilisation": 0.535,
   "time_split": {
-   "plan_s": null,
+   "plan_s": 5760.3,
    "cache_prune_s": 471.7,
-   "cache_prune_share_of_plan": null,
+   "cache_prune_share_of_plan": 0.082,
    "plan_stat_share": 0,
-   "plan_unlink_share": 0.091,
+   "plan_unlink_share": 0.083,
    "plan_steps": {
     "lane_and_docket": 583.9,
     "docket_grouping": 745.0,
     "gate0": 810.8,
     "preflight": 586.9,
     "cache_prune": 471.7,
-    "order": 1462.3
+    "order": 1462.3,
+    "yield_allocation": 1099.6,
+    "prewarm": 0.6
    },
-   "phase_now": "plan",
-   "phase_now_elapsed_s": 5246.6,
+   "phase_now": "build_shards",
+   "phase_now_elapsed_s": 3030.5,
    "prewarm_main_thread_waiting_share": null,
    "prewarm_write_bytes": null,
    "build_vs_evaluate": "UNMEASURED",
@@ -69,16 +71,22 @@
   "never_judged_in_sweep_docket": null,
   "per_core": {
    "first_verdicts_per_day_per_reserved_core": 2329.3,
-   "first_verdicts_per_day_per_busy_core": 6324.0,
+   "first_verdicts_per_day_per_busy_core": 4353.9,
    "judged_cells_per_day_per_reserved_core": 4515.4,
-   "judged_cells_per_day_per_busy_core": 12259.1
+   "judged_cells_per_day_per_busy_core": 8440.0
   },
   "elastic": "UNMEASURED"
  },
  "after_estimate": {
+  "prune_scandir": {
+   "saved_s_per_sweep": 0.0,
+   "sweep_speedup": 1.0,
+   "method": "plan_s x the plan's wall-profile share in external_gauntlet main's stat() (the per-file stat DirEntry.stat removes; unlink stays)",
+   "where": "SEAL_CLEAR patch (external_gauntlet.py is sealed)"
+  },
   "elastic_cores": {
    "granted_cores_at_sample": 6,
-   "usable_cores": 2.21,
+   "usable_cores": 3.21,
    "speedup": 1.0,
    "method": "granted = clamp(n - 2 live reserve - others busy, 6, floor(0.75 n)); usable = granted x measured reservation fill (judge busy / 6); speedup = usable / judge busy, on the two sampled instants",
    "full_borrow_speedup_bound": 2.167
