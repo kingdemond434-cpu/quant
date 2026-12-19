@@ -99182,7 +99182,7 @@
       "cell_id_how": "forward clock key",
       "current_standby_reason": "standby on the current reading -- refused: -0.000031/day is not above the 0.001818/day noise margin -- standalone Sharpe 9.75 at correlation +0.19 to the held book",
       "current_standby_reason_at": "2026-12-18T18:58:23+00:00",
-      "m20_probe_cap": 0.000588,
+      "m20_probe_cap": 0.003684,
       "alloc_probe": {
         "since": "2026-12-19T00:40:52+00:00",
         "heat": 0.000674,
@@ -128172,7 +128172,7 @@
       "cell_id": "NZDCHF.mass_screen_clock.p=f40dfa24d134e831",
       "cert_key": "external.NZDCHF.mass_screen_clock.p=f40dfa24d134e831",
       "cell_id_how": "forward clock key",
-      "m20_probe_cap": 0.00541,
+      "m20_probe_cap": 0.0,
       "alloc_probe": {
         "since": "2026-12-19T00:40:52+00:00",
         "heat": 1.1e-05,
@@ -201513,7 +201513,8 @@
       "cell_id_how": "forward clock key",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'eurchf|asia' prices 'ensemble', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "current_standby_reason_at": "2026-12-19T03:22:05+00:00",
-      "restore_reason": "already funded by the allocator at 5.57% heat; the allocator's current solve gives this sleeve 5.57% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"eurchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book))"
+      "restore_reason": "already funded by the allocator at 5.57% heat; the allocator's current solve gives this sleeve 5.57% heat, written at the 3% promoter ceiling; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"eurchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -278986,7 +278987,7 @@
         "ok": true,
         "problems": []
       },
-      "m20_probe_cap": 0.0,
+      "m20_probe_cap": 0.000588,
       "alloc_probe": {
         "since": "2026-12-19T00:40:52+00:00",
         "heat": 1.1e-05,
@@ -309875,7 +309876,8 @@
         "version_hash": "c3731661049220b3",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=1",
@@ -314090,7 +314092,8 @@
         "version_hash": "60b01340cd1214e2",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['std', 'spread', 12], 3], 120]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -374916,7 +374919,8 @@
         "version_hash": "4781bd2caf3cdfdb",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "CADCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1",
@@ -389621,7 +389625,8 @@
         "version_hash": "2131ff43a5c317f0",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -455041,7 +455046,8 @@
         "problems": []
       },
       "canonical_identity": "eurchf|formula|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "EURGBP.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -518775,7 +518781,8 @@
         "version_hash": "ca7315e36147dc3e",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "CADCHF.clock_transition.asia#atr_n=177_label=tokyo_open_session=ny_open_side=1_stamp_hour=0",
@@ -524887,7 +524894,9 @@
       "current_standby_reason_at": "2026-12-19T04:46:52+00:00",
       "cell_id": "AUDNZD.formula.p=814c37342991bc10",
       "cert_key": "external.AUDNZD.formula.p=814c37342991bc10",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-18T11:09:48.921364+00:00"
     },
     {
       "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -524938,7 +524947,9 @@
       "current_standby_reason_at": "2026-12-19T04:46:52+00:00",
       "cell_id": "AUDNZD.formula.p=c82dfc67e8978fee",
       "cert_key": "external.AUDNZD.formula.p=c82dfc67e8978fee",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-18T11:09:48.921364+00:00"
     },
     {
       "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -524989,7 +525000,71 @@
       "current_standby_reason_at": "2026-12-19T04:46:52+00:00",
       "cell_id": "AUDNZD.formula.p=e523c386e736e26e",
       "cert_key": "external.AUDNZD.formula.p=e523c386e736e26e",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-18T11:09:48.921364+00:00"
+    },
+    {
+      "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
+      "symbol": "AUDNZD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": -0.0004502653,
+        "heat_earned": 0.0,
+        "joined": "joined on 'audnzd|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.93 at correlation +0.07 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-19T04:51:17+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "3d76b62e6e363b824f04",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "ts_backfill",
+          [
+            "min2",
+            [
+              "max",
+              "spread",
+              12
+            ],
+            [
+              "delta",
+              "spread",
+              2
+            ]
+          ],
+          3
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "session": "afternoon"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 1.93 at correlation +0.07 to the held book",
+      "current_standby_reason_at": "2026-12-19T04:51:45+00:00",
+      "cell_id": "AUDNZD.formula.p=5239585e216c1ff9",
+      "cert_key": "external.AUDNZD.formula.p=5239585e216c1ff9",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-18T11:09:48.921364+00:00"
     }
   ]
 }
