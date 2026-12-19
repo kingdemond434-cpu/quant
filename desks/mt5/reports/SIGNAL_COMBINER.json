@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T05:44:04.746892+00:00",
+ "generated_at": "2026-12-19T08:20:17.130565+00:00",
  "source": "signal_combiner",
  "status": "OK",
  "n_targets": 71,
@@ -43,60 +43,60 @@
   "population": 24,
   "top_configs": [
    {
-    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 1960,
-    "score": 0.75518,
-    "g_inner_sum": -760.640896,
-    "selected": 25
-   },
-   {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 148.4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 1960,
-    "score": 0.74157,
+    "n": 1965,
+    "score": 0.79399,
     "g_inner_sum": -858.988824,
     "selected": 30
    },
    {
-    "key": "{\"comb\": \"hrp\", \"hold\": 6, \"kmax\": 16, \"m\": 1.5, \"tilt\": 0.0}",
-    "n": 2335,
-    "score": 0.66907,
-    "g_inner_sum": -1091.468499,
-    "selected": 121
+    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 1965,
+    "score": 0.78421,
+    "g_inner_sum": -760.640896,
+    "selected": 25
+   },
+   {
+    "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 1965,
+    "score": 0.75237,
+    "g_inner_sum": -297.33718,
+    "selected": 68
+   },
+   {
+    "key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
+    "n": 1965,
+    "score": 0.68758,
+    "g_inner_sum": -267.300513,
+    "selected": 141
+   },
+   {
+    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
+    "n": 1965,
+    "score": 0.67859,
+    "g_inner_sum": -2015.758178,
+    "selected": 107
    },
    {
     "key": "{\"comb\": \"enet\", \"hold\": 12, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.03, \"m\": 1.5, \"tilt\": 0.0}",
-    "n": 1960,
-    "score": 0.6527,
+    "n": 1965,
+    "score": 0.6703,
     "g_inner_sum": -670.57596,
     "selected": 15
    },
    {
-    "key": "{\"comb\": \"enet\", \"hold\": 12, \"kmax\": 24, \"l1\": 0.5, \"lam\": 0.1, \"m\": 1.5, \"tilt\": 0.0}",
-    "n": 2335,
-    "score": 0.64215,
-    "g_inner_sum": -755.605831,
-    "selected": 38
-   },
-   {
-    "key": "{\"comb\": \"hrp\", \"hold\": 12, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2335,
-    "score": 0.60796,
-    "g_inner_sum": -1128.022498,
-    "selected": 91
-   },
-   {
-    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 16, \"m\": 1.75, \"tilt\": 0.0}",
-    "n": 1960,
-    "score": 0.59656,
-    "g_inner_sum": -624.177005,
-    "selected": 63
-   },
-   {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 115.6, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 1960,
-    "score": 0.5835,
+    "n": 1965,
+    "score": 0.64724,
     "g_inner_sum": -871.608108,
     "selected": 1
+   },
+   {
+    "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 1965,
+    "score": 0.64027,
+    "g_inner_sum": -57681.367191,
+    "selected": 46
    }
   ],
   "last_evolution": {
@@ -13726,54 +13726,6 @@
    "proposal_verdict": "inner-fold growth <= 0"
   },
   {
-   "symbol": "AUDCAD",
-   "n_members_offered": 48,
-   "n_members_built": 42,
-   "cost_frac": 8.775862992277782e-05,
-   "cell": "AUDCAD.ensemble.london",
-   "session": "london",
-   "train_hours": [
-    8,
-    16
-   ],
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-07-08 10:00:00+00:00",
-   "cost_surface": {
-    "base": 8.775862992277782e-05,
-    "fusion_hour_ratio_max": 1.083,
-    "ftmo_refused_hours": 1,
-    "ftmo_hours_lifted": 23,
-    "max_over_base": 2.929
-   },
-   "status": "NO_WEIGHTS",
-   "n_configs": 24,
-   "pbo": 0.0,
-   "selected": {
-    "comb": "ridge_1n",
-    "hold": 12,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0,
-    "k": 190.6
-   },
-   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.0,
-   "g_full": 0.0,
-   "g_best_member": -0.446125,
-   "d_elogw": 0.446125,
-   "n_full": 0,
-   "t_full": 0.0,
-   "t_deflated": -1.98,
-   "holdout_net": 0.0,
-   "holdout_n": 0,
-   "net_full": 0.0,
-   "by_regime": null,
-   "proposed": false,
-   "proposal_verdict": "NO_WEIGHTS"
-  },
-  {
    "symbol": "HK50",
    "n_members_offered": 40,
    "n_members_built": 40,
@@ -21130,43 +21082,112 @@
    },
    "proposed": false,
    "proposal_verdict": "OOS t not above the configs' expected max"
+  },
+  {
+   "symbol": "GBPAUD",
+   "n_members_offered": 48,
+   "n_members_built": 48,
+   "cost_frac": 7.272202715766168e-05,
+   "cell": "GBPAUD.ensemble.ldn_ny",
+   "session": "ldn_ny",
+   "train_hours": [
+    15,
+    19
+   ],
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-07-04 21:00:00+00:00",
+   "cost_surface": {
+    "base": 7.272202715766168e-05,
+    "fusion_hour_ratio_max": 43.0,
+    "ftmo_refused_hours": 1,
+    "ftmo_hours_lifted": 23,
+    "max_over_base": 43.0
+   },
+   "status": "COMBINED",
+   "n_configs": 24,
+   "pbo": 0.0,
+   "selected": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+   "g_inner": 0.0,
+   "g_full": 0.0,
+   "g_best_member": -0.02727,
+   "d_elogw": 0.02727,
+   "n_full": 0,
+   "t_full": 0.0,
+   "t_deflated": -1.98,
+   "holdout_net": 0.0,
+   "holdout_n": 0,
+   "net_full": 0.0,
+   "by_regime": null,
+   "n_members": 2,
+   "weights": [
+    -0.000333387,
+    -8.6165e-06
+   ],
+   "hold_bars": 12,
+   "threshold": 0.21263536,
+   "combiner": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "n_exotic_or_cross_inputs": 0,
+   "capacity": {
+    "median_ticks_per_bar": 5438.5,
+    "participation_1pct_ticks": 54.38,
+    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
+   },
+   "proposed": false,
+   "proposal_verdict": "n_full<30"
   }
  ],
  "mode": "resident",
  "n_inputs": {
-  "certificates": 2945,
+  "certificates": 3026,
   "library": 3314,
   "targets": 71,
   "members_total": 2880
  },
  "library": {
-  "pool_cells": 27654,
+  "pool_cells": 27757,
   "by_class": {
-   "failed_positive": 24354,
-   "certified": 1044,
-   "near_miss": 2256
+   "failed_positive": 24447,
+   "certified": 1048,
+   "near_miss": 2262
   },
-  "params_indexed": 18041,
-  "params_wanted": 9635,
+  "params_indexed": 18085,
+  "params_wanted": 9734,
   "docket_scan": {
    "status": "BUDGET_EXHAUSTED",
-   "found": 4,
-   "rows": 198656,
+   "found": 44,
+   "rows": 228864,
    "vintage": "1797540856:6385257924",
-   "offset": 3910219396
+   "offset": 4296156303
   },
-  "ledger_cursor": 1040685092,
-  "ledger_size": 1040685092,
-  "seconds": 792.2
+  "ledger_cursor": 1045076880,
+  "ledger_size": 1045076880,
+  "seconds": 502.8
  },
  "resident": {
-  "pid": 22312,
-  "started_at": "2026-12-18T22:20:23.744714+00:00",
-  "steps": 9,
-  "proposed_this_process": 1,
+  "pid": 40812,
+  "started_at": "2026-12-19T07:05:11.023646+00:00",
+  "steps": 1,
+  "proposed_this_process": 0,
   "priority": "BELOW_NORMAL",
   "duty": {
-   "busy_s": 25265.2,
+   "busy_s": 4506.0,
    "idle_s": 0.0,
    "duty_lifetime": 1.0,
    "duty_last_hour": 1.0,
