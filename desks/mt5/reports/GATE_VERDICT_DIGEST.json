@@ -1,6 +1,6 @@
 {
  "schema": "gate_verdict_digest/1",
- "generated_at": "2026-12-19T16:42:43+00:00",
+ "generated_at": "2026-12-19T17:02:52+00:00",
  "status": "MEASURED",
  "producer": "desks/mt5/research/gate_verdict_digest.py --live (job supervisor producer judge_verdict_digest, continuous; incremental over the judge's ledger)",
  "ledger": {
@@ -2195,8 +2195,32 @@
   "status": "CLEAN"
  },
  "in_flight": {
-  "status": "MERGED",
-  "why": "the newest plan is merged: read the record",
+  "status": "IN_FLIGHT",
+  "token": "0d61b1295e41f080",
+  "shards_published": [
+   "5"
+  ],
+  "rows": 1391,
+  "by_status": {
+   "FINAL": 1381,
+   "REJECTED_TERMINAL_PENDING": 9,
+   "PROVISIONAL": 1
+  },
+  "final_by_terminal_gate_id": {
+   "in_sample_screen": 97
+  },
+  "final_unmeasured_by_reason": {
+   "no_signals": 450,
+   "no_trades": 360,
+   "too_rare": 220,
+   "short_history_after_cut": 184,
+   "lockbox_consumed_history": 70
+  },
+  "refused_rows": {
+   "n": 0,
+   "sample": [],
+   "rule": "a published row may never pass a cell"
+  },
   "abandoned_plans": [],
   "last_merged": {
    "token": "b3c4e76a1591bf5b",
