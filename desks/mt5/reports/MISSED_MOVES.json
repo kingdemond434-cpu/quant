@@ -13377,7 +13377,7 @@
    "H4": 6
   }
  },
- "elapsed_s": 3.56,
+ "elapsed_s": 2.49,
  "gap_targets": {
   "classes": [
    {
@@ -14407,7 +14407,7 @@
   ],
   "rule": "hunt a GENERAL mechanism of this type on this symbol / class and timeframe; no move, date or price is given on purpose -- the judge and forward clocks decide, every trial is charged"
  },
- "generated_at": "2026-12-19T03:53:07+00:00",
+ "generated_at": "2026-12-19T06:17:17+00:00",
  "inputs": {
   "certificates": "READ",
   "family_map": "READ",
@@ -14483,7 +14483,7 @@
  "summary": {
   "deferred_by_budget": 0,
   "desk_coverage_pct": 9.67,
-  "n_edges": 27900,
+  "n_edges": 25099,
   "relabelled_this_pass": 0,
   "symbols_measured": 190,
   "symbols_set_aside": {
@@ -14493,30 +14493,30 @@
   "symbols_unmeasured": 3
  },
  "unmapped_families": {
-  "asia": 4,
-  "carry": 15,
+  "asia": 5,
+  "carry": 14,
   "conditioning_model": 3,
   "dav_range_filter_adx": 1,
   "dav_supertrend_trail": 1,
   "dow_effect": 2,
-  "ensemble": 24,
-  "entry_conditioned": 670,
-  "exit_operated": 14,
+  "ensemble": 26,
+  "entry_conditioned": 629,
+  "exit_operated": 15,
   "exogenous_conditioner": 2,
-  "formula": 19374,
+  "formula": 17568,
   "gotobi_tokyo_fix": 2,
-  "joint_genome": 130,
+  "joint_genome": 120,
   "lead_lag": 5,
   "macro_conditional": 48,
-  "mass_screen_clock": 410,
-  "mass_screen_cond": 24,
+  "mass_screen_clock": 317,
+  "mass_screen_cond": 26,
   "mass_screen_lead": 6,
   "mass_screen_thresh": 3,
   "neural_policy": 1,
-  "rule_builder": 2,
-  "spread_state": 58,
+  "rule_builder": 5,
+  "spread_state": 53,
   "style_premia": 3,
-  "triangle": 29,
+  "triangle": 26,
   "turn_of_month": 5
  },
  "unmapped_on_purpose": {

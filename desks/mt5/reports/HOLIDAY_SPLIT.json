@@ -1,86 +1,86 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T03:19:21.343919+00:00",
+ "generated_at": "2026-12-19T06:11:21.219339+00:00",
  "status": "MEASURED",
  "rule": "a meter: per-trade realised R from each clock's own ledger, tagged by the US/UK/JP holiday, half-day and eve calendars on each market's local date; never a gate, never a sizing input; candidate rules are two-sided and unwired",
  "calendar": "libs/regime/holiday_calendar.py (by rule, stdlib only)",
  "clocks": {
-  "listed": 10451,
-  "read": 9192,
+  "listed": 10507,
+  "read": 9276,
   "unmeasured": {
-   "NO_LEDGER": 838,
+   "NO_LEDGER": 850,
    "NO_TRADES": 73,
-   "UNMEASURED_SHARED_LEDGER": 348
+   "UNMEASURED_SHARED_LEDGER": 308
   },
   "lanes_absent": []
  },
- "n_trades": 766573,
- "n_forward": 24031,
+ "n_trades": 774211,
+ "n_forward": 24115,
  "by_tag": {
   "JP_EVE": {
-   "n": 35250,
-   "mean_r": 0.2492,
-   "sum_r": 8784.134,
-   "sd_r": 0.654,
-   "n_clocks": 8483,
+   "n": 35564,
+   "mean_r": 0.2495,
+   "sum_r": 8872.4093,
+   "sd_r": 0.6535,
+   "n_clocks": 8561,
    "spread": {
-    "n": 18194,
-    "ratio_to_ordinary_median": 8.9066
+    "n": 18331,
+    "ratio_to_ordinary_median": 8.919
    }
   },
   "JP_HOLIDAY": {
-   "n": 51571,
-   "mean_r": 0.294,
-   "sum_r": 15159.8329,
-   "sd_r": 0.9597,
-   "n_clocks": 8686,
+   "n": 52058,
+   "mean_r": 0.2942,
+   "sum_r": 15313.4427,
+   "sd_r": 0.9569,
+   "n_clocks": 8767,
    "spread": {
-    "n": 31284,
-    "ratio_to_ordinary_median": 6.0214
+    "n": 31511,
+    "ratio_to_ordinary_median": 6.0197
    }
   },
   "ORDINARY": {
-   "n": 643602,
-   "mean_r": 0.2081,
-   "sum_r": 133920.3959,
+   "n": 650122,
+   "mean_r": 0.2089,
+   "sum_r": 135842.8868,
    "sd_r": 0.7591,
-   "n_clocks": 9188,
+   "n_clocks": 9272,
    "spread": {
-    "n": 338636,
-    "ratio_to_ordinary_median": 6.5687
+    "n": 341636,
+    "ratio_to_ordinary_median": 6.5793
    }
   },
   "UK_EVE": {
-   "n": 912,
-   "mean_r": -0.0711,
-   "sum_r": -64.8178,
-   "sd_r": 0.5244,
-   "n_clocks": 878,
+   "n": 916,
+   "mean_r": -0.0695,
+   "sum_r": -63.6845,
+   "sd_r": 0.5239,
+   "n_clocks": 881,
    "spread": {
-    "n": 368,
-    "ratio_to_ordinary_median": 0.9385
+    "n": 369,
+    "ratio_to_ordinary_median": 0.9387
    }
   },
   "UK_HOLIDAY": {
-   "n": 8878,
-   "mean_r": 0.2522,
-   "sum_r": 2239.355,
+   "n": 8961,
+   "mean_r": 0.2543,
+   "sum_r": 2279.0002,
    "sd_r": 0.6059,
-   "n_clocks": 7322,
+   "n_clocks": 7387,
    "spread": {
-    "n": 3284,
-    "ratio_to_ordinary_median": 5.8981
+    "n": 3310,
+    "ratio_to_ordinary_median": 5.9008
    }
   },
   "US_EVE": {
-   "n": 8918,
-   "mean_r": 0.3469,
-   "sum_r": 3093.8237,
-   "sd_r": 0.554,
-   "n_clocks": 7350,
+   "n": 8991,
+   "mean_r": 0.3461,
+   "sum_r": 3111.9289,
+   "sd_r": 0.5525,
+   "n_clocks": 7412,
    "spread": {
-    "n": 4083,
-    "ratio_to_ordinary_median": 8.1776
+    "n": 4123,
+    "ratio_to_ordinary_median": 8.2256
    }
   },
   "US_HALF": {
@@ -95,14 +95,14 @@
    }
   },
   "US_HOLIDAY": {
-   "n": 17235,
-   "mean_r": 0.1793,
-   "sum_r": 3089.8922,
-   "sd_r": 1.01,
-   "n_clocks": 7614,
+   "n": 17392,
+   "mean_r": 0.1833,
+   "sum_r": 3187.1602,
+   "sd_r": 1.0082,
+   "n_clocks": 7685,
    "spread": {
-    "n": 7093,
-    "ratio_to_ordinary_median": 6.0344
+    "n": 7142,
+    "ratio_to_ordinary_median": 6.0282
    }
   }
  },
@@ -130,14 +130,14 @@
    }
   },
   "ORDINARY": {
-   "n": 23730,
-   "mean_r": 0.0678,
-   "sum_r": 1608.3235,
-   "sd_r": 0.6052,
-   "n_clocks": 4770,
+   "n": 23814,
+   "mean_r": 0.068,
+   "sum_r": 1619.8948,
+   "sd_r": 0.6048,
+   "n_clocks": 4811,
    "spread": {
-    "n": 11619,
-    "ratio_to_ordinary_median": 8.3502
+    "n": 11650,
+    "ratio_to_ordinary_median": 8.3832
    }
   },
   "US_EVE": {
@@ -205,104 +205,104 @@
   },
   "AUDCHF.asia": {
    "JP_EVE": {
-    "n": 3374,
-    "mean_r": 0.3167
+    "n": 3438,
+    "mean_r": 0.3203
    },
    "JP_HOLIDAY": {
-    "n": 4892,
-    "mean_r": 0.1419
+    "n": 4999,
+    "mean_r": 0.1436
    },
    "ORDINARY": {
-    "n": 58692,
-    "mean_r": 0.3044
+    "n": 59967,
+    "mean_r": 0.3079
    },
    "UK_EVE": {
-    "n": 55,
-    "mean_r": -0.1403
+    "n": 56,
+    "mean_r": -0.1279
    },
    "UK_HOLIDAY": {
-    "n": 741,
-    "mean_r": 0.6861
+    "n": 758,
+    "mean_r": 0.6826
    },
    "US_EVE": {
-    "n": 613,
-    "mean_r": 0.4654
+    "n": 630,
+    "mean_r": 0.4597
    },
    "US_HALF": {
     "n": 7,
     "mean_r": -0.5162
    },
    "US_HOLIDAY": {
-    "n": 1606,
-    "mean_r": 0.4827
+    "n": 1639,
+    "mean_r": 0.4872
    }
   },
   "AUDJPY.asia": {
    "JP_EVE": {
-    "n": 607,
-    "mean_r": 0.3363
+    "n": 624,
+    "mean_r": 0.334
    },
    "JP_HOLIDAY": {
-    "n": 852,
-    "mean_r": 0.2541
+    "n": 890,
+    "mean_r": 0.2539
    },
    "ORDINARY": {
-    "n": 10686,
-    "mean_r": 0.0196
+    "n": 11369,
+    "mean_r": 0.024
    },
    "UK_EVE": {
     "n": 7,
     "mean_r": 0.3778
    },
    "UK_HOLIDAY": {
-    "n": 143,
-    "mean_r": 0.1592
+    "n": 151,
+    "mean_r": 0.1502
    },
    "US_EVE": {
-    "n": 156,
-    "mean_r": 0.2106
+    "n": 164,
+    "mean_r": 0.2035
    },
    "US_HALF": {
     "n": 7,
     "mean_r": -0.4397
    },
    "US_HOLIDAY": {
-    "n": 299,
-    "mean_r": -0.119
+    "n": 315,
+    "mean_r": -0.1207
    }
   },
   "AUDNZD.asia": {
    "JP_EVE": {
-    "n": 682,
-    "mean_r": 0.2867
+    "n": 757,
+    "mean_r": 0.2803
    },
    "JP_HOLIDAY": {
-    "n": 948,
-    "mean_r": 0.2249
+    "n": 1062,
+    "mean_r": 0.2306
    },
    "ORDINARY": {
-    "n": 12430,
-    "mean_r": 0.1798
+    "n": 13948,
+    "mean_r": 0.1898
    },
    "UK_EVE": {
     "n": 13,
     "mean_r": 0.6288
    },
    "UK_HOLIDAY": {
-    "n": 174,
-    "mean_r": 0.1889
+    "n": 192,
+    "mean_r": 0.2202
    },
    "US_EVE": {
-    "n": 189,
-    "mean_r": 0.2886
+    "n": 209,
+    "mean_r": 0.2997
    },
    "US_HALF": {
     "n": 10,
     "mean_r": 0.0365
    },
    "US_HOLIDAY": {
-    "n": 310,
-    "mean_r": 0.4952
+    "n": 348,
+    "mean_r": 0.5195
    }
   },
   "AUDUSD.asia": {
@@ -315,8 +315,8 @@
     "mean_r": 0.8748
    },
    "ORDINARY": {
-    "n": 389,
-    "mean_r": 0.0433
+    "n": 400,
+    "mean_r": 0.0482
    },
    "UK_HOLIDAY": {
     "n": 1,
@@ -347,36 +347,62 @@
   },
   "CADCHF.asia": {
    "JP_EVE": {
-    "n": 2771,
-    "mean_r": 0.3124
+    "n": 2919,
+    "mean_r": 0.3092
    },
    "JP_HOLIDAY": {
-    "n": 4073,
-    "mean_r": 0.4466
+    "n": 4286,
+    "mean_r": 0.4427
    },
    "ORDINARY": {
-    "n": 50284,
-    "mean_r": 0.2796
+    "n": 53123,
+    "mean_r": 0.2792
    },
    "UK_EVE": {
-    "n": 114,
-    "mean_r": -0.3133
+    "n": 117,
+    "mean_r": -0.3003
    },
    "UK_HOLIDAY": {
-    "n": 738,
-    "mean_r": 0.5013
+    "n": 777,
+    "mean_r": 0.5024
    },
    "US_EVE": {
-    "n": 611,
-    "mean_r": 0.2547
+    "n": 638,
+    "mean_r": 0.2516
    },
    "US_HALF": {
     "n": 17,
     "mean_r": 0.5051
    },
    "US_HOLIDAY": {
-    "n": 1385,
-    "mean_r": 0.6009
+    "n": 1452,
+    "mean_r": 0.605
+   }
+  },
+  "CADCHF.continuous": {
+   "JP_EVE": {
+    "n": 10,
+    "mean_r": -0.2121
+   },
+   "JP_HOLIDAY": {
+    "n": 15,
+    "mean_r": 0.7128
+   },
+   "ORDINARY": {
+    "n": 118,
+    "mean_r": 0.4133
+   },
+   "UK_HOLIDAY": {
+    "n": 1,
+    "mean_r": 0.9267
+   },
+   "US_EVE": {
+    "n": 1,
+    "mean_r": 0.2702
+   },
+   "US_HOLIDAY": {
+    "n": 3,
+    "mean_r": 1.0039
    }
   },
   "CADJPY.asia": {
@@ -625,8 +651,8 @@
     "mean_r": 0.1667
    },
    "ORDINARY": {
-    "n": 3470,
-    "mean_r": 0.1074
+    "n": 3546,
+    "mean_r": 0.1115
    },
    "UK_EVE": {
     "n": 14,
@@ -1234,45 +1260,45 @@
  "candidates": [
   {
    "tag": "JP_EVE",
-   "n": 35250,
-   "n_ordinary": 643602,
-   "t_vs_ordinary": 11.391,
+   "n": 35564,
+   "n_ordinary": 650122,
+   "t_vs_ordinary": 11.287,
    "wired": false,
    "candidate": "RAISE",
    "why": "the tag pays more than ordinary days: a size increase is the candidate"
   },
   {
    "tag": "JP_HOLIDAY",
-   "n": 51571,
-   "n_ordinary": 643602,
-   "t_vs_ordinary": 19.831,
+   "n": 52058,
+   "n_ordinary": 650122,
+   "t_vs_ordinary": 19.824,
    "wired": false,
    "candidate": "RAISE",
    "why": "the tag pays more than ordinary days: a size increase is the candidate"
   },
   {
    "tag": "UK_EVE",
-   "n": 912,
-   "n_ordinary": 643602,
-   "t_vs_ordinary": -16.051,
+   "n": 916,
+   "n_ordinary": 650122,
+   "t_vs_ordinary": -16.063,
    "wired": false,
    "candidate": "LOWER",
    "why": "the tag pays less than ordinary days: a size decrease is the candidate"
   },
   {
    "tag": "UK_HOLIDAY",
-   "n": 8878,
-   "n_ordinary": 643602,
-   "t_vs_ordinary": 6.793,
+   "n": 8961,
+   "n_ordinary": 650122,
+   "t_vs_ordinary": 7.014,
    "wired": false,
    "candidate": "RAISE",
    "why": "the tag pays more than ordinary days: a size increase is the candidate"
   },
   {
    "tag": "US_EVE",
-   "n": 8918,
-   "n_ordinary": 643602,
-   "t_vs_ordinary": 23.367,
+   "n": 8991,
+   "n_ordinary": 650122,
+   "t_vs_ordinary": 23.239,
    "wired": false,
    "candidate": "RAISE",
    "why": "the tag pays more than ordinary days: a size increase is the candidate"
@@ -1280,17 +1306,17 @@
   {
    "tag": "US_HALF",
    "n": 207,
-   "n_ordinary": 643602,
-   "t_vs_ordinary": -4.456,
+   "n_ordinary": 650122,
+   "t_vs_ordinary": -4.478,
    "wired": false,
    "candidate": "LOWER",
    "why": "the tag pays less than ordinary days: a size decrease is the candidate"
   },
   {
    "tag": "US_HOLIDAY",
-   "n": 17235,
-   "n_ordinary": 643602,
-   "t_vs_ordinary": -3.716,
+   "n": 17392,
+   "n_ordinary": 650122,
+   "t_vs_ordinary": -3.336,
    "wired": false,
    "candidate": "LOWER",
    "why": "the tag pays less than ordinary days: a size decrease is the candidate"
