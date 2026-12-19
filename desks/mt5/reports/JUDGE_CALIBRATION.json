@@ -2,13 +2,12 @@
  "schema": "judge_calibration/v1",
  "generated_at": "2026-12-19T10:55:19+00:00",
  "built_at": "2026-12-19T10:55:19+00:00",
- "checked_at": "2026-12-19T10:55:19+00:00",
+ "checked_at": "2026-12-19T13:14:49+00:00",
  "build_id": "0d62978bc91b2fcc",
  "producer": "desks/mt5/research/judge_calibration.py",
  "cadence": {
-  "recomputed": true,
-  "why": "4 clock(s) matured since the last build",
-  "rule": "a clock matured since the last build, or the last build >= 7 days"
+  "recomputed": false,
+  "why": "no clock matured since the last build and it is under 7 days old"
  },
  "inputs": {
   "lanes": {
