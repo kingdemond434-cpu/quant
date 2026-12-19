@@ -16,7 +16,7 @@
  "last_sweep_s": 15218.6,
  "uptime_s": 175203.3,
  "last_sweep_ended_utc": "2026-12-19T09:19:17+00:00",
- "heartbeat_utc": "2026-12-19T12:04:46+00:00",
+ "heartbeat_utc": "2026-12-19T12:19:52+00:00",
  "sweep_phase": {
   "pid": 14576,
   "sweep_started_utc": "2026-12-19T09:19:39+00:00",
@@ -335,42 +335,42 @@
      "process": {}
     },
     "merge_and_publish": {
-     "samples": 178,
+     "samples": 259,
      "top": [
       {
        "stack": "bootstrap.py:stationary_block_indices:36 < cell_tests.py:_boot_weights:41 < cell_tests.py:cell_spa:62 < external_gauntlet.py:run_gauntlet:4357 < external_gauntlet.py:main:5263 < external_gauntlet.py:run_sharded:6690",
-       "n": 51,
-       "share": 0.287
+       "n": 69,
+       "share": 0.266
       },
       {
        "stack": "threading.py:join:1132 < external_gauntlet.py:drain:6488 < external_gauntlet.py:_run_shards:6646 < external_gauntlet.py:main:5237 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654",
        "n": 36,
-       "share": 0.202
+       "share": 0.139
       },
       {
        "stack": "cell_tests.py:_boot_weights:42 < cell_tests.py:cell_spa:62 < external_gauntlet.py:run_gauntlet:4357 < external_gauntlet.py:main:5263 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654",
-       "n": 25,
-       "share": 0.14
+       "n": 28,
+       "share": 0.108
       },
       {
        "stack": "bootstrap.py:stationary_block_indices:34 < cell_tests.py:_boot_weights:41 < cell_tests.py:cell_spa:62 < external_gauntlet.py:run_gauntlet:4357 < external_gauntlet.py:main:5263 < external_gauntlet.py:run_sharded:6690",
-       "n": 17,
-       "share": 0.096
+       "n": 23,
+       "share": 0.089
       },
       {
-       "stack": "_methods.py:_clip:113 < fromnumeric.py:_wrapfunc:54 < fromnumeric.py:clip:2334 < cell_tests.py:_boot_weights:42 < cell_tests.py:cell_spa:62 < external_gauntlet.py:run_gauntlet:4357",
-       "n": 6,
-       "share": 0.034
+       "stack": "family_firing.py:refill:1037 < family_firing.py:iter_json_array:1064 < funnel_census.py:<genexpr>:252 < __init__.py:update:709 < __init__.py:__init__:614 < funnel_census.py:build:251",
+       "n": 10,
+       "share": 0.039
       }
      ],
      "process": {
-      "cpu_s": 839.2,
-      "page_faults": 6559075.0,
-      "read_bytes": 330960716.0,
-      "write_bytes": 1213104488.0,
-      "sampled_s": 1770.0,
-      "rss_mb_max": 14495.5,
-      "cpu_share_of_wall": 0.474
+      "cpu_s": 1185.1,
+      "page_faults": 19722460.0,
+      "read_bytes": 7580390767.0,
+      "write_bytes": 1684887630.0,
+      "sampled_s": 2580.0,
+      "rss_mb_max": 14921.4,
+      "cpu_share_of_wall": 0.459
      }
     },
     "merge_and_publish#workers": {
