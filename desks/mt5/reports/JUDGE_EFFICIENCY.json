@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T18:59:21+00:00",
+ "at": "2026-12-19T20:13:20+00:00",
  "ladder": {
   "counts": "first terminal verdicts (JUDGING_RATE verdicts.first_terminal_counts.24h)",
   "floor_now": 100000,
@@ -20,7 +20,7 @@
   "first_verdicts_per_day_7d": 24172.4,
   "changed_verdicts_24h": 63834.0,
   "created_24h": 0.0,
-  "created_per_day_7d": 33980.0,
+  "created_per_day_7d": 33937.1,
   "judged_cells_last_sweep": 3150.0,
   "last_sweep_s": 11286.9,
   "judged_cells_per_day": 24112.9,
@@ -30,13 +30,13 @@
   "cores": {
    "n_cpus": 18.0,
    "reserved": 6,
-   "judge_busy_sampled": 1.05,
-   "others_busy_sampled": 13.16,
-   "idle_sampled": 3.79,
-   "judge_tree_avg_this_sweep": 0.69,
+   "judge_busy_sampled": 0.71,
+   "others_busy_sampled": 14.44,
+   "idle_sampled": 2.85,
+   "judge_tree_avg_this_sweep": 0.51,
    "samples": "JUDGING_THROUGHPUT.box and JUDGE_STALL.cores_idle: two 1-s instants; judge_tree_avg = GAUNTLET_HEARTBEAT tree.cpu_s / run wall"
   },
-  "reservation_utilisation": 0.175,
+  "reservation_utilisation": 0.118,
   "time_split": {
    "plan_s": 4845.5,
    "cache_prune_s": 57.4,
@@ -53,8 +53,8 @@
     "yield_allocation": 1087.8,
     "prewarm": 0.6
    },
-   "phase_now": "build_shards",
-   "phase_now_elapsed_s": 71.5,
+   "phase_now": "rule_shards",
+   "phase_now_elapsed_s": 42.6,
    "prewarm_main_thread_waiting_share": null,
    "prewarm_write_bytes": null,
    "build_vs_evaluate": "UNMEASURED",
@@ -71,9 +71,9 @@
   "never_judged_in_sweep_docket": null,
   "per_core": {
    "first_verdicts_per_day_per_reserved_core": 3024.0,
-   "first_verdicts_per_day_per_busy_core": 17280.0,
+   "first_verdicts_per_day_per_busy_core": 25554.9,
    "judged_cells_per_day_per_reserved_core": 4018.8,
-   "judged_cells_per_day_per_busy_core": 22964.7
+   "judged_cells_per_day_per_busy_core": 33961.8
   },
   "elastic": "UNMEASURED"
  },
@@ -86,7 +86,7 @@
   },
   "elastic_cores": {
    "granted_cores_at_sample": 6,
-   "usable_cores": 1.05,
+   "usable_cores": 0.71,
    "speedup": 1.0,
    "method": "granted = clamp(n - 2 live reserve - others busy, 6, floor(0.75 n)); usable = granted x measured reservation fill (judge busy / 6); speedup = usable / judge busy, on the two sampled instants",
    "full_borrow_speedup_bound": 2.167
