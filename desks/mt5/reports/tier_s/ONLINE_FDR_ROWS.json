@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T05:02:13.449200+00:00",
+ "generated_utc": "2026-12-20T08:19:05.030922+00:00",
  "over_budget": [
   {
    "test_id": "external.CADCHF@M5.formula.p=da8e53febf226905",
@@ -143275,6 +143275,84 @@
    "elond_reject": false,
    "certified": true,
    "over_budget": true
+  },
+  {
+   "test_id": "external.AUDUSD@M15.overnight_gap_decay.p=1c68a44fb7006571",
+   "at": "2026-12-20T07:16:05.029511+00:00",
+   "family": "overnight_gap_decay",
+   "p": 0.001,
+   "e": 15.811388300841896,
+   "lord_level": 0.02934424733453263,
+   "lord_reject": true,
+   "elond_level": 2.800755075599138e-05,
+   "elond_reject": false,
+   "certified": true,
+   "over_budget": false
+  },
+  {
+   "test_id": "external.AUDUSD@M15.overnight_gap_decay.p=a1244049420d9fc6",
+   "at": "2026-12-20T07:16:05.913350+00:00",
+   "family": "overnight_gap_decay",
+   "p": 0.001,
+   "e": 15.811388300841896,
+   "lord_level": 0.033537755503122005,
+   "lord_reject": true,
+   "elond_level": 2.8007497755442723e-05,
+   "elond_reject": false,
+   "certified": true,
+   "over_budget": false
+  },
+  {
+   "test_id": "external.AUDUSD@M15.overnight_gap_decay.p=f3103a007a1d3582",
+   "at": "2026-12-20T07:16:15.475559+00:00",
+   "family": "overnight_gap_decay",
+   "p": 0.001,
+   "e": 15.811388300841896,
+   "lord_level": 0.0338783714833043,
+   "lord_reject": true,
+   "elond_level": 2.8007444755088774e-05,
+   "elond_reject": false,
+   "certified": true,
+   "over_budget": false
+  },
+  {
+   "test_id": "external.CADJPY.lead_lag.p=8ce4df28cdba06ec",
+   "at": "2026-12-20T07:16:16.134468+00:00",
+   "family": "lead_lag",
+   "p": 0.03269999999999995,
+   "e": 2.765006318046657,
+   "lord_level": 0.03417322021599236,
+   "lord_reject": true,
+   "elond_level": 2.800739175492951e-05,
+   "elond_reject": false,
+   "certified": true,
+   "over_budget": false
+  },
+  {
+   "test_id": "external.GBPCAD@M30.lead_lag.p=774c2215100f229c",
+   "at": "2026-12-20T07:16:17.024811+00:00",
+   "family": "lead_lag",
+   "p": 0.00019999999999997797,
+   "e": 35.355339059329324,
+   "lord_level": 0.034397929412424484,
+   "lord_reject": true,
+   "elond_level": 2.8007338754964958e-05,
+   "elond_reject": false,
+   "certified": true,
+   "over_budget": false
+  },
+  {
+   "test_id": "external.EURUSD@M15.overnight_gap_decay.p=2bbda2dc504e0dc5",
+   "at": "2026-12-20T07:16:18.039599+00:00",
+   "family": "overnight_gap_decay",
+   "p": 0.020100000000000007,
+   "e": 3.5267280792929907,
+   "lord_level": 0.03457148028458638,
+   "lord_reject": true,
+   "elond_level": 2.8007285755195105e-05,
+   "elond_reject": false,
+   "certified": true,
+   "over_budget": false
   }
  ]
 }
