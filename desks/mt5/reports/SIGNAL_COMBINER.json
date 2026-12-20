@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-20T15:56:41.551468+00:00",
+ "generated_at": "2026-12-20T16:35:17.142250+00:00",
  "source": "signal_combiner",
  "status": "OK",
  "n_targets": 71,
  "n_groups": 355,
  "n_combined": 241,
  "n_cost_blocked": 48,
- "n_proposed": 16,
+ "n_proposed": 17,
  "by_status": {
   "COMBINED": 241,
   "NO_WEIGHTS": 66,
@@ -14,18 +14,18 @@
  },
  "not_proposed_because": {
   "n_full<30": 37,
-  "no dE[log W] over the best single member": 18,
-  "holdout fold net <= 0": 71,
-  "OOS t not above the configs' expected max": 32,
+  "no dE[log W] over the best single member": 16,
+  "holdout fold net <= 0": 69,
+  "OOS t not above the configs' expected max": 34,
   "OOS net <= 0": 28,
   "PBO > 0.5": 2,
-  "inner-fold growth <= 0": 37
+  "inner-fold growth <= 0": 38
  },
  "selected_combiners": {
   "ridge_1n": 60,
-  "hrp": 77,
-  "equal": 29,
-  "enet": 38,
+  "hrp": 76,
+  "equal": 31,
+  "enet": 37,
   "ic_weight": 30,
   "mincorr": 7
  },
@@ -33,7 +33,7 @@
   "bar": 0.9,
   "min_days": 60,
   "by_verdict": {
-   "INDEPENDENT": 6
+   "INDEPENDENT": 7
   },
   "rule": "a proposal whose executable daily net series has |corr| >= bar with any live column on its symbol or any single member is refused as DUPLICATE; a fixed declared screen, never indexed to volume (M20)"
  },
@@ -45,59 +45,59 @@
   "top_configs": [
    {
     "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2150,
-    "score": 0.66518,
-    "g_inner_sum": -329.599481,
-    "selected": 75
-   },
-   {
-    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 148.4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 2150,
-    "score": 0.64236,
-    "g_inner_sum": -926.859449,
-    "selected": 39
+    "n": 2160,
+    "score": 0.76454,
+    "g_inner_sum": -329.685385,
+    "selected": 76
    },
    {
     "key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
-    "n": 2150,
-    "score": 0.63081,
-    "g_inner_sum": -310.408828,
-    "selected": 149
+    "n": 2160,
+    "score": 0.75945,
+    "g_inner_sum": -310.783336,
+    "selected": 150
    },
    {
     "key": "{\"comb\": \"equal\", \"hold\": 24, \"kmax\": 16, \"m\": 1.25, \"tilt\": 0.0}",
-    "n": 2150,
-    "score": 0.62985,
-    "g_inner_sum": -516.950531,
+    "n": 2160,
+    "score": 0.70731,
+    "g_inner_sum": -516.231537,
     "selected": 18
    },
    {
+    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 148.4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
+    "n": 2160,
+    "score": 0.64858,
+    "g_inner_sum": -929.915867,
+    "selected": 39
+   },
+   {
     "key": "{\"comb\": \"ic_weight\", \"hold\": 24, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2525,
-    "score": 0.60067,
-    "g_inner_sum": -1016.033885,
+    "n": 2535,
+    "score": 0.62998,
+    "g_inner_sum": -1015.501617,
     "selected": 26
    },
    {
-    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 115.6, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2150,
-    "score": 0.59976,
-    "g_inner_sum": -944.194084,
-    "selected": 1
-   },
-   {
-    "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2150,
-    "score": 0.59936,
-    "g_inner_sum": -62486.277127,
-    "selected": 49
+    "key": "{\"comb\": \"mincorr\", \"hold\": 24, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 2535,
+    "score": 0.5802,
+    "g_inner_sum": -849.416547,
+    "selected": 44
    },
    {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2150,
-    "score": 0.55426,
-    "g_inner_sum": -819.380799,
+    "n": 2160,
+    "score": 0.57119,
+    "g_inner_sum": -825.059215,
     "selected": 29
+   },
+   {
+    "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 2160,
+    "score": 0.56341,
+    "g_inner_sum": -62489.734873,
+    "selected": 49
    }
   ],
   "last_evolution": {
@@ -133,9 +133,9 @@
   }
  },
  "yield": {
-  "proposed_current_books": 16,
-  "proposed_lifetime_groups": 35,
-  "proposed_last_24h": 7,
+  "proposed_current_books": 17,
+  "proposed_lifetime_groups": 36,
+  "proposed_last_24h": 8,
   "funnel": {
    "judged": 0,
    "certified": 0,
@@ -3783,6 +3783,215 @@
     "n_members_measured": 16,
     "verdict": "INDEPENDENT",
     "why": "max |corr| 0.2416 to 3 of 3 live column(s) and 0.5898 to 16 member(s), all below 0.9"
+   }
+  },
+  {
+   "symbol": "GBPCHF",
+   "n_members_offered": 48,
+   "n_members_built": 48,
+   "cost_frac": 5.1439023291435776e-05,
+   "cell": "GBPCHF.ensemble.all",
+   "session": "all",
+   "train_hours": null,
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-07-08 19:00:00+00:00",
+   "cost_surface": {
+    "base": 5.1439023291435776e-05,
+    "fusion_hour_ratio_max": 1.103,
+    "ftmo_refused_hours": 1,
+    "ftmo_hours_lifted": 23,
+    "max_over_base": 4.554
+   },
+   "status": "COMBINED",
+   "n_configs": 24,
+   "pbo": 0.0,
+   "selected": {
+    "comb": "hrp",
+    "hold": 4,
+    "m": 1.0,
+    "kmax": 8,
+    "tilt": 4.0
+   },
+   "selected_key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
+   "g_inner": 2.664725,
+   "g_full": 2.515059,
+   "g_best_member": 2.450628,
+   "d_elogw": 0.064431,
+   "n_full": 1200,
+   "t_full": 4.899,
+   "t_deflated": 2.919,
+   "holdout_net": 0.05744467,
+   "holdout_n": 300,
+   "net_full": 0.25519483,
+   "by_regime": {
+    "high_vol": {
+     "n": 668,
+     "net": 0.1159996
+    },
+    "low_vol": {
+     "n": 532,
+     "net": 0.13919523
+    }
+   },
+   "members": [
+    {
+     "symbol": "GBPCHF",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 4,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "session": "london_am",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCHF.clock_transition.p=8a46d2b559796990",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "GBPCHF",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 32,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "session": "london_am",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCHF.clock_transition.p=b38a4e5528f5c34e",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "GBPCHF",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 32,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "session": "ny_open",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCHF.clock_transition.p=c33e1abc4bd03d00",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "GBPCHF",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 64,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "session": "ny_open",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCHF.clock_transition.p=e7310de68b05f36e",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "GBPCHF",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 32,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "session": "afternoon",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCHF.clock_transition.p=f3fac9dd0a92a5ad",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "AUDCHF",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 32,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "session": "asia",
+      "stamp_hour": 1
+     },
+     "cell": "external.AUDCHF.clock_transition.p=01927c8af8edef0e",
+     "kind": "certificate",
+     "bars": "own"
+    },
+    {
+     "symbol": "CADCHF",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 2,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "stamp_hour": 1
+     },
+     "cell": "external.CADCHF.clock_transition.p=1433ce0fd805045f",
+     "kind": "certificate",
+     "bars": "own"
+    },
+    {
+     "symbol": "GBPCHF",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 8,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "regime": "high_vol",
+      "session": "london_am",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCHF.clock_transition.p=ab13a528643f5464",
+     "kind": "certificate"
+    }
+   ],
+   "n_members": 8,
+   "weights": [
+    6.82519e-05,
+    6.82519e-05,
+    6.91353e-05,
+    6.91353e-05,
+    7.63958e-05,
+    7.18743e-05,
+    7.16618e-05,
+    0.0001108532
+   ],
+   "hold_bars": 4,
+   "threshold": 0.08494459,
+   "combiner": {
+    "comb": "hrp",
+    "hold": 4,
+    "m": 1.0,
+    "kmax": 8,
+    "tilt": 4.0
+   },
+   "n_exotic_or_cross_inputs": 2,
+   "capacity": {
+    "median_ticks_per_bar": 4448.0,
+    "participation_1pct_ticks": 44.48,
+    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
+   },
+   "proposed": true,
+   "proposal_verdict": "ok",
+   "independence": {
+    "bar": 0.9,
+    "min_days": 60,
+    "n_book_columns": 3,
+    "n_members": 8,
+    "max_corr_book": 0.1918,
+    "max_corr_book_column": "GBPCHF_entry_conditioned_asia",
+    "max_corr_members": 0.6244,
+    "max_corr_member": "external.GBPCHF.clock_transition.p=8a46d2b559796990",
+    "n_book_measured": 3,
+    "n_members_measured": 8,
+    "verdict": "INDEPENDENT",
+    "why": "max |corr| 0.1918 to 3 of 3 live column(s) and 0.6244 to 8 member(s), all below 0.9"
    }
   },
   {
@@ -10464,6 +10673,102 @@
    "proposal_verdict": "OOS net <= 0"
   },
   {
+   "symbol": "GBPCHF",
+   "n_members_offered": 48,
+   "n_members_built": 48,
+   "cost_frac": 5.1439023291435776e-05,
+   "cell": "GBPCHF.ensemble.london",
+   "session": "london",
+   "train_hours": [
+    8,
+    16
+   ],
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-07-08 19:00:00+00:00",
+   "cost_surface": {
+    "base": 5.1439023291435776e-05,
+    "fusion_hour_ratio_max": 1.103,
+    "ftmo_refused_hours": 1,
+    "ftmo_hours_lifted": 23,
+    "max_over_base": 4.554
+   },
+   "status": "NO_WEIGHTS",
+   "n_configs": 24,
+   "pbo": 0.0,
+   "selected": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+   "g_inner": 0.0,
+   "g_full": 0.0,
+   "g_best_member": -1.565541,
+   "d_elogw": 1.565541,
+   "n_full": 0,
+   "t_full": 0.0,
+   "t_deflated": -1.98,
+   "holdout_net": 0.0,
+   "holdout_n": 0,
+   "net_full": 0.0,
+   "by_regime": null,
+   "proposed": false,
+   "proposal_verdict": "NO_WEIGHTS"
+  },
+  {
+   "symbol": "GBPCHF",
+   "n_members_offered": 48,
+   "n_members_built": 48,
+   "cost_frac": 5.1439023291435776e-05,
+   "cell": "GBPCHF.ensemble.ldn_ny",
+   "session": "ldn_ny",
+   "train_hours": [
+    15,
+    19
+   ],
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-07-08 19:00:00+00:00",
+   "cost_surface": {
+    "base": 5.1439023291435776e-05,
+    "fusion_hour_ratio_max": 1.103,
+    "ftmo_refused_hours": 1,
+    "ftmo_hours_lifted": 23,
+    "max_over_base": 4.554
+   },
+   "status": "NO_WEIGHTS",
+   "n_configs": 24,
+   "pbo": 0.0,
+   "selected": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+   "g_inner": 0.0,
+   "g_full": 0.0,
+   "g_best_member": -1.565541,
+   "d_elogw": 1.565541,
+   "n_full": 0,
+   "t_full": 0.0,
+   "t_deflated": -1.98,
+   "holdout_net": 0.0,
+   "holdout_n": 0,
+   "net_full": 0.0,
+   "by_regime": null,
+   "proposed": false,
+   "proposal_verdict": "NO_WEIGHTS"
+  },
+  {
    "symbol": "AUS200",
    "n_members_offered": 35,
    "n_members_built": 35,
@@ -10625,92 +10930,6 @@
    },
    "proposed": false,
    "proposal_verdict": "OOS net <= 0"
-  },
-  {
-   "symbol": "GBPJPY",
-   "n_members_offered": 48,
-   "n_members_built": 17,
-   "cost_frac": 4.50236084452975e-05,
-   "cell": "GBPJPY.ensemble.asia",
-   "session": "asia",
-   "train_hours": [
-    0,
-    8
-   ],
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-07-02 13:00:00+00:00",
-   "cost_surface": {
-    "base": 4.50236084452975e-05,
-    "fusion_hour_ratio_max": 35.0,
-    "ftmo_refused_hours": 1,
-    "ftmo_hours_lifted": 22,
-    "max_over_base": 35.0
-   },
-   "status": "COMBINED",
-   "n_configs": 24,
-   "pbo": 0.1667,
-   "selected": {
-    "comb": "hrp",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 24,
-    "tilt": 0.0
-   },
-   "selected_key": "{\"comb\": \"hrp\", \"hold\": 24, \"kmax\": 24, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.178439,
-   "g_full": 0.1008,
-   "g_best_member": -1.347287,
-   "d_elogw": 1.448087,
-   "n_full": 1185,
-   "t_full": 0.979,
-   "t_deflated": -1.001,
-   "holdout_net": 1.539e-05,
-   "holdout_n": 287,
-   "net_full": 0.20872172,
-   "by_regime": {
-    "high_vol": {
-     "n": 612,
-     "net": 0.00106778
-    },
-    "low_vol": {
-     "n": 573,
-     "net": 0.20765394
-    }
-   },
-   "n_members": 12,
-   "weights": [
-    0.0001065067,
-    0.0001065067,
-    0.0002373562,
-    0.0002374921,
-    -2.30381e-05,
-    -2.34329e-05,
-    -1.15333e-05,
-    -1.15333e-05,
-    0.0002044476,
-    0.001987052,
-    -0.0003977161,
-    -0.0003858292
-   ],
-   "hold_bars": 24,
-   "threshold": 0.01206277,
-   "combiner": {
-    "comb": "hrp",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 24,
-    "tilt": 0.0
-   },
-   "n_exotic_or_cross_inputs": 8,
-   "capacity": {
-    "median_ticks_per_bar": 6224.5,
-    "participation_1pct_ticks": 62.25,
-    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
-   },
-   "proposed": false,
-   "proposal_verdict": "OOS t not above the configs' expected max"
   },
   {
    "symbol": "GER40",
@@ -10888,17 +11107,20 @@
   {
    "symbol": "GBPJPY",
    "n_members_offered": 48,
-   "n_members_built": 17,
-   "cost_frac": 4.50236084452975e-05,
-   "cell": "GBPJPY.ensemble.all",
-   "session": "all",
-   "train_hours": null,
+   "n_members_built": 38,
+   "cost_frac": 4.541477698990828e-05,
+   "cell": "GBPJPY.ensemble.asia",
+   "session": "asia",
+   "train_hours": [
+    0,
+    8
+   ],
    "trade_hours": "all (the ensemble family has no hour gate)",
    "lockbox_frac": 0.2,
    "embargo_bars": 24,
-   "dev_end": "2025-07-02 13:00:00+00:00",
+   "dev_end": "2025-07-08 14:00:00+00:00",
    "cost_surface": {
-    "base": 4.50236084452975e-05,
+    "base": 4.541477698990828e-05,
     "fusion_hour_ratio_max": 35.0,
     "ftmo_refused_hours": 1,
     "ftmo_hours_lifted": 22,
@@ -10906,72 +11128,71 @@
    },
    "status": "COMBINED",
    "n_configs": 24,
-   "pbo": 0.0,
+   "pbo": 0.1667,
    "selected": {
-    "comb": "hrp",
+    "comb": "equal",
     "hold": 24,
     "m": 1.0,
-    "kmax": 24,
+    "kmax": 16,
     "tilt": 0.0
    },
-   "selected_key": "{\"comb\": \"hrp\", \"hold\": 24, \"kmax\": 24, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.038441,
-   "g_full": 0.017418,
-   "g_best_member": -1.301481,
-   "d_elogw": 1.318899,
-   "n_full": 1193,
-   "t_full": 0.407,
-   "t_deflated": -1.573,
-   "holdout_net": -0.00980772,
-   "holdout_n": 294,
-   "net_full": 0.08767245,
+   "selected_key": "{\"comb\": \"equal\", \"hold\": 24, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+   "g_inner": 0.663749,
+   "g_full": 0.383688,
+   "g_best_member": -0.905867,
+   "d_elogw": 1.289555,
+   "n_full": 1176,
+   "t_full": 1.913,
+   "t_deflated": -0.067,
+   "holdout_net": 0.00553339,
+   "holdout_n": 277,
+   "net_full": 0.40215951,
    "by_regime": {
     "high_vol": {
-     "n": 652,
-     "net": 0.04035286
+     "n": 606,
+     "net": 0.17288676
     },
     "low_vol": {
-     "n": 541,
-     "net": 0.04731959
+     "n": 570,
+     "net": 0.22927275
     }
    },
-   "n_members": 17,
+   "n_members": 16,
    "weights": [
-    7.19328e-05,
-    4.45185e-05,
-    4.50262e-05,
-    0.000164579,
-    -1.4266e-05,
-    -7.3587e-06,
-    -3.6226e-06,
-    -3.6226e-06,
-    -0.0001200626,
-    -0.0007046653,
-    -0.0006442874,
-    6.91282e-05,
-    -0.0001410887,
-    -0.0001410608,
-    0.0013790194,
-    -0.0002978416,
-    -0.0002391236
+    3.30279e-05,
+    3.30279e-05,
+    3.30279e-05,
+    3.30279e-05,
+    3.30279e-05,
+    3.30279e-05,
+    3.30279e-05,
+    3.30279e-05,
+    3.30279e-05,
+    3.30279e-05,
+    3.30279e-05,
+    3.30279e-05,
+    3.30279e-05,
+    3.30279e-05,
+    3.30279e-05,
+    3.30279e-05
    ],
    "hold_bars": 24,
-   "threshold": 0.01100498,
+   "threshold": 0.08594008,
    "combiner": {
-    "comb": "hrp",
+    "comb": "equal",
     "hold": 24,
     "m": 1.0,
-    "kmax": 24,
+    "kmax": 16,
     "tilt": 0.0
    },
-   "n_exotic_or_cross_inputs": 8,
+   "n_exotic_or_cross_inputs": 3,
    "capacity": {
-    "median_ticks_per_bar": 6224.5,
-    "participation_1pct_ticks": 62.25,
+    "median_ticks_per_bar": 6191.5,
+    "participation_1pct_ticks": 61.91,
     "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
    },
    "proposed": false,
-   "proposal_verdict": "holdout fold net <= 0"
+   "proposal_verdict": "OOS t not above the configs' expected max"
   },
   {
    "symbol": "XCUUSD",
@@ -11019,6 +11240,101 @@
    "by_regime": null,
    "proposed": false,
    "proposal_verdict": "NO_WEIGHTS"
+  },
+  {
+   "symbol": "GBPJPY",
+   "n_members_offered": 48,
+   "n_members_built": 38,
+   "cost_frac": 4.541477698990828e-05,
+   "cell": "GBPJPY.ensemble.all",
+   "session": "all",
+   "train_hours": null,
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-07-08 14:00:00+00:00",
+   "cost_surface": {
+    "base": 4.541477698990828e-05,
+    "fusion_hour_ratio_max": 35.0,
+    "ftmo_refused_hours": 1,
+    "ftmo_hours_lifted": 22,
+    "max_over_base": 35.0
+   },
+   "status": "COMBINED",
+   "n_configs": 24,
+   "pbo": 0.5,
+   "selected": {
+    "comb": "hrp",
+    "hold": 24,
+    "m": 1.0,
+    "kmax": 24,
+    "tilt": 0.0
+   },
+   "selected_key": "{\"comb\": \"hrp\", \"hold\": 24, \"kmax\": 24, \"m\": 1.0, \"tilt\": 0.0}",
+   "g_inner": 0.637303,
+   "g_full": 0.368603,
+   "g_best_member": -0.905867,
+   "d_elogw": 1.27447,
+   "n_full": 1176,
+   "t_full": 1.875,
+   "t_deflated": -0.105,
+   "holdout_net": 0.00553339,
+   "holdout_n": 277,
+   "net_full": 0.39413619,
+   "by_regime": {
+    "high_vol": {
+     "n": 605,
+     "net": 0.1686827
+    },
+    "low_vol": {
+     "n": 571,
+     "net": 0.22545348
+    }
+   },
+   "n_members": 24,
+   "weights": [
+    1.72908e-05,
+    1.72908e-05,
+    3.45816e-05,
+    1.72908e-05,
+    1.72908e-05,
+    3.45816e-05,
+    1.93279e-05,
+    1.93279e-05,
+    1.82854e-05,
+    1.82854e-05,
+    1.82656e-05,
+    1.82656e-05,
+    3.65311e-05,
+    1.82656e-05,
+    1.82656e-05,
+    3.65311e-05,
+    1.82745e-05,
+    3.65548e-05,
+    3.65273e-05,
+    1.82657e-05,
+    -9.4505e-06,
+    0.0001485199,
+    7.71232e-05,
+    -7.2261e-05
+   ],
+   "hold_bars": 24,
+   "threshold": 0.05847488,
+   "combiner": {
+    "comb": "hrp",
+    "hold": 24,
+    "m": 1.0,
+    "kmax": 24,
+    "tilt": 0.0
+   },
+   "n_exotic_or_cross_inputs": 7,
+   "capacity": {
+    "median_ticks_per_bar": 6191.5,
+    "participation_1pct_ticks": 61.91,
+    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
+   },
+   "proposed": false,
+   "proposal_verdict": "OOS t not above the configs' expected max"
   },
   {
    "symbol": "CHFJPY",
@@ -17121,11 +17437,11 @@
    "proposal_verdict": "holdout fold net <= 0"
   },
   {
-   "symbol": "GBPJPY",
+   "symbol": "GBPCHF",
    "n_members_offered": 48,
-   "n_members_built": 17,
-   "cost_frac": 4.50236084452975e-05,
-   "cell": "GBPJPY.ensemble.ny",
+   "n_members_built": 48,
+   "cost_frac": 5.1439023291435776e-05,
+   "cell": "GBPCHF.ensemble.ny",
    "session": "ny",
    "train_hours": [
     14,
@@ -17134,68 +17450,71 @@
    "trade_hours": "all (the ensemble family has no hour gate)",
    "lockbox_frac": 0.2,
    "embargo_bars": 24,
-   "dev_end": "2025-07-02 13:00:00+00:00",
+   "dev_end": "2025-07-08 19:00:00+00:00",
    "cost_surface": {
-    "base": 4.50236084452975e-05,
-    "fusion_hour_ratio_max": 35.0,
+    "base": 5.1439023291435776e-05,
+    "fusion_hour_ratio_max": 1.103,
     "ftmo_refused_hours": 1,
-    "ftmo_hours_lifted": 22,
-    "max_over_base": 35.0
+    "ftmo_hours_lifted": 23,
+    "max_over_base": 4.554
    },
    "status": "COMBINED",
    "n_configs": 24,
    "pbo": 0.0,
    "selected": {
-    "comb": "ic_weight",
+    "comb": "equal",
     "hold": 48,
     "m": 1.0,
     "kmax": 16,
-    "tilt": 2.0
+    "tilt": 0.0
    },
-   "selected_key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
-   "g_inner": 0.351945,
-   "g_full": 0.168969,
-   "g_best_member": 0.002672,
-   "d_elogw": 0.166297,
-   "n_full": 499,
-   "t_full": 1.268,
-   "t_deflated": -0.712,
-   "holdout_net": -0.01849486,
-   "holdout_n": 139,
-   "net_full": 0.26568256,
+   "selected_key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+   "g_inner": -0.074736,
+   "g_full": -0.032345,
+   "g_best_member": -0.192776,
+   "d_elogw": 0.160431,
+   "n_full": 352,
+   "t_full": -0.556,
+   "t_deflated": -2.536,
+   "holdout_net": 0.00120921,
+   "holdout_n": 138,
+   "net_full": -0.0660976,
    "by_regime": {
     "high_vol": {
-     "n": 287,
-     "net": 0.34381497
+     "n": 209,
+     "net": 0.02594831
     },
     "low_vol": {
-     "n": 212,
-     "net": -0.07813241
+     "n": 143,
+     "net": -0.09204591
     }
    },
-   "n_members": 3,
+   "n_members": 6,
    "weights": [
-    -0.0005014651,
-    -0.0004843577,
-    6.74287e-05
+    -0.0003504322,
+    0.0003504322,
+    0.0003504322,
+    0.0003504322,
+    -0.0003504322,
+    -0.0003504322
    ],
    "hold_bars": 48,
-   "threshold": 0.04274726,
+   "threshold": 0.02446456,
    "combiner": {
-    "comb": "ic_weight",
+    "comb": "equal",
     "hold": 48,
     "m": 1.0,
     "kmax": 16,
-    "tilt": 2.0
+    "tilt": 0.0
    },
    "n_exotic_or_cross_inputs": 0,
    "capacity": {
-    "median_ticks_per_bar": 6224.5,
-    "participation_1pct_ticks": 62.25,
+    "median_ticks_per_bar": 4448.0,
+    "participation_1pct_ticks": 44.48,
     "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
    },
    "proposed": false,
-   "proposal_verdict": "holdout fold net <= 0"
+   "proposal_verdict": "inner-fold growth <= 0"
   },
   {
    "symbol": "XAUEUR",
@@ -19079,6 +19398,87 @@
    "proposal_verdict": "inner-fold growth <= 0"
   },
   {
+   "symbol": "GBPJPY",
+   "n_members_offered": 48,
+   "n_members_built": 38,
+   "cost_frac": 4.541477698990828e-05,
+   "cell": "GBPJPY.ensemble.ny",
+   "session": "ny",
+   "train_hours": [
+    14,
+    22
+   ],
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-07-08 14:00:00+00:00",
+   "cost_surface": {
+    "base": 4.541477698990828e-05,
+    "fusion_hour_ratio_max": 35.0,
+    "ftmo_refused_hours": 1,
+    "ftmo_hours_lifted": 22,
+    "max_over_base": 35.0
+   },
+   "status": "COMBINED",
+   "n_configs": 24,
+   "pbo": 0.1667,
+   "selected": {
+    "comb": "ic_weight",
+    "hold": 48,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 2.0
+   },
+   "selected_key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
+   "g_inner": 0.171946,
+   "g_full": 0.099555,
+   "g_best_member": 0.013668,
+   "d_elogw": 0.085887,
+   "n_full": 439,
+   "t_full": 0.975,
+   "t_deflated": -1.005,
+   "holdout_net": 0.00683792,
+   "holdout_n": 139,
+   "net_full": 0.19344841,
+   "by_regime": {
+    "high_vol": {
+     "n": 248,
+     "net": 0.15079829
+    },
+    "low_vol": {
+     "n": 191,
+     "net": 0.04265012
+    }
+   },
+   "n_members": 7,
+   "weights": [
+    -0.0002755652,
+    -0.0002755652,
+    -0.000259213,
+    3.5491e-05,
+    3.5491e-05,
+    3.5491e-05,
+    3.5491e-05
+   ],
+   "hold_bars": 48,
+   "threshold": 0.0476892,
+   "combiner": {
+    "comb": "ic_weight",
+    "hold": 48,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 2.0
+   },
+   "n_exotic_or_cross_inputs": 0,
+   "capacity": {
+    "median_ticks_per_bar": 6191.5,
+    "participation_1pct_ticks": 61.91,
+    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
+   },
+   "proposed": false,
+   "proposal_verdict": "OOS t not above the configs' expected max"
+  },
+  {
    "symbol": "USDCHF",
    "n_members_offered": 48,
    "n_members_built": 42,
@@ -19738,6 +20138,99 @@
    },
    "proposed": false,
    "proposal_verdict": "holdout fold net <= 0"
+  },
+  {
+   "symbol": "GBPCHF",
+   "n_members_offered": 48,
+   "n_members_built": 48,
+   "cost_frac": 5.1439023291435776e-05,
+   "cell": "GBPCHF.ensemble.all",
+   "session": "all",
+   "train_hours": null,
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-07-08 19:00:00+00:00",
+   "cost_surface": {
+    "base": 5.1439023291435776e-05,
+    "fusion_hour_ratio_max": 1.103,
+    "ftmo_refused_hours": 1,
+    "ftmo_hours_lifted": 23,
+    "max_over_base": 4.554
+   },
+   "status": "COMBINED",
+   "n_configs": 24,
+   "pbo": 0.0,
+   "selected": {
+    "comb": "hrp",
+    "hold": 4,
+    "m": 1.0,
+    "kmax": 8,
+    "tilt": 4.0
+   },
+   "selected_key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
+   "g_inner": 2.664725,
+   "g_full": 2.515059,
+   "g_best_member": 2.450628,
+   "d_elogw": 0.064431,
+   "n_full": 1200,
+   "t_full": 4.899,
+   "t_deflated": 2.919,
+   "holdout_net": 0.05744467,
+   "holdout_n": 300,
+   "net_full": 0.25519483,
+   "by_regime": {
+    "high_vol": {
+     "n": 668,
+     "net": 0.1159996
+    },
+    "low_vol": {
+     "n": 532,
+     "net": 0.13919523
+    }
+   },
+   "n_members": 8,
+   "weights": [
+    6.82519e-05,
+    6.82519e-05,
+    6.91353e-05,
+    6.91353e-05,
+    7.63958e-05,
+    7.18743e-05,
+    7.16618e-05,
+    0.0001108532
+   ],
+   "hold_bars": 4,
+   "threshold": 0.08494459,
+   "combiner": {
+    "comb": "hrp",
+    "hold": 4,
+    "m": 1.0,
+    "kmax": 8,
+    "tilt": 4.0
+   },
+   "n_exotic_or_cross_inputs": 2,
+   "capacity": {
+    "median_ticks_per_bar": 4448.0,
+    "participation_1pct_ticks": 44.48,
+    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
+   },
+   "proposed": true,
+   "proposal_verdict": "ok",
+   "independence": {
+    "bar": 0.9,
+    "min_days": 60,
+    "n_book_columns": 3,
+    "n_members": 8,
+    "max_corr_book": 0.1918,
+    "max_corr_book_column": "GBPCHF_entry_conditioned_asia",
+    "max_corr_members": 0.6244,
+    "max_corr_member": "external.GBPCHF.clock_transition.p=8a46d2b559796990",
+    "n_book_measured": 3,
+    "n_members_measured": 8,
+    "verdict": "INDEPENDENT",
+    "why": "max |corr| 0.1918 to 3 of 3 live column(s) and 0.6244 to 8 member(s), all below 0.9"
+   }
   },
   {
    "symbol": "EURNZD",
@@ -20836,354 +21329,6 @@
    },
    "proposed": false,
    "proposal_verdict": "inner-fold growth <= 0"
-  },
-  {
-   "symbol": "EURAUD",
-   "n_members_offered": 48,
-   "n_members_built": 48,
-   "cost_frac": 8.795643034125122e-05,
-   "cell": "EURAUD.ensemble.ny",
-   "session": "ny",
-   "train_hours": [
-    14,
-    22
-   ],
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-07-08 23:00:00+00:00",
-   "cost_surface": {
-    "base": 8.795643034125122e-05,
-    "fusion_hour_ratio_max": 32.0,
-    "ftmo_refused_hours": 1,
-    "ftmo_hours_lifted": 23,
-    "max_over_base": 32.0
-   },
-   "status": "COMBINED",
-   "n_configs": 24,
-   "pbo": 0.6667,
-   "selected": {
-    "comb": "enet",
-    "hold": 12,
-    "m": 1.5,
-    "kmax": 24,
-    "tilt": 0.0,
-    "lam": 0.1,
-    "l1": 0.5
-   },
-   "selected_key": "{\"comb\": \"enet\", \"hold\": 12, \"kmax\": 24, \"l1\": 0.5, \"lam\": 0.1, \"m\": 1.5, \"tilt\": 0.0}",
-   "g_inner": 0.039267,
-   "g_full": 0.038724,
-   "g_best_member": 0.001773,
-   "d_elogw": 0.036951,
-   "n_full": 387,
-   "t_full": 0.608,
-   "t_deflated": -1.372,
-   "holdout_net": 0.01359517,
-   "holdout_n": 83,
-   "net_full": 0.04775483,
-   "by_regime": {
-    "high_vol": {
-     "n": 143,
-     "net": 0.01729373
-    },
-    "low_vol": {
-     "n": 244,
-     "net": 0.03046109
-    }
-   },
-   "n_members": 6,
-   "weights": [
-    0.0001761989,
-    0.000862525,
-    -0.0004655278,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "hold_bars": 12,
-   "threshold": 0.08770782,
-   "combiner": {
-    "comb": "enet",
-    "hold": 12,
-    "m": 1.5,
-    "kmax": 24,
-    "tilt": 0.0,
-    "lam": 0.1,
-    "l1": 0.5
-   },
-   "n_exotic_or_cross_inputs": 0,
-   "capacity": {
-    "median_ticks_per_bar": 4333.0,
-    "participation_1pct_ticks": 43.33,
-    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
-   },
-   "proposed": false,
-   "proposal_verdict": "OOS t not above the configs' expected max"
-  },
-  {
-   "symbol": "GBPUSD",
-   "n_members_offered": 48,
-   "n_members_built": 46,
-   "cost_frac": 3.9548596329636124e-05,
-   "cell": "GBPUSD.ensemble.asia",
-   "session": "asia",
-   "train_hours": [
-    0,
-    8
-   ],
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-07-02 21:00:00+00:00",
-   "cost_surface": {
-    "base": 3.9548596329636124e-05,
-    "fusion_hour_ratio_max": 1.0,
-    "ftmo_refused_hours": 1,
-    "ftmo_hours_lifted": 23,
-    "max_over_base": 2.74
-   },
-   "status": "COMBINED",
-   "n_configs": 24,
-   "pbo": 1.0,
-   "selected": {
-    "comb": "hrp",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 24,
-    "tilt": 0.0
-   },
-   "selected_key": "{\"comb\": \"hrp\", \"hold\": 24, \"kmax\": 24, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.23062,
-   "g_full": 0.030605,
-   "g_best_member": -0.001914,
-   "d_elogw": 0.032519,
-   "n_full": 916,
-   "t_full": 0.54,
-   "t_deflated": -1.44,
-   "holdout_net": -0.10040967,
-   "holdout_n": 249,
-   "net_full": 0.08905846,
-   "by_regime": {
-    "high_vol": {
-     "n": 478,
-     "net": -0.03984925
-    },
-    "low_vol": {
-     "n": 438,
-     "net": 0.12890771
-    }
-   },
-   "n_members": 21,
-   "weights": [
-    0.000136618,
-    0.000136618,
-    4.85237e-05,
-    0.0002306739,
-    4.3647e-05,
-    -3.44977e-05,
-    -3.44977e-05,
-    -0.00021624,
-    -0.0001161445,
-    -0.0001166676,
-    0.0006722127,
-    0.0001878257,
-    0.0001823244,
-    9.7808e-05,
-    0.0007577168,
-    0.0001817097,
-    0.0002718941,
-    -0.0002486257,
-    -0.0002486257,
-    0.0002817375,
-    0.0008428829
-   ],
-   "hold_bars": 24,
-   "threshold": 0.00777369,
-   "combiner": {
-    "comb": "hrp",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 24,
-    "tilt": 0.0
-   },
-   "n_exotic_or_cross_inputs": 8,
-   "capacity": {
-    "median_ticks_per_bar": 2883.5,
-    "participation_1pct_ticks": 28.84,
-    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
-   },
-   "proposed": false,
-   "proposal_verdict": "holdout fold net <= 0"
-  },
-  {
-   "symbol": "EURJPY",
-   "n_members_offered": 48,
-   "n_members_built": 48,
-   "cost_frac": 5.4354666790249326e-05,
-   "cell": "EURJPY.ensemble.london",
-   "session": "london",
-   "train_hours": [
-    8,
-    16
-   ],
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-07-08 20:00:00+00:00",
-   "cost_surface": {
-    "base": 5.4354666790249326e-05,
-    "fusion_hour_ratio_max": 38.375,
-    "ftmo_refused_hours": 1,
-    "ftmo_hours_lifted": 23,
-    "max_over_base": 38.375
-   },
-   "status": "COMBINED",
-   "n_configs": 24,
-   "pbo": 0.8333,
-   "selected": {
-    "comb": "ridge_1n",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0,
-    "k": 854.1
-   },
-   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 24, \"k\": 854.1, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": -0.016681,
-   "g_full": -0.005354,
-   "g_best_member": -0.037514,
-   "d_elogw": 0.03216,
-   "n_full": 328,
-   "t_full": -0.226,
-   "t_deflated": -2.206,
-   "holdout_net": 0.008832,
-   "holdout_n": 108,
-   "net_full": -0.02766156,
-   "by_regime": {
-    "high_vol": {
-     "n": 116,
-     "net": 0.08696528
-    },
-    "low_vol": {
-     "n": 212,
-     "net": -0.11462684
-    }
-   },
-   "n_members": 4,
-   "weights": [
-    0.0003745495,
-    0.0002973017,
-    0.00029073,
-    8.52259e-05
-   ],
-   "hold_bars": 24,
-   "threshold": 0.05187469,
-   "combiner": {
-    "comb": "ridge_1n",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0,
-    "k": 854.1
-   },
-   "n_exotic_or_cross_inputs": 0,
-   "capacity": {
-    "median_ticks_per_bar": 5274.0,
-    "participation_1pct_ticks": 52.74,
-    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
-   },
-   "proposed": false,
-   "proposal_verdict": "inner-fold growth <= 0"
-  },
-  {
-   "symbol": "XBRUSD",
-   "n_members_offered": 48,
-   "n_members_built": 43,
-   "cost_frac": 0.00039722922905418694,
-   "cell": "XBRUSD.ensemble.ny",
-   "session": "ny",
-   "train_hours": [
-    14,
-    22
-   ],
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-10-10 22:00:00+00:00",
-   "cost_surface": {
-    "base": 0.00039722922905418694,
-    "fusion_hour_ratio_max": 2.0,
-    "max_over_base": 2.0
-   },
-   "status": "COMBINED",
-   "n_configs": 24,
-   "pbo": 0.1667,
-   "selected": {
-    "comb": "enet",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 24,
-    "tilt": 0.0,
-    "lam": 0.3,
-    "l1": 0.8
-   },
-   "selected_key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.8, \"lam\": 0.3, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.345834,
-   "g_full": 0.036565,
-   "g_best_member": 0.005803,
-   "d_elogw": 0.030762,
-   "n_full": 265,
-   "t_full": 0.493,
-   "t_deflated": -1.487,
-   "holdout_net": -0.27819241,
-   "holdout_n": 71,
-   "net_full": 0.20412005,
-   "by_regime": {
-    "high_vol": {
-     "n": 139,
-     "net": -0.12198572
-    },
-    "low_vol": {
-     "n": 126,
-     "net": 0.32610577
-    }
-   },
-   "n_members": 13,
-   "weights": [
-    0.0046047263,
-    0.0038659647,
-    0.0,
-    0.0,
-    -0.0051866292,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "hold_bars": 24,
-   "threshold": 0.02908544,
-   "combiner": {
-    "comb": "enet",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 24,
-    "tilt": 0.0,
-    "lam": 0.3,
-    "l1": 0.8
-   },
-   "n_exotic_or_cross_inputs": 2,
-   "capacity": {
-    "median_ticks_per_bar": 2424.5,
-    "participation_1pct_ticks": 24.25,
-    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
-   },
-   "proposed": false,
-   "proposal_verdict": "holdout fold net <= 0"
   }
  ],
  "mode": "resident",
@@ -21210,16 +21355,16 @@
   },
   "ledger_cursor": 1078853682,
   "ledger_size": 1078853682,
-  "seconds": 8.1
+  "seconds": 1.6
  },
  "resident": {
   "pid": 7352,
   "started_at": "2026-12-20T12:32:07.876488+00:00",
-  "steps": 13,
-  "proposed_this_process": 6,
+  "steps": 15,
+  "proposed_this_process": 7,
   "priority": "BELOW_NORMAL",
   "duty": {
-   "busy_s": 12237.5,
+   "busy_s": 14547.5,
    "idle_s": 0.0,
    "duty_lifetime": 1.0,
    "duty_last_hour": 1.0,
