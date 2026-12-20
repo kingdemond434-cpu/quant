@@ -2337,7 +2337,7 @@
       "at": "2026-12-20T05:04:20+00:00"
     }
   },
-  "updated_at": "2026-12-20T05:19:49+00:00",
+  "updated_at": "2026-12-20T05:34:14+00:00",
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=128_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
     "cum_r": 0.0,
@@ -3628,102 +3628,90 @@
     }
   },
   "engine_pass": {
-    "started_at": "2026-12-20T05:15:44+00:00",
-    "rows_reached": 189,
+    "started_at": "2026-12-20T05:31:55+00:00",
+    "rows_reached": 32,
     "rows": 8495,
     "complete": false,
     "profile": {
-      "seconds": 263.0,
-      "rows_timed": 189,
+      "seconds": 230.2,
+      "rows_timed": 32,
       "phase_seconds": {
-        "backtest": 0.5,
-        "fetch": 1.7,
-        "resolve": 0.4,
-        "signals": 30.9
+        "fetch": 1.4,
+        "resolve": 0.5,
+        "signals": 8.9
       },
       "phase_calls": {
-        "backtest": 43,
-        "fetch": 6,
-        "resolve": 189,
-        "signals": 189
+        "fetch": 1,
+        "resolve": 32,
+        "signals": 32
       },
       "reused": {},
       "family_seconds": {
-        "formula": 218.2,
-        "cross_asset_residual": 7.1,
-        "conditioning_model": 6.1,
-        "entry_conditioned": 3.3,
-        "clock_transition": 2.8,
-        "mass_screen_clock": 1.7,
-        "ensemble": 0.6,
-        "overnight_gap_decay": 0.4,
-        "spread_state": 0.3
+        "formula": 126.3
       },
       "chart_seconds": {
-        "H1": 128.9,
-        "M15": 95.6,
-        "M30": 16.1
+        "H1": 126.3
       },
       "slowest_rows": [
         {
-          "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=16_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 11.41
+          "key": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 18.15
         },
         {
-          "key": "GBPCHF.conditioning_model.asia#backend=heavy_features=['log_return:{\"h\": 1}', 'hour:{}']_horizon=6_island=linear_prior_model_family=neural_net_gain=0.121309",
-          "seconds": 6.07
+          "key": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 11.76
         },
         {
-          "key": "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=24_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 2.87
+          "key": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', ['abs', 'spread'], 12], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 9.96
         },
         {
-          "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 2.58
+          "key": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 8.98
         },
         {
-          "key": "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 2.52
+          "key": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 7.88
         },
         {
-          "key": "GBPCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'EURUSD', 'EURGBP', 'AUDUSD', 'USDSGD']_lookback=240_session=asia_side_mode=revert_ttl_bars=32",
-          "seconds": 2.49
+          "key": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 7.56
         },
         {
-          "key": "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=16_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 2.41
+          "key": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 24]_hold_bars=1_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 6.65
         },
         {
-          "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 2.4
+          "key": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 6.24
         },
         {
-          "key": "GBPCHF.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-          "seconds": 2.23
+          "key": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 5.85
         },
         {
-          "key": "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 2.21
+          "key": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 5.41
         },
         {
-          "key": "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 2.18
+          "key": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 4.65
         },
         {
-          "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 2.16
+          "key": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 4.17
         },
         {
-          "key": "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=3_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 2.14
+          "key": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 2.7
         },
         {
-          "key": "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 2.07
+          "key": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 2.28
         },
         {
-          "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 2.06
+          "key": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 2.1
         }
       ]
     }
@@ -20742,12 +20730,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:41+00:00",
-    "last_attempt_at": "2026-12-19T00:13:41+00:00",
+    "last_error_at": "2026-12-20T05:33:16+00:00",
+    "last_attempt_at": "2026-12-20T05:33:16+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:41+00:00"
+      "at": "2026-12-20T05:33:16+00:00"
     }
   },
   "CADJPY.entry_conditioned.asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_regime=high_vol_symbol=NZDSGD": {
@@ -21819,12 +21807,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:36+00:00",
-    "last_attempt_at": "2026-12-18T23:11:36+00:00",
+    "last_error_at": "2026-12-20T05:20:48+00:00",
+    "last_attempt_at": "2026-12-20T05:20:48+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:36+00:00"
+      "at": "2026-12-20T05:20:48+00:00"
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -22791,12 +22779,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:02:02+00:00",
-    "last_attempt_at": "2026-12-19T00:02:02+00:00",
+    "last_error_at": "2026-12-20T05:25:24+00:00",
+    "last_attempt_at": "2026-12-20T05:25:24+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:02:02+00:00"
+      "at": "2026-12-20T05:25:24+00:00"
     }
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -23515,12 +23503,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:52+00:00",
-    "last_attempt_at": "2026-12-18T23:57:52+00:00",
+    "last_error_at": "2026-12-20T05:24:22+00:00",
+    "last_attempt_at": "2026-12-20T05:24:22+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:52+00:00"
+      "at": "2026-12-20T05:24:22+00:00"
     }
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -30122,12 +30110,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:22:28+00:00",
-    "last_attempt_at": "2026-12-18T23:22:28+00:00",
+    "last_error_at": "2026-12-20T05:22:39+00:00",
+    "last_attempt_at": "2026-12-20T05:22:39+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:22:28+00:00"
+      "at": "2026-12-20T05:22:39+00:00"
     }
   },
   "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=0": {
@@ -30413,12 +30401,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:51+00:00",
-    "last_attempt_at": "2026-12-18T23:58:51+00:00",
+    "last_error_at": "2026-12-20T05:25:00+00:00",
+    "last_attempt_at": "2026-12-20T05:25:00+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:51+00:00"
+      "at": "2026-12-20T05:25:00+00:00"
     }
   },
   "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0": {
@@ -34702,12 +34690,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:29+00:00",
-    "last_attempt_at": "2026-12-19T00:13:29+00:00",
+    "last_error_at": "2026-12-20T05:32:54+00:00",
+    "last_attempt_at": "2026-12-20T05:32:54+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:29+00:00"
+      "at": "2026-12-20T05:32:54+00:00"
     }
   },
   "AUDNZD.overnight_gap_decay.asia": {
@@ -35715,12 +35703,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:05:08+00:00",
-    "last_attempt_at": "2026-12-18T23:05:08+00:00",
+    "last_error_at": "2026-12-20T05:20:02+00:00",
+    "last_attempt_at": "2026-12-20T05:20:02+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:05:08+00:00"
+      "at": "2026-12-20T05:20:02+00:00"
     }
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -40229,12 +40217,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:10:41+00:00",
-    "last_attempt_at": "2026-12-18T23:10:41+00:00",
+    "last_error_at": "2026-12-20T05:20:12+00:00",
+    "last_attempt_at": "2026-12-20T05:20:12+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:10:41+00:00"
+      "at": "2026-12-20T05:20:12+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -40347,12 +40335,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:45+00:00",
-    "last_attempt_at": "2026-12-18T23:57:45+00:00",
+    "last_error_at": "2026-12-20T05:24:17+00:00",
+    "last_attempt_at": "2026-12-20T05:24:17+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:45+00:00"
+      "at": "2026-12-20T05:24:17+00:00"
     }
   },
   "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -40402,12 +40390,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:16:42+00:00",
-    "last_attempt_at": "2026-12-18T23:16:42+00:00",
+    "last_error_at": "2026-12-20T05:21:16+00:00",
+    "last_attempt_at": "2026-12-20T05:21:16+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:16:42+00:00"
+      "at": "2026-12-20T05:21:16+00:00"
     }
   },
   "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['std', 'spread', 12], 3], 120]_hold_bars=4_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -40485,12 +40473,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:06+00:00",
-    "last_attempt_at": "2026-12-18T23:58:06+00:00",
+    "last_error_at": "2026-12-20T05:24:32+00:00",
+    "last_attempt_at": "2026-12-20T05:24:32+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:06+00:00"
+      "at": "2026-12-20T05:24:32+00:00"
     }
   },
   "AUDCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1": {
@@ -48978,12 +48966,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:09+00:00",
-    "last_attempt_at": "2026-12-19T00:13:09+00:00",
+    "last_error_at": "2026-12-20T05:32:32+00:00",
+    "last_attempt_at": "2026-12-20T05:32:32+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:09+00:00"
+      "at": "2026-12-20T05:32:32+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=16_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0": {
@@ -49983,12 +49971,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:23:58+00:00",
-    "last_attempt_at": "2026-12-18T23:23:58+00:00",
+    "last_error_at": "2026-12-20T05:22:54+00:00",
+    "last_attempt_at": "2026-12-20T05:22:54+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:23:58+00:00"
+      "at": "2026-12-20T05:22:54+00:00"
     }
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -53437,12 +53425,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:55+00:00",
-    "last_attempt_at": "2026-12-18T23:58:55+00:00",
+    "last_error_at": "2026-12-20T05:25:01+00:00",
+    "last_attempt_at": "2026-12-20T05:25:01+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:55+00:00"
+      "at": "2026-12-20T05:25:01+00:00"
     }
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 2], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -54938,12 +54926,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:55:49+00:00",
-    "last_attempt_at": "2026-12-18T23:55:49+00:00",
+    "last_error_at": "2026-12-20T05:23:29+00:00",
+    "last_attempt_at": "2026-12-20T05:23:29+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:55:49+00:00"
+      "at": "2026-12-20T05:23:29+00:00"
     }
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -55928,12 +55916,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:24:38+00:00",
-    "last_attempt_at": "2026-12-18T23:24:38+00:00",
+    "last_error_at": "2026-12-20T05:23:04+00:00",
+    "last_attempt_at": "2026-12-20T05:23:04+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:24:38+00:00"
+      "at": "2026-12-20T05:23:04+00:00"
     }
   },
   "AUDCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1": {
@@ -57180,12 +57168,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:22:31+00:00",
-    "last_attempt_at": "2026-12-18T23:22:31+00:00",
+    "last_error_at": "2026-12-20T05:22:41+00:00",
+    "last_attempt_at": "2026-12-20T05:22:41+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:22:31+00:00"
+      "at": "2026-12-20T05:22:41+00:00"
     }
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -61727,12 +61715,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:40+00:00",
-    "last_attempt_at": "2026-12-18T23:57:40+00:00",
+    "last_error_at": "2026-12-20T05:24:11+00:00",
+    "last_attempt_at": "2026-12-20T05:24:11+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:40+00:00"
+      "at": "2026-12-20T05:24:11+00:00"
     }
   },
   "AUDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=32_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -62698,12 +62686,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:55:03+00:00",
-    "last_attempt_at": "2026-12-18T23:55:03+00:00",
+    "last_error_at": "2026-12-20T05:23:23+00:00",
+    "last_attempt_at": "2026-12-20T05:23:23+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:55:03+00:00"
+      "at": "2026-12-20T05:23:23+00:00"
     }
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0": {
@@ -64429,12 +64417,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:49+00:00",
-    "last_attempt_at": "2026-12-18T23:57:49+00:00",
+    "last_error_at": "2026-12-20T05:24:20+00:00",
+    "last_attempt_at": "2026-12-20T05:24:20+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:49+00:00"
+      "at": "2026-12-20T05:24:20+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -66388,12 +66376,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:10:51+00:00",
-    "last_attempt_at": "2026-12-18T23:10:51+00:00",
+    "last_error_at": "2026-12-20T05:20:18+00:00",
+    "last_attempt_at": "2026-12-20T05:20:18+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:10:51+00:00"
+      "at": "2026-12-20T05:20:18+00:00"
     }
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -67547,12 +67535,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:43+00:00",
-    "last_attempt_at": "2026-12-18T23:58:43+00:00",
+    "last_error_at": "2026-12-20T05:24:54+00:00",
+    "last_attempt_at": "2026-12-20T05:24:54+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:43+00:00"
+      "at": "2026-12-20T05:24:54+00:00"
     }
   },
   "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -74171,12 +74159,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:02:09+00:00",
-    "last_attempt_at": "2026-12-19T00:02:09+00:00",
+    "last_error_at": "2026-12-20T05:25:29+00:00",
+    "last_attempt_at": "2026-12-20T05:25:29+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:02:09+00:00"
+      "at": "2026-12-20T05:25:29+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -74198,12 +74186,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:31+00:00",
-    "last_attempt_at": "2026-12-19T00:13:31+00:00",
+    "last_error_at": "2026-12-20T05:32:57+00:00",
+    "last_attempt_at": "2026-12-20T05:32:57+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:31+00:00"
+      "at": "2026-12-20T05:32:57+00:00"
     }
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -75212,12 +75200,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:41+00:00",
-    "last_attempt_at": "2026-12-18T23:58:41+00:00",
+    "last_error_at": "2026-12-20T05:24:51+00:00",
+    "last_attempt_at": "2026-12-20T05:24:51+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:41+00:00"
+      "at": "2026-12-20T05:24:51+00:00"
     }
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=6_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -76823,12 +76811,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:16:48+00:00",
-    "last_attempt_at": "2026-12-18T23:16:48+00:00",
+    "last_error_at": "2026-12-20T05:21:19+00:00",
+    "last_attempt_at": "2026-12-20T05:21:19+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:16:48+00:00"
+      "at": "2026-12-20T05:21:19+00:00"
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -81524,12 +81512,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:10:49+00:00",
-    "last_attempt_at": "2026-12-18T23:10:49+00:00",
+    "last_error_at": "2026-12-20T05:20:17+00:00",
+    "last_attempt_at": "2026-12-20T05:20:17+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:10:49+00:00"
+      "at": "2026-12-20T05:20:17+00:00"
     }
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 2], 3]]_hold_bars=1_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -82777,12 +82765,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:16+00:00",
-    "last_attempt_at": "2026-12-18T23:57:16+00:00",
+    "last_error_at": "2026-12-20T05:23:49+00:00",
+    "last_attempt_at": "2026-12-20T05:23:49+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:16+00:00"
+      "at": "2026-12-20T05:23:49+00:00"
     }
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=4_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0": {
@@ -82866,12 +82854,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:04:51+00:00",
-    "last_attempt_at": "2026-12-18T23:04:51+00:00",
+    "last_error_at": "2026-12-20T05:19:54+00:00",
+    "last_attempt_at": "2026-12-20T05:19:54+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:04:51+00:00"
+      "at": "2026-12-20T05:19:54+00:00"
     }
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -85151,12 +85139,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:04+00:00",
-    "last_attempt_at": "2026-12-19T00:13:04+00:00",
+    "last_error_at": "2026-12-20T05:32:29+00:00",
+    "last_attempt_at": "2026-12-20T05:32:29+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:04+00:00"
+      "at": "2026-12-20T05:32:29+00:00"
     }
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -86576,12 +86564,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:06+00:00",
-    "last_attempt_at": "2026-12-18T23:11:06+00:00",
+    "last_error_at": "2026-12-20T05:20:26+00:00",
+    "last_attempt_at": "2026-12-20T05:20:26+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:06+00:00"
+      "at": "2026-12-20T05:20:26+00:00"
     }
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=4_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0": {
@@ -87957,12 +87945,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:38+00:00",
-    "last_attempt_at": "2026-12-18T23:57:38+00:00",
+    "last_error_at": "2026-12-20T05:24:09+00:00",
+    "last_attempt_at": "2026-12-20T05:24:09+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:38+00:00"
+      "at": "2026-12-20T05:24:09+00:00"
     }
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -90039,12 +90027,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:38+00:00",
-    "last_attempt_at": "2026-12-18T23:11:38+00:00",
+    "last_error_at": "2026-12-20T05:20:52+00:00",
+    "last_attempt_at": "2026-12-20T05:20:52+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:38+00:00"
+      "at": "2026-12-20T05:20:52+00:00"
     }
   },
   "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -90353,12 +90341,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:28+00:00",
-    "last_attempt_at": "2026-12-18T23:58:28+00:00",
+    "last_error_at": "2026-12-20T05:24:41+00:00",
+    "last_attempt_at": "2026-12-20T05:24:41+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:28+00:00"
+      "at": "2026-12-20T05:24:41+00:00"
     }
   },
   "AUDCAD.joint_genome.asia@M30#atr_n=20_base_family=formula_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_state_band=active_stop_atr=2.0": {
@@ -91979,12 +91967,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:55:42+00:00",
-    "last_attempt_at": "2026-12-18T23:55:42+00:00",
+    "last_error_at": "2026-12-20T05:23:25+00:00",
+    "last_attempt_at": "2026-12-20T05:23:25+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:55:42+00:00"
+      "at": "2026-12-20T05:23:25+00:00"
     }
   },
   "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -104127,12 +104115,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:22:54+00:00",
-    "last_attempt_at": "2026-12-18T23:22:54+00:00",
+    "last_error_at": "2026-12-20T05:22:42+00:00",
+    "last_attempt_at": "2026-12-20T05:22:42+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:22:54+00:00"
+      "at": "2026-12-20T05:22:42+00:00"
     }
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -105770,12 +105758,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:55:44+00:00",
-    "last_attempt_at": "2026-12-18T23:55:44+00:00",
+    "last_error_at": "2026-12-20T05:23:27+00:00",
+    "last_attempt_at": "2026-12-20T05:23:27+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:55:44+00:00"
+      "at": "2026-12-20T05:23:27+00:00"
     }
   },
   "AUDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_side=1_stamp_hour=1": {
@@ -105938,12 +105926,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:17+00:00",
-    "last_attempt_at": "2026-12-18T23:11:17+00:00",
+    "last_error_at": "2026-12-20T05:20:34+00:00",
+    "last_attempt_at": "2026-12-20T05:20:34+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:17+00:00"
+      "at": "2026-12-20T05:20:34+00:00"
     }
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -106730,12 +106718,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:00:26+00:00",
-    "last_attempt_at": "2026-12-19T00:00:26+00:00",
+    "last_error_at": "2026-12-20T05:25:15+00:00",
+    "last_attempt_at": "2026-12-20T05:25:15+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:00:26+00:00"
+      "at": "2026-12-20T05:25:15+00:00"
     }
   },
   "CADJPY.joint_genome.asia@M30#atr_n=20_base_family=formula_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_state_band=active_stop_atr=2.0": {
@@ -112105,12 +112093,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:59:04+00:00",
-    "last_attempt_at": "2026-12-18T23:59:04+00:00",
+    "last_error_at": "2026-12-20T05:25:07+00:00",
+    "last_attempt_at": "2026-12-20T05:25:07+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:59:04+00:00"
+      "at": "2026-12-20T05:25:07+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -117428,12 +117416,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:10:53+00:00",
-    "last_attempt_at": "2026-12-18T23:10:53+00:00",
+    "last_error_at": "2026-12-20T05:20:19+00:00",
+    "last_attempt_at": "2026-12-20T05:20:19+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:10:53+00:00"
+      "at": "2026-12-20T05:20:19+00:00"
     }
   },
   "EURCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1": {
@@ -117710,12 +117698,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:05:30+00:00",
-    "last_attempt_at": "2026-12-18T23:05:30+00:00",
+    "last_error_at": "2026-12-20T05:20:07+00:00",
+    "last_attempt_at": "2026-12-20T05:20:07+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:05:30+00:00"
+      "at": "2026-12-20T05:20:07+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['delay', 'spread', 24], 3]]_hold_bars=2_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0": {
@@ -128018,12 +128006,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:33+00:00",
-    "last_attempt_at": "2026-12-18T23:57:33+00:00",
+    "last_error_at": "2026-12-20T05:24:02+00:00",
+    "last_attempt_at": "2026-12-20T05:24:02+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:33+00:00"
+      "at": "2026-12-20T05:24:02+00:00"
     }
   },
   "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['ts_backfill', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -134918,12 +134906,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:31+00:00",
-    "last_attempt_at": "2026-12-18T23:57:31+00:00",
+    "last_error_at": "2026-12-20T05:24:00+00:00",
+    "last_attempt_at": "2026-12-20T05:24:00+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:31+00:00"
+      "at": "2026-12-20T05:24:00+00:00"
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['delay', 'spread', 24], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -139327,12 +139315,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:24:01+00:00",
-    "last_attempt_at": "2026-12-18T23:24:01+00:00",
+    "last_error_at": "2026-12-20T05:22:55+00:00",
+    "last_attempt_at": "2026-12-20T05:22:55+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:24:01+00:00"
+      "at": "2026-12-20T05:22:55+00:00"
     }
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -142922,12 +142910,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:17:15+00:00",
-    "last_attempt_at": "2026-12-18T23:17:15+00:00",
+    "last_error_at": "2026-12-20T05:21:32+00:00",
+    "last_attempt_at": "2026-12-20T05:21:32+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:17:15+00:00"
+      "at": "2026-12-20T05:21:32+00:00"
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -143496,12 +143484,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:54+00:00",
-    "last_attempt_at": "2026-12-19T00:13:54+00:00",
+    "last_error_at": "2026-12-20T05:33:30+00:00",
+    "last_attempt_at": "2026-12-20T05:33:30+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:54+00:00"
+      "at": "2026-12-20T05:33:30+00:00"
     }
   },
   "EURCAD.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1": {
@@ -146133,12 +146121,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:19+00:00",
-    "last_attempt_at": "2026-12-18T23:57:19+00:00",
+    "last_error_at": "2026-12-20T05:23:56+00:00",
+    "last_attempt_at": "2026-12-20T05:23:56+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:19+00:00"
+      "at": "2026-12-20T05:23:56+00:00"
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -147835,12 +147823,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:33+00:00",
-    "last_attempt_at": "2026-12-18T23:11:33+00:00",
+    "last_error_at": "2026-12-20T05:20:45+00:00",
+    "last_attempt_at": "2026-12-20T05:20:45+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:33+00:00"
+      "at": "2026-12-20T05:20:45+00:00"
     }
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -150926,12 +150914,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:34+00:00",
-    "last_attempt_at": "2026-12-18T23:57:34+00:00",
+    "last_error_at": "2026-12-20T05:24:05+00:00",
+    "last_attempt_at": "2026-12-20T05:24:05+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:34+00:00"
+      "at": "2026-12-20T05:24:05+00:00"
     }
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=6_norm=240_regime=month_end_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0": {
@@ -152620,12 +152608,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:01:57+00:00",
-    "last_attempt_at": "2026-12-19T00:01:57+00:00",
+    "last_error_at": "2026-12-20T05:25:23+00:00",
+    "last_attempt_at": "2026-12-20T05:25:23+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:01:57+00:00"
+      "at": "2026-12-20T05:25:23+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -153696,12 +153684,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:59+00:00",
-    "last_attempt_at": "2026-12-18T23:58:59+00:00",
+    "last_error_at": "2026-12-20T05:25:05+00:00",
+    "last_attempt_at": "2026-12-20T05:25:05+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:59+00:00"
+      "at": "2026-12-20T05:25:05+00:00"
     }
   },
   "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['delta', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -154914,12 +154902,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:17:24+00:00",
-    "last_attempt_at": "2026-12-18T23:17:24+00:00",
+    "last_error_at": "2026-12-20T05:21:41+00:00",
+    "last_attempt_at": "2026-12-20T05:21:41+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:17:24+00:00"
+      "at": "2026-12-20T05:21:41+00:00"
     }
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=8_norm=240_regime=low_vol_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -155531,12 +155519,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:59+00:00",
-    "last_attempt_at": "2026-12-19T00:13:59+00:00",
+    "last_error_at": "2026-12-20T05:33:43+00:00",
+    "last_attempt_at": "2026-12-20T05:33:43+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:59+00:00"
+      "at": "2026-12-20T05:33:43+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', ['abs', 'spread'], 12], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -155559,12 +155547,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:11:54+00:00",
-    "last_attempt_at": "2026-12-19T00:11:54+00:00",
+    "last_error_at": "2026-12-20T05:32:19+00:00",
+    "last_attempt_at": "2026-12-20T05:32:19+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:11:54+00:00"
+      "at": "2026-12-20T05:32:19+00:00"
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -156120,12 +156108,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:11:49+00:00",
-    "last_attempt_at": "2026-12-19T00:11:49+00:00",
+    "last_error_at": "2026-12-20T05:32:17+00:00",
+    "last_attempt_at": "2026-12-20T05:32:17+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:11:49+00:00"
+      "at": "2026-12-20T05:32:17+00:00"
     }
   },
   "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['delta', 'spread', 5], 5]]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0": {
@@ -156505,12 +156493,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:16:39+00:00",
-    "last_attempt_at": "2026-12-18T23:16:39+00:00",
+    "last_error_at": "2026-12-20T05:21:13+00:00",
+    "last_attempt_at": "2026-12-20T05:21:13+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:16:39+00:00"
+      "at": "2026-12-20T05:21:13+00:00"
     }
   },
   "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -158933,12 +158921,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:01:40+00:00",
-    "last_attempt_at": "2026-12-19T00:01:40+00:00",
+    "last_error_at": "2026-12-20T05:25:21+00:00",
+    "last_attempt_at": "2026-12-20T05:25:21+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:01:40+00:00"
+      "at": "2026-12-20T05:25:21+00:00"
     }
   },
   "AUDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=16_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -159729,12 +159717,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:10:55+00:00",
-    "last_attempt_at": "2026-12-18T23:10:55+00:00",
+    "last_error_at": "2026-12-20T05:20:21+00:00",
+    "last_attempt_at": "2026-12-20T05:20:21+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:10:55+00:00"
+      "at": "2026-12-20T05:20:21+00:00"
     }
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -159819,12 +159807,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:04:19+00:00",
-    "last_attempt_at": "2026-12-18T23:04:19+00:00",
+    "last_error_at": "2026-12-20T05:19:51+00:00",
+    "last_attempt_at": "2026-12-20T05:19:51+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:04:19+00:00"
+      "at": "2026-12-20T05:19:51+00:00"
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -159873,12 +159861,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:27+00:00",
-    "last_attempt_at": "2026-12-19T00:13:27+00:00",
+    "last_error_at": "2026-12-20T05:32:52+00:00",
+    "last_attempt_at": "2026-12-20T05:32:52+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:27+00:00"
+      "at": "2026-12-20T05:32:52+00:00"
     }
   },
   "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0": {
@@ -170175,12 +170163,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:52+00:00",
-    "last_attempt_at": "2026-12-18T23:11:52+00:00",
+    "last_error_at": "2026-12-20T05:21:04+00:00",
+    "last_attempt_at": "2026-12-20T05:21:04+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:52+00:00"
+      "at": "2026-12-20T05:21:04+00:00"
     }
   },
   "NZDJPY.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=afternoon_stamp_hour=1": {
@@ -170584,12 +170572,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:18+00:00",
-    "last_attempt_at": "2026-12-18T23:57:18+00:00",
+    "last_error_at": "2026-12-20T05:23:54+00:00",
+    "last_attempt_at": "2026-12-20T05:23:54+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:18+00:00"
+      "at": "2026-12-20T05:23:54+00:00"
     }
   },
   "AUDCAD.exit_operated.asia#base_family=overnight_gap_decay_base_params={}_exit_on_anchor_flip=False_expansion_mult=1.25": {
@@ -171566,12 +171554,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:47+00:00",
-    "last_attempt_at": "2026-12-18T23:58:47+00:00",
+    "last_error_at": "2026-12-20T05:24:58+00:00",
+    "last_attempt_at": "2026-12-20T05:24:58+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:47+00:00"
+      "at": "2026-12-20T05:24:58+00:00"
     }
   },
   "AUDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPNOK": {
@@ -172347,12 +172335,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:04:44+00:00",
-    "last_attempt_at": "2026-12-18T23:04:44+00:00",
+    "last_error_at": "2026-12-20T05:19:53+00:00",
+    "last_attempt_at": "2026-12-20T05:19:53+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:04:44+00:00"
+      "at": "2026-12-20T05:19:53+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -172756,12 +172744,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:48+00:00",
-    "last_attempt_at": "2026-12-18T23:11:48+00:00",
+    "last_error_at": "2026-12-20T05:21:02+00:00",
+    "last_attempt_at": "2026-12-20T05:21:02+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:48+00:00"
+      "at": "2026-12-20T05:21:02+00:00"
     }
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -174680,12 +174668,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:57+00:00",
-    "last_attempt_at": "2026-12-19T00:13:57+00:00",
+    "last_error_at": "2026-12-20T05:33:42+00:00",
+    "last_attempt_at": "2026-12-20T05:33:42+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:57+00:00"
+      "at": "2026-12-20T05:33:42+00:00"
     }
   },
   "CADJPY.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1": {
@@ -175294,12 +175282,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:14:07+00:00",
-    "last_attempt_at": "2026-12-19T00:14:07+00:00",
+    "last_error_at": "2026-12-20T05:33:56+00:00",
+    "last_attempt_at": "2026-12-20T05:33:56+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:14:07+00:00"
+      "at": "2026-12-20T05:33:56+00:00"
     }
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 2], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -178785,12 +178773,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:16:30+00:00",
-    "last_attempt_at": "2026-12-18T23:16:30+00:00",
+    "last_error_at": "2026-12-20T05:21:10+00:00",
+    "last_attempt_at": "2026-12-20T05:21:10+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:16:30+00:00"
+      "at": "2026-12-20T05:21:10+00:00"
     }
   },
   "EURNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -179175,12 +179163,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:15+00:00",
-    "last_attempt_at": "2026-12-18T23:57:15+00:00",
+    "last_error_at": "2026-12-20T05:23:47+00:00",
+    "last_attempt_at": "2026-12-20T05:23:47+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:15+00:00"
+      "at": "2026-12-20T05:23:47+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -179203,12 +179191,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:23+00:00",
-    "last_attempt_at": "2026-12-18T23:11:23+00:00",
+    "last_error_at": "2026-12-20T05:20:38+00:00",
+    "last_attempt_at": "2026-12-20T05:20:38+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:23+00:00"
+      "at": "2026-12-20T05:20:38+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=192_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -181509,12 +181497,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:05:38+00:00",
-    "last_attempt_at": "2026-12-18T23:05:38+00:00",
+    "last_error_at": "2026-12-20T05:20:10+00:00",
+    "last_attempt_at": "2026-12-20T05:20:10+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:05:38+00:00"
+      "at": "2026-12-20T05:20:10+00:00"
     }
   },
   "GBPCAD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1": {
@@ -187817,12 +187805,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:41+00:00",
-    "last_attempt_at": "2026-12-18T23:57:41+00:00",
+    "last_error_at": "2026-12-20T05:24:13+00:00",
+    "last_attempt_at": "2026-12-20T05:24:13+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:41+00:00"
+      "at": "2026-12-20T05:24:13+00:00"
     }
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=192_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -189248,12 +189236,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:55:52+00:00",
-    "last_attempt_at": "2026-12-18T23:55:52+00:00",
+    "last_error_at": "2026-12-20T05:23:32+00:00",
+    "last_attempt_at": "2026-12-20T05:23:32+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:55:52+00:00"
+      "at": "2026-12-20T05:23:32+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -190208,12 +190196,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:24+00:00",
-    "last_attempt_at": "2026-12-18T23:58:24+00:00",
+    "last_error_at": "2026-12-20T05:24:38+00:00",
+    "last_attempt_at": "2026-12-20T05:24:38+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:24+00:00"
+      "at": "2026-12-20T05:24:38+00:00"
     }
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -203102,12 +203090,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:12:13+00:00",
-    "last_attempt_at": "2026-12-19T00:12:13+00:00",
+    "last_error_at": "2026-12-20T05:32:20+00:00",
+    "last_attempt_at": "2026-12-20T05:32:20+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:12:13+00:00"
+      "at": "2026-12-20T05:32:20+00:00"
     }
   },
   "CADCHF.entry_conditioned.asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_regime=month_end_symbol=NZDSGD": {
@@ -208567,12 +208555,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:40+00:00",
-    "last_attempt_at": "2026-12-18T23:11:40+00:00",
+    "last_error_at": "2026-12-20T05:20:56+00:00",
+    "last_attempt_at": "2026-12-20T05:20:56+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:40+00:00"
+      "at": "2026-12-20T05:20:56+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -209699,12 +209687,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:05:06+00:00",
-    "last_attempt_at": "2026-12-18T23:05:06+00:00",
+    "last_error_at": "2026-12-20T05:20:00+00:00",
+    "last_attempt_at": "2026-12-20T05:20:00+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:05:06+00:00"
+      "at": "2026-12-20T05:20:00+00:00"
     }
   },
   "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -209926,12 +209914,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:20+00:00",
-    "last_attempt_at": "2026-12-19T00:13:20+00:00",
+    "last_error_at": "2026-12-20T05:32:41+00:00",
+    "last_attempt_at": "2026-12-20T05:32:41+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:20+00:00"
+      "at": "2026-12-20T05:32:41+00:00"
     }
   },
   "AUDNZD.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1": {
@@ -210637,12 +210625,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:30+00:00",
-    "last_attempt_at": "2026-12-18T23:58:30+00:00",
+    "last_error_at": "2026-12-20T05:24:42+00:00",
+    "last_attempt_at": "2026-12-20T05:24:42+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:30+00:00"
+      "at": "2026-12-20T05:24:42+00:00"
     }
   },
   "AUDNZD.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1": {
@@ -211866,12 +211854,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:01+00:00",
-    "last_attempt_at": "2026-12-18T23:58:01+00:00",
+    "last_error_at": "2026-12-20T05:24:27+00:00",
+    "last_attempt_at": "2026-12-20T05:24:27+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:01+00:00"
+      "at": "2026-12-20T05:24:27+00:00"
     }
   },
   "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=32": {
@@ -212327,12 +212315,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:45+00:00",
-    "last_attempt_at": "2026-12-18T23:58:45+00:00",
+    "last_error_at": "2026-12-20T05:24:55+00:00",
+    "last_attempt_at": "2026-12-20T05:24:55+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:45+00:00"
+      "at": "2026-12-20T05:24:55+00:00"
     }
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -215928,12 +215916,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:38+00:00",
-    "last_attempt_at": "2026-12-18T23:58:38+00:00",
+    "last_error_at": "2026-12-20T05:24:48+00:00",
+    "last_attempt_at": "2026-12-20T05:24:48+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:38+00:00"
+      "at": "2026-12-20T05:24:48+00:00"
     }
   },
   "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -216216,12 +216204,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:23:01+00:00",
-    "last_attempt_at": "2026-12-18T23:23:01+00:00",
+    "last_error_at": "2026-12-20T05:22:43+00:00",
+    "last_attempt_at": "2026-12-20T05:22:43+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:23:01+00:00"
+      "at": "2026-12-20T05:22:43+00:00"
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -219097,12 +219085,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:37+00:00",
-    "last_attempt_at": "2026-12-18T23:57:37+00:00",
+    "last_error_at": "2026-12-20T05:24:07+00:00",
+    "last_attempt_at": "2026-12-20T05:24:07+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:37+00:00"
+      "at": "2026-12-20T05:24:07+00:00"
     }
   },
   "NZDJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=4": {
@@ -220762,12 +220750,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:22:23+00:00",
-    "last_attempt_at": "2026-12-18T23:22:23+00:00",
+    "last_error_at": "2026-12-20T05:22:38+00:00",
+    "last_attempt_at": "2026-12-20T05:22:38+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:22:23+00:00"
+      "at": "2026-12-20T05:22:38+00:00"
     }
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_regime=low_vol_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -223185,12 +223173,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:54:11+00:00",
-    "last_attempt_at": "2026-12-18T23:54:11+00:00",
+    "last_error_at": "2026-12-20T05:23:21+00:00",
+    "last_attempt_at": "2026-12-20T05:23:21+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:54:11+00:00"
+      "at": "2026-12-20T05:23:21+00:00"
     }
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0": {
@@ -223862,12 +223850,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:55+00:00",
-    "last_attempt_at": "2026-12-18T23:57:55+00:00",
+    "last_error_at": "2026-12-20T05:24:25+00:00",
+    "last_attempt_at": "2026-12-20T05:24:25+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:55+00:00"
+      "at": "2026-12-20T05:24:25+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=4_norm=240_regime=month_end_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -224683,12 +224671,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:02:32+00:00",
-    "last_attempt_at": "2026-12-19T00:02:32+00:00",
+    "last_error_at": "2026-12-20T05:25:36+00:00",
+    "last_attempt_at": "2026-12-20T05:25:36+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:02:32+00:00"
+      "at": "2026-12-20T05:25:36+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -225138,12 +225126,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:16:23+00:00",
-    "last_attempt_at": "2026-12-18T23:16:23+00:00",
+    "last_error_at": "2026-12-20T05:21:09+00:00",
+    "last_attempt_at": "2026-12-20T05:21:09+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:16:23+00:00"
+      "at": "2026-12-20T05:21:09+00:00"
     }
   },
   "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=32_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -225695,12 +225683,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:10:37+00:00",
-    "last_attempt_at": "2026-12-18T23:10:37+00:00",
+    "last_error_at": "2026-12-20T05:20:11+00:00",
+    "last_attempt_at": "2026-12-20T05:20:11+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:10:37+00:00"
+      "at": "2026-12-20T05:20:11+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0": {
@@ -229074,12 +229062,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:18:18+00:00",
-    "last_attempt_at": "2026-12-18T23:18:18+00:00",
+    "last_error_at": "2026-12-20T05:22:29+00:00",
+    "last_attempt_at": "2026-12-20T05:22:29+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:18:18+00:00"
+      "at": "2026-12-20T05:22:29+00:00"
     }
   },
   "AUDCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_regime=low_vol_session=afternoon_stamp_hour=1": {
@@ -230331,12 +230319,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:17:12+00:00",
-    "last_attempt_at": "2026-12-18T23:17:12+00:00",
+    "last_error_at": "2026-12-20T05:21:27+00:00",
+    "last_attempt_at": "2026-12-20T05:21:27+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:17:12+00:00"
+      "at": "2026-12-20T05:21:27+00:00"
     }
   },
   "CADCHF.joint_genome.asia@M15#base_family=clock_transition_hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=calm": {
@@ -230729,12 +230717,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:12+00:00",
-    "last_attempt_at": "2026-12-18T23:11:12+00:00",
+    "last_error_at": "2026-12-20T05:20:29+00:00",
+    "last_attempt_at": "2026-12-20T05:20:29+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:12+00:00"
+      "at": "2026-12-20T05:20:29+00:00"
     }
   },
   "EURGBP.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0": {
@@ -232510,12 +232498,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:08+00:00",
-    "last_attempt_at": "2026-12-18T23:57:08+00:00",
+    "last_error_at": "2026-12-20T05:23:43+00:00",
+    "last_attempt_at": "2026-12-20T05:23:43+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:08+00:00"
+      "at": "2026-12-20T05:23:43+00:00"
     }
   },
   "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -235073,12 +235061,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:18+00:00",
-    "last_attempt_at": "2026-12-19T00:13:18+00:00",
+    "last_error_at": "2026-12-20T05:32:37+00:00",
+    "last_attempt_at": "2026-12-20T05:32:37+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:18+00:00"
+      "at": "2026-12-20T05:32:37+00:00"
     }
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -240010,12 +239998,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:59:06+00:00",
-    "last_attempt_at": "2026-12-18T23:59:06+00:00",
+    "last_error_at": "2026-12-20T05:25:09+00:00",
+    "last_attempt_at": "2026-12-20T05:25:09+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:59:06+00:00"
+      "at": "2026-12-20T05:25:09+00:00"
     }
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -241712,12 +241700,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:53:09+00:00",
-    "last_attempt_at": "2026-12-18T23:53:09+00:00",
+    "last_error_at": "2026-12-20T05:23:18+00:00",
+    "last_attempt_at": "2026-12-20T05:23:18+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:53:09+00:00"
+      "at": "2026-12-20T05:23:18+00:00"
     }
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -247674,12 +247662,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:53:02+00:00",
-    "last_attempt_at": "2026-12-18T23:53:02+00:00",
+    "last_error_at": "2026-12-20T05:23:10+00:00",
+    "last_attempt_at": "2026-12-20T05:23:10+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:53:02+00:00"
+      "at": "2026-12-20T05:23:10+00:00"
     }
   },
   "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_regime=month_end_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -250208,12 +250196,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:47+00:00",
-    "last_attempt_at": "2026-12-19T00:13:47+00:00",
+    "last_error_at": "2026-12-20T05:33:19+00:00",
+    "last_attempt_at": "2026-12-20T05:33:19+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:47+00:00"
+      "at": "2026-12-20T05:33:19+00:00"
     }
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0": {
@@ -251108,12 +251096,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:02:07+00:00",
-    "last_attempt_at": "2026-12-19T00:02:07+00:00",
+    "last_error_at": "2026-12-20T05:25:27+00:00",
+    "last_attempt_at": "2026-12-20T05:25:27+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:02:07+00:00"
+      "at": "2026-12-20T05:25:27+00:00"
     }
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -251196,12 +251184,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:24:04+00:00",
-    "last_attempt_at": "2026-12-18T23:24:04+00:00",
+    "last_error_at": "2026-12-20T05:23:01+00:00",
+    "last_attempt_at": "2026-12-20T05:23:01+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:24:04+00:00"
+      "at": "2026-12-20T05:23:01+00:00"
     }
   },
   "EURCHF.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1": {
@@ -253235,12 +253223,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:07+00:00",
-    "last_attempt_at": "2026-12-18T23:11:07+00:00",
+    "last_error_at": "2026-12-20T05:20:27+00:00",
+    "last_attempt_at": "2026-12-20T05:20:27+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:07+00:00"
+      "at": "2026-12-20T05:20:27+00:00"
     }
   },
   "GBPJPY.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1": {
@@ -255165,12 +255153,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:53:08+00:00",
-    "last_attempt_at": "2026-12-18T23:53:08+00:00",
+    "last_error_at": "2026-12-20T05:23:16+00:00",
+    "last_attempt_at": "2026-12-20T05:23:16+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:53:08+00:00"
+      "at": "2026-12-20T05:23:16+00:00"
     }
   },
   "NZDCAD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=ny_open_stamp_hour=1": {
@@ -255401,12 +255389,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:10:45+00:00",
-    "last_attempt_at": "2026-12-18T23:10:45+00:00",
+    "last_error_at": "2026-12-20T05:20:16+00:00",
+    "last_attempt_at": "2026-12-20T05:20:16+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:10:45+00:00"
+      "at": "2026-12-20T05:20:16+00:00"
     }
   },
   "EURGBP.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1": {
@@ -256330,12 +256318,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:34+00:00",
-    "last_attempt_at": "2026-12-19T00:13:34+00:00",
+    "last_error_at": "2026-12-20T05:33:13+00:00",
+    "last_attempt_at": "2026-12-20T05:33:13+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:34+00:00"
+      "at": "2026-12-20T05:33:13+00:00"
     }
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -256623,12 +256611,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:57+00:00",
-    "last_attempt_at": "2026-12-18T23:58:57+00:00",
+    "last_error_at": "2026-12-20T05:25:03+00:00",
+    "last_attempt_at": "2026-12-20T05:25:03+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:57+00:00"
+      "at": "2026-12-20T05:25:03+00:00"
     }
   },
   "NZDCAD.entry_conditioned.asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_dows=[0]_session=asia_symbol=GBPJPY": {
@@ -257634,12 +257622,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:11:41+00:00",
-    "last_attempt_at": "2026-12-19T00:11:41+00:00",
+    "last_error_at": "2026-12-20T05:25:40+00:00",
+    "last_attempt_at": "2026-12-20T05:25:40+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:11:41+00:00"
+      "at": "2026-12-20T05:25:40+00:00"
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -258835,12 +258823,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:26+00:00",
-    "last_attempt_at": "2026-12-18T23:58:26+00:00",
+    "last_error_at": "2026-12-20T05:24:39+00:00",
+    "last_attempt_at": "2026-12-20T05:24:39+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:26+00:00"
+      "at": "2026-12-20T05:24:39+00:00"
     }
   },
   "EURCHF.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1": {
@@ -262347,12 +262335,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:04:57+00:00",
-    "last_attempt_at": "2026-12-18T23:04:57+00:00",
+    "last_error_at": "2026-12-20T05:19:56+00:00",
+    "last_attempt_at": "2026-12-20T05:19:56+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:04:57+00:00"
+      "at": "2026-12-20T05:19:56+00:00"
     }
   },
   "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=24_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -262858,12 +262846,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:22+00:00",
-    "last_attempt_at": "2026-12-18T23:58:22+00:00",
+    "last_error_at": "2026-12-20T05:24:37+00:00",
+    "last_attempt_at": "2026-12-20T05:24:37+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:22+00:00"
+      "at": "2026-12-20T05:24:37+00:00"
     }
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -264862,12 +264850,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:53:04+00:00",
-    "last_attempt_at": "2026-12-18T23:53:04+00:00",
+    "last_error_at": "2026-12-20T05:23:11+00:00",
+    "last_attempt_at": "2026-12-20T05:23:11+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:53:04+00:00"
+      "at": "2026-12-20T05:23:11+00:00"
     }
   },
   "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['delta', 'spread', 5], 5]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -265309,12 +265297,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:24+00:00",
-    "last_attempt_at": "2026-12-18T23:11:24+00:00",
+    "last_error_at": "2026-12-20T05:20:40+00:00",
+    "last_attempt_at": "2026-12-20T05:20:40+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:24+00:00"
+      "at": "2026-12-20T05:20:40+00:00"
     }
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -266058,12 +266046,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:11+00:00",
-    "last_attempt_at": "2026-12-18T23:57:11+00:00",
+    "last_error_at": "2026-12-20T05:23:44+00:00",
+    "last_attempt_at": "2026-12-20T05:23:44+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:11+00:00"
+      "at": "2026-12-20T05:23:44+00:00"
     }
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -266174,12 +266162,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:17+00:00",
-    "last_attempt_at": "2026-12-18T23:57:17+00:00",
+    "last_error_at": "2026-12-20T05:23:52+00:00",
+    "last_attempt_at": "2026-12-20T05:23:52+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:17+00:00"
+      "at": "2026-12-20T05:23:52+00:00"
     }
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -266314,12 +266302,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:16:58+00:00",
-    "last_attempt_at": "2026-12-18T23:16:58+00:00",
+    "last_error_at": "2026-12-20T05:21:24+00:00",
+    "last_attempt_at": "2026-12-20T05:21:24+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:16:58+00:00"
+      "at": "2026-12-20T05:21:24+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=48_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -266884,12 +266872,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:02+00:00",
-    "last_attempt_at": "2026-12-18T23:57:02+00:00",
+    "last_error_at": "2026-12-20T05:23:38+00:00",
+    "last_attempt_at": "2026-12-20T05:23:38+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:02+00:00"
+      "at": "2026-12-20T05:23:38+00:00"
     }
   },
   "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -267872,12 +267860,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:52:52+00:00",
-    "last_attempt_at": "2026-12-18T23:52:52+00:00",
+    "last_error_at": "2026-12-20T05:23:07+00:00",
+    "last_attempt_at": "2026-12-20T05:23:07+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:52:52+00:00"
+      "at": "2026-12-20T05:23:07+00:00"
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -268163,12 +268151,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:17:44+00:00",
-    "last_attempt_at": "2026-12-18T23:17:44+00:00",
+    "last_error_at": "2026-12-20T05:21:59+00:00",
+    "last_attempt_at": "2026-12-20T05:21:59+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:17:44+00:00"
+      "at": "2026-12-20T05:21:59+00:00"
     }
   },
   "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -268692,12 +268680,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:21:54+00:00",
-    "last_attempt_at": "2026-12-18T23:21:54+00:00",
+    "last_error_at": "2026-12-20T05:22:33+00:00",
+    "last_attempt_at": "2026-12-20T05:22:33+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:21:54+00:00"
+      "at": "2026-12-20T05:22:33+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -270621,12 +270609,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:43+00:00",
-    "last_attempt_at": "2026-12-19T00:13:43+00:00",
+    "last_error_at": "2026-12-20T05:33:18+00:00",
+    "last_attempt_at": "2026-12-20T05:33:18+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:43+00:00"
+      "at": "2026-12-20T05:33:18+00:00"
     }
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -271340,12 +271328,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:37+00:00",
-    "last_attempt_at": "2026-12-18T23:11:37+00:00",
+    "last_error_at": "2026-12-20T05:20:49+00:00",
+    "last_attempt_at": "2026-12-20T05:20:49+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:37+00:00"
+      "at": "2026-12-20T05:20:49+00:00"
     }
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -273200,12 +273188,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:33+00:00",
-    "last_attempt_at": "2026-12-19T00:13:33+00:00",
+    "last_error_at": "2026-12-20T05:33:08+00:00",
+    "last_attempt_at": "2026-12-20T05:33:08+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:33+00:00"
+      "at": "2026-12-20T05:33:08+00:00"
     }
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -274490,12 +274478,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:59:33+00:00",
-    "last_attempt_at": "2026-12-18T23:59:33+00:00",
+    "last_error_at": "2026-12-20T05:25:12+00:00",
+    "last_attempt_at": "2026-12-20T05:25:12+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:59:33+00:00"
+      "at": "2026-12-20T05:25:12+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -274518,12 +274506,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:55+00:00",
-    "last_attempt_at": "2026-12-18T23:11:55+00:00",
+    "last_error_at": "2026-12-20T05:21:05+00:00",
+    "last_attempt_at": "2026-12-20T05:21:05+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:55+00:00"
+      "at": "2026-12-20T05:21:05+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -278124,12 +278112,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:05:11+00:00",
-    "last_attempt_at": "2026-12-18T23:05:11+00:00",
+    "last_error_at": "2026-12-20T05:20:04+00:00",
+    "last_attempt_at": "2026-12-20T05:20:04+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:05:11+00:00"
+      "at": "2026-12-20T05:20:04+00:00"
     }
   },
   "GBPCAD.entry_conditioned.asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_regime=high_vol_session=asia_symbol=NZDSGD": {
@@ -282053,12 +282041,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:05:01+00:00",
-    "last_attempt_at": "2026-12-18T23:05:01+00:00",
+    "last_error_at": "2026-12-20T05:19:57+00:00",
+    "last_attempt_at": "2026-12-20T05:19:57+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:05:01+00:00"
+      "at": "2026-12-20T05:19:57+00:00"
     }
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -285012,12 +285000,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:01:14+00:00",
-    "last_attempt_at": "2026-12-19T00:01:14+00:00",
+    "last_error_at": "2026-12-20T05:25:19+00:00",
+    "last_attempt_at": "2026-12-20T05:25:19+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:01:14+00:00"
+      "at": "2026-12-20T05:25:19+00:00"
     }
   },
   "CADCHF.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1": {
@@ -286534,12 +286522,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:23:31+00:00",
-    "last_attempt_at": "2026-12-18T23:23:31+00:00",
+    "last_error_at": "2026-12-20T05:22:52+00:00",
+    "last_attempt_at": "2026-12-20T05:22:52+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:23:31+00:00"
+      "at": "2026-12-20T05:22:52+00:00"
     }
   },
   "NZDCAD.clock_transition.asia@M15#hold_bars=4096_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
@@ -287040,12 +287028,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:24:44+00:00",
-    "last_attempt_at": "2026-12-18T23:24:44+00:00",
+    "last_error_at": "2026-12-20T05:23:05+00:00",
+    "last_attempt_at": "2026-12-20T05:23:05+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:24:44+00:00"
+      "at": "2026-12-20T05:23:05+00:00"
     }
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -287751,12 +287739,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:12:50+00:00",
-    "last_attempt_at": "2026-12-19T00:12:50+00:00",
+    "last_error_at": "2026-12-20T05:32:28+00:00",
+    "last_attempt_at": "2026-12-20T05:32:28+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:12:50+00:00"
+      "at": "2026-12-20T05:32:28+00:00"
     }
   },
   "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -288220,12 +288208,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:55:55+00:00",
-    "last_attempt_at": "2026-12-18T23:55:55+00:00",
+    "last_error_at": "2026-12-20T05:23:33+00:00",
+    "last_attempt_at": "2026-12-20T05:23:33+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:55:55+00:00"
+      "at": "2026-12-20T05:23:33+00:00"
     }
   },
   "EURGBP.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -292907,12 +292895,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:51+00:00",
-    "last_attempt_at": "2026-12-19T00:13:51+00:00",
+    "last_error_at": "2026-12-20T05:33:28+00:00",
+    "last_attempt_at": "2026-12-20T05:33:28+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:51+00:00"
+      "at": "2026-12-20T05:33:28+00:00"
     }
   },
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -296153,12 +296141,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:14+00:00",
-    "last_attempt_at": "2026-12-18T23:57:14+00:00",
+    "last_error_at": "2026-12-20T05:23:45+00:00",
+    "last_attempt_at": "2026-12-20T05:23:45+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:14+00:00"
+      "at": "2026-12-20T05:23:45+00:00"
     }
   },
   "AUDNZD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1": {
@@ -296447,12 +296435,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:55:43+00:00",
-    "last_attempt_at": "2026-12-18T23:55:43+00:00",
+    "last_error_at": "2026-12-20T05:23:26+00:00",
+    "last_attempt_at": "2026-12-20T05:23:26+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:55:43+00:00"
+      "at": "2026-12-20T05:23:26+00:00"
     }
   },
   "AUDCAD.exit_operated.asia#base_family=overnight_gap_decay_base_params={}_exit_on_anchor_flip=False_expansion_mult=1.25_session=asia": {
@@ -298481,12 +298469,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:47+00:00",
-    "last_attempt_at": "2026-12-18T23:57:47+00:00",
+    "last_error_at": "2026-12-20T05:24:18+00:00",
+    "last_attempt_at": "2026-12-20T05:24:18+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:47+00:00"
+      "at": "2026-12-20T05:24:18+00:00"
     }
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -298719,12 +298707,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:16:34+00:00",
-    "last_attempt_at": "2026-12-18T23:16:34+00:00",
+    "last_error_at": "2026-12-20T05:21:11+00:00",
+    "last_attempt_at": "2026-12-20T05:21:11+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:16:34+00:00"
+      "at": "2026-12-20T05:21:11+00:00"
     }
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -299529,12 +299517,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:42+00:00",
-    "last_attempt_at": "2026-12-18T23:11:42+00:00",
+    "last_error_at": "2026-12-20T05:20:59+00:00",
+    "last_attempt_at": "2026-12-20T05:20:59+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:42+00:00"
+      "at": "2026-12-20T05:20:59+00:00"
     }
   },
   "EURCAD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['USDX']_lookback=240_session=asia_side_mode=revert_ttl_bars=144": {
@@ -300758,12 +300746,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:36+00:00",
-    "last_attempt_at": "2026-12-18T23:58:36+00:00",
+    "last_error_at": "2026-12-20T05:24:47+00:00",
+    "last_attempt_at": "2026-12-20T05:24:47+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:36+00:00"
+      "at": "2026-12-20T05:24:47+00:00"
     }
   },
   "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=128_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -302449,12 +302437,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:42+00:00",
-    "last_attempt_at": "2026-12-18T23:57:42+00:00",
+    "last_error_at": "2026-12-20T05:24:15+00:00",
+    "last_attempt_at": "2026-12-20T05:24:15+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:42+00:00"
+      "at": "2026-12-20T05:24:15+00:00"
     }
   },
   "EURCAD.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1": {
@@ -303752,12 +303740,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:16:45+00:00",
-    "last_attempt_at": "2026-12-18T23:16:45+00:00",
+    "last_error_at": "2026-12-20T05:21:17+00:00",
+    "last_attempt_at": "2026-12-20T05:21:17+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:16:45+00:00"
+      "at": "2026-12-20T05:21:17+00:00"
     }
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=128_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -305711,12 +305699,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:11:44+00:00",
-    "last_attempt_at": "2026-12-19T00:11:44+00:00",
+    "last_error_at": "2026-12-20T05:25:44+00:00",
+    "last_attempt_at": "2026-12-20T05:25:44+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:11:44+00:00"
+      "at": "2026-12-20T05:25:44+00:00"
     }
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -305877,12 +305865,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:01:03+00:00",
-    "last_attempt_at": "2026-12-19T00:01:03+00:00",
+    "last_error_at": "2026-12-20T05:25:18+00:00",
+    "last_attempt_at": "2026-12-20T05:25:18+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:01:03+00:00"
+      "at": "2026-12-20T05:25:18+00:00"
     }
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -308208,12 +308196,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:14+00:00",
-    "last_attempt_at": "2026-12-18T23:11:14+00:00",
+    "last_error_at": "2026-12-20T05:20:30+00:00",
+    "last_attempt_at": "2026-12-20T05:20:30+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:14+00:00"
+      "at": "2026-12-20T05:20:30+00:00"
     }
   },
   "GBPCHF.entry_conditioned.asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=GBPJPY": {
@@ -308778,12 +308766,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:18:38+00:00",
-    "last_attempt_at": "2026-12-18T23:18:38+00:00",
+    "last_error_at": "2026-12-20T05:22:31+00:00",
+    "last_attempt_at": "2026-12-20T05:22:31+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:18:38+00:00"
+      "at": "2026-12-20T05:22:31+00:00"
     }
   },
   "CADCHF.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1": {
@@ -309272,12 +309260,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:02:24+00:00",
-    "last_attempt_at": "2026-12-19T00:02:24+00:00",
+    "last_error_at": "2026-12-20T05:25:34+00:00",
+    "last_attempt_at": "2026-12-20T05:25:34+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:02:24+00:00"
+      "at": "2026-12-20T05:25:34+00:00"
     }
   },
   "GBPCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=afternoon_stamp_hour=1": {
@@ -310934,12 +310922,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:56:08+00:00",
-    "last_attempt_at": "2026-12-18T23:56:08+00:00",
+    "last_error_at": "2026-12-20T05:23:37+00:00",
+    "last_attempt_at": "2026-12-20T05:23:37+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:56:08+00:00"
+      "at": "2026-12-20T05:23:37+00:00"
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -311301,12 +311289,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:56:06+00:00",
-    "last_attempt_at": "2026-12-18T23:56:06+00:00",
+    "last_error_at": "2026-12-20T05:23:35+00:00",
+    "last_attempt_at": "2026-12-20T05:23:35+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:56:06+00:00"
+      "at": "2026-12-20T05:23:35+00:00"
     }
   },
   "EURCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['sum', 'spread', 3], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -312283,12 +312271,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:46+00:00",
-    "last_attempt_at": "2026-12-18T23:58:46+00:00",
+    "last_error_at": "2026-12-20T05:24:57+00:00",
+    "last_attempt_at": "2026-12-20T05:24:57+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:46+00:00"
+      "at": "2026-12-20T05:24:57+00:00"
     }
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=1_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -312337,12 +312325,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:53+00:00",
-    "last_attempt_at": "2026-12-19T00:13:53+00:00",
+    "last_error_at": "2026-12-20T05:33:29+00:00",
+    "last_attempt_at": "2026-12-20T05:33:29+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:53+00:00"
+      "at": "2026-12-20T05:33:29+00:00"
     }
   },
   "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mul', ['max', 'range', 120], ['decay', 'spread', 48]]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -313099,12 +313087,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:34+00:00",
-    "last_attempt_at": "2026-12-18T23:58:34+00:00",
+    "last_error_at": "2026-12-20T05:24:45+00:00",
+    "last_attempt_at": "2026-12-20T05:24:45+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:34+00:00"
+      "at": "2026-12-20T05:24:45+00:00"
     }
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -313413,12 +313401,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:12:20+00:00",
-    "last_attempt_at": "2026-12-19T00:12:20+00:00",
+    "last_error_at": "2026-12-20T05:32:27+00:00",
+    "last_attempt_at": "2026-12-20T05:32:27+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:12:20+00:00"
+      "at": "2026-12-20T05:32:27+00:00"
     }
   },
   "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -317263,12 +317251,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:17:07+00:00",
-    "last_attempt_at": "2026-12-18T23:17:07+00:00",
+    "last_error_at": "2026-12-20T05:21:25+00:00",
+    "last_attempt_at": "2026-12-20T05:21:25+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:17:07+00:00"
+      "at": "2026-12-20T05:21:25+00:00"
     }
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -317494,12 +317482,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:02:41+00:00",
-    "last_attempt_at": "2026-12-19T00:02:41+00:00",
+    "last_error_at": "2026-12-20T05:25:38+00:00",
+    "last_attempt_at": "2026-12-20T05:25:38+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:02:41+00:00"
+      "at": "2026-12-20T05:25:38+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 5], 3]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -320404,12 +320392,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:03+00:00",
-    "last_attempt_at": "2026-12-18T23:11:03+00:00",
+    "last_error_at": "2026-12-20T05:20:24+00:00",
+    "last_attempt_at": "2026-12-20T05:20:24+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:03+00:00"
+      "at": "2026-12-20T05:20:24+00:00"
     }
   },
   "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -321295,12 +321283,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:17:20+00:00",
-    "last_attempt_at": "2026-12-18T23:17:20+00:00",
+    "last_error_at": "2026-12-20T05:21:35+00:00",
+    "last_attempt_at": "2026-12-20T05:21:35+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:17:20+00:00"
+      "at": "2026-12-20T05:21:35+00:00"
     }
   },
   "CADCHF.joint_genome.asia@M5#atr_n=20_base_family=formula_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_state_band=active_stop_atr=2.0": {
@@ -323433,12 +323421,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:16:53+00:00",
-    "last_attempt_at": "2026-12-18T23:16:53+00:00",
+    "last_error_at": "2026-12-20T05:21:22+00:00",
+    "last_attempt_at": "2026-12-20T05:21:22+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:16:53+00:00"
+      "at": "2026-12-20T05:21:22+00:00"
     }
   },
   "GBPCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0": {
@@ -327803,12 +327791,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:23:28+00:00",
-    "last_attempt_at": "2026-12-18T23:23:28+00:00",
+    "last_error_at": "2026-12-20T05:22:51+00:00",
+    "last_attempt_at": "2026-12-20T05:22:51+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:23:28+00:00"
+      "at": "2026-12-20T05:22:51+00:00"
     }
   },
   "NZDCAD.clock_transition.asia@M15#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
@@ -329209,12 +329197,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:11:43+00:00",
-    "last_attempt_at": "2026-12-19T00:11:43+00:00",
+    "last_error_at": "2026-12-20T05:25:42+00:00",
+    "last_attempt_at": "2026-12-20T05:25:42+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:11:43+00:00"
+      "at": "2026-12-20T05:25:42+00:00"
     }
   },
   "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['delta', 'spread', 5], 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -333702,12 +333690,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:17:34+00:00",
-    "last_attempt_at": "2026-12-18T23:17:34+00:00",
+    "last_error_at": "2026-12-20T05:21:48+00:00",
+    "last_attempt_at": "2026-12-20T05:21:48+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:17:34+00:00"
+      "at": "2026-12-20T05:21:48+00:00"
     }
   },
   "AUDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_session=asia_stamp_hour=1": {
@@ -335073,12 +335061,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:31+00:00",
-    "last_attempt_at": "2026-12-18T23:11:31+00:00",
+    "last_error_at": "2026-12-20T05:20:43+00:00",
+    "last_attempt_at": "2026-12-20T05:20:43+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:31+00:00"
+      "at": "2026-12-20T05:20:43+00:00"
     }
   },
   "GBPCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1": {
@@ -336728,12 +336716,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:21+00:00",
-    "last_attempt_at": "2026-12-19T00:13:21+00:00",
+    "last_error_at": "2026-12-20T05:32:48+00:00",
+    "last_attempt_at": "2026-12-20T05:32:48+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:21+00:00"
+      "at": "2026-12-20T05:32:48+00:00"
     }
   },
   "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=64_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -339422,12 +339410,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:21+00:00",
-    "last_attempt_at": "2026-12-18T23:57:21+00:00",
+    "last_error_at": "2026-12-20T05:23:58+00:00",
+    "last_attempt_at": "2026-12-20T05:23:58+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:21+00:00"
+      "at": "2026-12-20T05:23:58+00:00"
     }
   },
   "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=96_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -341745,12 +341733,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:25+00:00",
-    "last_attempt_at": "2026-12-19T00:13:25+00:00",
+    "last_error_at": "2026-12-20T05:32:51+00:00",
+    "last_attempt_at": "2026-12-20T05:32:51+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:25+00:00"
+      "at": "2026-12-20T05:32:51+00:00"
     }
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -347821,12 +347809,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:55:37+00:00",
-    "last_attempt_at": "2026-12-18T23:55:37+00:00",
+    "last_error_at": "2026-12-20T05:23:24+00:00",
+    "last_attempt_at": "2026-12-20T05:23:24+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:55:37+00:00"
+      "at": "2026-12-20T05:23:24+00:00"
     }
   },
   "NZDJPY.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
@@ -348182,12 +348170,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:39+00:00",
-    "last_attempt_at": "2026-12-18T23:58:39+00:00",
+    "last_error_at": "2026-12-20T05:24:50+00:00",
+    "last_attempt_at": "2026-12-20T05:24:50+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:39+00:00"
+      "at": "2026-12-20T05:24:50+00:00"
     }
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -349711,12 +349699,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:14:02+00:00",
-    "last_attempt_at": "2026-12-19T00:14:02+00:00",
+    "last_error_at": "2026-12-20T05:33:44+00:00",
+    "last_attempt_at": "2026-12-20T05:33:44+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:14:02+00:00"
+      "at": "2026-12-20T05:33:44+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -350524,12 +350512,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:54:01+00:00",
-    "last_attempt_at": "2026-12-18T23:54:01+00:00",
+    "last_error_at": "2026-12-20T05:23:20+00:00",
+    "last_attempt_at": "2026-12-20T05:23:20+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:54:01+00:00"
+      "at": "2026-12-20T05:23:20+00:00"
     }
   },
   "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -350690,12 +350678,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:14:05+00:00",
-    "last_attempt_at": "2026-12-19T00:14:05+00:00",
+    "last_error_at": "2026-12-20T05:33:45+00:00",
+    "last_attempt_at": "2026-12-20T05:33:45+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:14:05+00:00"
+      "at": "2026-12-20T05:33:45+00:00"
     }
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -350872,12 +350860,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:53:07+00:00",
-    "last_attempt_at": "2026-12-18T23:53:07+00:00",
+    "last_error_at": "2026-12-20T05:23:15+00:00",
+    "last_attempt_at": "2026-12-20T05:23:15+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:53:07+00:00"
+      "at": "2026-12-20T05:23:15+00:00"
     }
   },
   "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -354518,12 +354506,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:05:04+00:00",
-    "last_attempt_at": "2026-12-18T23:05:04+00:00",
+    "last_error_at": "2026-12-20T05:19:58+00:00",
+    "last_attempt_at": "2026-12-20T05:19:58+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:05:04+00:00"
+      "at": "2026-12-20T05:19:58+00:00"
     }
   },
   "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -356305,12 +356293,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:23:05+00:00",
-    "last_attempt_at": "2026-12-18T23:23:05+00:00",
+    "last_error_at": "2026-12-20T05:22:46+00:00",
+    "last_attempt_at": "2026-12-20T05:22:46+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:23:05+00:00"
+      "at": "2026-12-20T05:22:46+00:00"
     }
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -358142,12 +358130,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:19+00:00",
-    "last_attempt_at": "2026-12-18T23:11:19+00:00",
+    "last_error_at": "2026-12-20T05:20:35+00:00",
+    "last_attempt_at": "2026-12-20T05:20:35+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:19+00:00"
+      "at": "2026-12-20T05:20:35+00:00"
     }
   },
   "EURNZD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=12_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -360288,12 +360276,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:24:32+00:00",
-    "last_attempt_at": "2026-12-18T23:24:32+00:00",
+    "last_error_at": "2026-12-20T05:23:02+00:00",
+    "last_attempt_at": "2026-12-20T05:23:02+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:24:32+00:00"
+      "at": "2026-12-20T05:23:02+00:00"
     }
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -361965,12 +361953,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:20+00:00",
-    "last_attempt_at": "2026-12-18T23:11:20+00:00",
+    "last_error_at": "2026-12-20T05:20:37+00:00",
+    "last_attempt_at": "2026-12-20T05:20:37+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:20+00:00"
+      "at": "2026-12-20T05:20:37+00:00"
     }
   },
   "CADJPY.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
@@ -369109,12 +369097,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:32+00:00",
-    "last_attempt_at": "2026-12-18T23:58:32+00:00",
+    "last_error_at": "2026-12-20T05:24:44+00:00",
+    "last_attempt_at": "2026-12-20T05:24:44+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:32+00:00"
+      "at": "2026-12-20T05:24:44+00:00"
     }
   },
   "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -372009,12 +371997,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:14+00:00",
-    "last_attempt_at": "2026-12-19T00:13:14+00:00",
+    "last_error_at": "2026-12-20T05:32:34+00:00",
+    "last_attempt_at": "2026-12-20T05:32:34+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:14+00:00"
+      "at": "2026-12-20T05:32:34+00:00"
     }
   },
   "NZDCAD.overnight_gap_decay.asia#regime=high_vol_selector=asia": {
@@ -376045,12 +376033,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:16:50+00:00",
-    "last_attempt_at": "2026-12-18T23:16:50+00:00",
+    "last_error_at": "2026-12-20T05:21:21+00:00",
+    "last_attempt_at": "2026-12-20T05:21:21+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:16:50+00:00"
+      "at": "2026-12-20T05:21:21+00:00"
     }
   },
   "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -376544,12 +376532,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:14:09+00:00",
-    "last_attempt_at": "2026-12-19T00:14:09+00:00",
+    "last_error_at": "2026-12-20T05:34:06+00:00",
+    "last_attempt_at": "2026-12-20T05:34:06+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:14:09+00:00"
+      "at": "2026-12-20T05:34:06+00:00"
     }
   },
   "AUDCHF.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
@@ -378004,12 +377992,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:02:20+00:00",
-    "last_attempt_at": "2026-12-19T00:02:20+00:00",
+    "last_error_at": "2026-12-20T05:25:32+00:00",
+    "last_attempt_at": "2026-12-20T05:25:32+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:02:20+00:00"
+      "at": "2026-12-20T05:25:32+00:00"
     }
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -378814,12 +378802,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:49+00:00",
-    "last_attempt_at": "2026-12-19T00:13:49+00:00",
+    "last_error_at": "2026-12-20T05:33:26+00:00",
+    "last_attempt_at": "2026-12-20T05:33:26+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:49+00:00"
+      "at": "2026-12-20T05:33:26+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -380179,12 +380167,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:05:13+00:00",
-    "last_attempt_at": "2026-12-18T23:05:13+00:00",
+    "last_error_at": "2026-12-20T05:20:05+00:00",
+    "last_attempt_at": "2026-12-20T05:20:05+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:05:13+00:00"
+      "at": "2026-12-20T05:20:05+00:00"
     }
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -381053,12 +381041,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:55:50+00:00",
-    "last_attempt_at": "2026-12-18T23:55:50+00:00",
+    "last_error_at": "2026-12-20T05:23:30+00:00",
+    "last_attempt_at": "2026-12-20T05:23:30+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:55:50+00:00"
+      "at": "2026-12-20T05:23:30+00:00"
     }
   },
   "GBPCHF.joint_genome.asia#base_family=overnight_gap_decay_regime=low_vol_state_band=active": {
@@ -381752,12 +381740,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:34+00:00",
-    "last_attempt_at": "2026-12-18T23:11:34+00:00",
+    "last_error_at": "2026-12-20T05:20:46+00:00",
+    "last_attempt_at": "2026-12-20T05:20:46+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:34+00:00"
+      "at": "2026-12-20T05:20:46+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=96_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -381871,12 +381859,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:07+00:00",
-    "last_attempt_at": "2026-12-19T00:13:07+00:00",
+    "last_error_at": "2026-12-20T05:32:30+00:00",
+    "last_attempt_at": "2026-12-20T05:32:30+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:07+00:00"
+      "at": "2026-12-20T05:32:30+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -386232,12 +386220,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:04+00:00",
-    "last_attempt_at": "2026-12-18T23:58:04+00:00",
+    "last_error_at": "2026-12-20T05:24:31+00:00",
+    "last_attempt_at": "2026-12-20T05:24:31+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:04+00:00"
+      "at": "2026-12-20T05:24:31+00:00"
     }
   },
   "EURCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1": {
@@ -386563,12 +386551,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:10:43+00:00",
-    "last_attempt_at": "2026-12-18T23:10:43+00:00",
+    "last_error_at": "2026-12-20T05:20:14+00:00",
+    "last_attempt_at": "2026-12-20T05:20:14+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:10:43+00:00"
+      "at": "2026-12-20T05:20:14+00:00"
     }
   },
   "CADJPY.clock_transition.asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1": {
@@ -389763,12 +389751,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:59:08+00:00",
-    "last_attempt_at": "2026-12-18T23:59:08+00:00",
+    "last_error_at": "2026-12-20T05:25:10+00:00",
+    "last_attempt_at": "2026-12-20T05:25:10+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:59:08+00:00"
+      "at": "2026-12-20T05:25:10+00:00"
     }
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 5], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -391799,12 +391787,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:53:05+00:00",
-    "last_attempt_at": "2026-12-18T23:53:05+00:00",
+    "last_error_at": "2026-12-20T05:23:12+00:00",
+    "last_attempt_at": "2026-12-20T05:23:12+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:53:05+00:00"
+      "at": "2026-12-20T05:23:12+00:00"
     }
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -391967,12 +391955,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:42+00:00",
-    "last_attempt_at": "2026-12-18T23:58:42+00:00",
+    "last_error_at": "2026-12-20T05:24:53+00:00",
+    "last_attempt_at": "2026-12-20T05:24:53+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:42+00:00"
+      "at": "2026-12-20T05:24:53+00:00"
     }
   },
   "GBPCAD.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
@@ -399048,12 +399036,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:17:22+00:00",
-    "last_attempt_at": "2026-12-18T23:17:22+00:00",
+    "last_error_at": "2026-12-20T05:21:37+00:00",
+    "last_attempt_at": "2026-12-20T05:21:37+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:17:22+00:00"
+      "at": "2026-12-20T05:21:37+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -400360,12 +400348,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:16+00:00",
-    "last_attempt_at": "2026-12-18T23:11:16+00:00",
+    "last_error_at": "2026-12-20T05:20:32+00:00",
+    "last_attempt_at": "2026-12-20T05:20:32+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:16+00:00"
+      "at": "2026-12-20T05:20:32+00:00"
     }
   },
   "AUDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1": {
@@ -402176,12 +402164,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:06+00:00",
-    "last_attempt_at": "2026-12-18T23:57:06+00:00",
+    "last_error_at": "2026-12-20T05:23:41+00:00",
+    "last_attempt_at": "2026-12-20T05:23:41+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:06+00:00"
+      "at": "2026-12-20T05:23:41+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -402952,12 +402940,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:57:04+00:00",
-    "last_attempt_at": "2026-12-18T23:57:04+00:00",
+    "last_error_at": "2026-12-20T05:23:40+00:00",
+    "last_attempt_at": "2026-12-20T05:23:40+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:57:04+00:00"
+      "at": "2026-12-20T05:23:40+00:00"
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -406213,12 +406201,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:20+00:00",
-    "last_attempt_at": "2026-12-18T23:58:20+00:00",
+    "last_error_at": "2026-12-20T05:24:35+00:00",
+    "last_attempt_at": "2026-12-20T05:24:35+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:20+00:00"
+      "at": "2026-12-20T05:24:35+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -408231,12 +408219,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:00:56+00:00",
-    "last_attempt_at": "2026-12-19T00:00:56+00:00",
+    "last_error_at": "2026-12-20T05:25:16+00:00",
+    "last_attempt_at": "2026-12-20T05:25:16+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:00:56+00:00"
+      "at": "2026-12-20T05:25:16+00:00"
     }
   },
   "GBPUSD.mass_screen_clock.asia#atr_n=20_cond_hi=1e+300_cond_lo=-1e+300_conditioner=alt:ks_bis_policy_rates__policy_rate_AU:chg_z:gt:0_direction=1_feat=_gv=1_hold=2_hour=23_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=-1": {
@@ -408913,12 +408901,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:00:23+00:00",
-    "last_attempt_at": "2026-12-19T00:00:23+00:00",
+    "last_error_at": "2026-12-20T05:25:14+00:00",
+    "last_attempt_at": "2026-12-20T05:25:14+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:00:23+00:00"
+      "at": "2026-12-20T05:25:14+00:00"
     }
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -409570,12 +409558,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:58:09+00:00",
-    "last_attempt_at": "2026-12-18T23:58:09+00:00",
+    "last_error_at": "2026-12-20T05:24:34+00:00",
+    "last_attempt_at": "2026-12-20T05:24:34+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:58:09+00:00"
+      "at": "2026-12-20T05:24:34+00:00"
     }
   },
   "GBPCAD.entry_conditioned.asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_regime=high_vol_symbol=NZDSGD": {
@@ -410051,12 +410039,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:10:56+00:00",
-    "last_attempt_at": "2026-12-18T23:10:56+00:00",
+    "last_error_at": "2026-12-20T05:20:22+00:00",
+    "last_attempt_at": "2026-12-20T05:20:22+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:10:56+00:00"
+      "at": "2026-12-20T05:20:22+00:00"
     }
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -412868,12 +412856,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T00:13:37+00:00",
-    "last_attempt_at": "2026-12-19T00:13:37+00:00",
+    "last_error_at": "2026-12-20T05:33:14+00:00",
+    "last_attempt_at": "2026-12-20T05:33:14+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T00:13:37+00:00"
+      "at": "2026-12-20T05:33:14+00:00"
     }
   },
   "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -413248,12 +413236,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:11:25+00:00",
-    "last_attempt_at": "2026-12-18T23:11:25+00:00",
+    "last_error_at": "2026-12-20T05:20:42+00:00",
+    "last_attempt_at": "2026-12-20T05:20:42+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:11:25+00:00"
+      "at": "2026-12-20T05:20:42+00:00"
     }
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -413451,12 +413439,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 2.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-18T23:16:11+00:00",
-    "last_attempt_at": "2026-12-18T23:16:11+00:00",
+    "last_error_at": "2026-12-20T05:21:07+00:00",
+    "last_attempt_at": "2026-12-20T05:21:07+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-18T23:16:11+00:00"
+      "at": "2026-12-20T05:21:07+00:00"
     }
   },
   "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {

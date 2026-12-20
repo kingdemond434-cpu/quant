@@ -1,11 +1,11 @@
 {
- "at": "2026-12-19T00:30:14+00:00",
+ "at": "2026-12-20T05:05:19+00:00",
  "status": "OK",
- "n_critics_answered": 7,
+ "n_critics_answered": 3,
  "n_subjects_with_a_panel": 1,
  "n_subjects": 1,
  "calls_made": 14,
- "free_budget_left_after": 876,
+ "free_budget_left_after": 900,
  "roles": [
   "causal_critic",
   "statistician",
@@ -72,655 +72,100 @@
    "google",
    "liquid",
    "nvidia",
+   "prime-intellect",
    "recursive",
    "scaledown",
    "z-ai",
    "~recursive",
    "~z-ai"
   ],
-  "n_vendors": 8,
-  "priors_caveat": "roles were dealt round-robin across 8 free VENDOR(s): google, liquid, nvidia, recursive, scaledown, z-ai, ~recursive, ~z-ai. Every verdict records the model that produced it, so a reader can check whether an agreement is corroboration or duplication."
+  "n_vendors": 9,
+  "priors_caveat": "roles were dealt round-robin across 9 free VENDOR(s): google, liquid, nvidia, prime-intellect, recursive, scaledown, z-ai, ~recursive, ~z-ai. Every verdict records the model that produced it, so a reader can check whether an agreement is corroboration or duplication."
  },
  "results": [
   {
    "subject": {
-    "key": "external.EURCHF@M30.ensemble.p=35bd1a2d996ec863",
-    "symbol": "EURCHF",
-    "family": "ensemble",
+    "key": "external.GBPAUD@H4.monday_gap.p=f3291274c8df49b6",
+    "symbol": "GBPAUD",
+    "family": "monday_gap",
     "params": {
-     "members": [
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "mean",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 6,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=79c92792aa23d9bc",
-       "sharpe": 0.2116
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "sum",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 6,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=6056b1c689844a47",
-       "sharpe": 0.2116
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "decay",
-         "spread",
-         12
-        ],
-        "hold_bars": 2,
-        "norm": 240,
-        "rr": 1.5,
-        "side_mode": "follow",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=050f3252434ab473",
-       "sharpe": 0.2107
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "ts_backfill",
-          [
-           "mean",
-           "spread",
-           5
-          ],
-          2
-         ]
-        ],
-        "hold_bars": 2,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=e3afd8baf1c7003b",
-       "sharpe": 0.2012
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "mean",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 2,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=96077f66ef5330a3",
-       "sharpe": 0.2012
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "sum",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 2,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=02a130abf24c0b3a",
-       "sharpe": 0.2012
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "mean",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 3,
-        "norm": 240,
-        "rr": 1.5,
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=5706b4f8f132404a",
-       "sharpe": 0.1937
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "sum",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 3,
-        "norm": 240,
-        "rr": 1.5,
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=6e1609299a9f76e7",
-       "sharpe": 0.1937
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "mean",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 8,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=92874672324c0380",
-       "sharpe": 0.1932
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "sum",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 8,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=a53eedef818f3ca1",
-       "sharpe": 0.1932
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "ts_backfill",
-          [
-           "mean",
-           "spread",
-           5
-          ],
-          2
-         ]
-        ],
-        "hold_bars": 8,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=c13459f4f084e890",
-       "sharpe": 0.1932
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "ts_backfill",
-          [
-           "mean",
-           "spread",
-           5
-          ],
-          2
-         ]
-        ],
-        "hold_bars": 2,
-        "norm": 240,
-        "rr": 1.5,
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=30694ca7a22bf540",
-       "sharpe": 0.1909
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "mean",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 2,
-        "norm": 240,
-        "rr": 1.5,
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=3175a6097d785c81",
-       "sharpe": 0.1909
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "sum",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 2,
-        "norm": 240,
-        "rr": 1.5,
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=49a9a96547df0067",
-       "sharpe": 0.1909
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "mass_screen_clock",
-       "params": {
-        "atr_n": 20,
-        "cond_feat": "",
-        "cond_hi": 1e+300,
-        "cond_lo": -1e+300,
-        "direction": -1,
-        "feat": "",
-        "gv": 1,
-        "hold": 2,
-        "hour": 21,
-        "leader": "",
-        "op": "gt",
-        "stop_atr": 2.5,
-        "thr": 0.0,
-        "weekday": 0
-       },
-       "cell": "GBPCAD.mass_screen_clock.p=f0b3e02916f98b97",
-       "sharpe": 0.1833
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "mean",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 3,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=2d13954f8826c160",
-       "sharpe": 0.181
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "sum",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 3,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=9fa9e7c5c93564a0",
-       "sharpe": 0.181
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "ts_backfill",
-         [
-          "std",
-          "spread",
-          12
-         ],
-         3
-        ],
-        "hold_bars": 64,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "follow",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=984ac056d8cf0309",
-       "sharpe": 0.1751
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "ts_backfill",
-          [
-           "mean",
-           "spread",
-           5
-          ],
-          2
-         ]
-        ],
-        "hold_bars": 4,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=9c4c89ddfecd2512",
-       "sharpe": 0.1746
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "mean",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 4,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=f6beabd0b6869252",
-       "sharpe": 0.1746
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "sum",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 4,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=812150eb7e693724",
-       "sharpe": 0.1746
-      }
-     ],
-     "weights": [
-      0.055669,
-      0.055669,
-      0.044519,
-      0.044322,
-      0.044322,
-      0.044322,
-      0.057431,
-      0.057431,
-      0.046513,
-      0.046513,
-      0.046513,
-      0.044322,
-      0.044322,
-      0.044322,
-      0.018304,
-      0.057431,
-      0.057431,
-      0.042427,
-      0.049406,
-      0.049406,
-      0.049406
-     ],
-     "threshold": 0.5,
-     "hold_bars": 12,
-     "timeframe": "M30",
-     "session": "asia"
+     "representation": "cross_asset",
+     "timeframe": "H4",
+     "conditioner": "alt:xfer_spx_vix_levmoney:x_pct:gt:0.5"
     },
     "selector": "asia",
-    "gated_at": "2026-12-18T23:36:20.281266+00:00",
-    "days": 187,
+    "gated_at": "2026-12-19T17:33:56.618813+00:00",
+    "days": 156,
     "gates": {
      "economic_prior": {
       "passed": true,
-      "message": "source supplied exact recipe",
+      "message": "session_handover carried to XLMUSD at intrabar (mutation: cross_producer); the second information axis is read from xfer_spx_vix_levmoney (causal percentile)",
       "mechanism_status": "NAMED"
      },
      "in_sample_screen": {
       "passed": true,
-      "sharpe": 0.4528
+      "sharpe": 0.138
      },
      "deflated_sharpe": {
       "passed": true,
-      "dsr": 1.0,
+      "dsr": 0.9741,
       "sr0": 0.0362,
       "sr0_frozen_charge": 0.0362,
       "sr0_basis": "frozen campaign charge",
-      "sr_observed": 0.452821,
-      "n_obs": 187,
-      "psr_denom": 1.350434,
+      "sr_observed": 0.137959,
+      "n_obs": 156,
+      "psr_denom": 0.424252,
       "n_trials": 109,
       "campaign_trials": 109,
       "lifetime_basis": "frozen campaign charge 109 (M20: lifetime and family trial counts are reported beside the verdict, never charged)",
       "variance_of_sharpes": 0.0002,
       "variance_basis": "fixed_variance_of_sharpes(0.0002)",
-      "variance_measured_this_sweep": 0.693913,
-      "lifetime_trials_reported": 2221329128
+      "variance_measured_this_sweep": 0.297299,
+      "lifetime_trials_reported": 2221796862
      },
      "pbo": {
       "passed": true,
-      "pbo": 0.0,
+      "pbo": 0.0328,
       "basis": "cell_cscv(16)",
-      "program_pbo_reported": 0.0004
+      "program_pbo_reported": 0.0169
      },
      "reality_check_spa": {
       "passed": true,
-      "p_value": 0.0,
+      "p_value": 0.033,
       "basis": "cell_spa(n_boot=1000)",
-      "program_spa_p_reported": 0.0
+      "program_spa_p_reported": 0.185
      },
      "cpcv": {
       "passed": true,
-      "mean_oos_sharpe": 0.4808,
+      "mean_oos_sharpe": 0.1312,
       "folds": 15
      },
      "walk_forward": {
       "passed": true,
-      "oos_sharpe": 0.6172,
-      "stability": 1.0
+      "oos_sharpe": 0.0644,
+      "stability": 0.75
      },
      "stress_costs": {
       "passed": true,
-      "exp_x3": 0.2988
+      "exp_x3": 0.3687
      },
      "lockbox": {
       "passed": true,
-      "lockbox_sharpe": 0.4361,
-      "n_days": 1121,
+      "lockbox_sharpe": 0.1254,
+      "n_days": 47,
       "hurdle_sr0": 0.0362,
-      "tail_sharpe": 0.6358,
-      "half_degradation_z": -1.6855,
+      "tail_sharpe": 0.0854,
+      "half_degradation_z": -0.3507,
       "basis": "reserved_final_calendar_fraction_carved_before_program_matrix; held, recent-tail and half-split reads all clear the cell's deflated hurdle sr0 (v4)",
-      "cut": "2021-12-22 00:00:00",
+      "cut": "2023-05-16 00:00:00",
       "cut_basis": "campaign"
      },
      "expected_value": {
       "passed": true,
-      "ev": 0.2988,
-      "ev_per_trade": 0.2982,
-      "n_trades": 187,
-      "trades_per_active_day": 1.002,
+      "ev": 0.3799,
+      "ev_per_trade": 0.3799,
+      "n_trades": 156,
+      "trades_per_active_day": 1.0,
       "ev_unit": "ev = R per active trade-day; ev_per_trade = R per trade"
      },
      "swap_cost": {
@@ -743,47 +188,42 @@
     {
      "role": "causal_critic",
      "status": "ERROR",
-     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI ",
+     "why": "URLError: <urlopen error URLError:SSLEOFError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1077)>>",
      "saw": [
       "mechanism"
      ]
     },
     {
      "role": "statistician",
-     "status": "OK",
-     "model": "liquid/lfm-3-1.7b:free",
+     "status": "ERROR",
+     "why": "URLError: <urlopen error URLError:ConnectionAbortedError: <urlopen error [WinError 10053] An established connection was aborted by the software in your host machine>>",
      "saw": [
       "numbers"
-     ],
-     "verdict": "UNPARSED",
-     "text": "",
-     "intake": {
-      "verdict": "NOT_A_RECOMMENDATION",
-      "matched": null,
-      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
-     }
+     ]
     },
     {
      "role": "leakage_hunter",
-     "status": "OK",
-     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+     "status": "ERROR",
+     "why": "HTTP 400: {\"error\":{\"message\":\"Provider returned error\",\"code\":400,\"metadata\":{\"raw\":\"{\\\"status\\\":400,\\\"title\\\":\\\"Bad Request\\\",\\\"detail\\\":\\\"Function id '948fe171-ce7a-4332-8bc0-5e14e90259f9': DEGRADED function cannot be invoked\\\"}\",\"provider_name\":\"Nvidia\",\"is_byok\":false}},\"user_id\":\"user_3GNQ3av3",
      "saw": [
       "construction"
-     ],
-     "verdict": "UNPARSED",
-     "text": "**LEAKAGE VECTORS FOUND**\n\n1. **Weight fitting on in-sample Sharpe**: 21 weights (0.018\u20130.058) explicitly tied to each member's in-sample Sharpe (0.17\u20130.21). No evidence of walk-forward weight optimization or regularization.\n\n2. **Member selection bias**: 21/21 members are GBPCAD H1 `formula` (plus one `mass_screen_clock`), all sharing `atr_n=20, entry_z=1.5, rr=1.5, stop_atr=2.0`. Only `expr`, `hold_bars`, `session`, `side_mode` vary \u2014 a grid search where survivors were kept; no multiple-testing correction",
-     "intake": {
-      "verdict": "NOT_A_RECOMMENDATION",
-      "matched": null,
-      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
-     }
+     ]
     },
     {
      "role": "data_pit_critic",
+     "status": "ERROR",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Prim",
+     "saw": [
+      "pit"
+     ]
+    },
+    {
+     "role": "execution_critic",
      "status": "OK",
      "model": "recursive/flint-v1.1:free",
      "saw": [
-      "pit"
+      "construction",
+      "costs"
      ],
      "verdict": "UNPARSED",
      "text": "",
@@ -792,31 +232,31 @@
       "matched": null,
       "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
      }
-    },
-    {
-     "role": "execution_critic",
-     "status": "ERROR",
-     "why": "HTTP 400: {\"error\":{\"message\":\"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice\",\"code\":400,\"metadata\":{\"provider_name\":\"ScaleDown\"}},\"user_id\":\"user_3GNQ3av363TbrI2bc5pw6swFaim\"}",
-     "saw": [
-      "construction",
-      "costs"
-     ]
     },
     {
      "role": "portfolio_critic",
      "status": "ERROR",
-     "why": "breaker open on openrouter|z-ai/glm-5.3:free (429 x6) until 2026-12-19T06:33:05+00:00",
+     "why": "HTTP 400: {\"error\":{\"message\":\"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice\",\"code\":400,\"metadata\":{\"provider_name\":\"ScaleDown\"}},\"user_id\":\"user_3GNQ3av363TbrI2bc5pw6swFaim\"}",
      "saw": [
       "portfolio"
      ]
     },
     {
      "role": "novelty_critic",
+     "status": "ERROR",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Decart\",\"is_byok\":f",
+     "saw": [
+      "mechanism",
+      "known_families"
+     ]
+    },
+    {
+     "role": "alternative_explanation",
      "status": "OK",
      "model": "~recursive/flint-latest:free",
      "saw": [
       "mechanism",
-      "known_families"
+      "numbers"
      ],
      "verdict": "UNPARSED",
      "text": "",
@@ -827,18 +267,9 @@
      }
     },
     {
-     "role": "alternative_explanation",
-     "status": "ERROR",
-     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Decart\",\"is_byok\":f",
-     "saw": [
-      "mechanism",
-      "numbers"
-     ]
-    },
-    {
      "role": "red_team",
      "status": "ERROR",
-     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI ",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Decart\",\"is_byok\":f",
      "saw": [
       "mechanism",
       "construction"
@@ -846,29 +277,22 @@
     },
     {
      "role": "forward_critic",
-     "status": "OK",
-     "model": "liquid/lfm-3-1.7b:free",
+     "status": "ERROR",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI ",
      "saw": [
       "forward"
-     ],
-     "verdict": "CANNOT_JUDGE",
-     "text": "The forward\u2011lane snapshot gives raw counts (9\u202f685 clocks, 5\u202f324 active, 581 with trades, 4\u202f450 forward trades reported) but lacks the essential ingredients for a noise\u2011promotion fraction: per\u2011clock pass/fail rates, the underlying return dispersion, trade\u2011frequency control, and whether any candidates were truly out\u2011of\u2011sample. With `observed_pass_rate` null and no definition of \u201cpure noise\u201d versus signal, we cannot compute what share of the 4\u202f450 forward trades is driven by random dispersion alone. Moreover, without knowing the effective sample size of *eligible* candidates or the survival envelope\u2019s impact on those trades, the forward record offers no basis to separate true edge from noise.  \n\nTo make a forward pass informative, the desk must publish: (1) per\u2011clock success probabilities, (2) realized volatility/E[log\u202fW] for each lane, (3) out\u2011of\u2011sample shadow\u2011clock performance, and (4) a clear estimator of baseline noise level. Only then can we assess whether the observed 4\u202f450 forward trades exceed the expected noise floor at the desk\u2019s measured dispersion.  \n\nVERDICT: CANNOT_JUDGE",
-     "intake": {
-      "verdict": "ADMIT",
-      "matched": "e[log",
-      "why": "names a bottleneck, a wiring gap or an additive capability -- the class of recommendation that can be implemented into the system."
-     }
+     ]
     },
     {
      "role": "generation",
      "status": "OK",
-     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+     "model": "liquid/lfm-3-1.7b:free",
      "saw": [
       "mechanism",
       "frontier"
      ],
-     "verdict": "CANNOT_JUDGE",
-     "text": "Rival mechanism: **shock_residual** family on **CHFJPY**, **M15** timeframe, **london** selector, **external_discoveries** hunt.  \nEntry: on bar close, compute the EURCHF\u2192CHFJPY shock arc lagged 2 bars (from observational graph); if the CHFJPY residual (observed return minus arc-propagated shock) exceeds 1.5\u00d7 its 50-bar rolling MAD *and* the residual sign opposes the prior 3-bar CHFJPY drift, enter limit at mid-price with 8-pip round-trip target. Exit: residual reverts to within 0.5\u00d7 MAD or 12 bars max. Falsifier: residual autocorrelation at lag 1 > 0.15 on walk-forward.  \nThis occupies a distinct (instrument, horizon, selector, family) cell and directly implements the WORLD_LAB residual-clearing rule on a correlated leg where the shock propagates with a different lag structure.\n\nVERDICT: CANNOT_JUDGE",
+     "verdict": "UNPARSED",
+     "text": "",
      "intake": {
       "verdict": "NOT_A_RECOMMENDATION",
       "matched": null,
@@ -877,36 +301,29 @@
     },
     {
      "role": "simulation",
-     "status": "OK",
-     "model": "recursive/flint-v1.1:free",
+     "status": "ERROR",
+     "why": "HTTP 400: {\"error\":{\"message\":\"Provider returned error\",\"code\":400,\"metadata\":{\"raw\":\"{\\\"status\\\":400,\\\"title\\\":\\\"Bad Request\\\",\\\"detail\\\":\\\"Function id '948fe171-ce7a-4332-8bc0-5e14e90259f9': DEGRADED function cannot be invoked\\\"}\",\"provider_name\":\"Nvidia\",\"is_byok\":false}},\"user_id\":\"user_3GNQ3av3",
      "saw": [
       "construction",
       "worlds"
-     ],
-     "verdict": "UNPARSED",
-     "text": "",
-     "intake": {
-      "verdict": "NOT_A_RECOMMENDATION",
-      "matched": null,
-      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
-     }
+     ]
     }
    ],
    "tally": {
     "supports": 0,
     "undermines": 0,
-    "cannot_judge": 2,
-    "errors": 5
+    "cannot_judge": 0,
+    "errors": 9
    },
    "dissent_pairs": [],
    "n_dissent_pairs": 0,
    "review": {
-    "status": "OK",
-    "text": "AGREEMENTS: None \u2014 no point was addressed by more than one critic.\n\nDISSENTS: None \u2014 no point was addressed by two critics with conflicting statements.\n\nVERDICT: CANNOT_JUDGE"
+    "status": "ERROR",
+    "text": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Decart\",\"is_byok\":false,\"prov"
    },
    "meta_review": {
-    "status": "OK",
-    "text": "The review drops the leakage_hunter's two specific leakage vectors (weight fitting on in-sample Sharpe; member selection bias from grid search without multiple-testing correction) and the generation critic's concrete rival mechanism (shock_residual on CHFJPY M15). The review claims \"no point was addressed by more than one critic\" but four verdicts are UNPARSED with empty text, making that claim unverifiable. The review also fails to carry forward any of the forward_critic's four specific data requirements for a forward pass.\n\nVERDICT: UNDERMINES"
+    "status": "ERROR",
+    "text": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Decart\",\"is_byok\":false,\"prov"
    },
    "refused_by_standing_order": []
   }
@@ -917,7 +334,7 @@
   "path": "C:\\opt\\quant\\desks\\mt5\\data\\scientist_tournament_ledger.jsonl"
  },
  "ledger_note": "tournament verdicts are recorded in data/scientist_tournament_ledger.jsonl and are deliberately NOT written to blind_review_ledger.jsonl: that ledger vetoes live promotion and adding a veto is refused under the never-reduce-aggressiveness standing order",
- "headline": "7 critic(s) answered and none contradicted another. Read that carefully: consensus among critics is nearly free to manufacture and carries little information, especially where the free catalogue seats them on one vendor.",
+ "headline": "3 critic(s) answered and none contradicted another. Read that carefully: consensus among critics is nearly free to manufacture and carries little information, especially where the free catalogue seats them on one vendor.",
  "boundary": "NOTHING HERE CERTIFIES, SIZES OR PROMOTES. Verdicts are opinions with an audit trail. Every recommendation passes audit_intake first: anything touching the 20% heat floor and anything proposing a smaller book is REFUSED on sight and the refusal kept on the record. A critic may be timid; the desk may not act on it.",
  "why": "consensus among critics is nearly free to manufacture -- a shared brief and a shared model produce it by construction -- and carries almost no information. Two independent readers of different evidence reaching OPPOSITE verdicts have located the exact place where the desk's belief is unsupported."
 }
