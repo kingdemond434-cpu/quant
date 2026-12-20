@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-20T21:46:11+00:00",
+  "updated_at": "2026-12-20T22:11:06+00:00",
   "certificate_lookup_error": null,
   "shadow_start": "2026-08-22T18:00:00+00:00",
   "source": {
-    "fetched_at": "2026-12-18T21:05:34+00:00",
+    "fetched_at": "2026-12-20T22:00:33+00:00",
     "source_server": "FusionMarkets-Live",
     "source_company": "Fusion Markets Pty Ltd",
     "account_trade_allowed": true,
     "symbol": "XAUUSD",
     "rows": {
-      "M1": 1003899,
-      "M5": 433015,
-      "M15": 100566
+      "M1": 1003952,
+      "M5": 433025,
+      "M15": 100569
     },
     "promotion_authority": true
   },
@@ -67,13 +67,12 @@
       },
       "forward_t": 2.1888065714707365,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-12-18T23:50:00+00:00",
+      "last_source_bar": "2026-12-18T23:55:00+00:00",
       "matured": true,
-      "source_trading_lag_hours": 0.0,
+      "source_trading_lag_hours": 1.0,
       "source_stale": false,
-      "promotion_authority": false,
-      "note": "Fusion-native forward shadow.",
-      "gate_reason": "no canonical ten-gate certificate; promotion authority REVOKED until certified. The sleeve keeps accruing forward evidence -- that costs nothing and is never wasted -- but it cannot promote. Certifying it needs a gauntlet on its own timeframe (register #134)."
+      "promotion_authority": true,
+      "note": "Fusion-native forward shadow."
     },
     "xau_m5_anti_momentum_ny": {
       "forward_start": "2026-08-22T18:00:00+00:00",
@@ -123,9 +122,9 @@
       },
       "forward_t": 1.303181182570594,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-12-18T23:50:00+00:00",
+      "last_source_bar": "2026-12-18T23:55:00+00:00",
       "matured": true,
-      "source_trading_lag_hours": 0.0,
+      "source_trading_lag_hours": 1.0,
       "source_stale": false,
       "promotion_authority": true,
       "note": "Fusion-native forward shadow."
@@ -178,9 +177,9 @@
       },
       "forward_t": 2.126417321966424,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-12-18T23:30:00+00:00",
+      "last_source_bar": "2026-12-18T23:45:00+00:00",
       "matured": true,
-      "source_trading_lag_hours": 0.0,
+      "source_trading_lag_hours": 1.0,
       "source_stale": false,
       "promotion_authority": true,
       "note": "Fusion-native forward shadow."
@@ -235,9 +234,9 @@
       },
       "forward_t": 0.35728988007499124,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-12-18T23:30:00+00:00",
+      "last_source_bar": "2026-12-18T23:45:00+00:00",
       "matured": true,
-      "source_trading_lag_hours": 0.0,
+      "source_trading_lag_hours": 1.0,
       "source_stale": false,
       "promotion_authority": true,
       "note": "Fusion-native forward shadow."

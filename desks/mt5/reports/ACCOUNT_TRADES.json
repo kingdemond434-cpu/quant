@@ -1,23 +1,23 @@
 {
- "generated_utc": "2026-12-20T22:01:24+00:00",
- "at": "2026-12-20T22:01:24+00:00",
+ "generated_utc": "2026-12-20T22:16:24+00:00",
+ "at": "2026-12-20T22:16:24+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
   "e8": {
    "status": "MEASURED",
-   "deals_24h": 0,
+   "deals_24h": 1,
    "deals_7d": 30,
-   "deals_30d": 93,
-   "last_deal_utc": "2026-12-18T15:16:31+00:00",
+   "deals_30d": 94,
+   "last_deal_utc": "2026-12-20T22:11:38+00:00",
    "last_deal": {
-    "symbol": "XAUUSD",
-    "lane": "e8_gold",
-    "side": "sell",
-    "volume": 0.15,
-    "r_multiple": 0.8965
+    "symbol": "AUDJPY",
+    "lane": "e8_sleeve",
+    "side": "buy",
+    "volume": 0.52,
+    "r_multiple": -1.089
    },
-   "days_since_last_deal": 2.28,
+   "days_since_last_deal": 0.0,
    "symbols_30d": [
     "AUDCAD",
     "AUDCHF",
@@ -78,15 +78,15 @@
     "e8_sleeve:NZDJPY:buy",
     "e8_sleeve:XAUUSD:sell"
    ],
-   "r_measured_30d": 93,
-   "r_sum_30d": -14.0393,
+   "r_measured_30d": 94,
+   "r_sum_30d": -15.1283,
    "allocator_join_30d": {
     "status": "MEASURED",
-    "allocator_generated_at": "2026-12-20T21:03:28+00:00",
+    "allocator_generated_at": "2026-12-20T22:05:40+00:00",
     "join": "allocator column (row sleeve, else parsed from the certificate key), never the certificate id",
-    "deals_30d": 93,
-    "in_priced_columns_now": 48,
-    "in_funded_columns_now": 4,
+    "deals_30d": 94,
+    "in_priced_columns_now": 49,
+    "in_funded_columns_now": 5,
     "no_column_by_lane": {
      "e8_gold": 9
     },
@@ -104,23 +104,23 @@
      "AUDCHF_carry_asia": 1,
      "EURJPY_formula_asia": 2
     },
-    "certificate_equals_spec_key": 1
+    "certificate_equals_spec_key": 2
    }
   },
   "ftmo": {
    "status": "MEASURED",
-   "deals_24h": 0,
-   "deals_7d": 108,
-   "deals_30d": 244,
-   "last_deal_utc": "2026-12-18T19:31:04+00:00",
+   "deals_24h": 1,
+   "deals_7d": 109,
+   "deals_30d": 245,
+   "last_deal_utc": "2026-12-21T00:05:32+00:00",
    "last_deal": {
-    "symbol": "XAUUSD",
-    "lane": "ftmo_gold",
+    "symbol": "AUDNZD",
+    "lane": "ftmo_executor",
     "side": "sell",
-    "volume": 0.15,
-    "r_multiple": -0.0822
+    "volume": 0.11,
+    "r_multiple": -0.3692
    },
-   "days_since_last_deal": 2.1,
+   "days_since_last_deal": -0.08,
    "symbols_30d": [
     "AUDCAD",
     "AUDCHF",
@@ -202,15 +202,15 @@
     "ftmo_gold:XAUUSD:buy",
     "ftmo_gold:XAUUSD:sell"
    ],
-   "r_measured_30d": 244,
-   "r_sum_30d": -22.5477,
+   "r_measured_30d": 245,
+   "r_sum_30d": -22.9169,
    "allocator_join_30d": {
     "status": "MEASURED",
-    "allocator_generated_at": "2026-12-20T21:55:33+00:00",
+    "allocator_generated_at": "2026-12-20T22:02:59+00:00",
     "join": "allocator column (row sleeve, else parsed from the certificate key), never the certificate id",
-    "deals_30d": 244,
-    "in_priced_columns_now": 153,
-    "in_funded_columns_now": 83,
+    "deals_30d": 245,
+    "in_priced_columns_now": 154,
+    "in_funded_columns_now": 84,
     "no_column_by_lane": {},
     "columns_not_priced_now": {
      "NZDJPY_macro_conditional_asia": 3,
@@ -266,22 +266,22 @@
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-20T22:01:24+00:00",
+   "measured_at": "2026-12-20T22:16:24+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
-   "last_deal_utc": "2026-12-18T15:16:31+00:00",
-   "deals_24h": 0,
+   "last_deal_utc": "2026-12-20T22:11:38+00:00",
+   "deals_24h": 1,
    "deals_7d": 30,
-   "deals_30d": 93
+   "deals_30d": 94
   },
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-20T22:01:24+00:00",
+   "measured_at": "2026-12-20T22:16:24+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
-   "last_deal_utc": "2026-12-18T19:31:04+00:00",
-   "deals_24h": 0,
-   "deals_7d": 108,
-   "deals_30d": 244
+   "last_deal_utc": "2026-12-21T00:05:32+00:00",
+   "deals_24h": 1,
+   "deals_7d": 109,
+   "deals_30d": 245
   }
  }
 }
