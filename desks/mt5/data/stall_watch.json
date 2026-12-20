@@ -1,68 +1,69 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "STACKED moat_silver: killed duplicate pid 12476 (kept oldest 19972)",
-                    "STACKED moat_silver: killed duplicate pid 1092 (kept oldest 19972)",
+                    "TASK CENSUS UNMEASURED: MT5-Universe could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 744.2h old -- delivery is broken, the desk is not idle | unpushed local commits: 3832 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-20T06:20:16.1511162+01:00 SKIP report desks/mt5/reports/CERTIFICATE_CLOCK_LAW.json: 15,626,847 bytes exceeds the 4,194,304-byte cap for this wire"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
                   "qquant_gates.tree2.21936":  {
-                                                   "cpu":  113.5625,
-                                                   "at":  "2026-12-20T06:50:02.5615543+01:00"
+                                                   "cpu":  534.453125,
+                                                   "at":  "2026-12-20T07:20:10.5240969+01:00"
                                                },
-                  "shadow_cycle.tree2.16336":  {
-                                                   "cpu":  0.171875,
-                                                   "at":  "2026-12-20T06:50:02.5615543+01:00"
+                  "shadow_cycle.tree2.20068":  {
+                                                   "cpu":  178.765625,
+                                                   "at":  "2026-12-20T07:20:10.5240969+01:00"
                                                }
               },
     "alerts_line":  null,
     "free_gb":  259.4,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  40951,
+                   "free_phys_mb":  22052,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  11820,
+                                          "pid":  23568,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  14037,
-                                          "rss_mb":  12954
+                                          "commit_mb":  12468,
+                                          "rss_mb":  11349
                                       },
                                       {
-                                          "pid":  18012,
-                                          "name":  "merge_hypotheses.py",
-                                          "commit_mb":  8385,
-                                          "rss_mb":  7090
+                                          "pid":  6364,
+                                          "name":  "miner_candidate_compiler.py",
+                                          "commit_mb":  9585,
+                                          "rss_mb":  8158
                                       },
                                       {
-                                          "pid":  30144,
+                                          "pid":  7100,
+                                          "name":  "warm_gauntlet_cache.py",
+                                          "commit_mb":  9470,
+                                          "rss_mb":  8305
+                                      },
+                                      {
+                                          "pid":  28280,
                                           "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  7672,
-                                          "rss_mb":  7266
+                                          "commit_mb":  7829,
+                                          "rss_mb":  7421
                                       },
                                       {
-                                          "pid":  15048,
-                                          "name":  "session_variant_remap.py",
-                                          "commit_mb":  3978,
-                                          "rss_mb":  3447
+                                          "pid":  29924,
+                                          "name":  "shadow_cycle.py",
+                                          "commit_mb":  5860,
+                                          "rss_mb":  4409
                                       },
                                       {
-                                          "pid":  11680,
-                                          "name":  "terminal64.exe",
-                                          "commit_mb":  2462,
-                                          "rss_mb":  1329
-                                      },
-                                      {
-                                          "pid":  14408,
-                                          "name":  "session_transfer.py",
-                                          "commit_mb":  2117,
-                                          "rss_mb":  1094
+                                          "pid":  35232,
+                                          "name":  "science_controller.py",
+                                          "commit_mb":  2648,
+                                          "rss_mb":  195
                                       }
                                   ],
-                   "free_commit_mb":  102715
+                   "free_commit_mb":  60999
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-20T05:52:35.8439537Z"
+    "checked_at":  "2026-12-20T06:27:05.1794655Z"
 }
