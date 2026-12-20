@@ -3,47 +3,64 @@
  "create_time": 1797769642.2665837,
  "status": "RUNNING",
  "started_utc": "2026-12-20T12:27:22+00:00",
- "beat_utc": "2026-12-20T14:19:59+00:00",
- "beats": 204,
+ "beat_utc": "2026-12-20T14:34:58+00:00",
+ "beats": 225,
  "beat_every_s": 30.0,
- "phase": "build_shards",
- "phase_started_utc": "2026-12-20T13:54:19+00:00",
- "phase_elapsed_s": 1540.2,
+ "phase": "merge_and_publish",
+ "phase_started_utc": "2026-12-20T14:24:56+00:00",
+ "phase_elapsed_s": 602.4,
  "phases_done": {
   "plan": 5203.6,
-  "prewarm": 4.7
+  "prewarm": 4.7,
+  "build_shards": 1699.9,
+  "collect_and_cut": 90.6,
+  "rule_shards": 46.1
  },
  "deadlines": {
   "kind": "SLOW thresholds (amber, never a kill); only no_progress_s kills",
   "run_s": 64800.0,
   "run_deadline_utc": "2026-12-21T06:27:22+00:00",
   "phase_s": 64800.0,
-  "phase_deadline_utc": "2026-12-21T07:54:19+00:00",
+  "phase_deadline_utc": "2026-12-21T08:24:56+00:00",
   "no_progress_s": 1800.0,
   "consecutive_stalls": 0
  },
  "run_deadline_utc": "2026-12-21T06:27:22+00:00",
  "slow": [],
  "shards": {
-  "phase": "build",
+  "phase": "rule",
   "total": 7,
-  "done": 5,
+  "done": 7,
   "failed": 0,
-  "running": 2,
+  "running": 0,
   "stalled": 0,
   "slow": 0,
   "retrying": 0,
-  "shard_slow_s": 42781.5,
+  "shard_slow_s": 1800.0,
   "shard_idle_kill_s": 1800.0,
-  "wave_started_utc": "2026-12-20T13:54:22+00:00"
+  "wave_started_utc": "2026-12-20T14:24:10+00:00",
+  "admission": {
+   "floor": 6,
+   "widest": 7,
+   "last": {
+    "running": 6,
+    "available_mb": 23012.5,
+    "wave_rss_mb": 6910.1,
+    "estimate_mb": 2488.7,
+    "estimate_basis": "historic_peak",
+    "room_mb": 12501.7,
+    "reserve_mb": 9829.8,
+    "admitted": true
+   }
+  }
  },
  "tree": {
   "procs": 8,
-  "rss_mb": 13994.0,
-  "cpu_s": 4107.8
+  "rss_mb": 17282.7,
+  "cpu_s": 3910.2
  },
  "progress": "MEASURED",
- "last_progress_utc": "2026-12-20T14:19:59+00:00",
+ "last_progress_utc": "2026-12-20T14:34:58+00:00",
  "idle_s": 0.0,
- "progress_gaps": 2
+ "progress_gaps": 3
 }
