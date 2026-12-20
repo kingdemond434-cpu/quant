@@ -3,7 +3,7 @@
  "idea_row": 225,
  "report_only": true,
  "veto_wired": false,
- "generated_at_utc": "2026-12-20T06:35:04+00:00",
+ "generated_at_utc": "2026-12-20T10:31:38+00:00",
  "bar_clock": "broker (NY+7)",
  "bar_clock_note": "bar and leg timestamps are broker wall-clock (NY+7), not UTC",
  "login_fence": "libs.ops.login_fence.is_login_key",
@@ -18,7 +18,7 @@
  "budget": {
   "max_rows_per_symbol": 1200000,
   "time_budget_s": 120.0,
-  "exceeded": false,
+  "exceeded": true,
   "rows_truncated": []
  },
  "symbols": {
@@ -120,35 +120,8 @@
   },
   "GBPUSD": {
    "symbol": "GBPUSD",
-   "clock": "broker (NY+7)",
-   "first_bar_broker": "2025-08-12T16:44",
-   "last_bar_broker": "2026-12-18T23:57",
-   "n_bars": 504199,
-   "rows_truncated_to_budget": false,
-   "n_z": 475443,
-   "scale_floor_share": 0.9339,
-   "spread_points_median": 0.0,
-   "status": "MEASURED",
-   "next15_range": {
-    "status": "MEASURED",
-    "n_pairs": 467042,
-    "spearman_z_vs_range": -0.0831,
-    "by_z_bucket": {
-     "z<1": {
-      "n": 455648,
-      "mean_range_bps": 5.551
-     },
-     "1<=z<2": {
-      "n": 5331,
-      "mean_range_bps": 3.504
-     },
-     "z>=2": {
-      "n": 6063,
-      "mean_range_bps": 3.66
-     }
-    },
-    "min_bucket": 30
-   }
+   "status": "UNMEASURED",
+   "reason": "time budget spent before this symbol"
   }
  },
  "gold_asia_pre_trigger": {
@@ -213,5 +186,5 @@
   "spearman_zpre_vs_r": "UNMEASURED"
  },
  "status": "PARTIAL",
- "elapsed_s": 130.16
+ "elapsed_s": 121.224
 }

@@ -1,18 +1,18 @@
 {
- "at": "2026-12-20T05:50:43+00:00",
+ "at": "2026-12-20T10:21:18+00:00",
  "status": "DEGRADED",
  "applied": true,
  "findings": [
   {
    "check": "lifted_rules",
    "ok": true,
-   "detail": "every principal-lifted rule stays lifted; the cert book file still writes 9 lifted zero(s), ignored in code: e8:AUDCHF_overnight_gap_decay_asia, e8:NZDJPY_clock_transition_asia, e8:USDJPY_session_range_breakout_asia, e8:gold_afternoon, e8:gold_london_am, fusion:AUDCHF_overnight_gap_decay_asia, fusion:gold_afternoon, fusion:gold_london_am",
+   "detail": "every principal-lifted rule stays lifted; the cert book file still writes 8 lifted zero(s), ignored in code: e8:AUDCHF_overnight_gap_decay_asia, e8:NZDJPY_clock_transition_asia, e8:USDJPY_session_range_breakout_asia, e8:gold_afternoon, e8:gold_london_am, fusion:AUDCHF_overnight_gap_decay_asia, fusion:gold_afternoon, fusion:gold_london_am",
    "fixable": false
   },
   {
    "check": "shadow",
    "ok": true,
-   "detail": "888 sleeve(s) accruing, 1 missing, FAILED",
+   "detail": "889 sleeve(s) accruing, 1 missing, ENROLMENT_GAP",
    "fixable": false
   },
   {
@@ -30,19 +30,19 @@
   {
    "check": "export",
    "ok": false,
-   "detail": "last written 9.7d ago against a daily export",
+   "detail": "last written 9.9d ago against a daily export",
    "fixable": true
   },
   {
    "check": "universe data",
    "ok": true,
-   "detail": "248 instrument file(s), newest 0.8h old",
+   "detail": "248 instrument file(s), newest 1.5h old",
    "fixable": false
   },
   {
    "check": "disk",
    "ok": true,
-   "detail": "260.5GB free (floor 5GB)",
+   "detail": "255.1GB free (floor 5GB)",
    "fixable": false
   },
   {
@@ -54,151 +54,151 @@
   {
    "check": "judge stall",
    "ok": false,
-   "detail": "no_verdict: no new verdict for 8.8h (last 2026-12-19T20:59:17+00:00, gate_verdict_ledger.jsonl); limit 6h; first_verdicts_low: 11,873 cells got their first verdict in the last 24h (floor 100,000)",
-   "fixable": true
+   "detail": "first_verdicts_low: 13,799 cells got their first verdict in the last 24h (floor 100,000)",
+   "fixable": false
   },
   {
    "check": "tape",
    "ok": false,
-   "detail": "TAPE_FRESHNESS.json itself is 11.3h old: the freshness check (MT5-TickIntegrity) is not running",
-   "fixable": false
+   "detail": "1 tape(s) RED: the terminal link is up and the recorder reports no pause: it is not running or not advancing -- read desks/mt5/logs/MT5-TickRecorder.log",
+   "fixable": true
   },
   {
    "check": "deepening_lock",
-   "ok": true,
-   "detail": "deepening lock 1827s old, pid 5540",
+   "ok": false,
+   "detail": "LOCK_HUNG: deepening lock held 18062s by pid 5540 (alive), > 4x the 2100s run budget: one run that never ends starves every lane",
    "fixable": false
   },
   {
    "check": "deep_forest_regions",
    "ok": false,
-   "detail": "REGION_DARK: 222 region(s) with no finished pass inside the 24h floor: ad (never), ae (never), af (never), ag (never), ai (never), al (never), am (never), ao (never), ar (never), at (never), au (never), aw (never)",
+   "detail": "REGION_DARK: DEEP_FOREST_REGIONS.json is 4.7h old: no MT5-Forest-* resident pass has finished and fed it",
    "fixable": false
   },
   {
    "check": "judge throughput",
    "ok": false,
-   "detail": "first verdicts/day 11,873; last verdict 8.9h ago; floor 100,000/day",
-   "fixable": true
+   "detail": "first verdicts/day 15,668; last verdict 0.2h ago; floor 100,000/day",
+   "fixable": false
   },
   {
    "check": "llm throughput",
    "ok": false,
-   "detail": "1 completions by 05:01Z against a pace of 140 (670/day)",
+   "detail": "39 completions by 09:06Z against a pace of 254 (670/day); waste 0.0",
    "fixable": false
   },
   {
    "check": "moneypath allocator",
    "ok": true,
-   "detail": "book 0.0h old (limit 2.0h)",
+   "detail": "book 0.4h old (limit 2.0h)",
    "fixable": false
   },
   {
    "check": "moneypath gateway",
    "ok": true,
-   "detail": "reading 1min old",
+   "detail": "reading 0min old",
    "fixable": false
   },
   {
    "check": "moneypath daily chain",
-   "ok": true,
-   "detail": "0 of 44 step(s) ran today",
+   "ok": false,
+   "detail": "failed: weekly_hunt_refresh: TIMEOUT: still running after 3600s; its process tree was stopped so the rest of the chain runs; research_gap_map: TIMEOUT: still running after 3600s; its process tree was stopped so the rest of the chain runs; refresh_bars: TIMEOUT: still running after 3600s; its process tree was stopped so the rest of the chain runs; cost_fields: child exited 1: daily_cycle.py: error: unrecognized arguments: --step cost_fields",
    "fixable": false
   },
   {
    "check": "lane cn model ensemble",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/CN_MODEL_ENSEMBLE.json is 30.0h old (limit 1.5h)",
+   "detail": "idle: desks/mt5/reports/CN_MODEL_ENSEMBLE.json is 34.5h old (limit 1.5h)",
    "fixable": true
   },
   {
    "check": "lane deepseek research",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/DEEPSEEK_RESEARCH.json is 11.3h old (limit 1.5h)",
+   "detail": "idle: desks/mt5/reports/DEEPSEEK_RESEARCH.json is 4.0h old (limit 1.5h)",
    "fixable": true
   },
   {
    "check": "lane llm budget census",
    "ok": true,
-   "detail": "0.8h old (limit 1.5h)",
+   "detail": "1.2h old (limit 1.5h)",
    "fixable": false
   },
   {
    "check": "lane judging throughput",
    "ok": true,
-   "detail": "0.8h old (limit 1.5h)",
+   "detail": "0.0h old (limit 1.5h)",
    "fixable": false
   },
   {
    "check": "lane deepening queue",
    "ok": true,
-   "detail": "0.0h old (limit 1.0h)",
+   "detail": "0.1h old (limit 1.0h)",
    "fixable": false
   },
   {
    "check": "lane forest frontier",
    "ok": true,
-   "detail": "0.3h old (limit 3.0h)",
+   "detail": "-0.0h old (limit 3.0h)",
    "fixable": false
   },
   {
    "check": "lane forest africa",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/FOREST_AFRICA.json is 60.9h old (limit 2.0h)",
+   "detail": "idle: desks/mt5/reports/FOREST_AFRICA.json is 65.4h old (limit 2.0h)",
    "fixable": true
   },
   {
    "check": "lane forest asean",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/FOREST_ASEAN.json is 39.7h old (limit 2.0h)",
+   "detail": "idle: desks/mt5/reports/FOREST_ASEAN.json is 44.3h old (limit 2.0h)",
    "fixable": true
   },
   {
    "check": "lane forest china",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/FOREST_CHINA.json is 37.2h old (limit 2.0h)",
+   "detail": "idle: desks/mt5/reports/FOREST_CHINA.json is 41.7h old (limit 2.0h)",
    "fixable": true
   },
   {
    "check": "lane forest europe",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/FOREST_EUROPE.json is 71.1h old (limit 2.0h)",
+   "detail": "idle: desks/mt5/reports/FOREST_EUROPE.json is 75.6h old (limit 2.0h)",
    "fixable": true
   },
   {
    "check": "lane forest korea",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/FOREST_KOREA.json is 16.0h old (limit 2.0h)",
+   "detail": "idle: desks/mt5/reports/FOREST_KOREA.json is 20.5h old (limit 2.0h)",
    "fixable": true
   },
   {
    "check": "lane forest latam",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/FOREST_LATAM.json is 31.2h old (limit 2.0h)",
+   "detail": "idle: desks/mt5/reports/FOREST_LATAM.json is 35.7h old (limit 2.0h)",
    "fixable": true
   },
   {
    "check": "lane forest mena",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/FOREST_MENA.json is 41.2h old (limit 2.0h)",
+   "detail": "idle: desks/mt5/reports/FOREST_MENA.json is 45.7h old (limit 2.0h)",
    "fixable": true
   },
   {
    "check": "lane forest oceania",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/FOREST_OCEANIA.json is 86.5h old (limit 2.0h)",
+   "detail": "idle: desks/mt5/reports/FOREST_OCEANIA.json is 91.0h old (limit 2.0h)",
    "fixable": true
   },
   {
    "check": "lane forest russia cis",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/FOREST_RUSSIA_CIS.json is 69.9h old (limit 2.0h)",
+   "detail": "idle: desks/mt5/reports/FOREST_RUSSIA_CIS.json is 74.4h old (limit 2.0h)",
    "fixable": true
   },
   {
    "check": "lane axis ingest",
    "ok": false,
-   "detail": "idle: desks/mt5/reports/AXIS_INGEST.json is 176.9h old (limit 3.0h)",
+   "detail": "idle: desks/mt5/reports/AXIS_INGEST.json is 181.4h old (limit 3.0h)",
    "fixable": true
   },
   {
@@ -210,7 +210,7 @@
   {
    "check": "lane moat swarms",
    "ok": true,
-   "detail": "0.3h old (limit 1.0h)",
+   "detail": "0.4h old (limit 1.0h)",
    "fixable": false
   },
   {
@@ -222,43 +222,43 @@
   {
    "check": "lane universal gate",
    "ok": true,
-   "detail": "0.7h old (limit 3.0h)",
+   "detail": "0.2h old (limit 3.0h)",
    "fixable": false
   },
   {
    "check": "lane shadow discovery",
-   "ok": false,
-   "detail": "idle: desks/mt5/reports/SHADOW_DISCOVERY.json is 103.0h old (limit 3.0h)",
-   "fixable": true
+   "ok": true,
+   "detail": "0.0h old (limit 3.0h)",
+   "fixable": false
   },
   {
    "check": "lane video cells",
    "ok": true,
-   "detail": "0.8h old (limit 3.0h)",
+   "detail": "0.3h old (limit 3.0h)",
    "fixable": false
   },
   {
    "check": "lane independence intake",
-   "ok": true,
-   "detail": "0.2h old (limit 1.0h)",
-   "fixable": false
+   "ok": false,
+   "detail": "idle: desks/mt5/reports/INDEPENDENCE_INTAKE.json is 2.1h old (limit 1.0h)",
+   "fixable": true
   },
   {
    "check": "lane state vector",
-   "ok": false,
-   "detail": "idle: desks/mt5/data/state_vector.json is 70.9h old (limit 2.0h)",
-   "fixable": true
+   "ok": true,
+   "detail": "1.6h old (limit 2.0h)",
+   "fixable": false
   },
   {
    "check": "lane scientist tournament",
    "ok": true,
-   "detail": "0.3h old (limit 26.0h)",
+   "detail": "4.8h old (limit 26.0h)",
    "fixable": false
   },
   {
    "check": "lane merge docket",
    "ok": false,
-   "detail": "idle: desks/mt5/data/hypotheses/external_survivors.json is 56.9h old (limit 3.0h)",
+   "detail": "idle: desks/mt5/data/hypotheses/external_survivors.json is 61.5h old (limit 3.0h)",
    "fixable": true
   },
   {
@@ -268,208 +268,178 @@
    "fixable": false
   },
   {
-   "check": "moneypath board MT5-AllocatorFast",
-   "ok": false,
-   "detail": "STALE: 533 min old against a 90 min contract",
-   "fixable": false
-  },
-  {
    "check": "moneypath board MT5-AuditLane (research tree)",
    "ok": false,
-   "detail": "STALE: 5194 min old against a 180 min contract",
+   "detail": "STALE: 5450 min old against a 180 min contract",
    "fixable": false
   },
   {
    "check": "board MT5-AxisIngest",
    "ok": false,
-   "detail": "STALE: 10612 min old against a 1560 min contract",
+   "detail": "STALE: 10867 min old against a 1560 min contract",
    "fixable": true
   },
   {
    "check": "board MT5-ConvertSwarm",
    "ok": false,
-   "detail": "STALE: 10856 min old against a 360 min contract",
+   "detail": "STALE: 11111 min old against a 360 min contract",
    "fixable": true
   },
   {
    "check": "board MT5-DeepSeek",
    "ok": false,
-   "detail": "STALE: 673 min old against a 180 min contract",
+   "detail": "STALE: 223 min old against a 180 min contract",
    "fixable": true
-  },
-  {
-   "check": "moneypath board MT5-Dept-Macro (signal combiner)",
-   "ok": false,
-   "detail": "STALE: 511 min old against a 360 min contract",
-   "fixable": false
   },
   {
    "check": "moneypath board MT5-Dept-Macro (world lab)",
    "ok": false,
-   "detail": "STALE: 578 min old against a 360 min contract",
+   "detail": "STALE: 833 min old against a 360 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-Dept-Mathlab (coevolution)",
    "ok": false,
-   "detail": "STALE: 12014 min old against a 360 min contract",
+   "detail": "STALE: 12269 min old against a 360 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-Dept-Mathlab (expression factory)",
    "ok": false,
-   "detail": "STALE: 6358 min old against a 180 min contract",
-   "fixable": false
-  },
-  {
-   "check": "moneypath board MT5-Dept-Mathlab (math lab)",
-   "ok": false,
-   "detail": "STALE: 2325 min old against a 180 min contract",
+   "detail": "STALE: 6613 min old against a 180 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-Dept-Mathlab (physics lab)",
    "ok": false,
-   "detail": "STALE: 11735 min old against a 180 min contract",
+   "detail": "STALE: 11990 min old against a 180 min contract",
    "fixable": false
+  },
+  {
+   "check": "board MT5-Forest-China",
+   "ok": false,
+   "detail": "STALE: 741 min old against a 720 min contract",
+   "fixable": true
   },
   {
    "check": "moneypath board MT5-FrontierAudit (budget market)",
    "ok": false,
-   "detail": "STALE: 5326 min old against a 1560 min contract",
+   "detail": "STALE: 5581 min old against a 1560 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-FrontierAudit (formal invariants)",
    "ok": false,
-   "detail": "STALE: 4528 min old against a 1560 min contract",
+   "detail": "STALE: 4783 min old against a 1560 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-FrontierAudit (frontier map)",
    "ok": false,
-   "detail": "STALE: 11631 min old against a 1560 min contract",
+   "detail": "STALE: 11886 min old against a 1560 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-FrontierAudit (independent verifier)",
    "ok": false,
-   "detail": "STALE: 1627 min old against a 1560 min contract",
+   "detail": "STALE: 1882 min old against a 1560 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-FrontierAudit (information value)",
    "ok": false,
-   "detail": "STALE: 3229 min old against a 1560 min contract",
+   "detail": "STALE: 3484 min old against a 1560 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-FrontierAudit (joint evolution)",
    "ok": false,
-   "detail": "STALE: 12150 min old against a 1560 min contract",
+   "detail": "STALE: 12405 min old against a 1560 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-FrontierAudit (modifier counterfactuals)",
    "ok": false,
-   "detail": "STALE: 4989 min old against a 1560 min contract",
+   "detail": "STALE: 5244 min old against a 1560 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-FrontierAudit (negative knowledge)",
    "ok": false,
-   "detail": "STALE: 17125 min old against a 1560 min contract",
+   "detail": "STALE: 17380 min old against a 1560 min contract",
    "fixable": false
   },
   {
-   "check": "moneypath board MT5-FrontierAudit (unknown unknowns)",
+   "check": "moneypath board MT5-Hourly (asia bracket refill)",
    "ok": false,
-   "detail": "STALE: 1705 min old against a 1560 min contract",
-   "fixable": false
-  },
-  {
-   "check": "board MT5-Gauntlet",
-   "ok": false,
-   "detail": "STALE: 525 min old against a 240 min contract",
-   "fixable": true
-  },
-  {
-   "check": "moneypath board MT5-Gauntlet (rotation)",
-   "ok": false,
-   "detail": "STALE: 537 min old against a 240 min contract",
+   "detail": "STALE: 1733 min old against a 1500 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-Hourly (entry timing probe)",
    "ok": false,
-   "detail": "STALE: 1503 min old against a 1500 min contract",
-   "fixable": false
-  },
-  {
-   "check": "moneypath board MT5-Hourly (source breadth floor)",
-   "ok": false,
-   "detail": "STALE: 2004 min old against a 360 min contract",
-   "fixable": false
-  },
-  {
-   "check": "moneypath board MT5-Hourly (swarm producer)",
-   "ok": false,
-   "detail": "STALE: 827 min old against a 360 min contract",
-   "fixable": false
-  },
-  {
-   "check": "moneypath board MT5-HourlyCore (effective breadth)",
-   "ok": false,
-   "detail": "STALE: 801 min old against a 180 min contract",
-   "fixable": false
-  },
-  {
-   "check": "moneypath board MT5-HourlyCore (forward session mix)",
-   "ok": false,
-   "detail": "STALE: 821 min old against a 180 min contract",
+   "detail": "STALE: 1758 min old against a 1500 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-HourlyCore (free model routes)",
    "ok": false,
-   "detail": "STALE: 15258 min old against a 180 min contract",
+   "detail": "STALE: 15513 min old against a 180 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-HourlyCore (funnel)",
    "ok": false,
-   "detail": "STALE: 17369 min old against a 180 min contract",
+   "detail": "STALE: 17625 min old against a 180 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-HourlyCore (judge calibration)",
    "ok": false,
-   "detail": "STALE: 527 min old against a 180 min contract",
+   "detail": "STALE: 244 min old against a 180 min contract",
    "fixable": false
   },
   {
    "check": "moneypath board MT5-HourlyCore (missed moves)",
    "ok": false,
-   "detail": "STALE: 510 min old against a 180 min contract",
+   "detail": "STALE: 237 min old against a 180 min contract",
    "fixable": false
   },
   {
-   "check": "moneypath board MT5-HourlyCore (replication)",
+   "check": "moneypath board MT5-HourlyCore (non-exotic supply)",
    "ok": false,
-   "detail": "STALE: 498 min old against a 180 min contract",
+   "detail": "STALE: 265 min old against a 180 min contract",
+   "fixable": false
+  },
+  {
+   "check": "moneypath board MT5-HourlyCore (producer loop)",
+   "ok": false,
+   "detail": "STALE: 256 min old against a 180 min contract",
    "fixable": false
   },
   {
    "check": "board MT5-LocalConvert",
    "ok": false,
-   "detail": "STALE: 1069 min old against a 180 min contract",
+   "detail": "STALE: 1324 min old against a 180 min contract",
+   "fixable": true
+  },
+  {
+   "check": "board MT5-ResearchSupervisor",
+   "ok": false,
+   "detail": "STALE: 254 min old against a 60 min contract",
    "fixable": true
   },
   {
    "check": "moneypath board MT5-TickIntegrity",
    "ok": false,
-   "detail": "STALE: 17241 min old against a 360 min contract",
+   "detail": "STALE: 17496 min old against a 360 min contract",
    "fixable": false
+  },
+  {
+   "check": "board MT5-Universe",
+   "ok": false,
+   "detail": "STALE: 1598 min old against a 1440 min contract",
+   "fixable": true
   },
   {
    "check": "invariant I1",
@@ -491,8 +461,8 @@
   },
   {
    "check": "invariant I4",
-   "ok": false,
-   "detail": "cleared code reaches the box within 6h: running 0d5639943, seal 31.714h old, ok=True (running 0d56399435c2 is the sealed code 74532554b5ad plus seal/state commits only (99330 path(s)))",
+   "ok": true,
+   "detail": "cleared code reaches the box within 6h: running 733d3a0ea, seal 1.274h old, ok=True (running 733d3a0ea143 is the sealed code 9c01e0076b74 plus seal/state commits only (99331 path(s)))",
    "fixable": false
   },
   {
@@ -504,7 +474,7 @@
   {
    "check": "invariant I6",
    "ok": false,
-   "detail": "the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.3% used (line 75%), days to the 80% recorder pause: None",
+   "detail": "the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.7% used (line 75%), days to the 80% recorder pause: None",
    "fixable": false
   },
   {
@@ -516,7 +486,7 @@
   {
    "check": "invariant I8",
    "ok": false,
-   "detail": "every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: run_desk_self_heal.py pid 1092 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 21752 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 21876 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: hourly_cycle.py pid 788 NORMAL_PRIORITY_CLAS",
+   "detail": "every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: run_desk_self_heal.py pid 17996 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 21752 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 21876 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: qquant_gates.py pid 828 ABOVE_NORMAL_PRIORI",
    "fixable": false
   }
  ],
@@ -530,11 +500,7 @@
    "ok": true
   },
   {
-   "action": "run MT5-Gauntlet",
-   "ok": true
-  },
-  {
-   "action": "run MT5-Gauntlet",
+   "action": "run MT5-TickRecorder",
    "ok": true
   },
   {
@@ -555,7 +521,7 @@
   },
   {
    "action": "run MT5-Forest-China",
-   "ok": false
+   "ok": true
   },
   {
    "action": "run MT5-Forest-Europe",
@@ -568,172 +534,124 @@
   {
    "action": "run MT5-Forest-Latam",
    "ok": true
-  },
-  {
-   "action": "run MT5-Forest-Mena",
-   "ok": false
-  },
-  {
-   "action": "run MT5-Forest-Oceania",
-   "ok": true
-  },
-  {
-   "action": "run MT5-Forest-RussiaCis",
-   "ok": true
-  },
-  {
-   "action": "run MT5-AxisIngest",
-   "ok": true
-  },
-  {
-   "action": "run MT5-Shadow",
-   "ok": true
-  },
-  {
-   "action": "run MT5-StateVector",
-   "ok": true
-  },
-  {
-   "action": "run MT5-MergeDocket",
-   "ok": true
   }
  ],
  "unrepaired": [
   {
-   "check": "tape",
-   "detail": "TAPE_FRESHNESS.json itself is 11.3h old: the freshness check (MT5-TickIntegrity) is not running"
+   "check": "judge stall",
+   "detail": "first_verdicts_low: 13,799 cells got their first verdict in the last 24h (floor 100,000)"
+  },
+  {
+   "check": "deepening_lock",
+   "detail": "LOCK_HUNG: deepening lock held 18062s by pid 5540 (alive), > 4x the 2100s run budget: one run that never ends starves every lane"
   },
   {
    "check": "deep_forest_regions",
-   "detail": "REGION_DARK: 222 region(s) with no finished pass inside the 24h floor: ad (never), ae (never), af (never), ag (never), ai (never), al (never), am (never), ao (never), ar (never), at (never), au (never), aw (never)"
+   "detail": "REGION_DARK: DEEP_FOREST_REGIONS.json is 4.7h old: no MT5-Forest-* resident pass has finished and fed it"
+  },
+  {
+   "check": "judge throughput",
+   "detail": "first verdicts/day 15,668; last verdict 0.2h ago; floor 100,000/day"
   },
   {
    "check": "llm throughput",
-   "detail": "1 completions by 05:01Z against a pace of 140 (670/day)"
+   "detail": "39 completions by 09:06Z against a pace of 254 (670/day); waste 0.0"
+  },
+  {
+   "check": "moneypath daily chain",
+   "detail": "failed: weekly_hunt_refresh: TIMEOUT: still running after 3600s; its process tree was stopped so the rest of the chain runs; research_gap_map: TIMEOUT: still running after 3600s; its process tree was stopped so the rest of the chain runs; refresh_bars: TIMEOUT: still running after 3600s; its process tree was stopped so the rest of the chain runs; cost_fields: child exited 1: daily_cycle.py: error: unrecognized arguments: --step cost_fields"
   },
   {
    "check": "board MT5-CertHygiene",
    "detail": "NOT_SCHEDULED: this organ has a contract but no scheduled task on this box -- it cannot run at all"
   },
   {
-   "check": "moneypath board MT5-AllocatorFast",
-   "detail": "STALE: 533 min old against a 90 min contract"
-  },
-  {
    "check": "moneypath board MT5-AuditLane (research tree)",
-   "detail": "STALE: 5194 min old against a 180 min contract"
-  },
-  {
-   "check": "moneypath board MT5-Dept-Macro (signal combiner)",
-   "detail": "STALE: 511 min old against a 360 min contract"
+   "detail": "STALE: 5450 min old against a 180 min contract"
   },
   {
    "check": "moneypath board MT5-Dept-Macro (world lab)",
-   "detail": "STALE: 578 min old against a 360 min contract"
+   "detail": "STALE: 833 min old against a 360 min contract"
   },
   {
    "check": "moneypath board MT5-Dept-Mathlab (coevolution)",
-   "detail": "STALE: 12014 min old against a 360 min contract"
+   "detail": "STALE: 12269 min old against a 360 min contract"
   },
   {
    "check": "moneypath board MT5-Dept-Mathlab (expression factory)",
-   "detail": "STALE: 6358 min old against a 180 min contract"
-  },
-  {
-   "check": "moneypath board MT5-Dept-Mathlab (math lab)",
-   "detail": "STALE: 2325 min old against a 180 min contract"
+   "detail": "STALE: 6613 min old against a 180 min contract"
   },
   {
    "check": "moneypath board MT5-Dept-Mathlab (physics lab)",
-   "detail": "STALE: 11735 min old against a 180 min contract"
+   "detail": "STALE: 11990 min old against a 180 min contract"
   },
   {
    "check": "moneypath board MT5-FrontierAudit (budget market)",
-   "detail": "STALE: 5326 min old against a 1560 min contract"
+   "detail": "STALE: 5581 min old against a 1560 min contract"
   },
   {
    "check": "moneypath board MT5-FrontierAudit (formal invariants)",
-   "detail": "STALE: 4528 min old against a 1560 min contract"
+   "detail": "STALE: 4783 min old against a 1560 min contract"
   },
   {
    "check": "moneypath board MT5-FrontierAudit (frontier map)",
-   "detail": "STALE: 11631 min old against a 1560 min contract"
+   "detail": "STALE: 11886 min old against a 1560 min contract"
   },
   {
    "check": "moneypath board MT5-FrontierAudit (independent verifier)",
-   "detail": "STALE: 1627 min old against a 1560 min contract"
+   "detail": "STALE: 1882 min old against a 1560 min contract"
   },
   {
    "check": "moneypath board MT5-FrontierAudit (information value)",
-   "detail": "STALE: 3229 min old against a 1560 min contract"
+   "detail": "STALE: 3484 min old against a 1560 min contract"
   },
   {
    "check": "moneypath board MT5-FrontierAudit (joint evolution)",
-   "detail": "STALE: 12150 min old against a 1560 min contract"
+   "detail": "STALE: 12405 min old against a 1560 min contract"
   },
   {
    "check": "moneypath board MT5-FrontierAudit (modifier counterfactuals)",
-   "detail": "STALE: 4989 min old against a 1560 min contract"
+   "detail": "STALE: 5244 min old against a 1560 min contract"
   },
   {
    "check": "moneypath board MT5-FrontierAudit (negative knowledge)",
-   "detail": "STALE: 17125 min old against a 1560 min contract"
+   "detail": "STALE: 17380 min old against a 1560 min contract"
   },
   {
-   "check": "moneypath board MT5-FrontierAudit (unknown unknowns)",
-   "detail": "STALE: 1705 min old against a 1560 min contract"
-  },
-  {
-   "check": "moneypath board MT5-Gauntlet (rotation)",
-   "detail": "STALE: 537 min old against a 240 min contract"
+   "check": "moneypath board MT5-Hourly (asia bracket refill)",
+   "detail": "STALE: 1733 min old against a 1500 min contract"
   },
   {
    "check": "moneypath board MT5-Hourly (entry timing probe)",
-   "detail": "STALE: 1503 min old against a 1500 min contract"
-  },
-  {
-   "check": "moneypath board MT5-Hourly (source breadth floor)",
-   "detail": "STALE: 2004 min old against a 360 min contract"
-  },
-  {
-   "check": "moneypath board MT5-Hourly (swarm producer)",
-   "detail": "STALE: 827 min old against a 360 min contract"
-  },
-  {
-   "check": "moneypath board MT5-HourlyCore (effective breadth)",
-   "detail": "STALE: 801 min old against a 180 min contract"
-  },
-  {
-   "check": "moneypath board MT5-HourlyCore (forward session mix)",
-   "detail": "STALE: 821 min old against a 180 min contract"
+   "detail": "STALE: 1758 min old against a 1500 min contract"
   },
   {
    "check": "moneypath board MT5-HourlyCore (free model routes)",
-   "detail": "STALE: 15258 min old against a 180 min contract"
+   "detail": "STALE: 15513 min old against a 180 min contract"
   },
   {
    "check": "moneypath board MT5-HourlyCore (funnel)",
-   "detail": "STALE: 17369 min old against a 180 min contract"
+   "detail": "STALE: 17625 min old against a 180 min contract"
   },
   {
    "check": "moneypath board MT5-HourlyCore (judge calibration)",
-   "detail": "STALE: 527 min old against a 180 min contract"
+   "detail": "STALE: 244 min old against a 180 min contract"
   },
   {
    "check": "moneypath board MT5-HourlyCore (missed moves)",
-   "detail": "STALE: 510 min old against a 180 min contract"
+   "detail": "STALE: 237 min old against a 180 min contract"
   },
   {
-   "check": "moneypath board MT5-HourlyCore (replication)",
-   "detail": "STALE: 498 min old against a 180 min contract"
+   "check": "moneypath board MT5-HourlyCore (non-exotic supply)",
+   "detail": "STALE: 265 min old against a 180 min contract"
+  },
+  {
+   "check": "moneypath board MT5-HourlyCore (producer loop)",
+   "detail": "STALE: 256 min old against a 180 min contract"
   },
   {
    "check": "moneypath board MT5-TickIntegrity",
-   "detail": "STALE: 17241 min old against a 360 min contract"
-  },
-  {
-   "check": "invariant I4",
-   "detail": "cleared code reaches the box within 6h: running 0d5639943, seal 31.714h old, ok=True (running 0d56399435c2 is the sealed code 74532554b5ad plus seal/state commits only (99330 path(s)))"
+   "detail": "STALE: 17496 min old against a 360 min contract"
   },
   {
    "check": "invariant I5",
@@ -741,7 +659,7 @@
   },
   {
    "check": "invariant I6",
-   "detail": "the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.3% used (line 75%), days to the 80% recorder pause: None"
+   "detail": "the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.7% used (line 75%), days to the 80% recorder pause: None"
   },
   {
    "check": "invariant I7",
@@ -749,106 +667,54 @@
   },
   {
    "check": "invariant I8",
-   "detail": "every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: run_desk_self_heal.py pid 1092 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 21752 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 21876 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: hourly_cycle.py pid 788 NORMAL_PRIORITY_CLAS"
+   "detail": "every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: run_desk_self_heal.py pid 17996 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 21752 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 21876 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: qquant_gates.py pid 828 ABOVE_NORMAL_PRIORI"
   }
  ],
- "bounded": [
-  {
-   "task": "MT5-Forest-China",
-   "why": "MT5-Forest-China re-run 4x in 24h (cap 4)"
-  },
-  {
-   "task": "MT5-Forest-Mena",
-   "why": "MT5-Forest-Mena re-run 4x in 24h (cap 4)"
-  }
- ],
+ "bounded": [],
  "deferred_to_next_pass": [
+  "run MT5-Forest-Mena",
+  "run MT5-Forest-Oceania",
+  "run MT5-Forest-RussiaCis",
+  "run MT5-AxisIngest",
+  "run MT5-IndependenceIntake",
+  "run MT5-MergeDocket",
   "run MT5-AxisIngest",
   "run MT5-ConvertSwarm",
   "run MT5-DeepSeek",
-  "run MT5-Gauntlet",
-  "run MT5-LocalConvert"
+  "run MT5-Forest-China",
+  "run MT5-LocalConvert",
+  "run MT5-ResearchSupervisor",
+  "run MT5-Universe"
  ],
  "headroom_skipped": null,
  "ended": [
   {
-   "task": "MT5-Gauntlet",
-   "at": "2026-12-20T05:50:43+00:00",
-   "ended": true
-  },
-  {
    "task": "MT5-DeepSeek",
-   "at": "2026-12-20T05:50:43+00:00",
+   "at": "2026-12-20T10:21:18+00:00",
    "ended": true
   },
   {
    "task": "MT5-Forest-Africa",
-   "at": "2026-12-20T05:50:43+00:00",
+   "at": "2026-12-20T10:21:18+00:00",
    "ended": true
   },
   {
    "task": "MT5-Forest-Asean",
-   "at": "2026-12-20T05:50:43+00:00",
+   "at": "2026-12-20T10:21:18+00:00",
    "ended": true
   },
   {
-   "task": "MT5-Forest-Europe",
-   "at": "2026-12-20T05:50:43+00:00",
-   "ended": true
-  },
-  {
-   "task": "MT5-Forest-Korea",
-   "at": "2026-12-20T05:50:43+00:00",
+   "task": "MT5-Forest-China",
+   "at": "2026-12-20T10:21:18+00:00",
    "ended": true
   },
   {
    "task": "MT5-Forest-Latam",
-   "at": "2026-12-20T05:50:43+00:00",
-   "ended": true
-  },
-  {
-   "task": "MT5-Forest-Oceania",
-   "at": "2026-12-20T05:50:43+00:00",
-   "ended": true
-  },
-  {
-   "task": "MT5-Forest-RussiaCis",
-   "at": "2026-12-20T05:50:43+00:00",
-   "ended": true
-  },
-  {
-   "task": "MT5-AxisIngest",
-   "at": "2026-12-20T05:50:43+00:00",
-   "ended": true
-  },
-  {
-   "task": "MT5-Shadow",
-   "at": "2026-12-20T05:50:43+00:00",
-   "ended": true
-  },
-  {
-   "task": "MT5-StateVector",
-   "at": "2026-12-20T05:50:43+00:00",
-   "ended": true
-  },
-  {
-   "task": "MT5-MergeDocket",
-   "at": "2026-12-20T05:50:43+00:00",
+   "at": "2026-12-20T10:21:18+00:00",
    "ended": true
   }
  ],
- "reaped": [
-  {
-   "at": "2026-12-20T05:50:43+00:00",
-   "task": "MT5-MergeDocket",
-   "lock": "merge_hypotheses",
-   "pid": null,
-   "create_time": null,
-   "reaped": false,
-   "alert": true,
-   "why": "holder pid 18012's parent is not MT5-MergeDocket's own action"
-  }
- ],
+ "reaped": [],
  "bounds": {
   "min_gap_s": 7200,
   "max_per_day": 4
@@ -856,15 +722,15 @@
  "boundary": "research evidence producers may be re-run; promotion, capital, gates, deadman state and orders are outside this actuator",
  "board": {
   "measured": true,
-  "at": "2026-12-20T05:45:04+00:00",
+  "at": "2026-12-20T10:00:05+00:00",
   "counts": {
    "NOT_SCHEDULED": 1,
-   "STALE": 34,
-   "DISABLED": 28,
-   "UNCONTRACTED": 166,
-   "OK": 94
+   "STALE": 29,
+   "DISABLED": 32,
+   "UNCONTRACTED": 162,
+   "OK": 99
   },
-  "uncontracted": 166
+  "uncontracted": 162
  },
  "invariants": [
   {
@@ -884,8 +750,8 @@
   },
   {
    "invariant": "I4",
-   "holds": false,
-   "detail": "cleared code reaches the box within 6h: running 0d5639943, seal 31.714h old, ok=True (running 0d56399435c2 is the sealed code 74532554b5ad plus seal/state commits only (99330 path(s)))"
+   "holds": true,
+   "detail": "cleared code reaches the box within 6h: running 733d3a0ea, seal 1.274h old, ok=True (running 733d3a0ea143 is the sealed code 9c01e0076b74 plus seal/state commits only (99331 path(s)))"
   },
   {
    "invariant": "I5",
@@ -895,7 +761,7 @@
   {
    "invariant": "I6",
    "holds": false,
-   "detail": "the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.3% used (line 75%), days to the 80% recorder pause: None"
+   "detail": "the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.7% used (line 75%), days to the 80% recorder pause: None"
   },
   {
    "invariant": "I7",
@@ -905,153 +771,125 @@
   {
    "invariant": "I8",
    "holds": false,
-   "detail": "every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: run_desk_self_heal.py pid 1092 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 21752 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 21876 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: hourly_cycle.py pid 788 NORMAL_PRIORITY_CLAS"
+   "detail": "every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: run_desk_self_heal.py pid 17996 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 21752 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 21876 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: qquant_gates.py pid 828 ABOVE_NORMAL_PRIORI"
   }
  ],
  "moneypath_alerts": [
+  {
+   "organ": "moneypath daily chain",
+   "detail": "failed: weekly_hunt_refresh: TIMEOUT: still running after 3600s; its process tree was stopped so the rest of the chain runs; research_gap_map: TIMEOUT: still running after 3600s; its process tree was stopped so the rest of the chain runs; refresh_bars: TIMEOUT: still running after 3600s; its process tree was stopped so the rest of the chain runs; cost_fields: child exited 1: daily_cycle.py: error: unrecognized arguments: --step cost_fields"
+  },
   {
    "organ": "board MT5-CertHygiene",
    "detail": "NOT_SCHEDULED: this organ has a contract but no scheduled task on this box -- it cannot run at all"
   },
   {
-   "organ": "moneypath board MT5-AllocatorFast",
-   "detail": "STALE: 533 min old against a 90 min contract"
-  },
-  {
    "organ": "moneypath board MT5-AuditLane (research tree)",
-   "detail": "STALE: 5194 min old against a 180 min contract"
+   "detail": "STALE: 5450 min old against a 180 min contract"
   },
   {
    "organ": "board MT5-AxisIngest",
-   "detail": "STALE: 10612 min old against a 1560 min contract"
+   "detail": "STALE: 10867 min old against a 1560 min contract"
   },
   {
    "organ": "board MT5-ConvertSwarm",
-   "detail": "STALE: 10856 min old against a 360 min contract"
+   "detail": "STALE: 11111 min old against a 360 min contract"
   },
   {
    "organ": "board MT5-DeepSeek",
-   "detail": "STALE: 673 min old against a 180 min contract"
-  },
-  {
-   "organ": "moneypath board MT5-Dept-Macro (signal combiner)",
-   "detail": "STALE: 511 min old against a 360 min contract"
+   "detail": "STALE: 223 min old against a 180 min contract"
   },
   {
    "organ": "moneypath board MT5-Dept-Macro (world lab)",
-   "detail": "STALE: 578 min old against a 360 min contract"
+   "detail": "STALE: 833 min old against a 360 min contract"
   },
   {
    "organ": "moneypath board MT5-Dept-Mathlab (coevolution)",
-   "detail": "STALE: 12014 min old against a 360 min contract"
+   "detail": "STALE: 12269 min old against a 360 min contract"
   },
   {
    "organ": "moneypath board MT5-Dept-Mathlab (expression factory)",
-   "detail": "STALE: 6358 min old against a 180 min contract"
-  },
-  {
-   "organ": "moneypath board MT5-Dept-Mathlab (math lab)",
-   "detail": "STALE: 2325 min old against a 180 min contract"
+   "detail": "STALE: 6613 min old against a 180 min contract"
   },
   {
    "organ": "moneypath board MT5-Dept-Mathlab (physics lab)",
-   "detail": "STALE: 11735 min old against a 180 min contract"
+   "detail": "STALE: 11990 min old against a 180 min contract"
+  },
+  {
+   "organ": "board MT5-Forest-China",
+   "detail": "STALE: 741 min old against a 720 min contract"
   },
   {
    "organ": "moneypath board MT5-FrontierAudit (budget market)",
-   "detail": "STALE: 5326 min old against a 1560 min contract"
+   "detail": "STALE: 5581 min old against a 1560 min contract"
   },
   {
    "organ": "moneypath board MT5-FrontierAudit (formal invariants)",
-   "detail": "STALE: 4528 min old against a 1560 min contract"
+   "detail": "STALE: 4783 min old against a 1560 min contract"
   },
   {
    "organ": "moneypath board MT5-FrontierAudit (frontier map)",
-   "detail": "STALE: 11631 min old against a 1560 min contract"
+   "detail": "STALE: 11886 min old against a 1560 min contract"
   },
   {
    "organ": "moneypath board MT5-FrontierAudit (independent verifier)",
-   "detail": "STALE: 1627 min old against a 1560 min contract"
+   "detail": "STALE: 1882 min old against a 1560 min contract"
   },
   {
    "organ": "moneypath board MT5-FrontierAudit (information value)",
-   "detail": "STALE: 3229 min old against a 1560 min contract"
+   "detail": "STALE: 3484 min old against a 1560 min contract"
   },
   {
    "organ": "moneypath board MT5-FrontierAudit (joint evolution)",
-   "detail": "STALE: 12150 min old against a 1560 min contract"
+   "detail": "STALE: 12405 min old against a 1560 min contract"
   },
   {
    "organ": "moneypath board MT5-FrontierAudit (modifier counterfactuals)",
-   "detail": "STALE: 4989 min old against a 1560 min contract"
+   "detail": "STALE: 5244 min old against a 1560 min contract"
   },
   {
    "organ": "moneypath board MT5-FrontierAudit (negative knowledge)",
-   "detail": "STALE: 17125 min old against a 1560 min contract"
+   "detail": "STALE: 17380 min old against a 1560 min contract"
   },
   {
-   "organ": "moneypath board MT5-FrontierAudit (unknown unknowns)",
-   "detail": "STALE: 1705 min old against a 1560 min contract"
-  },
-  {
-   "organ": "board MT5-Gauntlet",
-   "detail": "STALE: 525 min old against a 240 min contract"
-  },
-  {
-   "organ": "moneypath board MT5-Gauntlet (rotation)",
-   "detail": "STALE: 537 min old against a 240 min contract"
+   "organ": "moneypath board MT5-Hourly (asia bracket refill)",
+   "detail": "STALE: 1733 min old against a 1500 min contract"
   },
   {
    "organ": "moneypath board MT5-Hourly (entry timing probe)",
-   "detail": "STALE: 1503 min old against a 1500 min contract"
-  },
-  {
-   "organ": "moneypath board MT5-Hourly (source breadth floor)",
-   "detail": "STALE: 2004 min old against a 360 min contract"
-  },
-  {
-   "organ": "moneypath board MT5-Hourly (swarm producer)",
-   "detail": "STALE: 827 min old against a 360 min contract"
-  },
-  {
-   "organ": "moneypath board MT5-HourlyCore (effective breadth)",
-   "detail": "STALE: 801 min old against a 180 min contract"
-  },
-  {
-   "organ": "moneypath board MT5-HourlyCore (forward session mix)",
-   "detail": "STALE: 821 min old against a 180 min contract"
+   "detail": "STALE: 1758 min old against a 1500 min contract"
   },
   {
    "organ": "moneypath board MT5-HourlyCore (free model routes)",
-   "detail": "STALE: 15258 min old against a 180 min contract"
+   "detail": "STALE: 15513 min old against a 180 min contract"
   },
   {
    "organ": "moneypath board MT5-HourlyCore (funnel)",
-   "detail": "STALE: 17369 min old against a 180 min contract"
+   "detail": "STALE: 17625 min old against a 180 min contract"
   },
   {
    "organ": "moneypath board MT5-HourlyCore (judge calibration)",
-   "detail": "STALE: 527 min old against a 180 min contract"
+   "detail": "STALE: 244 min old against a 180 min contract"
   },
   {
    "organ": "moneypath board MT5-HourlyCore (missed moves)",
-   "detail": "STALE: 510 min old against a 180 min contract"
+   "detail": "STALE: 237 min old against a 180 min contract"
   },
   {
-   "organ": "moneypath board MT5-HourlyCore (replication)",
-   "detail": "STALE: 498 min old against a 180 min contract"
+   "organ": "moneypath board MT5-HourlyCore (non-exotic supply)",
+   "detail": "STALE: 265 min old against a 180 min contract"
+  },
+  {
+   "organ": "moneypath board MT5-HourlyCore (producer loop)",
+   "detail": "STALE: 256 min old against a 180 min contract"
   },
   {
    "organ": "board MT5-LocalConvert",
-   "detail": "STALE: 1069 min old against a 180 min contract"
+   "detail": "STALE: 1324 min old against a 180 min contract"
   },
   {
    "organ": "moneypath board MT5-TickIntegrity",
-   "detail": "STALE: 17241 min old against a 360 min contract"
-  },
-  {
-   "organ": "invariant I4",
-   "detail": "cleared code reaches the box within 6h: running 0d5639943, seal 31.714h old, ok=True (running 0d56399435c2 is the sealed code 74532554b5ad plus seal/state commits only (99330 path(s)))"
+   "detail": "STALE: 17496 min old against a 360 min contract"
   },
   {
    "organ": "invariant I5",
@@ -1059,7 +897,7 @@
   },
   {
    "organ": "invariant I6",
-   "detail": "the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.3% used (line 75%), days to the 80% recorder pause: None"
+   "detail": "the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.7% used (line 75%), days to the 80% recorder pause: None"
   },
   {
    "organ": "invariant I7",
@@ -1067,24 +905,15 @@
   },
   {
    "organ": "invariant I8",
-   "detail": "every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: run_desk_self_heal.py pid 1092 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 21752 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 21876 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: hourly_cycle.py pid 788 NORMAL_PRIORITY_CLAS"
+   "detail": "every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: run_desk_self_heal.py pid 17996 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 21752 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 21876 NORMAL_PRIORITY_CLASS; PRIORITY_INVERSION: research at or above live: qquant_gates.py pid 828 ABOVE_NORMAL_PRIORI"
   }
  ],
  "moneypath_paged": [
-  "moneypath board MT5-AllocatorFast",
-  "board MT5-DeepSeek",
-  "moneypath board MT5-Dept-Macro (signal combiner)",
-  "moneypath board MT5-Dept-Macro (world lab)",
-  "moneypath board MT5-FrontierAudit (independent verifier)",
-  "moneypath board MT5-FrontierAudit (information value)",
-  "moneypath board MT5-FrontierAudit (modifier counterfactuals)",
-  "moneypath board MT5-FrontierAudit (unknown unknowns)",
-  "moneypath board MT5-Gauntlet (rotation)",
-  "moneypath board MT5-Hourly (entry timing probe)",
-  "moneypath board MT5-Hourly (source breadth floor)",
-  "moneypath board MT5-Hourly (swarm producer)",
-  "moneypath board MT5-HourlyCore (judge calibration)",
-  "moneypath board MT5-HourlyCore (missed moves)",
-  "moneypath board MT5-HourlyCore (replication)"
+  "moneypath daily chain",
+  "board MT5-Forest-China",
+  "moneypath board MT5-FrontierAudit (formal invariants)",
+  "moneypath board MT5-Hourly (asia bracket refill)",
+  "moneypath board MT5-HourlyCore (non-exotic supply)",
+  "moneypath board MT5-HourlyCore (producer loop)"
  ]
 }
