@@ -1,89 +1,78 @@
 {
- "pid": 27336,
- "started_utc": "2026-12-17T08:39:15+00:00",
+ "pid": 4480,
+ "started_utc": "2026-12-20T04:38:14+00:00",
  "task_limit_s": 0.0,
- "sweeps": 14,
- "failures": 1,
+ "sweeps": 0,
+ "failures": 0,
  "lane_held": 0,
  "hung_kills": 10,
- "busy_seconds": 217458.2,
+ "busy_seconds": 0.0,
  "status": "SWEEPING",
  "longest_sweep_s": 305023.5,
  "consecutive_hangs": 0,
- "sweep_started_utc": "2026-12-19T21:03:50+00:00",
+ "sweep_started_utc": "2026-12-20T04:38:14+00:00",
  "hang_limit_s": 64800.0,
- "last_rc": 0,
- "last_sweep_s": 12501.5,
- "uptime_s": 217476.4,
- "last_sweep_ended_utc": "2026-12-19T21:03:50+00:00",
- "backoff_s": 15,
- "heartbeat_utc": "2026-12-19T21:50:12+00:00",
+ "heartbeat_utc": "2026-12-20T04:53:00+00:00",
  "sweep_phase": {
-  "pid": 15260,
-  "sweep_started_utc": "2026-12-19T21:05:30+00:00",
+  "pid": 11820,
+  "sweep_started_utc": "2026-12-20T04:38:33+00:00",
   "phases": {},
   "phase": "plan",
-  "phase_started_utc": "2026-12-19T21:05:30+00:00",
+  "phase_started_utc": "2026-12-20T04:38:33+00:00",
   "plan_steps": {
-   "lane_and_docket": 676.8,
-   "docket_grouping": 456.3,
-   "gate0": 429.6,
-   "preflight": 426.3,
-   "cache_prune": 65.5
+   "lane_and_docket": 343.0
   },
-  "plan_step": "order",
-  "plan_step_started_utc": "2026-12-19T21:39:45+00:00",
+  "plan_step": "docket_grouping",
+  "plan_step_started_utc": "2026-12-20T04:44:16+00:00",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 250,
+     "samples": 80,
      "top": [
       {
-       "stack": "external_gauntlet.py:refill:4538 < external_gauntlet.py:iter_json_array:4572 < external_gauntlet.py:main:4727 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
-       "n": 16,
-       "share": 0.064
+       "stack": "decoder.py:raw_decode:361 < external_gauntlet.py:iter_json_array:4568 < external_gauntlet.py:main:4727 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
+       "n": 13,
+       "share": 0.163
       },
       {
        "stack": "decoder.py:raw_decode:361 < external_gauntlet.py:iter_json_array:4568 < external_gauntlet.py:main:4672 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
-       "n": 14,
-       "share": 0.056
+       "n": 10,
+       "share": 0.125
+      },
+      {
+       "stack": "encoder.py:iterencode:261 < encoder.py:encode:200 < __init__.py:dumps:238 < external_gauntlet.py:_group_cell:4604 < external_gauntlet.py:main:4729 < external_gauntlet.py:run_sharded:6690",
+       "n": 6,
+       "share": 0.075
       },
       {
        "stack": "external_gauntlet.py:refill:4538 < external_gauntlet.py:iter_json_array:4572 < external_gauntlet.py:main:4672 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
-       "n": 13,
-       "share": 0.052
+       "n": 5,
+       "share": 0.062
       },
       {
-       "stack": "decoder.py:raw_decode:361 < external_gauntlet.py:iter_json_array:4568 < external_gauntlet.py:main:4727 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
-       "n": 7,
-       "share": 0.028
-      },
-      {
-       "stack": "encoder.py:iterencode:261 < encoder.py:encode:200 < __init__.py:dumps:238 < external_gauntlet.py:_group_cell:4604 < external_gauntlet.py:main:4681 < external_gauntlet.py:run_sharded:6690",
-       "n": 7,
-       "share": 0.028
+       "stack": "external_gauntlet.py:refill:4538 < external_gauntlet.py:iter_json_array:4572 < external_gauntlet.py:main:4727 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
+       "n": 5,
+       "share": 0.062
       }
      ],
      "process": {
-      "cpu_s": 1506.6,
-      "page_faults": 45481195.0,
-      "read_bytes": 22013784485.0,
-      "write_bytes": 100467673.0,
-      "sampled_s": 2490.0,
-      "rss_mb_max": 10687.2,
-      "cpu_share_of_wall": 0.605
+      "cpu_s": 383.1,
+      "page_faults": 13903221.0,
+      "read_bytes": 10259640358.0,
+      "write_bytes": 144926.0,
+      "sampled_s": 790.0,
+      "rss_mb_max": 7953.1,
+      "cpu_share_of_wall": 0.485
      }
     }
    }
   },
   "plan_counts": {
-   "docket_rows": 3689690,
-   "unique_cells": 3674036,
-   "gate0_advance": 3673978
+   "docket_rows": 3690136
   },
-  "plan_last_marker": "  breadth: 61 chart x session bucket(s) judged so far; least covered ('D1', 'overlap') (2), most ('H1', 'all') (158191)"
+  "plan_last_marker": "Loaded 3690136 external survivors by streaming census"
  }
 }
