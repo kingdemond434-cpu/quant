@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T14:35:37.995236+00:00",
+ "generated_utc": "2026-12-20T15:57:26.144927+00:00",
  "rows": {
   "external.AUDCAD.clock_transition.p=1433ce0fd805045f": {
    "verdict": "CHALLENGED",
@@ -117891,6 +117891,39 @@
    }
   },
   "external.XAUUSD.session_range_breakout.p=d390e572bac8da47": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "session_range_breakout",
+   "theory": {
+    "n_oos": 3,
+    "confidence": 0.9091,
+    "sd": 0.083,
+    "status": "UNMEASURED"
+   }
+  },
+  "external.EURCAD.overnight_gap_decay.p=39e558e67cae7e71": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "overnight_gap_decay",
+   "theory": {
+    "n_oos": 8,
+    "confidence": 0.0385,
+    "sd": 0.037,
+    "status": "UNMEASURED"
+   }
+  },
+  "external.EURCAD.overnight_gap_decay.p=3f1f1f7c0abaf5c1": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "overnight_gap_decay",
+   "theory": {
+    "n_oos": 8,
+    "confidence": 0.0385,
+    "sd": 0.037,
+    "status": "UNMEASURED"
+   }
+  },
+  "external.XAUUSD.session_range_breakout.p=fd74110b8c2156a4": {
    "verdict": "CHALLENGED",
    "review_failed": [],
    "family": "session_range_breakout",

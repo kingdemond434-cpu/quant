@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T15:51:27.965342+00:00",
+ "generated_at": "2026-12-20T15:56:41.551468+00:00",
  "source": "signal_combiner",
  "status": "OK",
  "n_targets": 71,
@@ -33,7 +33,7 @@
   "bar": 0.9,
   "min_days": 60,
   "by_verdict": {
-   "INDEPENDENT": 4
+   "INDEPENDENT": 6
   },
   "rule": "a proposal whose executable daily net series has |corr| >= bar with any live column on its symbol or any single member is refused as DUPLICATE; a fixed declared screen, never indexed to volume (M20)"
  },
@@ -44,60 +44,60 @@
   "population": 24,
   "top_configs": [
    {
-    "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2145,
-    "score": 0.70315,
-    "g_inner_sum": -62486.09466,
-    "selected": 49
-   },
-   {
-    "key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
-    "n": 2145,
-    "score": 0.6841,
-    "g_inner_sum": -310.263783,
-    "selected": 149
-   },
-   {
     "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2145,
-    "score": 0.66948,
-    "g_inner_sum": -329.549734,
-    "selected": 74
+    "n": 2150,
+    "score": 0.66518,
+    "g_inner_sum": -329.599481,
+    "selected": 75
    },
    {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 148.4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 2145,
-    "score": 0.63919,
-    "g_inner_sum": -926.490269,
+    "n": 2150,
+    "score": 0.64236,
+    "g_inner_sum": -926.859449,
     "selected": 39
    },
    {
+    "key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
+    "n": 2150,
+    "score": 0.63081,
+    "g_inner_sum": -310.408828,
+    "selected": 149
+   },
+   {
     "key": "{\"comb\": \"equal\", \"hold\": 24, \"kmax\": 16, \"m\": 1.25, \"tilt\": 0.0}",
-    "n": 2145,
-    "score": 0.61309,
-    "g_inner_sum": -516.462413,
+    "n": 2150,
+    "score": 0.62985,
+    "g_inner_sum": -516.950531,
     "selected": 18
    },
    {
-    "key": "{\"comb\": \"hrp\", \"hold\": 24, \"kmax\": 24, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2520,
-    "score": 0.6112,
-    "g_inner_sum": -661.327517,
-    "selected": 112
-   },
-   {
     "key": "{\"comb\": \"ic_weight\", \"hold\": 24, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2520,
-    "score": 0.60597,
-    "g_inner_sum": -1015.771504,
+    "n": 2525,
+    "score": 0.60067,
+    "g_inner_sum": -1016.033885,
     "selected": 26
    },
    {
-    "key": "{\"comb\": \"mincorr\", \"hold\": 24, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2520,
-    "score": 0.57893,
-    "g_inner_sum": -849.707621,
-    "selected": 44
+    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 115.6, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 2150,
+    "score": 0.59976,
+    "g_inner_sum": -944.194084,
+    "selected": 1
+   },
+   {
+    "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 2150,
+    "score": 0.59936,
+    "g_inner_sum": -62486.277127,
+    "selected": 49
+   },
+   {
+    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 2150,
+    "score": 0.55426,
+    "g_inner_sum": -819.380799,
+    "selected": 29
    }
   ],
   "last_evolution": {
@@ -135,7 +135,7 @@
  "yield": {
   "proposed_current_books": 16,
   "proposed_lifetime_groups": 35,
-  "proposed_last_24h": 5,
+  "proposed_last_24h": 7,
   "funnel": {
    "judged": 0,
    "certified": 0,
@@ -3141,8 +3141,8 @@
   {
    "symbol": "GBPCAD",
    "n_members_offered": 48,
-   "n_members_built": 20,
-   "cost_frac": 4.413160913659107e-05,
+   "n_members_built": 48,
+   "cost_frac": 4.449708383565214e-05,
    "cell": "GBPCAD.ensemble.asia",
    "session": "asia",
    "train_hours": [
@@ -3152,9 +3152,9 @@
    "trade_hours": "all (the ensemble family has no hour gate)",
    "lockbox_frac": 0.2,
    "embargo_bars": 24,
-   "dev_end": "2025-07-02 19:00:00+00:00",
+   "dev_end": "2025-07-08 20:00:00+00:00",
    "cost_surface": {
-    "base": 4.413160913659107e-05,
+    "base": 4.449708383565214e-05,
     "fusion_hour_ratio_max": 23.5,
     "ftmo_refused_hours": 1,
     "ftmo_hours_lifted": 23,
@@ -3166,29 +3166,29 @@
    "selected": {
     "comb": "hrp",
     "hold": 4,
-    "m": 1.0,
-    "kmax": 8,
-    "tilt": 4.0
+    "m": 1.75,
+    "kmax": 16,
+    "tilt": 0.0
    },
-   "selected_key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-   "g_inner": 0.311176,
-   "g_full": 0.645731,
-   "g_best_member": -0.082828,
-   "d_elogw": 0.72856,
-   "n_full": 1199,
-   "t_full": 2.479,
-   "t_deflated": 0.499,
-   "holdout_net": 0.05165242,
-   "holdout_n": 300,
-   "net_full": 0.11545332,
+   "selected_key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 16, \"m\": 1.75, \"tilt\": 0.0}",
+   "g_inner": 0.288612,
+   "g_full": 0.587252,
+   "g_best_member": 0.413301,
+   "d_elogw": 0.173951,
+   "n_full": 1202,
+   "t_full": 2.367,
+   "t_deflated": 0.387,
+   "holdout_net": 0.04875269,
+   "holdout_n": 301,
+   "net_full": 0.11024602,
    "by_regime": {
     "high_vol": {
-     "n": 742,
-     "net": 0.02020659
+     "n": 743,
+     "net": 0.01575413
     },
     "low_vol": {
-     "n": 457,
-     "net": 0.09524673
+     "n": 459,
+     "net": 0.09449189
     }
    },
    "members": [
@@ -3196,14 +3196,14 @@
      "symbol": "GBPCAD",
      "family": "clock_transition",
      "params": {
-      "hold_bars": 4,
+      "hold_bars": 32,
       "label": "cme_fx_close",
       "lead_bars": 1,
       "mode": "into",
       "session": "asia",
       "stamp_hour": 1
      },
-     "cell": "external.GBPCAD.clock_transition.p=9574775287408681",
+     "cell": "external.GBPCAD.clock_transition.p=01927c8af8edef0e",
      "kind": "certificate"
     },
     {
@@ -3214,10 +3214,35 @@
       "label": "cme_fx_close",
       "lead_bars": 1,
       "mode": "into",
-      "session": "asia",
       "stamp_hour": 1
      },
-     "cell": "external.GBPCAD.clock_transition.p=700d648f0ab81b8d",
+     "cell": "external.GBPCAD.clock_transition.p=1433ce0fd805045f",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "GBPCAD",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 16,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCAD.clock_transition.p=43e7203db469115f",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "GBPCAD",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 8,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCAD.clock_transition.p=321e171ca414eaa6",
      "kind": "certificate"
     },
     {
@@ -3242,10 +3267,135 @@
       "label": "cme_fx_close",
       "lead_bars": 1,
       "mode": "into",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCAD.clock_transition.p=abba76aa34925dac",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "GBPCAD",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 4,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "session": "london_am",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCAD.clock_transition.p=8a46d2b559796990",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "GBPCAD",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 2,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "session": "asia",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCAD.clock_transition.p=700d648f0ab81b8d",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "GBPCAD",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 1,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
       "session": "asia",
       "stamp_hour": 1
      },
      "cell": "external.GBPCAD.clock_transition.p=ad090257654a79e1",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "GBPCAD",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 32,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "session": "london_am",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCAD.clock_transition.p=b38a4e5528f5c34e",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "GBPCAD",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 4,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "stamp_hour": 1,
+      "session": "asia"
+     },
+     "cell": "external.GBPCAD.clock_transition.p=9574775287408681",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "GBPCAD",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 32,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "session": "afternoon",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCAD.clock_transition.p=f3fac9dd0a92a5ad",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "GBPCAD",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 64,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "session": "ny_open",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCAD.clock_transition.p=e7310de68b05f36e",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "GBPCAD",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 32,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "session": "ny_open",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCAD.clock_transition.p=c33e1abc4bd03d00",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "GBPCAD",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 16,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "session": "asia",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCAD.clock_transition.p=be9d183e037b3637",
      "kind": "certificate"
     },
     {
@@ -3260,90 +3410,73 @@
      },
      "cell": "external.GBPCAD.clock_transition.p=bd9b09a5b8ef5c68",
      "kind": "certificate"
-    },
-    {
-     "symbol": "GBPCAD",
-     "family": "clock_transition",
-     "params": {
-      "hold_bars": 2,
-      "label": "cme_fx_close",
-      "lead_bars": 1,
-      "mode": "into",
-      "stamp_hour": 1
-     },
-     "cell": "external.GBPCAD.clock_transition.p=1433ce0fd805045f",
-     "kind": "certificate"
-    },
-    {
-     "symbol": "GBPCAD",
-     "family": "clock_transition",
-     "params": {
-      "hold_bars": 1,
-      "label": "cme_fx_close",
-      "lead_bars": 1,
-      "mode": "into",
-      "stamp_hour": 1
-     },
-     "cell": "external.GBPCAD.clock_transition.p=abba76aa34925dac",
-     "kind": "certificate"
-    },
-    {
-     "symbol": "GBPCAD",
-     "family": "clock_transition",
-     "params": {
-      "hold_bars": 8,
-      "label": "cme_fx_close",
-      "lead_bars": 1,
-      "mode": "into",
-      "stamp_hour": 1
-     },
-     "cell": "external.GBPCAD.clock_transition.p=321e171ca414eaa6",
-     "kind": "certificate"
     }
    ],
-   "n_members": 8,
+   "n_members": 16,
    "weights": [
-    3.82472e-05,
-    3.82472e-05,
-    3.82472e-05,
-    3.82472e-05,
-    3.82472e-05,
-    3.82472e-05,
-    3.82472e-05,
-    3.82472e-05
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05
    ],
    "hold_bars": 4,
-   "threshold": 0.14423165,
+   "threshold": 0.24155406,
    "combiner": {
     "comb": "hrp",
     "hold": 4,
-    "m": 1.0,
-    "kmax": 8,
-    "tilt": 4.0
+    "m": 1.75,
+    "kmax": 16,
+    "tilt": 0.0
    },
    "n_exotic_or_cross_inputs": 0,
    "capacity": {
-    "median_ticks_per_bar": 5036.5,
-    "participation_1pct_ticks": 50.37,
+    "median_ticks_per_bar": 5078.0,
+    "participation_1pct_ticks": 50.78,
     "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
    },
    "proposed": true,
-   "proposal_verdict": "ok"
+   "proposal_verdict": "ok",
+   "independence": {
+    "bar": 0.9,
+    "min_days": 60,
+    "n_book_columns": 3,
+    "n_members": 16,
+    "max_corr_book": 0.2448,
+    "max_corr_book_column": "GBPCAD_entry_conditioned_asia",
+    "max_corr_members": 0.5873,
+    "max_corr_member": "external.GBPCAD.clock_transition.p=01927c8af8edef0e",
+    "n_book_measured": 3,
+    "n_members_measured": 16,
+    "verdict": "INDEPENDENT",
+    "why": "max |corr| 0.2448 to 3 of 3 live column(s) and 0.5873 to 16 member(s), all below 0.9"
+   }
   },
   {
    "symbol": "GBPCAD",
    "n_members_offered": 48,
-   "n_members_built": 20,
-   "cost_frac": 4.413160913659107e-05,
+   "n_members_built": 48,
+   "cost_frac": 4.449708383565214e-05,
    "cell": "GBPCAD.ensemble.all",
    "session": "all",
    "train_hours": null,
    "trade_hours": "all (the ensemble family has no hour gate)",
    "lockbox_frac": 0.2,
    "embargo_bars": 24,
-   "dev_end": "2025-07-02 19:00:00+00:00",
+   "dev_end": "2025-07-08 20:00:00+00:00",
    "cost_surface": {
-    "base": 4.413160913659107e-05,
+    "base": 4.449708383565214e-05,
     "fusion_hour_ratio_max": 23.5,
     "ftmo_refused_hours": 1,
     "ftmo_hours_lifted": 23,
@@ -3355,32 +3488,45 @@
    "selected": {
     "comb": "hrp",
     "hold": 4,
-    "m": 1.0,
-    "kmax": 8,
-    "tilt": 4.0
+    "m": 1.75,
+    "kmax": 16,
+    "tilt": 0.0
    },
-   "selected_key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-   "g_inner": 0.311176,
-   "g_full": 0.645731,
-   "g_best_member": -0.026086,
-   "d_elogw": 0.671818,
-   "n_full": 1199,
-   "t_full": 2.479,
-   "t_deflated": 0.499,
-   "holdout_net": 0.05165242,
-   "holdout_n": 300,
-   "net_full": 0.11545332,
+   "selected_key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 16, \"m\": 1.75, \"tilt\": 0.0}",
+   "g_inner": 0.288612,
+   "g_full": 0.587252,
+   "g_best_member": 0.577276,
+   "d_elogw": 0.009976,
+   "n_full": 1202,
+   "t_full": 2.367,
+   "t_deflated": 0.387,
+   "holdout_net": 0.04875269,
+   "holdout_n": 301,
+   "net_full": 0.11024602,
    "by_regime": {
     "high_vol": {
-     "n": 742,
-     "net": 0.02020659
+     "n": 743,
+     "net": 0.01575413
     },
     "low_vol": {
-     "n": 457,
-     "net": 0.09524673
+     "n": 459,
+     "net": 0.09449189
     }
    },
    "members": [
+    {
+     "symbol": "GBPCAD",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 2,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCAD.clock_transition.p=1433ce0fd805045f",
+     "kind": "certificate"
+    },
     {
      "symbol": "GBPCAD",
      "family": "clock_transition",
@@ -3392,6 +3538,19 @@
       "stamp_hour": 1
      },
      "cell": "external.GBPCAD.clock_transition.p=321e171ca414eaa6",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "GBPCAD",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 16,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCAD.clock_transition.p=43e7203db469115f",
      "kind": "certificate"
     },
     {
@@ -3411,13 +3570,28 @@
      "symbol": "GBPCAD",
      "family": "clock_transition",
      "params": {
-      "hold_bars": 2,
+      "hold_bars": 4,
       "label": "cme_fx_close",
       "lead_bars": 1,
       "mode": "into",
+      "session": "london_am",
       "stamp_hour": 1
      },
-     "cell": "external.GBPCAD.clock_transition.p=1433ce0fd805045f",
+     "cell": "external.GBPCAD.clock_transition.p=8a46d2b559796990",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "GBPCAD",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 32,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "session": "ny_open",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCAD.clock_transition.p=c33e1abc4bd03d00",
      "kind": "certificate"
     },
     {
@@ -3437,14 +3611,70 @@
      "symbol": "GBPCAD",
      "family": "clock_transition",
      "params": {
+      "hold_bars": 32,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "session": "london_am",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCAD.clock_transition.p=b38a4e5528f5c34e",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "GBPCAD",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 64,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "session": "ny_open",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCAD.clock_transition.p=e7310de68b05f36e",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "GBPCAD",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 32,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "session": "afternoon",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCAD.clock_transition.p=f3fac9dd0a92a5ad",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "CADCHF",
+     "family": "clock_transition",
+     "params": {
       "hold_bars": 2,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "stamp_hour": 1
+     },
+     "cell": "external.CADCHF.clock_transition.p=1433ce0fd805045f",
+     "kind": "certificate",
+     "bars": "own"
+    },
+    {
+     "symbol": "GBPCAD",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 1,
       "label": "cme_fx_close",
       "lead_bars": 1,
       "mode": "into",
       "session": "asia",
       "stamp_hour": 1
      },
-     "cell": "external.GBPCAD.clock_transition.p=700d648f0ab81b8d",
+     "cell": "external.GBPCAD.clock_transition.p=ad090257654a79e1",
      "kind": "certificate"
     },
     {
@@ -3455,8 +3685,8 @@
       "label": "cme_fx_close",
       "lead_bars": 1,
       "mode": "into",
-      "session": "asia",
-      "stamp_hour": 1
+      "stamp_hour": 1,
+      "session": "asia"
      },
      "cell": "external.GBPCAD.clock_transition.p=9574775287408681",
      "kind": "certificate"
@@ -3479,46 +3709,81 @@
      "symbol": "GBPCAD",
      "family": "clock_transition",
      "params": {
-      "hold_bars": 1,
+      "hold_bars": 2,
       "label": "cme_fx_close",
       "lead_bars": 1,
       "mode": "into",
       "session": "asia",
       "stamp_hour": 1
      },
-     "cell": "external.GBPCAD.clock_transition.p=ad090257654a79e1",
+     "cell": "external.GBPCAD.clock_transition.p=700d648f0ab81b8d",
+     "kind": "certificate"
+    },
+    {
+     "symbol": "GBPCAD",
+     "family": "clock_transition",
+     "params": {
+      "hold_bars": 16,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "session": "asia",
+      "stamp_hour": 1
+     },
+     "cell": "external.GBPCAD.clock_transition.p=be9d183e037b3637",
      "kind": "certificate"
     }
    ],
-   "n_members": 8,
+   "n_members": 16,
    "weights": [
-    3.84187e-05,
-    3.84187e-05,
-    3.84187e-05,
-    3.84187e-05,
-    3.91138e-05,
-    3.91138e-05,
-    3.91138e-05,
-    3.91138e-05
+    2.06009e-05,
+    2.06009e-05,
+    2.04949e-05,
+    2.04949e-05,
+    2.04949e-05,
+    2.04949e-05,
+    2.04949e-05,
+    2.04949e-05,
+    2.04949e-05,
+    2.04949e-05,
+    2.08414e-05,
+    2.08958e-05,
+    2.08958e-05,
+    2.08958e-05,
+    2.08958e-05,
+    2.101e-05
    ],
    "hold_bars": 4,
-   "threshold": 0.14230038,
+   "threshold": 0.23554394,
    "combiner": {
     "comb": "hrp",
     "hold": 4,
-    "m": 1.0,
-    "kmax": 8,
-    "tilt": 4.0
+    "m": 1.75,
+    "kmax": 16,
+    "tilt": 0.0
    },
-   "n_exotic_or_cross_inputs": 0,
+   "n_exotic_or_cross_inputs": 1,
    "capacity": {
-    "median_ticks_per_bar": 5036.5,
-    "participation_1pct_ticks": 50.37,
+    "median_ticks_per_bar": 5078.0,
+    "participation_1pct_ticks": 50.78,
     "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
    },
    "proposed": true,
    "proposal_verdict": "ok",
-   "throttled": "changed book; re-proposal waits out REPROPOSE_S"
+   "independence": {
+    "bar": 0.9,
+    "min_days": 60,
+    "n_book_columns": 3,
+    "n_members": 16,
+    "max_corr_book": 0.2416,
+    "max_corr_book_column": "GBPCAD_entry_conditioned_asia",
+    "max_corr_members": 0.5898,
+    "max_corr_member": "external.GBPCAD.clock_transition.p=1433ce0fd805045f",
+    "n_book_measured": 3,
+    "n_members_measured": 16,
+    "verdict": "INDEPENDENT",
+    "why": "max |corr| 0.2416 to 3 of 3 live column(s) and 0.5898 to 16 member(s), all below 0.9"
+   }
   },
   {
    "symbol": "USDCAD",
@@ -11816,88 +12081,6 @@
    "proposal_verdict": "COST_BLOCKED"
   },
   {
-   "symbol": "GBPCAD",
-   "n_members_offered": 48,
-   "n_members_built": 20,
-   "cost_frac": 4.413160913659107e-05,
-   "cell": "GBPCAD.ensemble.asia",
-   "session": "asia",
-   "train_hours": [
-    0,
-    8
-   ],
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-07-02 19:00:00+00:00",
-   "cost_surface": {
-    "base": 4.413160913659107e-05,
-    "fusion_hour_ratio_max": 23.5,
-    "ftmo_refused_hours": 1,
-    "ftmo_hours_lifted": 23,
-    "max_over_base": 23.5
-   },
-   "status": "COMBINED",
-   "n_configs": 24,
-   "pbo": 0.1667,
-   "selected": {
-    "comb": "hrp",
-    "hold": 4,
-    "m": 1.0,
-    "kmax": 8,
-    "tilt": 4.0
-   },
-   "selected_key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-   "g_inner": 0.311176,
-   "g_full": 0.645731,
-   "g_best_member": -0.082828,
-   "d_elogw": 0.72856,
-   "n_full": 1199,
-   "t_full": 2.479,
-   "t_deflated": 0.499,
-   "holdout_net": 0.05165242,
-   "holdout_n": 300,
-   "net_full": 0.11545332,
-   "by_regime": {
-    "high_vol": {
-     "n": 742,
-     "net": 0.02020659
-    },
-    "low_vol": {
-     "n": 457,
-     "net": 0.09524673
-    }
-   },
-   "n_members": 8,
-   "weights": [
-    3.82472e-05,
-    3.82472e-05,
-    3.82472e-05,
-    3.82472e-05,
-    3.82472e-05,
-    3.82472e-05,
-    3.82472e-05,
-    3.82472e-05
-   ],
-   "hold_bars": 4,
-   "threshold": 0.14423165,
-   "combiner": {
-    "comb": "hrp",
-    "hold": 4,
-    "m": 1.0,
-    "kmax": 8,
-    "tilt": 4.0
-   },
-   "n_exotic_or_cross_inputs": 0,
-   "capacity": {
-    "median_ticks_per_bar": 5036.5,
-    "participation_1pct_ticks": 50.37,
-    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
-   },
-   "proposed": true,
-   "proposal_verdict": "ok"
-  },
-  {
    "symbol": "XAUEUR",
    "n_members_offered": 48,
    "n_members_built": 13,
@@ -12289,86 +12472,6 @@
    "by_regime": null,
    "proposed": false,
    "proposal_verdict": "NO_WEIGHTS"
-  },
-  {
-   "symbol": "GBPCAD",
-   "n_members_offered": 48,
-   "n_members_built": 20,
-   "cost_frac": 4.413160913659107e-05,
-   "cell": "GBPCAD.ensemble.all",
-   "session": "all",
-   "train_hours": null,
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-07-02 19:00:00+00:00",
-   "cost_surface": {
-    "base": 4.413160913659107e-05,
-    "fusion_hour_ratio_max": 23.5,
-    "ftmo_refused_hours": 1,
-    "ftmo_hours_lifted": 23,
-    "max_over_base": 23.5
-   },
-   "status": "COMBINED",
-   "n_configs": 24,
-   "pbo": 0.1667,
-   "selected": {
-    "comb": "hrp",
-    "hold": 4,
-    "m": 1.0,
-    "kmax": 8,
-    "tilt": 4.0
-   },
-   "selected_key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-   "g_inner": 0.311176,
-   "g_full": 0.645731,
-   "g_best_member": -0.026086,
-   "d_elogw": 0.671818,
-   "n_full": 1199,
-   "t_full": 2.479,
-   "t_deflated": 0.499,
-   "holdout_net": 0.05165242,
-   "holdout_n": 300,
-   "net_full": 0.11545332,
-   "by_regime": {
-    "high_vol": {
-     "n": 742,
-     "net": 0.02020659
-    },
-    "low_vol": {
-     "n": 457,
-     "net": 0.09524673
-    }
-   },
-   "n_members": 8,
-   "weights": [
-    3.84187e-05,
-    3.84187e-05,
-    3.84187e-05,
-    3.84187e-05,
-    3.91138e-05,
-    3.91138e-05,
-    3.91138e-05,
-    3.91138e-05
-   ],
-   "hold_bars": 4,
-   "threshold": 0.14230038,
-   "combiner": {
-    "comb": "hrp",
-    "hold": 4,
-    "m": 1.0,
-    "kmax": 8,
-    "tilt": 4.0
-   },
-   "n_exotic_or_cross_inputs": 0,
-   "capacity": {
-    "median_ticks_per_bar": 5036.5,
-    "participation_1pct_ticks": 50.37,
-    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
-   },
-   "proposed": true,
-   "proposal_verdict": "ok",
-   "throttled": "changed book; re-proposal waits out REPROPOSE_S"
   },
   {
    "symbol": "USDCAD",
@@ -16833,6 +16936,110 @@
    "proposal_verdict": "holdout fold net <= 0"
   },
   {
+   "symbol": "GBPCAD",
+   "n_members_offered": 48,
+   "n_members_built": 48,
+   "cost_frac": 4.449708383565214e-05,
+   "cell": "GBPCAD.ensemble.asia",
+   "session": "asia",
+   "train_hours": [
+    0,
+    8
+   ],
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-07-08 20:00:00+00:00",
+   "cost_surface": {
+    "base": 4.449708383565214e-05,
+    "fusion_hour_ratio_max": 23.5,
+    "ftmo_refused_hours": 1,
+    "ftmo_hours_lifted": 23,
+    "max_over_base": 23.5
+   },
+   "status": "COMBINED",
+   "n_configs": 24,
+   "pbo": 0.1667,
+   "selected": {
+    "comb": "hrp",
+    "hold": 4,
+    "m": 1.75,
+    "kmax": 16,
+    "tilt": 0.0
+   },
+   "selected_key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 16, \"m\": 1.75, \"tilt\": 0.0}",
+   "g_inner": 0.288612,
+   "g_full": 0.587252,
+   "g_best_member": 0.413301,
+   "d_elogw": 0.173951,
+   "n_full": 1202,
+   "t_full": 2.367,
+   "t_deflated": 0.387,
+   "holdout_net": 0.04875269,
+   "holdout_n": 301,
+   "net_full": 0.11024602,
+   "by_regime": {
+    "high_vol": {
+     "n": 743,
+     "net": 0.01575413
+    },
+    "low_vol": {
+     "n": 459,
+     "net": 0.09449189
+    }
+   },
+   "n_members": 16,
+   "weights": [
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05,
+    2.01482e-05
+   ],
+   "hold_bars": 4,
+   "threshold": 0.24155406,
+   "combiner": {
+    "comb": "hrp",
+    "hold": 4,
+    "m": 1.75,
+    "kmax": 16,
+    "tilt": 0.0
+   },
+   "n_exotic_or_cross_inputs": 0,
+   "capacity": {
+    "median_ticks_per_bar": 5078.0,
+    "participation_1pct_ticks": 50.78,
+    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
+   },
+   "proposed": true,
+   "proposal_verdict": "ok",
+   "independence": {
+    "bar": 0.9,
+    "min_days": 60,
+    "n_book_columns": 3,
+    "n_members": 16,
+    "max_corr_book": 0.2448,
+    "max_corr_book_column": "GBPCAD_entry_conditioned_asia",
+    "max_corr_members": 0.5873,
+    "max_corr_member": "external.GBPCAD.clock_transition.p=01927c8af8edef0e",
+    "n_book_measured": 3,
+    "n_members_measured": 16,
+    "verdict": "INDEPENDENT",
+    "why": "max |corr| 0.2448 to 3 of 3 live column(s) and 0.5873 to 16 member(s), all below 0.9"
+   }
+  },
+  {
    "symbol": "AUDUSD",
    "n_members_offered": 48,
    "n_members_built": 17,
@@ -20888,6 +21095,95 @@
    },
    "proposed": false,
    "proposal_verdict": "inner-fold growth <= 0"
+  },
+  {
+   "symbol": "XBRUSD",
+   "n_members_offered": 48,
+   "n_members_built": 43,
+   "cost_frac": 0.00039722922905418694,
+   "cell": "XBRUSD.ensemble.ny",
+   "session": "ny",
+   "train_hours": [
+    14,
+    22
+   ],
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-10-10 22:00:00+00:00",
+   "cost_surface": {
+    "base": 0.00039722922905418694,
+    "fusion_hour_ratio_max": 2.0,
+    "max_over_base": 2.0
+   },
+   "status": "COMBINED",
+   "n_configs": 24,
+   "pbo": 0.1667,
+   "selected": {
+    "comb": "enet",
+    "hold": 24,
+    "m": 1.0,
+    "kmax": 24,
+    "tilt": 0.0,
+    "lam": 0.3,
+    "l1": 0.8
+   },
+   "selected_key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.8, \"lam\": 0.3, \"m\": 1.0, \"tilt\": 0.0}",
+   "g_inner": 0.345834,
+   "g_full": 0.036565,
+   "g_best_member": 0.005803,
+   "d_elogw": 0.030762,
+   "n_full": 265,
+   "t_full": 0.493,
+   "t_deflated": -1.487,
+   "holdout_net": -0.27819241,
+   "holdout_n": 71,
+   "net_full": 0.20412005,
+   "by_regime": {
+    "high_vol": {
+     "n": 139,
+     "net": -0.12198572
+    },
+    "low_vol": {
+     "n": 126,
+     "net": 0.32610577
+    }
+   },
+   "n_members": 13,
+   "weights": [
+    0.0046047263,
+    0.0038659647,
+    0.0,
+    0.0,
+    -0.0051866292,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "hold_bars": 24,
+   "threshold": 0.02908544,
+   "combiner": {
+    "comb": "enet",
+    "hold": 24,
+    "m": 1.0,
+    "kmax": 24,
+    "tilt": 0.0,
+    "lam": 0.3,
+    "l1": 0.8
+   },
+   "n_exotic_or_cross_inputs": 2,
+   "capacity": {
+    "median_ticks_per_bar": 2424.5,
+    "participation_1pct_ticks": 24.25,
+    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
+   },
+   "proposed": false,
+   "proposal_verdict": "holdout fold net <= 0"
   }
  ],
  "mode": "resident",
@@ -20919,11 +21215,11 @@
  "resident": {
   "pid": 7352,
   "started_at": "2026-12-20T12:32:07.876488+00:00",
-  "steps": 12,
-  "proposed_this_process": 4,
+  "steps": 13,
+  "proposed_this_process": 6,
   "priority": "BELOW_NORMAL",
   "duty": {
-   "busy_s": 11926.4,
+   "busy_s": 12237.5,
    "idle_s": 0.0,
    "duty_lifetime": 1.0,
    "duty_last_hour": 1.0,
