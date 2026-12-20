@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:24:45+00:00",
+ "generated_at": "2026-12-20T18:13:49+00:00",
  "budget_s": 420.0,
  "dry_run": false,
  "family": "formula",
@@ -9,24 +9,24 @@
    "seat": "gplearn_factory",
    "symbols": [
     {
-     "symbol": "SUGAR",
-     "found": 5,
-     "donated": 5,
+     "symbol": "SUGARRAW",
+     "found": 7,
+     "donated": 7,
      "programs_evaluated": 1500,
      "episodes": null,
      "rows": 2000
     }
    ],
-   "cells": 5,
-   "trials": 5,
+   "cells": 7,
+   "trials": 7,
    "status": "RAN",
    "failure_feedback": {
     "source": "gplearn_factory",
-    "n": 5,
+    "n": 7,
     "status": "MEASURED",
     "dying": 0,
-    "reviving": 5,
-    "table_at": "2026-12-20T14:26:31+00:00",
+    "reviving": 7,
+    "table_at": "2026-12-20T17:26:38+00:00",
     "why": "ordered by the failure prior, dying structures last; nothing dropped"
    }
   }
@@ -79,7 +79,7 @@
   "alpha101_alpha054",
   "alpha101_alpha101"
  ],
- "horizon": 24,
+ "horizon": 8,
  "alphagen_policy": {
   "kind": "PPO GRU over the typed grammar (UM10)",
   "episodes": 726482,
@@ -89,10 +89,10 @@
   "report": "reports/ALPHAGEN_RL.json"
  },
  "alphalens": {
-  "tearsheets": 5,
-  "median_abs_ic_h8": 0.06579,
+  "tearsheets": 7,
+  "median_abs_ic_h8": 0.07265,
   "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen"
  },
- "cells_total": 5,
- "seconds": 1121.4
+ "cells_total": 7,
+ "seconds": 526.8
 }
