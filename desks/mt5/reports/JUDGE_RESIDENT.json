@@ -16,61 +16,67 @@
  "last_sweep_s": 10076.8,
  "uptime_s": 30148.5,
  "last_sweep_ended_utc": "2026-12-20T20:49:45+00:00",
- "heartbeat_utc": "2026-12-20T20:55:24+00:00",
+ "heartbeat_utc": "2026-12-20T21:04:54+00:00",
  "sweep_phase": {
   "pid": 18392,
   "sweep_started_utc": "2026-12-20T20:52:00+00:00",
   "phases": {},
   "phase": "plan",
   "phase_started_utc": "2026-12-20T20:52:00+00:00",
-  "plan_steps": {},
-  "plan_step": "lane_and_docket",
-  "plan_step_started_utc": "2026-12-20T20:52:00+00:00",
+  "plan_steps": {
+   "lane_and_docket": 582.9
+  },
+  "plan_step": "docket_grouping",
+  "plan_step_started_utc": "2026-12-20T21:01:43+00:00",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 17,
+     "samples": 61,
      "top": [
       {
-       "stack": "external_gauntlet.py:refill:4538 < external_gauntlet.py:iter_json_array:4572 < external_gauntlet.py:main:4672 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
-       "n": 5,
-       "share": 0.294
-      },
-      {
        "stack": "decoder.py:raw_decode:361 < external_gauntlet.py:iter_json_array:4568 < external_gauntlet.py:main:4672 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
+       "n": 14,
+       "share": 0.23
+      },
+      {
+       "stack": "external_gauntlet.py:refill:4538 < external_gauntlet.py:iter_json_array:4572 < external_gauntlet.py:main:4672 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
+       "n": 12,
+       "share": 0.197
+      },
+      {
+       "stack": "pit.py:<genexpr>:115 < pit.py:is_stamped:115 < external_gauntlet.py:main:4674 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
+       "n": 10,
+       "share": 0.164
+      },
+      {
+       "stack": "decoder.py:raw_decode:361 < external_gauntlet.py:iter_json_array:4568 < external_gauntlet.py:main:4727 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
+       "n": 3,
+       "share": 0.049
+      },
+      {
+       "stack": "encoder.py:iterencode:261 < encoder.py:encode:200 < __init__.py:dumps:238 < external_gauntlet.py:_group_cell:4604 < external_gauntlet.py:main:4681 < external_gauntlet.py:run_sharded:6690",
        "n": 2,
-       "share": 0.118
-      },
-      {
-       "stack": "job_lock.py:_median_free:870 < job_lock.py:exclusive_job:891 < contextlib.py:__enter__:141 < external_gauntlet.py:run_sharded:6679 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
-       "n": 2,
-       "share": 0.118
-      },
-      {
-       "stack": "__init__.py:open:776 < __init__.py:write_text:814 < job_lock.py:record_spec:146 < job_lock.py:exclusive_job:836 < contextlib.py:__enter__:141 < external_gauntlet.py:run_sharded:6684",
-       "n": 1,
-       "share": 0.059
-      },
-      {
-       "stack": "encoder.py:__init__:105 < __init__.py:dumps:234 < external_gauntlet.py:_group_cell:4604 < external_gauntlet.py:main:4681 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654",
-       "n": 1,
-       "share": 0.059
+       "share": 0.033
       }
      ],
      "process": {
-      "cpu_s": 50.8,
-      "page_faults": 2294734.0,
-      "read_bytes": 1701143828.0,
-      "write_bytes": 10738.0,
-      "sampled_s": 160.0,
-      "rss_mb_max": 2225.2,
-      "cpu_share_of_wall": 0.317
+      "cpu_s": 237.4,
+      "page_faults": 9131803.0,
+      "read_bytes": 6818051695.0,
+      "write_bytes": 78936.0,
+      "sampled_s": 600.0,
+      "rss_mb_max": 7917.6,
+      "cpu_share_of_wall": 0.396
      }
     }
    }
-  }
+  },
+  "plan_counts": {
+   "docket_rows": 3691027
+  },
+  "plan_last_marker": "Loaded 3691027 external survivors by streaming census"
  }
 }

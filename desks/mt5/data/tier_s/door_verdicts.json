@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T20:01:58.682710+00:00",
+ "generated_utc": "2026-12-20T21:03:19.871477+00:00",
  "rows": {
   "external.AUDCAD.clock_transition.p=1433ce0fd805045f": {
    "verdict": "CHALLENGED",
@@ -117932,6 +117932,61 @@
     "confidence": 0.9091,
     "sd": 0.083,
     "status": "UNMEASURED"
+   }
+  },
+  "external.AUDNZD.overnight_gap_decay.p=0ac2fe691f2124a7": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "overnight_gap_decay",
+   "theory": {
+    "n_oos": 9,
+    "confidence": 0.0364,
+    "sd": 0.0351,
+    "status": "UNMEASURED"
+   }
+  },
+  "external.AUDNZD.overnight_gap_decay.p=39e558e67cae7e71": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "overnight_gap_decay",
+   "theory": {
+    "n_oos": 9,
+    "confidence": 0.0364,
+    "sd": 0.0351,
+    "status": "UNMEASURED"
+   }
+  },
+  "external.AUDNZD.overnight_gap_decay.p=ae3bb06438ef8941": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "overnight_gap_decay",
+   "theory": {
+    "n_oos": 9,
+    "confidence": 0.0364,
+    "sd": 0.0351,
+    "status": "UNMEASURED"
+   }
+  },
+  "external.AUDNZD.overnight_gap_decay.p=d24eae55130596e8": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "overnight_gap_decay",
+   "theory": {
+    "n_oos": 9,
+    "confidence": 0.0364,
+    "sd": 0.0351,
+    "status": "UNMEASURED"
+   }
+  },
+  "external.AUDCHF@M15.formula.p=c2d01c800f163bce": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 16,
+    "confidence": 0.4211,
+    "sd": 0.0791,
+    "status": "CONTESTED"
    }
   }
  },
