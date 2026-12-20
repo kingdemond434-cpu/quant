@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:02:18.224763+00:00",
+ "generated_at": "2026-12-20T07:47:45.824720+00:00",
  "source": "signal_combiner",
  "status": "OK",
  "n_targets": 71,
@@ -45,59 +45,59 @@
   "top_configs": [
    {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 148.4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 2050,
-    "score": 0.7556,
+    "n": 2055,
+    "score": 0.80228,
     "g_inner_sum": -892.952373,
     "selected": 34
    },
    {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2050,
-    "score": 0.72863,
+    "n": 2055,
+    "score": 0.76853,
     "g_inner_sum": -795.568072,
     "selected": 28
    },
    {
-    "key": "{\"comb\": \"enet\", \"hold\": 12, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.03, \"m\": 1.5, \"tilt\": 0.0}",
-    "n": 2050,
-    "score": 0.62771,
-    "g_inner_sum": -720.760413,
-    "selected": 15
-   },
-   {
-    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 115.6, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2050,
-    "score": 0.60912,
-    "g_inner_sum": -919.254444,
-    "selected": 1
-   },
-   {
     "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2050,
-    "score": 0.59986,
+    "n": 2055,
+    "score": 0.76371,
     "g_inner_sum": -313.610599,
     "selected": 70
    },
    {
     "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 2050,
-    "score": 0.59151,
+    "n": 2055,
+    "score": 0.72318,
     "g_inner_sum": -2167.705338,
     "selected": 108
    },
    {
-    "key": "{\"comb\": \"equal\", \"hold\": 24, \"kmax\": 16, \"m\": 1.25, \"tilt\": 0.0}",
-    "n": 2050,
-    "score": 0.58744,
-    "g_inner_sum": -489.716838,
-    "selected": 18
+    "key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
+    "n": 2055,
+    "score": 0.69586,
+    "g_inner_sum": -290.256247,
+    "selected": 145
    },
    {
-    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 16, \"m\": 1.75, \"tilt\": 0.0}",
-    "n": 2050,
-    "score": 0.586,
-    "g_inner_sum": -649.197769,
-    "selected": 71
+    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 115.6, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 2055,
+    "score": 0.66236,
+    "g_inner_sum": -919.254444,
+    "selected": 1
+   },
+   {
+    "key": "{\"comb\": \"enet\", \"hold\": 12, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.03, \"m\": 1.5, \"tilt\": 0.0}",
+    "n": 2055,
+    "score": 0.65553,
+    "g_inner_sum": -720.760413,
+    "selected": 15
+   },
+   {
+    "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 2055,
+    "score": 0.64267,
+    "g_inner_sum": -57727.270525,
+    "selected": 46
    }
   ],
   "last_evolution": {
@@ -19814,11 +19814,11 @@
  "resident": {
   "pid": 19232,
   "started_at": "2026-12-20T04:42:09.515413+00:00",
-  "steps": 9,
+  "steps": 10,
   "proposed_this_process": 0,
   "priority": "BELOW_NORMAL",
   "duty": {
-   "busy_s": 8068.0,
+   "busy_s": 10780.2,
    "idle_s": 0.0,
    "duty_lifetime": 1.0,
    "duty_last_hour": 1.0,
