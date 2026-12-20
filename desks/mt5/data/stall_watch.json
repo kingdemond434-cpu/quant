@@ -1,68 +1,71 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
+                    "CPU UNMEASURED qquant_gates: process tree changed or was unreadable; no stall inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Gauntlet could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Shadow could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Hourly could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-MoatRecorder could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 746.7h old -- delivery is broken, the desk is not idle | unpushed local commits: 3836 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-20T08:53:09.9490994+01:00 SKIP: another state-sync pass held Global\\MT5-StateSync-v1 for the full 2 min; this pass yields",
-                    "STATE FLOW PAGED: BOX STATE METER SILENT (verdict changed; delivered 1 of  armed)",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 2.5h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 749.3h old -- delivery is broken, the desk is not idle"
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 4.8h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 751.6h old -- delivery is broken, the desk is not idle"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "qquant_gates.tree2.828":  {
-                                                 "cpu":  7.578125,
-                                                 "at":  "2026-12-20T11:20:06.7338101+01:00"
-                                             },
-                  "shadow_cycle.tree2.14832":  {
-                                                   "cpu":  96.140625,
-                                                   "at":  "2026-12-20T11:20:06.7338101+01:00"
+                  "shadow_cycle.tree2.21128":  {
+                                                   "cpu":  80.3125,
+                                                   "at":  "2026-12-20T13:34:01.0458411+01:00"
                                                }
               },
     "alerts_line":  null,
-    "free_gb":  253,
+    "free_gb":  247.8,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  13105,
+                   "free_phys_mb":  28354,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  3872,
+                                          "pid":  7536,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  16272,
-                                          "rss_mb":  15062
+                                          "commit_mb":  9680,
+                                          "rss_mb":  8515
                                       },
                                       {
-                                          "pid":  4376,
-                                          "name":  "merge_hypotheses.py",
-                                          "commit_mb":  10491,
-                                          "rss_mb":  9449
-                                      },
-                                      {
-                                          "pid":  4044,
-                                          "name":  "miner_candidate_compiler.py",
-                                          "commit_mb":  9640,
-                                          "rss_mb":  8240
-                                      },
-                                      {
-                                          "pid":  34780,
-                                          "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  9087,
-                                          "rss_mb":  8999
-                                      },
-                                      {
-                                          "pid":  38904,
+                                          "pid":  16816,
                                           "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  9033,
-                                          "rss_mb":  7958
+                                          "commit_mb":  9198,
+                                          "rss_mb":  8063
                                       },
                                       {
-                                          "pid":  12792,
-                                          "name":  "swarm_producer.py",
-                                          "commit_mb":  5751,
-                                          "rss_mb":  128
+                                          "pid":  29908,
+                                          "name":  "prop_challenge_allocator.py",
+                                          "commit_mb":  5895,
+                                          "rss_mb":  5550
+                                      },
+                                      {
+                                          "pid":  11140,
+                                          "name":  "miner_candidate_compiler.py",
+                                          "commit_mb":  4890,
+                                          "rss_mb":  4358
+                                      },
+                                      {
+                                          "pid":  25180,
+                                          "name":  "session_variant_remap.py",
+                                          "commit_mb":  4112,
+                                          "rss_mb":  3581
+                                      },
+                                      {
+                                          "pid":  21308,
+                                          "name":  "forest_runner.py",
+                                          "commit_mb":  3696,
+                                          "rss_mb":  2943
                                       }
                                   ],
-                   "free_commit_mb":  52666
+                   "free_commit_mb":  99735
                },
     "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-20T10:26:50.2683290Z"
+    "checked_at":  "2026-12-20T12:43:21.4595300Z"
 }
