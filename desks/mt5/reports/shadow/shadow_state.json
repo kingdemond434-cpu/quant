@@ -2337,7 +2337,7 @@
       "at": "2026-12-20T05:04:20+00:00"
     }
   },
-  "updated_at": "2026-12-20T07:19:39+00:00",
+  "updated_at": "2026-12-20T07:34:51+00:00",
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=128_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
     "cum_r": 0.0,
@@ -3628,102 +3628,104 @@
     }
   },
   "engine_pass": {
-    "started_at": "2026-12-20T07:10:56+00:00",
-    "rows_reached": 182,
-    "rows": 8495,
+    "started_at": "2026-12-20T07:30:45+00:00",
+    "rows_reached": 146,
+    "rows": 8505,
     "complete": false,
     "profile": {
-      "seconds": 553.4,
-      "rows_timed": 182,
+      "seconds": 271.9,
+      "rows_timed": 146,
       "phase_seconds": {
-        "backtest": 2.0,
-        "fetch": 3.6,
-        "resolve": 14.2,
-        "signals": 46.3
+        "backtest": 0.8,
+        "fetch": 5.7,
+        "resolve": 7.1,
+        "signals": 29.3
       },
       "phase_calls": {
-        "backtest": 38,
-        "fetch": 3,
-        "resolve": 182,
-        "signals": 182
+        "backtest": 56,
+        "fetch": 10,
+        "resolve": 146,
+        "signals": 146
       },
       "reused": {},
       "family_seconds": {
-        "formula": 350.8,
-        "cross_asset_residual": 131.8,
-        "joint_genome": 16.2,
-        "lead_lag": 6.2,
-        "entry_conditioned": 4.8,
-        "ensemble": 4.6,
-        "clock_transition": 3.3,
-        "overnight_gap_decay": 1.0,
-        "triangle": 0.8
+        "formula": 172.0,
+        "clock_transition": 13.6,
+        "cross_asset_residual": 13.0,
+        "overnight_gap_decay": 11.7,
+        "triangle": 9.9,
+        "spread_state": 5.0,
+        "lead_lag": 4.7,
+        "entry_conditioned": 3.1,
+        "rule_builder": 0.5,
+        "monday_gap": 0.4,
+        "mass_screen_clock": 0.1
       },
       "chart_seconds": {
-        "M15": 342.6,
-        "H1": 115.9,
-        "M30": 61.0
+        "H1": 136.9,
+        "M15": 86.4,
+        "M30": 10.5
       },
       "slowest_rows": [
         {
-          "key": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=72",
-          "seconds": 38.78
+          "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 10.64
         },
         {
-          "key": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=6_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 24.82
+          "key": "CADCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'EURUSD', 'EURGBP', 'AUDUSD', 'USDSGD']_lookback=240_session=asia_side_mode=revert_ttl_bars=32",
+          "seconds": 8.29
         },
         {
-          "key": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=8",
-          "seconds": 13.05
+          "key": "CHFJPY.triangle.continuous@M30#conditioner=alt:cz_season_CHFJPY:season_pct:gt:0.5_leg_b_symbol=USDCHF_leg_c_symbol=USDJPY_representation=seasonality_session=asia_sign_b=-1_sign_c=1",
+          "seconds": 7.79
         },
         {
-          "key": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', 'spread', 240], 48]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 11.6
+          "key": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 6.41
         },
         {
-          "key": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 10.08
+          "key": "CADCHF.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+          "seconds": 5.25
         },
         {
-          "key": "AUDCHF.cross_asset_residual.asia@M15#factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_session=asia_side_mode=revert_ttl_bars=48",
-          "seconds": 9.72
+          "key": "CADCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'LTCUSD', 'BTCUSD', 'EURUSD', 'EURGBP', 'AUDUSD', 'USDSGD']_lookback=240_session=asia_side_mode=revert_ttl_bars=32",
+          "seconds": 4.69
         },
         {
-          "key": "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 9.65
+          "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['ts_backfill', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 4.4
         },
         {
-          "key": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 8.1
+          "key": "XAUAUD.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_side=1_stamp_hour=1",
+          "seconds": 3.97
         },
         {
-          "key": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=64",
-          "seconds": 7.49
+          "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 3.5
         },
         {
-          "key": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=9",
-          "seconds": 7.16
+          "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 3.29
         },
         {
-          "key": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 6.83
+          "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+          "seconds": 3.27
         },
         {
-          "key": "AUDCHF.cross_asset_residual.asia@M15#factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_session=asia_side_mode=revert_ttl_bars=96",
-          "seconds": 6.3
+          "key": "XAUAUD.spread_state.continuous@M15#conditioner=alt:cz_season_XAUAUD:season_pct:gt:0.5_session=ny",
+          "seconds": 3.1
         },
         {
-          "key": "AUDCHF.lead_lag.asia#conditioner=alt:fred_ust:y_DGS10_pct:gt:0.5_direction=opposite_driver_symbol=GBPNOK_hold_bars=2_lag=2_session=asia",
-          "seconds": 6.23
+          "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 3.08
         },
         {
-          "key": "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=36",
-          "seconds": 6.16
+          "key": "AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_regime=low_vol_representation=macro",
+          "seconds": 3.0
         },
         {
-          "key": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', 'spread', 240], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 6.12
+          "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 2.93
         }
       ]
     }
@@ -10795,7 +10797,7 @@
       "at": "2026-12-18T21:58:22+00:00"
     }
   },
-  "configured_sleeves": 8495,
+  "configured_sleeves": 8505,
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
     "cum_r": 0.0,
@@ -16079,12 +16081,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:31:49+00:00",
-    "last_attempt_at": "2026-12-19T05:31:49+00:00",
+    "last_error_at": "2026-12-20T07:33:16+00:00",
+    "last_attempt_at": "2026-12-20T07:33:16+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:31:49+00:00"
+      "at": "2026-12-20T07:33:16+00:00"
     }
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 5]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -18338,12 +18340,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:39:14+00:00",
-    "last_attempt_at": "2026-12-19T05:39:14+00:00",
+    "last_error_at": "2026-12-20T07:34:11+00:00",
+    "last_attempt_at": "2026-12-20T07:34:11+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:39:14+00:00"
+      "at": "2026-12-20T07:34:11+00:00"
     }
   },
   "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0": {
@@ -19469,12 +19471,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:25:16+00:00",
-    "last_attempt_at": "2026-12-19T05:25:16+00:00",
+    "last_error_at": "2026-12-20T07:32:49+00:00",
+    "last_attempt_at": "2026-12-20T07:32:49+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:25:16+00:00"
+      "at": "2026-12-20T07:32:49+00:00"
     }
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', 'activity']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -20885,12 +20887,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:31:34+00:00",
-    "last_attempt_at": "2026-12-19T05:31:34+00:00",
+    "last_error_at": "2026-12-20T07:32:59+00:00",
+    "last_attempt_at": "2026-12-20T07:32:59+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:31:34+00:00"
+      "at": "2026-12-20T07:32:59+00:00"
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -26416,12 +26418,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:46:17+00:00",
-    "last_attempt_at": "2026-12-19T05:46:17+00:00",
+    "last_error_at": "2026-12-20T07:34:50+00:00",
+    "last_attempt_at": "2026-12-20T07:34:50+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:46:17+00:00"
+      "at": "2026-12-20T07:34:50+00:00"
     }
   },
   "GBPCHF.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=ny_open_stamp_hour=1": {
@@ -32193,12 +32195,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:49:27+00:00",
-    "last_attempt_at": "2026-12-19T01:49:27+00:00",
+    "last_error_at": "2026-12-20T07:32:06+00:00",
+    "last_attempt_at": "2026-12-20T07:32:06+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:49:27+00:00"
+      "at": "2026-12-20T07:32:06+00:00"
     }
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -32620,7 +32622,6 @@
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "certificate_test_id": "external.AUDCHF@M30.formula.p=208e02199e372d3f",
     "certificate_test_ids": [
       "external.AUDCHF@M30.formula.p=208e02199e372d3f"
@@ -32629,12 +32630,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T03:37:56+00:00",
-    "last_attempt_at": "2026-12-19T03:37:56+00:00",
+    "last_error_at": "2026-12-20T07:20:08+00:00",
+    "last_attempt_at": "2026-12-20T07:20:08+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T03:37:56+00:00"
+      "at": "2026-12-20T07:20:08+00:00"
     }
   },
   "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=1_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0": {
@@ -41520,12 +41521,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:39:13+00:00",
-    "last_attempt_at": "2026-12-19T05:39:13+00:00",
+    "last_error_at": "2026-12-20T07:34:08+00:00",
+    "last_attempt_at": "2026-12-20T07:34:08+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:39:13+00:00"
+      "at": "2026-12-20T07:34:08+00:00"
     }
   },
   "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -46226,7 +46227,6 @@
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "certificate_test_id": "external.AUDCHF@M30.formula.p=221a0d102312ec32",
     "certificate_test_ids": [
       "external.AUDCHF@M30.formula.p=221a0d102312ec32"
@@ -46235,12 +46235,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T03:38:14+00:00",
-    "last_attempt_at": "2026-12-19T03:38:14+00:00",
+    "last_error_at": "2026-12-20T07:20:53+00:00",
+    "last_attempt_at": "2026-12-20T07:20:53+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T03:38:14+00:00"
+      "at": "2026-12-20T07:20:53+00:00"
     }
   },
   "EURGBP.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -53343,12 +53343,12 @@
     "days_active": 0,
     "n_historical": 44,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_clock_transition_asia#conditioner=alt:cz_season_CADCHF:season_pct:gt:0_5_label=tokyo_open_session=asia_side=1_stamp_hour=0.json'",
-    "last_error_at": "2026-12-19T01:42:23+00:00",
-    "last_attempt_at": "2026-12-19T01:42:23+00:00",
+    "last_error_at": "2026-12-20T07:31:30+00:00",
+    "last_attempt_at": "2026-12-20T07:31:30+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_clock_transition_asia#conditioner=alt:cz_season_CADCHF:season_pct:gt:0_5_label=tokyo_open_session=asia_side=1_stamp_hour=0.json'",
-      "at": "2026-12-19T01:42:23+00:00"
+      "at": "2026-12-20T07:31:30+00:00"
     }
   },
   "GBPCAD.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1": {
@@ -53546,12 +53546,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:45:56+00:00",
-    "last_attempt_at": "2026-12-19T05:45:56+00:00",
+    "last_error_at": "2026-12-20T07:34:36+00:00",
+    "last_attempt_at": "2026-12-20T07:34:36+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:45:56+00:00"
+      "at": "2026-12-20T07:34:36+00:00"
     }
   },
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -62496,12 +62496,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:49:51+00:00",
-    "last_attempt_at": "2026-12-19T01:49:51+00:00",
+    "last_error_at": "2026-12-20T07:32:17+00:00",
+    "last_attempt_at": "2026-12-20T07:32:17+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:49:51+00:00"
+      "at": "2026-12-20T07:32:17+00:00"
     }
   },
   "GBPCHF.overnight_gap_decay.asia#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_regime=high_vol_representation=macro_session=asia": {
@@ -62805,12 +62805,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:25:27+00:00",
-    "last_attempt_at": "2026-12-19T05:25:27+00:00",
+    "last_error_at": "2026-12-20T07:32:56+00:00",
+    "last_attempt_at": "2026-12-20T07:32:56+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:25:27+00:00"
+      "at": "2026-12-20T07:32:56+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -66942,12 +66942,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:31:56+00:00",
-    "last_attempt_at": "2026-12-19T05:31:56+00:00",
+    "last_error_at": "2026-12-20T07:33:23+00:00",
+    "last_attempt_at": "2026-12-20T07:33:23+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:31:56+00:00"
+      "at": "2026-12-20T07:33:23+00:00"
     }
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 2], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -72078,12 +72078,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:49:43+00:00",
-    "last_attempt_at": "2026-12-19T01:49:43+00:00",
+    "last_error_at": "2026-12-20T07:32:11+00:00",
+    "last_attempt_at": "2026-12-20T07:32:11+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:49:43+00:00"
+      "at": "2026-12-20T07:32:11+00:00"
     }
   },
   "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -73244,12 +73244,12 @@
     "days_active": 0,
     "n_historical": 26,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:cz_event_EU:intensity_pct:gt:0_5_regime=high_vol_session=asia.json'",
-    "last_error_at": "2026-12-19T05:32:58+00:00",
-    "last_attempt_at": "2026-12-19T05:32:58+00:00",
+    "last_error_at": "2026-12-20T07:33:28+00:00",
+    "last_attempt_at": "2026-12-20T07:33:28+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:cz_event_EU:intensity_pct:gt:0_5_regime=high_vol_session=asia.json'",
-      "at": "2026-12-19T05:32:58+00:00"
+      "at": "2026-12-20T07:33:28+00:00"
     }
   },
   "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -75170,12 +75170,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:31:43+00:00",
-    "last_attempt_at": "2026-12-19T05:31:43+00:00",
+    "last_error_at": "2026-12-20T07:33:13+00:00",
+    "last_attempt_at": "2026-12-20T07:33:13+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:31:43+00:00"
+      "at": "2026-12-20T07:33:13+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -75336,12 +75336,12 @@
     "days_active": 0,
     "n_historical": 36,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_spread_state_asia#conditioner=alt:cz_season_GBPJPY:season_pct:gt:0_5_representation=seasonality_session=asia.json'",
-    "last_error_at": "2026-12-19T05:33:45+00:00",
-    "last_attempt_at": "2026-12-19T05:33:45+00:00",
+    "last_error_at": "2026-12-20T07:33:31+00:00",
+    "last_attempt_at": "2026-12-20T07:33:31+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_spread_state_asia#conditioner=alt:cz_season_GBPJPY:season_pct:gt:0_5_representation=seasonality_session=asia.json'",
-      "at": "2026-12-19T05:33:45+00:00"
+      "at": "2026-12-20T07:33:31+00:00"
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -78567,12 +78567,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:50:47+00:00",
-    "last_attempt_at": "2026-12-19T01:50:47+00:00",
+    "last_error_at": "2026-12-20T07:32:43+00:00",
+    "last_attempt_at": "2026-12-20T07:32:43+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:50:47+00:00"
+      "at": "2026-12-20T07:32:43+00:00"
     }
   },
   "EURCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1": {
@@ -81302,12 +81302,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:31:50+00:00",
-    "last_attempt_at": "2026-12-19T05:31:50+00:00",
+    "last_error_at": "2026-12-20T07:33:18+00:00",
+    "last_attempt_at": "2026-12-20T07:33:18+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:31:50+00:00"
+      "at": "2026-12-20T07:33:18+00:00"
     }
   },
   "NZDCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=afternoon_stamp_hour=1": {
@@ -84926,12 +84926,12 @@
     "spread_pts_charged": 4.0,
     "n_historical": 49,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_clock_transition_asia#conditioner=alt:cot_cad:legacy_noncomm_net_oi_pct:gt:0_5_label=tokyo_open_regime=high_vol_side=1_stamp_hour=0.json'",
-    "last_error_at": "2026-12-19T01:41:50+00:00",
-    "last_attempt_at": "2026-12-19T01:41:50+00:00",
+    "last_error_at": "2026-12-20T07:31:29+00:00",
+    "last_attempt_at": "2026-12-20T07:31:29+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_clock_transition_asia#conditioner=alt:cot_cad:legacy_noncomm_net_oi_pct:gt:0_5_label=tokyo_open_regime=high_vol_side=1_stamp_hour=0.json'",
-      "at": "2026-12-19T01:41:50+00:00"
+      "at": "2026-12-20T07:31:29+00:00"
     }
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -85284,12 +85284,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:50:11+00:00",
-    "last_attempt_at": "2026-12-19T01:50:11+00:00",
+    "last_error_at": "2026-12-20T07:32:23+00:00",
+    "last_attempt_at": "2026-12-20T07:32:23+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:50:11+00:00"
+      "at": "2026-12-20T07:32:23+00:00"
     }
   },
   "EURGBP.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=ny_open_stamp_hour=1": {
@@ -87257,12 +87257,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:34:46+00:00",
-    "last_attempt_at": "2026-12-19T05:34:46+00:00",
+    "last_error_at": "2026-12-20T07:33:42+00:00",
+    "last_attempt_at": "2026-12-20T07:33:42+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:34:46+00:00"
+      "at": "2026-12-20T07:33:42+00:00"
     }
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -89551,12 +89551,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:40:08+00:00",
-    "last_attempt_at": "2026-12-19T05:40:08+00:00",
+    "last_error_at": "2026-12-20T07:34:32+00:00",
+    "last_attempt_at": "2026-12-20T07:34:32+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:40:08+00:00"
+      "at": "2026-12-20T07:34:32+00:00"
     }
   },
   "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -91196,12 +91196,11 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-18T22:11:24+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
+    "evidence_note": "0 forward observation(s) since the clock froze; 90 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.XAUAUD.clock_transition.p=1643f3e9d2469866",
     "certificate_test_ids": [
       "external.XAUAUD.clock_transition.p=1643f3e9d2469866",
@@ -91211,18 +91210,49 @@
       "external.XAUAUD.clock_transition.p=bd9b09a5b8ef5c68"
     ],
     "forward_start": "2026-12-18T22:24:26.526828+00:00",
-    "last_attempt_at": "2026-12-19T01:57:00.656323+00:00",
-    "last_error": "no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "XAUAUD",
-      "timeframe": "H1"
-    },
-    "bar_file_present": true,
+    "last_attempt_at": "2026-12-20T07:31:27+00:00",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-19T01:57:00+00:00"
-    }
+      "status": "MEASURED",
+      "at": "2026-12-20T07:31:27+00:00"
+    },
+    "spread_basis": "pooled_median",
+    "spread_pts_charged": null,
+    "n_historical": 90,
+    "ledger_append": {
+      "mode": "append",
+      "kept": 85,
+      "appended": 5,
+      "drift": 0,
+      "drift_fields": {},
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "broker_offset_h": 0.0,
+    "sleeve_id": "f6d91d8b2e7e31584979",
+    "last_error_seen_at": null,
+    "last_error_cleared": "no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "exp_r": 0.0,
+    "sum_r2": 0.0,
+    "r_tail": [],
+    "entry_hours": {},
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "days_active": 1,
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 0,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 0/20 trades",
+    "promoted_instant": true
   },
   "GBPNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0": {
     "n": 0,
@@ -93791,12 +93821,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:44:45+00:00",
-    "last_attempt_at": "2026-12-19T01:44:45+00:00",
+    "last_error_at": "2026-12-20T07:31:32+00:00",
+    "last_attempt_at": "2026-12-20T07:31:32+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:44:45+00:00"
+      "at": "2026-12-20T07:31:32+00:00"
     }
   },
   "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['ts_backfill', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -96222,12 +96252,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:39:16+00:00",
-    "last_attempt_at": "2026-12-19T05:39:16+00:00",
+    "last_error_at": "2026-12-20T07:34:14+00:00",
+    "last_attempt_at": "2026-12-20T07:34:14+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:39:16+00:00"
+      "at": "2026-12-20T07:34:14+00:00"
     }
   },
   "EURGBP.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -98106,7 +98136,6 @@
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "certificate_test_id": "external.AUDCHF@M30.formula.p=30fc395d796fcb19",
     "certificate_test_ids": [
       "external.AUDCHF@M30.formula.p=30fc395d796fcb19"
@@ -98114,13 +98143,13 @@
     "forward_start": "2026-12-18T22:24:26.527170+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "last_error": "ValueError: AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=16_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0: cannot restart terminal registry status IDENTITY_BROKEN",
-    "last_error_at": "2026-12-19T03:37:39+00:00",
-    "last_attempt_at": "2026-12-19T03:37:39+00:00",
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-20T07:19:47+00:00",
+    "last_attempt_at": "2026-12-20T07:19:47+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "ValueError: AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=16_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0: cannot restart terminal registry status IDENTITY_BROKEN",
-      "at": "2026-12-19T03:37:39+00:00"
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-20T07:19:47+00:00"
     }
   },
   "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -99134,12 +99163,12 @@
     "days_active": 0,
     "n_historical": 20,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:cot_msci_eafe:legacy_noncomm_net_oi_pct:gt:0_5_regime=low_vol_session=asia.json'",
-    "last_error_at": "2026-12-19T05:32:20+00:00",
-    "last_attempt_at": "2026-12-19T05:32:20+00:00",
+    "last_error_at": "2026-12-20T07:33:28+00:00",
+    "last_attempt_at": "2026-12-20T07:33:28+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:cot_msci_eafe:legacy_noncomm_net_oi_pct:gt:0_5_regime=low_vol_session=asia.json'",
-      "at": "2026-12-19T05:32:20+00:00"
+      "at": "2026-12-20T07:33:28+00:00"
     }
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -101327,12 +101356,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:47:47+00:00",
-    "last_attempt_at": "2026-12-19T01:47:47+00:00",
+    "last_error_at": "2026-12-20T07:31:34+00:00",
+    "last_attempt_at": "2026-12-20T07:31:34+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:47:47+00:00"
+      "at": "2026-12-20T07:31:34+00:00"
     }
   },
   "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -102372,7 +102401,6 @@
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "certificate_test_id": "external.AUDCHF@M30.formula.p=27ef68972f07113c",
     "certificate_test_ids": [
       "external.AUDCHF@M30.formula.p=27ef68972f07113c"
@@ -102380,13 +102408,13 @@
     "forward_start": "2026-12-18T22:24:26.527419+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "last_error": "ValueError: AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0: cannot restart terminal registry status IDENTITY_BROKEN",
-    "last_error_at": "2026-12-19T03:38:05+00:00",
-    "last_attempt_at": "2026-12-19T03:38:05+00:00",
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-20T07:20:34+00:00",
+    "last_attempt_at": "2026-12-20T07:20:34+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "ValueError: AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0: cannot restart terminal registry status IDENTITY_BROKEN",
-      "at": "2026-12-19T03:38:05+00:00"
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-20T07:20:34+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0": {
@@ -104694,12 +104722,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:31:40+00:00",
-    "last_attempt_at": "2026-12-19T05:31:40+00:00",
+    "last_error_at": "2026-12-20T07:33:10+00:00",
+    "last_attempt_at": "2026-12-20T07:33:10+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:31:40+00:00"
+      "at": "2026-12-20T07:33:10+00:00"
     }
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -107398,12 +107426,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:25:11+00:00",
-    "last_attempt_at": "2026-12-19T05:25:11+00:00",
+    "last_error_at": "2026-12-20T07:32:48+00:00",
+    "last_attempt_at": "2026-12-20T07:32:48+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:25:11+00:00"
+      "at": "2026-12-20T07:32:48+00:00"
     }
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 24]_hold_bars=1_norm=240_regime=low_vol_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -112535,12 +112563,12 @@
     "spread_basis": "fill_hour_00",
     "spread_pts_charged": 57.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:37:32+00:00",
-    "last_attempt_at": "2026-12-19T05:37:32+00:00",
+    "last_error_at": "2026-12-20T07:33:55+00:00",
+    "last_attempt_at": "2026-12-20T07:33:55+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:37:32+00:00"
+      "at": "2026-12-20T07:33:55+00:00"
     }
   },
   "NZDCAD.clock_transition.asia@M15#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_stamp_hour=1": {
@@ -114022,12 +114050,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:49:54+00:00",
-    "last_attempt_at": "2026-12-19T01:49:54+00:00",
+    "last_error_at": "2026-12-20T07:32:18+00:00",
+    "last_attempt_at": "2026-12-20T07:32:18+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:49:54+00:00"
+      "at": "2026-12-20T07:32:18+00:00"
     }
   },
   "AUDCHF.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_label=broker_rollover_stamp_hour=0": {
@@ -117320,12 +117348,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:39:31+00:00",
-    "last_attempt_at": "2026-12-19T05:39:31+00:00",
+    "last_error_at": "2026-12-20T07:34:20+00:00",
+    "last_attempt_at": "2026-12-20T07:34:20+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:39:31+00:00"
+      "at": "2026-12-20T07:34:20+00:00"
     }
   },
   "EURCAD.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
@@ -125886,12 +125914,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:39:42+00:00",
-    "last_attempt_at": "2026-12-19T05:39:42+00:00",
+    "last_error_at": "2026-12-20T07:34:25+00:00",
+    "last_attempt_at": "2026-12-20T07:34:25+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:39:42+00:00"
+      "at": "2026-12-20T07:34:25+00:00"
     }
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -130535,29 +130563,59 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-18T22:11:24+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
+    "evidence_note": "0 forward observation(s) since the clock froze; 15 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.XAUAUD.clock_transition.p=13e5f168c6564f1d",
     "certificate_test_ids": [
       "external.XAUAUD.clock_transition.p=13e5f168c6564f1d"
     ],
     "forward_start": "2026-12-18T22:24:26.529111+00:00",
-    "last_attempt_at": "2026-12-19T01:57:00.655537+00:00",
-    "last_error": "no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "XAUAUD",
-      "timeframe": "H1"
-    },
-    "bar_file_present": true,
+    "last_attempt_at": "2026-12-20T07:31:23+00:00",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-19T01:57:00+00:00"
-    }
+      "status": "MEASURED",
+      "at": "2026-12-20T07:31:23+00:00"
+    },
+    "spread_basis": "pooled_median",
+    "spread_pts_charged": null,
+    "n_historical": 15,
+    "ledger_append": {
+      "mode": "append",
+      "kept": 15,
+      "appended": 0,
+      "drift": 0,
+      "drift_fields": {},
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "broker_offset_h": 0.0,
+    "sleeve_id": "96def59dd48e5703ed00",
+    "last_error_seen_at": null,
+    "last_error_cleared": "no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "exp_r": 0.0,
+    "sum_r2": 0.0,
+    "r_tail": [],
+    "entry_hours": {},
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "days_active": 1,
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 0,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 0/20 trades",
+    "promoted_instant": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -130915,12 +130973,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:48:05+00:00",
-    "last_attempt_at": "2026-12-19T01:48:05+00:00",
+    "last_error_at": "2026-12-20T07:31:42+00:00",
+    "last_attempt_at": "2026-12-20T07:31:42+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:48:05+00:00"
+      "at": "2026-12-20T07:31:42+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -139521,12 +139579,12 @@
     "spread_pts_charged": 4.0,
     "n_historical": 5,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0_5_regime=high_vol_representation=macro.json'",
-    "last_error_at": "2026-12-19T05:33:11+00:00",
-    "last_attempt_at": "2026-12-19T05:33:11+00:00",
+    "last_error_at": "2026-12-20T07:33:29+00:00",
+    "last_attempt_at": "2026-12-20T07:33:29+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0_5_regime=high_vol_representation=macro.json'",
-      "at": "2026-12-19T05:33:11+00:00"
+      "at": "2026-12-20T07:33:29+00:00"
     }
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -141154,12 +141212,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:50:07+00:00",
-    "last_attempt_at": "2026-12-19T01:50:07+00:00",
+    "last_error_at": "2026-12-20T07:32:21+00:00",
+    "last_attempt_at": "2026-12-20T07:32:21+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:50:07+00:00"
+      "at": "2026-12-20T07:32:21+00:00"
     }
   },
   "EURCHF.entry_conditioned.asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_regime=high_vol_symbol=NZDSGD": {
@@ -143362,12 +143420,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:39:41+00:00",
-    "last_attempt_at": "2026-12-19T05:39:41+00:00",
+    "last_error_at": "2026-12-20T07:34:24+00:00",
+    "last_attempt_at": "2026-12-20T07:34:24+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:39:41+00:00"
+      "at": "2026-12-20T07:34:24+00:00"
     }
   },
   "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0": {
@@ -145862,12 +145920,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T03:37:59+00:00",
-    "last_attempt_at": "2026-12-19T03:37:59+00:00",
+    "last_error_at": "2026-12-20T07:20:12+00:00",
+    "last_attempt_at": "2026-12-20T07:20:12+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T03:37:59+00:00"
+      "at": "2026-12-20T07:20:12+00:00"
     }
   },
   "GBPCAD.clock_transition.asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1": {
@@ -149100,12 +149158,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:31:39+00:00",
-    "last_attempt_at": "2026-12-19T05:31:39+00:00",
+    "last_error_at": "2026-12-20T07:33:08+00:00",
+    "last_attempt_at": "2026-12-20T07:33:08+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:31:39+00:00"
+      "at": "2026-12-20T07:33:08+00:00"
     }
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -154269,12 +154327,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T03:37:49+00:00",
-    "last_attempt_at": "2026-12-19T03:37:49+00:00",
+    "last_error_at": "2026-12-20T07:20:00+00:00",
+    "last_attempt_at": "2026-12-20T07:20:00+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T03:37:49+00:00"
+      "at": "2026-12-20T07:20:00+00:00"
     }
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=6_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -162323,12 +162381,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:50:27+00:00",
-    "last_attempt_at": "2026-12-19T01:50:27+00:00",
+    "last_error_at": "2026-12-20T07:32:36+00:00",
+    "last_attempt_at": "2026-12-20T07:32:36+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:50:27+00:00"
+      "at": "2026-12-20T07:32:36+00:00"
     }
   },
   "AUDJPY.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
@@ -164856,12 +164914,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:49:37+00:00",
-    "last_attempt_at": "2026-12-19T01:49:37+00:00",
+    "last_error_at": "2026-12-20T07:32:10+00:00",
+    "last_attempt_at": "2026-12-20T07:32:10+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:49:37+00:00"
+      "at": "2026-12-20T07:32:10+00:00"
     }
   },
   "GBPCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_session=london_am_stop_atr=2.5_thr=0.0_weekday=0": {
@@ -166374,12 +166432,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:31:37+00:00",
-    "last_attempt_at": "2026-12-19T05:31:37+00:00",
+    "last_error_at": "2026-12-20T07:33:07+00:00",
+    "last_attempt_at": "2026-12-20T07:33:07+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:31:37+00:00"
+      "at": "2026-12-20T07:33:07+00:00"
     }
   },
   "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -168053,12 +168111,12 @@
     "spread_pts_charged": 4.0,
     "n_historical": 76,
     "last_error": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_entry_conditioned_asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#hde5f3a2fe18d4fd6.json\"",
-    "last_error_at": "2026-12-19T05:38:59+00:00",
-    "last_attempt_at": "2026-12-19T05:38:59+00:00",
+    "last_error_at": "2026-12-20T07:33:58+00:00",
+    "last_attempt_at": "2026-12-20T07:33:58+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_entry_conditioned_asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#hde5f3a2fe18d4fd6.json\"",
-      "at": "2026-12-19T05:38:59+00:00"
+      "at": "2026-12-20T07:33:58+00:00"
     }
   },
   "NZDCAD.entry_conditioned.asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_regime=low_vol_session=asia_symbol=GBPJPY": {
@@ -168422,12 +168480,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:46:11+00:00",
-    "last_attempt_at": "2026-12-19T05:46:11+00:00",
+    "last_error_at": "2026-12-20T07:34:47+00:00",
+    "last_attempt_at": "2026-12-20T07:34:47+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:46:11+00:00"
+      "at": "2026-12-20T07:34:47+00:00"
     }
   },
   "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=12_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -170225,12 +170283,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T03:38:12+00:00",
-    "last_attempt_at": "2026-12-19T03:38:12+00:00",
+    "last_error_at": "2026-12-20T07:20:41+00:00",
+    "last_attempt_at": "2026-12-20T07:20:41+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T03:38:12+00:00"
+      "at": "2026-12-20T07:20:41+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -171298,12 +171356,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:25:29+00:00",
-    "last_attempt_at": "2026-12-19T05:25:29+00:00",
+    "last_error_at": "2026-12-20T07:32:57+00:00",
+    "last_attempt_at": "2026-12-20T07:32:57+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:25:29+00:00"
+      "at": "2026-12-20T07:32:57+00:00"
     }
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -175142,12 +175200,12 @@
     "days_active": 0,
     "n_historical": 65,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_spread_state_asia#conditioner=alt:fred_ust:y_DGS10_pct:gt:0_5_session=asia.json'",
-    "last_error_at": "2026-12-19T05:33:50+00:00",
-    "last_attempt_at": "2026-12-19T05:33:50+00:00",
+    "last_error_at": "2026-12-20T07:33:32+00:00",
+    "last_attempt_at": "2026-12-20T07:33:32+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_spread_state_asia#conditioner=alt:fred_ust:y_DGS10_pct:gt:0_5_session=asia.json'",
-      "at": "2026-12-19T05:33:50+00:00"
+      "at": "2026-12-20T07:33:32+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 2], 3]]_hold_bars=1_norm=240_regime=low_vol_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -179082,12 +179140,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:50:25+00:00",
-    "last_attempt_at": "2026-12-19T01:50:25+00:00",
+    "last_error_at": "2026-12-20T07:32:32+00:00",
+    "last_attempt_at": "2026-12-20T07:32:32+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:50:25+00:00"
+      "at": "2026-12-20T07:32:32+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -183883,12 +183941,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:31:45+00:00",
-    "last_attempt_at": "2026-12-19T05:31:45+00:00",
+    "last_error_at": "2026-12-20T07:33:15+00:00",
+    "last_attempt_at": "2026-12-20T07:33:15+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:31:45+00:00"
+      "at": "2026-12-20T07:33:15+00:00"
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -187154,12 +187212,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:31:42+00:00",
-    "last_attempt_at": "2026-12-19T05:31:42+00:00",
+    "last_error_at": "2026-12-20T07:33:12+00:00",
+    "last_attempt_at": "2026-12-20T07:33:12+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:31:42+00:00"
+      "at": "2026-12-20T07:33:12+00:00"
     }
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -194303,7 +194361,6 @@
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "certificate_test_id": "external.AUDCHF@M30.formula.p=2b6e58199038b6de",
     "certificate_test_ids": [
       "external.AUDCHF@M30.formula.p=2b6e58199038b6de"
@@ -194311,13 +194368,13 @@
     "forward_start": "2026-12-18T22:24:26.534024+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "last_error": "ValueError: AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0: cannot restart terminal registry status IDENTITY_BROKEN",
-    "last_error_at": "2026-12-19T03:38:15+00:00",
-    "last_attempt_at": "2026-12-19T03:38:15+00:00",
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-20T07:21:01+00:00",
+    "last_attempt_at": "2026-12-20T07:21:01+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "ValueError: AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0: cannot restart terminal registry status IDENTITY_BROKEN",
-      "at": "2026-12-19T03:38:15+00:00"
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-20T07:21:01+00:00"
     }
   },
   "NZDCAD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21": {
@@ -194852,12 +194909,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:46:07+00:00",
-    "last_attempt_at": "2026-12-19T05:46:07+00:00",
+    "last_error_at": "2026-12-20T07:34:43+00:00",
+    "last_attempt_at": "2026-12-20T07:34:43+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:46:07+00:00"
+      "at": "2026-12-20T07:34:43+00:00"
     }
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -195730,12 +195787,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:25:23+00:00",
-    "last_attempt_at": "2026-12-19T05:25:23+00:00",
+    "last_error_at": "2026-12-20T07:32:53+00:00",
+    "last_attempt_at": "2026-12-20T07:32:53+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:25:23+00:00"
+      "at": "2026-12-20T07:32:53+00:00"
     }
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -199060,12 +199117,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T03:37:58+00:00",
-    "last_attempt_at": "2026-12-19T03:37:58+00:00",
+    "last_error_at": "2026-12-20T07:20:10+00:00",
+    "last_attempt_at": "2026-12-20T07:20:10+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T03:37:58+00:00"
+      "at": "2026-12-20T07:20:10+00:00"
     }
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -200149,7 +200206,6 @@
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "certificate_test_id": "external.AUDCHF@M30.formula.p=62254f5d21110e7f",
     "certificate_test_ids": [
       "external.AUDCHF@M30.formula.p=62254f5d21110e7f"
@@ -200158,12 +200214,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T03:37:39+00:00",
-    "last_attempt_at": "2026-12-19T03:37:39+00:00",
+    "last_error_at": "2026-12-20T07:19:42+00:00",
+    "last_attempt_at": "2026-12-20T07:19:42+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T03:37:39+00:00"
+      "at": "2026-12-20T07:19:42+00:00"
     }
   },
   "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -202431,12 +202487,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:50:12+00:00",
-    "last_attempt_at": "2026-12-19T01:50:12+00:00",
+    "last_error_at": "2026-12-20T07:32:24+00:00",
+    "last_attempt_at": "2026-12-20T07:32:24+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:50:12+00:00"
+      "at": "2026-12-20T07:32:24+00:00"
     }
   },
   "AUDCHF.conditioning_model.asia#backend=heavy_features=['ts_rank:{\"of\": \"range_frac\", \"w\": 240}', 'ts_rank:{\"of\": \"column\", \"of_params\": {\"col\": \"tick_volume\"}, \"w\": 240}', 'hour:{}']_horizon=6_island=nonlinear_prior_model_family=neural_net_gain=0.002017": {
@@ -205457,12 +205513,12 @@
     "days_active": 0,
     "n_historical": 65,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_spread_state_asia#conditioner=alt:bis_rdiff_audchf:diff_pct:gt:0_5_session=asia.json'",
-    "last_error_at": "2026-12-19T05:33:43+00:00",
-    "last_attempt_at": "2026-12-19T05:33:43+00:00",
+    "last_error_at": "2026-12-20T07:33:31+00:00",
+    "last_attempt_at": "2026-12-20T07:33:31+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_spread_state_asia#conditioner=alt:bis_rdiff_audchf:diff_pct:gt:0_5_session=asia.json'",
-      "at": "2026-12-19T05:33:43+00:00"
+      "at": "2026-12-20T07:33:31+00:00"
     }
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -208477,30 +208533,60 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-18T22:11:24+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
+    "evidence_note": "0 forward observation(s) since the clock froze; 87 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.XAUAUD.clock_transition.p=7785fe2f84d075de",
     "certificate_test_ids": [
       "external.XAUAUD.clock_transition.p=7785fe2f84d075de",
       "external.XAUAUD.clock_transition.p=77b34bec20b89657"
     ],
     "forward_start": "2026-12-18T22:24:26.535182+00:00",
-    "last_attempt_at": "2026-12-19T01:57:00.639578+00:00",
-    "last_error": "no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "XAUAUD",
-      "timeframe": "H1"
-    },
-    "bar_file_present": true,
+    "last_attempt_at": "2026-12-20T07:31:23+00:00",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-19T01:57:00+00:00"
-    }
+      "status": "MEASURED",
+      "at": "2026-12-20T07:31:23+00:00"
+    },
+    "spread_basis": "pooled_median",
+    "spread_pts_charged": null,
+    "n_historical": 87,
+    "ledger_append": {
+      "mode": "append",
+      "kept": 80,
+      "appended": 7,
+      "drift": 0,
+      "drift_fields": {},
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "broker_offset_h": 0.0,
+    "sleeve_id": "87f09174b6b600e7d6fd",
+    "last_error_seen_at": null,
+    "last_error_cleared": "no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "exp_r": 0.0,
+    "sum_r2": 0.0,
+    "r_tail": [],
+    "entry_hours": {},
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "days_active": 1,
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 0,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 0/20 trades",
+    "promoted_instant": true
   },
   "AUDCHF.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
     "n": 0,
@@ -210394,12 +210480,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:46:01+00:00",
-    "last_attempt_at": "2026-12-19T05:46:01+00:00",
+    "last_error_at": "2026-12-20T07:34:40+00:00",
+    "last_attempt_at": "2026-12-20T07:34:40+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:46:01+00:00"
+      "at": "2026-12-20T07:34:40+00:00"
     }
   },
   "NZDCAD.clock_transition.asia@M15#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
@@ -212456,12 +212542,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:50:17+00:00",
-    "last_attempt_at": "2026-12-19T01:50:17+00:00",
+    "last_error_at": "2026-12-20T07:32:27+00:00",
+    "last_attempt_at": "2026-12-20T07:32:27+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:50:17+00:00"
+      "at": "2026-12-20T07:32:27+00:00"
     }
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -217442,12 +217528,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T03:38:03+00:00",
-    "last_attempt_at": "2026-12-19T03:38:03+00:00",
+    "last_error_at": "2026-12-20T07:20:15+00:00",
+    "last_attempt_at": "2026-12-20T07:20:15+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T03:38:03+00:00"
+      "at": "2026-12-20T07:20:15+00:00"
     }
   },
   "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -220268,12 +220354,12 @@
     "spread_pts_charged": 4.0,
     "n_historical": 76,
     "last_error": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_entry_conditioned_asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#h4a0a049dfeab6e39.json\"",
-    "last_error_at": "2026-12-19T05:38:59+00:00",
-    "last_attempt_at": "2026-12-19T05:38:59+00:00",
+    "last_error_at": "2026-12-20T07:33:58+00:00",
+    "last_attempt_at": "2026-12-20T07:33:58+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_entry_conditioned_asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#h4a0a049dfeab6e39.json\"",
-      "at": "2026-12-19T05:38:59+00:00"
+      "at": "2026-12-20T07:33:58+00:00"
     }
   },
   "CADCHF.entry_conditioned.asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=NZDSGD": {
@@ -243042,30 +243128,60 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-18T22:11:24+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
+    "evidence_note": "0 forward observation(s) since the clock froze; 87 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.XAUAUD.clock_transition.p=39249b788f391241",
     "certificate_test_ids": [
       "external.XAUAUD.clock_transition.p=39249b788f391241",
       "external.XAUAUD.clock_transition.p=dde88cc54c4c6e31"
     ],
     "forward_start": "2026-12-18T22:24:26.538217+00:00",
-    "last_attempt_at": "2026-12-19T01:57:00.654046+00:00",
-    "last_error": "no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "XAUAUD",
-      "timeframe": "H1"
-    },
-    "bar_file_present": true,
+    "last_attempt_at": "2026-12-20T07:31:23+00:00",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-19T01:57:00+00:00"
-    }
+      "status": "MEASURED",
+      "at": "2026-12-20T07:31:23+00:00"
+    },
+    "spread_basis": "pooled_median",
+    "spread_pts_charged": null,
+    "n_historical": 87,
+    "ledger_append": {
+      "mode": "append",
+      "kept": 80,
+      "appended": 7,
+      "drift": 0,
+      "drift_fields": {},
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "broker_offset_h": 0.0,
+    "sleeve_id": "23d6004bfa8a34118733",
+    "last_error_seen_at": null,
+    "last_error_cleared": "no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "exp_r": 0.0,
+    "sum_r2": 0.0,
+    "r_tail": [],
+    "entry_hours": {},
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "days_active": 1,
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 0,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 0/20 trades",
+    "promoted_instant": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['ts_backfill', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -243533,12 +243649,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:31:54+00:00",
-    "last_attempt_at": "2026-12-19T05:31:54+00:00",
+    "last_error_at": "2026-12-20T07:33:21+00:00",
+    "last_attempt_at": "2026-12-20T07:33:21+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:31:54+00:00"
+      "at": "2026-12-20T07:33:21+00:00"
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delay', 'spread', 120]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -245321,12 +245437,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:39:05+00:00",
-    "last_attempt_at": "2026-12-19T05:39:05+00:00",
+    "last_error_at": "2026-12-20T07:34:04+00:00",
+    "last_attempt_at": "2026-12-20T07:34:04+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:39:05+00:00"
+      "at": "2026-12-20T07:34:04+00:00"
     }
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=96_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -251027,12 +251143,12 @@
     "spread_pts_charged": 4.0,
     "n_historical": 9,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0_5_representation=macro.json'",
-    "last_error_at": "2026-12-19T05:33:14+00:00",
-    "last_attempt_at": "2026-12-19T05:33:14+00:00",
+    "last_error_at": "2026-12-20T07:33:29+00:00",
+    "last_attempt_at": "2026-12-20T07:33:29+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0_5_representation=macro.json'",
-      "at": "2026-12-19T05:33:14+00:00"
+      "at": "2026-12-20T07:33:29+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_rank', 'spread', 240]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -253392,12 +253508,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T03:38:08+00:00",
-    "last_attempt_at": "2026-12-19T03:38:08+00:00",
+    "last_error_at": "2026-12-20T07:20:37+00:00",
+    "last_attempt_at": "2026-12-20T07:20:37+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T03:38:08+00:00"
+      "at": "2026-12-20T07:20:37+00:00"
     }
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['max', 'spread', 2]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -260971,12 +261087,12 @@
     "spread_pts_charged": 4.0,
     "n_historical": 32,
     "last_error": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_entry_conditioned_asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#h1ecf423a9c80c7f7.json\"",
-    "last_error_at": "2026-12-19T05:38:01+00:00",
-    "last_attempt_at": "2026-12-19T05:38:01+00:00",
+    "last_error_at": "2026-12-20T07:33:57+00:00",
+    "last_attempt_at": "2026-12-20T07:33:57+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_entry_conditioned_asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#h1ecf423a9c80c7f7.json\"",
-      "at": "2026-12-19T05:38:01+00:00"
+      "at": "2026-12-20T07:33:57+00:00"
     }
   },
   "AUDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=22_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=2": {
@@ -266098,12 +266214,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:47:57+00:00",
-    "last_attempt_at": "2026-12-19T01:47:57+00:00",
+    "last_error_at": "2026-12-20T07:31:37+00:00",
+    "last_attempt_at": "2026-12-20T07:31:37+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:47:57+00:00"
+      "at": "2026-12-20T07:31:37+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -268640,12 +268756,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:39:43+00:00",
-    "last_attempt_at": "2026-12-19T05:39:43+00:00",
+    "last_error_at": "2026-12-20T07:34:27+00:00",
+    "last_attempt_at": "2026-12-20T07:34:27+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:39:43+00:00"
+      "at": "2026-12-20T07:34:27+00:00"
     }
   },
   "XAUAUD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=2_hour=23_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=-1": {
@@ -268654,29 +268770,59 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-18T22:11:24+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
+    "evidence_note": "0 forward observation(s) since the clock froze; 45 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.XAUAUD.mass_screen_clock.p=a23da7352878b6cf",
     "certificate_test_ids": [
       "external.XAUAUD.mass_screen_clock.p=a23da7352878b6cf"
     ],
     "forward_start": "2026-12-18T22:24:26.540435+00:00",
-    "last_attempt_at": "2026-12-19T01:57:00.658533+00:00",
-    "last_error": "no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "XAUAUD",
-      "timeframe": "H1"
-    },
-    "bar_file_present": true,
+    "last_attempt_at": "2026-12-20T07:31:28+00:00",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-19T01:57:00+00:00"
-    }
+      "status": "MEASURED",
+      "at": "2026-12-20T07:31:28+00:00"
+    },
+    "spread_basis": "pooled_median",
+    "spread_pts_charged": null,
+    "n_historical": 45,
+    "ledger_append": {
+      "mode": "append",
+      "kept": 45,
+      "appended": 0,
+      "drift": 0,
+      "drift_fields": {},
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "broker_offset_h": 0.0,
+    "sleeve_id": "bd7449e52baed8b29657",
+    "last_error_seen_at": null,
+    "last_error_cleared": "no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "exp_r": 0.0,
+    "sum_r2": 0.0,
+    "r_tail": [],
+    "entry_hours": {},
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "days_active": 1,
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 0,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 0/20 trades",
+    "promoted_instant": true
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -274998,12 +275144,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:48:27+00:00",
-    "last_attempt_at": "2026-12-19T01:48:27+00:00",
+    "last_error_at": "2026-12-20T07:31:43+00:00",
+    "last_attempt_at": "2026-12-20T07:31:43+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:48:27+00:00"
+      "at": "2026-12-20T07:31:43+00:00"
     }
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -276462,12 +276608,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:39:44+00:00",
-    "last_attempt_at": "2026-12-19T05:39:44+00:00",
+    "last_error_at": "2026-12-20T07:34:29+00:00",
+    "last_attempt_at": "2026-12-20T07:34:29+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:39:44+00:00"
+      "at": "2026-12-20T07:34:29+00:00"
     }
   },
   "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 48]_hold_bars=8_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -276490,12 +276636,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:25:20+00:00",
-    "last_attempt_at": "2026-12-19T05:25:20+00:00",
+    "last_error_at": "2026-12-20T07:32:51+00:00",
+    "last_attempt_at": "2026-12-20T07:32:51+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:25:20+00:00"
+      "at": "2026-12-20T07:32:51+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -276830,7 +276976,6 @@
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "certificate_test_id": "external.AUDCHF@M30.formula.p=3c1745843d63b504",
     "certificate_test_ids": [
       "external.AUDCHF@M30.formula.p=3c1745843d63b504"
@@ -276839,12 +276984,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T03:37:46+00:00",
-    "last_attempt_at": "2026-12-19T03:37:46+00:00",
+    "last_error_at": "2026-12-20T07:19:52+00:00",
+    "last_attempt_at": "2026-12-20T07:19:52+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T03:37:46+00:00"
+      "at": "2026-12-20T07:19:52+00:00"
     }
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -277330,12 +277475,12 @@
     "days_active": 0,
     "n_historical": 90,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_clock_transition_asia#conditioner=alt:cot_cad:legacy_noncomm_net_oi_pct:gt:0_5_label=tokyo_open_session=asia_side=1_stamp_hour=0.json'",
-    "last_error_at": "2026-12-19T01:42:20+00:00",
-    "last_attempt_at": "2026-12-19T01:42:20+00:00",
+    "last_error_at": "2026-12-20T07:31:29+00:00",
+    "last_attempt_at": "2026-12-20T07:31:29+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_clock_transition_asia#conditioner=alt:cot_cad:legacy_noncomm_net_oi_pct:gt:0_5_label=tokyo_open_session=asia_side=1_stamp_hour=0.json'",
-      "at": "2026-12-19T01:42:20+00:00"
+      "at": "2026-12-20T07:31:29+00:00"
     }
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -279186,12 +279331,12 @@
     "spread_pts_charged": 4.0,
     "n_historical": 26,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_clock_transition_asia#conditioner=alt:cz_season_CADCHF:season_pct:gt:0_5_label=tokyo_open_regime=high_vol_side=1_stamp_hour=0.json'",
-    "last_error_at": "2026-12-19T01:42:21+00:00",
-    "last_attempt_at": "2026-12-19T01:42:21+00:00",
+    "last_error_at": "2026-12-20T07:31:30+00:00",
+    "last_attempt_at": "2026-12-20T07:31:30+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_clock_transition_asia#conditioner=alt:cz_season_CADCHF:season_pct:gt:0_5_label=tokyo_open_regime=high_vol_side=1_stamp_hour=0.json'",
-      "at": "2026-12-19T01:42:21+00:00"
+      "at": "2026-12-20T07:31:30+00:00"
     }
   },
   "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -281837,12 +281982,12 @@
     "spread_pts_charged": 4.0,
     "n_historical": 61,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_triangle_asia#conditioner=alt:cz_season_AUDCAD:season_pct:gt:0_5_leg_b_symbol=USDCAD_leg_c_symbol=USDCHF_representation=seasonality_sign_b=-1_sign_c=1.json'",
-    "last_error_at": "2026-12-19T05:33:53+00:00",
-    "last_attempt_at": "2026-12-19T05:33:53+00:00",
+    "last_error_at": "2026-12-20T07:33:33+00:00",
+    "last_attempt_at": "2026-12-20T07:33:33+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_triangle_asia#conditioner=alt:cz_season_AUDCAD:season_pct:gt:0_5_leg_b_symbol=USDCAD_leg_c_symbol=USDCHF_representation=seasonality_sign_b=-1_sign_c=1.json'",
-      "at": "2026-12-19T05:33:53+00:00"
+      "at": "2026-12-20T07:33:33+00:00"
     }
   },
   "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -281934,12 +282079,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T03:37:40+00:00",
-    "last_attempt_at": "2026-12-19T03:37:40+00:00",
+    "last_error_at": "2026-12-20T07:19:50+00:00",
+    "last_attempt_at": "2026-12-20T07:19:50+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T03:37:40+00:00"
+      "at": "2026-12-20T07:19:50+00:00"
     }
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -282494,12 +282639,12 @@
     "days_active": 0,
     "n_historical": 31,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:cz_season_LTCUSD:season_pct:gt:0_5_representation=seasonality_session=asia.json'",
-    "last_error_at": "2026-12-19T05:33:09+00:00",
-    "last_attempt_at": "2026-12-19T05:33:09+00:00",
+    "last_error_at": "2026-12-20T07:33:29+00:00",
+    "last_attempt_at": "2026-12-20T07:33:29+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:cz_season_LTCUSD:season_pct:gt:0_5_representation=seasonality_session=asia.json'",
-      "at": "2026-12-19T05:33:09+00:00"
+      "at": "2026-12-20T07:33:29+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', 'spread']_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -283886,12 +284031,12 @@
     "days_active": 0,
     "n_historical": 46,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:cot_russell:legacy_noncomm_net_oi_pct:gt:0_5_representation=positioning_session=asia.json'",
-    "last_error_at": "2026-12-19T05:32:48+00:00",
-    "last_attempt_at": "2026-12-19T05:32:48+00:00",
+    "last_error_at": "2026-12-20T07:33:28+00:00",
+    "last_attempt_at": "2026-12-20T07:33:28+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:cot_russell:legacy_noncomm_net_oi_pct:gt:0_5_representation=positioning_session=asia.json'",
-      "at": "2026-12-19T05:32:48+00:00"
+      "at": "2026-12-20T07:33:28+00:00"
     }
   },
   "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=32_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -284233,12 +284378,12 @@
     "days_active": 0,
     "n_historical": 46,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:cot_platinum:legacy_noncomm_net_oi_pct:gt:0_5_session=asia.json'",
-    "last_error_at": "2026-12-19T05:32:26+00:00",
-    "last_attempt_at": "2026-12-19T05:32:26+00:00",
+    "last_error_at": "2026-12-20T07:33:28+00:00",
+    "last_attempt_at": "2026-12-20T07:33:28+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:cot_platinum:legacy_noncomm_net_oi_pct:gt:0_5_session=asia.json'",
-      "at": "2026-12-19T05:32:26+00:00"
+      "at": "2026-12-20T07:33:28+00:00"
     }
   },
   "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -284561,12 +284706,12 @@
     "days_active": 0,
     "n_historical": 76,
     "last_error": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_entry_conditioned_asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#h456bab27fe0af718.json\"",
-    "last_error_at": "2026-12-19T05:38:49+00:00",
-    "last_attempt_at": "2026-12-19T05:38:49+00:00",
+    "last_error_at": "2026-12-20T07:33:57+00:00",
+    "last_attempt_at": "2026-12-20T07:33:57+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_entry_conditioned_asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#h456bab27fe0af718.json\"",
-      "at": "2026-12-19T05:38:49+00:00"
+      "at": "2026-12-20T07:33:57+00:00"
     }
   },
   "AUDNZD.clock_transition.asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1": {
@@ -285747,12 +285892,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:39:12+00:00",
-    "last_attempt_at": "2026-12-19T05:39:12+00:00",
+    "last_error_at": "2026-12-20T07:34:06+00:00",
+    "last_attempt_at": "2026-12-20T07:34:06+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:39:12+00:00"
+      "at": "2026-12-20T07:34:06+00:00"
     }
   },
   "CADCHF.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_regime=low_vol_session=asia_stamp_hour=1": {
@@ -287327,12 +287472,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:39:18+00:00",
-    "last_attempt_at": "2026-12-19T05:39:18+00:00",
+    "last_error_at": "2026-12-20T07:34:15+00:00",
+    "last_attempt_at": "2026-12-20T07:34:15+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:39:18+00:00"
+      "at": "2026-12-20T07:34:15+00:00"
     }
   },
   "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['mean', 'spread', 2], 2]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -287835,12 +287980,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:39:22+00:00",
-    "last_attempt_at": "2026-12-19T05:39:22+00:00",
+    "last_error_at": "2026-12-20T07:34:17+00:00",
+    "last_attempt_at": "2026-12-20T07:34:17+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:39:22+00:00"
+      "at": "2026-12-20T07:34:17+00:00"
     }
   },
   "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -288493,12 +288638,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:47:36+00:00",
-    "last_attempt_at": "2026-12-19T01:47:36+00:00",
+    "last_error_at": "2026-12-20T07:31:33+00:00",
+    "last_attempt_at": "2026-12-20T07:31:33+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:47:36+00:00"
+      "at": "2026-12-20T07:31:33+00:00"
     }
   },
   "GBPJPY.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1": {
@@ -293044,12 +293189,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:31:57+00:00",
-    "last_attempt_at": "2026-12-19T05:31:57+00:00",
+    "last_error_at": "2026-12-20T07:33:26+00:00",
+    "last_attempt_at": "2026-12-20T07:33:26+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:31:57+00:00"
+      "at": "2026-12-20T07:33:26+00:00"
     }
   },
   "XAUAUD.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1": {
@@ -293058,29 +293203,59 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-18T22:11:24+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
+    "evidence_note": "0 forward observation(s) since the clock froze; 45 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.XAUAUD.clock_transition.p=6ce786c69afcdf44",
     "certificate_test_ids": [
       "external.XAUAUD.clock_transition.p=6ce786c69afcdf44"
     ],
     "forward_start": "2026-12-18T22:24:26.542404+00:00",
-    "last_attempt_at": "2026-12-19T01:57:00.635165+00:00",
-    "last_error": "no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "XAUAUD",
-      "timeframe": "H1"
-    },
-    "bar_file_present": true,
+    "last_attempt_at": "2026-12-20T07:31:23+00:00",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-19T01:57:00+00:00"
-    }
+      "status": "MEASURED",
+      "at": "2026-12-20T07:31:23+00:00"
+    },
+    "spread_basis": "pooled_median",
+    "spread_pts_charged": null,
+    "n_historical": 45,
+    "ledger_append": {
+      "mode": "append",
+      "kept": 44,
+      "appended": 1,
+      "drift": 0,
+      "drift_fields": {},
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "broker_offset_h": 0.0,
+    "sleeve_id": "4517c9e9553c2f6870cc",
+    "last_error_seen_at": null,
+    "last_error_cleared": "no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "exp_r": 0.0,
+    "sum_r2": 0.0,
+    "r_tail": [],
+    "entry_hours": {},
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "days_active": 1,
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 0,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 0/20 trades",
+    "promoted_instant": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -297805,12 +297980,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:49:47+00:00",
-    "last_attempt_at": "2026-12-19T01:49:47+00:00",
+    "last_error_at": "2026-12-20T07:32:13+00:00",
+    "last_attempt_at": "2026-12-20T07:32:13+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:49:47+00:00"
+      "at": "2026-12-20T07:32:13+00:00"
     }
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -302834,12 +303009,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:48:58+00:00",
-    "last_attempt_at": "2026-12-19T01:48:58+00:00",
+    "last_error_at": "2026-12-20T07:31:51+00:00",
+    "last_attempt_at": "2026-12-20T07:31:51+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:48:58+00:00"
+      "at": "2026-12-20T07:31:51+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', ['abs', 'spread'], 12], 3]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -304284,12 +304459,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:40:17+00:00",
-    "last_attempt_at": "2026-12-19T05:40:17+00:00",
+    "last_error_at": "2026-12-20T07:34:34+00:00",
+    "last_attempt_at": "2026-12-20T07:34:34+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:40:17+00:00"
+      "at": "2026-12-20T07:34:34+00:00"
     }
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -307336,12 +307511,12 @@
     "days_active": 0,
     "n_historical": 46,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:cot_msci_eafe:legacy_comm_net_oi_pct:gt:0_75_representation=macro_session=asia.json'",
-    "last_error_at": "2026-12-19T05:32:19+00:00",
-    "last_attempt_at": "2026-12-19T05:32:19+00:00",
+    "last_error_at": "2026-12-20T07:33:28+00:00",
+    "last_attempt_at": "2026-12-20T07:33:28+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:cot_msci_eafe:legacy_comm_net_oi_pct:gt:0_75_representation=macro_session=asia.json'",
-      "at": "2026-12-19T05:32:19+00:00"
+      "at": "2026-12-20T07:33:28+00:00"
     }
   },
   "AUDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -307856,12 +308031,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:39:15+00:00",
-    "last_attempt_at": "2026-12-19T05:39:15+00:00",
+    "last_error_at": "2026-12-20T07:34:12+00:00",
+    "last_attempt_at": "2026-12-20T07:34:12+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:39:15+00:00"
+      "at": "2026-12-20T07:34:12+00:00"
     }
   },
   "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -307883,12 +308058,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:31:52+00:00",
-    "last_attempt_at": "2026-12-19T05:31:52+00:00",
+    "last_error_at": "2026-12-20T07:33:19+00:00",
+    "last_attempt_at": "2026-12-20T07:33:19+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:31:52+00:00"
+      "at": "2026-12-20T07:33:19+00:00"
     }
   },
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -312097,12 +312272,12 @@
     "days_active": 0,
     "n_historical": 65,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_spread_state_asia#conditioner=alt:fred_ust_real:y_DFII10_pct:gt:0_5_representation=carry_session=asia.json'",
-    "last_error_at": "2026-12-19T05:33:52+00:00",
-    "last_attempt_at": "2026-12-19T05:33:52+00:00",
+    "last_error_at": "2026-12-20T07:33:32+00:00",
+    "last_attempt_at": "2026-12-20T07:33:32+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_spread_state_asia#conditioner=alt:fred_ust_real:y_DFII10_pct:gt:0_5_representation=carry_session=asia.json'",
-      "at": "2026-12-19T05:33:52+00:00"
+      "at": "2026-12-20T07:33:32+00:00"
     }
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -312300,12 +312475,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:48:01+00:00",
-    "last_attempt_at": "2026-12-19T01:48:01+00:00",
+    "last_error_at": "2026-12-20T07:31:40+00:00",
+    "last_attempt_at": "2026-12-20T07:31:40+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:48:01+00:00"
+      "at": "2026-12-20T07:31:40+00:00"
     }
   },
   "NZDCAD.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1": {
@@ -313461,12 +313636,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:31:36+00:00",
-    "last_attempt_at": "2026-12-19T05:31:36+00:00",
+    "last_error_at": "2026-12-20T07:33:05+00:00",
+    "last_attempt_at": "2026-12-20T07:33:05+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:31:36+00:00"
+      "at": "2026-12-20T07:33:05+00:00"
     }
   },
   "AUDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -313717,12 +313892,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:50:29+00:00",
-    "last_attempt_at": "2026-12-19T01:50:29+00:00",
+    "last_error_at": "2026-12-20T07:32:38+00:00",
+    "last_attempt_at": "2026-12-20T07:32:38+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:50:29+00:00"
+      "at": "2026-12-20T07:32:38+00:00"
     }
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -315318,12 +315493,12 @@
     "days_active": 0,
     "n_historical": 46,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:cot_bitcoin:legacy_noncomm_net_oi_pct:gt:0_5_representation=positioning_session=asia.json'",
-    "last_error_at": "2026-12-19T05:32:17+00:00",
-    "last_attempt_at": "2026-12-19T05:32:17+00:00",
+    "last_error_at": "2026-12-20T07:33:28+00:00",
+    "last_attempt_at": "2026-12-20T07:33:28+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:cot_bitcoin:legacy_noncomm_net_oi_pct:gt:0_5_representation=positioning_session=asia.json'",
-      "at": "2026-12-19T05:32:17+00:00"
+      "at": "2026-12-20T07:33:28+00:00"
     }
   },
   "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -315506,7 +315681,6 @@
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "certificate_test_id": "external.AUDCHF@M30.formula.p=fbcbe9cad1313650",
     "certificate_test_ids": [
       "external.AUDCHF@M30.formula.p=fbcbe9cad1313650"
@@ -315515,12 +315689,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T03:38:05+00:00",
-    "last_attempt_at": "2026-12-19T03:38:05+00:00",
+    "last_error_at": "2026-12-20T07:20:18+00:00",
+    "last_attempt_at": "2026-12-20T07:20:18+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T03:38:05+00:00"
+      "at": "2026-12-20T07:20:18+00:00"
     }
   },
   "CADCHF.overnight_gap_decay.asia#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_session=asia": {
@@ -315565,12 +315739,12 @@
     "days_active": 0,
     "n_historical": 9,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0_5_session=asia.json'",
-    "last_error_at": "2026-12-19T05:33:18+00:00",
-    "last_attempt_at": "2026-12-19T05:33:18+00:00",
+    "last_error_at": "2026-12-20T07:33:29+00:00",
+    "last_attempt_at": "2026-12-20T07:33:29+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0_5_session=asia.json'",
-      "at": "2026-12-19T05:33:18+00:00"
+      "at": "2026-12-20T07:33:29+00:00"
     }
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -317418,12 +317592,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:25:10+00:00",
-    "last_attempt_at": "2026-12-19T05:25:10+00:00",
+    "last_error_at": "2026-12-20T07:32:46+00:00",
+    "last_attempt_at": "2026-12-20T07:32:46+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:25:10+00:00"
+      "at": "2026-12-20T07:32:46+00:00"
     }
   },
   "GBPCAD.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1": {
@@ -317994,12 +318168,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:46:13+00:00",
-    "last_attempt_at": "2026-12-19T05:46:13+00:00",
+    "last_error_at": "2026-12-20T07:34:48+00:00",
+    "last_attempt_at": "2026-12-20T07:34:48+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:46:13+00:00"
+      "at": "2026-12-20T07:34:48+00:00"
     }
   },
   "AUDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['mean', 'spread', 2], 2]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -322066,12 +322240,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:40:00+00:00",
-    "last_attempt_at": "2026-12-19T05:40:00+00:00",
+    "last_error_at": "2026-12-20T07:34:31+00:00",
+    "last_attempt_at": "2026-12-20T07:34:31+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:40:00+00:00"
+      "at": "2026-12-20T07:34:31+00:00"
     }
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -324142,12 +324316,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:49:12+00:00",
-    "last_attempt_at": "2026-12-19T01:49:12+00:00",
+    "last_error_at": "2026-12-20T07:31:52+00:00",
+    "last_attempt_at": "2026-12-20T07:31:52+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:49:12+00:00"
+      "at": "2026-12-20T07:31:52+00:00"
     }
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -332637,7 +332811,6 @@
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "certificate_test_id": "external.AUDCHF@M30.formula.p=3c0bc4c926dc510a",
     "certificate_test_ids": [
       "external.AUDCHF@M30.formula.p=3c0bc4c926dc510a"
@@ -332646,12 +332819,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T03:37:47+00:00",
-    "last_attempt_at": "2026-12-19T03:37:47+00:00",
+    "last_error_at": "2026-12-20T07:19:54+00:00",
+    "last_attempt_at": "2026-12-20T07:19:54+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T03:37:47+00:00"
+      "at": "2026-12-20T07:19:54+00:00"
     }
   },
   "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -337787,12 +337960,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:46:19+00:00",
-    "last_attempt_at": "2026-12-19T05:46:19+00:00",
+    "last_error_at": "2026-12-20T07:34:51+00:00",
+    "last_attempt_at": "2026-12-20T07:34:51+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:46:19+00:00"
+      "at": "2026-12-20T07:34:51+00:00"
     }
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -340502,12 +340675,12 @@
     "days_active": 0,
     "n_historical": 32,
     "last_error": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_entry_conditioned_asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#h2311c7e33043e54b.json\"",
-    "last_error_at": "2026-12-19T05:37:58+00:00",
-    "last_attempt_at": "2026-12-19T05:37:58+00:00",
+    "last_error_at": "2026-12-20T07:33:57+00:00",
+    "last_attempt_at": "2026-12-20T07:33:57+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_entry_conditioned_asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#h2311c7e33043e54b.json\"",
-      "at": "2026-12-19T05:37:58+00:00"
+      "at": "2026-12-20T07:33:57+00:00"
     }
   },
   "CADCHF.overnight_gap_decay.asia#conditioner=alt:bis_rdiff_usdchf:diff_pct:gt:0.5_representation=carry_session=asia": {
@@ -340552,12 +340725,12 @@
     "days_active": 0,
     "n_historical": 33,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:bis_rdiff_usdchf:diff_pct:gt:0_5_representation=carry_session=asia.json'",
-    "last_error_at": "2026-12-19T05:32:16+00:00",
-    "last_attempt_at": "2026-12-19T05:32:16+00:00",
+    "last_error_at": "2026-12-20T07:33:27+00:00",
+    "last_attempt_at": "2026-12-20T07:33:27+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:bis_rdiff_usdchf:diff_pct:gt:0_5_representation=carry_session=asia.json'",
-      "at": "2026-12-19T05:32:16+00:00"
+      "at": "2026-12-20T07:33:27+00:00"
     }
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -341761,12 +341934,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:39:34+00:00",
-    "last_attempt_at": "2026-12-19T05:39:34+00:00",
+    "last_error_at": "2026-12-20T07:34:22+00:00",
+    "last_attempt_at": "2026-12-20T07:34:22+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:39:34+00:00"
+      "at": "2026-12-20T07:34:22+00:00"
     }
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['sum', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -342481,12 +342654,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:45:58+00:00",
-    "last_attempt_at": "2026-12-19T05:45:58+00:00",
+    "last_error_at": "2026-12-20T07:34:38+00:00",
+    "last_attempt_at": "2026-12-20T07:34:38+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:45:58+00:00"
+      "at": "2026-12-20T07:34:38+00:00"
     }
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=48_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -342721,12 +342894,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:46:09+00:00",
-    "last_attempt_at": "2026-12-19T05:46:09+00:00",
+    "last_error_at": "2026-12-20T07:34:45+00:00",
+    "last_attempt_at": "2026-12-20T07:34:45+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:46:09+00:00"
+      "at": "2026-12-20T07:34:45+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -345005,12 +345178,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:50:15+00:00",
-    "last_attempt_at": "2026-12-19T01:50:15+00:00",
+    "last_error_at": "2026-12-20T07:32:26+00:00",
+    "last_attempt_at": "2026-12-20T07:32:26+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:50:15+00:00"
+      "at": "2026-12-20T07:32:26+00:00"
     }
   },
   "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -349017,12 +349190,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:39:30+00:00",
-    "last_attempt_at": "2026-12-19T05:39:30+00:00",
+    "last_error_at": "2026-12-20T07:34:19+00:00",
+    "last_attempt_at": "2026-12-20T07:34:19+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:39:30+00:00"
+      "at": "2026-12-20T07:34:19+00:00"
     }
   },
   "NZDJPY.entry_conditioned.asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=asia_symbol=GBPJPY": {
@@ -349447,29 +349620,59 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_NO_BARS",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-18T22:11:24+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
+    "evidence_note": "0 forward observation(s) since the clock froze; 45 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.XAUAUD.clock_transition.p=3ee7973738aaf90e",
     "certificate_test_ids": [
       "external.XAUAUD.clock_transition.p=3ee7973738aaf90e"
     ],
     "forward_start": "2026-12-18T22:24:26.547048+00:00",
-    "last_attempt_at": "2026-12-19T01:57:00.657432+00:00",
-    "last_error": "no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
-    "bars_wanted": {
-      "symbol": "XAUAUD",
-      "timeframe": "H1"
-    },
-    "bar_file_present": true,
+    "last_attempt_at": "2026-12-20T07:31:28+00:00",
     "forward_evidence": {
-      "status": "UNMEASURED",
-      "why": "BLOCKED_NO_BARS: no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
-      "at": "2026-12-19T01:57:00+00:00"
-    }
+      "status": "MEASURED",
+      "at": "2026-12-20T07:31:28+00:00"
+    },
+    "spread_basis": "pooled_median",
+    "spread_pts_charged": null,
+    "n_historical": 45,
+    "ledger_append": {
+      "mode": "append",
+      "kept": 44,
+      "appended": 1,
+      "drift": 0,
+      "drift_fields": {},
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "broker_offset_h": 0.0,
+    "sleeve_id": "572077860a7739c24845",
+    "last_error_seen_at": null,
+    "last_error_cleared": "no H1 bars from any source for XAUAUD covering SHADOW_START 2026-08-16",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "exp_r": 0.0,
+    "sum_r2": 0.0,
+    "r_tail": [],
+    "entry_hours": {},
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "days_active": 1,
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 0,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 0/20 trades",
+    "promoted_instant": true
   },
   "CADCHF.carry_risk_off.asia@M5#hold_d=5_mode=harvest_risk_symbol=US500_symbol=EURUSD_z_thr=1.0": {
     "n": 2,
@@ -350014,12 +350217,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:50:31+00:00",
-    "last_attempt_at": "2026-12-19T01:50:31+00:00",
+    "last_error_at": "2026-12-20T07:32:39+00:00",
+    "last_attempt_at": "2026-12-20T07:32:39+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:50:31+00:00"
+      "at": "2026-12-20T07:32:39+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -351994,12 +352197,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:48:35+00:00",
-    "last_attempt_at": "2026-12-19T01:48:35+00:00",
+    "last_error_at": "2026-12-20T07:31:45+00:00",
+    "last_attempt_at": "2026-12-20T07:31:45+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:48:35+00:00"
+      "at": "2026-12-20T07:31:45+00:00"
     }
   },
   "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_stop_atr=1.0_thr=0.0_weekday=4": {
@@ -352079,12 +352282,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:50:21+00:00",
-    "last_attempt_at": "2026-12-19T01:50:21+00:00",
+    "last_error_at": "2026-12-20T07:32:29+00:00",
+    "last_attempt_at": "2026-12-20T07:32:29+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:50:21+00:00"
+      "at": "2026-12-20T07:32:29+00:00"
     }
   },
   "AUDUSD.overnight_gap_decay.asia@M15#gap_atr=1.0_session=asia_ttl_bars=64": {
@@ -352888,12 +353091,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:49:17+00:00",
-    "last_attempt_at": "2026-12-19T01:49:17+00:00",
+    "last_error_at": "2026-12-20T07:31:54+00:00",
+    "last_attempt_at": "2026-12-20T07:31:54+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:49:17+00:00"
+      "at": "2026-12-20T07:31:54+00:00"
     }
   },
   "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0": {
@@ -354508,12 +354711,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:49:35+00:00",
-    "last_attempt_at": "2026-12-19T01:49:35+00:00",
+    "last_error_at": "2026-12-20T07:32:08+00:00",
+    "last_attempt_at": "2026-12-20T07:32:08+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:49:35+00:00"
+      "at": "2026-12-20T07:32:08+00:00"
     }
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -356428,12 +356631,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:32:00+00:00",
-    "last_attempt_at": "2026-12-19T05:32:00+00:00",
+    "last_error_at": "2026-12-20T07:33:27+00:00",
+    "last_attempt_at": "2026-12-20T07:33:27+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:32:00+00:00"
+      "at": "2026-12-20T07:33:27+00:00"
     }
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -357341,12 +357544,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T03:37:55+00:00",
-    "last_attempt_at": "2026-12-19T03:37:55+00:00",
+    "last_error_at": "2026-12-20T07:20:05+00:00",
+    "last_attempt_at": "2026-12-20T07:20:05+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T03:37:55+00:00"
+      "at": "2026-12-20T07:20:05+00:00"
     }
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delay', 'spread', 120]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -360062,12 +360265,12 @@
     "spread_pts_charged": 4.0,
     "n_historical": 78,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_triangle_asia#conditioner=alt:fred_ust:y_DGS10_pct:gt:0_5_leg_b_symbol=USDCAD_leg_c_symbol=USDCHF_representation=macro_sign_b=-1_sign_c=1.json'",
-    "last_error_at": "2026-12-19T05:33:53+00:00",
-    "last_attempt_at": "2026-12-19T05:33:53+00:00",
+    "last_error_at": "2026-12-20T07:33:34+00:00",
+    "last_attempt_at": "2026-12-20T07:33:34+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_triangle_asia#conditioner=alt:fred_ust:y_DGS10_pct:gt:0_5_leg_b_symbol=USDCAD_leg_c_symbol=USDCHF_representation=macro_sign_b=-1_sign_c=1.json'",
-      "at": "2026-12-19T05:33:53+00:00"
+      "at": "2026-12-20T07:33:34+00:00"
     }
   },
   "CADCHF.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active": {
@@ -364431,12 +364634,12 @@
     "days_active": 0,
     "n_historical": 76,
     "last_error": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_entry_conditioned_asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#h35297d6d4ab99ce7.json\"",
-    "last_error_at": "2026-12-19T05:38:59+00:00",
-    "last_attempt_at": "2026-12-19T05:38:59+00:00",
+    "last_error_at": "2026-12-20T07:33:58+00:00",
+    "last_attempt_at": "2026-12-20T07:33:58+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_entry_conditioned_asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', '#h35297d6d4ab99ce7.json\"",
-      "at": "2026-12-19T05:38:59+00:00"
+      "at": "2026-12-20T07:33:58+00:00"
     }
   },
   "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -367198,12 +367401,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:50:04+00:00",
-    "last_attempt_at": "2026-12-19T01:50:04+00:00",
+    "last_error_at": "2026-12-20T07:32:19+00:00",
+    "last_attempt_at": "2026-12-20T07:32:19+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:50:04+00:00"
+      "at": "2026-12-20T07:32:19+00:00"
     }
   },
   "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -368327,12 +368530,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:50:37+00:00",
-    "last_attempt_at": "2026-12-19T01:50:37+00:00",
+    "last_error_at": "2026-12-20T07:32:41+00:00",
+    "last_attempt_at": "2026-12-20T07:32:41+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:50:37+00:00"
+      "at": "2026-12-20T07:32:41+00:00"
     }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -374419,12 +374622,12 @@
     "days_active": 0,
     "n_historical": 22,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_spread_state_asia#conditioner=alt:cz_season_US2000:season_pct:gt:0_5_representation=seasonality_session=asia.json'",
-    "last_error_at": "2026-12-19T05:33:49+00:00",
-    "last_attempt_at": "2026-12-19T05:33:49+00:00",
+    "last_error_at": "2026-12-20T07:33:32+00:00",
+    "last_attempt_at": "2026-12-20T07:33:32+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_spread_state_asia#conditioner=alt:cz_season_US2000:season_pct:gt:0_5_representation=seasonality_session=asia.json'",
-      "at": "2026-12-19T05:33:49+00:00"
+      "at": "2026-12-20T07:33:32+00:00"
     }
   },
   "CADJPY.entry_conditioned.asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_dows=[0]_session=asia_symbol=GBPJPY": {
@@ -375909,12 +376112,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:25:05+00:00",
-    "last_attempt_at": "2026-12-19T05:25:05+00:00",
+    "last_error_at": "2026-12-20T07:32:44+00:00",
+    "last_attempt_at": "2026-12-20T07:32:44+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:25:05+00:00"
+      "at": "2026-12-20T07:32:44+00:00"
     }
   },
   "EURGBP.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0": {
@@ -379511,7 +379714,6 @@
     "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
     "certificate_test_id": "external.AUDCHF@M30.formula.p=ddebe6672d6b9e53",
     "certificate_test_ids": [
       "external.AUDCHF@M30.formula.p=ddebe6672d6b9e53"
@@ -379519,13 +379721,13 @@
     "forward_start": "2026-12-18T22:24:26.549892+00:00",
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
-    "last_error": "ValueError: AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=24_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0: cannot restart terminal registry status IDENTITY_BROKEN",
-    "last_error_at": "2026-12-19T03:37:48+00:00",
-    "last_attempt_at": "2026-12-19T03:37:48+00:00",
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-20T07:19:58+00:00",
+    "last_attempt_at": "2026-12-20T07:19:58+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
-      "why": "ValueError: AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=24_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0: cannot restart terminal registry status IDENTITY_BROKEN",
-      "at": "2026-12-19T03:37:48+00:00"
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-20T07:19:58+00:00"
     }
   },
   "GBPCAD.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1": {
@@ -379687,12 +379889,12 @@
     "days_active": 0,
     "n_historical": 46,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:ecb_yc_aaa_1y:aaa_1y_pct:gt:0_5_representation=macro_session=asia.json'",
-    "last_error_at": "2026-12-19T05:33:20+00:00",
-    "last_attempt_at": "2026-12-19T05:33:20+00:00",
+    "last_error_at": "2026-12-20T07:33:29+00:00",
+    "last_attempt_at": "2026-12-20T07:33:29+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:ecb_yc_aaa_1y:aaa_1y_pct:gt:0_5_representation=macro_session=asia.json'",
-      "at": "2026-12-19T05:33:20+00:00"
+      "at": "2026-12-20T07:33:29+00:00"
     }
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=6_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -380900,12 +381102,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:47:49+00:00",
-    "last_attempt_at": "2026-12-19T01:47:49+00:00",
+    "last_error_at": "2026-12-20T07:31:36+00:00",
+    "last_attempt_at": "2026-12-20T07:31:36+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:47:49+00:00"
+      "at": "2026-12-20T07:31:36+00:00"
     }
   },
   "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -381336,12 +381538,12 @@
     "spread_basis": "fill_hour_00",
     "spread_pts_charged": 57.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:37:22+00:00",
-    "last_attempt_at": "2026-12-19T05:37:22+00:00",
+    "last_error_at": "2026-12-20T07:33:49+00:00",
+    "last_attempt_at": "2026-12-20T07:33:49+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:37:22+00:00"
+      "at": "2026-12-20T07:33:49+00:00"
     }
   },
   "XAUUSD.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=2_mode=out_of_side=1_stamp_hour=23": {
@@ -382581,12 +382783,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:31:35+00:00",
-    "last_attempt_at": "2026-12-19T05:31:35+00:00",
+    "last_error_at": "2026-12-20T07:33:02+00:00",
+    "last_attempt_at": "2026-12-20T07:33:02+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:31:35+00:00"
+      "at": "2026-12-20T07:33:02+00:00"
     }
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -389168,12 +389370,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:48:42+00:00",
-    "last_attempt_at": "2026-12-19T01:48:42+00:00",
+    "last_error_at": "2026-12-20T07:31:48+00:00",
+    "last_attempt_at": "2026-12-20T07:31:48+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:48:42+00:00"
+      "at": "2026-12-20T07:31:48+00:00"
     }
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -389354,12 +389556,12 @@
     "days_active": 0,
     "n_historical": 46,
     "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:fred_ust:y_DGS10_pct:gt:0_5_representation=macro_session=asia.json'",
-    "last_error_at": "2026-12-19T05:33:22+00:00",
-    "last_attempt_at": "2026-12-19T05:33:22+00:00",
+    "last_error_at": "2026-12-20T07:33:30+00:00",
+    "last_attempt_at": "2026-12-20T07:33:30+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_overnight_gap_decay_asia#conditioner=alt:fred_ust:y_DGS10_pct:gt:0_5_representation=macro_session=asia.json'",
-      "at": "2026-12-19T05:33:22+00:00"
+      "at": "2026-12-20T07:33:30+00:00"
     }
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 5], 3]]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_side_mode=follow_stop_atr=2.0": {
@@ -397219,12 +397421,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:47:58+00:00",
-    "last_attempt_at": "2026-12-19T01:47:58+00:00",
+    "last_error_at": "2026-12-20T07:31:39+00:00",
+    "last_attempt_at": "2026-12-20T07:31:39+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:47:58+00:00"
+      "at": "2026-12-20T07:31:39+00:00"
     }
   },
   "EURCHF.entry_conditioned.asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=GBPJPY": {
@@ -406239,12 +406441,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T01:49:24+00:00",
-    "last_attempt_at": "2026-12-19T01:49:24+00:00",
+    "last_error_at": "2026-12-20T07:32:04+00:00",
+    "last_attempt_at": "2026-12-20T07:32:04+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T01:49:24+00:00"
+      "at": "2026-12-20T07:32:04+00:00"
     }
   },
   "EURCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1": {
@@ -409160,12 +409362,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 4.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T05:46:04+00:00",
-    "last_attempt_at": "2026-12-19T05:46:04+00:00",
+    "last_error_at": "2026-12-20T07:34:42+00:00",
+    "last_attempt_at": "2026-12-20T07:34:42+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T05:46:04+00:00"
+      "at": "2026-12-20T07:34:42+00:00"
     }
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
@@ -409566,12 +409768,12 @@
     "spread_basis": "fill_hour_01",
     "spread_pts_charged": 3.0,
     "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-    "last_error_at": "2026-12-19T03:38:11+00:00",
-    "last_attempt_at": "2026-12-19T03:38:11+00:00",
+    "last_error_at": "2026-12-20T07:20:39+00:00",
+    "last_attempt_at": "2026-12-20T07:20:39+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
-      "at": "2026-12-19T03:38:11+00:00"
+      "at": "2026-12-20T07:20:39+00:00"
     }
   },
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
@@ -526607,9 +526809,9 @@
     "spread_pts_charged": 4.0,
     "n_historical": 6,
     "ledger_append": {
-      "mode": "fresh",
-      "kept": 0,
-      "appended": 6,
+      "mode": "append",
+      "kept": 6,
+      "appended": 0,
       "drift": 0,
       "drift_fields": {},
       "derived_not_recorded": 0,
@@ -526618,7 +526820,7 @@
     },
     "broker_offset_h": 0.0,
     "sleeve_id": "8b24f2abfc7cb2afb285",
-    "last_attempt_at": "2026-12-19T05:34:31+00:00",
+    "last_attempt_at": "2026-12-20T07:33:35+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -526631,7 +526833,7 @@
     "r_tail": [],
     "entry_hours": {},
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 0,
+    "days_active": 1,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
@@ -526644,7 +526846,7 @@
     "e_status": "UNMEASURED: 0/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-19T05:34:31+00:00"
+      "at": "2026-12-20T07:33:35+00:00"
     }
   },
   "GBPNZD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1": {
@@ -526795,9 +526997,9 @@
     "spread_pts_charged": 4.0,
     "n_historical": 6,
     "ledger_append": {
-      "mode": "fresh",
-      "kept": 0,
-      "appended": 6,
+      "mode": "append",
+      "kept": 6,
+      "appended": 0,
       "drift": 0,
       "drift_fields": {},
       "derived_not_recorded": 0,
@@ -526806,7 +527008,7 @@
     },
     "broker_offset_h": 0.0,
     "sleeve_id": "002b2fedb8f725e9b750",
-    "last_attempt_at": "2026-12-19T05:34:28+00:00",
+    "last_attempt_at": "2026-12-20T07:33:35+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -526819,7 +527021,7 @@
     "r_tail": [],
     "entry_hours": {},
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 0,
+    "days_active": 1,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
@@ -526832,7 +527034,7 @@
     "e_status": "UNMEASURED: 0/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-19T05:34:28+00:00"
+      "at": "2026-12-20T07:33:35+00:00"
     }
   },
   "CADJPY.clock_transition.continuous@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1": {
@@ -527021,12 +527223,12 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.0,
-    "days_active": 0,
+    "days_active": 1,
     "n_historical": 41,
     "ledger_append": {
-      "mode": "fresh",
-      "kept": 0,
-      "appended": 41,
+      "mode": "append",
+      "kept": 41,
+      "appended": 0,
       "drift": 0,
       "drift_fields": {},
       "derived_not_recorded": 0,
@@ -527035,7 +527237,7 @@
     },
     "broker_offset_h": 0.0,
     "sleeve_id": "5af6f66e0a6d497306c4",
-    "last_attempt_at": "2026-12-19T05:34:17+00:00",
+    "last_attempt_at": "2026-12-20T07:33:35+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -527059,7 +527261,7 @@
     "e_status": "UNMEASURED: 0/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-19T05:34:17+00:00"
+      "at": "2026-12-20T07:33:35+00:00"
     }
   },
   "GBPNZD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1": {
@@ -527327,9 +527529,9 @@
     "spread_pts_charged": 4.0,
     "n_historical": 6,
     "ledger_append": {
-      "mode": "fresh",
-      "kept": 0,
-      "appended": 6,
+      "mode": "append",
+      "kept": 6,
+      "appended": 0,
       "drift": 0,
       "drift_fields": {},
       "derived_not_recorded": 0,
@@ -527338,7 +527540,7 @@
     },
     "broker_offset_h": 0.0,
     "sleeve_id": "c901aed487416e774bed",
-    "last_attempt_at": "2026-12-19T05:34:34+00:00",
+    "last_attempt_at": "2026-12-20T07:33:35+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -527351,7 +527553,7 @@
     "r_tail": [],
     "entry_hours": {},
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 0,
+    "days_active": 1,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
@@ -527364,7 +527566,7 @@
     "e_status": "UNMEASURED: 0/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-19T05:34:35+00:00"
+      "at": "2026-12-20T07:33:35+00:00"
     }
   },
   "CADCHF.formula.continuous#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=16_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0": {
@@ -527383,9 +527585,9 @@
     "spread_pts_charged": 4.0,
     "n_historical": 6,
     "ledger_append": {
-      "mode": "fresh",
-      "kept": 0,
-      "appended": 6,
+      "mode": "append",
+      "kept": 6,
+      "appended": 0,
       "drift": 0,
       "drift_fields": {},
       "derived_not_recorded": 0,
@@ -527394,7 +527596,7 @@
     },
     "broker_offset_h": 0.0,
     "sleeve_id": "042912ec2a9994cbbef0",
-    "last_attempt_at": "2026-12-19T05:34:25+00:00",
+    "last_attempt_at": "2026-12-20T07:33:35+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -527407,7 +527609,7 @@
     "r_tail": [],
     "entry_hours": {},
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 0,
+    "days_active": 1,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
@@ -527420,7 +527622,7 @@
     "e_status": "UNMEASURED: 0/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-19T05:34:25+00:00"
+      "at": "2026-12-20T07:33:35+00:00"
     }
   },
   "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0": {
@@ -527559,9 +527761,9 @@
     "spread_pts_charged": 4.0,
     "n_historical": 6,
     "ledger_append": {
-      "mode": "fresh",
-      "kept": 0,
-      "appended": 6,
+      "mode": "append",
+      "kept": 6,
+      "appended": 0,
       "drift": 0,
       "drift_fields": {},
       "derived_not_recorded": 0,
@@ -527570,7 +527772,7 @@
     },
     "broker_offset_h": 0.0,
     "sleeve_id": "c70bf9aa8849e3567081",
-    "last_attempt_at": "2026-12-19T05:34:37+00:00",
+    "last_attempt_at": "2026-12-20T07:33:36+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -527583,7 +527785,7 @@
     "r_tail": [],
     "entry_hours": {},
     "entry_hours_venue": "MT5:FusionMarkets-Live",
-    "days_active": 0,
+    "days_active": 1,
     "forward_t": 0.0,
     "e_value": "UNMEASURED",
     "e_crossed_at": null,
@@ -527596,7 +527798,7 @@
     "e_status": "UNMEASURED: 0/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-19T05:34:37+00:00"
+      "at": "2026-12-20T07:33:36+00:00"
     }
   },
   "GBPNZD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1": {
@@ -527993,12 +528195,12 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.0,
-    "days_active": 0,
+    "days_active": 1,
     "n_historical": 16,
     "ledger_append": {
-      "mode": "fresh",
-      "kept": 0,
-      "appended": 16,
+      "mode": "append",
+      "kept": 16,
+      "appended": 0,
       "drift": 0,
       "drift_fields": {},
       "derived_not_recorded": 0,
@@ -528007,7 +528209,7 @@
     },
     "broker_offset_h": 0.0,
     "sleeve_id": "fbac61a133c41c959eb3",
-    "last_attempt_at": "2026-12-19T05:34:44+00:00",
+    "last_attempt_at": "2026-12-20T07:33:36+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -528031,7 +528233,7 @@
     "e_status": "UNMEASURED: 0/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-19T05:34:44+00:00"
+      "at": "2026-12-20T07:33:37+00:00"
     }
   },
   "GBPNZD.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1": {
@@ -528229,12 +528431,12 @@
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
     "exp_r": 0.0,
-    "days_active": 0,
+    "days_active": 1,
     "n_historical": 3,
     "ledger_append": {
-      "mode": "fresh",
-      "kept": 0,
-      "appended": 3,
+      "mode": "append",
+      "kept": 3,
+      "appended": 0,
       "drift": 0,
       "drift_fields": {},
       "derived_not_recorded": 0,
@@ -528243,7 +528445,7 @@
     },
     "broker_offset_h": 0.0,
     "sleeve_id": "c8ea35552b791ea90f89",
-    "last_attempt_at": "2026-12-19T05:34:12+00:00",
+    "last_attempt_at": "2026-12-20T07:33:35+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
     "evidence_venue": "MT5:FusionMarkets-Live",
     "bar_source_stale": false,
@@ -528269,7 +528471,7 @@
     "e_status": "UNMEASURED: 0/20 trades",
     "forward_evidence": {
       "status": "MEASURED",
-      "at": "2026-12-19T05:34:12+00:00"
+      "at": "2026-12-20T07:33:35+00:00"
     }
   },
   "EURCHF.mass_screen_cond.asia@M30#atr_n=20_cond_feat=hour_cond_hi=8.0_cond_lo=0.0_direction=1_feat=ret_1_gv=1_hold=2_hour=-1_leader=_op=lt_session=asia_stop_atr=2.5_thr=-1.53191_weekday=-1": {
@@ -528846,12 +529048,12 @@
     "spread_pts_charged": 4.0,
     "n_historical": 55,
     "last_error": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_rule_builder_asia#add_every_r=0_0_add_frac=0_0_add_max=0_atr_n=14_entry_tree=['gt', 'spread', 0_1144]_expansion_mult=0_0_filters=[{'f': 'vol_regime', 'n': 6000, 'a#h4330023ebe65a6be.json\"",
-    "last_error_at": "2026-12-19T05:33:36+00:00",
-    "last_attempt_at": "2026-12-19T05:33:36+00:00",
+    "last_error_at": "2026-12-20T07:33:30+00:00",
+    "last_attempt_at": "2026-12-20T07:33:30+00:00",
     "forward_evidence": {
       "status": "UNMEASURED",
       "why": "OSError: [Errno 22] Invalid argument: \"C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADCHF_rule_builder_asia#add_every_r=0_0_add_frac=0_0_add_max=0_atr_n=14_entry_tree=['gt', 'spread', 0_1144]_expansion_mult=0_0_filters=[{'f': 'vol_regime', 'n': 6000, 'a#h4330023ebe65a6be.json\"",
-      "at": "2026-12-19T05:33:36+00:00"
+      "at": "2026-12-20T07:33:30+00:00"
     }
   },
   "GBPAUD.ensemble.asia@M30#hold_bars=12_members=[{'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 6, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=79c92792aa23d9bc', 'sharpe': 0.2116}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 6, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=6056b1c689844a47', 'sharpe': 0.2116}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['decay', 'spread', 12], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'follow', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=050f3252434ab473', 'sharpe': 0.2107}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=e3afd8baf1c7003b', 'sharpe': 0.2012}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=96077f66ef5330a3', 'sharpe': 0.2012}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=02a130abf24c0b3a', 'sharpe': 0.2012}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=5706b4f8f132404a', 'sharpe': 0.1937}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=6e1609299a9f76e7', 'sharpe': 0.1937}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 8, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=92874672324c0380', 'sharpe': 0.1932}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 8, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=a53eedef818f3ca1', 'sharpe': 0.1932}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 8, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=c13459f4f084e890', 'sharpe': 0.1932}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=30694ca7a22bf540', 'sharpe': 0.1909}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=3175a6097d785c81', 'sharpe': 0.1909}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=49a9a96547df0067', 'sharpe': 0.1909}, {'symbol': 'GBPCAD', 'family': 'mass_screen_clock', 'params': {'atr_n': 20, 'cond_feat': '', 'cond_hi': 1e+300, 'cond_lo': -1e+300, 'direction': -1, 'feat': '', 'gv': 1, 'hold': 2, 'hour': 21, 'leader': '', 'op': 'gt', 'stop_atr': 2.5, 'thr': 0.0, 'weekday': 0}, 'cell': 'GBPCAD.mass_screen_clock.p=f0b3e02916f98b97', 'sharpe': 0.1833}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=2d13954f8826c160', 'sharpe': 0.181}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=9fa9e7c5c93564a0', 'sharpe': 0.181}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['ts_backfill', ['std', 'spread', 12], 3], 'hold_bars': 64, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'follow', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=984ac056d8cf0309', 'sharpe': 0.1751}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 4, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=9c4c89ddfecd2512', 'sharpe': 0.1746}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 4, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=f6beabd0b6869252', 'sharpe': 0.1746}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 4, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=812150eb7e693724', 'sharpe': 0.1746}]_session=asia_threshold=0.5_weights=[0.055669, 0.055669, 0.044519, 0.044322, 0.044322, 0.044322, 0.057431, 0.057431, 0.046513, 0.046513, 0.046513, 0.044322, 0.044322, 0.044322, 0.018304, 0.057431, 0.057431, 0.042427, 0.049406, 0.049406, 0.049406]": {
@@ -535574,6 +535776,406 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-19T21:22:59+00:00"
+    }
+  },
+  "AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_regime=low_vol_representation=macro": {
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "BLOCKED_SLEEVE_ERROR",
+    "enrolled_at": "2026-12-20T07:30:45+00:00",
+    "promotion_authority": false,
+    "order_authority": false,
+    "evidence_note": "0 forward observation(s) since the clock froze; 9 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
+    "certificate_test_id": "external.AUDUSD@M15.overnight_gap_decay.p=f3103a007a1d3582",
+    "certificate_test_ids": [
+      "external.AUDUSD@M15.overnight_gap_decay.p=f3103a007a1d3582"
+    ],
+    "spread_basis": "fill_hour_00",
+    "spread_pts_charged": 9.0,
+    "n_historical": 9,
+    "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_AUDUSD_overnight_gap_decay_asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0_5_regime=low_vol_representation=macro.json'",
+    "last_error_at": "2026-12-20T07:31:00+00:00",
+    "last_attempt_at": "2026-12-20T07:31:00+00:00",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_AUDUSD_overnight_gap_decay_asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0_5_regime=low_vol_representation=macro.json'",
+      "at": "2026-12-20T07:31:00+00:00"
+    }
+  },
+  "AUDUSD.clock_transition.continuous@M30#conditioner=alt:xfer_spx_vix_levmoney:x_pct:gt:0.5_label=tokyo_open_regime=low_vol_representation=cross_asset_side=1_stamp_hour=0": {
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "BLOCKED_SLEEVE_ERROR",
+    "enrolled_at": "2026-12-20T07:30:45+00:00",
+    "promotion_authority": false,
+    "order_authority": false,
+    "evidence_note": "0 forward observation(s) since the clock froze; 15 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "spread_basis": "fill_hour_00",
+    "spread_pts_charged": 9.0,
+    "n_historical": 15,
+    "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_AUDUSD_clock_transition_continuous@M30#conditioner=alt:xfer_spx_vix_levmoney:x_pct:gt:0_5_label=tokyo_open_regime=low_vol_representation=cross_asset_side=1_stamp_hour=0.json'",
+    "last_error_at": "2026-12-20T07:31:04+00:00",
+    "last_attempt_at": "2026-12-20T07:31:04+00:00",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_AUDUSD_clock_transition_continuous@M30#conditioner=alt:xfer_spx_vix_levmoney:x_pct:gt:0_5_label=tokyo_open_regime=low_vol_representation=cross_asset_side=1_stamp_hour=0.json'",
+      "at": "2026-12-20T07:31:04+00:00"
+    }
+  },
+  "GBPCAD.lead_lag.asia@M30#conditioner=alt:fred_cb_relative_stance_audusd:rel_resid_pct:gt:0.5_direction=opposite_driver_symbol=GBPNOK_hold_bars=2_lag=2_representation=macro_session=asia": {
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "BLOCKED_SLEEVE_ERROR",
+    "enrolled_at": "2026-12-20T07:30:45+00:00",
+    "promotion_authority": false,
+    "order_authority": false,
+    "evidence_note": "0 forward observation(s) since the clock froze; 94 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
+    "certificate_test_id": "external.GBPCAD@M30.lead_lag.p=774c2215100f229c",
+    "certificate_test_ids": [
+      "external.GBPCAD@M30.lead_lag.p=774c2215100f229c"
+    ],
+    "spread_basis": "fill_hour_01",
+    "spread_pts_charged": 7.0,
+    "runtime_windows_before": [
+      {
+        "version": "legacy-unfiltered",
+        "summary": {
+          "n": 0,
+          "cum_r": 0.0,
+          "max_dd_r": 0.0,
+          "first_entry": null,
+          "last_entry": null,
+          "status": "ACTIVE"
+        },
+        "legacy_ledger_may_be_shared": true,
+        "archived_ledger": null,
+        "ended_at": "2026-12-20T07:31:18+00:00"
+      }
+    ],
+    "identity": "session-6b08b9bfc3f81de2",
+    "runtime_version": "session-6b08b9bfc3f81de2",
+    "runtime_contract": "contract-d65ab4faccecc78a",
+    "forward_start": "2026-12-20T07:31:18+00:00",
+    "exp_r": 0.0,
+    "days_active": 0,
+    "n_historical": 94,
+    "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_GBPCAD_lead_lag_asia@M30#conditioner=alt:fred_cb_relative_stance_audusd:rel_resid_pct:gt:0_5_direction=opposite_driver_symbol=GBPNOK_hold_bars=2_lag=2_representation=macro_session=asia.json'",
+    "last_error_at": "2026-12-20T07:31:19+00:00",
+    "last_attempt_at": "2026-12-20T07:31:19+00:00",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_GBPCAD_lead_lag_asia@M30#conditioner=alt:fred_cb_relative_stance_audusd:rel_resid_pct:gt:0_5_direction=opposite_driver_symbol=GBPNOK_hold_bars=2_lag=2_representation=macro_session=asia.json'",
+      "at": "2026-12-20T07:31:19+00:00"
+    }
+  },
+  "XAUAUD.spread_state.continuous@M15#conditioner=alt:cz_season_XAUAUD:season_pct:gt:0.5_session=ny": {
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "BLOCKED_SLEEVE_ERROR",
+    "enrolled_at": "2026-12-20T07:30:45+00:00",
+    "promotion_authority": false,
+    "order_authority": false,
+    "evidence_note": "0 forward observation(s) since the clock froze; 32 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "spread_basis": "fill_hour_15",
+    "spread_pts_charged": 11.0,
+    "runtime_windows_before": [
+      {
+        "version": "legacy-unfiltered",
+        "summary": {
+          "n": 0,
+          "cum_r": 0.0,
+          "max_dd_r": 0.0,
+          "first_entry": null,
+          "last_entry": null,
+          "status": "ACTIVE"
+        },
+        "legacy_ledger_may_be_shared": true,
+        "archived_ledger": null,
+        "ended_at": "2026-12-20T07:31:21+00:00"
+      }
+    ],
+    "identity": "session-6b08b9bfc3f81de2",
+    "runtime_version": "session-6b08b9bfc3f81de2",
+    "runtime_contract": "contract-d65ab4faccecc78a",
+    "forward_start": "2026-12-20T07:31:21+00:00",
+    "exp_r": 0.0,
+    "days_active": 0,
+    "n_historical": 32,
+    "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_XAUAUD_spread_state_continuous@M15#conditioner=alt:cz_season_XAUAUD:season_pct:gt:0_5_session=ny.json'",
+    "last_error_at": "2026-12-20T07:31:22+00:00",
+    "last_attempt_at": "2026-12-20T07:31:22+00:00",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_XAUAUD_spread_state_continuous@M15#conditioner=alt:cz_season_XAUAUD:season_pct:gt:0_5_session=ny.json'",
+      "at": "2026-12-20T07:31:22+00:00"
+    }
+  },
+  "CADJPY.lead_lag.asia#conditioner=alt:fred_cb_relative_stance_audusd:rel_resid_pct:gt:0.5_direction=opposite_driver_symbol=GBPNOK_hold_bars=2_lag=2_representation=macro_session=asia": {
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "BLOCKED_SLEEVE_ERROR",
+    "enrolled_at": "2026-12-20T07:30:45+00:00",
+    "promotion_authority": false,
+    "order_authority": false,
+    "evidence_note": "0 forward observation(s) since the clock froze; 70 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
+    "certificate_test_id": "external.CADJPY.lead_lag.p=8ce4df28cdba06ec",
+    "certificate_test_ids": [
+      "external.CADJPY.lead_lag.p=8ce4df28cdba06ec"
+    ],
+    "spread_basis": "fill_hour_01",
+    "spread_pts_charged": 3.0,
+    "runtime_windows_before": [
+      {
+        "version": "legacy-unfiltered",
+        "summary": {
+          "n": 0,
+          "cum_r": 0.0,
+          "max_dd_r": 0.0,
+          "first_entry": null,
+          "last_entry": null,
+          "status": "ACTIVE"
+        },
+        "legacy_ledger_may_be_shared": true,
+        "archived_ledger": null,
+        "ended_at": "2026-12-20T07:31:06+00:00"
+      }
+    ],
+    "identity": "session-6b08b9bfc3f81de2",
+    "runtime_version": "session-6b08b9bfc3f81de2",
+    "runtime_contract": "contract-d65ab4faccecc78a",
+    "forward_start": "2026-12-20T07:31:06+00:00",
+    "exp_r": 0.0,
+    "days_active": 0,
+    "n_historical": 70,
+    "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADJPY_lead_lag_asia#conditioner=alt:fred_cb_relative_stance_audusd:rel_resid_pct:gt:0_5_direction=opposite_driver_symbol=GBPNOK_hold_bars=2_lag=2_representation=macro_session=asia.json'",
+    "last_error_at": "2026-12-20T07:31:07+00:00",
+    "last_attempt_at": "2026-12-20T07:31:07+00:00",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CADJPY_lead_lag_asia#conditioner=alt:fred_cb_relative_stance_audusd:rel_resid_pct:gt:0_5_direction=opposite_driver_symbol=GBPNOK_hold_bars=2_lag=2_representation=macro_session=asia.json'",
+      "at": "2026-12-20T07:31:07+00:00"
+    }
+  },
+  "AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_representation=macro_session=asia": {
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "BLOCKED_SLEEVE_ERROR",
+    "enrolled_at": "2026-12-20T07:30:45+00:00",
+    "promotion_authority": false,
+    "order_authority": false,
+    "evidence_note": "0 forward observation(s) since the clock froze; 10 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
+    "certificate_test_id": "external.AUDUSD@M15.overnight_gap_decay.p=a1244049420d9fc6",
+    "certificate_test_ids": [
+      "external.AUDUSD@M15.overnight_gap_decay.p=a1244049420d9fc6"
+    ],
+    "spread_basis": "fill_hour_00",
+    "spread_pts_charged": 9.0,
+    "runtime_windows_before": [
+      {
+        "version": "legacy-unfiltered",
+        "summary": {
+          "n": 0,
+          "cum_r": 0.0,
+          "max_dd_r": 0.0,
+          "first_entry": null,
+          "last_entry": null,
+          "status": "ACTIVE"
+        },
+        "legacy_ledger_may_be_shared": true,
+        "archived_ledger": null,
+        "ended_at": "2026-12-20T07:31:01+00:00"
+      }
+    ],
+    "identity": "session-6b08b9bfc3f81de2",
+    "runtime_version": "session-6b08b9bfc3f81de2",
+    "runtime_contract": "contract-d65ab4faccecc78a",
+    "forward_start": "2026-12-20T07:31:01+00:00",
+    "exp_r": 0.0,
+    "days_active": 0,
+    "n_historical": 10,
+    "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_AUDUSD_overnight_gap_decay_asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0_5_representation=macro_session=asia.json'",
+    "last_error_at": "2026-12-20T07:31:03+00:00",
+    "last_attempt_at": "2026-12-20T07:31:03+00:00",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_AUDUSD_overnight_gap_decay_asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0_5_representation=macro_session=asia.json'",
+      "at": "2026-12-20T07:31:03+00:00"
+    }
+  },
+  "EURUSD.overnight_gap_decay.asia@M15#entry_timing=delayed_execution_style=market_gap_atr=1.0_session=ny_open_ttl_bars=128": {
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "PROMOTION CANDIDATE",
+    "enrolled_at": "2026-12-20T07:30:45+00:00",
+    "promotion_authority": false,
+    "order_authority": false,
+    "evidence_note": "0 forward observation(s) since the clock froze; 10 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "certificate_test_id": "external.EURUSD@M15.overnight_gap_decay.p=2bbda2dc504e0dc5",
+    "certificate_test_ids": [
+      "external.EURUSD@M15.overnight_gap_decay.p=2bbda2dc504e0dc5"
+    ],
+    "spread_basis": "fill_hour_00",
+    "spread_pts_charged": 9.0,
+    "n_historical": 10,
+    "ledger_append": {
+      "mode": "fresh",
+      "kept": 0,
+      "appended": 10,
+      "drift": 0,
+      "drift_fields": {},
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "broker_offset_h": 0.0,
+    "forward_start": "2026-12-20T07:31:15.765284+00:00",
+    "sleeve_id": "af8289467589fe0b0077",
+    "last_attempt_at": "2026-12-20T07:31:17+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "exp_r": 0.0,
+    "sum_r2": 0.0,
+    "r_tail": [],
+    "entry_hours": {},
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "days_active": 0,
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 0,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 0/20 trades",
+    "promoted_instant": true,
+    "forward_evidence": {
+      "status": "MEASURED",
+      "at": "2026-12-20T07:31:17+00:00"
+    }
+  },
+  "AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_representation=macro": {
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "BLOCKED_SLEEVE_ERROR",
+    "enrolled_at": "2026-12-20T07:30:45+00:00",
+    "promotion_authority": false,
+    "order_authority": false,
+    "evidence_note": "0 forward observation(s) since the clock froze; 10 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
+    "certificate_test_id": "external.AUDUSD@M15.overnight_gap_decay.p=1c68a44fb7006571",
+    "certificate_test_ids": [
+      "external.AUDUSD@M15.overnight_gap_decay.p=1c68a44fb7006571"
+    ],
+    "spread_basis": "fill_hour_00",
+    "spread_pts_charged": 9.0,
+    "n_historical": 10,
+    "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_AUDUSD_overnight_gap_decay_asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0_5_representation=macro.json'",
+    "last_error_at": "2026-12-20T07:31:03+00:00",
+    "last_attempt_at": "2026-12-20T07:31:03+00:00",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_AUDUSD_overnight_gap_decay_asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0_5_representation=macro.json'",
+      "at": "2026-12-20T07:31:03+00:00"
+    }
+  },
+  "AUDUSD.clock_transition.continuous@M30#conditioner=alt:xfer_spx_vix_levmoney:x_pct:gt:0.5_label=tokyo_open_representation=cross_asset_side=1_stamp_hour=0": {
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "BLOCKED_SLEEVE_ERROR",
+    "enrolled_at": "2026-12-20T07:30:45+00:00",
+    "promotion_authority": false,
+    "order_authority": false,
+    "evidence_note": "0 forward observation(s) since the clock froze; 33 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "spread_basis": "fill_hour_00",
+    "spread_pts_charged": 9.0,
+    "n_historical": 33,
+    "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_AUDUSD_clock_transition_continuous@M30#conditioner=alt:xfer_spx_vix_levmoney:x_pct:gt:0_5_label=tokyo_open_representation=cross_asset_side=1_stamp_hour=0.json'",
+    "last_error_at": "2026-12-20T07:31:04+00:00",
+    "last_attempt_at": "2026-12-20T07:31:04+00:00",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_AUDUSD_clock_transition_continuous@M30#conditioner=alt:xfer_spx_vix_levmoney:x_pct:gt:0_5_label=tokyo_open_representation=cross_asset_side=1_stamp_hour=0.json'",
+      "at": "2026-12-20T07:31:04+00:00"
+    }
+  },
+  "CHFJPY.triangle.continuous@M30#conditioner=alt:cz_season_CHFJPY:season_pct:gt:0.5_leg_b_symbol=USDCHF_leg_c_symbol=USDJPY_representation=seasonality_session=asia_sign_b=-1_sign_c=1": {
+    "n": 0,
+    "cum_r": 0.0,
+    "max_dd_r": 0.0,
+    "first_entry": null,
+    "last_entry": null,
+    "status": "BLOCKED_SLEEVE_ERROR",
+    "enrolled_at": "2026-12-20T07:30:45+00:00",
+    "promotion_authority": false,
+    "order_authority": false,
+    "evidence_note": "0 forward observation(s) since the clock froze; 18 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "spread_basis": "fill_hour_00",
+    "spread_pts_charged": 80.0,
+    "runtime_windows_before": [
+      {
+        "version": "legacy-unfiltered",
+        "summary": {
+          "n": 0,
+          "cum_r": 0.0,
+          "max_dd_r": 0.0,
+          "first_entry": null,
+          "last_entry": null,
+          "status": "ACTIVE"
+        },
+        "legacy_ledger_may_be_shared": true,
+        "archived_ledger": null,
+        "ended_at": "2026-12-20T07:31:14+00:00"
+      }
+    ],
+    "identity": "session-6b08b9bfc3f81de2",
+    "runtime_version": "session-6b08b9bfc3f81de2",
+    "runtime_contract": "contract-d65ab4faccecc78a",
+    "forward_start": "2026-12-20T07:31:14+00:00",
+    "exp_r": 0.0,
+    "days_active": 0,
+    "n_historical": 18,
+    "last_error": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CHFJPY_triangle_continuous@M30#conditioner=alt:cz_season_CHFJPY:season_pct:gt:0_5_leg_b_symbol=USDCHF_leg_c_symbol=USDJPY_representation=seasonality_session=asia_sign_b=-1_sign_c=1.json'",
+    "last_error_at": "2026-12-20T07:31:15+00:00",
+    "last_attempt_at": "2026-12-20T07:31:15+00:00",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "OSError: [Errno 22] Invalid argument: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\reports\\\\shadow\\\\ledger_CHFJPY_triangle_continuous@M30#conditioner=alt:cz_season_CHFJPY:season_pct:gt:0_5_leg_b_symbol=USDCHF_leg_c_symbol=USDJPY_representation=seasonality_session=asia_sign_b=-1_sign_c=1.json'",
+      "at": "2026-12-20T07:31:15+00:00"
     }
   }
 }
