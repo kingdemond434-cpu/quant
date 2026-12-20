@@ -300091,7 +300091,7 @@
         "joined": "no allocator row answers to any of [\"cadchf.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"cadchf.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T22:51:36+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -300145,7 +300145,9 @@
       },
       "demoted_at": "2026-12-16T23:56:08+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-20T12:56:23+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -301614,7 +301616,7 @@
         "joined": "no allocator row answers to any of [\"cadchf.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"cadchf.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T22:51:43+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -301665,7 +301667,9 @@
       },
       "demoted_at": "2026-12-16T23:56:08+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-20T12:56:23+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -302295,7 +302299,7 @@
         "joined": "no allocator row answers to any of [\"cadchf.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"cadchf.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T22:51:45+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -302349,7 +302353,9 @@
       },
       "demoted_at": "2026-12-16T23:56:08+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-20T12:56:23+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 5], 3]]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -347939,7 +347945,7 @@
         "joined": "no allocator row answers to any of [\"cadchf.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"cadchf.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T09:31:26+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -347986,7 +347992,9 @@
       },
       "demoted_at": "2026-12-16T23:56:08+00:00",
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-20T12:56:23+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=16_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -422695,7 +422703,7 @@
         "joined": "no allocator row answers to any of [\"cadchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"cadchf.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\", 'cadchf|formula|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-13T02:46:20+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -422749,7 +422757,9 @@
       "demote_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "canonical_identity": "cadchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-20T12:56:23+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -425614,7 +425624,7 @@
         "joined": "joined on 'eurnzd|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'eurnzd|asia' prices 'mass_screen_clock', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-13T10:21:38+00:00",
       "shadow_exp": 0.7787271043648037,
       "family": "formula",
@@ -425658,7 +425668,9 @@
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
       "canonical_identity": "eurnzd|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-20T12:56:23+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
