@@ -2,8 +2,8 @@
  "artifact": "RATES_INDEX_STATE",
  "schema_version": 2,
  "report_only": true,
- "generated_at": "2026-12-19T19:49:17.012493+00:00",
- "as_of": "2026-12-19",
+ "generated_at": "2026-12-20T09:02:23.941617+00:00",
+ "as_of": "2026-12-20",
  "source": "desks/mt5/research/rates_index_state.py",
  "idea_queue_row": 206,
  "status": "PARTIAL",
@@ -32,7 +32,7 @@
    "series": "UST10Y",
    "freshness": {
     "obs_date": "2026-12-18",
-    "known_at": "2026-12-19",
+    "known_at": "2026-12-20",
     "age_business_days": 1,
     "status": "MEASURED"
    }
@@ -43,7 +43,7 @@
    "series": "UST2Y",
    "freshness": {
     "obs_date": "2026-12-18",
-    "known_at": "2026-12-19",
+    "known_at": "2026-12-20",
     "age_business_days": 1,
     "status": "MEASURED"
    }
@@ -54,7 +54,7 @@
    "formula": "UST10Y - UST2Y",
    "freshness": {
     "obs_date": "2026-12-18",
-    "known_at": "2026-12-19",
+    "known_at": "2026-12-20",
     "age_business_days": 1,
     "status": "MEASURED"
    }
@@ -65,7 +65,7 @@
    "formula": "2 x UST5Y - UST2Y - UST10Y",
    "freshness": {
     "obs_date": "2026-12-18",
-    "known_at": "2026-12-19",
+    "known_at": "2026-12-20",
     "age_business_days": 1,
     "status": "MEASURED"
    }
@@ -76,7 +76,7 @@
    "series": "USTREAL10Y",
    "freshness": {
     "obs_date": "2026-12-18",
-    "known_at": "2026-12-19",
+    "known_at": "2026-12-20",
     "age_business_days": 1,
     "status": "MEASURED"
    }
@@ -87,7 +87,7 @@
    "formula": "UST10Y - USTREAL10Y",
    "freshness": {
     "obs_date": "2026-12-18",
-    "known_at": "2026-12-19",
+    "known_at": "2026-12-20",
     "age_business_days": 1,
     "status": "MEASURED"
    }
@@ -124,28 +124,28 @@
    "n_obs": 491,
    "first_obs": "2025-01-02",
    "last_obs": "2026-12-18",
-   "known_at": "2026-12-19"
+   "known_at": "2026-12-20"
   },
   "UST5Y": {
    "status": "MEASURED",
    "n_obs": 491,
    "first_obs": "2025-01-02",
    "last_obs": "2026-12-18",
-   "known_at": "2026-12-19"
+   "known_at": "2026-12-20"
   },
   "UST10Y": {
    "status": "MEASURED",
    "n_obs": 491,
    "first_obs": "2025-01-02",
    "last_obs": "2026-12-18",
-   "known_at": "2026-12-19"
+   "known_at": "2026-12-20"
   },
   "USTREAL10Y": {
    "status": "MEASURED",
    "n_obs": 491,
    "first_obs": "2025-01-02",
    "last_obs": "2026-12-18",
-   "known_at": "2026-12-19"
+   "known_at": "2026-12-20"
   },
   "ACMTP10": {
    "status": "UNMEASURED",

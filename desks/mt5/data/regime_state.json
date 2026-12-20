@@ -1,5 +1,5 @@
 {
-  "swept_at": "2026-12-20T08:38:04.080875+00:00",
+  "swept_at": "2026-12-20T09:00:39.239569+00:00",
   "sleeves": {
     "AUDCAD|carry_risk_off_asia@M5#hold_d=5_mode=harvest_risk_symbol=US500_symbol=EURUSD_z_thr=1_0": {
       "n": 0,
@@ -38563,8 +38563,8 @@
       "avg_loss_r": 0.0,
       "max_dd_r": 0.0,
       "flag": "ok",
-      "shadow_n": 11,
-      "shadow_exp_r": 0.4778,
+      "shadow_n": 12,
+      "shadow_exp_r": 0.3492,
       "woke_on_shadow": false
     },
     "BTCUSD|monday_gap_asia#regime=low_vol": {
@@ -57518,6 +57518,28 @@
       "flag": "ok",
       "shadow_n": 90,
       "shadow_exp_r": 0.1262,
+      "woke_on_shadow": false
+    },
+    "EURCAD|formula_continuous@M5#atr_n=20_entry_z=1_5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=24_norm=240_regime=high_vol_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 38,
+      "shadow_exp_r": 0.042,
+      "woke_on_shadow": false
+    },
+    "EURCAD|formula_continuous@M5#atr_n=20_entry_z=1_5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=12_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0844,
       "woke_on_shadow": false
     },
     "EURCAD|joint_genome_asia#base_family=overnight_gap_decay_session=asia_state_band=calm": {
@@ -134047,6 +134069,17 @@
       "shadow_exp_r": -0.0746,
       "woke_on_shadow": false
     },
+    "XAUEUR|mass_screen_cond_continuous@M30#atr_n=20_cond_feat=hour_cond_hi=8_0_cond_lo=0_0_direction=1_feat=ret_2_gv=1_hold=4_hour=-1_leader=_op=lt_session=asia_stop_atr=2_5_#h57759cb325c47966": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 39,
+      "shadow_exp_r": 0.1257,
+      "woke_on_shadow": false
+    },
     "XAUEUR|range_reversion_asia": {
       "n": 0,
       "exp_r": 0.0,
@@ -135129,8 +135162,8 @@
   "hibernate_filter_value": {
     "verdict": "STALE_INPUT",
     "stale_verdict": null,
-    "age_h": 3.1,
-    "input_age_h": 1228.4,
+    "age_h": 3.5,
+    "input_age_h": 1228.8,
     "decisions_last_at": "2026-10-30T04:12:06+00:00",
     "why": "the report is fresh but data/decision_ledger.jsonl (the gateway's decisions) has recorded nothing new; the verdict is old evidence"
   }

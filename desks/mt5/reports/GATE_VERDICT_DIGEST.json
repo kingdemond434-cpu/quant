@@ -1,6 +1,6 @@
 {
  "schema": "gate_verdict_digest/1",
- "generated_at": "2026-12-20T08:45:25+00:00",
+ "generated_at": "2026-12-20T08:55:37+00:00",
  "status": "MEASURED",
  "producer": "desks/mt5/research/gate_verdict_digest.py --live (job supervisor producer judge_verdict_digest, continuous; incremental over the judge's ledger)",
  "ledger": {
@@ -1630,9 +1630,9 @@
   ],
   "read": {
    "mode": "incremental",
-   "from_offset": 1073455906,
+   "from_offset": 1073526897,
    "to_offset": 1073526897,
-   "bytes_read": 70991
+   "bytes_read": 0
   }
  },
  "latest_sweep": {
