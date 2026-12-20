@@ -1,14 +1,86 @@
 {
- "at": "2026-12-20T08:01:02.350730+00:00",
+ "at": "2026-12-20T08:18:13.261628+00:00",
  "partial": true,
- "phase": "panels",
+ "phase": "donated",
  "dry_run": false,
- "elapsed_s": 130.61,
+ "elapsed_s": 1161.53,
  "objects": {
-  "admitted": 0
+  "admitted": 47
  },
  "donation": {
-  "status": "NOT_YET: the pass is past its panels"
+  "donated": 2,
+  "path": "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\mathlab\\discoveries_20261220_0813.json",
+  "refused_untradeable": 23,
+  "refusal_classes": {
+   "UNIT_ALGEBRA_OR_DEPTH": 1,
+   "NON_BAR_SERIES": 21,
+   "CONSTANT_LEAF": 1
+  },
+  "offered_rows": 3,
+  "refusals": [],
+  "already_donated_in_a_previous_pass": 21,
+  "ledger": {
+   "ledger": "v2"
+  },
+  "source": "mathlab",
+  "refused_unstamped": 0,
+  "refused_wrong_lane": 0,
+  "lane_refusals": [],
+  "blinded": {
+   "rows": 3,
+   "violations": 3,
+   "fields_stripped": 6
+  },
+  "spec_validator": {
+   "status": "APPLIED",
+   "judge": "sealed external_gauntlet.modifier_preflight",
+   "offered": 3,
+   "ok": 3
+  },
+  "dedup": {
+   "n_in": 3,
+   "already_judged": 1,
+   "in_batch": 0,
+   "unkeyed": 0,
+   "judged_set": "MEASURED",
+   "novelty": {
+    "n_in": 2,
+    "queue": 0,
+    "docket": 0,
+    "judged": 0,
+    "mutated": 0,
+    "n_out": 2,
+    "measured": true
+   },
+   "already_held": 0,
+   "mutated_to_unexplored": 0,
+   "n_out": 2,
+   "duplicate_share": 0.3333
+  },
+  "failure_feedback": {
+   "source": "mathlab",
+   "n": 2,
+   "status": "MEASURED",
+   "dying": 0,
+   "reviving": 2,
+   "table_at": "2026-12-20T05:18:16+00:00",
+   "why": "ordered by the failure prior, dying structures last; nothing dropped"
+  },
+  "llm_stamped": 0,
+  "llm_unattributed": 0,
+  "prereg": {
+   "preregistered": 2,
+   "failed": 0,
+   "already": 0,
+   "reasons": {},
+   "failures": []
+  },
+  "registry_seconds": 256.097,
+  "registry_rows_per_s": 0.0,
+  "by_tradition": {
+   "spectral": 2
+  },
+  "status": "DONATED"
  },
  "completed_at": "2026-12-20T06:54:28.349416+00:00"
 }
