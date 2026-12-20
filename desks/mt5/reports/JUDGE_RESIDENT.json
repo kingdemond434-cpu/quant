@@ -1,76 +1,78 @@
 {
- "pid": 11584,
- "started_utc": "2026-12-20T05:51:05+00:00",
+ "pid": 6696,
+ "started_utc": "2026-12-20T12:27:16+00:00",
  "task_limit_s": 0.0,
- "sweeps": 3,
+ "sweeps": 0,
  "failures": 0,
  "lane_held": 0,
  "hung_kills": 10,
- "busy_seconds": 16551.2,
+ "busy_seconds": 0.0,
  "status": "SWEEPING",
  "longest_sweep_s": 305023.5,
  "consecutive_hangs": 0,
- "sweep_started_utc": "2026-12-20T10:26:56+00:00",
+ "sweep_started_utc": "2026-12-20T12:27:16+00:00",
  "hang_limit_s": 64800.0,
- "last_rc": 0,
- "last_sweep_s": 5923.5,
- "uptime_s": 16551.4,
- "last_sweep_ended_utc": "2026-12-20T10:26:56+00:00",
- "heartbeat_utc": "2026-12-20T10:34:56+00:00",
+ "heartbeat_utc": "2026-12-20T12:37:02+00:00",
  "sweep_phase": {
-  "pid": 22660,
-  "sweep_started_utc": "2026-12-20T10:28:01+00:00",
+  "pid": 7536,
+  "sweep_started_utc": "2026-12-20T12:27:31+00:00",
   "phases": {},
   "phase": "plan",
-  "phase_started_utc": "2026-12-20T10:28:01+00:00",
-  "plan_steps": {},
-  "plan_step": "lane_and_docket",
-  "plan_step_started_utc": "2026-12-20T10:28:01+00:00",
+  "phase_started_utc": "2026-12-20T12:27:31+00:00",
+  "plan_steps": {
+   "lane_and_docket": 326.5
+  },
+  "plan_step": "docket_grouping",
+  "plan_step_started_utc": "2026-12-20T12:32:57+00:00",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 32,
+     "samples": 45,
      "top": [
       {
        "stack": "external_gauntlet.py:refill:4538 < external_gauntlet.py:iter_json_array:4572 < external_gauntlet.py:main:4672 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
-       "n": 8,
-       "share": 0.25
+       "n": 11,
+       "share": 0.244
+      },
+      {
+       "stack": "decoder.py:raw_decode:361 < external_gauntlet.py:iter_json_array:4568 < external_gauntlet.py:main:4727 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
+       "n": 6,
+       "share": 0.133
       },
       {
        "stack": "decoder.py:raw_decode:361 < external_gauntlet.py:iter_json_array:4568 < external_gauntlet.py:main:4672 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
-       "n": 7,
-       "share": 0.219
+       "n": 4,
+       "share": 0.089
       },
       {
        "stack": "encoder.py:iterencode:261 < encoder.py:encode:200 < __init__.py:dumps:238 < external_gauntlet.py:_group_cell:4604 < external_gauntlet.py:main:4681 < external_gauntlet.py:run_sharded:6690",
-       "n": 3,
-       "share": 0.094
+       "n": 4,
+       "share": 0.089
       },
       {
-       "stack": "pit.py:<genexpr>:115 < pit.py:is_stamped:115 < external_gauntlet.py:main:4674 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
+       "stack": "external_gauntlet.py:refill:4538 < external_gauntlet.py:iter_json_array:4572 < external_gauntlet.py:main:4727 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
        "n": 3,
-       "share": 0.094
-      },
-      {
-       "stack": "external_gauntlet.py:_group_cell:4611 < external_gauntlet.py:main:4681 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391 < run_sharded_gauntlet.py:main:4370",
-       "n": 2,
-       "share": 0.062
+       "share": 0.067
       }
      ],
      "process": {
-      "cpu_s": 103.7,
-      "page_faults": 4082383.0,
-      "read_bytes": 3054942132.0,
-      "write_bytes": 19796.0,
-      "sampled_s": 310.0,
-      "rss_mb_max": 3875.4,
-      "cpu_share_of_wall": 0.334
+      "cpu_s": 287.6,
+      "page_faults": 12153545.0,
+      "read_bytes": 9035097655.0,
+      "write_bytes": 67134.0,
+      "sampled_s": 440.0,
+      "rss_mb_max": 7870.2,
+      "cpu_share_of_wall": 0.654
      }
     }
    }
-  }
+  },
+  "plan_counts": {
+   "docket_rows": 3690548
+  },
+  "plan_last_marker": "Loaded 3690548 external survivors by streaming census"
  }
 }

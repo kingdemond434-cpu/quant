@@ -323640,7 +323640,7 @@
         "joined": "joined on 'cadjpy|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'cadjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T05:16:26+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -323674,14 +323674,16 @@
       "exec": "family_market",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'cadjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "current_standby_reason_at": "2026-12-18T17:11:18+00:00",
-      "cell_id": null,
-      "cert_key": null,
-      "cell_id_how": "unresolved: no certificate in the survivor store answers to this row",
+      "cell_id": "CADJPY@M30.formula.p=1133d26daf200344",
+      "cert_key": "external.CADJPY@M30.formula.p=1133d26daf200344",
+      "cell_id_how": "forward clock key",
       "canonical_identity": "cadjpy|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-20T10:41:25+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 2]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -323698,7 +323700,7 @@
         "joined": "joined on 'cadjpy|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'cadjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T05:16:26+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -323732,14 +323734,16 @@
       "exec": "family_market",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'cadjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "current_standby_reason_at": "2026-12-18T17:11:18+00:00",
-      "cell_id": null,
-      "cert_key": null,
-      "cell_id_how": "unresolved: no certificate in the survivor store answers to this row",
+      "cell_id": "CADJPY@M30.formula.p=95c14dba54b7fcbf",
+      "cert_key": "external.CADJPY@M30.formula.p=95c14dba54b7fcbf",
+      "cell_id_how": "forward clock key",
       "canonical_identity": "cadjpy|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-20T10:41:25+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=6_norm=240_regime=month_end_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -408631,7 +408635,7 @@
         "joined": "joined on 'cadjpy|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'cadjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-11T22:36:35+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -408661,14 +408665,16 @@
       "exec": "family_market",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'cadjpy|asia' prices 'entry_conditioned', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
       "current_standby_reason_at": "2026-12-18T17:11:18+00:00",
-      "cell_id": null,
-      "cert_key": null,
-      "cell_id_how": "unresolved: no certificate in the survivor store answers to this row",
+      "cell_id": "CADJPY@M30.formula.p=048f873d079deb49",
+      "cert_key": "external.CADJPY@M30.formula.p=048f873d079deb49",
+      "cell_id_how": "forward clock key",
       "canonical_identity": "cadjpy|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-19T09:13:54.036796+00:00",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-20T10:41:25+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -576175,6 +576181,45 @@
       "excluded_at": "2026-12-20T09:41:16+00:00",
       "excluded_class": "clock_broken",
       "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
+    },
+    {
+      "name": "XAUUSD.asia",
+      "symbol": "XAUUSD",
+      "lot": 0.01,
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['xauusd.asia', 'xauusd|session_range_breakout|asia', 'xauusd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['xauusd.asia', 'xauusd|session_range_breakout|asia', 'xauusd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-20T10:41:20+00:00",
+      "shadow_exp": 0.0,
+      "family": "session_range_breakout",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "XAUUSD.asia",
+      "sleeve_id": "c65aa8755bc440451fe3",
+      "window": "asia",
+      "vs_armed": {
+        "armed_exp_r": 0.1609,
+        "margin_r": -0.1609,
+        "trails_by_more_than": true
+      },
+      "state": null,
+      "standby_class": "unmeasured",
+      "current_standby_reason": "no allocator row answers to any of ['xauusd.asia', 'xauusd|session_range_breakout|asia', 'xauusd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-20T10:41:33+00:00",
+      "cell_id": null,
+      "cert_key": null,
+      "cell_id_how": "unresolved: no certificate in the survivor store answers to this row",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-19T09:13:54.036796+00:00"
     }
   ]
 }

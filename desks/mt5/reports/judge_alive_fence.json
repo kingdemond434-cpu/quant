@@ -1,14 +1,24 @@
 {
- "generated_utc": "2026-12-20T09:57:39+00:00",
+ "generated_utc": "2026-12-20T12:30:08+00:00",
  "fence": "judge_alive",
- "verdict": "PASS",
- "state": "PASS",
- "why": "heartbeat RUNNING (phase build_shards, last beat 2026-12-20T09:57:37+00:00); stall record CLEAR",
+ "verdict": "FAIL",
+ "state": "FAIL",
+ "why": "the judge STALLED (died_unrecorded) at 2026-12-20T12:27:31+00:00 in phase plan, 0 consecutive; no sweep has finished since: sweep pid 22660 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 5937s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it",
  "checks": [
   {
    "metric": "judge_alive",
-   "state": "PASS",
-   "why": "heartbeat RUNNING (phase build_shards, last beat 2026-12-20T09:57:37+00:00); stall record CLEAR"
+   "state": "FAIL",
+   "stall": {
+    "reason": "died_unrecorded",
+    "detail": "sweep pid 22660 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 5937s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it could record why",
+    "stalled_utc": "2026-12-20T12:27:31+00:00",
+    "phase": "plan",
+    "shard": null,
+    "consecutive": 0,
+    "pid": 22660,
+    "lost_s": 1267.0
+   },
+   "why": "the judge STALLED (died_unrecorded) at 2026-12-20T12:27:31+00:00 in phase plan, 0 consecutive; no sweep has finished since: sweep pid 22660 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 5937s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it"
   },
   {
    "metric": "judge_stop",
