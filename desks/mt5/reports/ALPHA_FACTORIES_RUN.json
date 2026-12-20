@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T14:09:28+00:00",
+ "generated_at": "2026-12-20T15:07:32+00:00",
  "budget_s": 420.0,
  "dry_run": false,
  "family": "formula",
@@ -9,32 +9,40 @@
    "seat": "gplearn_factory",
    "symbols": [
     {
-     "symbol": "HK50",
-     "found": 4,
-     "donated": 4,
+     "symbol": "LNKUSD",
+     "found": 3,
+     "donated": 3,
      "programs_evaluated": 1500,
      "episodes": null,
      "rows": 2000
     },
     {
-     "symbol": "JPN225",
-     "found": 6,
-     "donated": 6,
-     "programs_evaluated": 300,
+     "symbol": "LTCUSD",
+     "found": 3,
+     "donated": 3,
+     "programs_evaluated": 1500,
+     "episodes": null,
+     "rows": 2000
+    },
+    {
+     "symbol": "MATICUSD",
+     "found": 2,
+     "donated": 2,
+     "programs_evaluated": 900,
      "episodes": null,
      "rows": 2000
     }
    ],
-   "cells": 10,
-   "trials": 10,
+   "cells": 8,
+   "trials": 8,
    "status": "RAN",
    "failure_feedback": {
     "source": "gplearn_factory",
-    "n": 6,
+    "n": 2,
     "status": "MEASURED",
     "dying": 0,
-    "reviving": 6,
-    "table_at": "2026-12-20T09:16:25+00:00",
+    "reviving": 2,
+    "table_at": "2026-12-20T14:26:31+00:00",
     "why": "ordered by the failure prior, dying structures last; nothing dropped"
    }
   }
@@ -87,7 +95,7 @@
   "alpha101_alpha054",
   "alpha101_alpha101"
  ],
- "horizon": 24,
+ "horizon": 8,
  "alphagen_policy": {
   "kind": "PPO GRU over the typed grammar (UM10)",
   "episodes": 703968,
@@ -97,10 +105,10 @@
   "report": "reports/ALPHAGEN_RL.json"
  },
  "alphalens": {
-  "tearsheets": 10,
-  "median_abs_ic_h8": 0.09168,
+  "tearsheets": 8,
+  "median_abs_ic_h8": 0.13848,
   "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen"
  },
- "cells_total": 10,
- "seconds": 1140.5
+ "cells_total": 8,
+ "seconds": 858.9
 }
