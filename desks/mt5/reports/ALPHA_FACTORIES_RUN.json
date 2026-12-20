@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:12:23+00:00",
+ "generated_at": "2026-12-20T04:57:41+00:00",
  "budget_s": 420.0,
  "dry_run": false,
  "family": "formula",
@@ -9,23 +9,23 @@
    "seat": "gplearn_factory",
    "symbols": [
     {
-     "symbol": "CHINAH",
-     "found": 7,
-     "donated": 7,
-     "programs_evaluated": 900,
+     "symbol": "COFARA",
+     "found": 4,
+     "donated": 4,
+     "programs_evaluated": 1500,
      "episodes": null,
      "rows": 2000
     }
    ],
-   "cells": 7,
-   "trials": 7,
+   "cells": 4,
+   "trials": 4,
    "status": "RAN",
    "failure_feedback": {
     "source": "gplearn_factory",
-    "n": 7,
+    "n": 4,
     "status": "MEASURED",
     "dying": 0,
-    "reviving": 7,
+    "reviving": 4,
     "table_at": "2026-12-19T19:45:47+00:00",
     "why": "ordered by the failure prior, dying structures last; nothing dropped"
    }
@@ -79,20 +79,20 @@
   "alpha101_alpha054",
   "alpha101_alpha101"
  ],
- "horizon": 24,
+ "horizon": 8,
  "alphagen_policy": {
   "kind": "PPO GRU over the typed grammar (UM10)",
-  "episodes": 618839,
+  "episodes": 619279,
   "updates": null,
   "entropy_norm": null,
   "ent_coef": null,
   "report": "reports/ALPHAGEN_RL.json"
  },
  "alphalens": {
-  "tearsheets": 7,
-  "median_abs_ic_h8": 0.09132,
+  "tearsheets": 4,
+  "median_abs_ic_h8": 0.11764,
   "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen"
  },
- "cells_total": 7,
- "seconds": 598.3
+ "cells_total": 4,
+ "seconds": 434.0
 }
