@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T15:43:22+00:00",
+ "generated_at": "2026-12-20T15:59:34+00:00",
  "budget_s": 420.0,
  "dry_run": false,
  "family": "formula",
@@ -9,39 +9,31 @@
    "seat": "gplearn_factory",
    "symbols": [
     {
-     "symbol": "NAS100",
-     "found": 0,
+     "symbol": "NZDCHF",
+     "found": 1,
      "donated": 0,
      "programs_evaluated": 1500,
      "episodes": null,
      "rows": 2000
     },
     {
-     "symbol": "NETH25",
-     "found": 5,
-     "donated": 4,
+     "symbol": "NZDJPY",
+     "found": 2,
+     "donated": 2,
      "programs_evaluated": 1500,
-     "episodes": null,
-     "rows": 2000
-    },
-    {
-     "symbol": "NZDCAD",
-     "found": 6,
-     "donated": 5,
-     "programs_evaluated": 300,
      "episodes": null,
      "rows": 2000
     }
    ],
-   "cells": 9,
-   "trials": 9,
+   "cells": 2,
+   "trials": 2,
    "status": "RAN",
    "failure_feedback": {
     "source": "gplearn_factory",
-    "n": 6,
+    "n": 2,
     "status": "MEASURED",
     "dying": 0,
-    "reviving": 6,
+    "reviving": 2,
     "table_at": "2026-12-20T14:26:31+00:00",
     "why": "ordered by the failure prior, dying structures last; nothing dropped"
    }
@@ -95,20 +87,20 @@
   "alpha101_alpha054",
   "alpha101_alpha101"
  ],
- "horizon": 24,
+ "horizon": 8,
  "alphagen_policy": {
   "kind": "PPO GRU over the typed grammar (UM10)",
-  "episodes": 707968,
+  "episodes": 714898,
   "updates": null,
   "entropy_norm": null,
   "ent_coef": null,
   "report": "reports/ALPHAGEN_RL.json"
  },
  "alphalens": {
-  "tearsheets": 11,
-  "median_abs_ic_h8": 0.08507,
+  "tearsheets": 3,
+  "median_abs_ic_h8": 0.10649,
   "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen"
  },
- "cells_total": 9,
- "seconds": 500.6
+ "cells_total": 2,
+ "seconds": 493.3
 }
