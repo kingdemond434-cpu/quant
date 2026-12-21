@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T14:04:24+00:00",
+ "at": "2026-12-21T15:17:18+00:00",
  "status": "MEASURED",
  "verdicts": {
   "status": "MEASURED",
@@ -8,25 +8,25 @@
   "last_verdict_at": "2026-12-21T12:53:15+00:00",
   "counts": {
    "1h": 0,
-   "24h": 33725,
-   "7d": 387188
+   "24h": 26845,
+   "7d": 365567
   },
   "count_basis": "changed verdict events; unchanged retests do not append",
   "first_terminal_counts": {
    "1h": 0,
-   "24h": 10949,
-   "7d": 124965
+   "24h": 8892,
+   "7d": 117685
   },
   "first_terminal_cells": 1383987,
   "first_terminal_per_hour": {
    "1h": 0.0,
-   "24h": 456.208,
-   "7d": 743.839
+   "24h": 370.5,
+   "7d": 700.506
   },
   "per_hour": {
    "1h": 0.0,
-   "24h": 1405.208,
-   "7d": 2304.69
+   "24h": 1118.542,
+   "7d": 2175.994
   },
   "resumed_from_row": 3251220,
   "checkpoint": "saved",
@@ -37,34 +37,34 @@
    "windows": {
     "24h": {
      "status": "MEASURED",
-     "rows": 33725,
+     "rows": 26845,
      "by_class": {
-      "blocked": 22460,
-      "screened": 10318,
-      "backtested": 754,
-      "validated": 193
+      "blocked": 17637,
+      "screened": 8414,
+      "backtested": 604,
+      "validated": 190
      },
      "per_hour": {
-      "blocked": 935.8,
-      "screened": 429.9,
-      "backtested": 31.4,
-      "validated": 8.0
+      "blocked": 734.9,
+      "screened": 350.6,
+      "backtested": 25.2,
+      "validated": 7.9
      },
-     "verdicts_per_hour": 469.4,
-     "fully_backtested_per_hour": 39.5,
-     "blocked_share_of_rows": 0.666,
+     "verdicts_per_hour": 383.7,
+     "fully_backtested_per_hour": 33.1,
+     "blocked_share_of_rows": 0.657,
      "by_gate": {
-      "screened:in_sample_screen": 10318,
-      "blocked:no_signals": 6496,
-      "blocked:no_trades": 5109,
-      "blocked:short_history_after_cut": 4943,
-      "blocked:too_rare": 4061,
-      "blocked:lockbox_consumed_history": 1822,
-      "backtested:deflated_sharpe": 671,
-      "validated:PASSED": 193,
-      "backtested:lockbox": 47,
-      "blocked:signals_no_trades": 29,
-      "backtested:cpcv": 20,
+      "screened:in_sample_screen": 8414,
+      "blocked:no_signals": 4588,
+      "blocked:short_history_after_cut": 4116,
+      "blocked:no_trades": 4111,
+      "blocked:too_rare": 3307,
+      "blocked:lockbox_consumed_history": 1492,
+      "backtested:deflated_sharpe": 527,
+      "validated:PASSED": 190,
+      "backtested:lockbox": 42,
+      "blocked:signals_no_trades": 23,
+      "backtested:cpcv": 19,
       "backtested:stress_costs": 9,
       "backtested:reality_check_spa": 7
      }
@@ -112,39 +112,39 @@
  "created": {
   "status": "MEASURED",
   "counts": {
-   "24h": 13750,
-   "7d": 103570
+   "24h": 1083,
+   "7d": 102590
   },
   "per_hour": {
-   "24h": 572.917,
-   "7d": 616.488
+   "24h": 45.125,
+   "7d": 610.655
   }
  },
- "verdicts_per_hour": 1405.208,
- "verdicts_per_day": 33725.0,
+ "verdicts_per_hour": 1118.542,
+ "verdicts_per_day": 26845.0,
  "verdict_rate_basis": "changed verdict events, not total completed tests",
- "first_judged_per_day": 10949.0,
+ "first_judged_per_day": 8892.0,
  "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
  "coverage_backlog_fresh": false,
- "created_per_day": 13750.0,
+ "created_per_day": 1083.0,
  "backlog": "UNMEASURED",
  "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
  "eta_to_drain": {
   "status": "UNMEASURED",
-  "why": "JUDGE_COVERAGE.json: stale: 137.7h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
+  "why": "JUDGE_COVERAGE.json: stale: 139.0h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
   "missing_inputs": [
    "JUDGE_COVERAGE.json",
    "GAUNTLET_BACKPRESSURE.json"
   ],
-  "unmeasured_readings": 127,
+  "unmeasured_readings": 128,
   "unmeasured_since": "2026-12-15T22:28:52+00:00"
  },
- "workers_planned": 15,
+ "workers_planned": 12,
  "workers_last_sweep": "UNMEASURED",
  "cores_basis": "fixed_reservation",
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-21T14:03:32+00:00",
-  "pid": 21752
+  "started_at": "2026-12-21T15:16:38+00:00",
+  "pid": 27368
  }
 }
