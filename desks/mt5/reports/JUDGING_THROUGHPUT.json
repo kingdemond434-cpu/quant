@@ -1,21 +1,21 @@
 {
- "at": "2026-12-21T00:03:26+00:00",
+ "at": "2026-12-21T01:11:38+00:00",
  "status": "MEASURED",
  "box": {
   "cores": 18,
   "market_closed": false,
   "source": "GlobalMemoryStatusEx",
   "total_phys_mb": 98297,
-  "free_phys_mb": 37482,
+  "free_phys_mb": 32641,
   "commit_limit_mb": 262137,
-  "commit_free_mb": 83640,
+  "commit_free_mb": 70796,
   "cpu_source": "psutil",
-  "busy_other_cores": 13.05,
-  "busy_judge_cores": 1.67,
+  "busy_other_cores": 11.45,
+  "busy_judge_cores": 1.65,
   "cpu_sample_s": 1.0,
   "terminal_running": true,
   "gateway_running": true,
-  "n_python": 234,
+  "n_python": 240,
   "terminal_source": "psutil",
   "is_judging_box": true
  },
@@ -45,9 +45,9 @@
   "judge_env_torn_frames": 0,
   "judge_env_source": "GAUNTLET_PASSES.json",
   "source_at": "2026-12-20T23:52:24.938585+00:00",
-  "source_age_seconds": 641.641659,
+  "source_age_seconds": 4736.724814,
   "file_at": "2026-12-20T23:58:19+00:00",
-  "file_age_seconds": 287.58027,
+  "file_age_seconds": 4382.663429,
   "discovered": 3675373,
   "depth_scope": "sweep",
   "judged_last_sweep": 1756,
@@ -74,7 +74,7 @@
   "shards_why": "the judge's fail-closed SHARD_PROTOCOL=2 partitions cell-local work across the measured worker allocation and computes program-level gates once on the union",
   "limiting_resource": "judge_value_at_risk",
   "stood_down": false,
-  "why": "cores 15 (reserved 3), memory 24, commit 54 at 768MB a worker; the binding one is judge_value_at_risk",
+  "why": "cores 15 (reserved 3), memory 21, commit 46 at 768MB a worker; the binding one is judge_value_at_risk",
   "baseline": {
    "workers": 10,
    "memory_budget_mb": 8192.0,
@@ -143,7 +143,7 @@
   "task_time_limit_basis": "schtasks"
  },
  "floor": {
-  "at": "2026-12-21T00:03:25+00:00",
+  "at": "2026-12-21T01:11:38+00:00",
   "status": "BELOW",
   "floor_first_verdicts_per_day": 100000,
   "first_verdicts_last_24h": 14434,
@@ -225,7 +225,7 @@
  "alarms": [],
  "rule": "throughput is raised from OUTSIDE the sealed gauntlet, never by editing it; the plan is floored at the sealed baseline so this organ can never throttle the judge; the live terminal always wins and standing down means returning to that baseline, not below it",
  "rate": {
-  "at": "2026-12-21T00:03:06+00:00",
+  "at": "2026-12-21T01:11:21+00:00",
   "status": "MEASURED",
   "verdicts": {
    "status": "MEASURED",
@@ -233,32 +233,32 @@
    "rows_unstamped": 0,
    "last_verdict_at": "2026-12-20T23:54:49+00:00",
    "counts": {
-    "1h": 4795,
+    "1h": 0,
     "24h": 48597,
-    "7d": 411209,
+    "7d": 402449,
     "build_step_lo": 29317,
     "build_step_hi": 0
    },
    "count_basis": "changed verdict events; unchanged retests do not append",
    "first_terminal_counts": {
-    "1h": 1748,
+    "1h": 0,
     "24h": 14434,
-    "7d": 132602,
+    "7d": 130119,
     "build_step_lo": 8781,
     "build_step_hi": 0
    },
    "first_terminal_cells": 1379907,
    "first_terminal_per_hour": {
-    "1h": 1748.0,
+    "1h": 0.0,
     "24h": 601.417,
-    "7d": 789.298
+    "7d": 774.518
    },
    "per_hour": {
-    "1h": 4795.0,
+    "1h": 0.0,
     "24h": 2024.875,
-    "7d": 2447.673
+    "7d": 2395.53
    },
-   "resumed_from_row": 3234748,
+   "resumed_from_row": 3239543,
    "checkpoint": "saved",
    "classes": {
     "status": "MEASURED",
@@ -341,12 +341,12 @@
   "created": {
    "status": "MEASURED",
    "counts": {
-    "24h": 19421,
-    "7d": 132995
+    "24h": 19591,
+    "7d": 120017
    },
    "per_hour": {
-    "24h": 809.208,
-    "7d": 791.637
+    "24h": 816.292,
+    "7d": 714.387
    }
   },
   "verdicts_per_hour": 2024.875,
@@ -355,17 +355,17 @@
   "first_judged_per_day": 14434.0,
   "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
   "coverage_backlog_fresh": false,
-  "created_per_day": 19421.0,
+  "created_per_day": 19591.0,
   "backlog": "UNMEASURED",
   "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
   "eta_to_drain": {
    "status": "UNMEASURED",
-   "why": "JUDGE_COVERAGE.json: stale: 123.7h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
+   "why": "JUDGE_COVERAGE.json: stale: 124.9h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
    "missing_inputs": [
     "JUDGE_COVERAGE.json",
     "GAUNTLET_BACKPRESSURE.json"
    ],
-   "unmeasured_readings": 114,
+   "unmeasured_readings": 115,
    "unmeasured_since": "2026-12-15T22:28:52+00:00"
   },
   "workers_planned": 15,
@@ -373,8 +373,8 @@
   "cores_basis": "fixed_reservation",
   "attempt": {
    "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-   "started_at": "2026-12-21T00:02:37+00:00",
-   "pid": 25716
+   "started_at": "2026-12-21T01:10:38+00:00",
+   "pid": 36112
   }
  },
  "judge_batches": {
@@ -460,11 +460,11 @@
    "cpu": "AMD64 AMD64 Family 23 Model 1 Stepping 2, AuthenticAMD"
   }
  },
- "measure_seconds": 49.6,
+ "measure_seconds": 61.5,
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-21T00:02:37+00:00",
-  "pid": 25716
+  "started_at": "2026-12-21T01:10:38+00:00",
+  "pid": 36112
  },
- "seconds": 52.9
+ "seconds": 67.9
 }
