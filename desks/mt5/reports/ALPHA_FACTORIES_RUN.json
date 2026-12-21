@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T01:22:29+00:00",
+ "generated_at": "2026-12-21T03:13:44+00:00",
  "budget_s": 420.0,
  "dry_run": false,
  "family": "formula",
@@ -9,7 +9,7 @@
    "seat": "gplearn_factory",
    "symbols": [
     {
-     "symbol": "XNIUSD",
+     "symbol": "XTIUSD",
      "found": 2,
      "donated": 2,
      "programs_evaluated": 1500,
@@ -17,40 +17,24 @@
      "rows": 2000
     },
     {
-     "symbol": "XPBUSD",
+     "symbol": "XZNUSD",
      "found": 2,
      "donated": 2,
-     "programs_evaluated": 1500,
-     "episodes": null,
-     "rows": 2000
-    },
-    {
-     "symbol": "XPDUSD",
-     "found": 1,
-     "donated": 1,
-     "programs_evaluated": 1500,
-     "episodes": null,
-     "rows": 2000
-    },
-    {
-     "symbol": "XPTUSD",
-     "found": 1,
-     "donated": 1,
-     "programs_evaluated": 600,
+     "programs_evaluated": 900,
      "episodes": null,
      "rows": 2000
     }
    ],
-   "cells": 6,
-   "trials": 6,
+   "cells": 4,
+   "trials": 4,
    "status": "RAN",
    "failure_feedback": {
     "source": "gplearn_factory",
-    "n": 1,
+    "n": 2,
     "status": "MEASURED",
     "dying": 0,
-    "reviving": 1,
-    "table_at": "2026-12-20T22:16:47+00:00",
+    "reviving": 2,
+    "table_at": "2026-12-21T01:30:06+00:00",
     "why": "ordered by the failure prior, dying structures last; nothing dropped"
    }
   }
@@ -103,20 +87,20 @@
   "alpha101_alpha054",
   "alpha101_alpha101"
  ],
- "horizon": 24,
+ "horizon": 8,
  "alphagen_policy": {
   "kind": "PPO GRU over the typed grammar (UM10)",
-  "episodes": 783435,
+  "episodes": 787435,
   "updates": null,
   "entropy_norm": null,
   "ent_coef": null,
   "report": "reports/ALPHAGEN_RL.json"
  },
  "alphalens": {
-  "tearsheets": 6,
-  "median_abs_ic_h8": 0.08649,
+  "tearsheets": 4,
+  "median_abs_ic_h8": 0.0718,
   "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen"
  },
- "cells_total": 6,
- "seconds": 472.4
+ "cells_total": 4,
+ "seconds": 433.6
 }

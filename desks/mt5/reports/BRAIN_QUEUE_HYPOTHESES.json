@@ -1,16 +1,16 @@
 {
  "schema": 1,
  "organ": "desks/mt5/research/brain_queue_hypotheses.py",
- "generated_at": "2026-12-18T23:25:12.249774+00:00",
- "swept_at": "2026-12-18T23:25:12.249774+00:00",
- "status": "FRESH",
+ "generated_at": "2026-12-21T02:59:51.846914+00:00",
+ "swept_at": "2026-12-21T02:59:51.846914+00:00",
+ "status": "SWEPT",
  "source_queue": "box_handoff/cio/BRAIN_QUEUE.md (EDGE rows; this table mirrors them)",
  "cells_planned": 159,
- "cells_firing": 86,
+ "cells_firing": 152,
  "donation": {
   "status": "DONATED",
-  "path": "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\brain_queue\\discoveries_20261218_2333.json",
-  "donated": 86,
+  "path": "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\brain_queue\\discoveries_20261221_0304.json",
+  "donated": 125,
   "refused_wrong_lane": 0,
   "refused_unstamped": 0
  },
@@ -519,8 +519,7 @@
    "title": "post-rollover mid recovery",
    "prediction": "bar-level first test: the next two hours recover the rollover-hour move (mean R > 0 after costs); the tick-tape replay with the 2x-spread gate stays the decisive test (tick_fill_replay)",
    "cells": {
-    "FIRES": 20,
-    "NOT_REACHED": 8
+    "FIRES": 28
    },
    "firing": [
     {
@@ -646,50 +645,50 @@
     {
      "symbol": "EURAUD",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 2173,
+     "status": "FIRES"
     },
     {
      "symbol": "EURAUD",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 2195,
+     "status": "FIRES"
     },
     {
      "symbol": "GBPCAD",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 2168,
+     "status": "FIRES"
     },
     {
      "symbol": "GBPCAD",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 2180,
+     "status": "FIRES"
     },
     {
      "symbol": "EURCAD",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 2190,
+     "status": "FIRES"
     },
     {
      "symbol": "EURCAD",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 2203,
+     "status": "FIRES"
     },
     {
      "symbol": "AUDCAD",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 2186,
+     "status": "FIRES"
     },
     {
      "symbol": "AUDCAD",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 2200,
+     "status": "FIRES"
     }
    ]
   },
@@ -698,32 +697,32 @@
    "title": "gold momentum after a 2-sigma bar",
    "prediction": "side_mode=follow: mean R > 0 after tick costs with t > 2 by 2026-12-20",
    "cells": {
-    "NOT_REACHED": 4
+    "FIRES": 4
    },
    "firing": [
     {
      "symbol": "XAUUSD",
      "family": "cross_asset_residual",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 480,
+     "status": "FIRES"
     },
     {
      "symbol": "XAUUSD",
      "family": "cross_asset_residual",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 289,
+     "status": "FIRES"
     },
     {
      "symbol": "XAUUSD",
      "family": "cross_asset_residual",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 465,
+     "status": "FIRES"
     },
     {
      "symbol": "XAUUSD",
      "family": "cross_asset_residual",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 301,
+     "status": "FIRES"
     }
    ]
   },
@@ -737,152 +736,152 @@
     "trigger": "Q80 lands; the USDHUF factor leg is SUPERSEDED (exotic)"
    },
    "cells": {
-    "NOT_REACHED": 24
+    "FIRES": 24
    },
    "firing": [
     {
      "symbol": "USCOCOA",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 52,
+     "status": "FIRES"
     },
     {
      "symbol": "USCOCOA",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 52,
+     "status": "FIRES"
     },
     {
      "symbol": "UKCOCOA",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 27,
+     "status": "FIRES"
     },
     {
      "symbol": "UKCOCOA",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 27,
+     "status": "FIRES"
     },
     {
      "symbol": "COFARA",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 27,
+     "status": "FIRES"
     },
     {
      "symbol": "COFARA",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 27,
+     "status": "FIRES"
     },
     {
      "symbol": "COFROB",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 24,
+     "status": "FIRES"
     },
     {
      "symbol": "COFROB",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 24,
+     "status": "FIRES"
     },
     {
      "symbol": "SUGAR",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 70,
+     "status": "FIRES"
     },
     {
      "symbol": "SUGAR",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 70,
+     "status": "FIRES"
     },
     {
      "symbol": "SUGARRAW",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 37,
+     "status": "FIRES"
     },
     {
      "symbol": "SUGARRAW",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 37,
+     "status": "FIRES"
     },
     {
      "symbol": "COTTON",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 32,
+     "status": "FIRES"
     },
     {
      "symbol": "COTTON",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 32,
+     "status": "FIRES"
     },
     {
      "symbol": "OJ",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 32,
+     "status": "FIRES"
     },
     {
      "symbol": "OJ",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 32,
+     "status": "FIRES"
     },
     {
      "symbol": "CORN",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 50,
+     "status": "FIRES"
     },
     {
      "symbol": "CORN",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 50,
+     "status": "FIRES"
     },
     {
      "symbol": "SOYBEAN",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 67,
+     "status": "FIRES"
     },
     {
      "symbol": "SOYBEAN",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 67,
+     "status": "FIRES"
     },
     {
      "symbol": "WHEAT",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 50,
+     "status": "FIRES"
     },
     {
      "symbol": "WHEAT",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 50,
+     "status": "FIRES"
     },
     {
      "symbol": "FRA40",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 187,
+     "status": "FIRES"
     },
     {
      "symbol": "FRA40",
      "family": "overnight_gap_decay",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 187,
+     "status": "FIRES"
     }
    ]
   },
@@ -896,44 +895,44 @@
    "title": "European-open hour after a weak US close",
    "prediction": "conditioned days: mean R > 0 after costs, t > 2 by 2026-12-20; the unconditional hour nets zero",
    "cells": {
-    "NOT_REACHED": 6
+    "FIRES": 6
    },
    "firing": [
     {
      "symbol": "US500",
      "family": "session_handoff",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 1077,
+     "status": "FIRES"
     },
     {
      "symbol": "US500",
      "family": "session_handoff",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 851,
+     "status": "FIRES"
     },
     {
      "symbol": "NAS100",
      "family": "session_handoff",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 1039,
+     "status": "FIRES"
     },
     {
      "symbol": "NAS100",
      "family": "session_handoff",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 768,
+     "status": "FIRES"
     },
     {
      "symbol": "US30",
      "family": "session_handoff",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 1056,
+     "status": "FIRES"
     },
     {
      "symbol": "US30",
      "family": "session_handoff",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 794,
+     "status": "FIRES"
     }
    ]
   },
@@ -953,98 +952,98 @@
    "title": "time-of-day FX drift on majors",
    "prediction": "each regional-hours hold: mean R > 0 after the fill-hour spread, t > 2",
    "cells": {
-    "NOT_REACHED": 15
+    "FIRES": 15
    },
    "firing": [
     {
      "symbol": "USDJPY",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 1712,
+     "status": "FIRES"
     },
     {
      "symbol": "AUDUSD",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 1738,
+     "status": "FIRES"
     },
     {
      "symbol": "NZDUSD",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 1738,
+     "status": "FIRES"
     },
     {
      "symbol": "USDJPY",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 1712,
+     "status": "FIRES"
     },
     {
      "symbol": "AUDUSD",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 1738,
+     "status": "FIRES"
     },
     {
      "symbol": "NZDUSD",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 1738,
+     "status": "FIRES"
     },
     {
      "symbol": "EURUSD",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 1739,
+     "status": "FIRES"
     },
     {
      "symbol": "GBPUSD",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 1738,
+     "status": "FIRES"
     },
     {
      "symbol": "USDCHF",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 1738,
+     "status": "FIRES"
     },
     {
      "symbol": "EURUSD",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 1739,
+     "status": "FIRES"
     },
     {
      "symbol": "GBPUSD",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 1738,
+     "status": "FIRES"
     },
     {
      "symbol": "AUDUSD",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 1738,
+     "status": "FIRES"
     },
     {
      "symbol": "NZDUSD",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 1738,
+     "status": "FIRES"
     },
     {
      "symbol": "USDJPY",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 1712,
+     "status": "FIRES"
     },
     {
      "symbol": "USDCHF",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 1738,
+     "status": "FIRES"
     }
    ]
   },
@@ -1053,26 +1052,26 @@
    "title": "gold LBMA auction-to-auction drift",
    "prediction": "short AM->PM and long PM->Asia each mean R > 0 after costs, t > 2",
    "cells": {
-    "NOT_REACHED": 3
+    "FIRES": 3
    },
    "firing": [
     {
      "symbol": "XAUUSD",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 1744,
+     "status": "FIRES"
     },
     {
      "symbol": "XAUUSD",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 1744,
+     "status": "FIRES"
     },
     {
      "symbol": "XAUUSD",
      "family": "clock_transition",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 1744,
+     "status": "FIRES"
     }
    ]
   },
@@ -1092,50 +1091,51 @@
    "title": "G10 currency value book",
    "prediction": "monthly-hold class value: mean R > 0 after costs, t > 2",
    "cells": {
-    "NOT_REACHED": 7
+    "FIRES": 6,
+    "UNDERPOWERED": 1
    },
    "firing": [
     {
      "symbol": "EURUSD",
      "family": "cross_sectional_class_value",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 2,
+     "status": "UNDERPOWERED"
     },
     {
      "symbol": "GBPUSD",
      "family": "cross_sectional_class_value",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 62,
+     "status": "FIRES"
     },
     {
      "symbol": "USDJPY",
      "family": "cross_sectional_class_value",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 353,
+     "status": "FIRES"
     },
     {
      "symbol": "USDCHF",
      "family": "cross_sectional_class_value",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 730,
+     "status": "FIRES"
     },
     {
      "symbol": "USDCAD",
      "family": "cross_sectional_class_value",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 213,
+     "status": "FIRES"
     },
     {
      "symbol": "AUDUSD",
      "family": "cross_sectional_class_value",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 162,
+     "status": "FIRES"
     },
     {
      "symbol": "NZDUSD",
      "family": "cross_sectional_class_value",
-     "signal_days": null,
-     "status": "NOT_REACHED"
+     "signal_days": 201,
+     "status": "FIRES"
     }
    ]
   }
@@ -1232,27 +1232,27 @@
   },
   "Q90": {
    "status": "MEASURED",
-   "trades": 2805,
-   "clocks_matched": 253,
-   "clocks_read": 99,
+   "trades": 2903,
+   "clocks_matched": 299,
+   "clocks_read": 101,
    "lanes_absent": [],
    "by_family": {
     "*": {
      "buckets": {
       "all": {
-       "n": 2805,
-       "mean_r": 0.2436,
-       "sd_r": 1.4204
+       "n": 2903,
+       "mean_r": 0.2475,
+       "sd_r": 1.4053
       },
       "d11_plus": {
-       "n": 127,
-       "mean_r": 0.6141,
-       "sd_r": 1.0607
+       "n": 134,
+       "mean_r": 0.5957,
+       "sd_r": 1.044
       },
       "no_shock_in_window": {
-       "n": 2678,
-       "mean_r": 0.2261,
-       "sd_r": 1.433
+       "n": 2769,
+       "mean_r": 0.2307,
+       "sd_r": 1.4184
       }
      },
      "d2_10_minus_all_r": null,
@@ -1263,9 +1263,9 @@
     "cross_asset_residual": {
      "buckets": {
       "all": {
-       "n": 1559,
-       "mean_r": 0.2634,
-       "sd_r": 1.1878
+       "n": 1526,
+       "mean_r": 0.2537,
+       "sd_r": 1.1881
       },
       "d11_plus": {
        "n": 84,
@@ -1273,9 +1273,9 @@
        "sd_r": 1.1224
       },
       "no_shock_in_window": {
-       "n": 1475,
-       "mean_r": 0.2275,
-       "sd_r": 1.1817
+       "n": 1442,
+       "mean_r": 0.2165,
+       "sd_r": 1.1816
       }
      },
      "d2_10_minus_all_r": null,
@@ -1286,19 +1286,19 @@
     "overnight_gap_decay": {
      "buckets": {
       "all": {
-       "n": 1246,
-       "mean_r": 0.2189,
-       "sd_r": 1.6666
+       "n": 1377,
+       "mean_r": 0.2407,
+       "sd_r": 1.6125
       },
       "d11_plus": {
-       "n": 43,
-       "mean_r": 0.0694,
-       "sd_r": 0.6526
+       "n": 50,
+       "mean_r": 0.0965,
+       "sd_r": 0.647
       },
       "no_shock_in_window": {
-       "n": 1203,
-       "mean_r": 0.2243,
-       "sd_r": 1.6915
+       "n": 1327,
+       "mean_r": 0.2462,
+       "sd_r": 1.6377
       }
      },
      "d2_10_minus_all_r": null,
@@ -1310,9 +1310,7 @@
    "rule": "shock = a broker day whose (high-low)/close exceeds the 90th percentile of the prior 250 days (causal); days since counted in calendar days to the trade's entry day; the ratio is only read when the unconditional mean R is positive, otherwise the difference is the reading; never wired"
   }
  },
- "elapsed_s": 866.7,
+ "elapsed_s": 954.7,
  "consumer": "research/miner_candidate_compiler.py (EXACT_RECIPE) reads data/intelligence/brain_queue/ -> docket -> the sealed gauntlet",
- "rule": "a full pass at most once per 24h; a cell is donated when the sealed build fires on >= 20 days, else held back by name",
- "checked_at": "2026-12-19T21:24:51.981714+00:00",
- "age_h": 21.99
+ "rule": "a full pass at most once per 24h; a cell is donated when the sealed build fires on >= 20 days, else held back by name"
 }
