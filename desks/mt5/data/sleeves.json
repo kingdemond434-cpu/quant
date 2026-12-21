@@ -99893,7 +99893,8 @@
       "cert_key": "external.AUDNZD.clock_transition.p=b95e974aac459e97",
       "cell_id_how": "forward clock key",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "current_standby_reason_at": "2026-12-21T02:01:53+00:00"
+      "current_standby_reason_at": "2026-12-21T02:01:53+00:00",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDNZD.exit_operated.asia#base_family=overnight_gap_decay_base_params={}_exit_on_anchor_flip=False_expansion_mult=1.25",
@@ -108063,7 +108064,7 @@
         "source": "pf_allocator explore lend"
       },
       "restore_reason": "allocator probe: the published book lends it 0.0172% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission",
-      "m20_probe_cap": 0.0
+      "m20_probe_cap": 0.000588
     },
     {
       "name": "EURCHF.mass_screen_cond.asia@M15#atr_n=20_cond_feat=hour_cond_hi=8.0_cond_lo=0.0_direction=1_feat=ret_2_gv=1_hold=8_hour=-1_leader=_op=lt_stop_atr=2.5_thr=-1.56257_weekday=-1",
@@ -112207,7 +112208,7 @@
         "source": "pf_allocator explore lend"
       },
       "restore_reason": "allocator probe: the published book lends it 0.0016% heat from within its own total (Thompson explore); the gateway sizes it from the book, every rail applies, and it graduates to normal sizing only by a measured admission",
-      "m20_probe_cap": 0.0
+      "m20_probe_cap": 0.000588
     },
     {
       "name": "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -123575,7 +123576,8 @@
       "cell_id_how": "forward clock key",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
       "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
-      "restore_reason": "already funded by the allocator at 0.43% heat; the allocator's current solve gives this sleeve 0.43% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=2_mode=out_of_stamp_hour=0' (funded book))"
+      "restore_reason": "already funded by the allocator at 0.43% heat; the allocator's current solve gives this sleeve 0.43% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=2_mode=out_of_stamp_hour=0' (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.clock_transition.asia#label=tokyo_open_stamp_hour=0",
@@ -127326,7 +127328,8 @@
       "cell_id": "NZDCHF.formula.p=15de5626e01cbd47",
       "cert_key": "external.NZDCHF.formula.p=15de5626e01cbd47",
       "cell_id_how": "forward clock key",
-      "restore_reason": "already funded by the allocator at 0.04% heat; the allocator's current solve gives this sleeve 0.04% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (funded book))"
+      "restore_reason": "already funded by the allocator at 0.04% heat; the allocator's current solve gives this sleeve 0.04% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -127396,7 +127399,8 @@
       "cell_id": "NZDCHF.formula.p=131fb872662699e4",
       "cert_key": "external.NZDCHF.formula.p=131fb872662699e4",
       "cell_id_how": "forward clock key",
-      "restore_reason": "already funded by the allocator at 0.02% heat; the allocator's current solve gives this sleeve 0.02% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (funded book))"
+      "restore_reason": "already funded by the allocator at 0.02% heat; the allocator's current solve gives this sleeve 0.02% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -127467,7 +127471,8 @@
       "current_standby_reason_at": "2026-12-20T16:58:04+00:00",
       "cell_id": "NZDCHF.formula.p=4375d6e6efa5fe6e",
       "cert_key": "external.NZDCHF.formula.p=4375d6e6efa5fe6e",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -127537,7 +127542,8 @@
       "cell_id": "NZDCHF.formula.p=fc8b978be1e86d2f",
       "cert_key": "external.NZDCHF.formula.p=fc8b978be1e86d2f",
       "cell_id_how": "forward clock key",
-      "restore_reason": "already funded by the allocator at 0.29% heat; the allocator's current solve gives this sleeve 0.29% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (funded book))"
+      "restore_reason": "already funded by the allocator at 0.29% heat; the allocator's current solve gives this sleeve 0.29% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -127684,7 +127690,8 @@
       "current_standby_reason_at": "2026-12-20T16:58:04+00:00",
       "cell_id": "NZDCHF.formula.p=6c20eb3928434c71",
       "cert_key": "external.NZDCHF.formula.p=6c20eb3928434c71",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=16",
@@ -128526,7 +128533,8 @@
       "current_standby_reason_at": "2026-12-20T14:03:09+00:00",
       "cell_id": "NZDCHF.mass_screen_clock.p=f40dfa24d134e831",
       "cert_key": "external.NZDCHF.mass_screen_clock.p=f40dfa24d134e831",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=4",
@@ -166621,7 +166629,8 @@
       "current_standby_reason_at": "2026-12-20T16:58:04+00:00",
       "cell_id": "NZDCHF@M15.formula.p=986e9a0b0b3dfd7e",
       "cert_key": "external.NZDCHF@M15.formula.p=986e9a0b0b3dfd7e",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -166968,7 +166977,8 @@
       "current_standby_reason_at": "2026-12-20T16:58:04+00:00",
       "cell_id": "NZDCHF@M15.formula.p=2bce8e7cc5fdaa19",
       "cert_key": "external.NZDCHF@M15.formula.p=2bce8e7cc5fdaa19",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=48_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -167733,7 +167743,8 @@
       "cell_id": "NZDCHF@M15.formula.p=6955f4ea7026b9e8",
       "cert_key": "external.NZDCHF@M15.formula.p=6955f4ea7026b9e8",
       "cell_id_how": "forward clock key",
-      "restore_reason": "already funded by the allocator at 0.03% heat; the allocator's current solve gives this sleeve 0.03% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book))"
+      "restore_reason": "already funded by the allocator at 0.03% heat; the allocator's current solve gives this sleeve 0.03% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=64_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -168217,7 +168228,8 @@
       "current_standby_reason_at": "2026-12-20T16:58:04+00:00",
       "cell_id": "NZDCHF@M15.formula.p=a1dd01b8835b723b",
       "cert_key": "external.NZDCHF@M15.formula.p=a1dd01b8835b723b",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=48_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -169131,7 +169143,8 @@
       "cell_id": "NZDCHF@M15.formula.p=eb5b5a6d057c4422",
       "cert_key": "external.NZDCHF@M15.formula.p=eb5b5a6d057c4422",
       "cell_id_how": "forward clock key",
-      "restore_reason": "already funded by the allocator at 0.03% heat; the allocator's current solve gives this sleeve 0.03% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (funded book))"
+      "restore_reason": "already funded by the allocator at 0.03% heat; the allocator's current solve gives this sleeve 0.03% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -169480,7 +169493,8 @@
       "cell_id": "NZDCHF@M15.formula.p=a97fca0fbcaf52df",
       "cert_key": "external.NZDCHF@M15.formula.p=a97fca0fbcaf52df",
       "cell_id_how": "forward clock key",
-      "restore_reason": "already funded by the allocator at 0.13% heat; the allocator's current solve gives this sleeve 0.13% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book))"
+      "restore_reason": "already funded by the allocator at 0.13% heat; the allocator's current solve gives this sleeve 0.13% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on \"nzdchf.formula.asia@m15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" (funded book))",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -207896,7 +207910,8 @@
         "version_hash": "5f94e8b5c708bfb2",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -259641,7 +259656,8 @@
         "version_hash": "86f8f79a9d7bdfcb",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -299102,7 +299118,7 @@
         "ok": true,
         "problems": []
       },
-      "m20_probe_cap": 0.0
+      "m20_probe_cap": 0.001154
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -339580,7 +339596,7 @@
         "exp_r": 0.0,
         "source": "pf_allocator explore lend"
       },
-      "m20_probe_cap": 0.0
+      "m20_probe_cap": 0.000588
     },
     {
       "name": "EURCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -346843,7 +346859,8 @@
         "version_hash": "ed1ae861c05e2b7c",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "XAUEUR.asia@M15#atr_n=20_midpoint_filter=off_range_filter=all_regime=high_vol_spread_gate=False_trend_filter=none_ttl_bars=96_vol_filter=all_wait_bars=16",
@@ -347116,7 +347133,8 @@
         "version_hash": "59fde90074271b17",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -354498,7 +354516,8 @@
         "version_hash": "0bc4ec662b180338",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.clock_transition.asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_session=asia_stamp_hour=1",
@@ -356949,7 +356968,7 @@
         "ok": true,
         "problems": []
       },
-      "m20_probe_cap": 0.0
+      "m20_probe_cap": 0.001698
     },
     {
       "name": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -361731,7 +361750,7 @@
         "ok": true,
         "problems": []
       },
-      "m20_probe_cap": 0.0
+      "m20_probe_cap": 0.000588
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -368857,7 +368876,8 @@
         "version_hash": "e3427795d6fcb5f2",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -369306,7 +369326,8 @@
         "version_hash": "9b06f4fdc30918ec",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['delta', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -378454,7 +378475,8 @@
         "version_hash": "d0c156aa89fa9a18",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=4_norm=240_regime=month_end_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -379696,7 +379718,8 @@
         "version_hash": "ce5574a540ae804a",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=1_norm=240_regime=low_vol_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -423207,7 +423230,7 @@
         "ok": true,
         "problems": []
       },
-      "m20_probe_cap": 0.0
+      "m20_probe_cap": 0.001154
     },
     {
       "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['mean', 'spread', 2], 2]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -444786,7 +444809,8 @@
         "problems": []
       },
       "canonical_identity": "gbpchf|carry_risk_off|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=16_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
@@ -454947,7 +454971,8 @@
         "version_hash": "a8a64c1e7e5b3ddb",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -455673,7 +455698,8 @@
         "version_hash": "73c8c3b67581d176",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCAD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
@@ -456238,7 +456264,8 @@
         "version_hash": "2984a04f000dae1a",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -465613,7 +465640,8 @@
           "exp_r": 0.0,
           "source": "pf_allocator explore lend"
         }
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NAS100.mass_screen_lead.asia@M5#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=lead_ret_1_gv=1_hold=24_hour=-1_leader=GER40_op=gt_stop_atr=2.5_thr=0.767606_weekday=-1",
@@ -465677,7 +465705,8 @@
         "problems": []
       },
       "canonical_identity": "nas100|mass_screen_lead|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDCHF.mass_screen_thresh.asia@M15#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=ret_1_gv=1_hold=8_hour=-1_leader=_op=gt_stop_atr=2.5_thr=1.09277_weekday=-1",
@@ -479596,7 +479625,8 @@
         "version_hash": "28a732dffc6d1c9b",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=48_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -479820,7 +479850,8 @@
       "restored_at": "2026-12-20T19:36:13+00:00",
       "restore_reason": "already funded by the allocator at 0.31% heat; the allocator's current solve gives this sleeve 0.31% heat; estimation shrink UNMEASURED (the row carries no annualised Sharpe), so the allocator's number stands (joined on 'nzdchf.clock_transition.asia@m30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (funded book))",
       "canonical_identity": "nzdchf|clock_transition|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -480000,7 +480031,8 @@
         "version_hash": "3a24038521c02eff",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -480068,7 +480100,8 @@
         "version_hash": "df18ddf7bada26d0",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=48_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -480481,7 +480514,8 @@
         "version_hash": "c91f338b5dfd24c1",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=32_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -480548,7 +480582,8 @@
         "version_hash": "477eb39008d9b672",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -480733,7 +480768,8 @@
         "version_hash": "f5c123069630b9aa",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -480860,7 +480896,8 @@
         "version_hash": "b8b4ef8fbf5906bf",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -481052,7 +481089,8 @@
         "version_hash": "6b6ca4f4e8adb09e",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -481116,7 +481154,8 @@
         "version_hash": "de79546c3705d012",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -481236,7 +481275,8 @@
         "version_hash": "40d0434482571574",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -481355,7 +481395,8 @@
         "version_hash": "1684a2de27da84f8",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -481419,7 +481460,8 @@
         "version_hash": "2a4c35a54d759df2",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -481482,7 +481524,8 @@
         "version_hash": "c9b805c8b5e411c5",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -481766,7 +481809,8 @@
         "version_hash": "b605ffa69a4550c7",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -481996,7 +482040,8 @@
         "version_hash": "950e8fd806a360c6",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -482184,7 +482229,8 @@
         "version_hash": "0b10f09a78b45165",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -482364,7 +482410,8 @@
         "version_hash": "e962475abf6b90a7",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -482427,7 +482474,8 @@
         "version_hash": "a5652111e9f113c0",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -482559,7 +482607,8 @@
         "version_hash": "af75b9a9e96b211a",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=128_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -482678,7 +482727,8 @@
         "version_hash": "4f6c253078a7ead4",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=32_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -483019,7 +483069,8 @@
         "version_hash": "e5bd37dd9daf4bd1",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -483190,7 +483241,8 @@
         "version_hash": "a6ef2ce935288fdc",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -483542,7 +483594,8 @@
         "version_hash": "39a4c38d22868f2a",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -483988,7 +484041,8 @@
         "version_hash": "d62059659697de12",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -484226,7 +484280,8 @@
         "version_hash": "b055bdd839963551",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -484294,7 +484349,8 @@
         "version_hash": "541efd1b7a0ae4e2",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -493137,7 +493193,8 @@
         "version_hash": "32f776ab746ed780",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -494174,7 +494231,8 @@
         "version_hash": "90316b0f3fee5579",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -494860,7 +494918,8 @@
         "version_hash": "0054e2f9ecb5f570",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', 'spread']_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -495247,7 +495306,8 @@
         "version_hash": "6d4c854490fcbc66",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.000588
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -495727,7 +495787,8 @@
         "version_hash": "ddc81cd9277dbc3e",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.000588
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -495996,7 +496057,8 @@
         "version_hash": "2bb2f62e8c111f68",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.000588
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -497076,7 +497138,8 @@
         "version_hash": "1097d8f0bae072f7",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=spread_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -498560,7 +498623,8 @@
         "version_hash": "e1ba4f11dd24ab97",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['ts_backfill', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -500631,7 +500695,8 @@
         "version_hash": "cfc768502098fc29",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -500755,7 +500820,8 @@
         "version_hash": "f72f58e9396d69bf",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -501911,7 +501977,8 @@
         "version_hash": "5c670b98a8680edc",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -502570,7 +502637,8 @@
         "version_hash": "a59a5066f05b0e65",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -503132,7 +503200,8 @@
         "version_hash": "8431296b56180111",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -503982,7 +504051,8 @@
         "version_hash": "3ed693b4a9715c35",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.000588
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -504216,7 +504286,8 @@
         "version_hash": "be92374283f32889",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -504465,7 +504536,8 @@
         "version_hash": "c5c0c47f032c6c0d",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -504524,7 +504596,8 @@
         "version_hash": "46cbf1dad6db8054",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -505373,7 +505446,8 @@
         "version_hash": "195619a9f14eda4a",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.000588
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -505853,7 +505927,8 @@
         "version_hash": "bdefd467952a7a77",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -505912,7 +505987,8 @@
         "version_hash": "f7712479bc022954",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -506271,7 +506347,8 @@
         "version_hash": "6874bce9474c94b6",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -508230,7 +508307,7 @@
         "ok": true,
         "problems": []
       },
-      "m20_probe_cap": 0.0
+      "m20_probe_cap": 0.008571
     },
     {
       "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0",
@@ -528308,7 +528385,7 @@
         "ok": true,
         "problems": []
       },
-      "m20_probe_cap": 0.0,
+      "m20_probe_cap": 0.000588,
       "canonical_identity": "audjpy|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
     },
@@ -543757,7 +543834,7 @@
         "ok": true,
         "problems": []
       },
-      "m20_probe_cap": 0.0,
+      "m20_probe_cap": 0.009452,
       "canonical_identity": "eurchf|spread_state|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
     },
@@ -544964,7 +545041,8 @@
         "problems": []
       },
       "canonical_identity": "eurchf|formula|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "EURCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1",
@@ -549658,7 +549736,7 @@
         "ok": true,
         "problems": []
       },
-      "m20_probe_cap": 0.0,
+      "m20_probe_cap": 0.000588,
       "canonical_identity": "gbpaud|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
     },
@@ -550718,7 +550796,7 @@
         "ok": true,
         "problems": []
       },
-      "m20_probe_cap": 0.0,
+      "m20_probe_cap": 0.000588,
       "canonical_identity": "gbpcad|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
     },
@@ -575504,7 +575582,8 @@
         "problems": []
       },
       "canonical_identity": "nzdchf|formula|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['delta', 'spread', 5], 5]]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0",
@@ -576582,7 +576661,8 @@
         "version_hash": "4bc7339155111de5",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDJPY.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1",
@@ -577041,7 +577121,8 @@
         "problems": []
       },
       "canonical_identity": "nzdjpy|clock_transition|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDJPY.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
@@ -584970,7 +585051,8 @@
         "problems": []
       },
       "canonical_identity": "cadchf|mass_screen_clock|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=1_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
@@ -589026,7 +589108,8 @@
         "version_hash": "836e86ac83589124",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0",
@@ -589148,7 +589231,8 @@
         "version_hash": "fca4aeef2f617ad5",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "CADCHF.formula.asia@M5#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=24_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
@@ -592735,7 +592819,8 @@
         "version_hash": "760b310bf35de284",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "EURCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=afternoon_stamp_hour=1",
