@@ -1,61 +1,45 @@
 {
- "generated_utc": "2026-12-21T16:10:22.011506+00:00",
+ "generated_utc": "2026-12-21T22:48:23.116474+00:00",
  "headline": {
-  "effective_breadth_point": 6.53,
+  "effective_breadth_point": 6.527,
   "ci95": [
    2.782,
-   10.426
+   10.424
   ],
   "binding_reading": "realised_returns",
   "conservative_minimum": 2.782,
-  "n_nominal": 12024,
+  "n_nominal": 12025,
   "readings": [
    {
     "name": "exposure_full_sample",
     "status": "MEASURED",
-    "n_eff": 10.426,
+    "n_eff": 10.424,
     "ci95": null,
-    "n_obs": 1381
+    "n_obs": 1382
    },
    {
     "name": "exposure_systematic",
     "status": "MEASURED",
-    "n_eff": 10.928,
+    "n_eff": 10.926,
     "ci95": null,
-    "n_obs": 1381
+    "n_obs": 1382
    },
    {
     "name": "exposure_stress",
     "status": "MEASURED",
-    "n_eff": 13.962,
+    "n_eff": 13.964,
     "ci95": null,
     "n_obs": 269
    },
    {
     "name": "realised_returns",
     "status": "MEASURED",
-    "n_eff": 6.53,
+    "n_eff": 6.527,
     "ci95": [
      2.782,
-     10910.0
+     10913.0
     ],
     "n_obs": 20
-   },
-   {
-    "name": "timestamp_overlap",
-    "status": "MEASURED",
-    "n_eff": 4.091,
-    "ci95": null,
-    "n_obs": 171330475,
-    "informational": true
-   },
-   {
-    "name": "exposure_notional_rank",
-    "status": "MEASURED",
-    "n_eff": 1.2253,
-    "ci95": null,
-    "n_obs": 24,
-    "informational": true
    }
   ],
   "rule": "point estimate of the minimum over the measured readings, with the 95% interval of that minimum; the capital organs keep reading the conservative minimum in effective.effective_breadth"
@@ -637,7 +621,7 @@
   "measured_share_of_sleeves": 0.9688
  },
  "effective": {
-  "n_nominal": 12024,
+  "n_nominal": 12025,
   "effective_breadth": 2.782,
   "binding_reading": "realised_returns",
   "breadth_ratio": 0.0002,
@@ -647,10 +631,10 @@
    {
     "name": "exposure_full_sample",
     "status": "MEASURED",
-    "n_eff": 10.426,
-    "n_nominal": 12024,
-    "n_obs": 1381,
-    "why": "(sum|w|)^2 / x'Cx on 60 instruments over 1381 observations",
+    "n_eff": 10.424,
+    "n_nominal": 12025,
+    "n_obs": 1382,
+    "why": "(sum|w|)^2 / x'Cx on 60 instruments over 1382 observations",
     "detail": {
      "instruments": [
       "AUDCAD",
@@ -714,67 +698,67 @@
       "XPTUSD",
       "XTIUSD"
      ],
-     "mean_pairwise_corr": 0.3298,
+     "mean_pairwise_corr": 0.3295,
      "max_pairwise_corr": 0.9998
     }
    },
    {
     "name": "exposure_systematic",
     "status": "MEASURED",
-    "n_eff": 10.928,
-    "n_nominal": 12024,
-    "n_obs": 1381,
+    "n_eff": 10.926,
+    "n_nominal": 12025,
+    "n_obs": 1382,
     "why": "3-factor systematic correlation explaining 87.2% of panel variance; idiosyncratic risk excluded from the diversification claim",
     "detail": {
      "k_factors": 3,
-     "variance_explained": 0.8724
+     "variance_explained": 0.8719
     }
    },
    {
     "name": "exposure_stress",
     "status": "MEASURED",
-    "n_eff": 13.962,
-    "n_nominal": 12024,
+    "n_eff": 13.964,
+    "n_nominal": 12025,
     "n_obs": 269,
     "why": "correlation inside the top 20% of a LAGGED regime conditioner (269 observations); the conditioner is known before the returns it labels, so this selects a regime and not a realisation",
     "detail": {
      "quantile": 0.2,
      "high": true,
-     "mean_pairwise_corr": 0.2595
+     "mean_pairwise_corr": 0.2583
     }
    },
    {
     "name": "realised_returns",
     "status": "MEASURED",
     "n_eff": 2.782,
-    "n_nominal": 10910,
+    "n_nominal": 10913,
     "n_obs": 20,
-    "why": "57431367 pair(s) cleared the 20-day overlap floor, thinnest overlap 20d; rho <= 0.359 at the 95% upper bound (point 0.153), not the point estimate",
+    "why": "57455324 pair(s) cleared the 20-day overlap floor, thinnest overlap 20d; rho <= 0.359 at the 95% upper bound (point 0.153), not the point estimate",
     "detail": {
-     "n_pairs": 57431367,
+     "n_pairs": 57455324,
      "rho_upper": 0.3594,
-     "n_eff_point": 6.53,
+     "n_eff_point": 6.527,
      "n_eff_ci95": [
       2.782,
-      10910.0
+      10913.0
      ],
      "rho_ci95": [
-      -0.0675,
+      -0.0674,
       0.3594
      ],
      "rho_point": 0.1531,
      "se_z": 0.1349,
      "se_rule": "mean_of_pair_se",
      "evidence_ceiling": 4.579,
-     "n_sleeves_with_returns": 12411,
-     "n_in_cleared_pairs": 10910,
-     "pair_coverage": 0.9651,
+     "n_sleeves_with_returns": 12412,
+     "n_in_cleared_pairs": 10913,
+     "pair_coverage": 0.965,
      "evidence_limited": false
     }
    }
   ],
   "unmeasured": [],
-  "rule": "effective breadth is the MINIMUM over the measured readings, because a book is only as diversified as its worst true answer; combined Sharpe scales as sqrt(k_eff), so 12024 nominal sleeves at k_eff 2.78 compound like 2.78 bets, not like 12024"
+  "rule": "effective breadth is the MINIMUM over the measured readings, because a book is only as diversified as its worst true answer; combined Sharpe scales as sqrt(k_eff), so 12025 nominal sleeves at k_eff 2.78 compound like 2.78 bets, not like 12025"
  },
  "exposure_by_instrument": {
   "AUDCAD": 612.0,
@@ -13374,5 +13358,6 @@
   "No sleeve monetises unscheduled news reaction",
   "No sleeve monetises crisis and drawdown alpha"
  ],
- "rule": "nominal counts labels; effective counts bets. The headline is the MINIMUM over the MEASURED readings and never an average of them, and an UNMEASURED reading is listed by name with its reason rather than folded into the verdict"
+ "rule": "nominal counts labels; effective counts bets. The headline is the MINIMUM over the MEASURED readings and never an average of them, and an UNMEASURED reading is listed by name with its reason rather than folded into the verdict",
+ "partial": true
 }
