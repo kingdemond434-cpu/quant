@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-21T13:22:24.233533+00:00",
+ "generated_at": "2026-12-21T16:27:10.240529+00:00",
  "status": "MEASURED",
  "rule": "a meter: per-trade realised R from each clock's own ledger, tagged by the US/UK/JP holiday, half-day and eve calendars on each market's local date; never a gate, never a sizing input; candidate rules are two-sided and unwired",
  "calendar": "libs/regime/holiday_calendar.py (by rule, stdlib only)",
@@ -14,7 +14,7 @@
   },
   "lanes_absent": []
  },
- "n_trades": 845739,
+ "n_trades": 845742,
  "n_forward": 27129,
  "by_tag": {
   "JP_EVE": {
@@ -40,13 +40,13 @@
    }
   },
   "ORDINARY": {
-   "n": 711474,
+   "n": 711477,
    "mean_r": 0.2048,
-   "sum_r": 145734.0808,
-   "sd_r": 0.7601,
+   "sum_r": 145733.9713,
+   "sd_r": 0.76,
    "n_clocks": 9938,
    "spread": {
-    "n": 373608,
+    "n": 373609,
     "ratio_to_ordinary_median": 6.5634
    }
   },
@@ -336,7 +336,7 @@
     "mean_r": 0.215
    },
    "ORDINARY": {
-    "n": 15948,
+    "n": 15950,
     "mean_r": 0.2016
    },
    "UK_EVE": {
@@ -1018,7 +1018,7 @@
     "mean_r": 0.7214
    },
    "ORDINARY": {
-    "n": 79066,
+    "n": 79067,
     "mean_r": 0.4447
    },
    "UK_EVE": {
@@ -1332,7 +1332,7 @@
   {
    "tag": "JP_EVE",
    "n": 38557,
-   "n_ordinary": 711474,
+   "n_ordinary": 711477,
    "t_vs_ordinary": 11.44,
    "wired": false,
    "candidate": "RAISE",
@@ -1341,8 +1341,8 @@
   {
    "tag": "JP_HOLIDAY",
    "n": 56298,
-   "n_ordinary": 711474,
-   "t_vs_ordinary": 21.051,
+   "n_ordinary": 711477,
+   "t_vs_ordinary": 21.052,
    "wired": false,
    "candidate": "RAISE",
    "why": "the tag pays more than ordinary days: a size increase is the candidate"
@@ -1350,7 +1350,7 @@
   {
    "tag": "UK_EVE",
    "n": 975,
-   "n_ordinary": 711474,
+   "n_ordinary": 711477,
    "t_vs_ordinary": -16.666,
    "wired": false,
    "candidate": "LOWER",
@@ -1359,8 +1359,8 @@
   {
    "tag": "UK_HOLIDAY",
    "n": 9644,
-   "n_ordinary": 711474,
-   "t_vs_ordinary": 7.106,
+   "n_ordinary": 711477,
+   "t_vs_ordinary": 7.107,
    "wired": false,
    "candidate": "RAISE",
    "why": "the tag pays more than ordinary days: a size increase is the candidate"
@@ -1368,7 +1368,7 @@
   {
    "tag": "US_EVE",
    "n": 9728,
-   "n_ordinary": 711474,
+   "n_ordinary": 711477,
    "t_vs_ordinary": 23.312,
    "wired": false,
    "candidate": "RAISE",
@@ -1377,7 +1377,7 @@
   {
    "tag": "US_HALF",
    "n": 216,
-   "n_ordinary": 711474,
+   "n_ordinary": 711477,
    "t_vs_ordinary": -4.219,
    "wired": false,
    "candidate": "LOWER",
@@ -1386,7 +1386,7 @@
   {
    "tag": "US_HOLIDAY",
    "n": 18847,
-   "n_ordinary": 711474,
+   "n_ordinary": 711477,
    "t_vs_ordinary": -4.188,
    "wired": false,
    "candidate": "LOWER",
