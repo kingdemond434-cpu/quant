@@ -3,7 +3,7 @@
  "idea_row": 225,
  "report_only": true,
  "veto_wired": false,
- "generated_at_utc": "2026-12-20T15:36:20+00:00",
+ "generated_at_utc": "2026-12-21T09:41:37+00:00",
  "bar_clock": "broker (NY+7)",
  "bar_clock_note": "bar and leg timestamps are broker wall-clock (NY+7), not UTC",
  "login_fence": "libs.ops.login_fence.is_login_key",
@@ -26,28 +26,28 @@
    "symbol": "XAUUSD",
    "clock": "broker (NY+7)",
    "first_bar_broker": "2024-02-20T17:06",
-   "last_bar_broker": "2026-12-18T23:57",
-   "n_bars": 1003951,
+   "last_bar_broker": "2026-12-21T10:15",
+   "n_bars": 1004507,
    "rows_truncated_to_budget": false,
-   "n_z": 976371,
+   "n_z": 976927,
    "scale_floor_share": 0.0984,
    "spread_points_median": 5.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 965224,
-    "spearman_z_vs_range": -0.0108,
+    "n_pairs": 965765,
+    "spearman_z_vs_range": -0.0112,
     "by_z_bucket": {
      "z<1": {
-      "n": 726402,
-      "mean_range_bps": 17.914
+      "n": 726928,
+      "mean_range_bps": 17.916
      },
      "1<=z<2": {
-      "n": 146457,
+      "n": 146467,
       "mean_range_bps": 18.145
      },
      "z>=2": {
-      "n": 92365,
+      "n": 92370,
       "mean_range_bps": 17.494
      }
     },
@@ -56,67 +56,13 @@
   },
   "EURUSD": {
    "symbol": "EURUSD",
-   "clock": "broker (NY+7)",
-   "first_bar_broker": "2025-08-12T04:38",
-   "last_bar_broker": "2026-12-18T23:57",
-   "n_bars": 504207,
-   "rows_truncated_to_budget": false,
-   "n_z": 475451,
-   "scale_floor_share": 0.9817,
-   "spread_points_median": 0.0,
-   "status": "MEASURED",
-   "next15_range": {
-    "status": "MEASURED",
-    "n_pairs": 462202,
-    "spearman_z_vs_range": -0.003,
-    "by_z_bucket": {
-     "z<1": {
-      "n": 460373,
-      "mean_range_bps": 4.979
-     },
-     "1<=z<2": {
-      "n": 604,
-      "mean_range_bps": 3.322
-     },
-     "z>=2": {
-      "n": 1225,
-      "mean_range_bps": 3.786
-     }
-    },
-    "min_bucket": 30
-   }
+   "status": "UNMEASURED",
+   "reason": "time budget spent before this symbol"
   },
   "USDJPY": {
    "symbol": "USDJPY",
-   "clock": "broker (NY+7)",
-   "first_bar_broker": "2025-08-12T15:10",
-   "last_bar_broker": "2026-12-18T23:57",
-   "n_bars": 504199,
-   "rows_truncated_to_budget": false,
-   "n_z": 475443,
-   "scale_floor_share": 0.9279,
-   "spread_points_median": 0.0,
-   "status": "MEASURED",
-   "next15_range": {
-    "status": "MEASURED",
-    "n_pairs": 467137,
-    "spearman_z_vs_range": 0.0295,
-    "by_z_bucket": {
-     "z<1": {
-      "n": 425835,
-      "mean_range_bps": 5.822
-     },
-     "1<=z<2": {
-      "n": 23237,
-      "mean_range_bps": 6.398
-     },
-     "z>=2": {
-      "n": 18065,
-      "mean_range_bps": 5.869
-     }
-    },
-    "min_bucket": 30
-   }
+   "status": "UNMEASURED",
+   "reason": "time budget spent before this symbol"
   },
   "GBPUSD": {
    "symbol": "GBPUSD",
@@ -186,5 +132,5 @@
   "spearman_zpre_vs_r": "UNMEASURED"
  },
  "status": "PARTIAL",
- "elapsed_s": 136.835
+ "elapsed_s": 128.692
 }
