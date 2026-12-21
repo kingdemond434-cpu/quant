@@ -1,19 +1,19 @@
 {
  "probe": "r2-cache-only/entry-timing-probe-1",
- "measured_at": "2026-12-19T04:45:29+00:00",
- "elapsed_s": 923.2,
+ "measured_at": "2026-12-21T03:29:44+00:00",
+ "elapsed_s": 907.8,
  "rows_note": null,
  "cost_basis_note": "no realised cost table exists yet (One pipe L11 is planned); arms a/b/c price on the judge's charged spread, b_bar on each bar's own recorded spread",
  "summary": {
   "H1": {
-   "cells_measured": 1,
-   "b_minus_a_backtest": 0.0,
-   "c_minus_a_backtest": 0.0057,
-   "cost_r_backtest": 0.0509,
-   "a_backtest_exp_r": 0.0907,
-   "a_forward_exp_r": 0.1296,
-   "gross_forward_exp_r": 0.1781,
-   "recorded_forward_exp_r": -0.6609
+   "cells_measured": 4,
+   "b_minus_a_backtest": 0.0051,
+   "c_minus_a_backtest": 0.008,
+   "cost_r_backtest": 0.04,
+   "a_backtest_exp_r": 0.1703,
+   "a_forward_exp_r": 0.1651,
+   "gross_forward_exp_r": 0.2031,
+   "recorded_forward_exp_r": 0.1758
   },
   "M5": {
    "cells_measured": 2,
@@ -28,10 +28,11 @@
  },
  "bar_source": {
   "mode": "CACHE_ONLY (MetaTrader5 refused; h1_source.from_mt5 refused)",
-  "mt5_attempts_refused": 3,
+  "mt5_attempts_refused": 6,
   "cache_series": {
-   "AUDCHF:M5": 455248,
-   "AUDCHF:H1": 45119
+   "AUDCHF:M5": 455272,
+   "EURCHF:H1": 45127,
+   "GBPAUD:H1": 45041
   },
   "cache_series_empty": [],
   "note": "bars come from the box's parquet cache only; a cell whose cache is missing or short reads UNMEASURED or covers fewer forward days"
@@ -270,120 +271,522 @@
    "status": "MEASURED"
   },
   {
-   "key": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
    "timeframe": "H1",
    "recorded_forward": {
-    "n": 24,
-    "exp_r": -0.6609379943860786,
-    "forward_t": -8.965,
+    "n": 51,
+    "exp_r": 0.24723797960831173,
+    "forward_t": 2.831,
     "status": "PROMOTION CANDIDATE"
    },
-   "symbol": "AUDCHF",
+   "symbol": "EURCHF",
    "family": "formula",
    "side": "LONG",
-   "forward_boundary": "2026-12-02 17:25:27+00:00",
+   "forward_boundary": "2026-10-07 12:25:44+00:00",
    "arms": {
     "cost_basis": "fill_hour_01_spread",
     "a": {
      "backtest": {
-      "n": 2569,
-      "exp_r": 0.0907,
-      "t": 14.37,
-      "sharpe": 7.19
+      "n": 1286,
+      "exp_r": 0.2053,
+      "t": 13.87,
+      "sharpe": 6.14
      },
      "forward": {
-      "n": 24,
-      "exp_r": 0.1296,
-      "t": 1.93,
-      "sharpe": 10.22
+      "n": 51,
+      "exp_r": 0.221,
+      "t": 2.53,
+      "sharpe": 5.62
      }
     },
     "a_full": {
      "backtest": {
-      "n": 2569,
-      "exp_r": 0.0907,
-      "t": 14.37,
-      "sharpe": 7.19
+      "n": 1286,
+      "exp_r": 0.2053,
+      "t": 13.87,
+      "sharpe": 6.14
      },
      "forward": {
-      "n": 24,
-      "exp_r": 0.1296,
-      "t": 1.93,
-      "sharpe": 10.22
+      "n": 51,
+      "exp_r": 0.221,
+      "t": 2.53,
+      "sharpe": 5.62
      }
     },
     "gross": {
      "backtest": {
-      "n": 2569,
-      "exp_r": 0.1416,
-      "t": 22.3,
-      "sharpe": 11.08
+      "n": 1286,
+      "exp_r": 0.2684,
+      "t": 18.0,
+      "sharpe": 7.97
      },
      "forward": {
-      "n": 24,
-      "exp_r": 0.1781,
-      "t": 2.66,
-      "sharpe": 14.23
+      "n": 51,
+      "exp_r": 0.2847,
+      "t": 3.26,
+      "sharpe": 7.24
      }
     },
     "b": {
      "backtest": {
-      "n": 2569,
-      "exp_r": 0.0907,
-      "t": 14.37,
-      "sharpe": 7.19
+      "n": 1286,
+      "exp_r": 0.2053,
+      "t": 13.87,
+      "sharpe": 6.14
      },
      "forward": {
-      "n": 24,
-      "exp_r": 0.1296,
-      "t": 1.93,
-      "sharpe": 10.22
+      "n": 51,
+      "exp_r": 0.221,
+      "t": 2.53,
+      "sharpe": 5.62
      }
     },
     "b_bar": {
      "backtest": {
-      "n": 2569,
-      "exp_r": 0.0917,
-      "t": 14.18,
-      "sharpe": 6.92
+      "n": 1286,
+      "exp_r": 0.2113,
+      "t": 14.2,
+      "sharpe": 6.29
      },
      "forward": {
-      "n": 24,
-      "exp_r": 0.1311,
-      "t": 1.95,
-      "sharpe": 10.39
+      "n": 51,
+      "exp_r": 0.2332,
+      "t": 2.67,
+      "sharpe": 5.93
      }
     },
     "c": {
      "backtest": {
-      "n": 2569,
-      "exp_r": 0.0964,
-      "t": 15.06,
-      "sharpe": 7.6
+      "n": 1286,
+      "exp_r": 0.2046,
+      "t": 14.11,
+      "sharpe": 6.25
      },
      "forward": {
-      "n": 24,
-      "exp_r": 0.1297,
-      "t": 1.86,
-      "sharpe": 9.77
+      "n": 51,
+      "exp_r": 0.2342,
+      "t": 2.7,
+      "sharpe": 6.0
      }
     },
     "shadow": {
      "backtest": {
-      "n": 156,
-      "exp_r": 0.1411,
-      "t": 5.08,
-      "sharpe": 10.97
+      "n": 38,
+      "exp_r": 0.3547,
+      "t": 3.81,
+      "sharpe": 9.81
      },
      "forward": {
-      "n": 24,
-      "exp_r": 0.1439,
-      "t": 2.15,
-      "sharpe": 11.4
+      "n": 51,
+      "exp_r": 0.2472,
+      "t": 2.83,
+      "sharpe": 6.29
      }
     }
    },
    "status": "MEASURED"
+  },
+  {
+   "key": "EURCHF.spread_state.asia#session=asia",
+   "timeframe": "H1",
+   "recorded_forward": {
+    "n": 34,
+    "exp_r": 0.3637290492315723,
+    "forward_t": 3.538,
+    "status": "PROMOTION CANDIDATE"
+   },
+   "symbol": "EURCHF",
+   "family": "spread_state",
+   "side": "LONG",
+   "forward_boundary": "2026-10-07 12:26:03+00:00",
+   "arms": {
+    "cost_basis": "fill_hour_01_spread",
+    "a": {
+     "backtest": {
+      "n": 822,
+      "exp_r": 0.2463,
+      "t": 13.34,
+      "sharpe": 7.4
+     },
+     "forward": {
+      "n": 34,
+      "exp_r": 0.3366,
+      "t": 3.27,
+      "sharpe": 9.31
+     }
+    },
+    "a_full": {
+     "backtest": {
+      "n": 822,
+      "exp_r": 0.2449,
+      "t": 13.27,
+      "sharpe": 7.36
+     },
+     "forward": {
+      "n": 34,
+      "exp_r": 0.3366,
+      "t": 3.27,
+      "sharpe": 9.31
+     }
+    },
+    "gross": {
+     "backtest": {
+      "n": 823,
+      "exp_r": 0.309,
+      "t": 16.51,
+      "sharpe": 9.21
+     },
+     "forward": {
+      "n": 34,
+      "exp_r": 0.4024,
+      "t": 3.92,
+      "sharpe": 11.17
+     }
+    },
+    "b": {
+     "backtest": {
+      "n": 822,
+      "exp_r": 0.2463,
+      "t": 13.34,
+      "sharpe": 7.4
+     },
+     "forward": {
+      "n": 34,
+      "exp_r": 0.3366,
+      "t": 3.27,
+      "sharpe": 9.31
+     }
+    },
+    "b_bar": {
+     "backtest": {
+      "n": 822,
+      "exp_r": 0.1921,
+      "t": 9.77,
+      "sharpe": 5.45
+     },
+     "forward": {
+      "n": 34,
+      "exp_r": 0.349,
+      "t": 3.39,
+      "sharpe": 9.67
+     }
+    },
+    "c": {
+     "backtest": {
+      "n": 822,
+      "exp_r": 0.2629,
+      "t": 14.17,
+      "sharpe": 7.87
+     },
+     "forward": {
+      "n": 34,
+      "exp_r": 0.3751,
+      "t": 3.67,
+      "sharpe": 10.17
+     }
+    },
+    "shadow": {
+     "backtest": {
+      "n": 23,
+      "exp_r": 0.515,
+      "t": 4.51,
+      "sharpe": 14.91
+     },
+     "forward": {
+      "n": 34,
+      "exp_r": 0.3637,
+      "t": 3.54,
+      "sharpe": 10.08
+     }
+    }
+   },
+   "status": "MEASURED"
+  },
+  {
+   "key": "GBPAUD.asia#rr=1.5_session=asia",
+   "timeframe": "H1",
+   "recorded_forward": {
+    "n": 27,
+    "exp_r": 0.06406030879643648,
+    "forward_t": 0.502,
+    "status": "PROMOTION CANDIDATE"
+   },
+   "symbol": "GBPAUD",
+   "family": "session_range_breakout",
+   "side": "LONG",
+   "forward_boundary": "2026-11-05 14:55:08+00:00",
+   "arms": {
+    "cost_basis": "fill_hour_19_spread",
+    "a": {
+     "backtest": {
+      "n": 1718,
+      "exp_r": 0.1329,
+      "t": 6.01,
+      "sharpe": 2.3
+     },
+     "forward": {
+      "n": 27,
+      "exp_r": 0.0723,
+      "t": 0.57,
+      "sharpe": 1.73
+     }
+    },
+    "a_full": {
+     "backtest": {
+      "n": 1718,
+      "exp_r": 0.1263,
+      "t": 5.71,
+      "sharpe": 2.19
+     },
+     "forward": {
+      "n": 27,
+      "exp_r": 0.0641,
+      "t": 0.5,
+      "sharpe": 1.53
+     }
+    },
+    "gross": {
+     "backtest": {
+      "n": 1718,
+      "exp_r": 0.1503,
+      "t": 6.81,
+      "sharpe": 2.61
+     },
+     "forward": {
+      "n": 27,
+      "exp_r": 0.0833,
+      "t": 0.65,
+      "sharpe": 2.0
+     }
+    },
+    "b": {
+     "backtest": {
+      "n": 1738,
+      "exp_r": 0.1431,
+      "t": 6.51,
+      "sharpe": 2.48
+     },
+     "forward": {
+      "n": 27,
+      "exp_r": 0.0755,
+      "t": 0.59,
+      "sharpe": 1.81
+     }
+    },
+    "b_bar": {
+     "backtest": {
+      "n": 1731,
+      "exp_r": 0.0311,
+      "t": 1.27,
+      "sharpe": 0.48
+     },
+     "forward": {
+      "n": 27,
+      "exp_r": 0.0733,
+      "t": 0.58,
+      "sharpe": 1.76
+     }
+    },
+    "c": {
+     "backtest": {
+      "n": 0,
+      "exp_r": null,
+      "t": null,
+      "sharpe": null
+     },
+     "forward": {
+      "n": 0,
+      "exp_r": null,
+      "t": null,
+      "sharpe": null
+     }
+    },
+    "shadow": {
+     "backtest": {
+      "n": 54,
+      "exp_r": 0.0402,
+      "t": 0.33,
+      "sharpe": 0.71
+     },
+     "forward": {
+      "n": 27,
+      "exp_r": 0.0641,
+      "t": 0.5,
+      "sharpe": 1.53
+     }
+    }
+   },
+   "status": "MEASURED"
+  },
+  {
+   "key": "GBPAUD.asia#rr=2.5_session=asia_ttl_bars=6",
+   "timeframe": "H1",
+   "recorded_forward": {
+    "n": 26,
+    "exp_r": 0.028235755066509858,
+    "forward_t": 0.303,
+    "status": "PROMOTION CANDIDATE"
+   },
+   "symbol": "GBPAUD",
+   "family": "session_range_breakout",
+   "side": "LONG",
+   "forward_boundary": "2026-11-09 03:50:21+00:00",
+   "arms": {
+    "cost_basis": "fill_hour_19_spread",
+    "a": {
+     "backtest": {
+      "n": 1719,
+      "exp_r": 0.0967,
+      "t": 5.05,
+      "sharpe": 1.93
+     },
+     "forward": {
+      "n": 26,
+      "exp_r": 0.0304,
+      "t": 0.33,
+      "sharpe": 1.01
+     }
+    },
+    "a_full": {
+     "backtest": {
+      "n": 1719,
+      "exp_r": 0.0947,
+      "t": 4.95,
+      "sharpe": 1.89
+     },
+     "forward": {
+      "n": 26,
+      "exp_r": 0.0282,
+      "t": 0.3,
+      "sharpe": 0.94
+     }
+    },
+    "gross": {
+     "backtest": {
+      "n": 1719,
+      "exp_r": 0.1134,
+      "t": 5.93,
+      "sharpe": 2.27
+     },
+     "forward": {
+      "n": 26,
+      "exp_r": 0.042,
+      "t": 0.45,
+      "sharpe": 1.4
+     }
+    },
+    "b": {
+     "backtest": {
+      "n": 1739,
+      "exp_r": 0.1068,
+      "t": 5.59,
+      "sharpe": 2.13
+     },
+     "forward": {
+      "n": 26,
+      "exp_r": 0.0306,
+      "t": 0.33,
+      "sharpe": 1.02
+     }
+    },
+    "b_bar": {
+     "backtest": {
+      "n": 1732,
+      "exp_r": 0.0017,
+      "t": 0.08,
+      "sharpe": 0.03
+     },
+     "forward": {
+      "n": 26,
+      "exp_r": 0.0306,
+      "t": 0.33,
+      "sharpe": 1.02
+     }
+    },
+    "c": {
+     "backtest": {
+      "n": 0,
+      "exp_r": null,
+      "t": null,
+      "sharpe": null
+     },
+     "forward": {
+      "n": 0,
+      "exp_r": null,
+      "t": null,
+      "sharpe": null
+     }
+    },
+    "shadow": {
+     "backtest": {
+      "n": 55,
+      "exp_r": -0.0197,
+      "t": -0.25,
+      "sharpe": -0.53
+     },
+     "forward": {
+      "n": 26,
+      "exp_r": 0.0282,
+      "t": 0.3,
+      "sharpe": 0.94
+     }
+    }
+   },
+   "status": "MEASURED"
+  },
+  {
+   "key": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "timeframe": "H1",
+   "status": "UNMEASURED",
+   "why": "probe budget exhausted before this cell"
+  },
+  {
+   "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "timeframe": "H1",
+   "status": "UNMEASURED",
+   "why": "probe budget exhausted before this cell"
+  },
+  {
+   "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "timeframe": "H1",
+   "status": "UNMEASURED",
+   "why": "probe budget exhausted before this cell"
+  },
+  {
+   "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "timeframe": "H1",
+   "status": "UNMEASURED",
+   "why": "probe budget exhausted before this cell"
+  },
+  {
+   "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "timeframe": "H1",
+   "status": "UNMEASURED",
+   "why": "probe budget exhausted before this cell"
+  },
+  {
+   "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "timeframe": "H1",
+   "status": "UNMEASURED",
+   "why": "probe budget exhausted before this cell"
+  },
+  {
+   "key": "EURCHF.spread_state.asia#hold_bars=4_min_move_atr=0.5_mode=spike_reversion_session=asia_spike_pct=0.98",
+   "timeframe": "H1",
+   "status": "UNMEASURED",
+   "why": "probe budget exhausted before this cell"
+  },
+  {
+   "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "timeframe": "H1",
+   "status": "UNMEASURED",
+   "why": "probe budget exhausted before this cell"
+  },
+  {
+   "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "timeframe": "H1",
+   "status": "UNMEASURED",
+   "why": "probe budget exhausted before this cell"
   },
   {
    "key": "AUDCHF.overnight_gap_decay.asia#session=asia",
@@ -398,13 +801,19 @@
    "why": "probe budget exhausted before this cell"
   },
   {
-   "key": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "key": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
    "timeframe": "H1",
    "status": "UNMEASURED",
    "why": "probe budget exhausted before this cell"
   },
   {
    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "timeframe": "H1",
+   "status": "UNMEASURED",
+   "why": "probe budget exhausted before this cell"
+  },
+  {
+   "key": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
    "timeframe": "H1",
    "status": "UNMEASURED",
    "why": "probe budget exhausted before this cell"
@@ -417,84 +826,6 @@
   },
   {
    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "timeframe": "H1",
-   "status": "UNMEASURED",
-   "why": "probe budget exhausted before this cell"
-  },
-  {
-   "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "timeframe": "H1",
-   "status": "UNMEASURED",
-   "why": "probe budget exhausted before this cell"
-  },
-  {
-   "key": "GBPCHF.overnight_gap_decay.asia#session=asia",
-   "timeframe": "H1",
-   "status": "UNMEASURED",
-   "why": "probe budget exhausted before this cell"
-  },
-  {
-   "key": "XAUUSD.asia#rr=1.5_session=asia_vol_filter=high",
-   "timeframe": "H1",
-   "status": "UNMEASURED",
-   "why": "probe budget exhausted before this cell"
-  },
-  {
-   "key": "XAUUSD.asia#rr=2.5_session=asia_vol_filter=high",
-   "timeframe": "H1",
-   "status": "UNMEASURED",
-   "why": "probe budget exhausted before this cell"
-  },
-  {
-   "key": "XAUUSD.asia#session=asia_vol_filter=high",
-   "timeframe": "H1",
-   "status": "UNMEASURED",
-   "why": "probe budget exhausted before this cell"
-  },
-  {
-   "key": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "timeframe": "H1",
-   "status": "UNMEASURED",
-   "why": "probe budget exhausted before this cell"
-  },
-  {
-   "key": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "timeframe": "H1",
-   "status": "UNMEASURED",
-   "why": "probe budget exhausted before this cell"
-  },
-  {
-   "key": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "timeframe": "H1",
-   "status": "UNMEASURED",
-   "why": "probe budget exhausted before this cell"
-  },
-  {
-   "key": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "timeframe": "H1",
-   "status": "UNMEASURED",
-   "why": "probe budget exhausted before this cell"
-  },
-  {
-   "key": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "timeframe": "H1",
-   "status": "UNMEASURED",
-   "why": "probe budget exhausted before this cell"
-  },
-  {
-   "key": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "timeframe": "H1",
-   "status": "UNMEASURED",
-   "why": "probe budget exhausted before this cell"
-  },
-  {
-   "key": "AUDJPY.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-   "timeframe": "H1",
-   "status": "UNMEASURED",
-   "why": "probe budget exhausted before this cell"
-  },
-  {
-   "key": "CHFJPY.asia#rr=1.5_session=asia_vol_filter=high",
    "timeframe": "H1",
    "status": "UNMEASURED",
    "why": "probe budget exhausted before this cell"
