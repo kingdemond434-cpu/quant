@@ -1,6 +1,6 @@
 {
  "schema": "critical-slowing/1",
- "generated_at": "2026-12-21T03:50:58+00:00",
+ "generated_at": "2026-12-21T20:13:54+00:00",
  "report_only": true,
  "clock": "broker (NY+7)",
  "params": {
@@ -15,36 +15,36 @@
  "symbols": {
   "XAUUSD": {
    "status": "MEASURED",
-   "state": "UNMEASURED",
-   "last_bar_broker": "2026-12-21T04:45",
+   "state": "NORMAL",
+   "last_bar_broker": "2026-12-21T21:50",
    "prediction": {
     "status": "MEASURED",
     "quintiles": [
      {
-      "n": 48605,
-      "mean_range_bps": 45.91464162989222
+      "n": 48631,
+      "mean_range_bps": 45.90427637967661
      },
      {
-      "n": 48604,
-      "mean_range_bps": 47.424007056726005
+      "n": 48631,
+      "mean_range_bps": 47.425364278855355
      },
      {
-      "n": 48605,
-      "mean_range_bps": 47.89849381158174
+      "n": 48630,
+      "mean_range_bps": 47.90289008421295
      },
      {
-      "n": 48604,
-      "mean_range_bps": 48.592469429015324
+      "n": 48631,
+      "mean_range_bps": 48.598507872243985
      },
      {
-      "n": 48604,
-      "mean_range_bps": 52.23275604224163
+      "n": 48630,
+      "mean_range_bps": 52.227188366758554
      }
     ],
-    "ratio_top_bottom": 1.137605656672186,
+    "ratio_top_bottom": 1.1377412408113095,
     "verdict": "FAIL"
    },
-   "ratio_hour_controlled": 1.0924440004114353
+   "ratio_hour_controlled": 1.0925283104540595
   },
   "EURUSD": {
    "status": "MEASURED",
