@@ -59,7 +59,7 @@
     "floor": 12327,
     "floor_after": 12327,
     "status": "OK",
-    "value": 13038
+    "value": 12974
    },
    "yield": 0.00953625,
    "yield_basis": "FUNNEL asset_classes[fx_cross] NON_EXOTIC_CERTIFIED / JUDGED",
@@ -101,7 +101,7 @@
     "floor": 133,
     "floor_after": 133,
     "status": "OK",
-    "value": 134
+    "value": 133
    },
    "yield": 5.49e-05,
    "yield_basis": "FUNNEL asset_classes[commodity] NON_EXOTIC_CERTIFIED / JUDGED (shared with energy, softs)",
@@ -178,7 +178,7 @@
    "verdict": "DEAD_SUPPLY: exotics are banned from trading"
   }
  },
- "generated_at": "2026-12-21T18:08:33+00:00",
+ "generated_at": "2026-12-21T20:25:22+00:00",
  "held_families": {
   "discovered": "banned: permanently banned by the principal: certificate discovery itself is banned and every discovery certificate, clock and candidate is discarded. 85 live closes ac"
  },
@@ -302,7 +302,7 @@
     "lane": "hypothesis",
     "rank": 1,
     "share": 0.868401,
-    "supply_7d": 13038,
+    "supply_7d": 12974,
     "tier": 1,
     "yield": 0.00953625,
     "yield_status": "MEASURED"
@@ -344,7 +344,7 @@
     "lane": "hypothesis",
     "rank": 4,
     "share": 0.018097,
-    "supply_7d": 134,
+    "supply_7d": 133,
     "tier": 1,
     "yield": 5.49e-05,
     "yield_status": "MEASURED"
@@ -440,7 +440,7 @@
     "floor": 12327,
     "floor_after": 12327,
     "status": "OK",
-    "value": 13038
+    "value": 12974
    },
    "fx_major": {
     "floor": 75,
@@ -458,7 +458,7 @@
     "floor": 133,
     "floor_after": 133,
     "status": "OK",
-    "value": 134
+    "value": 133
    },
    "softs": {
     "floor": 0,
@@ -471,7 +471,7 @@
   "floor_after": 12537,
   "rule": "distinct non-exotic promotable trade streams (symbol, n, cum_r) seen in the trailing window; the floor rises to 90% of a met reading (funnel.ratchet_one) and never falls",
   "status": "OK",
-  "value": 13273,
+  "value": 13208,
   "window_days": 7
  }
 }
