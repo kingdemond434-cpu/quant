@@ -599154,6 +599154,47 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-21T17:12:30.944142+00:00"
+    },
+    {
+      "name": "GBPCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=london_am_symbol=CHFDKK",
+      "symbol": "GBPCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 1.9e-09,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpchf|entry_conditioned|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.45 at correlation +0.19 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-21T21:16:45+00:00",
+      "shadow_exp": 0.0,
+      "family": "entry_conditioned",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=london_am_symbol=CHFDKK",
+      "sleeve_id": "84fb7c5370954a5e946f",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "base_family": "overnight_gap_decay",
+        "cond_lookback_d": 5,
+        "cond_sign": -1,
+        "cond_symbol": "USDJPY",
+        "symbol": "CHFDKK",
+        "session": "london_am"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.45 at correlation +0.19 to the held book",
+      "current_standby_reason_at": "2026-12-21T21:16:53+00:00",
+      "cell_id": "GBPCHF.entry_conditioned.p=6f4190b51acbb705",
+      "cert_key": "external.GBPCHF.entry_conditioned.p=6f4190b51acbb705",
+      "cell_id_how": "forward clock key"
     }
   ]
 }
