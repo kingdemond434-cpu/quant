@@ -460,30 +460,30 @@
       "at": "2026-12-20T14:56:36+00:00"
     }
   },
-  "updated_at": "2026-12-21T03:49:43+00:00",
+  "updated_at": "2026-12-21T03:51:09+00:00",
   "engine_pass": {
     "started_at": "2026-12-21T03:41:29+00:00",
-    "rows_reached": 209,
+    "rows_reached": 211,
     "rows": 8478,
     "complete": false,
     "profile": {
-      "seconds": 559.4,
-      "rows_timed": 209,
+      "seconds": 645.5,
+      "rows_timed": 211,
       "phase_seconds": {
-        "backtest": 12.4,
+        "backtest": 27.3,
         "fetch": 1.9,
         "resolve": 0.3,
-        "signals": 74.4
+        "signals": 79.3
       },
       "phase_calls": {
-        "backtest": 122,
+        "backtest": 123,
         "fetch": 2,
-        "resolve": 209,
-        "signals": 209
+        "resolve": 211,
+        "signals": 211
       },
       "reused": {},
       "family_seconds": {
-        "formula": 405.2,
+        "formula": 491.3,
         "clock_transition": 38.5,
         "entry_conditioned": 24.3,
         "ensemble": 11.5,
@@ -491,10 +491,14 @@
         "turn_of_month": 2.3
       },
       "chart_seconds": {
-        "M30": 362.3,
+        "M30": 448.4,
         "M15": 123.6
       },
       "slowest_rows": [
+        {
+          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+          "seconds": 40.89
+        },
         {
           "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 2]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
           "seconds": 37.06
@@ -502,6 +506,14 @@
         {
           "key": "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
           "seconds": 30.9
+        },
+        {
+          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+          "seconds": 25.97
+        },
+        {
+          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+          "seconds": 19.71
         },
         {
           "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -542,18 +554,6 @@
         {
           "key": "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['mean', 'spread', 8], 48]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
           "seconds": 6.92
-        },
-        {
-          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-          "seconds": 6.91
-        },
-        {
-          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 6.8
-        },
-        {
-          "key": "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-          "seconds": 6.33
         }
       ]
     }
@@ -9491,7 +9491,7 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-11 01:00:00+00:00",
     "last_entry": "2026-12-14 01:00:00+00:00",
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-20T15:10:51+00:00",
     "order_authority": false,
     "evidence_note": "2 forward observation(s) since the clock froze; 17 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -9579,7 +9579,10 @@
       "status": "MEASURED",
       "at": "2026-12-20T22:02:08+00:00"
     },
-    "alias_of": "AUDNZD.overnight_gap_decay.asia#representation=cross_asset_session=asia"
+    "alias_of": "AUDNZD.overnight_gap_decay.asia#representation=cross_asset_session=asia",
+    "promotion_authority": false,
+    "retired_at": "2026-12-21T04:02:20+00:00",
+    "retire_reason": "ALIAS of `AUDNZD.overnight_gap_decay.asia#representation=cross_asset_session=asia`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock."
   },
   "AUDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -11620,7 +11623,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-20T15:10:51+00:00",
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 7 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -11670,7 +11673,10 @@
       "status": "MEASURED",
       "at": "2026-12-20T23:56:11+00:00"
     },
-    "alias_of": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0"
+    "alias_of": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0",
+    "promotion_authority": false,
+    "retired_at": "2026-12-21T04:02:20+00:00",
+    "retire_reason": "ALIAS of `NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock."
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -30940,7 +30946,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-20T15:10:51+00:00",
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 96 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -30995,7 +31001,10 @@
       "status": "MEASURED",
       "at": "2026-12-20T22:01:15+00:00"
     },
-    "alias_of": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0"
+    "alias_of": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
+    "promotion_authority": false,
+    "retired_at": "2026-12-21T04:02:20+00:00",
+    "retire_reason": "ALIAS of `AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock."
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -36387,22 +36396,74 @@
     "forward_start": "2026-12-20T15:59:22.518325+00:00"
   },
   "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-    "n": 0,
-    "cum_r": 0.0,
+    "n": 1,
+    "cum_r": 0.19247159988297832,
     "max_dd_r": 0.0,
-    "first_entry": null,
-    "last_entry": null,
-    "status": "ACTIVE",
+    "first_entry": "2026-12-21 01:00:00+00:00",
+    "last_entry": "2026-12-21 01:00:00+00:00",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-20T15:10:51+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending",
-    "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
+    "evidence_note": "1 forward observation(s) since the clock froze; 178 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.GBPCAD@M30.formula.p=863bae3b07b6d059",
     "certificate_test_ids": [
       "external.GBPCAD@M30.formula.p=863bae3b07b6d059"
     ],
-    "forward_start": "2026-12-20T15:59:22.518329+00:00"
+    "forward_start": "2026-12-20T15:59:22.518329+00:00",
+    "spread_basis": "fill_hour_05",
+    "spread_pts_charged": 4.0,
+    "n_historical": 178,
+    "ledger_append": {
+      "mode": "append",
+      "kept": 178,
+      "appended": 1,
+      "drift": 168,
+      "drift_fields": {
+        "r_multiple": 168,
+        "bar_source": 160,
+        "exit": 8,
+        "exit_time": 8
+      },
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "broker_offset_h": 0.0,
+    "sleeve_id": "e7deb408d1b78b924d04",
+    "last_attempt_at": "2026-12-21T03:51:09+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "exp_r": 0.19247159988297832,
+    "sum_r2": 0.0370453167615133,
+    "r_tail": [
+      [
+        "2026-12-21 01:00",
+        0.1925
+      ]
+    ],
+    "entry_hours": {
+      "1": 1
+    },
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "days_active": 0,
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 1,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 1/20 trades",
+    "promoted_instant": true,
+    "forward_evidence": {
+      "status": "MEASURED",
+      "at": "2026-12-21T03:51:09+00:00"
+    }
   },
   "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -44792,7 +44853,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-20T15:10:51+00:00",
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 180 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -44846,7 +44907,10 @@
       "at": "2026-12-20T17:32:57+00:00"
     },
     "certificate_drift": true,
-    "alias_of": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0"
+    "alias_of": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+    "promotion_authority": false,
+    "retired_at": "2026-12-21T04:02:20+00:00",
+    "retire_reason": "ALIAS of `NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock."
   },
   "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -49719,7 +49783,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-20T15:10:51+00:00",
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 92 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -49772,7 +49836,10 @@
       "status": "MEASURED",
       "at": "2026-12-20T17:26:51+00:00"
     },
-    "alias_of": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=1_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0"
+    "alias_of": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=1_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
+    "promotion_authority": false,
+    "retired_at": "2026-12-21T04:02:20+00:00",
+    "retire_reason": "ALIAS of `NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=1_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock."
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -102750,7 +102817,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-20T15:10:51+00:00",
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 10 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -102760,7 +102827,7 @@
       "external.AUDUSD@M15.overnight_gap_decay.p=3281cecd41f6c951",
       "external.AUDUSD@M15.overnight_gap_decay.p=a1244049420d9fc6"
     ],
-    "forward_start": "2026-12-21T03:07:01.212543+00:00",
+    "forward_start": "2026-12-21T04:04:38.429383+00:00",
     "spread_basis": "fill_hour_00",
     "spread_pts_charged": 9.0,
     "runtime_windows_before": [
@@ -102797,10 +102864,7 @@
     "status_why": "no canonical certificate backs this clock: CLOCK IF AND ONLY IF CERTIFICATE (principal 2026-09-23). The clock is retired on this pass and its cell keeps the front of the judge's queue; if it certifies it gets a NEW clock from zero, because forward evidence on a cell that never certifies can never be cashed",
     "status_at": "2026-12-21T01:56:55.122333+00:00",
     "retired_by": "research/clock_certificate.py (CLOCK IF AND ONLY IF CERTIFICATE, principal 2026-09-23)",
-    "alias_of": "AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_representation=macro_session=asia",
-    "promotion_authority": false,
-    "retired_at": "2026-12-21T01:00:01+00:00",
-    "retire_reason": "ALIAS of `AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_representation=macro_session=asia`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock."
+    "alias_of": "AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_representation=macro_session=asia"
   },
   "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 12,
@@ -116707,7 +116771,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-20T15:10:51+00:00",
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 18 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -116764,7 +116828,10 @@
       "status": "MEASURED",
       "at": "2026-12-20T22:01:54+00:00"
     },
-    "alias_of": "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=1"
+    "alias_of": "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=1",
+    "promotion_authority": false,
+    "retired_at": "2026-12-21T04:02:20+00:00",
+    "retire_reason": "ALIAS of `AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=1`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock."
   },
   "CADJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1": {
     "n": 0,
@@ -204590,7 +204657,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-20T15:10:51+00:00",
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -204645,7 +204712,10 @@
       "status": "MEASURED",
       "at": "2026-12-20T22:01:53+00:00"
     },
-    "alias_of": "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=-1"
+    "alias_of": "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=-1",
+    "promotion_authority": false,
+    "retired_at": "2026-12-21T04:02:20+00:00",
+    "retire_reason": "ALIAS of `AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=-1`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock."
   },
   "USDCHF.entry_conditioned.asia#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_regime=high_vol_symbol=NZDSGD": {
     "n": 0,
@@ -215774,7 +215844,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "BLOCKED_SLEEVE_ERROR",
     "enrolled_at": "2026-12-20T15:10:51+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -215783,7 +215853,17 @@
     "certificate_test_ids": [
       "external.GBPCAD@M30.formula.p=8c12f69d9db86228"
     ],
-    "forward_start": "2026-12-20T15:59:22.532998+00:00"
+    "forward_start": "2026-12-20T15:59:22.532998+00:00",
+    "spread_basis": "fill_hour_05",
+    "spread_pts_charged": 4.0,
+    "last_error": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+    "last_error_at": "2026-12-21T03:50:49+00:00",
+    "last_attempt_at": "2026-12-21T03:50:49+00:00",
+    "forward_evidence": {
+      "status": "UNMEASURED",
+      "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
+      "at": "2026-12-21T03:50:49+00:00"
+    }
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -294599,7 +294679,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-20T15:10:51+00:00",
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 120 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -294652,7 +294732,10 @@
       "status": "MEASURED",
       "at": "2026-12-20T16:14:12+00:00"
     },
-    "alias_of": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0"
+    "alias_of": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
+    "promotion_authority": false,
+    "retired_at": "2026-12-21T04:02:20+00:00",
+    "retire_reason": "ALIAS of `NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock."
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_representation=price_only_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -409662,7 +409745,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-20T23:46:20+00:00",
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
@@ -409672,7 +409755,10 @@
       "external.AUDUSD@M15.overnight_gap_decay.p=a1244049420d9fc6"
     ],
     "forward_start": "2026-12-21T03:22:23.630240+00:00",
-    "alias_of": "AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_session=asia"
+    "alias_of": "AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_session=asia",
+    "promotion_authority": false,
+    "retired_at": "2026-12-21T04:02:20+00:00",
+    "retire_reason": "ALIAS of `AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_session=asia`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock."
   },
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -412381,7 +412467,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-20T23:46:20+00:00",
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 18 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -412403,7 +412489,7 @@
       "unordered": 0
     },
     "broker_offset_h": 0.0,
-    "forward_start": "2026-12-21T01:59:18.666507+00:00",
+    "forward_start": "2026-12-21T04:04:38.461451+00:00",
     "sleeve_id": "b8002cf6dae3e60c5b9c",
     "last_attempt_at": "2026-12-20T23:56:12+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
@@ -412431,10 +412517,7 @@
       "status": "MEASURED",
       "at": "2026-12-20T23:56:13+00:00"
     },
-    "alias_of": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=1",
-    "promotion_authority": false,
-    "retired_at": "2026-12-21T03:03:09+00:00",
-    "retire_reason": "ALIAS of `NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=1`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock."
+    "alias_of": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=1"
   },
   "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=16_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -416609,7 +416692,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-20T23:46:20+00:00",
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 18 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -416633,7 +416716,7 @@
       "unordered": 0
     },
     "broker_offset_h": 0.0,
-    "forward_start": "2026-12-21T01:07:32.161467+00:00",
+    "forward_start": "2026-12-21T04:04:38.461685+00:00",
     "sleeve_id": "ccce34ae27eca3a736d7",
     "last_attempt_at": "2026-12-20T23:48:13+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
@@ -416661,9 +416744,6 @@
       "status": "MEASURED",
       "at": "2026-12-20T23:48:14+00:00"
     },
-    "promotion_authority": false,
-    "retired_at": "2026-12-21T01:58:53+00:00",
-    "retire_reason": "ALIAS of `AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=afternoon_stop_atr=2.5_thr=0.0_weekday=1`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock.",
     "alias_of": "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=afternoon_stop_atr=2.5_thr=0.0_weekday=1"
   },
   "GBPJPY.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1": {
@@ -418831,7 +418911,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-20T23:46:20+00:00",
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 89 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -418855,7 +418935,7 @@
       "unordered": 0
     },
     "broker_offset_h": 0.0,
-    "forward_start": "2026-12-21T01:07:32.161662+00:00",
+    "forward_start": "2026-12-21T04:04:38.461779+00:00",
     "sleeve_id": "2acf213e55477545adff",
     "last_attempt_at": "2026-12-20T23:48:10+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
@@ -418883,9 +418963,6 @@
       "status": "MEASURED",
       "at": "2026-12-20T23:48:10+00:00"
     },
-    "promotion_authority": false,
-    "retired_at": "2026-12-21T01:58:53+00:00",
-    "retire_reason": "ALIAS of `AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=-1`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock.",
     "alias_of": "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=-1"
   },
   "NZDCAD.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_side=1_stamp_hour=1": {
@@ -419678,7 +419755,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-20T23:46:20+00:00",
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 92 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -419700,7 +419777,7 @@
       "unordered": 0
     },
     "broker_offset_h": 0.0,
-    "forward_start": "2026-12-21T01:07:32.161717+00:00",
+    "forward_start": "2026-12-21T04:04:38.461820+00:00",
     "sleeve_id": "08047b59003fac6d4b50",
     "last_attempt_at": "2026-12-20T23:51:55+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
@@ -419728,9 +419805,6 @@
       "status": "MEASURED",
       "at": "2026-12-20T23:52:00+00:00"
     },
-    "promotion_authority": false,
-    "retired_at": "2026-12-21T01:58:53+00:00",
-    "retire_reason": "ALIAS of `NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=1_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock.",
     "alias_of": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=1_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0"
   },
   "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=64_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0": {
@@ -426797,7 +426871,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-20T23:46:20+00:00",
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 63 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -426819,7 +426893,7 @@
       "unordered": 0
     },
     "broker_offset_h": 0.0,
-    "forward_start": "2026-12-21T01:59:18.667396+00:00",
+    "forward_start": "2026-12-21T04:04:38.462104+00:00",
     "sleeve_id": "6276464806704686a348",
     "last_attempt_at": "2026-12-20T23:50:31+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
@@ -426847,10 +426921,7 @@
       "status": "MEASURED",
       "at": "2026-12-20T23:50:31+00:00"
     },
-    "alias_of": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0",
-    "promotion_authority": false,
-    "retired_at": "2026-12-21T03:03:09+00:00",
-    "retire_reason": "ALIAS of `NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock."
+    "alias_of": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0"
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', 'spread']_hold_bars=1_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -429418,7 +429489,7 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-11 01:00:00+00:00",
     "last_entry": "2026-12-14 01:00:00+00:00",
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-20T23:46:20+00:00",
     "order_authority": false,
     "evidence_note": "2 forward observation(s) since the clock froze; 17 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -429447,7 +429518,7 @@
     "identity": "session-6b08b9bfc3f81de2",
     "runtime_version": "session-6b08b9bfc3f81de2",
     "runtime_contract": "contract-d65ab4faccecc78a",
-    "forward_start": "2026-12-21T01:07:32.162244+00:00",
+    "forward_start": "2026-12-21T04:04:38.462220+00:00",
     "exp_r": 0.24118382019866408,
     "days_active": 11,
     "n_historical": 17,
@@ -429502,9 +429573,6 @@
       "status": "MEASURED",
       "at": "2026-12-20T23:48:17+00:00"
     },
-    "promotion_authority": false,
-    "retired_at": "2026-12-21T01:58:53+00:00",
-    "retire_reason": "ALIAS of `AUDNZD.overnight_gap_decay.asia#representation=macro_session=asia`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock.",
     "alias_of": "AUDNZD.overnight_gap_decay.asia#representation=macro_session=asia"
   },
   "CADCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_side=1_stamp_hour=1": {
@@ -432953,7 +433021,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-20T23:46:20+00:00",
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 120 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -432975,7 +433043,7 @@
       "unordered": 0
     },
     "broker_offset_h": 0.0,
-    "forward_start": "2026-12-21T01:07:32.162431+00:00",
+    "forward_start": "2026-12-21T04:04:38.462370+00:00",
     "sleeve_id": "65f6f629e9b4f0fc6623",
     "last_attempt_at": "2026-12-20T23:49:51+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
@@ -433003,9 +433071,6 @@
       "status": "MEASURED",
       "at": "2026-12-20T23:49:51+00:00"
     },
-    "promotion_authority": false,
-    "retired_at": "2026-12-21T01:58:53+00:00",
-    "retire_reason": "ALIAS of `NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock.",
     "alias_of": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0"
   },
   "CADJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=-1": {
@@ -440393,7 +440458,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-20T23:46:20+00:00",
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 48 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -440443,7 +440508,10 @@
       "status": "MEASURED",
       "at": "2026-12-20T23:53:55+00:00"
     },
-    "alias_of": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0"
+    "alias_of": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
+    "promotion_authority": false,
+    "retired_at": "2026-12-21T04:02:20+00:00",
+    "retire_reason": "ALIAS of `NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock."
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -444970,7 +445038,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-20T23:46:20+00:00",
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 18 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -445023,7 +445091,10 @@
     "status_why": "no canonical certificate backs this clock: CLOCK IF AND ONLY IF CERTIFICATE (principal 2026-09-23). The clock is retired on this pass and its cell keeps the front of the judge's queue; if it certifies it gets a NEW clock from zero, because forward evidence on a cell that never certifies can never be cashed",
     "status_at": "2026-12-21T01:56:55.122333+00:00",
     "retired_by": "research/clock_certificate.py (CLOCK IF AND ONLY IF CERTIFICATE, principal 2026-09-23)",
-    "alias_of": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=afternoon_stop_atr=2.5_thr=0.0_weekday=1"
+    "alias_of": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=afternoon_stop_atr=2.5_thr=0.0_weekday=1",
+    "promotion_authority": false,
+    "retired_at": "2026-12-21T04:02:20+00:00",
+    "retire_reason": "ALIAS of `NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=afternoon_stop_atr=2.5_thr=0.0_weekday=1`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock."
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=1_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -446548,7 +446619,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-20T23:46:20+00:00",
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 96 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -446572,7 +446643,7 @@
       "unordered": 0
     },
     "broker_offset_h": 0.0,
-    "forward_start": "2026-12-21T01:07:32.163084+00:00",
+    "forward_start": "2026-12-21T04:04:38.462940+00:00",
     "sleeve_id": "3d76b62e6e363b824f04",
     "last_attempt_at": "2026-12-20T23:48:01+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
@@ -446600,9 +446671,6 @@
       "status": "MEASURED",
       "at": "2026-12-20T23:48:02+00:00"
     },
-    "promotion_authority": false,
-    "retired_at": "2026-12-21T01:58:53+00:00",
-    "retire_reason": "ALIAS of `AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock.",
     "alias_of": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0"
   },
   "NZDJPY.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_side=1_stamp_hour=1": {
@@ -450492,7 +450560,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-20T23:46:20+00:00",
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 180 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -450514,7 +450582,7 @@
       "unordered": 0
     },
     "broker_offset_h": 0.0,
-    "forward_start": "2026-12-21T01:07:32.163260+00:00",
+    "forward_start": "2026-12-21T04:04:38.463109+00:00",
     "sleeve_id": "0a665ab3443825ee8c70",
     "last_attempt_at": "2026-12-20T23:53:16+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
@@ -450542,9 +450610,6 @@
       "status": "MEASURED",
       "at": "2026-12-20T23:53:17+00:00"
     },
-    "promotion_authority": false,
-    "retired_at": "2026-12-21T01:58:53+00:00",
-    "retire_reason": "ALIAS of `NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=1_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock.",
     "alias_of": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=1_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0"
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
@@ -456381,7 +456446,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-20T23:46:20+00:00",
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 7 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -456406,7 +456471,7 @@
       "unordered": 0
     },
     "broker_offset_h": 0.0,
-    "forward_start": "2026-12-21T01:07:32.163508+00:00",
+    "forward_start": "2026-12-21T04:04:38.463473+00:00",
     "sleeve_id": "9d3e9332cdb058575f2e",
     "last_attempt_at": "2026-12-20T23:56:11+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
@@ -456437,9 +456502,6 @@
     "status_why": "no canonical certificate backs this clock: CLOCK IF AND ONLY IF CERTIFICATE (principal 2026-09-23). The clock is retired on this pass and its cell keeps the front of the judge's queue; if it certifies it gets a NEW clock from zero, because forward evidence on a cell that never certifies can never be cashed",
     "status_at": "2026-12-21T01:56:55.122333+00:00",
     "retired_by": "research/clock_certificate.py (CLOCK IF AND ONLY IF CERTIFICATE, principal 2026-09-23)",
-    "promotion_authority": false,
-    "retired_at": "2026-12-21T01:58:53+00:00",
-    "retire_reason": "ALIAS of `NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_session=afternoon_stop_atr=2.5_thr=0.0_weekday=0`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock.",
     "alias_of": "NZDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_session=afternoon_stop_atr=2.5_thr=0.0_weekday=0"
   },
   "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0": {
@@ -458055,7 +458117,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-20T23:46:20+00:00",
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 63 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -458105,7 +458167,10 @@
       "status": "MEASURED",
       "at": "2026-12-20T23:50:31+00:00"
     },
-    "alias_of": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0"
+    "alias_of": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
+    "promotion_authority": false,
+    "retired_at": "2026-12-21T04:02:20+00:00",
+    "retire_reason": "ALIAS of `NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock."
   },
   "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -458504,7 +458569,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-20T23:46:20+00:00",
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 48 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
@@ -458526,7 +458591,7 @@
       "unordered": 0
     },
     "broker_offset_h": 0.0,
-    "forward_start": "2026-12-21T01:59:18.669303+00:00",
+    "forward_start": "2026-12-21T04:04:38.463608+00:00",
     "sleeve_id": "3bfe8709f65946a51040",
     "last_attempt_at": "2026-12-20T23:53:55+00:00",
     "bar_source": "MT5:FusionMarkets-Live",
@@ -458554,10 +458619,7 @@
       "status": "MEASURED",
       "at": "2026-12-20T23:53:55+00:00"
     },
-    "alias_of": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
-    "promotion_authority": false,
-    "retired_at": "2026-12-21T03:03:09+00:00",
-    "retire_reason": "ALIAS of `NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock."
+    "alias_of": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0"
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=8_norm=240_regime=month_end_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0": {
     "n": 0,
