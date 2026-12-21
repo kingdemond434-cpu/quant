@@ -88663,7 +88663,7 @@
       "cell_id_how": "forward clock key",
       "excluded_at": "2026-12-20T21:41:30+00:00",
       "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock BLOCKED_NO_BARS: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -253848,7 +253848,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "excluded_at": "2026-12-19T15:31:26+00:00",
       "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (RegistryUnreadable: C:\\opt\\quant\\desks\\mt5\\data\\sleeve_registry.json exists but could not be read (PermissionError: [Errno 13] Permission denied: 'C:\\\\opt\\\\quant\\\\desks\\\\mt5\\\\data\\\\sleeve_registry.j"
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -256420,7 +256420,7 @@
         "joined": "no allocator row answers to any of [\"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of [\"nzdchf.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'nzdchf|formula|asia', 'nzdchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T17:41:19+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -256455,7 +256455,9 @@
       "cell_id_how": "forward clock key",
       "canonical_identity": "nzdchf|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-21T13:21:29+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -283214,7 +283216,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "excluded_at": "2026-12-20T21:41:30+00:00",
       "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock BLOCKED_NO_BARS: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -283342,7 +283344,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "excluded_at": "2026-12-20T21:41:30+00:00",
       "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock BLOCKED_NO_BARS: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -296617,7 +296619,7 @@
         "joined": "joined on 'audnzd|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audnzd|asia' prices 'carry_risk_off', not 'overnight_gap_decay'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-09T21:51:29+00:00",
       "shadow_exp": 0.0,
       "family": "overnight_gap_decay",
@@ -296641,7 +296643,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-20T13:31:59.463608+00:00",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-21T13:21:29+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "XAUUSD.macro_conditional.asia@M5#side_in_high=-1",
@@ -429817,7 +429821,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "excluded_at": "2026-12-20T21:41:30+00:00",
       "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock BLOCKED_NO_BARS: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['std', ['decay', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -430163,7 +430167,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "excluded_at": "2026-12-20T21:41:30+00:00",
       "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock BLOCKED_NO_BARS: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -435029,7 +435033,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "excluded_at": "2026-12-20T21:41:30+00:00",
       "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock BLOCKED_NO_BARS: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCAD.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
@@ -435637,7 +435641,7 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "excluded_at": "2026-12-20T21:41:30+00:00",
       "excluded_class": "clock_broken",
-      "excluded_reason": "forward clock BLOCKED_NO_BARS: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
+      "excluded_reason": "forward clock BLOCKED_SLEEVE_ERROR: it cannot evaluate this spec, so trading it would trade an unverified identity (FileNotFoundError: [WinError 3] The system cannot find the path specified)"
     },
     {
       "name": "AUDCAD.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -531070,7 +531074,7 @@
         "joined": "joined on 'audnzd|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audnzd|asia' prices 'carry_risk_off', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-19T04:51:17+00:00",
       "shadow_exp": 0.0,
       "family": "formula",
@@ -531117,7 +531121,9 @@
       "admit_scan": "2026-12-20T13:31:59.463608+00:00",
       "canonical_identity": "audnzd|formula|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-21T13:21:29+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=-1",
@@ -531134,7 +531140,7 @@
         "joined": "joined on 'audnzd.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=-1'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 10.52 at correlation +0.23 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-19T05:06:14+00:00",
       "shadow_exp": 0.0,
       "family": "mass_screen_clock",
@@ -531171,7 +531177,9 @@
       "admit_scan": "2026-12-20T13:31:59.463608+00:00",
       "canonical_identity": "audnzd|mass_screen_clock|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-21T13:21:29+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "AUDNZD.overnight_gap_decay.asia",
@@ -531271,7 +531279,7 @@
         "joined": "joined on 'audnzd|asia' (different mechanism: not a reading for this sleeve)",
         "why": "standby on the current reading -- the only allocator row on 'audnzd|asia' prices 'carry_risk_off', not 'mass_screen_clock'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-19T05:06:17+00:00",
       "shadow_exp": 0.0,
       "family": "mass_screen_clock",
@@ -531308,7 +531316,9 @@
       "admit_scan": "2026-12-20T13:31:59.463608+00:00",
       "canonical_identity": "audnzd|mass_screen_clock|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unpriced_mechanism"
+      "excluded_at": "2026-12-21T13:21:29+00:00",
+      "excluded_class": "clock_broken",
+      "excluded_reason": "forward clock RETIRED_ORPHAN: it cannot evaluate this spec, so trading it would trade an unverified identity"
     },
     {
       "name": "AUDNZD.overnight_gap_decay.asia#selector=asia",

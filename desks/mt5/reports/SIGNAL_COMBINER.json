@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:52:29.026509+00:00",
+ "generated_at": "2026-12-21T13:21:23.369369+00:00",
  "source": "signal_combiner",
  "status": "OK",
  "n_targets": 71,
@@ -45,59 +45,59 @@
   "top_configs": [
    {
     "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2235,
-    "score": 0.68904,
+    "n": 2240,
+    "score": 0.81639,
     "g_inner_sum": -340.676277,
     "selected": 81
    },
    {
-    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 16, \"m\": 1.75, \"tilt\": 0.0}",
-    "n": 2235,
-    "score": 0.66607,
-    "g_inner_sum": -664.954303,
-    "selected": 82
-   },
-   {
     "key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
-    "n": 2235,
-    "score": 0.63881,
+    "n": 2240,
+    "score": 0.76892,
     "g_inner_sum": -327.141194,
     "selected": 152
    },
    {
-    "key": "{\"comb\": \"equal\", \"hold\": 24, \"kmax\": 16, \"m\": 1.25, \"tilt\": 0.0}",
-    "n": 2235,
-    "score": 0.62474,
-    "g_inner_sum": -533.127892,
-    "selected": 18
-   },
-   {
-    "key": "{\"comb\": \"hrp\", \"hold\": 12, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2610,
-    "score": 0.61359,
-    "g_inner_sum": -1212.646304,
-    "selected": 104
+    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
+    "n": 2240,
+    "score": 0.71464,
+    "g_inner_sum": -2219.591209,
+    "selected": 113
    },
    {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 148.4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 2235,
-    "score": 0.60113,
+    "n": 2240,
+    "score": 0.71105,
     "g_inner_sum": -950.665187,
     "selected": 39
    },
    {
-    "key": "{\"comb\": \"hrp\", \"hold\": 8, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2610,
-    "score": 0.59467,
-    "g_inner_sum": -1547.090233,
-    "selected": 93
+    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 16, \"m\": 1.75, \"tilt\": 0.0}",
+    "n": 2240,
+    "score": 0.66038,
+    "g_inner_sum": -664.954303,
+    "selected": 82
    },
    {
-    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 2235,
-    "score": 0.57706,
-    "g_inner_sum": -2219.591209,
-    "selected": 113
+    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 2240,
+    "score": 0.62644,
+    "g_inner_sum": -843.581016,
+    "selected": 30
+   },
+   {
+    "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 2240,
+    "score": 0.61954,
+    "g_inner_sum": -62537.582212,
+    "selected": 52
+   },
+   {
+    "key": "{\"comb\": \"equal\", \"hold\": 24, \"kmax\": 16, \"m\": 1.25, \"tilt\": 0.0}",
+    "n": 2240,
+    "score": 0.61818,
+    "g_inner_sum": -533.127892,
+    "selected": 18
    }
   ],
   "last_evolution": {
@@ -135,7 +135,7 @@
  "yield": {
   "proposed_current_books": 22,
   "proposed_lifetime_groups": 41,
-  "proposed_last_24h": 13,
+  "proposed_last_24h": 12,
   "funnel": {
    "judged": 0,
    "certified": 0,
@@ -22845,38 +22845,38 @@
  ],
  "mode": "resident",
  "n_inputs": {
-  "certificates": 3074,
+  "certificates": 3146,
   "library": 3314,
   "targets": 71,
   "members_total": 2880
  },
  "library": {
-  "pool_cells": 28309,
+  "pool_cells": 28336,
   "by_class": {
-   "failed_positive": 24936,
-   "certified": 1066,
+   "failed_positive": 24958,
+   "certified": 1071,
    "near_miss": 2307
   },
   "params_indexed": 18202,
-  "params_wanted": 10126,
+  "params_wanted": 10154,
   "docket_scan": {
    "status": "COMPLETE_FOR_VINTAGE",
    "found": 0,
    "rows": 0,
    "vintage": "1797540856:6385257924"
   },
-  "ledger_cursor": 1085910794,
-  "ledger_size": 1085910794,
-  "seconds": 112.4
+  "ledger_cursor": 1087804287,
+  "ledger_size": 1087804287,
+  "seconds": 79.7
  },
  "resident": {
   "pid": 5784,
   "started_at": "2026-12-21T04:00:25.024624+00:00",
-  "steps": 2,
+  "steps": 3,
   "proposed_this_process": 0,
   "priority": "BELOW_NORMAL",
   "duty": {
-   "busy_s": 20749.7,
+   "busy_s": 32946.9,
    "idle_s": 0.0,
    "duty_lifetime": 1.0,
    "duty_last_hour": 1.0,

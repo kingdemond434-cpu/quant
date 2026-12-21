@@ -1,7 +1,7 @@
 {
  "schema": "judge_calibration/v1",
- "generated_at": "2026-12-21T11:18:15+00:00",
- "build_id": "617348d972ddcdb0",
+ "generated_at": "2026-12-21T13:21:40+00:00",
+ "build_id": "9fb28314129514d3",
  "status": "PROPOSED_NOT_APPLIED",
  "sealed_call_site": {
   "file": "desks/mt5/research/gate_policy.py",
@@ -30,8 +30,8 @@
    "after": 0.95,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 17,
-   "lofo_error_after": 17,
+   "lofo_error_before": 18,
+   "lofo_error_after": 18,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -40,8 +40,8 @@
    "after": 0.0059,
    "move": "TIGHTEN",
    "direction": "lower",
-   "lofo_error_before": 17,
-   "lofo_error_after": 13,
+   "lofo_error_before": 18,
+   "lofo_error_after": 14,
    "missed_growth": {
     "keepers_rejected": 2,
     "forward_r_per_trade_forgone": 0.705312
@@ -53,8 +53,8 @@
    "after": 0.05,
    "move": "QUEUED",
    "direction": "lower",
-   "lofo_error_before": 17,
-   "lofo_error_after": 16,
+   "lofo_error_before": 18,
+   "lofo_error_after": 17,
    "missed_growth": {
     "keepers_rejected": 1,
     "forward_r_per_trade_forgone": 0.190062
@@ -66,8 +66,8 @@
    "after": 0.0,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 17,
-   "lofo_error_after": 17,
+   "lofo_error_before": 18,
+   "lofo_error_after": 18,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -76,8 +76,8 @@
    "after": 0.0,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 17,
-   "lofo_error_after": 17,
+   "lofo_error_before": 18,
+   "lofo_error_after": 18,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -86,8 +86,8 @@
    "after": 0.0,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 17,
-   "lofo_error_after": 29,
+   "lofo_error_before": 18,
+   "lofo_error_after": 34,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -96,7 +96,7 @@
    "after": 0.0,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 17,
+   "lofo_error_before": 18,
    "lofo_error_after": 41,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
@@ -106,32 +106,32 @@
    "after": 0.0,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 17,
-   "lofo_error_after": 24,
+   "lofo_error_before": 18,
+   "lofo_error_after": 25,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   }
  },
  "priors": {
   "clock_transition": {
-   "prior_before": 0.5531,
-   "prior": 0.5353,
+   "prior_before": 0.5353,
+   "prior": 0.5303,
    "published": true,
    "status": "PUBLISHED",
    "n_clocks": 9,
-   "forward_error_before": 0.022791,
-   "forward_error_after": 0.027271,
+   "forward_error_before": 0.021999,
+   "forward_error_after": 0.027011,
    "control": false,
    "why": null
   },
   "formula": {
-   "prior_before": 0.6698,
-   "prior": 0.623,
+   "prior_before": 0.623,
+   "prior": 0.6099,
    "published": true,
    "status": "PUBLISHED",
-   "n_clocks": 46,
-   "forward_error_before": 0.040539,
-   "forward_error_after": 0.042382,
+   "n_clocks": 47,
+   "forward_error_before": 0.039346,
+   "forward_error_after": 0.041197,
    "control": false,
    "why": null
   },
@@ -147,13 +147,13 @@
    "why": "1 matured clock(s) < 2"
   },
   "session_range_breakout": {
-   "prior_before": 0.6077,
-   "prior": 0.5832,
+   "prior_before": 0.5832,
+   "prior": 0.5889,
    "published": true,
    "status": "PUBLISHED",
    "n_clocks": 2,
-   "forward_error_before": 0.000615,
-   "forward_error_after": 0.000664,
+   "forward_error_before": 0.00031,
+   "forward_error_after": 0.000433,
    "control": false,
    "why": null
   },
@@ -4123,6 +4123,16 @@
     "clock_transition": 0.5353,
     "formula": 0.623,
     "session_range_breakout": 0.5832
+   },
+   "reverted": []
+  },
+  {
+   "build_id": "9fb28314129514d3",
+   "at": "2026-12-21T13:21:40+00:00",
+   "published": {
+    "clock_transition": 0.5303,
+    "formula": 0.6099,
+    "session_range_breakout": 0.5889
    },
    "reverted": []
   }
