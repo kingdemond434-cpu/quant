@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T23:05:16.463580+00:00",
+ "generated_utc": "2026-12-21T00:06:35.339316+00:00",
  "rows": {
   "external.AUDCAD.clock_transition.p=1433ce0fd805045f": {
    "verdict": "CHALLENGED",
@@ -117979,6 +117979,17 @@
    }
   },
   "external.AUDCHF@M15.formula.p=c2d01c800f163bce": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 16,
+    "confidence": 0.4211,
+    "sd": 0.0791,
+    "status": "CONTESTED"
+   }
+  },
+  "external.AUDCHF@M15.formula.p=d0d882e6bcafdd83": {
    "verdict": "FAILED",
    "review_failed": [],
    "family": "formula",
