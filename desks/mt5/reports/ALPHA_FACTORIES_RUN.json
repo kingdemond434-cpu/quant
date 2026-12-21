@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T00:33:24+00:00",
+ "generated_at": "2026-12-21T00:50:27+00:00",
  "budget_s": 420.0,
  "dry_run": false,
  "family": "formula",
@@ -9,31 +9,31 @@
    "seat": "gplearn_factory",
    "symbols": [
     {
-     "symbol": "XAUUSD",
-     "found": 3,
+     "symbol": "XCUUSD",
+     "found": 2,
      "donated": 2,
      "programs_evaluated": 1500,
      "episodes": null,
      "rows": 2000
     },
     {
-     "symbol": "XBRUSD",
-     "found": 7,
-     "donated": 7,
-     "programs_evaluated": 1500,
+     "symbol": "XLMUSD",
+     "found": 6,
+     "donated": 6,
+     "programs_evaluated": 1200,
      "episodes": null,
      "rows": 2000
     }
    ],
-   "cells": 9,
-   "trials": 9,
+   "cells": 8,
+   "trials": 8,
    "status": "RAN",
    "failure_feedback": {
     "source": "gplearn_factory",
-    "n": 7,
+    "n": 6,
     "status": "MEASURED",
     "dying": 0,
-    "reviving": 7,
+    "reviving": 6,
     "table_at": "2026-12-20T22:16:47+00:00",
     "why": "ordered by the failure prior, dying structures last; nothing dropped"
    }
@@ -87,20 +87,20 @@
   "alpha101_alpha054",
   "alpha101_alpha101"
  ],
- "horizon": 8,
+ "horizon": 24,
  "alphagen_policy": {
   "kind": "PPO GRU over the typed grammar (UM10)",
-  "episodes": 775409,
+  "episodes": 783435,
   "updates": null,
   "entropy_norm": null,
   "ent_coef": null,
   "report": "reports/ALPHAGEN_RL.json"
  },
  "alphalens": {
-  "tearsheets": 10,
-  "median_abs_ic_h8": 0.08623,
+  "tearsheets": 8,
+  "median_abs_ic_h8": 0.06129,
   "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen"
  },
- "cells_total": 9,
- "seconds": 630.4
+ "cells_total": 8,
+ "seconds": 472.2
 }
