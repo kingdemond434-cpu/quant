@@ -594484,6 +594484,274 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-20T13:31:59.463608+00:00"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"gbpcad.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0\", 'gbpcad|formula|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"gbpcad.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0\", 'gbpcad|formula|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-21T02:16:28+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "459f0e708d9ab318e72c",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "abs",
+          [
+            "std",
+            [
+              "decay",
+              "spread",
+              3
+            ],
+            3
+          ]
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "regime": "low_vol",
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "session": "ny_open"
+      },
+      "exec": "family_market",
+      "standby_class": "unmeasured",
+      "current_standby_reason": "no allocator row answers to any of [\"gbpcad.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0\", 'gbpcad|formula|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-21T02:16:41+00:00",
+      "cell_id": "GBPCAD.formula.p=997b6b00c40778e2",
+      "cert_key": "external.GBPCAD.formula.p=997b6b00c40778e2",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"gbpcad.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpcad|formula|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"gbpcad.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpcad|formula|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-21T02:16:30+00:00",
+      "shadow_exp": 0.5307634362287892,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "68b84d5e301cf000faff",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "abs",
+          [
+            "std",
+            [
+              "decay",
+              "spread",
+              3
+            ],
+            2
+          ]
+        ],
+        "hold_bars": 2,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "unmeasured",
+      "current_standby_reason": "no allocator row answers to any of [\"gbpcad.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpcad|formula|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-21T02:16:41+00:00",
+      "cell_id": "GBPCAD.formula.p=a7d0c964ae7ca656",
+      "cert_key": "external.GBPCAD.formula.p=a7d0c964ae7ca656",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"gbpcad.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0\", 'gbpcad|formula|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"gbpcad.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0\", 'gbpcad|formula|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-21T02:16:31+00:00",
+      "shadow_exp": 0.5379421871261332,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "58d423dc51c9acc3dc30",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "min2",
+          "spread",
+          [
+            "delta",
+            "spread",
+            3
+          ]
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "ny_open",
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "unmeasured",
+      "current_standby_reason": "no allocator row answers to any of [\"gbpcad.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0\", 'gbpcad|formula|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-21T02:16:41+00:00",
+      "cell_id": "GBPCAD.formula.p=2c9c243918492f82",
+      "cert_key": "external.GBPCAD.formula.p=2c9c243918492f82",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"gbpcad.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0\", 'gbpcad|formula|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"gbpcad.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0\", 'gbpcad|formula|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-21T02:16:32+00:00",
+      "shadow_exp": 0.5307634362287892,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "a1a7aa2df0584de568e8",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "min2",
+          "spread",
+          [
+            "delta",
+            "spread",
+            3
+          ]
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "london_am",
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "unmeasured",
+      "current_standby_reason": "no allocator row answers to any of [\"gbpcad.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0\", 'gbpcad|formula|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-21T02:16:41+00:00",
+      "cell_id": "GBPCAD.formula.p=e55f4c668ec38311",
+      "cert_key": "external.GBPCAD.formula.p=e55f4c668ec38311",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of [\"gbpcad.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpcad|formula|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of [\"gbpcad.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpcad|formula|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-21T02:16:33+00:00",
+      "shadow_exp": 0.5307634362287892,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "f02e75b83ad4c4eebfaa",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "abs",
+          [
+            "std",
+            [
+              "decay",
+              "spread",
+              3
+            ],
+            2
+          ]
+        ],
+        "hold_bars": 8,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0
+      },
+      "exec": "family_market",
+      "standby_class": "unmeasured",
+      "current_standby_reason": "no allocator row answers to any of [\"gbpcad.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\", 'gbpcad|formula|asia', 'gbpcad|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-21T02:16:41+00:00",
+      "cell_id": "GBPCAD.formula.p=7270ea40c406d251",
+      "cert_key": "external.GBPCAD.formula.p=7270ea40c406d251",
+      "cell_id_how": "forward clock key"
     }
   ]
 }

@@ -2,9 +2,9 @@
  "schema": 1,
  "started_at": "2026-12-21T02:04:20+00:00",
  "pid": 23216,
- "phase": "measure_box",
- "phase_at": "2026-12-21T02:04:20+00:00",
- "done": false,
+ "phase": "applied",
+ "phase_at": "2026-12-21T02:05:32+00:00",
+ "done": true,
  "phases": [
   {
    "phase": "started",
@@ -15,7 +15,43 @@
    "phase": "measure_box",
    "at": "2026-12-21T02:04:20+00:00",
    "elapsed_s": 0.0
+  },
+  {
+   "phase": "queue",
+   "at": "2026-12-21T02:05:13+00:00",
+   "elapsed_s": 52.8
+  },
+  {
+   "phase": "plan",
+   "at": "2026-12-21T02:05:13+00:00",
+   "elapsed_s": 52.8
+  },
+  {
+   "phase": "rate",
+   "at": "2026-12-21T02:05:13+00:00",
+   "elapsed_s": 52.8
+  },
+  {
+   "phase": "rate_written",
+   "at": "2026-12-21T02:05:30+00:00",
+   "elapsed_s": 70.3
+  },
+  {
+   "phase": "task_limit",
+   "at": "2026-12-21T02:05:31+00:00",
+   "elapsed_s": 71.2
+  },
+  {
+   "phase": "written",
+   "at": "2026-12-21T02:05:32+00:00",
+   "elapsed_s": 71.6
+  },
+  {
+   "phase": "applied",
+   "at": "2026-12-21T02:05:32+00:00",
+   "elapsed_s": 72.3
   }
  ],
- "rule": "the phase named here is the one this pass ENTERED last; a marker newer than JUDGING_RATE.json's `at` past the leg budget is a pass that died there, and JUDGING_RATE.json reads STALE with that reason"
+ "rule": "the phase named here is the one this pass ENTERED last; a marker newer than JUDGING_RATE.json's `at` past the leg budget is a pass that died there, and JUDGING_RATE.json reads STALE with that reason",
+ "seconds": 72.3
 }
