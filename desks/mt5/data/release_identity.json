@@ -1,9 +1,9 @@
 {
  "ok": true,
- "running_sha": "6560e4abd15b4871f97cb87f3f62af76968dc422",
+ "running_sha": "e3b5104d4da438c036675654945941cadf3fe3b2",
  "release_sha": "d576c7b5640996e57843f823a13fbbbe267b3b9e",
- "reason": "running 6560e4abd15b is the sealed code d576c7b56409 plus seal/state commits only (99332 path(s))",
- "age_h": 6.421,
+ "reason": "running e3b5104d4da4 is the sealed code d576c7b56409 plus seal/state commits only (99332 path(s))",
+ "age_h": 7.478,
  "stale": false,
  "measured": true,
  "stale_refuses": false,
@@ -14,10 +14,10 @@
  "report": [
   "survivor canon on disk differs from the sealed one (reported only)"
  ],
- "at": "2026-12-20T23:23:27+00:00",
+ "at": "2026-12-21T00:26:51+00:00",
  "tested_sha": "d576c7b5640996e57843f823a13fbbbe267b3b9e",
  "tested_gates": "UNMEASURED",
- "allocator_certificate": "9c88b3cd76bc5db4@2026-12-20T22:29:39.738401+00:00 proof=PASSED book=dynamic",
+ "allocator_certificate": "86df2a2d9ff357b0@2026-12-21T00:18:10.533049+00:00 proof=FAILED book=multiperiod",
  "ci_run_id": "UNMEASURED",
  "allows_new_risk": true,
  "verdict": "OK"
