@@ -95883,7 +95883,7 @@
         "joined": "joined on 'audjpy.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-02T22:31:32+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -95924,7 +95924,9 @@
       "cell_id": "AUDJPY.clock_transition.p=cc7629f4faa911ea",
       "cert_key": "external.AUDJPY.clock_transition.p=cc7629f4faa911ea",
       "cell_id_how": "forward clock key",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-21T12:51:22+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'AUDJPY.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23' (n=13, cum R 1.1404), which stands as this record's one probe candidate"
     },
     {
       "name": "AUDJPY.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
@@ -96184,7 +96186,7 @@
         "joined": "joined on 'audjpy.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-02T22:31:40+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -96225,7 +96227,9 @@
       "cell_id": "AUDJPY.clock_transition.p=b95e974aac459e97",
       "cert_key": "external.AUDJPY.clock_transition.p=b95e974aac459e97",
       "cell_id_how": "forward clock key",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-21T12:51:22+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'AUDJPY.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23' (n=13, cum R 1.1404), which stands as this record's one probe candidate"
     },
     {
       "name": "AUDJPY.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
