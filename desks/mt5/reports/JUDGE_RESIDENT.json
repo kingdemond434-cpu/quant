@@ -16,7 +16,7 @@
  "last_sweep_s": 15854.8,
  "uptime_s": 117691.6,
  "last_sweep_ended_utc": "2026-12-21T21:08:47+00:00",
- "heartbeat_utc": "2026-12-21T21:20:01+00:00",
+ "heartbeat_utc": "2026-12-21T21:35:17+00:00",
  "sweep_phase": {
   "pid": 17696,
   "sweep_started_utc": "2026-12-21T21:09:11+00:00",
@@ -24,59 +24,63 @@
   "phase": "plan",
   "phase_started_utc": "2026-12-21T21:09:11+00:00",
   "plan_steps": {
-   "lane_and_docket": 448.3
+   "lane_and_docket": 448.3,
+   "docket_grouping": 406.5,
+   "gate0": 389.8
   },
-  "plan_step": "docket_grouping",
-  "plan_step_started_utc": "2026-12-21T21:16:40+00:00",
+  "plan_step": "preflight",
+  "plan_step_started_utc": "2026-12-21T21:29:56+00:00",
   "wall_profile": {
    "every_s": 10.0,
    "depth": 6,
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 56,
+     "samples": 137,
      "top": [
       {
        "stack": "external_gauntlet.py:refill:4538 < external_gauntlet.py:iter_json_array:4572 < external_gauntlet.py:main:4672 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
        "n": 17,
-       "share": 0.304
+       "share": 0.124
+      },
+      {
+       "stack": "external_gauntlet.py:refill:4538 < external_gauntlet.py:iter_json_array:4572 < external_gauntlet.py:main:4727 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
+       "n": 11,
+       "share": 0.08
       },
       {
        "stack": "pit.py:<genexpr>:115 < pit.py:is_stamped:115 < external_gauntlet.py:main:4674 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
        "n": 7,
-       "share": 0.125
+       "share": 0.051
       },
       {
-       "stack": "encoder.py:iterencode:261 < encoder.py:encode:200 < __init__.py:dumps:238 < external_gauntlet.py:_group_cell:4604 < external_gauntlet.py:main:4681 < external_gauntlet.py:run_sharded:6690",
-       "n": 5,
-       "share": 0.089
+       "stack": "pit.py:<genexpr>:115 < pit.py:is_stamped:115 < external_gauntlet.py:main:4728 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
+       "n": 7,
+       "share": 0.051
       },
       {
-       "stack": "decoder.py:raw_decode:361 < external_gauntlet.py:iter_json_array:4568 < external_gauntlet.py:main:4672 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
-       "n": 4,
-       "share": 0.071
-      },
-      {
-       "stack": "external_gauntlet.py:refill:4538 < external_gauntlet.py:iter_json_array:4572 < external_gauntlet.py:main:4727 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
-       "n": 3,
-       "share": 0.054
+       "stack": "__init__.py:exists:676 < family_exogenous_conditioner.py:series_path:68 < cell_modifiers.py:_alt_series:232 < cell_modifiers.py:refusal:332 < external_gauntlet.py:modifier_preflight:1065 < external_gauntlet.py:main:4771",
+       "n": 6,
+       "share": 0.044
       }
      ],
      "process": {
-      "cpu_s": 384.8,
-      "page_faults": 13713353.0,
-      "read_bytes": 10251328043.0,
-      "write_bytes": 52930.0,
-      "sampled_s": 550.0,
-      "rss_mb_max": 7966.4,
-      "cpu_share_of_wall": 0.7
+      "cpu_s": 799.9,
+      "page_faults": 47426885.0,
+      "read_bytes": 23356110796.0,
+      "write_bytes": 170660.0,
+      "sampled_s": 1360.0,
+      "rss_mb_max": 9287.5,
+      "cpu_share_of_wall": 0.588
      }
     }
    }
   },
   "plan_counts": {
-   "docket_rows": 3691027
+   "docket_rows": 3691027,
+   "unique_cells": 3675373,
+   "gate0_advance": 3675315
   },
-  "plan_last_marker": "Loaded 3691027 external survivors by streaming census"
+  "plan_last_marker": "Gate 0: 3675315 advance; 58 terminal reject (58 untradeable symbol, 0 no economic prior)"
  }
 }
