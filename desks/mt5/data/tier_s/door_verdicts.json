@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T16:26:40.763163+00:00",
+ "generated_utc": "2026-12-21T17:27:40.124962+00:00",
  "rows": {
   "external.AUDCAD.clock_transition.p=1433ce0fd805045f": {
    "verdict": "CHALLENGED",
@@ -119933,6 +119933,17 @@
     "n_oos": 2,
     "confidence": 0.1538,
     "sd": 0.1317,
+    "status": "UNMEASURED"
+   }
+  },
+  "external.GBPJPY.mass_screen_clock.p=fbf5b6e7a2e556c2": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "mass_screen_clock",
+   "theory": {
+    "n_oos": 8,
+    "confidence": 0.1538,
+    "sd": 0.0694,
     "status": "UNMEASURED"
    }
   }
