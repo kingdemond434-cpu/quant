@@ -1,7 +1,7 @@
 {
  "schema": "judge_calibration/v1",
- "generated_at": "2026-12-21T03:38:38+00:00",
- "build_id": "004a995266ad615b",
+ "generated_at": "2026-12-21T08:09:00+00:00",
+ "build_id": "67e6ccd855d153c1",
  "status": "PROPOSED_NOT_APPLIED",
  "sealed_call_site": {
   "file": "desks/mt5/research/gate_policy.py",
@@ -30,28 +30,31 @@
    "after": 0.95,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 8,
-   "lofo_error_after": 8,
+   "lofo_error_before": 15,
+   "lofo_error_after": 18,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
   "pbo": {
    "before": 0.5,
-   "after": 0.5,
-   "move": "NONE",
+   "after": 0.0059,
+   "move": "TIGHTEN",
    "direction": "lower",
-   "lofo_error_before": 8,
-   "lofo_error_after": 10,
-   "missed_growth": null,
-   "why": "no candidate bar beats today's leave-one-family-out"
+   "lofo_error_before": 15,
+   "lofo_error_after": 12,
+   "missed_growth": {
+    "keepers_rejected": 2,
+    "forward_r_per_trade_forgone": 0.674658
+   },
+   "why": null
   },
   "reality_check_spa": {
    "before": 0.05,
    "after": 0.05,
    "move": "NONE",
    "direction": "lower",
-   "lofo_error_before": 8,
-   "lofo_error_after": 13,
+   "lofo_error_before": 15,
+   "lofo_error_after": 15,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -60,8 +63,8 @@
    "after": 0.0,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 8,
-   "lofo_error_after": 21,
+   "lofo_error_before": 15,
+   "lofo_error_after": 39,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -70,8 +73,8 @@
    "after": 0.0,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 8,
-   "lofo_error_after": 22,
+   "lofo_error_before": 15,
+   "lofo_error_after": 15,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -80,8 +83,8 @@
    "after": 0.0,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 8,
-   "lofo_error_after": 21,
+   "lofo_error_before": 15,
+   "lofo_error_after": 27,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -90,8 +93,8 @@
    "after": 0.0,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 8,
-   "lofo_error_after": 24,
+   "lofo_error_before": 15,
+   "lofo_error_after": 41,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -100,34 +103,34 @@
    "after": 0.0,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 8,
-   "lofo_error_after": 12,
+   "lofo_error_before": 15,
+   "lofo_error_after": 25,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   }
  },
  "priors": {
   "clock_transition": {
-   "prior_before": 0.5956,
-   "prior": 0.6259,
+   "prior_before": 0.6259,
+   "prior": 0.5531,
    "published": true,
    "status": "PUBLISHED",
    "n_clocks": 9,
-   "forward_error_before": 0.024973,
-   "forward_error_after": 0.033158,
+   "forward_error_before": 0.02678,
+   "forward_error_after": 0.028256,
    "control": false,
    "why": null
   },
   "formula": {
    "prior_before": null,
-   "prior": null,
-   "published": false,
-   "status": "REJECTED_LOFO",
-   "n_clocks": 20,
-   "forward_error_before": 0.04289,
-   "forward_error_after": 0.04289,
+   "prior": 0.6698,
+   "published": true,
+   "status": "PUBLISHED",
+   "n_clocks": 44,
+   "forward_error_before": 0.043036,
+   "forward_error_after": 0.042138,
    "control": false,
-   "why": "leave-one-out error is worse than no prior: not published"
+   "why": null
   },
   "overnight_gap_decay": {
    "prior_before": null,
@@ -141,13 +144,13 @@
    "why": "1 matured clock(s) < 2"
   },
   "session_range_breakout": {
-   "prior_before": null,
-   "prior": 0.6513,
+   "prior_before": 0.6513,
+   "prior": 0.6077,
    "published": true,
    "status": "PUBLISHED",
    "n_clocks": 2,
-   "forward_error_before": 0.004539,
-   "forward_error_after": 0.001132,
+   "forward_error_before": 0.000853,
+   "forward_error_after": 0.000813,
    "control": false,
    "why": null
   },
@@ -4076,6 +4079,16 @@
    "published": {
     "clock_transition": 0.6259,
     "session_range_breakout": 0.6513
+   },
+   "reverted": []
+  },
+  {
+   "build_id": "67e6ccd855d153c1",
+   "at": "2026-12-21T08:09:00+00:00",
+   "published": {
+    "clock_transition": 0.5531,
+    "formula": 0.6698,
+    "session_range_breakout": 0.6077
    },
    "reverted": []
   }
