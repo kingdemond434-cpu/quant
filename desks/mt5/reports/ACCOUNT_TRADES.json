@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-21T02:31:29+00:00",
- "at": "2026-12-21T02:31:29+00:00",
+ "generated_utc": "2026-12-21T02:41:31+00:00",
+ "at": "2026-12-21T02:41:31+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
@@ -83,7 +83,7 @@
    "r_sum_30d": -16.1844,
    "allocator_join_30d": {
     "status": "MEASURED",
-    "allocator_generated_at": "2026-12-21T02:23:45+00:00",
+    "allocator_generated_at": "2026-12-21T02:38:44+00:00",
     "join": "allocator column (row sleeve, else parsed from the certificate key), never the certificate id",
     "deals_30d": 96,
     "in_priced_columns_now": 51,
@@ -111,7 +111,7 @@
   "ftmo": {
    "status": "MEASURED",
    "deals_24h": 12,
-   "deals_7d": 118,
+   "deals_7d": 117,
    "deals_30d": 256,
    "last_deal_utc": "2026-12-21T04:20:38+00:00",
    "last_deal": {
@@ -121,7 +121,7 @@
     "volume": 0.14,
     "r_multiple": 0.2809
    },
-   "days_since_last_deal": -0.08,
+   "days_since_last_deal": -0.07,
    "symbols_30d": [
     "AUDCAD",
     "AUDCHF",
@@ -207,7 +207,7 @@
    "r_sum_30d": -26.1364,
    "allocator_join_30d": {
     "status": "MEASURED",
-    "allocator_generated_at": "2026-12-21T02:27:00+00:00",
+    "allocator_generated_at": "2026-12-21T02:37:00+00:00",
     "join": "allocator column (row sleeve, else parsed from the certificate key), never the certificate id",
     "deals_30d": 256,
     "in_priced_columns_now": 165,
@@ -267,7 +267,7 @@
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-21T02:31:29+00:00",
+   "measured_at": "2026-12-21T02:41:31+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-20T23:41:38+00:00",
    "deals_24h": 3,
@@ -277,11 +277,11 @@
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-21T02:31:29+00:00",
+   "measured_at": "2026-12-21T02:41:31+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-21T04:20:38+00:00",
    "deals_24h": 12,
-   "deals_7d": 118,
+   "deals_7d": 117,
    "deals_30d": 256
   }
  }
