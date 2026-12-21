@@ -1,32 +1,30 @@
 {
  "schema": "pass_findings/1",
- "at": "2026-12-21T03:39:03+00:00",
+ "at": "2026-12-21T05:56:38+00:00",
  "measured": true,
  "board": {
   "counts": {
    "NOT_LIVE": 30,
-   "BROKEN": 26,
+   "BROKEN": 21,
    "OFF_BY_DESIGN": 2,
    "UNCONTRACTED": 163,
-   "LIVE": 102
+   "LIVE": 107
   },
   "new": [],
   "changed": [
-   "MT5-DeepSeek",
+   "MT5-HourlyCore (effective breadth)",
+   "MT5-HourlyCore (forward session mix)",
+   "MT5-MoatRecorder"
+  ],
+  "fixed": [
+   "MT5-FrontierAudit (formal invariants)",
+   "MT5-FrontierAudit (independent verifier)",
+   "MT5-FrontierAudit (representations)",
+   "MT5-Hourly (asia bracket refill)",
+   "MT5-Hourly (source breadth floor)",
    "MT5-ResearchSupervisor",
    "Quant-TradeBrain (loss ledger)",
    "Quant-TradeBrain (trade-management shadow)"
-  ],
-  "fixed": [
-   "MT5-FrontierAudit (causal discovery)",
-   "MT5-FrontierAudit (evidence vault)",
-   "MT5-FrontierAudit (meta controller)",
-   "MT5-FrontierAudit (missed growth)",
-   "MT5-Hourly (entry timing probe)",
-   "MT5-HourlyCore (effective breadth)",
-   "MT5-HourlyCore (forward session mix)",
-   "MT5-HourlyCore (judge calibration)",
-   "MT5-MoatRecorder"
   ],
   "escalate": [
    "MT5-CertHygiene",
@@ -37,18 +35,14 @@
    "MT5-Dept-Mathlab (math lab)",
    "MT5-Dept-Mathlab (physics lab)",
    "MT5-FrontierAudit (budget market)",
-   "MT5-FrontierAudit (formal invariants)",
    "MT5-FrontierAudit (frontier map)",
-   "MT5-FrontierAudit (independent verifier)",
    "MT5-FrontierAudit (information value)",
    "MT5-FrontierAudit (joint evolution)",
    "MT5-FrontierAudit (modifier counterfactuals)",
    "MT5-FrontierAudit (negative knowledge)",
-   "MT5-FrontierAudit (representations)",
-   "MT5-Hourly (asia bracket refill)",
-   "MT5-Hourly (source breadth floor)",
    "MT5-HourlyCore (free model routes)",
    "MT5-HourlyCore (funnel)",
+   "MT5-HourlyCore (replication)",
    "MT5-LocalConvert",
    "MT5-TickIntegrity",
    "Codex-H1-Diagnostic",
@@ -101,7 +95,7 @@
   "I4": {
    "ok": false,
    "unmeasured": false,
-   "verdict": "cleared code reaches the box within 6h: running 794725532, seal 9.64h old, ok=True (running 7947255326aa is the sealed code d576c7b56409 plus seal/state commits only (99332 path(s)))"
+   "verdict": "cleared code reaches the box within 6h: running 74d07f0aa, seal 12.837h old, ok=True (running 74d07f0aa99d is the sealed code d576c7b56409 plus seal/state commits only (99332 path(s)))"
   },
   "I5": {
    "ok": false,
@@ -111,34 +105,34 @@
   "I6": {
    "ok": false,
    "unmeasured": false,
-   "verdict": "the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.6% used (line 75%), days to the 80% recorder pause: None"
+   "verdict": "the disk stays under its 75% line with 14+ days to the recorder pause: disk: 79.0% used (line 75%), days to the 80% recorder pause: None"
   },
   "I7": {
    "ok": false,
    "unmeasured": false,
-   "verdict": "RAM, CPU, MT5 terminals and LLM relay quotas stay inside their lines: cpu: CPU 99% busy; terminals: live recorder(s) in a research priority class: moat_recorder pid 13676 NORMAL_PRIORITY_CLASS, moat_recorder pid 14812 NORMAL_PRIORITY_CLASS,"
+   "verdict": "RAM, CPU, MT5 terminals and LLM relay quotas stay inside their lines: terminals: live recorder(s) in a research priority class: moat_recorder pid 13676 NORMAL_PRIORITY_CLASS, moat_recorder pid 14812 NORMAL_PRIORITY_CLASS, moat_recorder pid "
   },
   "I8": {
    "ok": false,
    "unmeasured": false,
-   "verdict": "every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: run_desk_self_heal.py pid 2808 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 13676 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 14812 NO"
+   "verdict": "every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: run_desk_self_heal.py pid 11592 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 13676 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 14812 N"
   }
  },
  "prevention": {
   "BOX": 0,
-  "BUILT": 56,
+  "BUILT": 51,
   "SPECCED": 0,
   "MISSING": 0,
   "UNCLASSIFIED": []
  },
  "lens": {
-  "Q1_live_share": 0.646,
+  "Q1_live_share": 0.677,
   "Q2_stale_ok": 0,
   "Q3_prevention_box_share": 0.0,
   "Q4_headroom": {
-   "disk": "78.6% used (line 75%), days to the 80% recorder pause: None",
+   "disk": "79.0% used (line 75%), days to the 80% recorder pause: None",
    "ram": "holds",
-   "cpu": "CPU 99% busy",
+   "cpu": "holds",
    "terminals": "live recorder(s) in a research priority class: moat_recorder pid 13676 NORMAL_PRIORITY_CLASS, moat_recorder pid 14812 NORMAL_PRIORITY_CLASS, moat_recorder pid 22576 NORMAL_PRIORITY_CLASS, moat_recorder pid 22672 NORMAL_PRIORITY_CLASS (MT5-LivePriority should hold them ABOVE_NORMAL)",
    "quotas": "holds"
   },
@@ -146,30 +140,17 @@
   "Q6_uncontracted": 163,
   "Q9_release": {
    "verdict": "OK",
-   "running": "794725532",
+   "running": "74d07f0aa",
    "allows_new_risk": true
   },
   "Q11_live_sleeves_by_account": {
-   "unknown": 281
+   "unknown": 276
   }
  },
- "lens_at": "2026-12-21T03:39:03+00:00",
+ "lens_at": "2026-12-21T05:56:38+00:00",
  "redteam": [
   {
-   "component": "MT5-FrontierAudit (representations)",
-   "probes": {
-    "has_contract": true,
-    "artifact_fresh": false,
-    "result_ok": true,
-    "verdict_ok": false,
-    "verdict_agrees": true
-   },
-   "verdict": "FAIL",
-   "finding": "artifact_fresh, verdict_ok",
-   "owner": "Research"
-  },
-  {
-   "component": "Quant-GitRepackNight",
+   "component": "Quant-DSTest5",
    "probes": {
     "has_contract": false,
     "artifact_fresh": false,
@@ -182,7 +163,7 @@
    "owner": "Autonomy"
   },
   {
-   "component": "MT5-PromoterFast",
+   "component": "MT5-ReapGitWriters",
    "probes": {
     "has_contract": false,
     "artifact_fresh": false,
@@ -192,7 +173,20 @@
    },
    "verdict": "FAIL",
    "finding": "has_contract, artifact_fresh, verdict_ok",
-   "owner": "One pipe"
+   "owner": "Autonomy"
+  },
+  {
+   "component": "MT5-SignalCombiner",
+   "probes": {
+    "has_contract": false,
+    "artifact_fresh": false,
+    "result_ok": true,
+    "verdict_ok": false,
+    "verdict_agrees": true
+   },
+   "verdict": "FAIL",
+   "finding": "has_contract, artifact_fresh, verdict_ok",
+   "owner": "Autonomy"
   }
  ],
  "ledger": {
@@ -201,28 +195,80 @@
  },
  "autofixed": [
   {
-   "action": "run MT5-TickRecorder",
+   "action": "run MT5-Hourly",
    "ok": true
   },
   {
-   "action": "run MT5-IndependenceIntake",
+   "action": "run MT5-Gauntlet",
    "ok": true
   },
   {
-   "action": "run MT5-ResearchSupervisor",
+   "action": "run MT5-Gauntlet",
+   "ok": true
+  },
+  {
+   "action": "run MT5-DeepSeek",
+   "ok": true
+  },
+  {
+   "action": "run MT5-DeepSeek",
+   "ok": true
+  },
+  {
+   "action": "run MT5-Forest-Africa",
+   "ok": true
+  },
+  {
+   "action": "run MT5-Forest-Asean",
+   "ok": true
+  },
+  {
+   "action": "run MT5-Forest-Europe",
+   "ok": true
+  },
+  {
+   "action": "run MT5-Forest-Korea",
+   "ok": true
+  },
+  {
+   "action": "run MT5-Forest-Latam",
+   "ok": true
+  },
+  {
+   "action": "run MT5-Forest-Oceania",
+   "ok": true
+  },
+  {
+   "action": "run MT5-Forest-RussiaCis",
+   "ok": true
+  },
+  {
+   "action": "run MT5-AxisIngest",
+   "ok": true
+  },
+  {
+   "action": "run MT5-MergeDocket",
+   "ok": true
+  },
+  {
+   "action": "run MT5-AxisIngest",
+   "ok": true
+  },
+  {
+   "action": "run MT5-DeepSeek",
    "ok": true
   }
  ],
  "needs_claude": [
-  "redteam MT5-FrontierAudit (representations): artifact_fresh, verdict_ok",
-  "redteam Quant-GitRepackNight: has_contract, artifact_fresh, verdict_ok",
-  "redteam MT5-PromoterFast: has_contract, artifact_fresh, verdict_ok",
+  "redteam Quant-DSTest5: has_contract, artifact_fresh, verdict_ok",
+  "redteam MT5-ReapGitWriters: has_contract, artifact_fresh, verdict_ok",
+  "redteam MT5-SignalCombiner: has_contract, artifact_fresh, verdict_ok",
   "invariant I1: UNMEASURED: every certified survivor is on a fresh forward clock -- Research's organ has not written desks/mt5/reports/INVARIANT_I1.json on this box",
   "invariant I2: UNMEASURED: every fill-proven candidate is live on E8, FTMO and Fusion -- One pipe's organ has not written desks/mt5/reports/INVARIANT_I2.json on this box",
-  "invariant I4: cleared code reaches the box within 6h: running 794725532, seal 9.64h old, ok=True (running 7947255326aa is the sealed code d576c7b56409 plus seal/state commits only (99332 path(s)))",
+  "invariant I4: cleared code reaches the box within 6h: running 74d07f0aa, seal 12.837h old, ok=True (running 74d07f0aa99d is the sealed code d576c7b56409 plus seal/state commits only (99332 path(s)))",
   "invariant I5: every box alert reaches Claude: VIOLATED -- desks/mt5/reports/ALERT_ROUTING.json absent, so no box artifact proves an alert reached Claude",
-  "invariant I6: the disk stays under its 75% line with 14+ days to the recorder pause: disk: 78.6% used (line 75%), days to the 80% recorder pause: None",
-  "invariant I7: RAM, CPU, MT5 terminals and LLM relay quotas stay inside their lines: cpu: CPU 99% busy; terminals: live recorder(s) in a research priority class: moat_recorder pid 13676 NORMAL_PRIORITY_CLASS, moat_recorder pid 14812 NORMAL_PRIORITY_CLASS,",
-  "invariant I8: every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: run_desk_self_heal.py pid 2808 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 13676 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 14812 NO"
+  "invariant I6: the disk stays under its 75% line with 14+ days to the recorder pause: disk: 79.0% used (line 75%), days to the 80% recorder pause: None",
+  "invariant I7: RAM, CPU, MT5 terminals and LLM relay quotas stay inside their lines: terminals: live recorder(s) in a research priority class: moat_recorder pid 13676 NORMAL_PRIORITY_CLASS, moat_recorder pid 14812 NORMAL_PRIORITY_CLASS, moat_recorder pid ",
+  "invariant I8: every live process outranks every research process: priority: PRIORITY_INVERSION: live below ABOVE_NORMAL: run_desk_self_heal.py pid 11592 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 13676 NORMAL_PRIORITY_CLASS, moat_recorder.py pid 14812 N"
  ]
 }
