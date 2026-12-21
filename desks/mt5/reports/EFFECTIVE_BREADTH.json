@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T22:48:23.116474+00:00",
+ "generated_utc": "2026-12-21T22:58:55.020104+00:00",
  "headline": {
   "effective_breadth_point": 6.527,
   "ci95": [
@@ -40,26 +40,42 @@
      10913.0
     ],
     "n_obs": 20
+   },
+   {
+    "name": "timestamp_overlap",
+    "status": "MEASURED",
+    "n_eff": 4.094,
+    "ci95": null,
+    "n_obs": 171529140,
+    "informational": true
+   },
+   {
+    "name": "exposure_notional_rank",
+    "status": "MEASURED",
+    "n_eff": 1.3013,
+    "ci95": null,
+    "n_obs": 26,
+    "informational": true
    }
   ],
   "rule": "point estimate of the minimum over the measured readings, with the 95% interval of that minimum; the capital organs keep reading the conservative minimum in effective.effective_breadth"
  },
  "gaps": {
-  "stress_reading_above_full_sample": "exposure_stress reads 13.96 against a full-sample 10.43. The regime is defined on the WHOLE panel, so a high-volatility window can belong to one instrument rather than to the book; this reading did not bind and is not evidence that the book diversifies under stress"
+  "stress_reading_above_full_sample": "exposure_stress reads 13.96 against a full-sample 10.42. The regime is defined on the WHOLE panel, so a high-volatility window can belong to one instrument rather than to the book; this reading did not bind and is not evidence that the book diversifies under stress"
  },
  "timestamp_overlap": {
   "name": "timestamp_overlap",
   "status": "MEASURED",
-  "n_eff": 4.091,
-  "n_nominal": 12411,
-  "n_obs": 171330475,
+  "n_eff": 4.094,
+  "n_nominal": 12412,
+  "n_obs": 171529140,
   "informational": true,
   "in_headline": false,
-  "why": "12411 sleeves, 77010255 pairs, 3836052 never in the market at the same minute; 2686301 of 67152023 same-mechanism pairs fire in disjoint hours",
+  "why": "12412 sleeves, 77022666 pairs, 3836304 never in the market at the same minute; 2686470 of 67163603 same-mechanism pairs fire in disjoint hours",
   "rule": "Jaccard of the calendar minutes each pair of sleeves held a position, from the shadow ledgers' entry/exit stamps; n_eff = n^2 / sum_ij J_ij with J_ii = 1. INFORMATIONAL: published beside the readings and excluded from the headline minimum until the allocator consumes it. It can only raise measured breadth where same-mechanism sleeves fire in different hours; it never lowers the headline",
-  "n_pairs": 77010255,
-  "mean_jaccard": 0.2444,
-  "n_disjoint_pairs": 3836052,
+  "n_pairs": 77022666,
+  "mean_jaccard": 0.2442,
+  "n_disjoint_pairs": 3836304,
   "most_overlapping": [
    [
     "AUDCAD_clock_transition_asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -103,9 +119,9 @@
    ]
   ],
   "same_mechanism": {
-   "n_pairs": 67152023,
-   "mean_jaccard": 0.2704,
-   "n_disjoint_pairs": 2686301,
+   "n_pairs": 67163603,
+   "mean_jaccard": 0.2702,
+   "n_disjoint_pairs": 2686470,
    "disjoint_pairs": [
     [
      "AUDCAD_clock_transition_asia#entry_timing=delayed_execution_style=market_label=broker_rollover_representation=event_stamp_hour=23",
@@ -170,12 +186,12 @@
    ]
   },
   "headline_unchanged": true,
-  "would_raise_headline_to": 4.091
+  "would_raise_headline_to": 4.094
  },
  "factor_rank": {
   "name": "exposure_notional_rank",
-  "n_eff": 1.2253,
-  "n_obs": 24,
+  "n_eff": 1.3013,
+  "n_obs": 26,
   "status": "MEASURED",
   "why": "participation ratio of the sleeve x factor notional matrix over 7 factors, basis notional_from_lots; a pair is a DIFFERENCE of two currency factors, so n currencies cap the book at n-1 directions",
   "source": "netting_report",
@@ -192,23 +208,23 @@
   "source": "C:\\opt\\quant\\desks\\mt5\\data\\pf_allocator_cache\\daily_r.parquet",
   "provenance": "backtest_replay (pf_allocator.build_evidence): gold windows + hunt survivors, not the funded book; never a headline or capital input",
   "status": "MEASURED",
-  "n_eff": 3.257,
+  "n_eff": 3.256,
   "n_nominal": 6,
   "n_obs": 372,
-  "why": "15 pair(s) cleared the 20-day overlap floor, thinnest overlap 372d; rho <= 0.168 at the 95% upper bound (point 0.109), not the point estimate",
+  "why": "15 pair(s) cleared the 20-day overlap floor, thinnest overlap 372d; rho <= 0.169 at the 95% upper bound (point 0.109), not the point estimate",
   "detail": {
    "n_pairs": 15,
-   "rho_upper": 0.1684,
-   "n_eff_point": 3.878,
+   "rho_upper": 0.1685,
+   "n_eff_point": 3.877,
    "n_eff_ci95": [
-    3.257,
-    4.808
+    3.256,
+    4.807
    ],
    "rho_ci95": [
-    0.0496,
-    0.1684
+    0.0497,
+    0.1685
    ],
-   "rho_point": 0.1094,
+   "rho_point": 0.1095,
    "se_z": 0.0366,
    "se_rule": "mean_of_pair_se",
    "evidence_ceiling": 4.613,
@@ -218,13 +234,13 @@
    "evidence_limited": false
   },
   "n_sleeves": 6,
-  "source_mtime": "2026-12-21T15:50:53.222288+00:00",
+  "source_mtime": "2026-12-21T21:55:42.853836+00:00",
   "unit": "R (per-trade R multiples summed per date, as build_daily writes them)",
   "rows_summed_into_a_day": 0
  },
  "nominal": {
-  "sleeves_with_ledgers": 12411,
-  "sleeves_in_the_measurement": 12024,
+  "sleeves_with_ledgers": 12412,
+  "sleeves_in_the_measurement": 12025,
   "instruments": 60,
   "instruments_with_bars": 60,
   "dropped": {
@@ -799,7 +815,7 @@
   "NAS100": 9.0,
   "NZDCAD": 1036.0,
   "NZDCHF": 1198.0,
-  "NZDJPY": 743.0,
+  "NZDJPY": 744.0,
   "NZDSGD": 1.0,
   "SGDJPY": 1.0,
   "US30": 4.0,
@@ -865,7 +881,7 @@
   "n_unclassified_traded": 81,
   "n_unclassified_certified": 7850,
   "counts_traded": {
-   "session_liquidity": 11580,
+   "session_liquidity": 11581,
    "cross_asset_lead_lag": 2,
    "macro_rates": 69,
    "relative_value": 313,
@@ -12266,6 +12282,7 @@
   "NZDJPY_clock_transition_asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1": "session_liquidity",
   "NZDJPY_clock_transition_asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1": "session_liquidity",
   "NZDJPY_clock_transition_asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": "session_liquidity",
+  "NZDJPY_clock_transition_asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_side=1_stamp_hour=1": "session_liquidity",
   "NZDJPY_clock_transition_asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_side=1_stamp_hour=1": "session_liquidity",
   "NZDJPY_clock_transition_asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "session_liquidity",
   "NZDJPY_clock_transition_asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_side=1_stamp_hour=1": "session_liquidity",
@@ -13358,6 +13375,5 @@
   "No sleeve monetises unscheduled news reaction",
   "No sleeve monetises crisis and drawdown alpha"
  ],
- "rule": "nominal counts labels; effective counts bets. The headline is the MINIMUM over the MEASURED readings and never an average of them, and an UNMEASURED reading is listed by name with its reason rather than folded into the verdict",
- "partial": true
+ "rule": "nominal counts labels; effective counts bets. The headline is the MINIMUM over the MEASURED readings and never an average of them, and an UNMEASURED reading is listed by name with its reason rather than folded into the verdict"
 }
