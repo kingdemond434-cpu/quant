@@ -63,7 +63,7 @@
    "unclassified_share": 0.1928
   },
   "commodities": {
-   "coverage_floor": 25.9947,
+   "coverage_floor": 26.019,
    "coverage_pct": 28.91,
    "live_coverage_pct": 13.422,
    "mass_atr": 9076.774,
@@ -497,7 +497,7 @@
    "unclassified_share": 0.173
   },
   "soft_commodity": {
-   "coverage_floor": 0.9657,
+   "coverage_floor": 0.9711,
    "coverage_pct": 1.079,
    "live_coverage_pct": 0.0,
    "mass_atr": 6932.665,
@@ -705,7 +705,7 @@
    "unclassified_share": 0.2655
   },
   "ny": {
-   "coverage_floor": 3.8412,
+   "coverage_floor": 3.843,
    "coverage_pct": 4.27,
    "live_coverage_pct": 1.858,
    "mass_atr": 56108.222,
@@ -777,7 +777,7 @@
    "unclassified_share": 0.1433
   },
   "overlap": {
-   "coverage_floor": 16.0974,
+   "coverage_floor": 16.1055,
    "coverage_pct": 17.895,
    "live_coverage_pct": 11.166,
    "mass_atr": 23441.527,
@@ -11450,7 +11450,7 @@
    "event_measured_share": 0.0,
    "lane": "event",
    "live_coverage_pct": 0.0,
-   "mass_atr": 532.117,
+   "mass_atr": 532.116,
    "n_moves": 115,
    "stale": true,
    "status": "STALE",
@@ -12775,7 +12775,7 @@
  },
  "by_timeframe": {
   "D1": {
-   "coverage_floor": 1.9989,
+   "coverage_floor": 2.007,
    "coverage_pct": 2.23,
    "live_coverage_pct": 0.242,
    "mass_atr": 6287.238,
@@ -12837,7 +12837,7 @@
    "unclassified_share": 0.1832
   },
   "H1": {
-   "coverage_floor": 10.2303,
+   "coverage_floor": 10.2384,
    "coverage_pct": 11.376,
    "live_coverage_pct": 6.519,
    "mass_atr": 96445.408,
@@ -12963,7 +12963,7 @@
  },
  "by_type": {
   "breakout": {
-   "coverage_floor": 4.3488,
+   "coverage_floor": 4.3533,
    "coverage_pct": 4.837,
    "live_coverage_pct": 1.263,
    "mass_atr": 42148.746,
@@ -13057,7 +13057,7 @@
    "unclassified_share": 0.0
   },
   "gap": {
-   "coverage_floor": 1.0116,
+   "coverage_floor": 1.0125,
    "coverage_pct": 1.125,
    "live_coverage_pct": 0.487,
    "mass_atr": 3322.249,
@@ -13181,7 +13181,7 @@
    "unclassified_share": 0.0
   },
   "regime_shift": {
-   "coverage_floor": 3.4551,
+   "coverage_floor": 3.4668,
    "coverage_pct": 3.852,
    "live_coverage_pct": 0.49,
    "mass_atr": 22172.314,
@@ -13243,7 +13243,7 @@
    "unclassified_share": 0.0
   },
   "session_open_close": {
-   "coverage_floor": 17.1693,
+   "coverage_floor": 17.1864,
    "coverage_pct": 19.096,
    "live_coverage_pct": 16.596,
    "mass_atr": 35294.122,
@@ -13382,7 +13382,7 @@
    "H4": 6
   }
  },
- "elapsed_s": 33.83,
+ "elapsed_s": 2.97,
  "gap_targets": {
   "classes": [
    {
@@ -14412,7 +14412,7 @@
   ],
   "rule": "hunt a GENERAL mechanism of this type on this symbol / class and timeframe; no move, date or price is given on purpose -- the judge and forward clocks decide, every trial is charged"
  },
- "generated_at": "2026-12-21T08:13:32+00:00",
+ "generated_at": "2026-12-21T11:23:49+00:00",
  "inputs": {
   "certificates": "READ",
   "family_map": "READ",
@@ -14488,8 +14488,8 @@
  "summary": {
   "deferred_by_budget": 0,
   "desk_coverage_pct": 9.682,
-  "n_edges": 23383,
-  "relabelled_this_pass": 570,
+  "n_edges": 23494,
+  "relabelled_this_pass": 0,
   "symbols_measured": 190,
   "symbols_set_aside": {
    "exotic": 58,
@@ -14508,12 +14508,12 @@
   "entry_conditioned": 497,
   "exit_operated": 15,
   "exogenous_conditioner": 2,
-  "formula": 15856,
+  "formula": 15905,
   "gotobi_tokyo_fix": 2,
   "joint_genome": 83,
   "lead_lag": 7,
   "macro_conditional": 48,
-  "mass_screen_clock": 311,
+  "mass_screen_clock": 312,
   "mass_screen_cond": 22,
   "mass_screen_lead": 6,
   "mass_screen_thresh": 3,
@@ -14521,7 +14521,7 @@
   "rule_builder": 7,
   "spread_state": 53,
   "style_premia": 2,
-  "triangle": 22,
+  "triangle": 25,
   "turn_of_month": 5
  },
  "unmapped_on_purpose": {

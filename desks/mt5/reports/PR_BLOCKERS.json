@@ -1,10 +1,10 @@
 {
  "schema": "pr_blockers/1",
- "at": "2026-12-21T08:01+00:00",
+ "at": "2026-12-21T11:16+00:00",
  "open": 619,
  "by_blocker": {
-  "UNMEASURED": 602,
-  "AUDIT_MISSING": 17
+  "UNMEASURED": 604,
+  "AUDIT_MISSING": 15
  },
  "prs": [
   {
@@ -303,38 +303,30 @@
    "title": "sign_train: a manifest-only sealed file signs with the manifest alone",
    "head": "d99263671",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1355,
    "title": "replay_shadow: a replay that wrote into its tree is UNMEASURED",
    "head": "27dc66d54",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1354,
@@ -394,7 +386,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READ_FAILED"
+   "gate": "READS_FAILING"
   },
   {
    "pr": 1350,
@@ -409,7 +401,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READ_FAILED"
+   "gate": "READS_FAILING"
   },
   {
    "pr": 1349,

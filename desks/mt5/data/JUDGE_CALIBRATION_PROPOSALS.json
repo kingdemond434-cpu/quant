@@ -1,7 +1,7 @@
 {
  "schema": "judge_calibration/v1",
- "generated_at": "2026-12-21T08:09:00+00:00",
- "build_id": "67e6ccd855d153c1",
+ "generated_at": "2026-12-21T11:18:15+00:00",
+ "build_id": "617348d972ddcdb0",
  "status": "PROPOSED_NOT_APPLIED",
  "sealed_call_site": {
   "file": "desks/mt5/research/gate_policy.py",
@@ -30,8 +30,8 @@
    "after": 0.95,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 15,
-   "lofo_error_after": 18,
+   "lofo_error_before": 17,
+   "lofo_error_after": 17,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -40,31 +40,34 @@
    "after": 0.0059,
    "move": "TIGHTEN",
    "direction": "lower",
-   "lofo_error_before": 15,
-   "lofo_error_after": 12,
+   "lofo_error_before": 17,
+   "lofo_error_after": 13,
    "missed_growth": {
     "keepers_rejected": 2,
-    "forward_r_per_trade_forgone": 0.674658
+    "forward_r_per_trade_forgone": 0.705312
    },
    "why": null
   },
   "reality_check_spa": {
    "before": 0.05,
    "after": 0.05,
-   "move": "NONE",
+   "move": "QUEUED",
    "direction": "lower",
-   "lofo_error_before": 15,
-   "lofo_error_after": 15,
-   "missed_growth": null,
-   "why": "no candidate bar beats today's leave-one-family-out"
+   "lofo_error_before": 17,
+   "lofo_error_after": 16,
+   "missed_growth": {
+    "keepers_rejected": 1,
+    "forward_r_per_trade_forgone": 0.190062
+   },
+   "why": "one move per build (R3): attributable, the rest wait"
   },
   "cpcv": {
    "before": 0.0,
    "after": 0.0,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 15,
-   "lofo_error_after": 39,
+   "lofo_error_before": 17,
+   "lofo_error_after": 17,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -73,8 +76,8 @@
    "after": 0.0,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 15,
-   "lofo_error_after": 15,
+   "lofo_error_before": 17,
+   "lofo_error_after": 17,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -83,8 +86,8 @@
    "after": 0.0,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 15,
-   "lofo_error_after": 27,
+   "lofo_error_before": 17,
+   "lofo_error_after": 29,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
@@ -93,7 +96,7 @@
    "after": 0.0,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 15,
+   "lofo_error_before": 17,
    "lofo_error_after": 41,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
@@ -103,32 +106,32 @@
    "after": 0.0,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 15,
-   "lofo_error_after": 25,
+   "lofo_error_before": 17,
+   "lofo_error_after": 24,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   }
  },
  "priors": {
   "clock_transition": {
-   "prior_before": 0.6259,
-   "prior": 0.5531,
+   "prior_before": 0.5531,
+   "prior": 0.5353,
    "published": true,
    "status": "PUBLISHED",
    "n_clocks": 9,
-   "forward_error_before": 0.02678,
-   "forward_error_after": 0.028256,
+   "forward_error_before": 0.022791,
+   "forward_error_after": 0.027271,
    "control": false,
    "why": null
   },
   "formula": {
-   "prior_before": null,
-   "prior": 0.6698,
+   "prior_before": 0.6698,
+   "prior": 0.623,
    "published": true,
    "status": "PUBLISHED",
-   "n_clocks": 44,
-   "forward_error_before": 0.043036,
-   "forward_error_after": 0.042138,
+   "n_clocks": 46,
+   "forward_error_before": 0.040539,
+   "forward_error_after": 0.042382,
    "control": false,
    "why": null
   },
@@ -144,13 +147,13 @@
    "why": "1 matured clock(s) < 2"
   },
   "session_range_breakout": {
-   "prior_before": 0.6513,
-   "prior": 0.6077,
+   "prior_before": 0.6077,
+   "prior": 0.5832,
    "published": true,
    "status": "PUBLISHED",
    "n_clocks": 2,
-   "forward_error_before": 0.000853,
-   "forward_error_after": 0.000813,
+   "forward_error_before": 0.000615,
+   "forward_error_after": 0.000664,
    "control": false,
    "why": null
   },
@@ -3535,6 +3538,27 @@
    "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
   },
   {
+   "cert_id": "external.EURGBP.triangle.p=13740a732bcd07fb",
+   "clock": "EURGBP.triangle.asia#conditioner=alt:cot_eurgbp_x:legacy_noncomm_net_oi_pct:gt:0.5_leg_b_symbol=EURUSD_leg_c_symbol=GBPUSD_sign_b=1_sign_c=-1",
+   "family": "triangle",
+   "status": "PROVISIONAL",
+   "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
+  },
+  {
+   "cert_id": "external.EURGBP.triangle.p=b1ed94ba661ab5da",
+   "clock": "EURGBP.triangle.asia#conditioner=alt:fred_cb_relative_stance_eurgbp:rel_resid_pct:gt:0.5_leg_b_symbol=EURUSD_leg_c_symbol=GBPUSD_representation=macro_sign_b=1_sign_c=-1",
+   "family": "triangle",
+   "status": "PROVISIONAL",
+   "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
+  },
+  {
+   "cert_id": "external.EURGBP.triangle.p=e80f172da142fb99",
+   "clock": "EURGBP.triangle.asia#conditioner=alt:fred_cb_relative_stance_eurgbp:rel_resid_pct:gt:0.5_leg_b_symbol=EURUSD_leg_c_symbol=GBPUSD_sign_b=1_sign_c=-1",
+   "family": "triangle",
+   "status": "PROVISIONAL",
+   "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
+  },
+  {
    "cert_id": "external.GBPNZD.triangle.p=1d1ba01ba119a55c",
    "clock": "GBPNZD.triangle.asia#conditioner=alt:cz_season_GBPNZD:season_pct:gt:0.5_leg_b_symbol=GBPUSD_leg_c_symbol=NZDUSD_session=asia_sign_b=1_sign_c=-1",
    "family": "triangle",
@@ -4089,6 +4113,16 @@
     "clock_transition": 0.5531,
     "formula": 0.6698,
     "session_range_breakout": 0.6077
+   },
+   "reverted": []
+  },
+  {
+   "build_id": "617348d972ddcdb0",
+   "at": "2026-12-21T11:18:15+00:00",
+   "published": {
+    "clock_transition": 0.5353,
+    "formula": 0.623,
+    "session_range_breakout": 0.5832
    },
    "reverted": []
   }
