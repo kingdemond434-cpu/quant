@@ -1,83 +1,79 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "STACKED moat_silver: killed duplicate pid 32368 (kept oldest 6136)",
-                    "STACKED moat_silver: killed duplicate pid 6456 (kept oldest 6136)",
-                    "FAILING MT5-MoatSilver: last result -1, but its work is ALREADY RUNNING -- not re-run (a stale result is not an idle task)",
+                    "STALLED backfill_coverage: pid 14064 alive 63m, TREE CPU +0.8s in 30m -- killed; next trigger resumes",
+                    "FAILING MT5-MoatSilver: last result -1 twice in a row -- re-run",
+                    "TASK CENSUS UNMEASURED: MT5-Hourly could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Universe could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 763.6h old -- delivery is broken, the desk is not idle | unpushed local commits: 3863 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-21T01:42:15.4173693+01:00 SKIP report desks/mt5/reports/CERTIFICATE_CLOCK_LAW.json: 17,491,371 bytes exceeds the 4,194,304-byte cap for this wire",
-                    "FEED LAG: 21 CLOCKED symbol(s) \u003e6h stale: AUDNZD,AUDUSD,BTCUSD,EURGBP,EURJPY,GBPAUD,GBPCAD,GBPJPY,GBPNZD,GBPUSD,NAS100,NZDCAD,NZDCHF,NZDJPY,USDCAD,USDCHF,XAGEUR,XAGUSD,XAUEUR,XAUUSD,XPTUSD",
-                    "FEED LAG fixer: re-selected 21 symbol(s) in MarketWatch"
+                    "FEED LAG: 18 CLOCKED symbol(s) \u003e6h stale: AUDNZD,AUDUSD,BTCUSD,GBPCAD,GBPJPY,GBPNZD,GBPUSD,NAS100,NZDCAD,NZDCHF,NZDJPY,USDCAD,USDCHF,XAGEUR,XAGUSD,XAUEUR,XAUUSD,XPTUSD",
+                    "FEED LAG fixer: re-selected 18 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "moat_silver.tree2.6136":  {
-                                                 "cpu":  0.265625,
-                                                 "at":  "2026-12-21T02:50:04.4552451+01:00"
-                                             },
-                  "fail.MT5-MoatSilver":  {
-                                              "cpu":  -1,
-                                              "at":  "2026-12-21T02:50:04.4552451+01:00"
-                                          },
-                  "shadow_cycle.tree2.37364":  {
-                                                   "cpu":  0.03125,
-                                                   "at":  "2026-12-21T02:50:04.4552451+01:00"
+                  "shadow_cycle.tree2.24904":  {
+                                                   "cpu":  180.59375,
+                                                   "at":  "2026-12-21T03:20:06.1558972+01:00"
                                                },
                   "external_gauntlet.tree2.35576":  {
-                                                        "cpu":  176.3125,
-                                                        "at":  "2026-12-21T02:50:04.4552451+01:00"
+                                                        "cpu":  577.109375,
+                                                        "at":  "2026-12-21T03:20:06.1558972+01:00"
                                                     },
-                  "backfill_coverage.tree2.14064":  {
-                                                        "cpu":  230.5625,
-                                                        "at":  "2026-12-21T02:50:04.4552451+01:00"
-                                                    }
+                  "fail.MT5-MoatSilver":  {
+                                              "cpu":  -1,
+                                              "at":  "2026-12-21T03:20:06.1558972+01:00"
+                                          }
               },
     "alerts_line":  null,
-    "free_gb":  257.5,
+    "free_gb":  257.1,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  15691,
+                   "free_phys_mb":  23954,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  14064,
-                                          "name":  "backfill_coverage.py",
-                                          "commit_mb":  17009,
-                                          "rss_mb":  9
+                                          "pid":  22648,
+                                          "name":  "warm_gauntlet_cache.py",
+                                          "commit_mb":  13407,
+                                          "rss_mb":  12324
                                       },
                                       {
                                           "pid":  33512,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  13211,
-                                          "rss_mb":  10762
+                                          "commit_mb":  13200,
+                                          "rss_mb":  224
                                       },
                                       {
-                                          "pid":  27420,
-                                          "name":  "alpha_breadth.py",
-                                          "commit_mb":  11622,
-                                          "rss_mb":  10427
-                                      },
-                                      {
-                                          "pid":  35452,
-                                          "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  8959,
-                                          "rss_mb":  7719
-                                      },
-                                      {
-                                          "pid":  21588,
+                                          "pid":  27904,
                                           "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  8474,
-                                          "rss_mb":  8368
+                                          "commit_mb":  7547,
+                                          "rss_mb":  7364
                                       },
                                       {
                                           "pid":  21068,
                                           "name":  "credit_assignment.py",
-                                          "commit_mb":  6452,
-                                          "rss_mb":  3537
+                                          "commit_mb":  6379,
+                                          "rss_mb":  3310
+                                      },
+                                      {
+                                          "pid":  9856,
+                                          "name":  "merge_hypotheses.py",
+                                          "commit_mb":  4777,
+                                          "rss_mb":  3822
+                                      },
+                                      {
+                                          "pid":  23424,
+                                          "name":  "science_controller.py",
+                                          "commit_mb":  4628,
+                                          "rss_mb":  51
                                       }
                                   ],
-                   "free_commit_mb":  35977
+                   "free_commit_mb":  51860
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-21T01:51:05.7192533Z"
+    "checked_at":  "2026-12-21T02:22:35.4100641Z"
 }
