@@ -1,5 +1,5 @@
 {
-  "swept_at": "2026-12-22T21:34:03.535704+00:00",
+  "swept_at": "2026-12-22T21:54:24.961601+00:00",
   "sleeves": {
     "AUDCAD|carry_risk_off_asia@M5#hold_d=5_mode=harvest_risk_symbol=US500_symbol=EURUSD_z_thr=1_0": {
       "n": 0,
@@ -17368,6 +17368,17 @@
       "flag": "ok",
       "shadow_n": 83,
       "shadow_exp_r": 0.2569,
+      "woke_on_shadow": false
+    },
+    "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1_5_session=afternoon_side_mode=follow_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 71,
+      "shadow_exp_r": 0.5136,
       "woke_on_shadow": false
     },
     "AUDCHF|formula_asia@M30#atr_n=20_entry_z=1_5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1_5_session=ny_open_side_mode=follow_stop_atr=2_0": {
@@ -138110,8 +138121,8 @@
   "hibernate_filter_value": {
     "verdict": "STALE_INPUT",
     "stale_verdict": null,
-    "age_h": 0.2,
-    "input_age_h": 1289.4,
+    "age_h": 0.6,
+    "input_age_h": 1289.7,
     "decisions_last_at": "2026-10-30T04:12:06+00:00",
     "why": "the report is fresh but data/decision_ledger.jsonl (the gateway's decisions) has recorded nothing new; the verdict is old evidence"
   }
