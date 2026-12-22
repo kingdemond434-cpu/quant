@@ -1,228 +1,24 @@
 {
  "refill": "asia-bracket-refill-1",
- "measured_at": "2026-12-21T03:50:18+00:00",
- "elapsed_s": 900.5,
- "status": "MEASURED",
- "why": null,
+ "measured_at": "2026-12-22T04:27:06+00:00",
+ "elapsed_s": 0.0,
+ "status": "UNMEASURED",
+ "why": "no XAUUSD.asia* clock in shadow_state",
  "engines": {
-  "pre_fix_rev": "d7fce4adce",
-  "fixed": "fill-2026-12-09-a",
-  "old": "engine@d7fce4adce",
-  "old_why": null,
-  "rows_note": null
+  "pre_fix_rev": "d7fce4adce"
  },
  "summary": {
-  "clocks": 16,
-  "measured": 5,
-  "mean_delta_exp_r": 0.005,
+  "clocks": 0,
+  "measured": 0,
+  "mean_delta_exp_r": null,
   "gap_days_max": 0
  },
  "bar_source": {
   "mode": "CACHE_ONLY (MetaTrader5 refused; h1_source.from_mt5 refused; EXTRA_SOURCES emptied)",
-  "mt5_attempts_refused": 5,
-  "cache_series": {
-   "XAUUSD:H1": 43233
-  },
+  "mt5_attempts_refused": 0,
+  "cache_series": {},
   "cache_series_empty": [],
   "note": "bars come from the box's parquet cache only; a clock whose cache is missing or does not cover the window reads UNMEASURED"
  },
- "clocks": [
-  {
-   "key": "XAUUSD.asia",
-   "recorded": {
-    "n": 0,
-    "exp_r": 0.0,
-    "forward_t": 0.0,
-    "status": "PROMOTION CANDIDATE",
-    "forward_start": "2026-12-20T15:59:22.537717+00:00"
-   },
-   "forward_boundary": "2026-12-20T15:59:22.537717+00:00",
-   "fixed": {
-    "n": 0,
-    "exp_r": null,
-    "t": null,
-    "cum_r": 0.0
-   },
-   "old": {
-    "n": 0,
-    "exp_r": null,
-    "t": null,
-    "cum_r": 0.0
-   },
-   "delta_cum_r": 0.0,
-   "gap_days": 0,
-   "gap_dates": [],
-   "status": "MEASURED",
-   "spec_source": "certified_sleeves"
-  },
-  {
-   "key": "XAUUSD.asia#regime=low_vol_rr=2.5_session=asia_ttl_bars=24_vol_filter=high",
-   "recorded": {
-    "n": 1,
-    "exp_r": 0.19145160255091456,
-    "forward_t": 0.0,
-    "status": "PROMOTION CANDIDATE",
-    "forward_start": "2026-12-10T12:37:31+00:00"
-   },
-   "forward_boundary": "2026-12-10T12:37:31+00:00",
-   "fixed": {
-    "n": 1,
-    "exp_r": 0.1915,
-    "t": null,
-    "cum_r": 0.1915
-   },
-   "old": {
-    "n": 1,
-    "exp_r": 0.1905,
-    "t": null,
-    "cum_r": 0.1905
-   },
-   "delta_exp_r": 0.001,
-   "delta_cum_r": 0.001,
-   "gap_days": 0,
-   "gap_dates": [],
-   "status": "MEASURED",
-   "spec_source": "certified_sleeves"
-  },
-  {
-   "key": "XAUUSD.asia#representation=price_only_rr=2.5_vol_filter=high",
-   "recorded": {
-    "n": 0,
-    "exp_r": 0.0,
-    "forward_t": 0.0,
-    "status": "PROMOTION CANDIDATE",
-    "forward_start": "2026-12-20T15:59:22.542756+00:00"
-   },
-   "forward_boundary": "2026-12-20T15:59:22.542756+00:00",
-   "fixed": {
-    "n": 0,
-    "exp_r": null,
-    "t": null,
-    "cum_r": 0.0
-   },
-   "old": {
-    "n": 0,
-    "exp_r": null,
-    "t": null,
-    "cum_r": 0.0
-   },
-   "delta_cum_r": 0.0,
-   "gap_days": 0,
-   "gap_dates": [],
-   "status": "MEASURED",
-   "spec_source": "certified_sleeves"
-  },
-  {
-   "key": "XAUUSD.asia#rr=1.5",
-   "recorded": {
-    "n": 0,
-    "exp_r": 0.0,
-    "forward_t": 0.0,
-    "status": "PROMOTION CANDIDATE",
-    "forward_start": "2026-12-20T15:59:22.521123+00:00"
-   },
-   "forward_boundary": "2026-12-20T15:59:22.521123+00:00",
-   "fixed": {
-    "n": 0,
-    "exp_r": null,
-    "t": null,
-    "cum_r": 0.0
-   },
-   "old": {
-    "n": 0,
-    "exp_r": null,
-    "t": null,
-    "cum_r": 0.0
-   },
-   "delta_cum_r": 0.0,
-   "gap_days": 0,
-   "gap_dates": [],
-   "status": "MEASURED",
-   "spec_source": "certified_sleeves"
-  },
-  {
-   "key": "XAUUSD.asia#rr=1.5_session=asia_vol_filter=high",
-   "recorded": {
-    "n": 13,
-    "exp_r": 0.4943971071941359,
-    "forward_t": 2.584,
-    "status": "PROMOTION CANDIDATE",
-    "forward_start": "2026-11-05T14:56:32+00:00"
-   },
-   "forward_boundary": "2026-11-05T14:56:32+00:00",
-   "fixed": {
-    "n": 13,
-    "exp_r": 0.4944,
-    "t": 2.584,
-    "cum_r": 6.4272
-   },
-   "old": {
-    "n": 13,
-    "exp_r": 0.4854,
-    "t": 2.512,
-    "cum_r": 6.3096
-   },
-   "delta_exp_r": 0.009,
-   "delta_cum_r": 0.1176,
-   "gap_days": 0,
-   "gap_dates": [],
-   "status": "MEASURED",
-   "spec_source": "certified_sleeves"
-  },
-  {
-   "key": "XAUUSD.asia#rr=1.5_wait_bars=8",
-   "status": "UNMEASURED",
-   "why": "refill budget exhausted before this clock"
-  },
-  {
-   "key": "XAUUSD.asia#rr=2.5",
-   "status": "UNMEASURED",
-   "why": "refill budget exhausted before this clock"
-  },
-  {
-   "key": "XAUUSD.asia#rr=2.5_session=asia_vol_filter=high",
-   "status": "UNMEASURED",
-   "why": "refill budget exhausted before this clock"
-  },
-  {
-   "key": "XAUUSD.asia#rr=2.5_wait_bars=8",
-   "status": "UNMEASURED",
-   "why": "refill budget exhausted before this clock"
-  },
-  {
-   "key": "XAUUSD.asia#session=asia_vol_filter=high",
-   "status": "UNMEASURED",
-   "why": "refill budget exhausted before this clock"
-  },
-  {
-   "key": "XAUUSD.asia#wait_bars=8",
-   "status": "UNMEASURED",
-   "why": "refill budget exhausted before this clock"
-  },
-  {
-   "key": "XAUUSD.asia@M15#atr_n=20_midpoint_filter=off_range_filter=all_rr=1.5_session=asia_spread_gate=False_trend_filter=none_ttl_bars=48_vol_filter=all_wait_bars=16",
-   "status": "UNMEASURED",
-   "why": "refill budget exhausted before this clock"
-  },
-  {
-   "key": "XAUUSD.asia@M30",
-   "status": "UNMEASURED",
-   "why": "refill budget exhausted before this clock"
-  },
-  {
-   "key": "XAUUSD.asia@M30#rr=1.5",
-   "status": "UNMEASURED",
-   "why": "refill budget exhausted before this clock"
-  },
-  {
-   "key": "XAUUSD.asia@M30#rr=2.5_wait_bars=8",
-   "status": "UNMEASURED",
-   "why": "refill budget exhausted before this clock"
-  },
-  {
-   "key": "XAUUSD.asia@M30#wait_bars=8",
-   "status": "UNMEASURED",
-   "why": "refill budget exhausted before this clock"
-  }
- ]
+ "clocks": []
 }
