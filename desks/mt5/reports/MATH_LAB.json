@@ -1,14 +1,88 @@
 {
- "at": "2026-12-22T03:15:45.149402+00:00",
+ "at": "2026-12-22T04:17:16.360623+00:00",
  "partial": true,
- "phase": "panels",
+ "phase": "donated",
  "dry_run": false,
- "elapsed_s": 164.88,
+ "elapsed_s": 3856.12,
  "objects": {
-  "admitted": 0
+  "admitted": 113
  },
  "donation": {
-  "status": "NOT_YET: the pass is past its panels"
+  "donated": 2,
+  "path": "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\mathlab\\discoveries_20261222_0416.json",
+  "refused_untradeable": 50,
+  "refusal_classes": {
+   "CONSTANT_LEAF": 6,
+   "NON_BAR_SERIES": 35,
+   "UNIT_ALGEBRA_OR_DEPTH": 4,
+   "NO_TRADE_OPERATOR": 5
+  },
+  "offered_rows": 2,
+  "refusals": [],
+  "already_donated_in_a_previous_pass": 61,
+  "ledger": {
+   "ledger": "v2"
+  },
+  "source": "mathlab",
+  "refused_unstamped": 0,
+  "refused_wrong_lane": 0,
+  "lane_refusals": [],
+  "blinded": {
+   "rows": 2,
+   "violations": 2,
+   "fields_stripped": 4
+  },
+  "spec_validator": {
+   "status": "APPLIED",
+   "judge": "sealed external_gauntlet.modifier_preflight",
+   "offered": 2,
+   "ok": 2
+  },
+  "dedup": {
+   "n_in": 2,
+   "already_judged": 0,
+   "in_batch": 0,
+   "unkeyed": 0,
+   "judged_set": "MEASURED",
+   "novelty": {
+    "n_in": 2,
+    "queue": 0,
+    "docket": 0,
+    "judged": 0,
+    "mutated": 0,
+    "n_out": 2,
+    "measured": true
+   },
+   "already_held": 0,
+   "mutated_to_unexplored": 0,
+   "n_out": 2,
+   "duplicate_share": 0.0
+  },
+  "failure_feedback": {
+   "source": "mathlab",
+   "n": 2,
+   "status": "MEASURED",
+   "dying": 0,
+   "reviving": 2,
+   "table_at": "2026-12-22T02:48:04+00:00",
+   "why": "ordered by the failure prior, dying structures last; nothing dropped"
+  },
+  "llm_stamped": 0,
+  "llm_unattributed": 0,
+  "prereg": {
+   "preregistered": 2,
+   "failed": 0,
+   "already": 0,
+   "reasons": {},
+   "failures": []
+  },
+  "registry_seconds": 11.992,
+  "registry_rows_per_s": 0.2,
+  "by_tradition": {
+   "monte_carlo_abm": 1,
+   "causal": 1
+  },
+  "status": "DONATED"
  },
  "completed_at": "2026-12-20T13:30:45.239947+00:00"
 }
