@@ -108624,9 +108624,8 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
@@ -108634,12 +108633,10 @@
     "certificate_test_ids": [
       "external.NZDJPY@M15.clock_transition.p=d55dc1f149b41237"
     ],
-    "forward_start": "2026-12-22T04:48:35.835050+00:00",
+    "forward_start": "2026-12-22T22:32:14.615348+00:00",
     "status_why": "no canonical certificate backs this clock: CLOCK IF AND ONLY IF CERTIFICATE (principal 2026-09-23). The clock is retired on this pass and its cell keeps the front of the judge's queue; if it certifies it gets a NEW clock from zero, because forward evidence on a cell that never certifies can never be cashed",
     "status_at": "2026-12-22T15:05:15.013475+00:00",
     "retired_by": "research/clock_certificate.py (CLOCK IF AND ONLY IF CERTIFICATE, principal 2026-09-23)",
-    "retired_at": "2026-12-22T19:00:12+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window.",
     "alias_of": "NZDJPY.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1",
     "revived_from": "RETIRED_ORPHAN",
     "retire_reason_before_revival": "ALIAS of `NZDJPY.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1`: the same executable cell (params the family never reads, or a selector it never reads). The survivor's clock runs on with its forward_start untouched; this row's evidence is preserved and is not counted as a second clock.",
@@ -325208,9 +325205,8 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-22T20:50:32+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
@@ -325218,8 +325214,7 @@
     "certificate_test_ids": [
       "external.NZDCAD.conditioning_model.p=4149f6130cb7cb6a"
     ],
-    "retired_at": "2026-12-22T19:00:12+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-22T22:32:15.721787+00:00"
   },
   "NZDCAD.conditioning_model.continuous#backend=heavy_features=['ts_rank:{\"of\": \"column\", \"of_params\": {\"col\": \"tick_volume\"}, \"w\": 240}', 'hour:{}', 'tick_imbalance:{\"w\": 24}']_horizon=6_island=nonlinear_prior_model_family=neural_net_gain=0.012878": {
     "n": 0,
@@ -325241,9 +325236,8 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-22T20:50:32+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
@@ -325251,8 +325245,7 @@
     "certificate_test_ids": [
       "external.NZDJPY@M15.clock_transition.p=cd5f2d8d1d494d54"
     ],
-    "retired_at": "2026-12-22T19:00:12+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-22T22:32:15.721815+00:00"
   },
   "AUDCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_regime=low_vol_session=london_am_stamp_hour=1": {
     "n": 0,
@@ -325335,9 +325328,8 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-22T20:50:32+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
@@ -325345,8 +325337,7 @@
     "certificate_test_ids": [
       "external.NZDCHF.conditioning_model.p=7f1f624f9c2ca257"
     ],
-    "retired_at": "2026-12-22T19:00:12+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-22T22:32:15.721824+00:00"
   },
   "USDCAD.overnight_gap_decay.continuous@M15#entry_timing=delayed_execution_style=market_gap_atr=1.0_session=ny_open_ttl_bars=128": {
     "n": 0,
@@ -325368,11 +325359,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.642438+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "AUDJPY.clock_transition.continuous@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1": {
     "n": 0,
@@ -325380,11 +325374,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.644878+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "BTCUSD.jump.continuous@M15#conditioner=alt:xfer_spx_vix_levmoney:x_pct:gt:0.5_representation=cross_asset": {
     "n": 0,
@@ -325392,11 +325389,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.644899+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "NZDJPY.cross_sectional_class_hf_moment.continuous#hold_d=5_measure=signed_variation_symbol=NZDJPY_window_d=60": {
     "n": 0,
@@ -325404,11 +325404,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.644905+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "CHFJPY.vol_transition.continuous#conditioner=alt:bis_rdiff_chfjpy:diff_pct:gt:0.5_session=ny": {
     "n": 0,
@@ -325416,11 +325419,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.644911+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "AUDJPY.clock_transition.continuous@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=london_am_stamp_hour=1": {
     "n": 0,
@@ -325428,11 +325434,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.644916+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "NZDJPY.formula.continuous@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=6_norm=240_regime=month_end_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -325440,11 +325449,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.644920+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "XAUUSD.session_exit_overlay.continuous#regime=high_vol_session=asia": {
     "n": 0,
@@ -325452,11 +325464,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.644924+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "CHFJPY.formula.continuous#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -325464,11 +325479,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.644928+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "AUDCAD.overnight_gap_decay.continuous#regime=high_vol_selector=asia": {
     "n": 0,
@@ -325476,11 +325494,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.644946+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "XAUUSD.session_exit_overlay.continuous#regime=high_vol": {
     "n": 0,
@@ -325488,11 +325509,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.644960+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "XAUAUD.spread_state.continuous@M15#conditioner=alt:cz_season_XAUAUD:season_pct:gt:0.5_session=ny": {
     "n": 0,
@@ -325500,11 +325524,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.644969+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "XAGEUR.cross_asset_residual.continuous@M30#beta_win=240_conditioner=alt:cz_season_XAGEUR:season_pct:gt:0.5_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_regime=low_vol_representation=seasonality_side_mode=revert_ttl_bars=8": {
     "n": 0,
@@ -325512,11 +325539,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.644974+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "CHFJPY.triangle.continuous@M30#conditioner=alt:cz_season_CHFJPY:season_pct:gt:0.5_leg_b_symbol=USDCHF_leg_c_symbol=USDJPY_representation=seasonality_session=asia_sign_b=-1_sign_c=1": {
     "n": 0,
@@ -325524,11 +325554,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.644977+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "COFROB.multi_speed_trend.continuous#conditioner=alt:cz_event_US:intensity_pct:gt:0.5_hold_days=5_min_agreement=0.6_representation=event_session=london_speeds=[10, 21, 63, 126, 252]": {
     "n": 0,
@@ -325536,11 +325569,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.644981+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "XTIUSD.session_exit_overlay.continuous#regime=low_vol_session=asia": {
     "n": 0,
@@ -325548,11 +325584,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.644985+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "EURCAD.entry_conditioned.continuous#base_family=spread_state_base_params={'hold_bars': 4, 'min_move_atr': 0.5, 'mode': 'spike_reversion', 'spike_pct': 0.95}_hours=[0]_symbol=GBPZAR": {
     "n": 0,
@@ -325560,11 +325599,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.644989+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "CADJPY.lead_lag.continuous#conditioner=alt:fred_cb_relative_stance_audusd:rel_resid_pct:gt:0.5_direction=opposite_driver_symbol=EURNOK_hold_bars=4_lag=2_representation=macro_session=asia": {
     "n": 0,
@@ -325572,11 +325614,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.644993+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "CADCHF.monday_gap.continuous#atr_n=20_min_gap_atr=0.2_mode=fade_rr=1.8_session=asia_ttl_bars=48": {
     "n": 0,
@@ -325584,11 +325629,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.644997+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "GBPCAD.formula.continuous#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -325596,11 +325644,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645000+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "EURCHF.cross_asset_residual.continuous@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'LTCUSD', 'BTCUSD', 'EURUSD', 'EURGBP', 'AUDUSD', 'USDSGD']_lookback=240_session=asia_side_mode=revert_ttl_bars=32": {
     "n": 0,
@@ -325608,11 +325659,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645004+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "AUDJPY.entry_conditioned.continuous@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=asia_symbol=NZDSGD": {
     "n": 0,
@@ -325620,11 +325674,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645008+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "AUDCHF.conditioning_model.continuous#backend=fallback_features=['realised_vol:{\"w\": 24}', 'ts_rank:{\"of\": \"column\", \"of_params\": {\"col\": \"tick_volume\"}, \"w\": 240}', 'session_participation:{\"n\": 20}']_horizon=6_island=sparse_prior_model_family=graph_net_gain=8.1e-05": {
     "n": 0,
@@ -325632,11 +325689,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645013+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "AUDJPY.formula.continuous#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -325644,11 +325704,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645017+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "AUDJPY.clock_transition.continuous@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1": {
     "n": 0,
@@ -325656,11 +325719,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645026+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "XAUAUD.cross_asset_residual.continuous@M15#conditioner=alt:fred_ust_real:y_DFII10_pct:gt:0.5_factor_symbols=['XAUUSD', 'AUDUSD']_session=asia": {
     "n": 0,
@@ -325668,11 +325734,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645036+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "AUDCAD.overnight_gap_decay.continuous#regime=high_vol_representation=macro": {
     "n": 0,
@@ -325680,11 +325749,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645041+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "GBPCAD.entry_conditioned.continuous@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_regime=high_vol_symbol=NZDSGD": {
     "n": 0,
@@ -325692,11 +325764,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645044+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "NZDJPY.spread_state.continuous#conditioner=alt:bis_rdiff_nzdjpy:diff_pct:gt:0.5_session=asia": {
     "n": 0,
@@ -325704,11 +325779,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645048+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "EURCAD.entry_conditioned.continuous@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_regime=high_vol_session=asia_symbol=NZDSGD": {
     "n": 0,
@@ -325716,11 +325794,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645063+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "EURCAD.clock_transition.continuous#conditioner=alt:xfer_spx_vix_levmoney:x_pct:gt:0.5_label=tokyo_open_regime=high_vol_side=1_stamp_hour=0": {
     "n": 0,
@@ -325728,11 +325809,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645074+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "EURGBP.triangle.continuous#conditioner=alt:fred_cb_relative_stance_eurgbp:rel_resid_pct:gt:0.5_leg_b_symbol=EURUSD_leg_c_symbol=GBPUSD_representation=macro_session=asia_sign_b=1_sign_c=-1": {
     "n": 0,
@@ -325740,11 +325824,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645079+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "XAUUSD.asia@M30#rr=1.5_wait_bars=8": {
     "n": 0,
@@ -325752,11 +325839,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645082+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "XAUEUR.entry_conditioned.continuous@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_regime=month_end_symbol=NZDSGD": {
     "n": 0,
@@ -325764,11 +325854,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645089+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "NZDCAD.spread_state.continuous": {
     "n": 0,
@@ -325776,11 +325869,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645100+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "EURGBP.overnight_gap_decay.continuous#gap_atr=1.0_session=asia_ttl_bars=1": {
     "n": 0,
@@ -325788,11 +325884,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645104+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "CADJPY.joint_genome.continuous@M15#atr_n=20_base_family=formula_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_state_band=active_stop_atr=2.0": {
     "n": 0,
@@ -325800,11 +325899,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645110+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "NZDJPY.formula.continuous@M30#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -325812,11 +325914,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645114+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "XAUUSD.asia@M15#atr_n=20_entry_timing=delayed_execution_style=market_midpoint_filter=off_range_filter=all_session=asia_spread_gate=False_trend_filter=none_ttl_bars=48_vol_filter=all_wait_bars=16": {
     "n": 0,
@@ -325824,11 +325929,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645118+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "AUDCHF.ensemble.continuous#hold_bars=12_members=[{'cell': 'SGDJPY.range_reversion.p=44136fa355b3678a', 'family': 'range_reversion', 'params': {}, 'sharpe': 0.3534, 'symbol': 'SGDJPY'}, {'cell': 'SGDJPY.formula.p=ae824242c174aa2a', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['delta', 'spread', 8]], 'hold_bars': 8, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0}, 'sharpe': 0.3059, 'symbol': 'SGDJPY'}, {'cell': 'SGDJPY.overnight_gap_decay.p=44136fa355b3678a', 'family': 'overnight_gap_decay', 'params': {}, 'sharpe': 0.255, 'symbol': 'SGDJPY'}, {'cell': 'SGDJPY.spread_state.p=44136fa355b3678a', 'family': 'spread_state', 'params': {}, 'sharpe': 0.1627, 'symbol': 'SGDJPY'}, {'cell': 'SGDJPY.session_range_breakout.p=daf7af42398114f5', 'family': 'session_range_breakout', 'params': {'range_end': 7, 'range_start': 0, 'rr': 2.0, 'signal_at': 7, 'wait_bars': 12}, 'sharpe': 0.0741, 'symbol': 'SGDJPY'}]_session=asia_threshold=0.3_weights=[0.447651, 0.363736, 0.038273, 0.040929, -0.109411]": {
     "n": 0,
@@ -325836,11 +325944,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645121+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "CADCHF.spread_state.continuous#conditioner=alt:fred_ust:y_DGS10_pct:gt:0.5": {
     "n": 0,
@@ -325848,11 +325959,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645125+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "XAUUSD.session_exit_overlay.continuous#session=asia": {
     "n": 0,
@@ -325860,11 +325974,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.645132+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "CHFJPY.triangle.continuous@M30#conditioner=alt:cz_season_CHFJPY:season_pct:gt:0.5_leg_b_symbol=USDCHF_leg_c_symbol=USDJPY_session=asia_sign_b=-1_sign_c=1": {
     "n": 0,
@@ -325872,11 +325989,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.647661+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "CHFJPY.entry_conditioned.continuous@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=NZDSGD": {
     "n": 0,
@@ -325884,11 +326004,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.647686+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "AUDCAD.overnight_gap_decay.continuous@M30#entry_timing=delayed_execution_style=market_regime=high_vol": {
     "n": 0,
@@ -325896,11 +326019,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.647702+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "USDCAD.overnight_gap_decay.continuous@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_regime=high_vol_representation=macro": {
     "n": 0,
@@ -325908,11 +326034,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.647716+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "CADJPY.style_premia.continuous#conditioner=alt:bis_rdiff_cadjpy:diff_pct:gt:0.5": {
     "n": 0,
@@ -325920,11 +326049,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.647731+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "EURCHF.cross_asset_residual.continuous@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'EURUSD', 'EURGBP', 'AUDUSD', 'USDSGD']_lookback=240_session=asia_side_mode=revert_ttl_bars=32": {
     "n": 0,
@@ -325932,11 +326064,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.647741+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "EURGBP.triangle.continuous#conditioner=alt:fred_cb_relative_stance_eurgbp:rel_resid_pct:gt:0.5_leg_b_symbol=EURUSD_leg_c_symbol=GBPUSD_session=asia_sign_b=1_sign_c=-1": {
     "n": 0,
@@ -325944,11 +326079,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.647746+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "XAUEUR.mass_screen_cond.continuous@M30#atr_n=20_cond_feat=hour_cond_hi=8.0_cond_lo=0.0_direction=1_feat=ret_2_gv=1_hold=4_hour=-1_leader=_op=lt_session=asia_stop_atr=2.5_thr=-1.49049_weekday=-1": {
     "n": 0,
@@ -325956,11 +326094,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.647749+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "BTCUSD.monday_gap.continuous#atr_n=14_min_gap_atr=1.5_mode=short_gap_fade_rr=2.0_ttl_bars=12": {
     "n": 0,
@@ -325968,11 +326109,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.647753+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "XAUEUR.asia@M15#atr_n=20_entry_timing=delayed_execution_style=market_midpoint_filter=off_range_filter=all_session=asia_spread_gate=False_trend_filter=none_ttl_bars=96_vol_filter=all_wait_bars=16": {
     "n": 0,
@@ -325980,11 +326124,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.647757+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "GBPJPY.carry.continuous@H4#conditioner=alt:cot_gbp:legacy_noncomm_net_oi_pct:gt:0.5_representation=positioning_session=asia": {
     "n": 0,
@@ -325992,11 +326139,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.647761+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "CHFJPY.triangle.continuous@M30#conditioner=alt:cz_season_CHFJPY:season_pct:gt:0.5_leg_b_symbol=USDCHF_leg_c_symbol=USDJPY_representation=seasonality_session=ny_sign_b=-1_sign_c=1": {
     "n": 0,
@@ -326004,11 +326154,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.647765+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "EURCAD.clock_transition.continuous@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=afternoon_stamp_hour=1": {
     "n": 0,
@@ -326016,11 +326169,14 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.647768+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   },
   "EURCAD.formula.continuous@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -326028,10 +326184,13 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_UNRECONSTRUCTIBLE",
     "enrolled_at": "2026-12-22T21:54:35+00:00",
     "promotion_authority": false,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending"
+    "evidence_note": "clock enrolled; forward replay pending",
+    "forward_start": "2026-12-22T22:29:16.647772+00:00",
+    "retired_at": "2026-12-22T21:43:58+00:00",
+    "retire_reason": "running without a ten-gate certificate, and its exact parameters cannot be reconstructed from the cell name. Guessing them is forbidden -- a gauntlet run on guessed parameters certifies a strategy nobody is trading."
   }
 }
