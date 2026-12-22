@@ -605555,7 +605555,9 @@
       "current_standby_reason_at": "2026-12-22T14:32:03+00:00",
       "cell_id": "AUDCAD.formula.p=1efad490697a779c",
       "cert_key": "external.AUDCAD.formula.p=1efad490697a779c",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-21T17:12:30.944142+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
@@ -605604,7 +605606,9 @@
       "current_standby_reason_at": "2026-12-22T14:32:03+00:00",
       "cell_id": "AUDCAD.formula.p=6268286675497243",
       "cert_key": "external.AUDCAD.formula.p=6268286675497243",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-21T17:12:30.944142+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', 'spread']_hold_bars=1_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0",
@@ -605651,7 +605655,9 @@
       "current_standby_reason_at": "2026-12-22T14:32:03+00:00",
       "cell_id": "AUDCAD.formula.p=445b20859d5ffb6c",
       "cert_key": "external.AUDCAD.formula.p=445b20859d5ffb6c",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-21T17:12:30.944142+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
@@ -605708,7 +605714,9 @@
       "current_standby_reason_at": "2026-12-22T14:32:03+00:00",
       "cell_id": "AUDCAD.formula.p=c2bdd57b67a76432",
       "cert_key": "external.AUDCAD.formula.p=c2bdd57b67a76432",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-21T17:12:30.944142+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delay', 'spread', 120]]_hold_bars=1_norm=240_regime=low_vol_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0",
@@ -605760,7 +605768,9 @@
       "current_standby_reason_at": "2026-12-22T14:32:03+00:00",
       "cell_id": "AUDCAD.formula.p=ac0f7661b75c4a38",
       "cert_key": "external.AUDCAD.formula.p=ac0f7661b75c4a38",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-21T17:12:30.944142+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
@@ -605815,7 +605825,9 @@
       "current_standby_reason_at": "2026-12-22T14:32:03+00:00",
       "cell_id": "AUDCAD.formula.p=c6fb2d952cf5c040",
       "cert_key": "external.AUDCAD.formula.p=c6fb2d952cf5c040",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-21T17:12:30.944142+00:00"
     },
     {
       "name": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
@@ -605867,6 +605879,45 @@
       "current_standby_reason_at": "2026-12-22T14:32:03+00:00",
       "cell_id": "AUDCAD.formula.p=e55f4c668ec38311",
       "cert_key": "external.AUDCAD.formula.p=e55f4c668ec38311",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-21T17:12:30.944142+00:00"
+    },
+    {
+      "name": "AUDCAD.overnight_gap_decay.asia#representation=macro_session=asia",
+      "symbol": "AUDCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": 0.0,
+        "joined": "joined on 'audcad|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'audcad|asia' prices 'joint_genome', not 'overnight_gap_decay'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+      },
+      "status": "EXCLUDED",
+      "promoted_at": "2026-12-22T14:46:46+00:00",
+      "shadow_exp": 0.5299453304823316,
+      "family": "overnight_gap_decay",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "AUDCAD.overnight_gap_decay.asia#representation=macro_session=asia",
+      "sleeve_id": "10d2fd4177a6c3b7dbb7",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "representation": "macro",
+        "session": "asia"
+      },
+      "exec": "family_market",
+      "excluded_at": "2026-12-22T14:47:36+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'AUDCAD.exit_operated.asia#base_family=overnight_gap_decay_base_params={}_exit_on_anchor_flip=False_expansion_mult=1.25_session=asia' (n=3, cum R 1.5898), which stands as this record's one probe candidate",
+      "cell_id": "AUDCAD.overnight_gap_decay.p=ffe6d0c6c590042e",
+      "cert_key": "external.AUDCAD.overnight_gap_decay.p=ffe6d0c6c590042e",
       "cell_id_how": "forward clock key"
     }
   ]
