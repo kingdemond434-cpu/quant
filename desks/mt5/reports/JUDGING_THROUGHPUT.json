@@ -1,21 +1,21 @@
 {
- "at": "2026-12-22T13:32:17+00:00",
+ "at": "2026-12-22T15:33:32+00:00",
  "status": "MEASURED",
  "box": {
   "cores": 18,
   "market_closed": false,
   "source": "GlobalMemoryStatusEx",
   "total_phys_mb": 98297,
-  "free_phys_mb": 29516,
+  "free_phys_mb": 24412,
   "commit_limit_mb": 262137,
-  "commit_free_mb": 113467,
+  "commit_free_mb": 81178,
   "cpu_source": "psutil",
-  "busy_other_cores": 13.79,
-  "busy_judge_cores": 0.24,
+  "busy_other_cores": 15.25,
+  "busy_judge_cores": 1.08,
   "cpu_sample_s": 1.0,
   "terminal_running": true,
   "gateway_running": true,
-  "n_python": 237,
+  "n_python": 276,
   "terminal_source": "psutil",
   "is_judging_box": true
  },
@@ -45,16 +45,16 @@
   "judge_env_torn_frames": 0,
   "judge_env_source": "GAUNTLET_PASSES.json",
   "source_at": "2026-12-22T01:02:56.256381+00:00",
-  "source_age_seconds": 44941.94657,
+  "source_age_seconds": 52220.5628,
   "file_at": "2026-12-22T01:15:00+00:00",
-  "file_age_seconds": 44218.202982,
+  "file_age_seconds": 51496.819223,
   "why": "backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
   "alarm": {
    "code": "BACKPRESSURE_STALE",
    "severity": "ALARM",
    "owner": "desks/mt5/research/gauntlet_backpressure.py",
-   "file_age_seconds": 44218.202982,
-   "sweep_age_seconds": 44941.94657,
+   "file_age_seconds": 51496.819223,
+   "sweep_age_seconds": 52220.5628,
    "max_age_seconds": 21600,
    "queue_reads": "UNMEASURED",
    "why": "the backpressure file itself has not been republished inside 6h: its producer is not running or not finishing"
@@ -71,7 +71,7 @@
   "shards_why": "the judge's fail-closed SHARD_PROTOCOL=2 partitions cell-local work across the measured worker allocation and computes program-level gates once on the union",
   "limiting_resource": "cores",
   "stood_down": false,
-  "why": "cores 15 (reserved 3), memory 19, commit 73 at 768MB a worker; the binding one is cores",
+  "why": "cores 15 (reserved 3), memory 15, commit 52 at 768MB a worker; the binding one is cores",
   "baseline": {
    "workers": 10,
    "memory_budget_mb": 8192.0,
@@ -139,7 +139,7 @@
   "task_time_limit_basis": "schtasks"
  },
  "floor": {
-  "at": "2026-12-22T13:32:17+00:00",
+  "at": "2026-12-22T15:33:32+00:00",
   "status": "BELOW",
   "floor_first_verdicts_per_day": 100000,
   "first_verdicts_last_24h": 5791,
@@ -206,19 +206,12 @@
    }
   },
   "cadence": {
-   "status": "APPLIED",
+   "status": "ALREADY_APPLIED",
    "minutes": 1,
    "task": "MT5-Gauntlet",
-   "duration": "9999:59",
-   "next_run_after": "12/22/2026 2:33:00 PM",
-   "verified_by": "task_xml",
-   "trigger": {
-    "interval_min": 1,
-    "window": "P416DT15H59M",
-    "logon_type": "InteractiveToken"
-   },
-   "why": "the task's own trigger already holds this interval and the full window; no /Change issued",
-   "state_file": "C:\\opt\\quant\\desks\\mt5\\data\\gauntlet_cadence_state.json"
+   "applied_at": "2026-12-22T13:32:44+00:00",
+   "state_file": "C:\\opt\\quant\\desks\\mt5\\data\\gauntlet_cadence_state.json",
+   "why": "the same interval was applied and verified at 2026-12-22T13:32:44+00:00 (inside 6h); no scheduler call issued"
   },
   "process_env": {
    "GAUNTLET_SHARDS": "15"
@@ -230,8 +223,8 @@
    "code": "BACKPRESSURE_STALE",
    "severity": "ALARM",
    "owner": "desks/mt5/research/gauntlet_backpressure.py",
-   "file_age_seconds": 44218.202982,
-   "sweep_age_seconds": 44941.94657,
+   "file_age_seconds": 51496.819223,
+   "sweep_age_seconds": 52220.5628,
    "max_age_seconds": 21600,
    "queue_reads": "UNMEASURED",
    "why": "the backpressure file itself has not been republished inside 6h: its producer is not running or not finishing"
@@ -239,7 +232,7 @@
  ],
  "rule": "throughput is raised from OUTSIDE the sealed gauntlet, never by editing it; the plan is floored at the sealed baseline so this organ can never throttle the judge; the live terminal always wins and standing down means returning to that baseline, not below it",
  "rate": {
-  "at": "2026-12-22T13:31:58+00:00",
+  "at": "2026-12-22T15:33:16+00:00",
   "status": "MEASURED",
   "verdicts": {
    "status": "MEASURED",
@@ -272,7 +265,7 @@
     "24h": 503.667,
     "7d": 1769.881
    },
-   "resumed_from_row": 3263247,
+   "resumed_from_row": 3263308,
    "checkpoint": "saved",
    "classes": {
     "status": "MEASURED",
@@ -354,12 +347,12 @@
   "created": {
    "status": "MEASURED",
    "counts": {
-    "24h": 823,
-    "7d": 52562
+    "24h": 850,
+    "7d": 52283
    },
    "per_hour": {
-    "24h": 34.292,
-    "7d": 312.869
+    "24h": 35.417,
+    "7d": 311.208
    }
   },
   "verdicts_per_hour": 503.667,
@@ -368,17 +361,17 @@
   "first_judged_per_day": 5791.0,
   "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
   "coverage_backlog_fresh": false,
-  "created_per_day": 823.0,
+  "created_per_day": 850.0,
   "backlog": "UNMEASURED",
   "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
   "eta_to_drain": {
    "status": "UNMEASURED",
-   "why": "JUDGE_COVERAGE.json: stale: 161.2h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
+   "why": "JUDGE_COVERAGE.json: stale: 163.2h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
    "missing_inputs": [
     "JUDGE_COVERAGE.json",
     "GAUNTLET_BACKPRESSURE.json"
    ],
-   "unmeasured_readings": 141,
+   "unmeasured_readings": 142,
    "unmeasured_since": "2026-12-15T22:28:52+00:00"
   },
   "workers_planned": 15,
@@ -386,8 +379,8 @@
   "cores_basis": "fixed_reservation",
   "attempt": {
    "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-   "started_at": "2026-12-22T13:31:06+00:00",
-   "pid": 13892
+   "started_at": "2026-12-22T15:30:04+00:00",
+   "pid": 36560
   }
  },
  "judge_batches": {
@@ -473,11 +466,11 @@
    "cpu": "AMD64 AMD64 Family 23 Model 1 Stepping 2, AuthenticAMD"
   }
  },
- "measure_seconds": 72.8,
+ "measure_seconds": 209.5,
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-22T13:31:06+00:00",
-  "pid": 13892
+  "started_at": "2026-12-22T15:30:04+00:00",
+  "pid": 36560
  },
- "seconds": 99.2
+ "seconds": 210.0
 }
