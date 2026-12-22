@@ -1,78 +1,69 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "STACKED moat_silver: killed duplicate pid 15844 (kept oldest 13628)",
-                    "STACKED moat_silver: killed duplicate pid 27988 (kept oldest 13628)",
-                    "TASK CENSUS UNMEASURED: MT5-Gauntlet could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-Shadow could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-Hourly could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-MoatRecorder could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-Universe could not be verified (CimException); no deletion inferred",
+                    "FAILING MT5-MoatSilver: last result -1 twice in a row -- re-run",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 800.7h old -- delivery is broken, the desk is not idle | unpushed local commits: 3907 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-22T14:39:06.9098998+01:00 SKIP report desks/mt5/reports/CERTIFICATE_CLOCK_LAW.json: 15,791,284 bytes exceeds the 4,194,304-byte cap for this wire",
-                    "FEED LAG: 27 CLOCKED symbol(s) \u003e6h stale: AUDJPY,AUDNZD,AUDUSD,BTCUSD,CADJPY,CHFJPY,EURAUD,EURCAD,EURCHF,EURGBP,EURNZD,EURUSD,GBPCAD,GBPCHF,GBPNZD,GBPUSD,NAS100,NZDCAD,NZDCHF,NZDJPY,USDCAD,USDCHF,XAGEUR,XAGUSD,XAUAUD,XAUEUR,XAUUSD",
-                    "FEED LAG fixer: re-selected 27 symbol(s) in MarketWatch"
+                    "FEED LAG: 25 CLOCKED symbol(s) \u003e6h stale: AUDJPY,AUDNZD,AUDUSD,BTCUSD,CADJPY,CHFJPY,EURAUD,EURCAD,EURCHF,EURGBP,EURNZD,EURUSD,GBPCAD,GBPCHF,GBPNZD,GBPUSD,NAS100,NZDJPY,USDCAD,USDCHF,XAGEUR,XAGUSD,XAUAUD,XAUEUR,XAUUSD",
+                    "FEED LAG fixer: re-selected 25 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
                   "fail.MT5-MoatSilver":  {
                                               "cpu":  -1,
-                                              "at":  "2026-12-22T14:50:14.5422858+01:00"
+                                              "at":  "2026-12-22T15:20:06.0431649+01:00"
                                           },
-                  "shadow_cycle.tree2.18412":  {
-                                                   "cpu":  21.421875,
-                                                   "at":  "2026-12-22T14:50:14.5422858+01:00"
+                  "shadow_cycle.tree2.28972":  {
+                                                   "cpu":  18.9375,
+                                                   "at":  "2026-12-22T15:20:06.0431649+01:00"
                                                }
               },
     "alerts_line":  null,
-    "free_gb":  244.1,
+    "free_gb":  244.3,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  26316,
+                   "free_phys_mb":  13869,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
                                           "pid":  12588,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  10131,
-                                          "rss_mb":  9050
+                                          "commit_mb":  17629,
+                                          "rss_mb":  16529
                                       },
                                       {
-                                          "pid":  30024,
-                                          "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  9549,
-                                          "rss_mb":  8460
-                                      },
-                                      {
-                                          "pid":  33436,
+                                          "pid":  27540,
                                           "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  8921,
-                                          "rss_mb":  8840
+                                          "commit_mb":  7946,
+                                          "rss_mb":  7489
                                       },
                                       {
                                           "pid":  9108,
                                           "name":  "session_variant_remap.py",
-                                          "commit_mb":  5570,
-                                          "rss_mb":  4390
+                                          "commit_mb":  5772,
+                                          "rss_mb":  4562
                                       },
                                       {
-                                          "pid":  35776,
-                                          "name":  "kelly_survival.py",
-                                          "commit_mb":  2979,
-                                          "rss_mb":  1883
+                                          "pid":  32760,
+                                          "name":  "merge_hypotheses.py",
+                                          "commit_mb":  5138,
+                                          "rss_mb":  4711
                                       },
                                       {
-                                          "pid":  19900,
-                                          "name":  "judge_testability_repair.py",
-                                          "commit_mb":  2741,
-                                          "rss_mb":  1338
+                                          "pid":  7808,
+                                          "name":  "miner_candidate_compiler.py",
+                                          "commit_mb":  4988,
+                                          "rss_mb":  3931
+                                      },
+                                      {
+                                          "pid":  20660,
+                                          "name":  "python.exe",
+                                          "commit_mb":  2619,
+                                          "rss_mb":  1354
                                       }
                                   ],
-                   "free_commit_mb":  95159
+                   "free_commit_mb":  80856
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-22T13:53:39.8984540Z"
+    "checked_at":  "2026-12-22T14:22:25.0487755Z"
 }
