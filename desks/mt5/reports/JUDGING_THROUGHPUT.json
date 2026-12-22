@@ -1,21 +1,21 @@
 {
- "at": "2026-12-22T02:14:57+00:00",
+ "at": "2026-12-22T03:11:37+00:00",
  "status": "MEASURED",
  "box": {
   "cores": 18,
   "market_closed": false,
   "source": "GlobalMemoryStatusEx",
   "total_phys_mb": 98297,
-  "free_phys_mb": 27232,
+  "free_phys_mb": 27294,
   "commit_limit_mb": 262137,
-  "commit_free_mb": 76485,
+  "commit_free_mb": 67275,
   "cpu_source": "psutil",
-  "busy_other_cores": 13.27,
-  "busy_judge_cores": 1.55,
+  "busy_other_cores": 11.07,
+  "busy_judge_cores": 2.73,
   "cpu_sample_s": 1.0,
   "terminal_running": true,
   "gateway_running": true,
-  "n_python": 235,
+  "n_python": 263,
   "terminal_source": "psutil",
   "is_judging_box": true
  },
@@ -45,9 +45,9 @@
   "judge_env_torn_frames": 0,
   "judge_env_source": "GAUNTLET_PASSES.json",
   "source_at": "2026-12-22T01:02:56.256381+00:00",
-  "source_age_seconds": 4306.878821,
+  "source_age_seconds": 7707.104295,
   "file_at": "2026-12-22T01:15:00+00:00",
-  "file_age_seconds": 3583.13524,
+  "file_age_seconds": 6983.360697,
   "discovered": 3675373,
   "depth_scope": "sweep",
   "judged_last_sweep": 3378,
@@ -74,7 +74,7 @@
   "shards_why": "the judge's fail-closed SHARD_PROTOCOL=2 partitions cell-local work across the measured worker allocation and computes program-level gates once on the union",
   "limiting_resource": "judge_value_at_risk",
   "stood_down": false,
-  "why": "cores 15 (reserved 3), memory 17, commit 49 at 768MB a worker; the binding one is judge_value_at_risk",
+  "why": "cores 15 (reserved 3), memory 17, commit 43 at 768MB a worker; the binding one is judge_value_at_risk",
   "baseline": {
    "workers": 10,
    "memory_budget_mb": 8192.0,
@@ -142,7 +142,7 @@
   "task_time_limit_basis": "schtasks"
  },
  "floor": {
-  "at": "2026-12-22T02:14:57+00:00",
+  "at": "2026-12-22T03:11:37+00:00",
   "status": "BELOW",
   "floor_first_verdicts_per_day": 100000,
   "first_verdicts_last_24h": 8563,
@@ -224,7 +224,7 @@
  "alarms": [],
  "rule": "throughput is raised from OUTSIDE the sealed gauntlet, never by editing it; the plan is floored at the sealed baseline so this organ can never throttle the judge; the live terminal always wins and standing down means returning to that baseline, not below it",
  "rate": {
-  "at": "2026-12-22T02:14:43+00:00",
+  "at": "2026-12-22T03:11:23+00:00",
   "status": "MEASURED",
   "verdicts": {
    "status": "MEASURED",
@@ -340,12 +340,12 @@
   "created": {
    "status": "MEASURED",
    "counts": {
-    "24h": 1205,
-    "7d": 89295
+    "24h": 1187,
+    "7d": 88090
    },
    "per_hour": {
-    "24h": 50.208,
-    "7d": 531.518
+    "24h": 49.458,
+    "7d": 524.345
    }
   },
   "verdicts_per_hour": 867.042,
@@ -354,17 +354,17 @@
   "first_judged_per_day": 8563.0,
   "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
   "coverage_backlog_fresh": false,
-  "created_per_day": 1205.0,
+  "created_per_day": 1187.0,
   "backlog": "UNMEASURED",
   "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
   "eta_to_drain": {
    "status": "UNMEASURED",
-   "why": "JUDGE_COVERAGE.json: stale: 149.9h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
+   "why": "JUDGE_COVERAGE.json: stale: 150.9h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
    "missing_inputs": [
     "JUDGE_COVERAGE.json",
     "GAUNTLET_BACKPRESSURE.json"
    ],
-   "unmeasured_readings": 137,
+   "unmeasured_readings": 138,
    "unmeasured_since": "2026-12-15T22:28:52+00:00"
   },
   "workers_planned": 15,
@@ -372,8 +372,8 @@
   "cores_basis": "fixed_reservation",
   "attempt": {
    "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-   "started_at": "2026-12-22T02:14:00+00:00",
-   "pid": 24068
+   "started_at": "2026-12-22T03:10:19+00:00",
+   "pid": 5784
   }
  },
  "judge_batches": {
@@ -459,11 +459,11 @@
    "cpu": "AMD64 AMD64 Family 23 Model 1 Stepping 2, AuthenticAMD"
   }
  },
- "measure_seconds": 57.4,
+ "measure_seconds": 78.3,
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-22T02:14:00+00:00",
-  "pid": 24068
+  "started_at": "2026-12-22T03:10:19+00:00",
+  "pid": 5784
  },
- "seconds": 57.6
+ "seconds": 82.4
 }
