@@ -1,28 +1,24 @@
 {
- "ok": false,
- "running_sha": "2220f74f04cc66d92f2316b140ae89dc85fd8145",
- "release_sha": "35102391f904182d3772a6875c1ec67b7abb64f4",
- "reason": "running 2220f74f04cc carries 3 path(s) the sealed release 35102391f904 never named: ['desks/mt5/research/credit_assignment.py', 'desks/mt5/research/novelty_gate.py', 'desks/mt5/tests/test_credit_certified_rows.py']",
- "age_h": 0.61,
+ "ok": true,
+ "running_sha": "dc0f9b736a261dc1735bf231df633278af4086ea",
+ "release_sha": "cb949882e5c5d2bf35ea3d8ea6caea2e8844490d",
+ "reason": "running dc0f9b736a26 is the sealed code cb949882e5c5 plus seal/state commits only (1 path(s))",
+ "age_h": 0.019,
  "stale": false,
  "measured": true,
  "stale_refuses": false,
- "source": "refs",
- "release_id": "a2baf7ee636f",
- "changed_paths": [
-  "desks/mt5/research/credit_assignment.py",
-  "desks/mt5/research/novelty_gate.py",
-  "desks/mt5/tests/test_credit_certified_rows.py"
- ],
+ "source": "git",
+ "release_id": "d73024317490",
+ "changed_paths": [],
  "drift": [],
  "report": [
   "survivor canon on disk differs from the sealed one (reported only)"
  ],
- "at": "2026-12-22T22:30:37+00:00",
+ "at": "2026-12-22T23:35:27+00:00",
  "tested_sha": "UNMEASURED",
  "tested_gates": "UNMEASURED",
  "allocator_certificate": "7a22654d0327eed1@2026-12-22T21:33:19.743068+00:00 proof=FAILED book=multiperiod",
  "ci_run_id": "UNMEASURED",
- "allows_new_risk": false,
- "verdict": "REFUSED"
+ "allows_new_risk": true,
+ "verdict": "OK"
 }
