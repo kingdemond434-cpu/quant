@@ -605397,6 +605397,104 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-21T17:12:30.944142+00:00"
+    },
+    {
+      "name": "XAUUSD.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=afternoon_stamp_hour=1",
+      "symbol": "XAUUSD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 1.9e-09,
+        "heat_earned": 0.0,
+        "joined": "joined on 'xauusd|clock_transition|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.53 at correlation +0.01 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-22T14:01:28+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "XAUUSD.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=afternoon_stamp_hour=1",
+      "sleeve_id": "d2218d4fb0dbe436134a",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 8,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "regime": "high_vol",
+        "session": "afternoon",
+        "stamp_hour": 1,
+        "timeframe": "M30"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.53 at correlation +0.01 to the held book",
+      "current_standby_reason_at": "2026-12-22T14:01:47+00:00",
+      "cell_id": "XAUUSD@M30.clock_transition.p=eb5770833f8bec7c",
+      "cert_key": "external.XAUUSD@M30.clock_transition.p=eb5770833f8bec7c",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "CHFJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0",
+      "symbol": "CHFJPY",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 1.9e-09,
+        "heat_earned": 0.0,
+        "joined": "joined on 'chfjpy|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.01 at correlation +0.06 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-22T14:01:37+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "CHFJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "c72b6d3aeaae96874513",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "neg",
+          [
+            "sum",
+            [
+              "abs",
+              "spread"
+            ],
+            8
+          ]
+        ],
+        "hold_bars": 4,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "london_am",
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 2.01 at correlation +0.06 to the held book",
+      "current_standby_reason_at": "2026-12-22T14:01:47+00:00",
+      "cell_id": "CHFJPY@M15.formula.p=0e7eb8570a65443e",
+      "cert_key": "external.CHFJPY@M15.formula.p=0e7eb8570a65443e",
+      "cell_id_how": "forward clock key"
     }
   ]
 }

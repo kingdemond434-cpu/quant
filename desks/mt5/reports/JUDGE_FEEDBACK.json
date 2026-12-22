@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22T10:32:07+00:00",
+ "generated_utc": "2026-12-22T13:16:12+00:00",
  "inputs": {
   "compiler": "READ",
   "judge_reach": "READ",
@@ -9,15 +9,18 @@
  "rule": "deterministic aggregates per generator; no cell, metric or held-out gate is named (Tier S layer 4); generators only read the block",
  "seats": {
   "deepseek": {
-   "block": "WHAT BECAME OF YOUR EARLIER PROPOSALS (aggregate counts from this desk's records):\n- 75% of judged cells: the rule never built or never fired (missing data, unbuildable settings).\n- 25% of judged cells: the instrument is exotic / not tradable here.\n- So: name instruments the desk trades and settings the rule library reads.\n- 0 of your cells survived every test so far.",
+   "block": "WHAT BECAME OF YOUR EARLIER PROPOSALS (aggregate counts from this desk's records):\n- 84 compiled rows, 69 carried an exact testable rule.\n- 13 not testable: only the rule's defaults were given: state the settings that differ.\n- 2 not testable: the rule was prose only: state settings as name=value.\n- 75% of judged cells: the rule never built or never fired (missing data, unbuildable settings).\n- 25% of judged cells: the instrument is exotic / not tradable here.\n- So: name instruments the desk trades and settings the rule library reads.\n- 0 of your cells survived every test so far.",
    "summary": {
-    "compiled_rows": 0,
+    "compiled_rows": 84,
     "died_of": {
      "DEAD_DATA": 3,
      "EXOTIC_UNIVERSE": 1
     },
     "judged": 148,
-    "not_testable": {},
+    "not_testable": {
+     "DEFAULTS_ONLY": 13,
+     "PROSE_ONLY": 2
+    },
     "producer_keys": [
      "deepseek",
      "deepseek_cycle",
@@ -25,7 +28,7 @@
     ],
     "reach": "REACHING",
     "survived": 0,
-    "testable_rows": 0
+    "testable_rows": 69
    }
   },
   "kimi_hunt": {
