@@ -135105,7 +135105,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T13:56:21+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -135148,7 +135148,9 @@
       "cell_id": "CADCHF@M15.clock_transition.p=24c9010548429def",
       "cert_key": "external.CADCHF@M15.clock_transition.p=24c9010548429def",
       "cell_id_how": "forward clock key",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:27:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1' (n=5, cum R 1.7781), which stands as this record's one probe candidate"
     },
     {
       "name": "CADCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1",
@@ -170057,7 +170059,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-07T13:12:58+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -170099,7 +170101,9 @@
       "cell_id": "CADCHF@M15.clock_transition.p=a36bbc8675037d95",
       "cert_key": "external.CADCHF@M15.clock_transition.p=a36bbc8675037d95",
       "cell_id_how": "forward clock key",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:27:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1' (n=5, cum R 1.7781), which stands as this record's one probe candidate"
     },
     {
       "name": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -311967,7 +311971,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T05:02:08+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -311997,7 +312001,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:27:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1' (n=11, cum R 2.4117), which stands as this record's one probe candidate"
     },
     {
       "name": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=16_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
@@ -372961,7 +372967,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T14:01:27+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -372991,7 +372997,9 @@
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
       "canonical_identity": "cadchf|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:27:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1' (n=8, cum R 2.3363), which stands as this record's one probe candidate"
     },
     {
       "name": "AUDNZD.overnight_gap_decay.asia@M30#gap_atr=1.0_regime=high_vol_ttl_bars=2",
@@ -375105,7 +375113,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T14:01:49+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -375134,7 +375142,9 @@
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
       "canonical_identity": "cadchf|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:27:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=18, cum R 4.5936), which stands as this record's one probe candidate"
     },
     {
       "name": "CADCHF.clock_transition.asia@M15#hold_bars=4096_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1",
@@ -375363,7 +375373,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T14:01:52+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -375392,7 +375402,9 @@
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
       "canonical_identity": "cadchf|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:27:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=18, cum R 4.5936), which stands as this record's one probe candidate"
     },
     {
       "name": "EURAUD.clock_transition.asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1",
@@ -378378,7 +378390,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T20:56:39+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -378408,7 +378420,9 @@
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
       "canonical_identity": "cadchf|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:24:37+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1' (n=8, cum R 2.3363), which stands as this record's one probe candidate"
     },
     {
       "name": "CADCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=afternoon_stamp_hour=1",
@@ -378661,7 +378675,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T20:56:42+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -378691,7 +378705,9 @@
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
       "canonical_identity": "cadchf|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:24:37+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1' (n=11, cum R 2.4117), which stands as this record's one probe candidate"
     },
     {
       "name": "CADCHF.clock_transition.asia@M15#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -379059,7 +379075,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T21:01:26+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -379089,7 +379105,9 @@
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
       "canonical_identity": "cadchf|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:27:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1' (n=8, cum R 2.3363), which stands as this record's one probe candidate"
     },
     {
       "name": "CADCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
@@ -379106,7 +379124,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T21:01:26+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -379136,7 +379154,9 @@
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
       "canonical_identity": "cadchf|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:27:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1' (n=8, cum R 2.3363), which stands as this record's one probe candidate"
     },
     {
       "name": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=4_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -379343,7 +379363,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T21:01:35+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -379373,7 +379393,9 @@
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
       "canonical_identity": "cadchf|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:27:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1' (n=17, cum R 1.7729), which stands as this record's one probe candidate"
     },
     {
       "name": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -379456,7 +379478,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T21:01:36+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -379486,7 +379508,9 @@
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
       "canonical_identity": "cadchf|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:27:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1' (n=8, cum R 2.4124), which stands as this record's one probe candidate"
     },
     {
       "name": "CADCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=afternoon_stamp_hour=1",
@@ -379550,7 +379574,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T21:01:38+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -379580,7 +379604,9 @@
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
       "canonical_identity": "cadchf|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:27:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1' (n=11, cum R 2.4117), which stands as this record's one probe candidate"
     },
     {
       "name": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -380348,7 +380374,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T21:01:44+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -380378,7 +380404,9 @@
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
       "canonical_identity": "cadchf|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:27:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1' (n=8, cum R 2.3363), which stands as this record's one probe candidate"
     },
     {
       "name": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=12_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -380576,7 +380604,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T21:01:46+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -380605,7 +380633,9 @@
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
       "canonical_identity": "cadchf|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:27:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=18, cum R 4.5936), which stands as this record's one probe candidate"
     },
     {
       "name": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=48_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -380689,7 +380719,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T21:01:48+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -380719,7 +380749,9 @@
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
       "canonical_identity": "cadchf|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:27:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1' (n=8, cum R 2.4124), which stands as this record's one probe candidate"
     },
     {
       "name": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -381169,7 +381201,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T21:01:52+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -381199,7 +381231,9 @@
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
       "canonical_identity": "cadchf|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:27:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1' (n=17, cum R 1.7729), which stands as this record's one probe candidate"
     },
     {
       "name": "CADCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_side=1_stamp_hour=1",
@@ -381216,7 +381250,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T21:01:53+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -381247,7 +381281,9 @@
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
       "canonical_identity": "cadchf|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:27:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1' (n=8, cum R 2.4124), which stands as this record's one probe candidate"
     },
     {
       "name": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -381524,7 +381560,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T21:01:55+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -381554,7 +381590,9 @@
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
       "canonical_identity": "cadchf|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:27:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1' (n=17, cum R 1.7729), which stands as this record's one probe candidate"
     },
     {
       "name": "CADCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1",
@@ -381571,7 +381609,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T21:01:56+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -381601,7 +381639,9 @@
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
       "canonical_identity": "cadchf|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:27:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1' (n=8, cum R 2.4124), which stands as this record's one probe candidate"
     },
     {
       "name": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -382238,7 +382278,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T21:02:01+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -382267,7 +382307,9 @@
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
       "canonical_identity": "cadchf|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:27:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=18, cum R 4.5936), which stands as this record's one probe candidate"
     },
     {
       "name": "CADCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1",
@@ -382331,7 +382373,7 @@
         "joined": "joined on 'cadchf|clock_transition|asia'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T21:02:02+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -382361,7 +382403,9 @@
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
       "canonical_identity": "cadchf|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_refused_zero_heat"
+      "excluded_at": "2026-12-22T13:27:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1' (n=11, cum R 2.4117), which stands as this record's one probe candidate"
     },
     {
       "name": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=16_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -605023,7 +605067,9 @@
       "current_standby_reason_at": "2026-12-22T13:17:22+00:00",
       "cell_id": "NZDJPY@M15.formula.p=1801c055584fc06e",
       "cert_key": "external.NZDJPY@M15.formula.p=1801c055584fc06e",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-21T17:12:30.944142+00:00"
     },
     {
       "name": "NZDJPY.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1",
@@ -605065,7 +605111,9 @@
       "current_standby_reason_at": "2026-12-22T13:17:22+00:00",
       "cell_id": "NZDJPY@M30.clock_transition.p=183af88cec5b08e4",
       "cert_key": "external.NZDJPY@M30.clock_transition.p=183af88cec5b08e4",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-21T17:12:30.944142+00:00"
     },
     {
       "name": "NZDJPY.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
@@ -605107,7 +605155,9 @@
       "current_standby_reason_at": "2026-12-22T13:17:22+00:00",
       "cell_id": "NZDJPY@M30.clock_transition.p=3321693debb61231",
       "cert_key": "external.NZDJPY@M30.clock_transition.p=3321693debb61231",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-21T17:12:30.944142+00:00"
     },
     {
       "name": "NZDJPY.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1",
@@ -605150,6 +605200,198 @@
       "current_standby_reason_at": "2026-12-22T13:17:22+00:00",
       "cell_id": "NZDJPY@M30.clock_transition.p=af489c0f9c61989e",
       "cert_key": "external.NZDJPY@M30.clock_transition.p=af489c0f9c61989e",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-21T17:12:30.944142+00:00"
+    },
+    {
+      "name": "CADCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=london_am_stamp_hour=1",
+      "symbol": "CADCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 1.9e-09,
+        "heat_earned": 0.0,
+        "joined": "joined on 'cadchf|clock_transition|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-22T13:24:08+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "CADCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=london_am_stamp_hour=1",
+      "sleeve_id": "a98c7cfcdb6a89184fd2",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 1,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "regime": "high_vol",
+        "session": "london_am",
+        "stamp_hour": 1,
+        "timeframe": "M15"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book",
+      "current_standby_reason_at": "2026-12-22T13:24:38+00:00",
+      "cell_id": "CADCHF@M15.clock_transition.p=9b732eb8639de67c",
+      "cert_key": "external.CADCHF@M15.clock_transition.p=9b732eb8639de67c",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-21T17:12:30.944142+00:00"
+    },
+    {
+      "name": "CADCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "symbol": "CADCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 1.9e-09,
+        "heat_earned": 0.0,
+        "joined": "joined on 'cadchf|clock_transition|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-22T13:26:59+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "CADCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+      "sleeve_id": "e3519130c24bd375f833",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 4,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "stamp_hour": 1,
+        "timeframe": "M15"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 9.23 at correlation +0.67 to the held book",
+      "current_standby_reason_at": "2026-12-22T13:27:17+00:00",
+      "cell_id": "CADCHF@M15.clock_transition.p=f8ba88a02f89665b",
+      "cert_key": "external.CADCHF@M15.clock_transition.p=f8ba88a02f89665b",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-21T17:12:30.944142+00:00"
+    },
+    {
+      "name": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=16_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
+      "symbol": "CADCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 1.9e-09,
+        "heat_earned": 0.0,
+        "joined": "joined on 'cadchf|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 8.56 at correlation +0.66 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-22T13:31:28+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=16_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "b86922a303c51a56e08d",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "delay",
+          [
+            "decay",
+            "spread",
+            3
+          ],
+          3
+        ],
+        "hold_bars": 16,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "london_am",
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 8.56 at correlation +0.66 to the held book",
+      "current_standby_reason_at": "2026-12-22T13:31:43+00:00",
+      "cell_id": "CADCHF@M15.formula.p=cf324ff2e6a61a6e",
+      "cert_key": "external.CADCHF@M15.formula.p=cf324ff2e6a61a6e",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
+      "symbol": "CADCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": 1.9e-09,
+        "heat_earned": 0.0,
+        "joined": "joined on 'cadchf|formula|asia'",
+        "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 8.56 at correlation +0.66 to the held book"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-22T13:31:33+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "d6fecd9f6d05dc4655d6",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "delay",
+          "spread",
+          3
+        ],
+        "hold_bars": 32,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "afternoon",
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market",
+      "standby_class": "allocator_refused_zero_heat",
+      "current_standby_reason": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 8.56 at correlation +0.66 to the held book",
+      "current_standby_reason_at": "2026-12-22T13:31:43+00:00",
+      "cell_id": "CADCHF@M15.formula.p=54bc34a7b2b6ebf2",
+      "cert_key": "external.CADCHF@M15.formula.p=54bc34a7b2b6ebf2",
       "cell_id_how": "forward clock key"
     }
   ]
