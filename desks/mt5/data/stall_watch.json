@@ -1,86 +1,85 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "STACKED moat_silver: killed duplicate pid 15720 (kept oldest 27856)",
-                    "STACKED moat_silver: killed duplicate pid 27492 (kept oldest 27856)",
-                    "FAILING MT5-MoatSilver: last result -1, but its work is ALREADY RUNNING -- not re-run (a stale result is not an idle task)",
+                    "FAILING MT5-MoatSilver: last result -1 twice in a row -- re-run",
                     "TASK CENSUS UNMEASURED: MT5-Gauntlet could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-MoatRecorder could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Hourly could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-Universe could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 800.7h old -- delivery is broken, the desk is not idle | unpushed local commits: 3907 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-22T14:39:06.9098998+01:00 SKIP report desks/mt5/reports/CERTIFICATE_CLOCK_LAW.json: 15,791,284 bytes exceeds the 4,194,304-byte cap for this wire",
-                    "STATE FLOW PAGED: BOX STATE METER SILENT (verdict changed; delivered 1 of  armed)",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 2.1h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 802.8h old -- delivery is broken, the desk is not idle",
-                    "FEED LAG: 21 CLOCKED symbol(s) \u003e6h stale: AUDNZD,AUDUSD,BTCUSD,CADJPY,CHFJPY,EURAUD,EURCAD,EURCHF,EURGBP,EURUSD,GBPCAD,GBPCHF,GBPNZD,GBPUSD,NAS100,USDCAD,USDCHF,XAGEUR,XAGUSD,XAUEUR,XAUUSD",
-                    "FEED LAG fixer: re-selected 21 symbol(s) in MarketWatch"
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 2.5h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 803.2h old -- delivery is broken, the desk is not idle",
+                    "FEED LAG: 20 CLOCKED symbol(s) \u003e6h stale: AUDUSD,BTCUSD,CADJPY,CHFJPY,EURAUD,EURCAD,EURCHF,EURGBP,EURUSD,GBPCAD,GBPCHF,GBPNZD,GBPUSD,NAS100,USDCAD,USDCHF,XAGEUR,XAGUSD,XAUEUR,XAUUSD",
+                    "FEED LAG fixer: re-selected 20 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "shadow_cycle.tree2.33576":  {
-                                                   "cpu":  148.859375,
-                                                   "at":  "2026-12-22T16:50:11.5260642+01:00"
-                                               },
-                  "external_gauntlet.tree2.30520":  {
-                                                        "cpu":  909.015625,
-                                                        "at":  "2026-12-22T16:50:11.5260642+01:00"
+                  "external_gauntlet.tree2.37740":  {
+                                                        "cpu":  326.625,
+                                                        "at":  "2026-12-22T17:20:48.1534680+01:00"
                                                     },
+                  "shadow_cycle.tree2.33576":  {
+                                                   "cpu":  166.78125,
+                                                   "at":  "2026-12-22T17:20:48.1534680+01:00"
+                                               },
                   "qquant_gates.tree2.36416":  {
-                                                   "cpu":  946.390625,
-                                                   "at":  "2026-12-22T16:50:11.5260642+01:00"
+                                                   "cpu":  201.359375,
+                                                   "at":  "2026-12-22T17:20:48.1534680+01:00"
                                                },
                   "fail.MT5-MoatSilver":  {
                                               "cpu":  -1,
-                                              "at":  "2026-12-22T16:50:11.5260642+01:00"
+                                              "at":  "2026-12-22T17:20:48.1534680+01:00"
                                           }
               },
     "alerts_line":  null,
-    "free_gb":  242.4,
+    "free_gb":  236.2,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  31220,
+                   "free_phys_mb":  39536,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
                                           "pid":  12588,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  13092,
-                                          "rss_mb":  7465
+                                          "commit_mb":  13089,
+                                          "rss_mb":  7462
                                       },
                                       {
-                                          "pid":  26124,
+                                          "pid":  27872,
+                                          "name":  "warm_gauntlet_cache.py",
+                                          "commit_mb":  8659,
+                                          "rss_mb":  7509
+                                      },
+                                      {
+                                          "pid":  10132,
+                                          "name":  "merge_hypotheses.py",
+                                          "commit_mb":  5173,
+                                          "rss_mb":  4743
+                                      },
+                                      {
+                                          "pid":  13640,
                                           "name":  "session_variant_remap.py",
-                                          "commit_mb":  6433,
-                                          "rss_mb":  5232
+                                          "commit_mb":  3497,
+                                          "rss_mb":  2969
                                       },
                                       {
-                                          "pid":  4316,
-                                          "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  6085,
-                                          "rss_mb":  5812
-                                      },
-                                      {
-                                          "pid":  432,
+                                          "pid":  27092,
                                           "name":  "python.exe",
-                                          "commit_mb":  2817,
-                                          "rss_mb":  1454
+                                          "commit_mb":  2464,
+                                          "rss_mb":  1245
                                       },
                                       {
-                                          "pid":  13528,
+                                          "pid":  33784,
                                           "name":  "python.exe",
-                                          "commit_mb":  2712,
-                                          "rss_mb":  1505
-                                      },
-                                      {
-                                          "pid":  19072,
-                                          "name":  "python.exe",
-                                          "commit_mb":  2698,
-                                          "rss_mb":  1356
+                                          "commit_mb":  2446,
+                                          "rss_mb":  1088
                                       }
                                   ],
-                   "free_commit_mb":  87858
+                   "free_commit_mb":  80027
                },
     "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-22T15:57:56.0330790Z"
+    "checked_at":  "2026-12-22T16:23:41.1651963Z"
 }

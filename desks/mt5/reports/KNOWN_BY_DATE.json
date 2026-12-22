@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22T11:23:22+00:00",
+ "generated_utc": "2026-12-22T16:34:06+00:00",
  "trees": [
   "desks/mt5/research",
   "desks/mt5/mt5desk",
@@ -30,7 +30,7 @@
   "wgc_goldhub",
   "xauusd_scalp_bars"
  ],
- "readers": 82,
+ "readers": 83,
  "routed": {
   "desks/mt5/research/alt_proxies.py": [
    "gdelt",
@@ -387,6 +387,9 @@
    }
   },
   "undeclared": {
+   "desks/mt5/research/instrument_coverage.py": [
+    "shfe_gold"
+   ],
    "desks/mt5/research/labs/scientists.py": [
     "fred_macro"
    ],
@@ -402,12 +405,12 @@
   ]
  },
  "accounting": {
-  "readers": 82,
+  "readers": 83,
   "joining": 22,
   "joining_routed": 22,
   "no_join_routed_in_code": 42,
   "no_join_declared": 15,
-  "undeclared": 3,
+  "undeclared": 4,
   "offenders": 0,
   "routed_or_declared": 79
  },
