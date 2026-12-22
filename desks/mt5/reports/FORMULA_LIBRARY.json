@@ -1,6 +1,6 @@
 {
  "source": "formula_library",
- "generated_at": "2026-12-22T17:35:59+00:00",
+ "generated_at": "2026-12-22T18:05:18+00:00",
  "dry_run": false,
  "budget_s": 480.0,
  "family": "formula",
@@ -706,28 +706,55 @@
   "id_rule": "fl_ + sha256(formula_key|symbol|timeframe|horizon)[:24]"
  },
  "pass": {
-  "scanned": 0,
-  "new": 0,
+  "scanned": 5,
+  "new": 5,
   "already_charged": 0,
   "unevaluable": 0,
-  "new_by_library": {},
+  "new_by_library": {
+   "gtja191": 4,
+   "alpha158": 1
+  },
   "unevaluable_by_reason": {},
-  "symbols_with_new_cells": [],
+  "symbols_with_new_cells": [
+   "CADJPY",
+   "COFARA",
+   "NZDJPY",
+   "US2000",
+   "XAGUSD"
+  ],
   "stop": "budget_spent",
   "cursor_from": "fl_2d4a92ae63519ecd1bc0e204",
-  "cursor_to": "fl_2d4a92ae63519ecd1bc0e204",
+  "cursor_to": "fl_2d4cb95ffad5ff59ab1f4990",
   "donate_chunk": 100,
-  "chunk_s": 1151.9,
+  "chunk_s": 1266.1,
   "rule": "every donated cell is charged as a trial once, through family_donation's per-family tests_run (post chart x session expansion); a cell already in its ledger is skipped, never re-offered and never charged twice"
  },
- "donation": {},
- "trials_charged": 0,
+ "donation": {
+  "offered": 5,
+  "already_charged": 0,
+  "incomplete": 0,
+  "tests_run_by_family": {
+   "formula": 5
+  },
+  "tests_run_total": 5,
+  "donated_by_family": {
+   "formula": 5
+  },
+  "donated_total": 5,
+  "refused_wrong_lane": {
+   "formula": 0
+  },
+  "files": [
+   "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\formula_library\\discoveries_20261222_1823_formula.json"
+  ]
+ },
+ "trials_charged": 5,
  "charged_by_library": {
   "alpha101": 789,
-  "alpha158": 4359,
-  "gtja191": 3646
+  "alpha158": 4360,
+  "gtja191": 3650
  },
- "seconds": 768.3,
+ "seconds": 1754.8,
  "volume_proxy": "every formula reading VOLUME/$volume reads the broker's TICK count (Fusion publishes no exchange volume); the cell's lineage carries volume_proxy='tick'",
  "live_yield": "UNMEASURED until the gauntlet judges the donated cells on the box's own bars"
 }

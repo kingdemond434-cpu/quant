@@ -63,7 +63,7 @@
    "unclassified_share": 0.1926
   },
   "commodities": {
-   "coverage_floor": 26.019,
+   "coverage_floor": 26.0667,
    "coverage_pct": 28.963,
    "live_coverage_pct": 8.228,
    "mass_atr": 9060.282,
@@ -311,7 +311,7 @@
    "unclassified_share": 0.1646
   },
   "forex_cross": {
-   "coverage_floor": 37.8837,
+   "coverage_floor": 37.9386,
    "coverage_pct": 42.154,
    "live_coverage_pct": 28.309,
    "mass_atr": 16025.197,
@@ -497,7 +497,7 @@
    "unclassified_share": 0.1721
   },
   "soft_commodity": {
-   "coverage_floor": 0.9711,
+   "coverage_floor": 0.972,
    "coverage_pct": 1.08,
    "live_coverage_pct": 0.0,
    "mass_atr": 6923.468,
@@ -705,7 +705,7 @@
    "unclassified_share": 0.2649
   },
   "ny": {
-   "coverage_floor": 3.843,
+   "coverage_floor": 3.8628,
    "coverage_pct": 4.292,
    "live_coverage_pct": 1.6,
    "mass_atr": 56148.821,
@@ -777,7 +777,7 @@
    "unclassified_share": 0.1432
   },
   "overlap": {
-   "coverage_floor": 16.1055,
+   "coverage_floor": 16.1478,
    "coverage_pct": 17.942,
    "live_coverage_pct": 9.372,
    "mass_atr": 23481.171,
@@ -1957,7 +1957,7 @@
   },
   "AUDCAD": {
    "class": "forex_cross",
-   "coverage_floor": 37.2969,
+   "coverage_floor": 37.5525,
    "coverage_pct": 41.725,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -1997,7 +1997,7 @@
   },
   "AUDCHF": {
    "class": "forex_cross",
-   "coverage_floor": 29.5983,
+   "coverage_floor": 30.3678,
    "coverage_pct": 33.742,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -3065,7 +3065,7 @@
   },
   "CADCHF": {
    "class": "forex_cross",
-   "coverage_floor": 42.5259,
+   "coverage_floor": 42.7239,
    "coverage_pct": 47.471,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -10995,7 +10995,7 @@
   },
   "USCOCOA": {
    "class": "soft_commodity",
-   "coverage_floor": 12.3723,
+   "coverage_floor": 12.4596,
    "coverage_pct": 13.844,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -11455,7 +11455,7 @@
    "event_measured_share": 0.0,
    "lane": "event",
    "live_coverage_pct": 0.0,
-   "mass_atr": 532.117,
+   "mass_atr": 532.116,
    "n_moves": 115,
    "stale": true,
    "status": "STALE",
@@ -12780,7 +12780,7 @@
  },
  "by_timeframe": {
   "D1": {
-   "coverage_floor": 2.007,
+   "coverage_floor": 2.0106,
    "coverage_pct": 2.234,
    "live_coverage_pct": 0.185,
    "mass_atr": 6275.304,
@@ -12842,7 +12842,7 @@
    "unclassified_share": 0.1836
   },
   "H1": {
-   "coverage_floor": 10.2384,
+   "coverage_floor": 10.2555,
    "coverage_pct": 11.395,
    "live_coverage_pct": 5.613,
    "mass_atr": 96484.101,
@@ -12904,7 +12904,7 @@
    "unclassified_share": 0.1565
   },
   "H4": {
-   "coverage_floor": 4.1976,
+   "coverage_floor": 4.2057,
    "coverage_pct": 4.673,
    "live_coverage_pct": 0.558,
    "mass_atr": 23117.086,
@@ -12968,7 +12968,7 @@
  },
  "by_type": {
   "breakout": {
-   "coverage_floor": 4.3533,
+   "coverage_floor": 4.3587,
    "coverage_pct": 4.843,
    "live_coverage_pct": 1.262,
    "mass_atr": 42177.825,
@@ -13062,7 +13062,7 @@
    "unclassified_share": 0.0
   },
   "gap": {
-   "coverage_floor": 1.0125,
+   "coverage_floor": 1.0143,
    "coverage_pct": 1.127,
    "live_coverage_pct": 0.488,
    "mass_atr": 3318.489,
@@ -13248,7 +13248,7 @@
    "unclassified_share": 0.0
   },
   "session_open_close": {
-   "coverage_floor": 17.1864,
+   "coverage_floor": 17.208,
    "coverage_pct": 19.12,
    "live_coverage_pct": 14.359,
    "mass_atr": 35335.385,
@@ -13387,7 +13387,7 @@
    "H4": 6
   }
  },
- "elapsed_s": 45.29,
+ "elapsed_s": 54.43,
  "gap_targets": {
   "classes": [
    {
@@ -14417,7 +14417,7 @@
   ],
   "rule": "hunt a GENERAL mechanism of this type on this symbol / class and timeframe; no move, date or price is given on purpose -- the judge and forward clocks decide, every trial is charged"
  },
- "generated_at": "2026-12-22T11:56:51+00:00",
+ "generated_at": "2026-12-22T18:32:09+00:00",
  "inputs": {
   "certificates": "READ",
   "family_map": "READ",
@@ -14493,8 +14493,8 @@
  "summary": {
   "deferred_by_budget": 0,
   "desk_coverage_pct": 9.703,
-  "n_edges": 30754,
-  "relabelled_this_pass": 570,
+  "n_edges": 26038,
+  "relabelled_this_pass": 0,
   "symbols_measured": 190,
   "symbols_set_aside": {
    "exotic": 58,
@@ -14503,31 +14503,31 @@
   "symbols_unmeasured": 3
  },
  "unmapped_families": {
-  "asia": 10,
-  "carry": 15,
-  "conditioning_model": 9,
+  "asia": 8,
+  "carry": 16,
+  "conditioning_model": 7,
   "dav_range_filter_adx": 1,
   "dav_supertrend_trail": 1,
   "dow_effect": 2,
-  "ensemble": 38,
-  "entry_conditioned": 733,
+  "ensemble": 37,
+  "entry_conditioned": 684,
   "exit_operated": 15,
   "exogenous_conditioner": 2,
-  "formula": 21148,
+  "formula": 17786,
   "gotobi_tokyo_fix": 2,
-  "joint_genome": 154,
+  "joint_genome": 143,
   "lead_lag": 9,
   "macro_conditional": 48,
-  "mass_screen_clock": 415,
+  "mass_screen_clock": 301,
   "mass_screen_cond": 29,
   "mass_screen_lead": 6,
   "mass_screen_thresh": 3,
   "neural_policy": 1,
-  "rule_builder": 8,
+  "rule_builder": 6,
   "session_exit_overlay": 1,
-  "spread_state": 64,
+  "spread_state": 59,
   "style_premia": 3,
-  "triangle": 38,
+  "triangle": 30,
   "turn_of_month": 5
  },
  "unmapped_on_purpose": {
