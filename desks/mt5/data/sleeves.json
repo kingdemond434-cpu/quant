@@ -132031,7 +132031,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T12:58:45+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -132072,9 +132072,11 @@
       "m20_probe_cap": 0.001154,
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "current_standby_reason_at": "2026-12-19T09:48:24+00:00"
+      "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_live",
+      "excluded_reason": "forward record identical to LIVE 'NZDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=4, cum R 0.9039, 2026-12-21 01:00:00+00:00 .. 2026-12-22 01:30:00+00:00): the same bet under a second name"
     },
     {
       "name": "NZDCAD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=8",
@@ -137931,7 +137933,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T15:05:38+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -137972,9 +137974,11 @@
       "m20_probe_cap": 0.001154,
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "current_standby_reason_at": "2026-12-19T09:48:24+00:00"
+      "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_live",
+      "excluded_reason": "forward record identical to LIVE 'NZDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=4, cum R 0.9039, 2026-12-21 01:00:00+00:00 .. 2026-12-22 01:30:00+00:00): the same bet under a second name"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
@@ -137991,7 +137995,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=1_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T15:05:41+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -138032,9 +138036,11 @@
       "m20_probe_cap": 0.001154,
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "current_standby_reason_at": "2026-12-19T09:48:24+00:00"
+      "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'NZDCAD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1' (n=4, cum R -0.9287), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -138169,7 +138175,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T15:05:51+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -138210,9 +138216,11 @@
       "m20_probe_cap": 0.001154,
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "current_standby_reason_at": "2026-12-19T09:48:24+00:00"
+      "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'NZDCAD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1' (n=4, cum R -0.9287), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
@@ -138407,7 +138415,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T15:06:09+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -138448,9 +138456,11 @@
       "m20_probe_cap": 0.001154,
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "current_standby_reason_at": "2026-12-19T09:48:24+00:00"
+      "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'NZDCAD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1' (n=4, cum R -0.9287), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -138467,7 +138477,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T15:06:12+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -138508,9 +138518,11 @@
       "m20_probe_cap": 0.001154,
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "current_standby_reason_at": "2026-12-19T09:48:24+00:00"
+      "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_live",
+      "excluded_reason": "forward record identical to LIVE 'NZDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=4, cum R 0.9039, 2026-12-21 01:00:00+00:00 .. 2026-12-22 01:30:00+00:00): the same bet under a second name"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -138527,7 +138539,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T15:06:19+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -138568,9 +138580,11 @@
       "m20_probe_cap": 0.001154,
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "current_standby_reason_at": "2026-12-19T09:48:24+00:00"
+      "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_live",
+      "excluded_reason": "forward record identical to LIVE 'NZDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=4, cum R 0.9039, 2026-12-21 01:00:00+00:00 .. 2026-12-22 01:30:00+00:00): the same bet under a second name"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -138587,7 +138601,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T15:06:28+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -138628,9 +138642,11 @@
       "m20_probe_cap": 0.001154,
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "current_standby_reason_at": "2026-12-19T09:48:24+00:00"
+      "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_live",
+      "excluded_reason": "forward record identical to LIVE 'NZDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=4, cum R 0.9039, 2026-12-21 01:00:00+00:00 .. 2026-12-22 01:30:00+00:00): the same bet under a second name"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -139181,7 +139197,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T15:06:48+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -139223,9 +139239,11 @@
       "m20_probe_cap": 0.0,
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "current_standby_reason_at": "2026-12-19T09:48:24+00:00"
+      "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_live",
+      "excluded_reason": "forward record identical to LIVE 'NZDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=4, cum R 0.9039, 2026-12-21 01:00:00+00:00 .. 2026-12-22 01:30:00+00:00): the same bet under a second name"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
@@ -139428,7 +139446,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T15:29:08+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -139469,9 +139487,11 @@
       "m20_probe_cap": 0.001154,
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "current_standby_reason_at": "2026-12-19T09:48:24+00:00"
+      "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_live",
+      "excluded_reason": "forward record identical to LIVE 'NZDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=4, cum R 0.9039, 2026-12-21 01:00:00+00:00 .. 2026-12-22 01:30:00+00:00): the same bet under a second name"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
@@ -139488,7 +139508,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T15:29:09+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -139529,9 +139549,11 @@
       "m20_probe_cap": 0.001154,
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "current_standby_reason_at": "2026-12-19T09:48:24+00:00"
+      "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'NZDCAD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1' (n=4, cum R -0.9287), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1",
@@ -139736,7 +139758,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-06T15:29:17+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -139777,9 +139799,11 @@
       "m20_probe_cap": 0.001154,
       "demoted_at": "2026-12-17T02:46:16+00:00",
       "demote_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'joint_genome', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "standby_class": "allocator_zero",
       "current_standby_reason": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it.",
-      "current_standby_reason_at": "2026-12-19T09:48:24+00:00"
+      "current_standby_reason_at": "2026-12-19T09:48:24+00:00",
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'NZDCAD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1' (n=4, cum R -0.9287), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -315347,7 +315371,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T05:11:21+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -315377,7 +315401,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-22T11:06:34+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'NZDCAD.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1' (n=8, cum R 0.7298), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1",
@@ -316144,7 +316170,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T05:11:27+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -316174,7 +316200,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'NZDCAD.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1' (n=9, cum R 3.7835), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
@@ -316191,7 +316219,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T05:11:27+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -316221,7 +316249,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'NZDCAD.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1' (n=8, cum R 0.7298), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=12_norm=240_regime=low_vol_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -316295,7 +316325,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T05:11:28+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -316325,7 +316355,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'NZDCAD.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1' (n=9, cum R 3.7835), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
@@ -316685,7 +316717,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T05:11:30+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -316715,7 +316747,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'NZDCAD.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1' (n=8, cum R 0.7298), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1",
@@ -316778,7 +316812,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T05:11:31+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -316807,7 +316841,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'NZDCAD.clock_transition.asia@M15#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=17, cum R 4.5133), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
@@ -316871,7 +316907,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T05:11:32+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -316901,7 +316937,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'NZDCAD.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1' (n=9, cum R 3.7835), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=8_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -317017,7 +317055,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T05:11:33+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -317047,7 +317085,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'NZDCAD.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1' (n=8, cum R 0.7298), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=16_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -317168,7 +317208,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=4096_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T05:11:35+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -317197,7 +317237,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'NZDCAD.clock_transition.asia@M15#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=17, cum R 4.5133), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
@@ -317214,7 +317256,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T05:11:35+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -317244,7 +317286,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'NZDCAD.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1' (n=9, cum R 3.7835), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -317261,7 +317305,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T05:11:35+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -317290,7 +317334,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'NZDCAD.clock_transition.asia@M15#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=17, cum R 4.5133), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1",
@@ -317550,7 +317596,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T05:11:38+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -317579,7 +317625,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'NZDCAD.clock_transition.asia@M15#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=17, cum R 4.5133), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.clock_transition.asia@M15#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_stamp_hour=1",
@@ -317695,7 +317743,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T05:11:39+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -317725,7 +317773,9 @@
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
       "admit_streak": 0,
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-22T11:06:34+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'NZDCAD.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1' (n=9, cum R 3.7835), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=afternoon_stop_atr=2.5_thr=0.0_weekday=1",
@@ -353706,7 +353756,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T10:46:57+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -353736,7 +353786,9 @@
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
       "canonical_identity": "nzdcad|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'NZDCAD.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1' (n=8, cum R 0.7298), which stands as this record's one probe candidate"
     },
     {
       "name": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=16_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -373802,7 +373854,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1' (zeroed by this solve)",
         "why": "standby on the current reading -- the current solve gives this sleeve no heat: its posterior edge, uncertainty, conditional state and covariance with the rest of the book make zero the log-optimal allocation right now. NOT retired -- its row, clock and certificate stand, and the next solve that wants it funds it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T14:01:37+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -373832,7 +373884,9 @@
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
       "canonical_identity": "nzdcad|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "allocator_zero"
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'NZDCAD.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1' (n=8, cum R 0.7298), which stands as this record's one probe candidate"
     },
     {
       "name": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=12_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -451985,7 +452039,7 @@
         "joined": "joined on 'nzdcad.clock_transition.asia@m15#hold_bars=4096_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1'",
         "why": "standby on the current reading -- refused: the optimiser gives it 0.0000% heat at equal total heat, so the book does not want it at any size -- standalone Sharpe 4.19 at correlation +0.32 to the held book"
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-15T07:27:10+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -452013,9 +452067,11 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-21T17:12:30.944142+00:00",
-      "standby_class": "allocator_refused_zero_heat",
       "canonical_identity": "nzdcad|clock_transition|asia",
-      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join"
+      "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
+      "excluded_at": "2026-12-22T11:11:45+00:00",
+      "excluded_class": "duplicate_of_live",
+      "excluded_reason": "forward record identical to LIVE 'NZDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' (n=4, cum R 0.9039, 2026-12-21 01:00:00+00:00 .. 2026-12-22 01:30:00+00:00): the same bet under a second name"
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -604067,6 +604123,245 @@
       "current_standby_reason_at": "2026-12-22T10:52:28+00:00",
       "cell_id": "NZDCHF@M15.clock_transition.p=d19708f1c851419e",
       "cert_key": "external.NZDCHF@M15.clock_transition.p=d19708f1c851419e",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-21T17:12:30.944142+00:00"
+    },
+    {
+      "name": "NZDCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
+      "symbol": "NZDCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": 0.0,
+        "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'ensemble', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-22T11:06:21+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
+      "sleeve_id": "6f8da3cb46b9a6fc5667",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 1,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "session": "london_am",
+        "stamp_hour": 1,
+        "timeframe": "M15"
+      },
+      "exec": "family_market",
+      "standby_class": "unpriced_mechanism",
+      "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'ensemble', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
+      "current_standby_reason_at": "2026-12-22T11:06:35+00:00",
+      "cell_id": "NZDCAD@M15.clock_transition.p=f153f46cc4a1b254",
+      "cert_key": "external.NZDCAD@M15.clock_transition.p=f153f46cc4a1b254",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-21T17:12:30.944142+00:00"
+    },
+    {
+      "name": "NZDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1",
+      "symbol": "NZDCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": 0.0,
+        "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'ensemble', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-22T11:11:28+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1",
+      "sleeve_id": "249ce4905510e36e2931",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 8,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "regime": "low_vol",
+        "session": "london_am",
+        "stamp_hour": 1,
+        "timeframe": "M15"
+      },
+      "exec": "family_market",
+      "standby_class": "unpriced_mechanism",
+      "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'ensemble', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
+      "current_standby_reason_at": "2026-12-22T11:11:46+00:00",
+      "cell_id": "NZDCAD@M15.clock_transition.p=74615962e45d982d",
+      "cert_key": "external.NZDCAD@M15.clock_transition.p=74615962e45d982d",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-21T17:12:30.944142+00:00"
+    },
+    {
+      "name": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=16_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
+      "symbol": "NZDCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": 0.0,
+        "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'ensemble', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-22T11:11:29+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=16_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "d9764ce6a658c480f214",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "delay",
+          [
+            "decay",
+            "spread",
+            3
+          ],
+          3
+        ],
+        "hold_bars": 16,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "afternoon",
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market",
+      "standby_class": "unpriced_mechanism",
+      "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'ensemble', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
+      "current_standby_reason_at": "2026-12-22T11:11:46+00:00",
+      "cell_id": "NZDCAD@M15.formula.p=560fa8983ffe824b",
+      "cert_key": "external.NZDCAD@M15.formula.p=560fa8983ffe824b",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-21T17:12:30.944142+00:00"
+    },
+    {
+      "name": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
+      "symbol": "NZDCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": 0.0,
+        "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'ensemble', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-22T11:11:31+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "2eaf64dd84b5ee48311a",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "delay",
+          "spread",
+          3
+        ],
+        "hold_bars": 32,
+        "norm": 240,
+        "rr": 1.5,
+        "session": "ny_open",
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "timeframe": "M15"
+      },
+      "exec": "family_market",
+      "standby_class": "unpriced_mechanism",
+      "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'ensemble', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
+      "current_standby_reason_at": "2026-12-22T11:11:46+00:00",
+      "cell_id": "NZDCAD@M15.formula.p=6f4843b676c13c81",
+      "cert_key": "external.NZDCAD@M15.formula.p=6f4843b676c13c81",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-21T17:12:30.944142+00:00"
+    },
+    {
+      "name": "NZDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
+      "symbol": "NZDCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": 0.0,
+        "joined": "joined on 'nzdcad|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'ensemble', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-22T11:11:33+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "NZDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
+      "sleeve_id": "5f607f7f84a123788f5a",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 8,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "session": "ny_open",
+        "stamp_hour": 1,
+        "timeframe": "M15"
+      },
+      "exec": "family_market",
+      "standby_class": "unpriced_mechanism",
+      "current_standby_reason": "standby on the current reading -- the only allocator row on 'nzdcad|asia' prices 'ensemble', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
+      "current_standby_reason_at": "2026-12-22T11:11:46+00:00",
+      "cell_id": "NZDCAD@M15.clock_transition.p=0241ab2b053a6cc8",
+      "cert_key": "external.NZDCAD@M15.clock_transition.p=0241ab2b053a6cc8",
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-21T17:12:30.944142+00:00"
