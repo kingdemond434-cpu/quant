@@ -12,7 +12,7 @@
  "consecutive_hangs": 0,
  "sweep_started_utc": "2026-12-22T10:27:21+00:00",
  "hang_limit_s": 64800.0,
- "heartbeat_utc": "2026-12-22T11:35:48+00:00",
+ "heartbeat_utc": "2026-12-22T11:50:06+00:00",
  "sweep_phase": {
   "pid": 13960,
   "sweep_started_utc": "2026-12-22T10:27:50+00:00",
@@ -34,42 +34,42 @@
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 357,
+     "samples": 433,
      "top": [
       {
        "stack": "__init__.py:unlink:1047 < external_gauntlet.py:_bounded_cache_prune:2822 < external_gauntlet.py:main:4800 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
        "n": 36,
-       "share": 0.101
+       "share": 0.083
       },
       {
        "stack": "external_gauntlet.py:refill:4538 < external_gauntlet.py:iter_json_array:4572 < external_gauntlet.py:main:4727 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
        "n": 17,
-       "share": 0.048
+       "share": 0.039
       },
       {
        "stack": "decoder.py:raw_decode:361 < external_gauntlet.py:iter_json_array:4568 < external_gauntlet.py:main:4672 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
        "n": 16,
-       "share": 0.045
+       "share": 0.037
       },
       {
        "stack": "external_gauntlet.py:refill:4538 < external_gauntlet.py:iter_json_array:4572 < external_gauntlet.py:main:4672 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
        "n": 16,
-       "share": 0.045
+       "share": 0.037
       },
       {
        "stack": "decoder.py:raw_decode:361 < external_gauntlet.py:iter_json_array:4568 < external_gauntlet.py:main:4727 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
        "n": 15,
-       "share": 0.042
+       "share": 0.035
       }
      ],
      "process": {
-      "cpu_s": 1280.4,
-      "page_faults": 50148632.0,
-      "read_bytes": 23984101816.0,
-      "write_bytes": 102403030.0,
-      "sampled_s": 3560.0,
-      "rss_mb_max": 10540.4,
-      "cpu_share_of_wall": 0.36
+      "cpu_s": 1786.4,
+      "page_faults": 51481739.0,
+      "read_bytes": 24164403699.0,
+      "write_bytes": 102643477.0,
+      "sampled_s": 4320.0,
+      "rss_mb_max": 11293.5,
+      "cpu_share_of_wall": 0.414
      }
     }
    }
@@ -79,6 +79,6 @@
    "unique_cells": 3675373,
    "gate0_advance": 3675315
   },
-  "plan_last_marker": "CACHE PRUNE: removed 84110 of 576934 examined in 418.1s (budget 600s, complete)"
+  "plan_last_marker": "  breadth: 61 chart x session bucket(s) judged so far; least covered ('D1', 'overlap') (2), most ('H1', 'all') (159439)"
  }
 }
