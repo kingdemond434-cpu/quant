@@ -1,14 +1,119 @@
 {
- "at": "2026-12-22T13:31:37.673297+00:00",
+ "at": "2026-12-22T13:36:31.150949+00:00",
  "partial": true,
- "phase": "panels",
+ "phase": "donated",
  "dry_run": false,
- "elapsed_s": 291.76,
+ "elapsed_s": 585.24,
  "objects": {
-  "admitted": 0
+  "admitted": 35
  },
  "donation": {
-  "status": "NOT_YET: the pass is past its panels"
+  "donated": 0,
+  "path": null,
+  "refused_untradeable": 18,
+  "refusal_classes": {
+   "NON_BAR_SERIES": 10,
+   "CONSTANT_LEAF": 4,
+   "NO_TRADE_OPERATOR": 4
+  },
+  "offered_rows": 0,
+  "refusals": [
+   {
+    "object_id": "math_cbd1d6425e78f62bc982",
+    "canonical": "rstd(column_field, 48)",
+    "why": "reads column_field, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_8979928958d8d9f811de",
+    "canonical": "z(column_field, 48)",
+    "why": "reads column_field, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_ef40abf7185ff203c165",
+    "canonical": "((-0.14 * z(ret, 24)) + (-1 * z(activity, 24)))",
+    "why": "a leaf is a constant the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_8e6892894dc6c7469f35",
+    "canonical": "z(conserved_quantity, 48)",
+    "why": "reads conserved_quantity, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_76aefa59f55d8eebae27",
+    "canonical": "z(((-0.14 * z(ret, 24)) + (-1 * z(activity, 24))), 48)",
+    "why": "a leaf is a constant the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_0627846927162cf9d65b",
+    "canonical": "((-0.14 * z(range, 24)) + z(activity, 24))",
+    "why": "a leaf is a constant the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_ebb4dedc1908cf3ee6e1",
+    "canonical": "z(((-0.14 * z(range, 24)) + z(activity, 24)), 48)",
+    "why": "a leaf is a constant the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_b899ce9709b68dd8b6a1",
+    "canonical": "gt(abs(z(ret, 24)), 2)",
+    "why": "uses gt, which libs/research/alpha_grammar has no operator for"
+   },
+   {
+    "object_id": "math_bdaf78f153fd7fc9d1fa",
+    "canonical": "(gt(abs(z(ret, 24)), 2) * sign(ret))",
+    "why": "uses gt, which libs/research/alpha_grammar has no operator for"
+   },
+   {
+    "object_id": "math_c18e61050cbc544e724b",
+    "canonical": "(gt(abs(z(ret, 24)), 2) * sign(ret))",
+    "why": "uses gt, which libs/research/alpha_grammar has no operator for"
+   },
+   {
+    "object_id": "math_2e12cbc2032bbd23b27e",
+    "canonical": "(gt(abs(z(ret, 24)), 2) * sign(ret))",
+    "why": "uses gt, which libs/research/alpha_grammar has no operator for"
+   },
+   {
+    "object_id": "math_d68979038a5a77e8bfac",
+    "canonical": "z(eigenmode_1, 48)",
+    "why": "reads eigenmode_1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_20b15d70df1fdf50f83f",
+    "canonical": "z(eigenmode_1, 48)",
+    "why": "reads eigenmode_1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_fda2169a150f71e89f33",
+    "canonical": "rstd(eigenmode_1, 48)",
+    "why": "reads eigenmode_1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_ac235dc85c45296a5ce5",
+    "canonical": "z(eigenmode_1, 48)",
+    "why": "reads eigenmode_1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_8fa8c8ce21902f93e005",
+    "canonical": "rstd(eigenmode_1, 48)",
+    "why": "reads eigenmode_1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_d9cc827fef6870a63b26",
+    "canonical": "z(eigenmode_1, 48)",
+    "why": "reads eigenmode_1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   },
+   {
+    "object_id": "math_cdce6b1abb0a5a6cffd1",
+    "canonical": "rstd(eigenmode_1, 48)",
+    "why": "reads eigenmode_1, a non-bar series (a minted representation or a dataset column) the formula family cannot supply as a frame"
+   }
+  ],
+  "already_donated_in_a_previous_pass": 17,
+  "ledger": {
+   "ledger": "v2"
+  },
+  "status": "NOTHING_NEW"
  },
  "completed_at": "2026-12-20T13:30:45.239947+00:00"
 }
