@@ -16,7 +16,7 @@
  "last_sweep_s": 15854.8,
  "uptime_s": 117691.6,
  "last_sweep_ended_utc": "2026-12-21T21:08:47+00:00",
- "heartbeat_utc": "2026-12-22T00:50:08+00:00",
+ "heartbeat_utc": "2026-12-22T01:05:11+00:00",
  "sweep_phase": {
   "pid": 17696,
   "sweep_started_utc": "2026-12-21T21:09:11+00:00",
@@ -295,42 +295,42 @@
      "process": {}
     },
     "merge_and_publish": {
-     "samples": 105,
+     "samples": 188,
      "top": [
       {
        "stack": "threading.py:join:1132 < external_gauntlet.py:drain:6488 < external_gauntlet.py:_run_shards:6646 < external_gauntlet.py:main:5237 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654",
        "n": 55,
-       "share": 0.524
+       "share": 0.293
       },
       {
        "stack": "bootstrap.py:stationary_block_indices:36 < cell_tests.py:_boot_weights:41 < cell_tests.py:cell_spa:62 < external_gauntlet.py:run_gauntlet:4357 < external_gauntlet.py:main:5263 < external_gauntlet.py:run_sharded:6690",
-       "n": 12,
-       "share": 0.114
+       "n": 41,
+       "share": 0.218
       },
       {
        "stack": "cell_tests.py:_boot_weights:42 < cell_tests.py:cell_spa:62 < external_gauntlet.py:run_gauntlet:4357 < external_gauntlet.py:main:5263 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654",
-       "n": 6,
-       "share": 0.057
-      },
-      {
-       "stack": "gate_policy.py:lockbox_cut:187 < external_gauntlet.py:run_gauntlet:4110 < external_gauntlet.py:main:5263 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
-       "n": 4,
-       "share": 0.038
+       "n": 30,
+       "share": 0.16
       },
       {
        "stack": "bootstrap.py:stationary_block_indices:34 < cell_tests.py:_boot_weights:41 < cell_tests.py:cell_spa:62 < external_gauntlet.py:run_gauntlet:4357 < external_gauntlet.py:main:5263 < external_gauntlet.py:run_sharded:6690",
-       "n": 2,
-       "share": 0.019
+       "n": 18,
+       "share": 0.096
+      },
+      {
+       "stack": "cell_tests.py:cell_spa:62 < external_gauntlet.py:run_gauntlet:4357 < external_gauntlet.py:main:5263 < external_gauntlet.py:run_sharded:6690 < run_sharded_gauntlet.py:_sweep_logged:4654 < run_sharded_gauntlet.py:_sweep_once:4391",
+       "n": 5,
+       "share": 0.027
       }
      ],
      "process": {
-      "cpu_s": 859.8,
-      "page_faults": 6098963.0,
-      "read_bytes": 873099141.0,
-      "write_bytes": 1232405231.0,
-      "sampled_s": 1040.0,
+      "cpu_s": 1365.7,
+      "page_faults": 10981153.0,
+      "read_bytes": 977502140.0,
+      "write_bytes": 1237130154.0,
+      "sampled_s": 1870.0,
       "rss_mb_max": 13536.8,
-      "cpu_share_of_wall": 0.827
+      "cpu_share_of_wall": 0.73
      }
     },
     "merge_and_publish#workers": {
