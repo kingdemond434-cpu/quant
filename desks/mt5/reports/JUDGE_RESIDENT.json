@@ -12,7 +12,7 @@
  "consecutive_hangs": 0,
  "sweep_started_utc": "2026-12-22T13:12:23+00:00",
  "hang_limit_s": 64800.0,
- "heartbeat_utc": "2026-12-22T15:05:58+00:00",
+ "heartbeat_utc": "2026-12-22T15:21:22+00:00",
  "sweep_phase": {
   "pid": 12588,
   "sweep_started_utc": "2026-12-22T13:12:41+00:00",
@@ -79,71 +79,81 @@
      }
     },
     "build_shards": {
-     "samples": 96,
+     "samples": 180,
      "top": [
       {
        "stack": "threading.py:wait:373 < threading.py:wait:669 < _base.py:wait:299 < run_sharded_gauntlet.py:_admitted_wave:370 < run_sharded_gauntlet.py:dispatch:1645 < run_sharded_gauntlet.py:_timed_dispatch:4639",
-       "n": 50,
-       "share": 0.521
-      },
-      {
-       "stack": "__init__.py:open:776 < __init__.py:write_text:814 < judge_memory_wait.py:signal:49 < run_sharded_gauntlet.py:_signal_judge_memory_wait:319 < run_sharded_gauntlet.py:admits:301 < run_sharded_gauntlet.py:_admitted_wave:364",
-       "n": 16,
-       "share": 0.167
+       "n": 94,
+       "share": 0.522
       },
       {
        "stack": "__init__.py:children:978 < run_sharded_gauntlet.py:_shard_leaf_rss_mb:218 < run_sharded_gauntlet.py:_wave_children_rss_mb:197 < run_sharded_gauntlet.py:admits:292 < run_sharded_gauntlet.py:_admitted_wave:364 < run_sharded_gauntlet.py:dispatch:1645",
-       "n": 15,
-       "share": 0.156
+       "n": 34,
+       "share": 0.189
+      },
+      {
+       "stack": "__init__.py:open:776 < __init__.py:write_text:814 < judge_memory_wait.py:signal:49 < run_sharded_gauntlet.py:_signal_judge_memory_wait:319 < run_sharded_gauntlet.py:admits:301 < run_sharded_gauntlet.py:_admitted_wave:364",
+       "n": 23,
+       "share": 0.128
       },
       {
        "stack": "_pswindows.py:cmdline:768 < _pswindows.py:wrapper:684 < _pswindows.py:wrapper:666 < __init__.py:cmdline:748 < run_sharded_gauntlet.py:_wave_children_rss_mb:191 < run_sharded_gauntlet.py:admits:292",
-       "n": 5,
-       "share": 0.052
+       "n": 11,
+       "share": 0.061
       },
       {
        "stack": "_pswindows.py:virtual_memory:187 < __init__.py:virtual_memory:2049 < run_sharded_gauntlet.py:_available_mb:74 < run_sharded_gauntlet.py:<lambda>:248 < run_sharded_gauntlet.py:admits:289 < run_sharded_gauntlet.py:_admitted_wave:364",
-       "n": 3,
-       "share": 0.031
+       "n": 6,
+       "share": 0.033
       }
      ],
      "process": {
-      "cpu_s": 81.2,
-      "page_faults": 2674927.0,
-      "read_bytes": 241407.0,
-      "write_bytes": 123303.0,
-      "sampled_s": 950.0,
+      "cpu_s": 162.5,
+      "page_faults": 5542420.0,
+      "read_bytes": 435591.0,
+      "write_bytes": 231130.0,
+      "sampled_s": 1790.0,
       "rss_mb_max": 12018.4,
-      "cpu_share_of_wall": 0.085
+      "cpu_share_of_wall": 0.091
      }
     },
     "build_shards#workers": {
-     "samples": 51,
+     "samples": 95,
      "top": [
       {
        "stack": "subprocess.py:_wait:1604 < subprocess.py:wait:1278 < run_sharded_gauntlet.py:_watched_run:1438 < run_sharded_gauntlet.py:_one:1575 < run_sharded_gauntlet.py:one:1546 < run_sharded_gauntlet.py:attempted:1610",
-       "n": 166,
-       "share": 3.255
+       "n": 329,
+       "share": 3.463
       },
       {
        "stack": "__init__.py:children:978 < run_sharded_gauntlet.py:_sample_tree:3874 < run_sharded_gauntlet.py:_watched_run:1443 < run_sharded_gauntlet.py:_one:1575 < run_sharded_gauntlet.py:one:1546 < run_sharded_gauntlet.py:attempted:1610",
-       "n": 1,
-       "share": 0.02
+       "n": 12,
+       "share": 0.126
+      },
+      {
+       "stack": "_pswindows.py:_get_raw_meminfo:791 < _pswindows.py:memory_info:817 < _pswindows.py:wrapper:666 < __init__.py:memory_info:1138 < _common.py:wrapper:375 < run_sharded_gauntlet.py:_sample_tree:3895",
+       "n": 2,
+       "share": 0.021
+      },
+      {
+       "stack": "_pswindows.py:cmdline:768 < _pswindows.py:wrapper:684 < _pswindows.py:wrapper:666 < __init__.py:cmdline:748 < __init__.py:as_dict:579 < __init__.py:process_iter:1558",
+       "n": 2,
+       "share": 0.021
       },
       {
        "stack": "__init__.py:children:978 < run_sharded_gauntlet.py:_sample_tree:3874 < run_sharded_gauntlet.py:tick:4259 < run_sharded_gauntlet.py:_loop:4223 < threading.py:run:1023 < threading.py:_bootstrap_inner:1081",
        "n": 1,
-       "share": 0.02
+       "share": 0.011
       },
       {
        "stack": "__init__.py:open:776 < __init__.py:write_text:814 < job_lock.py:heartbeat:603 < run_sharded_gauntlet.py:_beat_sweep_locks:3943 < run_sharded_gauntlet.py:tick:4268 < run_sharded_gauntlet.py:_loop:4223",
        "n": 1,
-       "share": 0.02
+       "share": 0.011
       },
       {
-       "stack": "_pswindows.py:cmdline:768 < _pswindows.py:wrapper:684 < _pswindows.py:wrapper:666 < __init__.py:cmdline:748 < __init__.py:as_dict:579 < __init__.py:process_iter:1558",
+       "stack": "_pswindows.py:is_permission_err:641 < _pswindows.py:cmdline:770 < _pswindows.py:wrapper:684 < _pswindows.py:wrapper:666 < __init__.py:cmdline:748 < __init__.py:as_dict:579",
        "n": 1,
-       "share": 0.02
+       "share": 0.011
       }
      ],
      "process": {}
