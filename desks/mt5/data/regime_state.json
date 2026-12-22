@@ -1,5 +1,5 @@
 {
-  "swept_at": "2026-12-22T15:18:23.518498+00:00",
+  "swept_at": "2026-12-22T15:36:56.175801+00:00",
   "sleeves": {
     "AUDCAD|carry_risk_off_asia@M5#hold_d=5_mode=harvest_risk_symbol=US500_symbol=EURUSD_z_thr=1_0": {
       "n": 0,
@@ -628,6 +628,17 @@
       "shadow_exp_r": 0.1255,
       "woke_on_shadow": false
     },
+    "AUDCAD|clock_transition_asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=afternoon_stamp_hour=1": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 45,
+      "shadow_exp_r": 0.1196,
+      "woke_on_shadow": false
+    },
     "AUDCAD|clock_transition_asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1": {
       "n": 0,
       "exp_r": 0.0,
@@ -900,7 +911,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": 0.1218,
+      "shadow_exp_r": 0.1255,
       "woke_on_shadow": false
     },
     "AUDCAD|clock_transition_asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1": {
@@ -977,7 +988,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": 0.1218,
+      "shadow_exp_r": 0.1255,
       "woke_on_shadow": false
     },
     "AUDCAD|clock_transition_asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1": {
@@ -138011,8 +138022,8 @@
   "hibernate_filter_value": {
     "verdict": "STALE_INPUT",
     "stale_verdict": null,
-    "age_h": 3.3,
-    "input_age_h": 1283.1,
+    "age_h": 3.6,
+    "input_age_h": 1283.4,
     "decisions_last_at": "2026-10-30T04:12:06+00:00",
     "why": "the report is fresh but data/decision_ledger.jsonl (the gateway's decisions) has recorded nothing new; the verdict is old evidence"
   }
