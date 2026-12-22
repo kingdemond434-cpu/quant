@@ -1,10 +1,10 @@
 {
  "schema": "pr_blockers/1",
- "at": "2026-12-22T02:21+00:00",
+ "at": "2026-12-22T04:41+00:00",
  "open": 619,
  "by_blocker": {
-  "UNMEASURED": 598,
-  "AUDIT_MISSING": 21
+  "UNMEASURED": 602,
+  "AUDIT_MISSING": 17
  },
  "prs": [
   {
@@ -341,76 +341,60 @@
    "title": "journal: Fusion USDJPY/EURUSD hand-add closed as superseded",
    "head": "2b04c10f9",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1353,
    "title": "replay_child: replay the scenario's clock; sandbox the slip file, the loss latch and e8 ev",
    "head": "ee29c97f2",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1352,
    "title": "Final terminal: one dashboard with Quant, Memecoin and Agents tabs (C row 14)",
    "head": "1099ceb0a",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1351,
    "title": "Press-conference speech to text: per-minute policy tone, terms first (C row 48)",
    "head": "8fd63b213",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1350,
@@ -440,7 +424,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READ_FAILED"
+   "gate": "READS_FAILING"
   },
   {
    "pr": 1348,
@@ -455,7 +439,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READ_FAILED"
+   "gate": "READS_FAILING"
   },
   {
    "pr": 1347,
@@ -470,7 +454,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READ_FAILED"
+   "gate": "READS_FAILING"
   },
   {
    "pr": 1346,
@@ -485,7 +469,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READ_FAILED"
+   "gate": "READS_FAILING"
   },
   {
    "pr": 1345,
