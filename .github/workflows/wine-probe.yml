@@ -1,0 +1,65 @@
+# Compares one code probe on Windows, native Linux and Wine. No data, no secrets.
+name: wine-probe
+on:
+  push:
+    branches: ["claude/wine-probe"]
+permissions:
+  contents: read
+env:
+  OPENBLAS_NUM_THREADS: "1"
+  OMP_NUM_THREADS: "1"
+  PYTHONUTF8: "1"
+  REQ: numpy==2.5.3 pandas==2.3.3 scipy==1.18.1 pyarrow==24.0.0 scikit-learn==1.9.1 duckdb==1.5.5 psutil==7.2.2 joblib==1.4.2 tzdata==2026.3 PyYAML==6.0.3 cryptography==50.0.1 requests==2.34.2 pydantic==2.13.5 pytest==9.1.1 pytest-timeout==2.4.0 hypothesis==6.168.0
+  TESTS: tests/ops/test_proctree.py tests/ops/test_platform_paths.py tests/ops/test_sandbox_job.py tests/ops/test_realtime_plane.py tests/ops/test_job_supervisor.py tests/ops/test_cpu_admission.py
+jobs:
+  native:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2025]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.14"}
+      - run: python -m pip install -q ${{ env.REQ }}
+      - if: runner.os == 'Windows'
+        run: python -m pip install -q metatrader5==5.0.6180
+      - run: python wine_probe.py --out probe.json
+        env: {PYTHONPATH: "."}
+      - run: python -m pytest -q -p no:cacheprovider --timeout=180 ${{ env.TESTS }}
+        continue-on-error: true
+        env: {PYTHONPATH: "."}
+  wine:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env: {WINEDEBUG: "-all", WINEPREFIX: /home/runner/wp, WINEARCH: win64}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - name: install wine
+        run: |
+          sudo dpkg --add-architecture i386
+          sudo mkdir -pm755 /etc/apt/keyrings
+          sudo wget -qO /etc/apt/keyrings/winehq-archive.key https://dl.winehq.org/wine-builds/winehq.key
+          sudo wget -qNP /etc/apt/sources.list.d/ https://dl.winehq.org/wine-builds/ubuntu/dists/noble/winehq-noble.sources
+          sudo apt-get update -qq
+          sudo apt-get install -yqq --install-recommends winehq-stable xvfb
+          wine --version
+      - name: windows python and the tree at C:\opt\quant
+        run: |
+          xvfb-run -a wineboot -i; wineserver -w
+          wget -qO py.zip https://www.nuget.org/api/v2/package/python/3.14.0
+          mkdir -p $WINEPREFIX/drive_c/Python314 $WINEPREFIX/drive_c/opt
+          unzip -q py.zip 'tools/*' -d x && cp -r x/tools/. $WINEPREFIX/drive_c/Python314/
+          ln -s "$PWD" $WINEPREFIX/drive_c/opt/quant
+          wine 'C:\Python314\python.exe' -V
+      - run: wine 'C:\Python314\python.exe' -m pip install -q ${{ env.REQ }} metatrader5==5.0.6180
+      - name: probe
+        run: cd $WINEPREFIX/drive_c/opt/quant && PYTHONPATH='C:\opt\quant' timeout 1500 xvfb-run -a wine 'C:\Python314\python.exe' wine_probe.py --out probe.json
+      - name: repo tests
+        if: always()
+        continue-on-error: true
+        run: cd $WINEPREFIX/drive_c/opt/quant && PYTHONPATH='C:\opt\quant' timeout 1200 xvfb-run -a wine 'C:\Python314\python.exe' -m pytest -q -p no:cacheprovider --timeout=180 ${{ env.TESTS }}
