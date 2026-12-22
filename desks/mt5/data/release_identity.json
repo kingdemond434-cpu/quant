@@ -1,28 +1,24 @@
 {
- "ok": false,
- "running_sha": "99c87e0b632c54f1b3660d690b9e2535d3434bb1",
- "release_sha": "3b7613ae82d4e0ce81c5cf6957880cb8abea2d5d",
- "reason": "running 99c87e0b632c carries 3 path(s) the sealed release 3b7613ae82d4 never named: ['desks/mt5/scripts/cpu_budget_enforcer.py', 'libs/ops/cpu_budgets.py', 'tests/ops/test_cpu_budgets.py']",
- "age_h": 0.381,
+ "ok": true,
+ "running_sha": "7b17fa392e7b316ae9961ce54a2898cb35949c56",
+ "release_sha": "2ad0fbe97170ef7c20e57b303b4e3ebb5a87f427",
+ "reason": "running 7b17fa392e7b is the sealed code 2ad0fbe97170 plus seal/state commits only (1 path(s))",
+ "age_h": 0.157,
  "stale": false,
  "measured": true,
  "stale_refuses": false,
- "source": "refs",
- "release_id": "3726a1aa6086",
- "changed_paths": [
-  "desks/mt5/scripts/cpu_budget_enforcer.py",
-  "libs/ops/cpu_budgets.py",
-  "tests/ops/test_cpu_budgets.py"
- ],
+ "source": "git",
+ "release_id": "63229b9b190b",
+ "changed_paths": [],
  "drift": [],
  "report": [
   "survivor canon on disk differs from the sealed one (reported only)"
  ],
- "at": "2026-12-22T16:04:34+00:00",
+ "at": "2026-12-22T16:42:12+00:00",
  "tested_sha": "UNMEASURED",
  "tested_gates": "UNMEASURED",
  "allocator_certificate": "dd63bcf3a2338988@2026-12-22T15:21:39.766569+00:00 proof=FAILED book=multiperiod",
  "ci_run_id": "UNMEASURED",
- "allows_new_risk": false,
- "verdict": "REFUSED"
+ "allows_new_risk": true,
+ "verdict": "OK"
 }
