@@ -1,7 +1,92 @@
 {
- "at": "2026-12-22T14:22:38+00:00",
+ "at": "2026-12-22T18:08:51+00:00",
  "screened": 1500,
- "set_aside": 0,
- "rows": [],
+ "set_aside": 14,
+ "rows": [
+  {
+   "sym": "ADAUSD",
+   "family": "style_premia",
+   "twin": "ADAUSD.style_premia.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS ADAUSD.style_premia.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "AUDCHF",
+   "family": "spread_state",
+   "twin": "AUDCHF.spread_state.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS AUDCHF.spread_state.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "AUDNZD",
+   "family": "range_reversion",
+   "twin": "AUDNZD.range_reversion.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS AUDNZD.range_reversion.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "EURJPY",
+   "family": "london_close_momentum",
+   "twin": "EURJPY.london_close_momentum.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS EURJPY.london_close_momentum.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered quest"
+  },
+  {
+   "sym": "GBPJPY",
+   "family": "london_close_momentum",
+   "twin": "GBPJPY.london_close_momentum.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS GBPJPY.london_close_momentum.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered quest"
+  },
+  {
+   "sym": "AUDJPY",
+   "family": "retail_overlap_reversal",
+   "twin": "AUDJPY.retail_overlap_reversal.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS AUDJPY.retail_overlap_reversal.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered que"
+  },
+  {
+   "sym": "AUDCHF",
+   "family": "comex_settlement",
+   "twin": "AUDCHF.comex_settlement.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS AUDCHF.comex_settlement.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "AUDNZD",
+   "family": "comex_settlement",
+   "twin": "AUDNZD.comex_settlement.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS AUDNZD.comex_settlement.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "AUDUSD",
+   "family": "overnight_gap_decay",
+   "twin": "AUDUSD.overnight_gap_decay.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS AUDUSD.overnight_gap_decay.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered questio"
+  },
+  {
+   "sym": "EURUSD",
+   "family": "range_reversion",
+   "twin": "EURUSD.range_reversion.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS EURUSD.range_reversion.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "EURUSD",
+   "family": "spread_state",
+   "twin": "EURUSD.spread_state.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS EURUSD.spread_state.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "NZDCAD",
+   "family": "spread_state",
+   "twin": "NZDCAD.spread_state.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS NZDCAD.spread_state.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "XAGUSD",
+   "family": "range_reversion",
+   "twin": "XAGUSD.range_reversion.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS XAGUSD.range_reversion.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "AUDUSD",
+   "family": "overnight_drift",
+   "twin": "AUDUSD.overnight_drift.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS AUDUSD.overnight_drift.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  }
+ ],
  "rule": "REDUNDANT on every measurable economic dimension, twin named"
 }
