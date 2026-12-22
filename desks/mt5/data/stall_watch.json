@@ -1,82 +1,80 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "STACKED moat_silver: killed duplicate pid 33864 (kept oldest 36332)",
-                    "STACKED moat_silver: killed duplicate pid 11452 (kept oldest 36332)",
-                    "TASK CENSUS UNMEASURED: MT5-Shadow could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-Hourly could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Universe could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.1h old but origin\u0027s newest box-published state is never -- delivery is broken, the desk is not idle | unpushed local commits: 3937 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-22T18:39:38.9552010+01:00 SKIP: another state-sync pass held Global\\MT5-StateSync-v1 for the full 2 min; this pass yields",
-                    "FEED LAG: 21 CLOCKED symbol(s) \u003e6h stale: BTCUSD,CADJPY,EURAUD,EURCAD,EURCHF,EURGBP,EURJPY,EURUSD,GBPCAD,GBPCHF,GBPJPY,GBPNZD,GBPUSD,NAS100,USDCAD,USDCHF,XAGEUR,XAGUSD,XAUEUR,XAUUSD,XPTUSD",
-                    "FEED LAG fixer: re-selected 21 symbol(s) in MarketWatch"
+                    "FEED LAG: 20 CLOCKED symbol(s) \u003e6h stale: CADJPY,EURAUD,EURCAD,EURCHF,EURGBP,EURJPY,EURUSD,GBPCAD,GBPCHF,GBPJPY,GBPNZD,GBPUSD,NAS100,USDCAD,USDCHF,XAGEUR,XAGUSD,XAUEUR,XAUUSD,XPTUSD",
+                    "FEED LAG fixer: re-selected 20 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "moat_silver.tree2.36332":  {
-                                                  "cpu":  0.3125,
-                                                  "at":  "2026-12-22T19:50:11.7573701+01:00"
+                  "moat_silver.tree2.39984":  {
+                                                  "cpu":  1.96875,
+                                                  "at":  "2026-12-22T20:21:04.2597842+01:00"
                                               },
                   "external_gauntlet.tree2.13996":  {
-                                                        "cpu":  1078.671875,
-                                                        "at":  "2026-12-22T19:50:11.7573701+01:00"
+                                                        "cpu":  2099.203125,
+                                                        "at":  "2026-12-22T20:21:04.2597842+01:00"
                                                     },
                   "shadow_cycle.tree2.42812":  {
-                                                   "cpu":  29.28125,
-                                                   "at":  "2026-12-22T19:50:11.7573701+01:00"
+                                                   "cpu":  64.953125,
+                                                   "at":  "2026-12-22T20:21:04.2597842+01:00"
                                                },
                   "qquant_gates.tree2.32652":  {
-                                                   "cpu":  256.5,
-                                                   "at":  "2026-12-22T19:50:11.7573701+01:00"
+                                                   "cpu":  658.34375,
+                                                   "at":  "2026-12-22T20:21:04.2597842+01:00"
                                                }
               },
     "alerts_line":  null,
-    "free_gb":  232,
+    "free_gb":  240.2,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  31968,
+                   "free_phys_mb":  21535,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
                                           "pid":  12392,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  13290,
-                                          "rss_mb":  12210
+                                          "commit_mb":  13286,
+                                          "rss_mb":  12206
                                       },
                                       {
-                                          "pid":  436,
+                                          "pid":  46568,
                                           "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  8436,
-                                          "rss_mb":  8031
+                                          "commit_mb":  10025,
+                                          "rss_mb":  9843
                                       },
                                       {
-                                          "pid":  42748,
+                                          "pid":  16864,
+                                          "name":  "warm_gauntlet_cache.py",
+                                          "commit_mb":  9033,
+                                          "rss_mb":  7861
+                                      },
+                                      {
+                                          "pid":  9812,
+                                          "name":  "tier_s.py",
+                                          "commit_mb":  3307,
+                                          "rss_mb":  285
+                                      },
+                                      {
+                                          "pid":  12948,
                                           "name":  "python.exe",
-                                          "commit_mb":  3465,
-                                          "rss_mb":  2275
+                                          "commit_mb":  3087,
+                                          "rss_mb":  1916
                                       },
                                       {
-                                          "pid":  30604,
+                                          "pid":  23292,
                                           "name":  "python.exe",
-                                          "commit_mb":  3025,
-                                          "rss_mb":  1738
-                                      },
-                                      {
-                                          "pid":  35608,
-                                          "name":  "python.exe",
-                                          "commit_mb":  2783,
-                                          "rss_mb":  1578
-                                      },
-                                      {
-                                          "pid":  1600,
-                                          "name":  "terminal64.exe",
-                                          "commit_mb":  2766,
-                                          "rss_mb":  1015
+                                          "commit_mb":  3077,
+                                          "rss_mb":  1966
                                       }
                                   ],
-                   "free_commit_mb":  93437
+                   "free_commit_mb":  79890
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-22T18:52:24.6514394Z"
+    "checked_at":  "2026-12-22T19:24:44.8480554Z"
 }
