@@ -1,7 +1,7 @@
 {
- "at": "2026-12-21T00:30:09+00:00",
+ "at": "2026-12-22T00:30:14+00:00",
  "status": "OK",
- "n_critics_answered": 4,
+ "n_critics_answered": 3,
  "n_subjects_with_a_panel": 1,
  "n_subjects": 1,
  "calls_made": 14,
@@ -85,29 +85,26 @@
  "results": [
   {
    "subject": {
-    "key": "external.AUDCHF@M15.formula.p=d0d882e6bcafdd83",
-    "symbol": "AUDCHF",
+    "key": "external.AUDJPY.formula.p=5740e76408dac5aa",
+    "symbol": "AUDJPY",
     "family": "formula",
     "params": {
      "atr_n": 20,
      "entry_z": 1.5,
      "expr": [
-      "delay",
+      "ts_backfill",
       "spread",
-      3
+      5
      ],
-     "hold_bars": 8,
+     "hold_bars": 2,
      "norm": 240,
-     "regime": "high_vol",
      "rr": 1.5,
-     "session": "ny_open",
      "side_mode": "follow",
-     "stop_atr": 2.0,
-     "timeframe": "M15"
+     "stop_atr": 2.0
     },
     "selector": "asia",
-    "gated_at": "2026-12-20T23:57:31.025841+00:00",
-    "days": 310,
+    "gated_at": "2026-12-21T21:08:13.659769+00:00",
+    "days": 221,
     "gates": {
      "economic_prior": {
       "passed": true,
@@ -116,68 +113,68 @@
      },
      "in_sample_screen": {
       "passed": true,
-      "sharpe": 0.5439
+      "sharpe": 0.2004
      },
      "deflated_sharpe": {
       "passed": true,
-      "dsr": 1.0,
+      "dsr": 0.9906,
       "sr0": 0.0362,
       "sr0_frozen_charge": 0.0362,
       "sr0_basis": "frozen campaign charge",
-      "sr_observed": 0.543906,
-      "n_obs": 310,
-      "psr_denom": 1.505031,
+      "sr_observed": 0.200414,
+      "n_obs": 221,
+      "psr_denom": 1.076322,
       "n_trials": 109,
       "campaign_trials": 109,
       "lifetime_basis": "frozen campaign charge 109 (M20: lifetime and family trial counts are reported beside the verdict, never charged)",
       "variance_of_sharpes": 0.0002,
       "variance_basis": "fixed_variance_of_sharpes(0.0002)",
-      "variance_measured_this_sweep": 0.258977,
-      "lifetime_trials_reported": 2237158921
+      "variance_measured_this_sweep": 0.364818,
+      "lifetime_trials_reported": 2274288822
      },
      "pbo": {
       "passed": true,
-      "pbo": 0.0,
+      "pbo": 0.0003,
       "basis": "cell_cscv(16)",
-      "program_pbo_reported": 0.0004
+      "program_pbo_reported": 0.004
      },
      "reality_check_spa": {
       "passed": true,
-      "p_value": 0.0,
+      "p_value": 0.001,
       "basis": "cell_spa(n_boot=1000)",
       "program_spa_p_reported": 0.0
      },
      "cpcv": {
       "passed": true,
-      "mean_oos_sharpe": 0.5595,
+      "mean_oos_sharpe": 0.2098,
       "folds": 15
      },
      "walk_forward": {
       "passed": true,
-      "oos_sharpe": 0.6266,
-      "stability": 1.0
+      "oos_sharpe": 0.215,
+      "stability": 0.75
      },
      "stress_costs": {
       "passed": true,
-      "exp_x3": 0.4579
+      "exp_x3": 0.0822
      },
      "lockbox": {
       "passed": true,
-      "lockbox_sharpe": 0.8208,
-      "n_days": 78,
+      "lockbox_sharpe": 0.1432,
+      "n_days": 1197,
       "hurdle_sr0": 0.0362,
-      "tail_sharpe": 0.8071,
-      "half_degradation_z": -4.2933,
+      "tail_sharpe": 0.2563,
+      "half_degradation_z": -1.8716,
       "basis": "reserved_final_calendar_fraction_carved_before_program_matrix; held, recent-tail and half-split reads all clear the cell's deflated hurdle sr0 (v4)",
-      "cut": "2026-05-22 00:00:00",
-      "cut_basis": "cell_own_tail (history begins after the campaign cut)"
+      "cut": "2022-01-10 00:00:00",
+      "cut_basis": "campaign"
      },
      "expected_value": {
       "passed": true,
-      "ev": 0.4599,
-      "ev_per_trade": 0.4506,
-      "n_trades": 316,
-      "trades_per_active_day": 1.021,
+      "ev": 0.0822,
+      "ev_per_trade": 0.0802,
+      "n_trades": 227,
+      "trades_per_active_day": 1.025,
       "ev_unit": "ev = R per active trade-day; ev_per_trade = R per trade"
      },
      "swap_cost": {
@@ -207,23 +204,16 @@
     },
     {
      "role": "statistician",
-     "status": "OK",
-     "model": "liquid/lfm-3-1.7b:free",
+     "status": "ERROR",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"liquid/lfm-3-1.7b:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Liquid\",\"is_by",
      "saw": [
       "numbers"
-     ],
-     "verdict": "UNPARSED",
-     "text": "",
-     "intake": {
-      "verdict": "NOT_A_RECOMMENDATION",
-      "matched": null,
-      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
-     }
+     ]
     },
     {
      "role": "leakage_hunter",
      "status": "ERROR",
-     "why": "HTTP 400: {\"error\":{\"message\":\"Provider returned error\",\"code\":400,\"metadata\":{\"raw\":\"{\\\"status\\\":400,\\\"title\\\":\\\"Bad Request\\\",\\\"detail\\\":\\\"Function id '948fe171-ce7a-4332-8bc0-5e14e90259f9': DEGRADED function cannot be invoked\\\"}\",\"provider_name\":\"Nvidia\",\"is_byok\":false}},\"user_id\":\"user_3GNQ3av3",
+     "why": "breaker open on openrouter|nvidia/nemotron-3-ultra-550b-a55b:free (5xx x8) until 2026-12-22T03:59:02+00:00",
      "saw": [
       "construction"
      ]
@@ -263,7 +253,7 @@
     {
      "role": "novelty_critic",
      "status": "ERROR",
-     "why": "breaker open on openrouter|z-ai/glm-5.3:free (429 x3) until 2026-12-21T01:08:52+00:00",
+     "why": "breaker open on openrouter|z-ai/glm-5.3:free (429 x8) until 2026-12-22T01:58:36+00:00",
      "saw": [
       "mechanism",
       "known_families"
@@ -297,7 +287,7 @@
     {
      "role": "forward_critic",
      "status": "ERROR",
-     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI ",
+     "why": "breaker open on openrouter|google/gemma-4-31b-it:free (429 x2) until 2026-12-22T01:02:46+00:00",
      "saw": [
       "forward"
      ]
@@ -321,7 +311,7 @@
     {
      "role": "simulation",
      "status": "ERROR",
-     "why": "HTTP 400: {\"error\":{\"message\":\"Provider returned error\",\"code\":400,\"metadata\":{\"raw\":\"{\\\"status\\\":400,\\\"title\\\":\\\"Bad Request\\\",\\\"detail\\\":\\\"Function id '948fe171-ce7a-4332-8bc0-5e14e90259f9': DEGRADED function cannot be invoked\\\"}\",\"provider_name\":\"Nvidia\",\"is_byok\":false}},\"user_id\":\"user_3GNQ3av3",
+     "why": "breaker open on openrouter|nvidia/nemotron-3-ultra-550b-a55b:free (5xx x8) until 2026-12-22T03:59:02+00:00",
      "saw": [
       "construction",
       "worlds"
@@ -332,17 +322,17 @@
     "supports": 0,
     "undermines": 0,
     "cannot_judge": 0,
-    "errors": 8
+    "errors": 9
    },
    "dissent_pairs": [],
    "n_dissent_pairs": 0,
    "review": {
     "status": "ERROR",
-    "text": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Decart\",\"is_byok\":false,\"prov"
+    "text": "breaker open on openrouter|z-ai/glm-5.3:free (429 x8) until 2026-12-22T01:58:36+00:00"
    },
    "meta_review": {
     "status": "ERROR",
-    "text": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Decart\",\"is_byok\":false,\"prov"
+    "text": "breaker open on openrouter|z-ai/glm-5.3:free (429 x8) until 2026-12-22T01:58:36+00:00"
    },
    "refused_by_standing_order": []
   }
@@ -353,7 +343,7 @@
   "path": "C:\\opt\\quant\\desks\\mt5\\data\\scientist_tournament_ledger.jsonl"
  },
  "ledger_note": "tournament verdicts are recorded in data/scientist_tournament_ledger.jsonl and are deliberately NOT written to blind_review_ledger.jsonl: that ledger vetoes live promotion and adding a veto is refused under the never-reduce-aggressiveness standing order",
- "headline": "4 critic(s) answered and none contradicted another. Read that carefully: consensus among critics is nearly free to manufacture and carries little information, especially where the free catalogue seats them on one vendor.",
+ "headline": "3 critic(s) answered and none contradicted another. Read that carefully: consensus among critics is nearly free to manufacture and carries little information, especially where the free catalogue seats them on one vendor.",
  "boundary": "NOTHING HERE CERTIFIES, SIZES OR PROMOTES. Verdicts are opinions with an audit trail. Every recommendation passes audit_intake first: anything touching the 20% heat floor and anything proposing a smaller book is REFUSED on sight and the refusal kept on the record. A critic may be timid; the desk may not act on it.",
  "why": "consensus among critics is nearly free to manufacture -- a shared brief and a shared model produce it by construction -- and carries almost no information. Two independent readers of different evidence reaching OPPOSITE verdicts have located the exact place where the desk's belief is unsupported."
 }
