@@ -1,5 +1,5 @@
 {
-  "swept_at": "2026-12-22T17:47:12.020576+00:00",
+  "swept_at": "2026-12-22T18:03:16.416764+00:00",
   "sleeves": {
     "AUDCAD|carry_risk_off_asia@M5#hold_d=5_mode=harvest_risk_symbol=US500_symbol=EURUSD_z_thr=1_0": {
       "n": 0,
@@ -138020,11 +138020,11 @@
     }
   },
   "hibernate_filter_value": {
-    "verdict": "STALE_INPUT",
+    "verdict": "STALE",
     "stale_verdict": null,
-    "age_h": 5.8,
-    "input_age_h": 1285.6,
-    "decisions_last_at": "2026-10-30T04:12:06+00:00",
-    "why": "the report is fresh but data/decision_ledger.jsonl (the gateway's decisions) has recorded nothing new; the verdict is old evidence"
+    "age_h": 6.0,
+    "max_age_h": 6.0,
+    "as_of": "2026-12-22T12:02:14.421577+00:00",
+    "why": "reports/FILTER_VALUE.json older than its max age (writer: the core `markout` leg, research/counterfactual_markout.py)"
   }
 }

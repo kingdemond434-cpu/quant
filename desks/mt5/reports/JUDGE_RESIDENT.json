@@ -16,7 +16,7 @@
  "last_sweep_s": 14720.8,
  "uptime_s": 14720.8,
  "last_sweep_ended_utc": "2026-12-22T17:17:43+00:00",
- "heartbeat_utc": "2026-12-22T17:51:40+00:00",
+ "heartbeat_utc": "2026-12-22T18:04:55+00:00",
  "sweep_phase": {
   "pid": 12392,
   "sweep_started_utc": "2026-12-22T17:20:15+00:00",
@@ -38,42 +38,42 @@
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 169,
+     "samples": 248,
      "top": [
       {
        "stack": "__init__.py:unlink:1047 < external_gauntlet.py:_bounded_cache_prune:2915 < external_gauntlet.py:main:4904 < external_gauntlet.py:run_sharded:6818 < run_sharded_gauntlet.py:_sweep_logged:4701 < run_sharded_gauntlet.py:_sweep_once:4438",
-       "n": 40,
-       "share": 0.237
+       "n": 43,
+       "share": 0.173
       },
       {
        "stack": "external_gauntlet.py:refill:4631 < external_gauntlet.py:iter_json_array:4665 < external_gauntlet.py:main:4830 < external_gauntlet.py:run_sharded:6818 < run_sharded_gauntlet.py:_sweep_logged:4701 < run_sharded_gauntlet.py:_sweep_once:4438",
        "n": 13,
-       "share": 0.077
+       "share": 0.052
       },
       {
        "stack": "external_gauntlet.py:_bounded_cache_prune:2903 < external_gauntlet.py:main:4904 < external_gauntlet.py:run_sharded:6818 < run_sharded_gauntlet.py:_sweep_logged:4701 < run_sharded_gauntlet.py:_sweep_once:4438 < run_sharded_gauntlet.py:main:4417",
        "n": 12,
-       "share": 0.071
+       "share": 0.048
       },
       {
        "stack": "__init__.py:exists:676 < family_exogenous_conditioner.py:series_path:68 < cell_modifiers.py:_alt_series:232 < cell_modifiers.py:refusal:332 < external_gauntlet.py:modifier_preflight:1065 < external_gauntlet.py:main:4874",
        "n": 9,
-       "share": 0.053
+       "share": 0.036
       },
       {
-       "stack": "external_gauntlet.py:refill:4631 < external_gauntlet.py:iter_json_array:4665 < external_gauntlet.py:main:4773 < external_gauntlet.py:run_sharded:6818 < run_sharded_gauntlet.py:_sweep_logged:4701 < run_sharded_gauntlet.py:_sweep_once:4438",
+       "stack": "decoder.py:decode:346 < __init__.py:loads:346 < novelty_gate.py:_jsonl:227 < novelty_gate.py:load:585 < novelty_gate.py:screen:780 < external_gauntlet.py:main:5229",
        "n": 8,
-       "share": 0.047
+       "share": 0.032
       }
      ],
      "process": {
-      "cpu_s": 1114.6,
-      "page_faults": 47804987.0,
-      "read_bytes": 23410184600.0,
-      "write_bytes": 230758.0,
-      "sampled_s": 1680.0,
-      "rss_mb_max": 9390.2,
-      "cpu_share_of_wall": 0.663
+      "cpu_s": 1902.6,
+      "page_faults": 51622495.0,
+      "read_bytes": 25104878978.0,
+      "write_bytes": 102449855.0,
+      "sampled_s": 2470.0,
+      "rss_mb_max": 14620.3,
+      "cpu_share_of_wall": 0.77
      }
     }
    }
@@ -83,6 +83,6 @@
    "unique_cells": 3675373,
    "gate0_advance": 3675315
   },
-  "plan_last_marker": "CACHE PRUNE: removed 44953 of 502458 examined in 561.6s (budget 600s, complete)"
+  "plan_last_marker": "  re-mint: 2 of 2 certificate cell(s) under re-judgement first (priority_remint.json)"
  }
 }

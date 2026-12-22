@@ -1,12 +1,12 @@
 {
- "at": "2026-12-22T17:51:57+00:00",
+ "at": "2026-12-22T18:03:52+00:00",
  "law": "absence is UNMEASURED, never OK; PARKED is a measured principal choice, not a gap; BELOW rows are ranked by gap (0..1) for the brain",
  "judge_floor_per_day": 195312,
  "counts": {
-  "BELOW": 89,
+  "BELOW": 87,
   "UNMEASURED": 29,
   "PARKED": 6,
-  "OK": 292,
+  "OK": 294,
   "PAUSED": 2
  },
  "rows": [
@@ -14,13 +14,13 @@
    "metric": "box.cpu_starved",
    "group": "ops",
    "value": {
-    "run_queue_per_core_5m": 7.903,
+    "run_queue_per_core_5m": 7.081,
     "research_clamped_to_idle": true,
-    "clamped_s_1h": 2595.0
+    "clamped_s_1h": 2735.0
    },
    "target": "run queue < 1/core",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:39+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "PDH \\System\\Processor Queue Length",
    "why": "threads ready and waiting for a core; research is clamped to IDLE while it holds",
    "gap": 1.0
@@ -29,69 +29,48 @@
    "metric": "box.desired_state",
    "group": "ops",
    "value": {
-    "drift_count": 27,
+    "drift_count": 26,
     "restored_last_pass": 1,
     "baseline_tasks": 265,
     "drift": [
-     "hung: MT5-NewsDesk running 278 min (limit 90); log 272 min stale",
-     "report desks/mt5/reports/DATA_HEAL.json stale 2757 s while Quant-DataHealer runs",
-     "report desks/mt5/reports/STATE_SNAPSHOT.json stale 15437 s while Quant-ComponentSweeper runs",
-     "report desks/mt5/reports/PASS_JOBS.json stale 3904 s while Quant-PassJobs runs",
-     "report desks/mt5/reports/OPTIONS_FLOW.json stale 365815 s while Quant-OptionsFlow runs",
-     "watcher Quant-ComponentSweeper STALE (492666 s old)",
-     "watcher Quant-SwarmSupervisor STALE (3221 s old)",
-     "watcher Quant-AutonomousCycle DARK (20944 s old)",
-     "watcher Quant-DailyBrain DARK (1470 s old)",
-     "watcher Quant-SixHourBuilder STALE (48410 s old)",
-     "watcher MT5-Forest-Korea STALE (273426 s old)",
-     "watcher MT5-Forest-China STALE (349921 s old)"
+     "hung: MT5-NewsDesk running 288 min (limit 90); log 282 min stale",
+     "report desks/mt5/reports/STATE_SNAPSHOT.json stale 15992 s while Quant-ComponentSweeper runs",
+     "report desks/mt5/reports/PASS_JOBS.json stale 4458 s while Quant-PassJobs runs",
+     "report desks/mt5/reports/OPTIONS_FLOW.json stale 366369 s while Quant-OptionsFlow runs",
+     "watcher Quant-ComponentSweeper STALE (493219 s old)",
+     "watcher Quant-SwarmSupervisor STALE (3773 s old)",
+     "watcher Quant-AutonomousCycle DARK (21497 s old)",
+     "watcher Quant-DailyBrain DARK (358 s old)",
+     "watcher Quant-SixHourBuilder STALE (48962 s old)",
+     "watcher MT5-Forest-Korea STALE (273979 s old)",
+     "watcher MT5-Forest-China STALE (350473 s old)",
+     "watcher MT5-Forest-RussiaCis STALE (468112 s old)"
     ]
    },
    "target": 0,
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:50:14Z",
+   "measured_at": "2026-12-22T17:59:27Z",
    "source": "reports/DESIRED_STATE.json (box_desired_state.ps1)",
-   "why": "106 s old; hung: MT5-NewsDesk running 278 min (limit 90); log 272 min stale; report desks/mt5/reports/DATA_HEAL.json stale 2757 s while Quant-DataHealer runs; report desks/mt5/reports/STATE_SNAPSHOT.json stale 15437 s while Quant-ComponentSweeper runs; report desks/mt5/reports/PASS_JOBS.json stale 3904 s while Quant-PassJobs runs; report desks/mt5/reports/OPTIONS_FLOW.json stale 365815 s while Quant-OptionsFlow runs",
+   "why": "268 s old; hung: MT5-NewsDesk running 288 min (limit 90); log 282 min stale; report desks/mt5/reports/STATE_SNAPSHOT.json stale 15992 s while Quant-ComponentSweeper runs; report desks/mt5/reports/PASS_JOBS.json stale 4458 s while Quant-PassJobs runs; report desks/mt5/reports/OPTIONS_FLOW.json stale 366369 s while Quant-OptionsFlow runs; watcher Quant-ComponentSweeper STALE (493219 s old)",
    "gap": 1.0
   },
   {
    "metric": "box.disk_queue",
    "group": "ops",
    "value": {
-    "now": 1106.4433,
-    "mean_5m": 226.325,
-    "p95_5m": 1059.9203,
+    "now": 183.2514,
+    "mean_5m": 147.058,
+    "p95_5m": 291.4057,
     "max_1h": 14929.994,
-    "sec_per_xfer_5m": 0.123,
-    "xfers_per_s_5m": 2162.051,
+    "sec_per_xfer_5m": 0.048,
+    "xfers_per_s_5m": 3232.369,
     "idle_pct_5m": 0.0
    },
    "target": "<= 4.0 (5-min mean)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:39+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "PDH \\PhysicalDisk(_Total)\\Avg. Disk Queue Length",
-   "why": "ALARM: queue 226.325 > 4.0",
-   "gap": 1.0
-  },
-  {
-   "metric": "box.trading_reserve",
-   "group": "ops",
-   "value": {
-    "cpu_ready_pct_p95": 77.11,
-    "cpu_max_stall_ms_p95": 148.45,
-    "disk_write_fsync_ms_p95": 4723.26,
-    "pdh_sec_per_write_ms_p95": 119.916,
-    "mem_available_mb_min": 17911,
-    "commit_headroom_mb_min": 55856,
-    "held_share_15m": 0.0,
-    "held_share_1h": 0.0,
-    "disk_alarm": true
-   },
-   "target": "every bound held over 15 min (cpu ready, mem/commit headroom, disk latency)",
-   "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:38+00:00",
-   "source": "reports/TRADING_RESERVE.json (trading_reserve.py)",
-   "why": "cpu_ready_pct p95 77.11 > 20.0; cpu_max_stall_ms p95 148.45 > 100.0; timer_overshoot_ms_p95 p95 70.51 > 50.0; disk_write_fsync_ms p95 4723.26 > 50.0; pdh_sec_per_write_ms p95 119.916 > 50.0; pdh_sec_per_read_ms p95 482.018 > 50.0",
+   "why": "ALARM: queue 147.058 > 4.0",
    "gap": 1.0
   },
   {
@@ -123,7 +102,7 @@
    "group": "research",
    "value": {
     "median_gap_s": 9281.7,
-    "idle_now_s": 4387.4,
+    "idle_now_s": 5102.8,
     "building_now": false,
     "recent_gaps_s": [
      8247.4,
@@ -135,7 +114,7 @@
    },
    "target": 0,
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/JUDGE_BUILD_TIMELINE.jsonl",
    "why": "gap between one build wave's end and the next one's start",
    "gap": 1.0
@@ -150,7 +129,7 @@
    },
    "target": "running",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "psutil claude.exe --remote-control box-admin",
    "why": "box-admin Remote Control session absent; task Claude-RemoteControl-Admin restarts it (AtLogOn + PT2M, restart 999 x PT1M)",
    "gap": 1.0
@@ -161,13 +140,13 @@
    "value": {
     "state": "DARK",
     "last_output": "2026-12-22T12:01:08Z",
-    "age_s": 20944,
+    "age_s": 21497,
     "running": false,
     "action": ""
    },
    "target": "WORKING (< 0 s)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: None",
    "why": "DARK; no repair this pass",
    "gap": 1.0
@@ -177,14 +156,14 @@
    "group": "watchers",
    "value": {
     "state": "DARK",
-    "last_output": "2026-12-22T17:25:42Z",
-    "age_s": 1470,
+    "last_output": "2026-12-22T17:53:27Z",
+    "age_s": 358,
     "running": false,
     "action": ""
    },
    "target": "WORKING (< 93600 s)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/logs/claude_runs.log",
    "why": "DARK; no repair this pass",
    "gap": 1.0
@@ -197,7 +176,7 @@
    "status": "BELOW",
    "measured_at": "2026-12-22T17:12:57+00:00",
    "source": "reports/JUDGING_THROUGHPUT.json",
-   "why": "JUDGING_THROUGHPUT.json 39 min old; floor 100k/day +25%/wk from 11-26",
+   "why": "JUDGING_THROUGHPUT.json 51 min old; floor 100k/day +25%/wk from 11-26",
    "gap": 0.9951
   },
   {
@@ -208,7 +187,7 @@
    "status": "BELOW",
    "measured_at": "2026-12-22T17:12:57+00:00",
    "source": "reports/JUDGING_THROUGHPUT.json",
-   "why": "JUDGING_THROUGHPUT.json 39 min old; floor 100k/day +25%/wk from 11-26",
+   "why": "JUDGING_THROUGHPUT.json 51 min old; floor 100k/day +25%/wk from 11-26",
    "gap": 0.971
   },
   {
@@ -243,7 +222,7 @@
    "status": "BELOW",
    "measured_at": "2026-12-22T17:12:57+00:00",
    "source": "reports/JUDGING_THROUGHPUT.json",
-   "why": "JUDGING_THROUGHPUT.json 39 min old; flat 100k target (zuck 2026-12-04)",
+   "why": "JUDGING_THROUGHPUT.json 51 min old; flat 100k target (zuck 2026-12-04)",
    "gap": 0.9434
   },
   {
@@ -254,8 +233,29 @@
    "status": "BELOW",
    "measured_at": "2026-12-22T17:12:57+00:00",
    "source": "reports/JUDGING_THROUGHPUT.json",
-   "why": "JUDGING_THROUGHPUT.json 39 min old; floor 100k/day +25%/wk from 11-26",
+   "why": "JUDGING_THROUGHPUT.json 51 min old; floor 100k/day +25%/wk from 11-26",
    "gap": 0.8304
+  },
+  {
+   "metric": "box.trading_reserve",
+   "group": "ops",
+   "value": {
+    "cpu_ready_pct_p95": 52.53,
+    "cpu_max_stall_ms_p95": 79.02,
+    "disk_write_fsync_ms_p95": 4805.013,
+    "pdh_sec_per_write_ms_p95": 100.081,
+    "mem_available_mb_min": 11410,
+    "commit_headroom_mb_min": 52059,
+    "held_share_15m": 0.0,
+    "held_share_1h": 0.0,
+    "disk_alarm": true
+   },
+   "target": "every bound held over 15 min (cpu ready, mem/commit headroom, disk latency)",
+   "status": "BELOW",
+   "measured_at": "2026-12-22T18:03:51+00:00",
+   "source": "reports/TRADING_RESERVE.json (trading_reserve.py)",
+   "why": "cpu_ready_pct p95 52.53 > 20.0; disk_write_fsync_ms p95 4805.013 > 50.0; pdh_sec_per_write_ms p95 100.081 > 50.0; pdh_sec_per_read_ms p95 231.821 > 50.0",
+   "gap": 0.8
   },
   {
    "metric": "judge.testable_share",
@@ -300,71 +300,10 @@
    "value": 0.2825,
    "target": 0.95,
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/JUDGE_BUILD_TIMELINE.jsonl",
    "why": "share of the last 24 h a build wave was running",
    "gap": 0.7026
-  },
-  {
-   "metric": "box.memory_commit",
-   "group": "ops",
-   "value": {
-    "total_phys_mb": 98297,
-    "avail_phys_mb": 18791,
-    "commit_mb": 204917,
-    "commit_limit_mb": 262137,
-    "commit_over_ram": 2.085,
-    "pagefile_used_mb": 13325,
-    "pagefile_total_mb": 163840,
-    "top_private": [
-     {
-      "proc": "warm_gauntlet_cache.py#30288",
-      "private_mb": 14197,
-      "rss_mb": 13075
-     },
-     {
-      "proc": "run_sharded_gauntlet.py#12392",
-      "private_mb": 11742,
-      "rss_mb": 10666
-     },
-     {
-      "proc": "session_variant_remap.py#11036",
-      "private_mb": 6393,
-      "rss_mb": 5187
-     },
-     {
-      "proc": "pf_allocator.py#7956",
-      "private_mb": 4329,
-      "rss_mb": 4246
-     },
-     {
-      "proc": "forest_runner.py#23728",
-      "private_mb": 2657,
-      "rss_mb": 1104
-     },
-     {
-      "proc": "python.exe#33324",
-      "private_mb": 2641,
-      "rss_mb": 1252
-     },
-     {
-      "proc": "python.exe#19652",
-      "private_mb": 2482,
-      "rss_mb": 1208
-     },
-     {
-      "proc": "python.exe#21212",
-      "private_mb": 2418,
-      "rss_mb": 1109
-     }
-    ]
-   },
-   "target": "avail >= 8192 MB and commit <= 1.25x RAM",
-   "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
-   "source": "GlobalMemoryStatusEx + psutil",
-   "why": "ALARM: avail 18791 MB (floor 8192), commit 204917 MB = 2.08x RAM (max 1.25x): paging on a disk that has thrown in-page errors; top holder warm_gauntlet_cache.py#30288",
-   "gap": 0.6677
   },
   {
    "metric": "box.reserved_cores_busy_pct",
@@ -374,29 +313,29 @@
      0,
      1
     ],
-    "busy_pct_5m": 92.6,
-    "allocator_cores_busy_pct_5m": 99.8,
+    "busy_pct_5m": 92.8,
+    "allocator_cores_busy_pct_5m": 99.5,
     "enabled": true
    },
    "target": "< 80.0% (5-min mean)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:39+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/IO_PRIORITY.json (psutil per-core)",
    "why": "cores 0-1 kept for Windows, RDP and Claude: no research/judge/allocator mask includes them",
-   "gap": 0.63
+   "gap": 0.64
   },
   {
    "metric": "component.task.MT5-Convert",
    "group": "components",
    "value": {
     "state": "failing",
-    "last_run": "2026-12-22T17:10:04+00:00",
+    "last_run": "2026-12-22T17:50:04+00:00",
     "last_output": null,
     "every_min": 60
    },
    "target": "producing",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "last result 1",
    "gap": 0.6
@@ -412,7 +351,7 @@
    },
    "target": "producing",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "last result 1",
    "gap": 0.6
@@ -428,23 +367,7 @@
    },
    "target": "producing",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
-   "source": "schtasks /query",
-   "why": "last result 1",
-   "gap": 0.6
-  },
-  {
-   "metric": "component.task.MT5-Fences",
-   "group": "components",
-   "value": {
-    "state": "failing",
-    "last_run": "2026-12-22T16:52:00+00:00",
-    "last_output": "2026-12-22T17:47:15+00:00",
-    "every_min": 60
-   },
-   "target": "producing",
-   "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "last result 1",
    "gap": 0.6
@@ -454,15 +377,31 @@
    "group": "components",
    "value": {
     "state": "failing",
-    "last_run": "2026-12-22T17:14:33+00:00",
+    "last_run": "2026-12-22T17:44:09+00:00",
     "last_output": null,
     "every_min": 30
    },
    "target": "producing",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "last result 75",
+   "gap": 0.6
+  },
+  {
+   "metric": "component.task.MT5-MoatSilver",
+   "group": "components",
+   "value": {
+    "state": "failing",
+    "last_run": "2026-12-22T17:23:01+00:00",
+    "last_output": "2026-12-22T13:38:04+00:00",
+    "every_min": 60
+   },
+   "target": "producing",
+   "status": "BELOW",
+   "measured_at": "2026-12-22T18:03:52+00:00",
+   "source": "schtasks /query",
+   "why": "last result -1",
    "gap": 0.6
   },
   {
@@ -476,39 +415,39 @@
    },
    "target": "producing",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "last result 1",
    "gap": 0.6
   },
   {
-   "metric": "component.task.Quant-CertLive",
+   "metric": "component.task.Quant-ComponentSweeper",
    "group": "components",
    "value": {
     "state": "failing",
-    "last_run": "2026-12-22T17:11:36+00:00",
-    "last_output": null,
-    "every_min": 30
+    "last_run": "2026-12-22T17:53:22+00:00",
+    "last_output": "2026-12-17T00:59:06+00:00",
+    "every_min": null
    },
    "target": "producing",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "last result 1",
    "gap": 0.6
   },
   {
-   "metric": "component.task.QuantForge-DashPush",
+   "metric": "component.task.Quant-SignTrain",
    "group": "components",
    "value": {
     "state": "failing",
-    "last_run": "2026-12-22T17:40:58+00:00",
+    "last_run": "2026-12-22T17:50:00+00:00",
     "last_output": null,
-    "every_min": 1
+    "every_min": 10
    },
    "target": "producing",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "last result 1",
    "gap": 0.6
@@ -524,7 +463,7 @@
    },
    "target": "producing",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "last result 1",
    "gap": 0.6
@@ -535,13 +474,13 @@
    "value": {
     "state": "STALE",
     "last_output": "2026-12-21T04:33:46Z",
-    "age_s": 134188,
+    "age_s": 134740,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 21600 s)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/FOREST_JAPAN.json",
    "why": "STALE; no repair this pass",
    "gap": 0.6
@@ -552,13 +491,13 @@
    "value": {
     "state": "STALE",
     "last_output": "2026-12-21T14:26:40Z",
-    "age_s": 98614,
+    "age_s": 99166,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 43200 s)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/GLOBAL_RESEARCH_OS.json",
    "why": "STALE; no repair this pass",
    "gap": 0.6
@@ -569,13 +508,13 @@
    "value": {
     "state": "STALE",
     "last_output": "2026-12-17T16:55:03Z",
-    "age_s": 435310,
+    "age_s": 435863,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 21600 s)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/FOREST_AFRICA.json",
    "why": "STALE; no repair this pass",
    "gap": 0.6
@@ -586,13 +525,13 @@
    "value": {
     "state": "STALE",
     "last_output": "2026-12-18T14:06:01Z",
-    "age_s": 359052,
+    "age_s": 359605,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 21600 s)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/FOREST_ASEAN.json",
    "why": "STALE; no repair this pass",
    "gap": 0.6
@@ -603,13 +542,13 @@
    "value": {
     "state": "STALE",
     "last_output": "2026-12-18T16:38:12Z",
-    "age_s": 349921,
+    "age_s": 350473,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 21600 s)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/FOREST_CHINA.json",
    "why": "STALE; no repair this pass",
    "gap": 0.6
@@ -620,13 +559,13 @@
    "value": {
     "state": "STALE",
     "last_output": "2026-12-17T06:43:20Z",
-    "age_s": 472013,
+    "age_s": 472566,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 21600 s)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/FOREST_EUROPE.json",
    "why": "STALE; no repair this pass",
    "gap": 0.6
@@ -637,13 +576,13 @@
    "value": {
     "state": "STALE",
     "last_output": "2026-12-20T23:24:35Z",
-    "age_s": 152738,
+    "age_s": 153291,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 21600 s)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/FOREST_GLOBAL_MACRO.json",
    "why": "STALE; no repair this pass",
    "gap": 0.6
@@ -654,13 +593,13 @@
    "value": {
     "state": "STALE",
     "last_output": "2026-12-19T13:53:07Z",
-    "age_s": 273426,
+    "age_s": 273979,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 21600 s)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/FOREST_KOREA.json",
    "why": "STALE; no repair this pass",
    "gap": 0.6
@@ -671,13 +610,13 @@
    "value": {
     "state": "STALE",
     "last_output": "2026-12-18T22:37:50Z",
-    "age_s": 328343,
+    "age_s": 328896,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 21600 s)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/FOREST_LATAM.json",
    "why": "STALE; no repair this pass",
    "gap": 0.6
@@ -688,13 +627,13 @@
    "value": {
     "state": "STALE",
     "last_output": "2026-12-18T12:39:28Z",
-    "age_s": 364245,
+    "age_s": 364798,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 21600 s)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/FOREST_MENA.json",
    "why": "STALE; no repair this pass",
    "gap": 0.6
@@ -705,13 +644,13 @@
    "value": {
     "state": "STALE",
     "last_output": "2026-12-17T14:29:31Z",
-    "age_s": 444042,
+    "age_s": 444595,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 21600 s)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/FOREST_NORTH_AMERICA.json",
    "why": "STALE; no repair this pass",
    "gap": 0.6
@@ -722,13 +661,13 @@
    "value": {
     "state": "STALE",
     "last_output": "2026-12-16T15:19:27Z",
-    "age_s": 527446,
+    "age_s": 527999,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 21600 s)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/FOREST_OCEANIA.json",
    "why": "STALE; no repair this pass",
    "gap": 0.6
@@ -739,13 +678,13 @@
    "value": {
     "state": "STALE",
     "last_output": "2026-12-17T07:57:34Z",
-    "age_s": 467559,
+    "age_s": 468112,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 21600 s)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/FOREST_RUSSIA_CIS.json",
    "why": "STALE; no repair this pass",
    "gap": 0.6
@@ -756,13 +695,13 @@
    "value": {
     "state": "STALE",
     "last_output": "2026-12-17T22:10:52Z",
-    "age_s": 416361,
+    "age_s": 416914,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 21600 s)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/FOREST_SOUTH_ASIA.json",
    "why": "STALE; no repair this pass",
    "gap": 0.6
@@ -773,13 +712,13 @@
    "value": {
     "state": "STALE",
     "last_output": "2026-12-22T16:29:39Z",
-    "age_s": 4835,
+    "age_s": 5387,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 3600 s)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/SOURCE_CIVILIZATIONS.json",
    "why": "STALE; no repair this pass",
    "gap": 0.6
@@ -790,13 +729,13 @@
    "value": {
     "state": "STALE",
     "last_output": "2026-12-17T00:59:06Z",
-    "age_s": 492666,
-    "running": true,
+    "age_s": 493219,
+    "running": false,
     "action": ""
    },
    "target": "WORKING (< 900 s)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/SWEEPER_ROWS.json",
    "why": "STALE; no repair this pass",
    "gap": 0.6
@@ -806,14 +745,14 @@
    "group": "watchers",
    "value": {
     "state": "SELF",
-    "last_output": "2026-12-22T17:44:44Z",
-    "age_s": 328,
+    "last_output": "2026-12-22T17:58:44Z",
+    "age_s": 40,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 900 s)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/DESIRED_STATE.json",
    "why": "SELF; no repair this pass",
    "gap": 0.6
@@ -824,13 +763,13 @@
    "value": {
     "state": "STALE",
     "last_output": "2026-12-22T04:23:23Z",
-    "age_s": 48410,
+    "age_s": 48962,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 46800 s)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/SIX_HOUR_BUILDER.json",
    "why": "STALE; no repair this pass",
    "gap": 0.6
@@ -841,13 +780,13 @@
    "value": {
     "state": "STALE",
     "last_output": "2026-12-22T16:56:32Z",
-    "age_s": 3221,
+    "age_s": 3773,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 1800 s)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/logs/Quant-SwarmSupervisor.log",
    "why": "STALE; no repair this pass",
    "gap": 0.6
@@ -874,7 +813,7 @@
     "cache_misses": 57,
     "last_full_wall_s": 668.3,
     "last_full_read_mb": 1170.1,
-    "age_s": 2466
+    "age_s": 3179
    },
    "target": "<= 900 s, fresh within 3 h",
    "status": "BELOW",
@@ -905,17 +844,6 @@
    "gap": 0.571
   },
   {
-   "metric": "box.cpu_pct",
-   "group": "ops",
-   "value": 97.6,
-   "target": "< 95 (5-min mean)",
-   "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:39+00:00",
-   "source": "PDH \\Processor(_Total)\\% Processor Time",
-   "why": "",
-   "gap": 0.513
-  },
-  {
    "metric": "component.daily-brain",
    "group": "components",
    "value": {
@@ -924,9 +852,9 @@
    },
    "target": "producing",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desks/mt5/data/cro_cycle_ledger.jsonl",
-   "why": "7859 min old; RETIRED ARTIFACT BRAIN_DAILY_LINE.md (headless Quant-DailyBrain disabled by decision D-20261209-056, zuck 2026-12-09: the brain runs IN-SESSION twice a day, 07:21 and 19:21 box time). Superseded by one cro_cycle_ledger.jsonl row per in-session pass (autonomous_cycle.py finish); 14 h = TRADING_WATCH's own red line. Do NOT re-enable the headless lane to refresh the old line",
+   "why": "7871 min old; RETIRED ARTIFACT BRAIN_DAILY_LINE.md (headless Quant-DailyBrain disabled by decision D-20261209-056, zuck 2026-12-09: the brain runs IN-SESSION twice a day, 07:21 and 19:21 box time). Superseded by one cro_cycle_ledger.jsonl row per in-session pass (autonomous_cycle.py finish); 14 h = TRADING_WATCH's own red line. Do NOT re-enable the headless lane to refresh the old line",
    "gap": 0.5
   },
   {
@@ -939,7 +867,7 @@
    "status": "BELOW",
    "measured_at": "2026-12-22T17:12:57+00:00",
    "source": "reports/JUDGING_THROUGHPUT.json",
-   "why": "JUDGING_THROUGHPUT.json 39 min old",
+   "why": "JUDGING_THROUGHPUT.json 51 min old",
    "gap": 0.5
   },
   {
@@ -1006,30 +934,123 @@
    "gap": 0.5
   },
   {
+   "metric": "box.memory_commit",
+   "group": "ops",
+   "value": {
+    "total_phys_mb": 98297,
+    "avail_phys_mb": 27195,
+    "commit_mb": 178982,
+    "commit_limit_mb": 262137,
+    "commit_over_ram": 1.821,
+    "pagefile_used_mb": 13599,
+    "pagefile_total_mb": 163840,
+    "top_private": [
+     {
+      "proc": "run_sharded_gauntlet.py#12392",
+      "private_mb": 14888,
+      "rss_mb": 13805
+     },
+     {
+      "proc": "prop_challenge_allocator.py#27544",
+      "private_mb": 9207,
+      "rss_mb": 9120
+     },
+     {
+      "proc": "merge_hypotheses.py#24588",
+      "private_mb": 5164,
+      "rss_mb": 4735
+     },
+     {
+      "proc": "pf_allocator.py#7956",
+      "private_mb": 4468,
+      "rss_mb": 4386
+     },
+     {
+      "proc": "moat_child.py#25924",
+      "private_mb": 2709,
+      "rss_mb": 647
+     },
+     {
+      "proc": "kelly_survival.py#32148",
+      "private_mb": 2509,
+      "rss_mb": 1267
+     },
+     {
+      "proc": "terminal64.exe#1600",
+      "private_mb": 2201,
+      "rss_mb": 622
+     },
+     {
+      "proc": "producer.py#11872",
+      "private_mb": 2196,
+      "rss_mb": 184
+     }
+    ]
+   },
+   "target": "avail >= 8192 MB and commit <= 1.25x RAM",
+   "status": "BELOW",
+   "measured_at": "2026-12-22T18:03:52+00:00",
+   "source": "GlobalMemoryStatusEx + psutil",
+   "why": "ALARM: avail 27195 MB (floor 8192), commit 178982 MB = 1.82x RAM (max 1.25x): paging on a disk that has thrown in-page errors; top holder run_sharded_gauntlet.py#12392",
+   "gap": 0.4567
+  },
+  {
    "metric": "tasks.failing",
    "group": "ops",
    "value": 9,
    "target": 0,
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "MT5-Convert=1; MT5-CostState=1; MT5-DashboardFence=1; MT5-Fences=1; MT5-MergeDocket=75; MT5-PushBacklog=1; Quant-CertLive=1; QuantForge-DashPush=1; QuantLiveTreeUntracked=1",
+   "why": "MT5-Convert=1; MT5-CostState=1; MT5-DashboardFence=1; MT5-MergeDocket=75; MT5-MoatSilver=-1; MT5-PushBacklog=1; Quant-ComponentSweeper=1; Quant-SignTrain=1; QuantLiveTreeUntracked=1",
    "gap": 0.45
+  },
+  {
+   "metric": "component.task.MT5-AsiaMarkets",
+   "group": "components",
+   "value": {
+    "state": "idle",
+    "last_run": "2026-12-22T17:50:00+00:00",
+    "last_output": "2026-12-22T17:30:10+00:00",
+    "every_min": 5
+   },
+   "target": "producing",
+   "status": "BELOW",
+   "measured_at": "2026-12-22T18:03:52+00:00",
+   "source": "schtasks /query",
+   "why": "runs, but its log MT5-AsiaMarkets.log last moved 0.6 h ago",
+   "gap": 0.4
+  },
+  {
+   "metric": "component.task.MT5-Dept-Data",
+   "group": "components",
+   "value": {
+    "state": "idle",
+    "last_run": "2026-12-22T17:50:01+00:00",
+    "last_output": "2026-12-22T17:12:08+00:00",
+    "every_min": 10
+   },
+   "target": "producing",
+   "status": "BELOW",
+   "measured_at": "2026-12-22T18:03:52+00:00",
+   "source": "schtasks /query",
+   "why": "runs, but its log MT5-Dept-Data.log last moved 0.9 h ago",
+   "gap": 0.4
   },
   {
    "metric": "component.task.MT5-Dept-Execution",
    "group": "components",
    "value": {
     "state": "idle",
-    "last_run": "2026-12-22T17:40:01+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
     "last_output": "2026-12-22T16:33:24+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "runs, but its log MT5-Dept-Execution.log last moved 1.3 h ago",
+   "why": "runs, but its log MT5-Dept-Execution.log last moved 1.5 h ago",
    "gap": 0.4
   },
   {
@@ -1037,15 +1058,15 @@
    "group": "components",
    "value": {
     "state": "idle",
-    "last_run": "2026-12-22T17:40:01+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
     "last_output": "2026-12-22T15:22:30+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "runs, but its log MT5-Dept-Forward.log last moved 2.5 h ago",
+   "why": "runs, but its log MT5-Dept-Forward.log last moved 2.7 h ago",
    "gap": 0.4
   },
   {
@@ -1053,31 +1074,15 @@
    "group": "components",
    "value": {
     "state": "idle",
-    "last_run": "2026-12-22T17:40:01+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
     "last_output": "2026-12-22T16:37:39+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "runs, but its log MT5-Dept-Intel.log last moved 1.2 h ago",
-   "gap": 0.4
-  },
-  {
-   "metric": "component.task.MT5-Dept-Macro",
-   "group": "components",
-   "value": {
-    "state": "idle",
-    "last_run": "2026-12-22T17:40:01+00:00",
-    "last_output": "2026-12-22T15:03:52+00:00",
-    "every_min": 10
-   },
-   "target": "producing",
-   "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
-   "source": "schtasks /query",
-   "why": "runs, but its log MT5-Dept-Macro.log last moved 2.8 h ago",
+   "why": "runs, but its log MT5-Dept-Intel.log last moved 1.4 h ago",
    "gap": 0.4
   },
   {
@@ -1085,47 +1090,15 @@
    "group": "components",
    "value": {
     "state": "idle",
-    "last_run": "2026-12-22T17:40:01+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
     "last_output": "2026-12-22T17:04:58+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "runs, but its log MT5-Dept-Validate.log last moved 0.8 h ago",
-   "gap": 0.4
-  },
-  {
-   "metric": "component.task.MT5-FTMO-AllocatorQuick",
-   "group": "components",
-   "value": {
-    "state": "idle",
-    "last_run": "2026-12-22T17:40:57+00:00",
-    "last_output": "2026-12-22T17:17:24+00:00",
-    "every_min": 1
-   },
-   "target": "producing",
-   "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
-   "source": "schtasks /query",
-   "why": "runs, but its log MT5-FTMO-AllocatorQuick.log last moved 0.6 h ago",
-   "gap": 0.4
-  },
-  {
-   "metric": "component.task.MT5-MoatSilver",
-   "group": "components",
-   "value": {
-    "state": "idle",
-    "last_run": "2026-12-22T17:23:01+00:00",
-    "last_output": "2026-12-22T13:38:04+00:00",
-    "every_min": 60
-   },
-   "target": "producing",
-   "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
-   "source": "schtasks /query",
-   "why": "runs, but its log MT5-MoatSilver.log last moved 4.2 h ago",
+   "why": "runs, but its log MT5-Dept-Validate.log last moved 1.0 h ago",
    "gap": 0.4
   },
   {
@@ -1133,15 +1106,15 @@
    "group": "components",
    "value": {
     "state": "idle",
-    "last_run": "2026-12-22T17:39:00+00:00",
+    "last_run": "2026-12-22T17:54:00+00:00",
     "last_output": "2026-12-16T07:23:22+00:00",
     "every_min": 5
    },
    "target": "producing",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "runs, but its log io_priority.log last moved 154.5 h ago",
+   "why": "runs, but its log io_priority.log last moved 154.7 h ago",
    "gap": 0.4
   },
   {
@@ -1149,15 +1122,15 @@
    "group": "components",
    "value": {
     "state": "idle",
-    "last_run": "2026-12-22T17:38:15+00:00",
+    "last_run": "2026-12-22T17:53:15+00:00",
     "last_output": "2026-12-03T03:07:54+00:00",
     "every_min": 5
    },
    "target": "producing",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "runs, but its log Quant-RiskEngine.log last moved 470.7 h ago",
+   "why": "runs, but its log Quant-RiskEngine.log last moved 470.9 h ago",
    "gap": 0.4
   },
   {
@@ -1169,7 +1142,7 @@
    },
    "target": "producing",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "https (desk_state.json)",
    "why": "unreachable: HTTPError: HTTP Error 530: <none>",
    "gap": 0.4
@@ -1187,7 +1160,7 @@
    },
    "target": "producing (24/7 free swarm)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/free_chain_calls.jsonl",
    "why": "swarm: DARK: key not set (AGENTROUTER)",
    "gap": 0.35
@@ -1205,7 +1178,7 @@
    },
    "target": "producing (24/7 free swarm)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/free_chain_calls.jsonl",
    "why": "no call in 24h; last ok None; swarm: REFUSED: weak model (27B parameters); route DEAD (credit) since 2026-12-09T09:10:00+00:00: HTTP 402: {\"message\":\"Payment required to access this resource. Visit your billing tab.\",\"type\":\"payment_required_error\"; re-probed after 2026-12-17T04:17:39+00:00",
    "gap": 0.35
@@ -1223,7 +1196,7 @@
    },
    "target": "producing (24/7 free swarm)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/free_chain_calls.jsonl",
    "why": "swarm: REFUSED: unrecognised -- not a declared flagship family",
    "gap": 0.35
@@ -1241,7 +1214,7 @@
    },
    "target": "producing (24/7 free swarm)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/free_chain_calls.jsonl",
    "why": "0/1 ok in 24h; route DEAD (down) since 2026-12-16T12:20:40+00:00: HTTP 502: {\"error\":{\"message\":\"All 3 routed attempt(s) failed with upstream provider errors (rate_limited \u00d71, upstream_e; re-probed after 2026-12-16T17:36:39+00:00",
    "gap": 0.35
@@ -1259,7 +1232,7 @@
    },
    "target": "producing (24/7 free swarm)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/free_chain_calls.jsonl",
    "why": "no call in 24h; last ok None; swarm: REFUSED: weak variant (flash tier of its family); route DEAD (account) since 2026-12-09T22:35:34+00:00: HTTP 429: [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and b; re-probed after 2026-12-17T03:35:46+00:00",
    "gap": 0.35
@@ -1277,7 +1250,7 @@
    },
    "target": "producing (24/7 free swarm)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/free_chain_calls.jsonl",
    "why": "swarm: REFUSED: unrecognised -- not a declared flagship family",
    "gap": 0.35
@@ -1295,7 +1268,7 @@
    },
    "target": "producing (24/7 free swarm)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/free_chain_calls.jsonl",
    "why": "no call in the free-chain ledger",
    "gap": 0.35
@@ -1313,7 +1286,7 @@
    },
    "target": "producing (24/7 free swarm)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/free_chain_calls.jsonl",
    "why": "swarm: REFUSED: weak variant (mini/nano/lite/small/air/distill/flash-tier)",
    "gap": 0.35
@@ -1331,7 +1304,7 @@
    },
    "target": "producing (24/7 free swarm)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/free_chain_calls.jsonl",
    "why": "swarm: DARK: key not set (MODELSCOPE_API_KEY)",
    "gap": 0.35
@@ -1349,7 +1322,7 @@
    },
    "target": "producing (24/7 free swarm)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/free_chain_calls.jsonl",
    "why": "no call in 24h; last ok 2026-12-09T16:55:33+00:00; swarm: REFUSED: unrecognised -- not a declared flagship family",
    "gap": 0.35
@@ -1367,7 +1340,7 @@
    },
    "target": "producing (24/7 free swarm)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/free_chain_calls.jsonl",
    "why": "0/3 ok in 24h; swarm: DARK: model no longer listed by the provider (stale pin)",
    "gap": 0.35
@@ -1385,7 +1358,7 @@
    },
    "target": "producing (24/7 free swarm)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/free_chain_calls.jsonl",
    "why": "no call in 24h; last ok None; swarm: DARK: model no longer listed by the provider (stale pin); route DEAD (account) since 2026-12-09T09:10:00+00:00: HTTP 402: {\"code\":30001,\"message\":\"Sorry, your account balance is insufficient\",\"data\":null}; re-probed after 2026-12-09T21:02:04+00:00",
    "gap": 0.35
@@ -1403,7 +1376,7 @@
    },
    "target": "producing (24/7 free swarm)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/free_chain_calls.jsonl",
    "why": "no call in 24h; last ok None; route DEAD (account) since 2026-12-09T13:13:48+00:00: HTTP 403: {\"error\":{\"message\":\"Insufficient user quota, remaining quota: \u2726-0.001722 (request id: 20261209221424102298172; re-probed after 2026-12-10T06:14:23+00:00",
    "gap": 0.35
@@ -1421,7 +1394,7 @@
    },
    "target": "producing (24/7 free swarm)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/free_chain_calls.jsonl",
    "why": "no call in 24h; last ok None; swarm: REFUSED: weak variant (flash tier of its family); route DEAD (account) since 2026-12-09T22:50:00+00:00: HTTP 429: {\"error\":{\"code\":\"1113\",\"message\":\"\u4f59\u989d\u4e0d\u8db3\u6216\u65e0\u53ef\u7528\u8d44\u6e90\u5305,\u8bf7\u5145\u503c\u3002\"}}; re-probed after 2026-12-17T01:49:09+00:00",
    "gap": 0.35
@@ -1440,7 +1413,7 @@
    "status": "BELOW",
    "measured_at": "2026-12-21T23:43:57.520812+00:00",
    "source": "reports/MISSED_GROWTH.json",
-   "why": "18.1 h old",
+   "why": "18.3 h old",
    "gap": 0.3
   },
   {
@@ -1489,20 +1462,20 @@
    "status": "BELOW",
    "measured_at": "2026-12-22T15:25:47+00:00",
    "source": "C:\\opt\\quant\\desks\\mt5\\data\\brain\\GENERATOR_CENSUS.json",
-   "why": "0 missing, 7 idle (RED) of 31; 2.4 h old",
+   "why": "0 missing, 7 idle (RED) of 31; 2.6 h old",
    "gap": 0.2258
   },
   {
    "metric": "compute.waste_core_hours",
    "group": "ops",
    "value": {
-    "waste_core_h_24h": 45.229,
+    "waste_core_h_24h": 45.076,
     "findings": [
      {
       "kind": "duplicate",
       "job": "run_sharded_gauntlet",
-      "instances_now": 2,
-      "waste_core_h_1h": 0.3995
+      "instances_now": 4,
+      "waste_core_h_1h": 0.491
      },
      {
       "kind": "duplicate",
@@ -1513,20 +1486,26 @@
      {
       "kind": "duplicate",
       "job": "hourly_cycle",
-      "instances_now": 16,
-      "waste_core_h_1h": 0.0695
+      "instances_now": 13,
+      "waste_core_h_1h": 0.0575
      },
      {
       "kind": "duplicate",
-      "job": "sync_shadow_to_git",
-      "instances_now": 2,
-      "waste_core_h_1h": 0.0014
-     },
-     {
-      "kind": "duplicate",
-      "job": "hard_deadline",
+      "job": "test_instrument_coverage",
       "instances_now": 3,
-      "waste_core_h_1h": 0.0039
+      "waste_core_h_1h": 0.0006
+     },
+     {
+      "kind": "duplicate",
+      "job": "test_producer_contract",
+      "instances_now": 3,
+      "waste_core_h_1h": 0.0173
+     },
+     {
+      "kind": "duplicate",
+      "job": "sim",
+      "instances_now": 8,
+      "waste_core_h_1h": 0.0038
      },
      {
       "task": "Claude-Bridge-Watchdog",
@@ -1540,84 +1519,77 @@
       "last_result": "-2147020576",
       "kind": "timeout_run",
       "job": "allocator_evolution",
-      "waste_core_h_24h": 1.6044
+      "waste_core_h_24h": 1.6135
      },
      {
       "task": "MT5-AllocatorFast",
       "last_result": "-2147020576",
       "kind": "timeout_run",
       "job": "pf_allocator:auto",
-      "waste_core_h_24h": 11.0459
+      "waste_core_h_24h": 11.0554
+     },
+     {
+      "task": "MT5-AllocatorWatch",
+      "last_result": "-2147020576",
+      "kind": "timeout_run",
+      "job": "hourly_cycle:allocator_watch",
+      "waste_core_h_24h": 0.0679
      },
      {
       "task": "MT5-AsiaMarkets",
-      "last_result": "2",
-      "kind": "failed_run",
+      "last_result": "-2147020576",
+      "kind": "timeout_run",
       "job": "asia_markets",
-      "waste_core_h_24h": 0.0073
+      "waste_core_h_24h": 0.008
      },
      {
-      "task": "MT5-Compiler",
-      "last_result": "1",
-      "kind": "failed_run",
+      "task": "MT5-AxisIngest",
+      "last_result": "-2147020576",
+      "kind": "timeout_run",
+      "job": "run_axis_ingest",
+      "waste_core_h_24h": 0.0015
+     },
+     {
+      "task": "MT5-ClockFixer",
+      "last_result": "-2147020576",
+      "kind": "timeout_run",
       "job": "cpu_admission",
-      "waste_core_h_24h": 0.0604
+      "waste_core_h_24h": 0.0599
      },
      {
       "task": "MT5-Convert",
       "last_result": "1",
       "kind": "failed_run",
       "job": "cpu_admission",
-      "waste_core_h_24h": 0.0604
+      "waste_core_h_24h": 0.0599
      },
      {
       "task": "MT5-ConvertSwarm",
       "last_result": "-2147020576",
       "kind": "timeout_run",
       "job": "run_convert_swarm",
-      "waste_core_h_24h": 0.0034
-     },
-     {
-      "task": "MT5-CoreScheduler",
-      "last_result": "-2147020576",
-      "kind": "timeout_run",
-      "job": "core_scheduler",
-      "waste_core_h_24h": 0.8959
-     },
-     {
-      "task": "MT5-CostState",
-      "last_result": "1",
-      "kind": "failed_run",
-      "job": "cost_surface",
-      "waste_core_h_24h": 0.0252
-     },
-     {
-      "task": "MT5-DashboardFence",
-      "last_result": "1",
-      "kind": "failed_run",
-      "job": "check_dashboard_publication",
-      "waste_core_h_24h": 0.0028
+      "waste_core_h_24h": 0.0035
      }
     ],
-    "total_core_h_24h": 216.853
+    "total_core_h_24h": 215.842
    },
    "target": "0 (no duplicates, no failed/timeout re-runs, no zero-value burn)",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:41:48+00:00",
+   "measured_at": "2026-12-22T18:00:39+00:00",
    "source": "reports/COMPUTE_BROKER.json (compute_broker.py)",
-   "why": "duplicate run_sharded_gauntlet; duplicate vault_mcp_server; duplicate hourly_cycle; duplicate sync_shadow_to_git; duplicate hard_deadline; failed_run bridge_watchdog",
-   "gap": 0.2086
+   "why": "duplicate run_sharded_gauntlet; duplicate vault_mcp_server; duplicate hourly_cycle; duplicate test_instrument_coverage; duplicate test_producer_contract; duplicate sim",
+   "gap": 0.2088
   },
   {
    "metric": "testable_or_converting_share",
    "group": "judge",
-   "value": 0.851694,
+   "value": 0.830377,
    "target": 1.0,
    "status": "BELOW",
-   "measured_at": "2026-12-22T16:50:06+00:00",
+   "measured_at": "2026-12-22T17:50:16+00:00",
    "source": "C:\\opt\\quant\\desks\\mt5\\reports\\TESTABILITY_LAW.json",
-   "why": "1144418 cells have no lawful fate",
-   "gap": 0.1483
+   "why": "1350747 cells have no lawful fate; share 0.8304 fell below its floor 0.8517",
+   "gap": 0.1696
   },
   {
    "metric": "log_growth.ftmo.7d",
@@ -1625,24 +1597,24 @@
    "value": -0.006725,
    "target": "> 0",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:50:32+00:00",
+   "measured_at": "2026-12-22T18:00:35+00:00",
    "source": "reports/FTMO_ACCOUNT_STATE.json",
-   "why": "vs the snapshot at 2026-12-15T17:49:06+00:00",
+   "why": "vs the snapshot at 2026-12-15T17:59:53+00:00",
    "gap": 0.1345
   },
   {
    "metric": "regime.verdicts_24h",
    "group": "regime",
    "value": {
-    "rounds": 22,
+    "rounds": 21,
     "model_changes": 3
    },
    "target": ">= 24 arena rounds/day",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/regime_arena/rounds.jsonl",
    "why": "every round re-judges every challenger",
-   "gap": 0.0833
+   "gap": 0.125
   },
   {
    "metric": "log_growth.ftmo.today",
@@ -1650,7 +1622,7 @@
    "value": -0.003308,
    "target": "> 0",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:50:32+00:00",
+   "measured_at": "2026-12-22T18:00:35+00:00",
    "source": "reports/FTMO_ACCOUNT_STATE.json",
    "why": "vs today's day-start equity",
    "gap": 0.0662
@@ -1661,7 +1633,7 @@
    "value": -0.002713,
    "target": "> 0",
    "status": "BELOW",
-   "measured_at": "2026-12-22T17:50:05+00:00",
+   "measured_at": "2026-12-22T18:00:06+00:00",
    "source": "reports/E8_EXEC.json",
    "why": "vs today's day-start equity",
    "gap": 0.0543
@@ -1695,33 +1667,33 @@
    "value": {
     "pools": {
      "allocator": {
-      "value_per_core_hour": 1.269,
+      "value_per_core_hour": 1.183,
       "unit": "scored solves / 24 h",
-      "core_h_24h": 33.0852,
+      "core_h_24h": 32.9678,
       "status": "MEASURED"
      },
      "other": {
       "value_per_core_hour": null,
       "unit": null,
-      "core_h_24h": 26.5097,
+      "core_h_24h": 28.1706,
       "status": "UNMEASURED"
      },
      "float": {
       "value_per_core_hour": null,
       "unit": null,
-      "core_h_24h": 48.5994,
+      "core_h_24h": 48.2609,
       "status": "NOT_SCHEDULED_BY_VALUE"
      },
      "research": {
       "value_per_core_hour": null,
       "unit": "certified survivors",
-      "core_h_24h": 37.5328,
+      "core_h_24h": 35.3255,
       "status": "UNMEASURED"
      },
      "judge": {
-      "value_per_core_hour": 79.564,
+      "value_per_core_hour": 79.573,
       "unit": "first terminal verdicts / 24 h",
-      "core_h_24h": 71.1255,
+      "core_h_24h": 71.1172,
       "status": "MEASURED"
      }
     },
@@ -1729,20 +1701,20 @@
      {
       "job": "run_sharded_gauntlet",
       "pool": "judge",
-      "core_h_24h": 16.7318,
+      "core_h_24h": 16.7476,
       "value": null,
       "value_status": "UNMEASURED",
       "value_per_core_hour": null,
-      "instances_now": 2,
+      "instances_now": 4,
       "duplicates_now": 1,
       "runtime_median_s": 21.3,
       "rss_peak_mb": 4182.3,
-      "io_gb_24h": 396.195
+      "io_gb_24h": 395.635
      },
      {
       "job": "warm_gauntlet_cache",
       "pool": "judge",
-      "core_h_24h": 16.3316,
+      "core_h_24h": 16.0824,
       "value": null,
       "value_status": "UNMEASURED",
       "value_per_core_hour": null,
@@ -1750,12 +1722,12 @@
       "duplicates_now": 0,
       "runtime_median_s": 3331.6,
       "rss_peak_mb": 8557.4,
-      "io_gb_24h": 486.667
+      "io_gb_24h": 481.612
      },
      {
       "job": "pf_allocator:auto",
       "pool": "allocator",
-      "core_h_24h": 11.0459,
+      "core_h_24h": 11.0554,
       "value": null,
       "value_status": "UNMEASURED",
       "value_per_core_hour": null,
@@ -1763,12 +1735,12 @@
       "duplicates_now": 0,
       "runtime_median_s": 4681.2,
       "rss_peak_mb": 6308.3,
-      "io_gb_24h": 376.823
+      "io_gb_24h": 375.815
      },
      {
       "job": "prop_challenge_allocator:ftmo:quick",
       "pool": "allocator",
-      "core_h_24h": 10.8688,
+      "core_h_24h": 10.9946,
       "value": null,
       "value_status": "UNMEASURED",
       "value_per_core_hour": null,
@@ -1776,12 +1748,12 @@
       "duplicates_now": 0,
       "runtime_median_s": 33.1,
       "rss_peak_mb": 11583.1,
-      "io_gb_24h": 119.209
+      "io_gb_24h": 118.973
      },
      {
       "job": "judge_lookahead",
       "pool": "judge",
-      "core_h_24h": 10.1466,
+      "core_h_24h": 10.4527,
       "value": null,
       "value_status": "UNMEASURED",
       "value_per_core_hour": null,
@@ -1789,38 +1761,38 @@
       "duplicates_now": 0,
       "runtime_median_s": 10922.5,
       "rss_peak_mb": 174.8,
-      "io_gb_24h": 388.23
-     },
-     {
-      "job": "producer",
-      "pool": "research",
-      "core_h_24h": 9.4109,
-      "value": null,
-      "value_status": "UNMEASURED",
-      "value_per_core_hour": null,
-      "instances_now": 19,
-      "duplicates_now": 0,
-      "runtime_median_s": 72.9,
-      "rss_peak_mb": 6459.8,
-      "io_gb_24h": 200.884
+      "io_gb_24h": 389.908
      },
      {
       "job": "session_variant_remap",
       "pool": "judge",
-      "core_h_24h": 9.4094,
+      "core_h_24h": 9.3833,
       "value": null,
       "value_status": "UNMEASURED",
       "value_per_core_hour": null,
-      "instances_now": 1,
+      "instances_now": 0,
       "duplicates_now": 0,
-      "runtime_median_s": 1112.5,
+      "runtime_median_s": 1163.4,
       "rss_peak_mb": 6191.5,
-      "io_gb_24h": 382.67
+      "io_gb_24h": 382.227
+     },
+     {
+      "job": "producer",
+      "pool": "research",
+      "core_h_24h": 9.3649,
+      "value": null,
+      "value_status": "UNMEASURED",
+      "value_per_core_hour": null,
+      "instances_now": 18,
+      "duplicates_now": 0,
+      "runtime_median_s": 126.3,
+      "rss_peak_mb": 6459.8,
+      "io_gb_24h": 205.554
      },
      {
       "job": "qquant_gates",
       "pool": "judge",
-      "core_h_24h": 7.9835,
+      "core_h_24h": 8.0524,
       "value": null,
       "value_status": "UNMEASURED",
       "value_per_core_hour": null,
@@ -1828,13 +1800,13 @@
       "duplicates_now": 0,
       "runtime_median_s": 2864.2,
       "rss_peak_mb": 660.8,
-      "io_gb_24h": 18.247
+      "io_gb_24h": 18.611
      }
     ]
    },
    "target": "every scheduled pool produces value per core-hour > 0",
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:41:48+00:00",
+   "measured_at": "2026-12-22T18:00:39+00:00",
    "source": "reports/COMPUTE_BROKER.json (compute_broker.py)",
    "why": "value unmeasured: ['research']",
    "gap": 0.5
@@ -1866,7 +1838,7 @@
    "status": "UNMEASURED",
    "measured_at": "2026-12-22T16:36:07+00:00",
    "source": "reports/REGIME_ARENA.json",
-   "why": "arena round 61 min old; none live = the allocator holds (Rule 1)",
+   "why": "arena round 73 min old; none live = the allocator holds (Rule 1)",
    "gap": 0.5
   },
   {
@@ -1906,9 +1878,9 @@
    "value": null,
    "target": null,
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/SIX_HOUR_BUILDER.json",
-   "why": "SIX_HOUR_BUILDER.json absent or 13.5 h old: task Quant-SixHourBuilder",
+   "why": "SIX_HOUR_BUILDER.json absent or 13.7 h old: task Quant-SixHourBuilder",
    "gap": null
   },
   {
@@ -1917,9 +1889,9 @@
    "value": null,
    "target": null,
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/SIX_HOUR_BUILDER.json",
-   "why": "SIX_HOUR_BUILDER.json absent or 13.5 h old: task Quant-SixHourBuilder",
+   "why": "SIX_HOUR_BUILDER.json absent or 13.7 h old: task Quant-SixHourBuilder",
    "gap": null
   },
   {
@@ -1928,9 +1900,9 @@
    "value": null,
    "target": null,
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/SIX_HOUR_BUILDER.json",
-   "why": "SIX_HOUR_BUILDER.json absent or 13.5 h old: task Quant-SixHourBuilder",
+   "why": "SIX_HOUR_BUILDER.json absent or 13.7 h old: task Quant-SixHourBuilder",
    "gap": null
   },
   {
@@ -1939,9 +1911,9 @@
    "value": null,
    "target": null,
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/SIX_HOUR_BUILDER.json",
-   "why": "SIX_HOUR_BUILDER.json absent or 13.5 h old: task Quant-SixHourBuilder",
+   "why": "SIX_HOUR_BUILDER.json absent or 13.7 h old: task Quant-SixHourBuilder",
    "gap": null
   },
   {
@@ -1950,9 +1922,9 @@
    "value": null,
    "target": null,
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/SIX_HOUR_BUILDER.json",
-   "why": "SIX_HOUR_BUILDER.json absent or 13.5 h old: task Quant-SixHourBuilder",
+   "why": "SIX_HOUR_BUILDER.json absent or 13.7 h old: task Quant-SixHourBuilder",
    "gap": null
   },
   {
@@ -1961,7 +1933,7 @@
    "value": null,
    "target": 300,
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "C:\\ProgramData\\QuantBox\\deploy\\PUSH_STATS.json",
    "why": "no landed push matched a deploy",
    "gap": null
@@ -1977,9 +1949,9 @@
    },
    "target": ">= 0.20 floor (GROWTH_GOVERNANCE)",
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/pf_allocation.json",
-   "why": "age 148 min",
+   "why": "age 160 min",
    "gap": null
   },
   {
@@ -1988,9 +1960,9 @@
    "value": null,
    "target": null,
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/FIXERS.json",
-   "why": "report 8213 min old",
+   "why": "report 8225 min old",
    "gap": null
   },
   {
@@ -1999,9 +1971,9 @@
    "value": null,
    "target": null,
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/FIXERS.json",
-   "why": "report 8213 min old",
+   "why": "report 8225 min old",
    "gap": null
   },
   {
@@ -2010,9 +1982,9 @@
    "value": null,
    "target": null,
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/FIXERS.json",
-   "why": "report 8213 min old",
+   "why": "report 8225 min old",
    "gap": null
   },
   {
@@ -2021,9 +1993,9 @@
    "value": null,
    "target": null,
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/FIXERS.json",
-   "why": "report 8213 min old",
+   "why": "report 8225 min old",
    "gap": null
   },
   {
@@ -2032,9 +2004,9 @@
    "value": null,
    "target": null,
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/FIXERS.json",
-   "why": "report 8213 min old",
+   "why": "report 8225 min old",
    "gap": null
   },
   {
@@ -2043,7 +2015,7 @@
    "value": null,
    "target": "> 0",
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/E8_EXEC.json",
    "why": "no snapshot 30d old yet in data/scoreboard_equity.jsonl (history starts 2026-12-03T00:51:47+00:00)",
    "gap": null
@@ -2054,7 +2026,7 @@
    "value": null,
    "target": "> 0",
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/FTMO_ACCOUNT_STATE.json",
    "why": "no snapshot 30d old yet in data/scoreboard_equity.jsonl (history starts 2026-12-03T00:51:47+00:00)",
    "gap": null
@@ -2065,7 +2037,7 @@
    "value": null,
    "target": "> 0",
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/gateway_state.json",
    "why": "no snapshot 30d old yet in data/scoreboard_equity.jsonl (history starts 2026-12-03T00:51:47+00:00)",
    "gap": null
@@ -2076,7 +2048,7 @@
    "value": null,
    "target": "one nightly full solve per venue (< 30 h)",
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/PROP_ALLOCATOR_SCHED.json",
    "why": "no full solve recorded yet under the schedule: {'e8': '2026-12-16T00:05:43+00:00', 'ftmo': None}",
    "gap": null
@@ -2087,7 +2059,7 @@
    "value": null,
    "target": "warm J >= nightly full J on the same inputs",
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/PROP_ALLOCATOR_SCHED.json",
    "why": "no warm pass yet on a nightly full solve's signature",
    "gap": null
@@ -2113,7 +2085,7 @@
    "value": null,
    "target": "screen cheaply, full gauntlet for survivors, every attempt charged",
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/JUDGE_FIXES.json",
    "why": "NOT_BUILT: effect not yet measured; a slice screen judges a different series than the gauntlet, so it would change verdicts; the verdict-neutral form (order by measured build cost) is not built yet. Measured: 2,335 of 4,491 built cells (52%) produce no series at all -- the cheap-first target.",
    "gap": null
@@ -2124,7 +2096,7 @@
    "value": null,
    "target": "exact duplicate series judged once",
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/JUDGE_FIXES.json",
    "why": "NOT_BUILT: effect not yet measured; measured 287 of 2,156 series (13%) exact duplicates on the same symbol; the build that produces them is already paid and gates cost ~0.01 s/cell, so dedupe saves seconds per sweep",
    "gap": null
@@ -2135,9 +2107,9 @@
    "value": null,
    "target": "~100% of free daily limits (24/7 swarm)",
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/LLM_BUDGET_CENSUS.json",
-   "why": "154 min old",
+   "why": "166 min old",
    "gap": null
   },
   {
@@ -2146,9 +2118,9 @@
    "value": null,
    "target": 1.0,
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/ORGAN_CENSUS.json",
-   "why": "census 27.1 h old",
+   "why": "census 27.3 h old",
    "gap": null
   },
   {
@@ -2157,9 +2129,9 @@
    "value": null,
    "target": "14/14",
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/SWARM_PROVIDERS.json",
-   "why": "stale: 56 min old (the supervisor writes it every pass)",
+   "why": "stale: 68 min old (the supervisor writes it every pass)",
    "gap": null
   },
   {
@@ -2168,21 +2140,21 @@
    "value": null,
    "target": "rows < 15 min old",
    "status": "UNMEASURED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/SWEEPER_ROWS.json",
-   "why": "SWEEPER_ROWS.json 8213 min old: task Quant-ComponentSweeper",
+   "why": "SWEEPER_ROWS.json 8225 min old: task Quant-ComponentSweeper",
    "gap": null
   },
   {
    "metric": "book_fresh.fusion",
    "group": "books",
-   "value": 147.8,
+   "value": 159.8,
    "target": "<= 120 min",
    "status": "PARKED",
    "measured_at": "2026-12-22T15:24:07+00:00",
    "source": "reports\\pf_allocation.json",
    "why": "age in minutes; PARKED while GATEWAY_PAUSED (principal withdrew the money)",
-   "gap": 0.558
+   "gap": 0.5829
   },
   {
    "metric": "component.fusion-allocator",
@@ -2193,9 +2165,9 @@
    },
    "target": "producing",
    "status": "PARKED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desks/mt5/reports/pf_allocation.json",
-   "why": "148 min old; PARKED while desks/mt5/data/GATEWAY_PAUSED exists",
+   "why": "160 min old; PARKED while desks/mt5/data/GATEWAY_PAUSED exists",
    "gap": null
   },
   {
@@ -2204,7 +2176,7 @@
    "value": 286,
    "target": ">= 1 funded LIVE row",
    "status": "PARKED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/sleeves.json",
    "why": "PARKED while GATEWAY_PAUSED (principal withdrew the money)",
    "gap": null
@@ -2215,9 +2187,9 @@
    "value": 0.0,
    "target": "> 0",
    "status": "PARKED",
-   "measured_at": "2026-12-22T17:51:09+00:00",
+   "measured_at": "2026-12-22T18:03:03+00:00",
    "source": "data/gateway_state.json",
-   "why": "vs the snapshot at 2026-12-15T17:49:06+00:00; PARKED: Fusion money withdrawn by the principal (ruin rail EQUITY_FLOOR)",
+   "why": "vs the snapshot at 2026-12-15T17:59:53+00:00; PARKED: Fusion money withdrawn by the principal (ruin rail EQUITY_FLOOR)",
    "gap": null
   },
   {
@@ -2226,7 +2198,7 @@
    "value": 0.0,
    "target": "> 0",
    "status": "PARKED",
-   "measured_at": "2026-12-22T17:51:09+00:00",
+   "measured_at": "2026-12-22T18:03:03+00:00",
    "source": "data/gateway_state.json",
    "why": "vs today's day-start equity; PARKED: Fusion money withdrawn by the principal (ruin rail EQUITY_FLOOR)",
    "gap": null
@@ -2234,10 +2206,10 @@
   {
    "metric": "deal_clock.fusion",
    "group": "trading",
-   "value": 1285.66,
+   "value": 1285.86,
    "target": "<= 48 h",
    "status": "PARKED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/order_door_ledger.jsonl (libs/ops/deal_clock.py)",
    "why": "last accepted open 2026-10-30T04:12:06+00:00; 0 refused since (last: autotrading_disabled); callers gateway; PARKED while GATEWAY_PAUSED (principal withdrew the money)",
    "gap": null
@@ -2255,7 +2227,7 @@
    "status": "OK",
    "measured_at": "2026-12-22T17:50:52+00:00",
    "source": "reports/ALLOCATOR_EVOLUTION.json",
-   "why": "status RUNNING; last {\"action\": \"SWITCH\", \"at\": \"2026-12-22T17:31:43+00:00\", \"column\": \"GBPNZD_formula_asia\", \"size_mult\": 2.0, \"variant\": \"s (report 0 min old)",
+   "why": "status RUNNING; last {\"action\": \"SWITCH\", \"at\": \"2026-12-22T17:31:43+00:00\", \"column\": \"GBPNZD_formula_asia\", \"size_mult\": 2.0, \"variant\": \"s (report 12 min old)",
    "gap": null
   },
   {
@@ -2263,14 +2235,14 @@
    "group": "allocator",
    "value": {
     "columns_updated": {
-     "ftmo": 92,
-     "e8": 92
+     "ftmo": 93,
+     "e8": 93
     },
-    "last_update": "2026-12-22T17:14:40+00:00"
+    "last_update": "2026-12-22T17:59:07+00:00"
    },
    "target": ">= 1 column moved by live/forward R, <= 3 h old",
    "status": "OK",
-   "measured_at": "2026-12-22T17:14:40+00:00",
+   "measured_at": "2026-12-22T17:59:07+00:00",
    "source": "reports/*_ALLOCATOR.json",
    "why": "loss_posterior.blend: live fills + forward clocks into each column's world",
    "gap": null
@@ -2286,7 +2258,7 @@
    },
    "target": "0 corrupt columns",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/*_ALLOCATOR.json",
    "why": "columns whose world exceeds CORRUPT_DAY_R (quarantined from the solve)",
    "gap": null
@@ -2294,10 +2266,10 @@
   {
    "metric": "book_fresh.e8",
    "group": "books",
-   "value": 34.6,
+   "value": 2.4,
    "target": "<= 180 min",
    "status": "OK",
-   "measured_at": "2026-12-22T17:17:24+00:00",
+   "measured_at": "2026-12-22T18:01:31+00:00",
    "source": "reports\\E8_ALLOCATOR.json",
    "why": "age in minutes",
    "gap": null
@@ -2305,10 +2277,10 @@
   {
    "metric": "book_fresh.ftmo",
    "group": "books",
-   "value": 38.5,
+   "value": 5.2,
    "target": "<= 180 min",
    "status": "OK",
-   "measured_at": "2026-12-22T17:13:26+00:00",
+   "measured_at": "2026-12-22T17:58:43+00:00",
    "source": "reports\\FTMO_ALLOCATOR.json",
    "why": "age in minutes",
    "gap": null
@@ -2319,7 +2291,7 @@
    "value": "OK",
    "target": "OK (not NO_BOOK)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:50:05+00:00",
+   "measured_at": "2026-12-22T18:00:06+00:00",
    "source": "reports/E8_EXEC.json",
    "why": " (report 0 min old)",
    "gap": null
@@ -2330,9 +2302,9 @@
    "value": "OK",
    "target": "OK (not NO_BOOK)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:50:32+00:00",
+   "measured_at": "2026-12-22T18:00:35+00:00",
    "source": "reports/FTMO_EXEC.json",
-   "why": " (report 1 min old)",
+   "why": " (report 2 min old)",
    "gap": null
   },
   {
@@ -2341,9 +2313,9 @@
    "value": "OK",
    "target": "OK (not NO_BOOK)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:03+00:00",
+   "measured_at": "2026-12-22T18:01:02+00:00",
    "source": "reports/FTMO_GOLD.json",
-   "why": " (report 1 min old)",
+   "why": " (report 3 min old)",
    "gap": null
   },
   {
@@ -2352,7 +2324,7 @@
    "value": 0.8,
    "target": "pass <= 10 min ago",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:09.369691+00:00",
+   "measured_at": "2026-12-22T18:03:03.657000+00:00",
    "source": "data/GATEWAY_LOADED.json",
    "why": "gateway passes; trading PARKED (GATEWAY_PAUSED, money withdrawn)",
    "gap": null
@@ -2360,10 +2332,10 @@
   {
    "metric": "ftmo.inactivity_days_left",
    "group": "books",
-   "value": 29.88,
+   "value": 29.87,
    "target": ">= 15.0",
    "status": "OK",
-   "measured_at": "2026-12-22T17:37:16+00:00",
+   "measured_at": "2026-12-22T17:52:04+00:00",
    "source": "reports/FTMO_INACTIVITY.json",
    "why": "breach at 2027-01-21T16:43:42+00:00 server; a normal own-lane trade resets it",
    "gap": null
@@ -2376,7 +2348,7 @@
    },
    "target": "follower never armed",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/FTMO_FOLLOWER.json",
    "why": "PERMANENT: NO COPY ACCOUNTS",
    "gap": null
@@ -2392,7 +2364,7 @@
    },
    "target": "Quant-SixHourBuilder enabled",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "SCOREBOARD_TASKS.json",
    "why": "",
    "gap": null
@@ -2406,9 +2378,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desks/mt5/reports/CLAUDE_RUN_HEALTH.json",
-   "why": "427 min old; Run-ClaudeFix.ps1 writes it every brain/fix run; AUTH_FAIL = the CLI refused (403/billing/login), every Claude lane is down",
+   "why": "439 min old; Run-ClaudeFix.ps1 writes it every brain/fix run; AUTH_FAIL = the CLI refused (403/billing/login), every Claude lane is down",
    "gap": null
   },
   {
@@ -2416,11 +2388,11 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_output": "2026-12-22T17:50:23+00:00"
+    "last_output": "2026-12-22T18:01:51+00:00"
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desks/mt5/reports/DASHBOARD_FEED.json",
    "why": "2 min old",
    "gap": null
@@ -2430,11 +2402,11 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_output": "2026-12-22T17:51:58+00:00"
+    "last_output": "2026-12-22T18:03:53+00:00"
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desks/mt5/reports/DASHBOARD_PUSH.json",
    "why": "0 min old",
    "gap": null
@@ -2448,9 +2420,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desks/mt5/data/RELEASE.json",
-   "why": "7 min old; resealed on every landing; the QuantDeploy-Live task row covers the 5-min cadence",
+   "why": "19 min old; resealed on every landing; the QuantDeploy-Live task row covers the 5-min cadence",
    "gap": null
   },
   {
@@ -2458,13 +2430,13 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_output": "2026-12-22T17:17:24+00:00"
+    "last_output": "2026-12-22T18:01:31+00:00"
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desks/mt5/reports/E8_ALLOCATOR.json",
-   "why": "35 min old",
+   "why": "2 min old",
    "gap": null
   },
   {
@@ -2472,13 +2444,13 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_output": "2026-12-22T17:46:28+00:00"
+    "last_output": "2026-12-22T18:01:31+00:00"
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desks/mt5/reports/E8_BOOK.json",
-   "why": "6 min old",
+   "why": "2 min old",
    "gap": null
   },
   {
@@ -2486,11 +2458,11 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_output": "2026-12-22T17:51:52+00:00"
+    "last_output": "2026-12-22T18:03:36+00:00"
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desks/mt5/reports/E8_EXEC.json",
    "why": "0 min old",
    "gap": null
@@ -2500,13 +2472,13 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_output": "2026-12-22T17:51:29+00:00"
+    "last_output": "2026-12-22T18:01:17+00:00"
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desks/mt5/data/e8_gold_heartbeat.json",
-   "why": "1 min old",
+   "why": "3 min old",
    "gap": null
   },
   {
@@ -2514,13 +2486,13 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_output": "2026-12-22T17:13:26+00:00"
+    "last_output": "2026-12-22T17:58:43+00:00"
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desks/mt5/reports/FTMO_ALLOCATOR.json",
-   "why": "39 min old",
+   "why": "5 min old",
    "gap": null
   },
   {
@@ -2528,13 +2500,13 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_output": "2026-12-22T17:50:41+00:00"
+    "last_output": "2026-12-22T18:01:25+00:00"
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desks/mt5/reports/FTMO_EXEC.json",
-   "why": "1 min old",
+   "why": "3 min old",
    "gap": null
   },
   {
@@ -2542,13 +2514,13 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_output": "2026-12-22T17:52:04+00:00"
+    "last_output": "2026-12-22T18:03:03+00:00"
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desks/mt5/data/GATEWAY_LOADED.json",
-   "why": "0 min old",
+   "why": "1 min old",
    "gap": null
   },
   {
@@ -2556,13 +2528,13 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_output": "2026-12-22T17:50:55+00:00"
+    "last_output": "2026-12-22T18:01:58+00:00"
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "C:/opt/publisher/PUBLISH_LAST.json",
-   "why": "1 min old; Quant-StatePublisher (box state to GitHub LIVE, read by cloud sessions); idle/failing = GitHub state tip more than 2 h behind the box",
+   "why": "2 min old; Quant-StatePublisher (box state to GitHub LIVE, read by cloud sessions); idle/failing = GitHub state tip more than 2 h behind the box",
    "gap": null
   },
   {
@@ -2574,9 +2546,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desks/mt5/reports/JUDGING_THROUGHPUT.json",
-   "why": "39 min old",
+   "why": "51 min old",
    "gap": null
   },
   {
@@ -2584,13 +2556,13 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_output": "2026-12-22T17:51:43+00:00"
+    "last_output": "2026-12-22T18:00:53+00:00"
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desks/mt5/logs/MT5-PromoterFast.log",
-   "why": "0 min old",
+   "why": "3 min old",
    "gap": null
   },
   {
@@ -2606,7 +2578,7 @@
    },
    "target": "producing (24/7 free swarm)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/free_chain_calls.jsonl",
    "why": "7/23 ok in 24h",
    "gap": null
@@ -2624,9 +2596,9 @@
    },
    "target": "producing (24/7 free swarm)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/free_chain_calls.jsonl",
-   "why": "13/30 ok in 24h",
+   "why": "13/29 ok in 24h",
    "gap": null
   },
   {
@@ -2642,9 +2614,9 @@
    },
    "target": "producing (24/7 free swarm)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/free_chain_calls.jsonl",
-   "why": "22/187 ok in 24h",
+   "why": "22/178 ok in 24h",
    "gap": null
   },
   {
@@ -2653,16 +2625,16 @@
    "value": {
     "state": "producing",
     "dead_reason": null,
-    "last_output": "2026-12-22T17:40:14+00:00",
+    "last_output": "2026-12-22T17:55:59+00:00",
     "keys": 1,
     "roster_tuples": 2,
     "swarm_lit_tuples": 1
    },
    "target": "producing (24/7 free swarm)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/free_chain_calls.jsonl",
-   "why": "179/286 ok in 24h",
+   "why": "180/287 ok in 24h",
    "gap": null
   },
   {
@@ -2678,9 +2650,9 @@
    },
    "target": "producing (24/7 free swarm)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/free_chain_calls.jsonl",
-   "why": "19/293 ok in 24h",
+   "why": "19/284 ok in 24h",
    "gap": null
   },
   {
@@ -2694,9 +2666,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 4 min ago (every 60 min)",
+   "why": "ran 18 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -2704,15 +2676,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:02+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
     "last_output": null,
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 5 min)",
+   "why": "ran 4 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -2720,15 +2692,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:41:16+00:00",
+    "last_run": "2026-12-22T17:51:02+00:00",
     "last_output": null,
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 5 min)",
+   "why": "ran 3 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -2742,7 +2714,7 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -2752,15 +2724,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:30:01+00:00",
+    "last_run": "2026-12-22T17:45:01+00:00",
     "last_output": null,
     "every_min": 15
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 10 min ago (every 15 min)",
+   "why": "ran 9 min ago (every 15 min)",
    "gap": null
   },
   {
@@ -2768,13 +2740,13 @@
    "group": "components",
    "value": {
     "state": "on_demand",
-    "last_run": "2026-12-22T17:40:46+00:00",
+    "last_run": "2026-12-22T17:53:47+00:00",
     "last_output": "2026-12-22T17:50:51+00:00",
     "every_min": null
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -2784,15 +2756,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:41:21+00:00",
-    "last_output": "2026-12-22T17:51:41+00:00",
+    "last_run": "2026-12-22T17:53:21+00:00",
+    "last_output": "2026-12-22T18:01:55+00:00",
     "every_min": 1
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 1 min)",
+   "why": "ran 1 min ago (every 1 min)",
    "gap": null
   },
   {
@@ -2800,31 +2772,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:37:00+00:00",
-    "last_output": "2026-12-22T17:47:20+00:00",
+    "last_run": "2026-12-22T17:52:00+00:00",
+    "last_output": "2026-12-22T18:02:27+00:00",
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 3 min ago (every 5 min)",
-   "gap": null
-  },
-  {
-   "metric": "component.task.MT5-AsiaMarkets",
-   "group": "components",
-   "value": {
-    "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
-    "last_output": "2026-12-22T17:30:10+00:00",
-    "every_min": 5
-   },
-   "target": "producing",
-   "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
-   "source": "schtasks /query",
-   "why": "ran -0 min ago (every 5 min)",
+   "why": "ran 2 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -2838,9 +2794,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 40 min ago (every 60 min)",
+   "why": "ran 54 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -2854,9 +2810,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 60 min)",
+   "why": "ran 14 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -2864,15 +2820,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:41:01+00:00",
-    "last_output": "2026-12-22T17:51:51+00:00",
+    "last_run": "2026-12-22T17:51:02+00:00",
+    "last_output": "2026-12-22T18:03:05+00:00",
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 5 min)",
+   "why": "ran 3 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -2886,9 +2842,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 30 min ago (every 60 min)",
+   "why": "ran 44 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -2902,9 +2858,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 40 min ago (every 60 min)",
+   "why": "ran 54 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -2918,9 +2874,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 57 min ago (every 1440 min)",
+   "why": "ran 71 min ago (every 1440 min)",
    "gap": null
   },
   {
@@ -2928,13 +2884,13 @@
    "group": "components",
    "value": {
     "state": "on_demand",
-    "last_run": "2026-12-22T17:37:01+00:00",
+    "last_run": "2026-12-22T17:52:01+00:00",
     "last_output": null,
     "every_min": null
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -2944,15 +2900,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:28:00+00:00",
+    "last_run": "2026-12-22T17:50:02+00:00",
     "last_output": null,
     "every_min": 60
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 12 min ago (every 60 min)",
+   "why": "ran 4 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -2961,14 +2917,14 @@
    "value": {
     "state": "producing",
     "last_run": "2026-12-22T17:00:01+00:00",
-    "last_output": "2026-12-22T17:03:41+00:00",
+    "last_output": "2026-12-22T18:02:06+00:00",
     "every_min": 60
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 40 min ago (every 60 min)",
+   "why": "ran 54 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -2976,15 +2932,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:41:01+00:00",
+    "last_run": "2026-12-22T17:53:01+00:00",
     "last_output": null,
     "every_min": 1
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 1 min)",
+   "why": "ran 1 min ago (every 1 min)",
    "gap": null
   },
   {
@@ -2992,15 +2948,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
-    "last_output": "2026-12-22T17:47:15+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
+    "last_output": "2026-12-22T17:52:55+00:00",
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 5 min)",
+   "why": "ran 4 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -3014,9 +2970,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 38 min ago (every 60 min)",
+   "why": "ran 52 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -3030,9 +2986,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 109 min ago (every 1440 min)",
+   "why": "ran 123 min ago (every 1440 min)",
    "gap": null
   },
   {
@@ -3046,9 +3002,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 40 min ago (every 60 min)",
+   "why": "ran 54 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -3062,9 +3018,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 16 min ago (every 60 min)",
+   "why": "ran 30 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -3072,31 +3028,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:35:02+00:00",
+    "last_run": "2026-12-22T17:50:02+00:00",
     "last_output": null,
     "every_min": 15
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 5 min ago (every 15 min)",
-   "gap": null
-  },
-  {
-   "metric": "component.task.MT5-Dept-Data",
-   "group": "components",
-   "value": {
-    "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
-    "last_output": "2026-12-22T17:12:08+00:00",
-    "every_min": 10
-   },
-   "target": "producing",
-   "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
-   "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 15 min)",
    "gap": null
   },
   {
@@ -3104,15 +3044,31 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
-    "last_output": "2026-12-22T17:46:21+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
+    "last_output": "2026-12-22T18:02:26+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
+   "gap": null
+  },
+  {
+   "metric": "component.task.MT5-Dept-Macro",
+   "group": "components",
+   "value": {
+    "state": "producing",
+    "last_run": "2026-12-22T17:50:01+00:00",
+    "last_output": "2026-12-22T17:59:05+00:00",
+    "every_min": 10
+   },
+   "target": "producing",
+   "status": "OK",
+   "measured_at": "2026-12-22T18:03:52+00:00",
+   "source": "schtasks /query",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -3120,15 +3076,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
-    "last_output": "2026-12-22T17:35:04+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
+    "last_output": "2026-12-22T18:02:06+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -3136,15 +3092,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
-    "last_output": "2026-12-22T17:47:57+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
+    "last_output": "2026-12-22T17:56:10+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -3152,15 +3108,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
     "last_output": "2026-12-22T17:48:59+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -3168,15 +3124,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
     "last_output": "2026-12-22T17:45:08+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -3190,7 +3146,7 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -3200,15 +3156,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:35:01+00:00",
+    "last_run": "2026-12-22T17:50:02+00:00",
     "last_output": null,
     "every_min": 15
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 5 min ago (every 15 min)",
+   "why": "ran 4 min ago (every 15 min)",
    "gap": null
   },
   {
@@ -3222,9 +3178,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 1230 min ago (every 1440 min)",
+   "why": "ran 1244 min ago (every 1440 min)",
    "gap": null
   },
   {
@@ -3232,15 +3188,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:41:13+00:00",
-    "last_output": "2026-12-22T17:52:02+00:00",
+    "last_run": "2026-12-22T17:52:59+00:00",
+    "last_output": "2026-12-22T18:03:02+00:00",
     "every_min": 1
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 1 min)",
+   "why": "ran 1 min ago (every 1 min)",
    "gap": null
   },
   {
@@ -3248,15 +3204,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:33:02+00:00",
+    "last_run": "2026-12-22T17:48:01+00:00",
     "last_output": null,
     "every_min": 15
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 7 min ago (every 15 min)",
+   "why": "ran 6 min ago (every 15 min)",
    "gap": null
   },
   {
@@ -3264,15 +3220,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:41:12+00:00",
-    "last_output": "2026-12-22T17:52:02+00:00",
+    "last_run": "2026-12-22T17:53:01+00:00",
+    "last_output": "2026-12-22T18:03:01+00:00",
     "every_min": 1
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 1 min)",
+   "why": "ran 1 min ago (every 1 min)",
    "gap": null
   },
   {
@@ -3280,15 +3236,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T16:43:01+00:00",
+    "last_run": "2026-12-22T17:43:01+00:00",
     "last_output": null,
     "every_min": 60
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 57 min ago (every 60 min)",
+   "why": "ran 11 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -3302,9 +3258,25 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 1056 min ago (every 1440 min)",
+   "why": "ran 1070 min ago (every 1440 min)",
+   "gap": null
+  },
+  {
+   "metric": "component.task.MT5-FTMO-AllocatorQuick",
+   "group": "components",
+   "value": {
+    "state": "producing",
+    "last_run": "2026-12-22T17:53:57+00:00",
+    "last_output": "2026-12-22T18:02:12+00:00",
+    "every_min": 1
+   },
+   "target": "producing",
+   "status": "OK",
+   "measured_at": "2026-12-22T18:03:52+00:00",
+   "source": "schtasks /query",
+   "why": "ran -0 min ago (every 1 min)",
    "gap": null
   },
   {
@@ -3312,15 +3284,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:32+00:00",
+    "last_run": "2026-12-22T17:50:30+00:00",
     "last_output": null,
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 5 min)",
+   "why": "ran 3 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -3328,15 +3300,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:41+00:00",
+    "last_run": "2026-12-22T17:53:30+00:00",
     "last_output": null,
     "every_min": 1
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 1 min)",
+   "why": "ran 0 min ago (every 1 min)",
    "gap": null
   },
   {
@@ -3344,15 +3316,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:41:12+00:00",
+    "last_run": "2026-12-22T17:51:00+00:00",
     "last_output": null,
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 5 min)",
+   "why": "ran 3 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -3360,15 +3332,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:33:46+00:00",
+    "last_run": "2026-12-22T17:53:45+00:00",
     "last_output": null,
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 6 min ago (every 10 min)",
+   "why": "ran 0 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -3376,15 +3348,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:34+00:00",
+    "last_run": "2026-12-22T17:50:30+00:00",
     "last_output": null,
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 5 min)",
+   "why": "ran 3 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -3392,15 +3364,31 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:37:12+00:00",
+    "last_run": "2026-12-22T17:52:01+00:00",
     "last_output": null,
     "every_min": 15
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 3 min ago (every 15 min)",
+   "why": "ran 2 min ago (every 15 min)",
+   "gap": null
+  },
+  {
+   "metric": "component.task.MT5-Fences",
+   "group": "components",
+   "value": {
+    "state": "producing",
+    "last_run": "2026-12-22T17:52:00+00:00",
+    "last_output": "2026-12-22T17:58:43+00:00",
+    "every_min": 60
+   },
+   "target": "producing",
+   "status": "OK",
+   "measured_at": "2026-12-22T18:03:52+00:00",
+   "source": "schtasks /query",
+   "why": "ran 2 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -3408,15 +3396,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
     "last_output": "2026-12-22T17:51:51+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -3424,15 +3412,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
-    "last_output": "2026-12-22T17:38:10+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
+    "last_output": "2026-12-22T18:03:01+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -3440,15 +3428,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
-    "last_output": "2026-12-22T17:33:54+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
+    "last_output": "2026-12-22T18:01:01+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -3456,15 +3444,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
     "last_output": "2026-12-22T17:49:43+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -3472,15 +3460,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
     "last_output": "2026-12-22T17:48:11+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -3488,15 +3476,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
-    "last_output": "2026-12-22T17:51:51+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
+    "last_output": "2026-12-22T17:58:18+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -3504,15 +3492,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
-    "last_output": "2026-12-22T17:51:45+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
+    "last_output": "2026-12-22T18:03:08+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -3520,15 +3508,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
     "last_output": "2026-12-22T17:48:48+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -3536,15 +3524,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
-    "last_output": "2026-12-22T17:33:09+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
+    "last_output": "2026-12-22T17:58:18+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -3552,15 +3540,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
-    "last_output": "2026-12-22T17:35:59+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
+    "last_output": "2026-12-22T18:01:34+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -3568,15 +3556,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
-    "last_output": "2026-12-22T17:46:10+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
+    "last_output": "2026-12-22T18:03:49+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -3584,15 +3572,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
     "last_output": "2026-12-22T17:46:28+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -3600,15 +3588,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
-    "last_output": "2026-12-22T17:34:42+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
+    "last_output": "2026-12-22T18:00:57+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -3622,9 +3610,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 40 min ago (every 60 min)",
+   "why": "ran 54 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -3638,9 +3626,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 32 min ago (every 60 min)",
+   "why": "ran 46 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -3654,9 +3642,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 260 min ago (every 1440 min)",
+   "why": "ran 274 min ago (every 1440 min)",
    "gap": null
   },
   {
@@ -3665,14 +3653,14 @@
    "value": {
     "state": "producing",
     "last_run": "2026-12-22T17:35:02+00:00",
-    "last_output": "2026-12-22T17:50:39+00:00",
+    "last_output": "2026-12-22T18:00:39+00:00",
     "every_min": 30
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 5 min ago (every 30 min)",
+   "why": "ran 19 min ago (every 30 min)",
    "gap": null
   },
   {
@@ -3680,15 +3668,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:02+00:00",
-    "last_output": "2026-12-22T17:50:09+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
+    "last_output": "2026-12-22T18:00:04+00:00",
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 5 min)",
+   "why": "ran 4 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -3696,15 +3684,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:49+00:00",
-    "last_output": "2026-12-22T17:50:39+00:00",
+    "last_run": "2026-12-22T17:50:38+00:00",
+    "last_output": "2026-12-22T18:00:39+00:00",
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 5 min)",
+   "why": "ran 3 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -3712,15 +3700,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:39:09+00:00",
+    "last_run": "2026-12-22T17:45:38+00:00",
     "last_output": null,
     "every_min": 120
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 1 min ago (every 120 min)",
+   "why": "ran 8 min ago (every 120 min)",
    "gap": null
   },
   {
@@ -3728,15 +3716,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:41:12+00:00",
-    "last_output": "2026-12-22T17:51:09+00:00",
+    "last_run": "2026-12-22T17:53:01+00:00",
+    "last_output": "2026-12-22T18:03:03+00:00",
     "every_min": 1
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 1 min)",
+   "why": "ran 1 min ago (every 1 min)",
    "gap": null
   },
   {
@@ -3744,15 +3732,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:39:09+00:00",
+    "last_run": "2026-12-22T17:52:01+00:00",
     "last_output": null,
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 1 min ago (every 10 min)",
+   "why": "ran 2 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -3760,15 +3748,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:41:01+00:00",
+    "last_run": "2026-12-22T17:53:01+00:00",
     "last_output": null,
     "every_min": 1
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 1 min)",
+   "why": "ran 1 min ago (every 1 min)",
    "gap": null
   },
   {
@@ -3776,15 +3764,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:41:00+00:00",
+    "last_run": "2026-12-22T17:53:00+00:00",
     "last_output": null,
     "every_min": 1
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 1 min)",
+   "why": "ran 1 min ago (every 1 min)",
    "gap": null
   },
   {
@@ -3792,15 +3780,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T16:48:01+00:00",
+    "last_run": "2026-12-22T17:48:02+00:00",
     "last_output": null,
     "every_min": 60
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 52 min ago (every 60 min)",
+   "why": "ran 6 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -3814,9 +3802,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 40 min ago (every 60 min)",
+   "why": "ran 54 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -3824,15 +3812,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:36:02+00:00",
+    "last_run": "2026-12-22T17:44:21+00:00",
     "last_output": "2026-12-22T17:44:47+00:00",
     "every_min": 60
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 4 min ago (every 60 min)",
+   "why": "ran 10 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -3840,15 +3828,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:37:01+00:00",
+    "last_run": "2026-12-22T17:52:01+00:00",
     "last_output": "2026-12-22T17:40:15+00:00",
     "every_min": 15
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 3 min ago (every 15 min)",
+   "why": "ran 2 min ago (every 15 min)",
    "gap": null
   },
   {
@@ -3857,14 +3845,14 @@
    "value": {
     "state": "producing",
     "last_run": "2026-12-22T17:30:02+00:00",
-    "last_output": "2026-12-22T17:51:55+00:00",
+    "last_output": "2026-12-22T18:03:02+00:00",
     "every_min": 30
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 10 min ago (every 30 min)",
+   "why": "ran 24 min ago (every 30 min)",
    "gap": null
   },
   {
@@ -3872,15 +3860,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:27:00+00:00",
+    "last_run": "2026-12-22T17:43:11+00:00",
     "last_output": null,
     "every_min": 15
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 13 min ago (every 15 min)",
+   "why": "ran 11 min ago (every 15 min)",
    "gap": null
   },
   {
@@ -3894,9 +3882,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 38 min ago (every 60 min)",
+   "why": "ran 52 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -3910,9 +3898,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 60 min)",
+   "why": "ran 14 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -3920,15 +3908,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:41:01+00:00",
+    "last_run": "2026-12-22T17:53:01+00:00",
     "last_output": null,
     "every_min": 1
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 1 min)",
+   "why": "ran 1 min ago (every 1 min)",
    "gap": null
   },
   {
@@ -3942,9 +3930,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 6 min ago (every 30 min)",
+   "why": "ran 20 min ago (every 30 min)",
    "gap": null
   },
   {
@@ -3952,15 +3940,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:37:13+00:00",
+    "last_run": "2026-12-22T17:52:06+00:00",
     "last_output": null,
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 3 min ago (every 5 min)",
+   "why": "ran 2 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -3968,15 +3956,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
     "last_output": null,
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -3984,15 +3972,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
     "last_output": null,
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -4006,9 +3994,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 10 min ago (every 30 min)",
+   "why": "ran 24 min ago (every 30 min)",
    "gap": null
   },
   {
@@ -4016,15 +4004,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:17:01+00:00",
+    "last_run": "2026-12-22T17:47:03+00:00",
     "last_output": null,
     "every_min": 30
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 23 min ago (every 30 min)",
+   "why": "ran 7 min ago (every 30 min)",
    "gap": null
   },
   {
@@ -4032,15 +4020,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:41:01+00:00",
-    "last_output": "2026-12-22T17:46:58+00:00",
+    "last_run": "2026-12-22T17:53:01+00:00",
+    "last_output": "2026-12-22T18:01:43+00:00",
     "every_min": 1
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 1 min)",
+   "why": "ran 1 min ago (every 1 min)",
    "gap": null
   },
   {
@@ -4048,15 +4036,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
+    "last_run": "2026-12-22T17:48:29+00:00",
     "last_output": null,
     "every_min": 30
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 30 min)",
+   "why": "ran 5 min ago (every 30 min)",
    "gap": null
   },
   {
@@ -4070,9 +4058,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 14 min ago (every 30 min)",
+   "why": "ran 28 min ago (every 30 min)",
    "gap": null
   },
   {
@@ -4080,15 +4068,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:33:31+00:00",
+    "last_run": "2026-12-22T17:53:31+00:00",
     "last_output": null,
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 6 min ago (every 10 min)",
+   "why": "ran 0 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -4096,15 +4084,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:30:01+00:00",
+    "last_run": "2026-12-22T17:45:01+00:00",
     "last_output": null,
     "every_min": 15
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 10 min ago (every 15 min)",
+   "why": "ran 9 min ago (every 15 min)",
    "gap": null
   },
   {
@@ -4118,7 +4106,7 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -4134,7 +4122,7 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -4150,9 +4138,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 780 min ago (every 1440 min)",
+   "why": "ran 794 min ago (every 1440 min)",
    "gap": null
   },
   {
@@ -4160,15 +4148,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T11:43:01+00:00",
+    "last_run": "2026-12-22T17:43:11+00:00",
     "last_output": null,
     "every_min": 360
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 357 min ago (every 360 min)",
+   "why": "ran 11 min ago (every 360 min)",
    "gap": null
   },
   {
@@ -4176,15 +4164,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:37:11+00:00",
+    "last_run": "2026-12-22T17:52:00+00:00",
     "last_output": null,
     "every_min": 15
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 3 min ago (every 15 min)",
+   "why": "ran 2 min ago (every 15 min)",
    "gap": null
   },
   {
@@ -4198,9 +4186,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 10 min ago (every 30 min)",
+   "why": "ran 24 min ago (every 30 min)",
    "gap": null
   },
   {
@@ -4214,9 +4202,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 3 min ago (every 60 min)",
+   "why": "ran 17 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -4224,15 +4212,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:53+00:00",
-    "last_output": "2026-12-22T17:51:43+00:00",
+    "last_run": "2026-12-22T17:50:51+00:00",
+    "last_output": "2026-12-22T18:00:53+00:00",
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 5 min)",
+   "why": "ran 3 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -4246,9 +4234,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 13 min ago (every 60 min)",
+   "why": "ran 27 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -4256,15 +4244,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
-    "last_output": "2026-12-22T17:50:21+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
+    "last_output": "2026-12-22T18:02:55+00:00",
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 5 min)",
+   "why": "ran 4 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -4273,14 +4261,14 @@
    "value": {
     "state": "producing",
     "last_run": "2026-12-22T17:39:01+00:00",
-    "last_output": "2026-12-22T17:40:46+00:00",
+    "last_output": "2026-12-22T17:56:08+00:00",
     "every_min": 15
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 1 min ago (every 15 min)",
+   "why": "ran 15 min ago (every 15 min)",
    "gap": null
   },
   {
@@ -4294,9 +4282,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 790 min ago (every 1440 min)",
+   "why": "ran 804 min ago (every 1440 min)",
    "gap": null
   },
   {
@@ -4304,15 +4292,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:30:01+00:00",
+    "last_run": "2026-12-22T17:45:01+00:00",
     "last_output": null,
     "every_min": 15
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 10 min ago (every 15 min)",
+   "why": "ran 9 min ago (every 15 min)",
    "gap": null
   },
   {
@@ -4320,15 +4308,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:30:02+00:00",
+    "last_run": "2026-12-22T17:45:01+00:00",
     "last_output": null,
     "every_min": 15
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 10 min ago (every 15 min)",
+   "why": "ran 9 min ago (every 15 min)",
    "gap": null
   },
   {
@@ -4342,9 +4330,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 40 min ago (every 60 min)",
+   "why": "ran 54 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -4352,15 +4340,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:41:01+00:00",
+    "last_run": "2026-12-22T17:53:01+00:00",
     "last_output": null,
     "every_min": 1
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 1 min)",
+   "why": "ran 1 min ago (every 1 min)",
    "gap": null
   },
   {
@@ -4369,14 +4357,14 @@
    "value": {
     "state": "producing",
     "last_run": "2026-12-22T17:02:20+00:00",
-    "last_output": "2026-12-22T17:04:44+00:00",
+    "last_output": "2026-12-22T18:02:15+00:00",
     "every_min": 60
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 38 min ago (every 60 min)",
+   "why": "ran 52 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -4390,9 +4378,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 1030 min ago (every 1440 min)",
+   "why": "ran 1044 min ago (every 1440 min)",
    "gap": null
   },
   {
@@ -4400,15 +4388,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:05+00:00",
+    "last_run": "2026-12-22T17:50:04+00:00",
     "last_output": null,
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 5 min)",
+   "why": "ran 4 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -4416,15 +4404,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
-    "last_output": "2026-12-22T17:50:16+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
+    "last_output": "2026-12-22T18:03:54+00:00",
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 5 min)",
+   "why": "ran 4 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -4432,15 +4420,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:35:02+00:00",
+    "last_run": "2026-12-22T17:50:02+00:00",
     "last_output": null,
     "every_min": 15
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 5 min ago (every 15 min)",
+   "why": "ran 4 min ago (every 15 min)",
    "gap": null
   },
   {
@@ -4454,9 +4442,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 40 min ago (every 60 min)",
+   "why": "ran 54 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -4464,15 +4452,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
     "last_output": null,
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 5 min)",
+   "why": "ran 4 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -4480,15 +4468,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:41:00+00:00",
+    "last_run": "2026-12-22T17:53:00+00:00",
     "last_output": null,
     "every_min": 1
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 1 min)",
+   "why": "ran 1 min ago (every 1 min)",
    "gap": null
   },
   {
@@ -4496,15 +4484,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:41:01+00:00",
+    "last_run": "2026-12-22T17:51:02+00:00",
     "last_output": null,
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 5 min)",
+   "why": "ran 3 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -4512,15 +4500,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:20:02+00:00",
-    "last_output": "2026-12-22T17:37:33+00:00",
+    "last_run": "2026-12-22T17:50:02+00:00",
+    "last_output": "2026-12-22T17:59:27+00:00",
     "every_min": 30
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 20 min ago (every 30 min)",
+   "why": "ran 4 min ago (every 30 min)",
    "gap": null
   },
   {
@@ -4534,9 +4522,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 60 min)",
+   "why": "ran 14 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -4544,15 +4532,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:10:06+00:00",
-    "last_output": "2026-12-22T17:52:00+00:00",
+    "last_run": "2026-12-22T17:44:13+00:00",
+    "last_output": "2026-12-22T17:52:32+00:00",
     "every_min": 60
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 30 min ago (every 60 min)",
+   "why": "ran 10 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -4560,15 +4548,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:02+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
     "last_output": null,
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -4582,9 +4570,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 40 min ago (every 60 min)",
+   "why": "ran 54 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -4598,7 +4586,7 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -4608,15 +4596,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:42+00:00",
-    "last_output": "2026-12-22T17:51:01+00:00",
+    "last_run": "2026-12-22T17:47:28+00:00",
+    "last_output": "2026-12-22T18:03:27+00:00",
     "every_min": 15
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 15 min)",
+   "why": "ran 6 min ago (every 15 min)",
    "gap": null
   },
   {
@@ -4630,9 +4618,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 22 min ago (every 60 min)",
+   "why": "ran 36 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -4640,15 +4628,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:35:03+00:00",
+    "last_run": "2026-12-22T17:45:33+00:00",
     "last_output": null,
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 5 min ago (every 10 min)",
+   "why": "ran 8 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -4662,9 +4650,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 33 min ago (every 60 min)",
+   "why": "ran 47 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -4678,9 +4666,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 10 min ago (every 60 min)",
+   "why": "ran 24 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -4688,15 +4676,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:35:18+00:00",
+    "last_run": "2026-12-22T17:50:18+00:00",
     "last_output": null,
     "every_min": 15
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 5 min ago (every 15 min)",
+   "why": "ran 4 min ago (every 15 min)",
    "gap": null
   },
   {
@@ -4704,15 +4692,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T16:47:01+00:00",
+    "last_run": "2026-12-22T17:47:04+00:00",
     "last_output": "2026-12-22T17:47:19+00:00",
     "every_min": 60
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 53 min ago (every 60 min)",
+   "why": "ran 7 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -4720,13 +4708,13 @@
    "group": "components",
    "value": {
     "state": "on_demand",
-    "last_run": "2026-12-22T17:32:10+00:00",
-    "last_output": "2026-12-22T17:06:12+00:00",
+    "last_run": "2026-12-22T17:47:10+00:00",
+    "last_output": "2026-12-22T18:01:10+00:00",
     "every_min": null
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -4736,15 +4724,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:20:11+00:00",
+    "last_run": "2026-12-22T17:49:58+00:00",
     "last_output": null,
     "every_min": 30
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 20 min ago (every 30 min)",
+   "why": "ran 4 min ago (every 30 min)",
    "gap": null
   },
   {
@@ -4752,15 +4740,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:03+00:00",
+    "last_run": "2026-12-22T17:50:00+00:00",
     "last_output": null,
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -4774,7 +4762,7 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -4785,12 +4773,12 @@
    "value": {
     "state": "on_demand",
     "last_run": "2026-12-22T17:41:16+00:00",
-    "last_output": "2026-12-22T16:58:06+00:00",
+    "last_output": "2026-12-22T18:03:22+00:00",
     "every_min": null
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -4800,15 +4788,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T16:46:05+00:00",
+    "last_run": "2026-12-22T17:46:05+00:00",
     "last_output": "2026-12-22T17:08:14+00:00",
     "every_min": 60
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 54 min ago (every 60 min)",
+   "why": "ran 8 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -4816,15 +4804,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:41:30+00:00",
-    "last_output": "2026-12-22T17:51:40+00:00",
+    "last_run": "2026-12-22T17:51:27+00:00",
+    "last_output": "2026-12-22T18:01:59+00:00",
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -2 min ago (every 5 min)",
+   "why": "ran 2 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -4838,9 +4826,25 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
+   "gap": null
+  },
+  {
+   "metric": "component.task.Quant-CertLive",
+   "group": "components",
+   "value": {
+    "state": "producing",
+    "last_run": "2026-12-22T17:41:36+00:00",
+    "last_output": null,
+    "every_min": 30
+   },
+   "target": "producing",
+   "status": "OK",
+   "measured_at": "2026-12-22T18:03:52+00:00",
+   "source": "schtasks /query",
+   "why": "ran 12 min ago (every 30 min)",
    "gap": null
   },
   {
@@ -4854,23 +4858,7 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
-   "source": "schtasks /query",
-   "why": "no repeating schedule",
-   "gap": null
-  },
-  {
-   "metric": "component.task.Quant-ComponentSweeper",
-   "group": "components",
-   "value": {
-    "state": "on_demand",
-    "last_run": "2026-12-22T17:41:23+00:00",
-    "last_output": "2026-12-17T00:59:06+00:00",
-    "every_min": null
-   },
-   "target": "producing",
-   "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -4886,9 +4874,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 44 min ago (every 60 min)",
+   "why": "ran 58 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -4896,15 +4884,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:49+00:00",
-    "last_output": "2026-12-22T17:43:29+00:00",
+    "last_run": "2026-12-22T17:50:37+00:00",
+    "last_output": "2026-12-22T18:01:00+00:00",
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 10 min)",
+   "why": "ran 3 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -4912,15 +4900,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:58+00:00",
+    "last_run": "2026-12-22T17:50:51+00:00",
     "last_output": null,
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 10 min)",
+   "why": "ran 3 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -4928,15 +4916,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:59+00:00",
+    "last_run": "2026-12-22T17:50:59+00:00",
     "last_output": null,
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 5 min)",
+   "why": "ran 3 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -4944,15 +4932,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:31:16+00:00",
-    "last_output": "2026-12-22T17:46:35+00:00",
+    "last_run": "2026-12-22T17:46:07+00:00",
+    "last_output": "2026-12-22T18:02:09+00:00",
     "every_min": 15
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 9 min ago (every 15 min)",
+   "why": "ran 8 min ago (every 15 min)",
    "gap": null
   },
   {
@@ -4960,13 +4948,13 @@
    "group": "components",
    "value": {
     "state": "on_demand",
-    "last_run": "2026-12-22T17:40:01+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
     "last_output": "2026-12-22T17:05:22+00:00",
     "every_min": null
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -4976,15 +4964,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:36:42+00:00",
+    "last_run": "2026-12-22T17:51:42+00:00",
     "last_output": null,
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 3 min ago (every 5 min)",
+   "why": "ran 2 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -4992,15 +4980,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:39:54+00:00",
+    "last_run": "2026-12-22T17:49:55+00:00",
     "last_output": null,
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -5008,15 +4996,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:39:00+00:00",
+    "last_run": "2026-12-22T17:54:00+00:00",
     "last_output": null,
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 1 min ago (every 5 min)",
+   "why": "ran -0 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -5024,13 +5012,13 @@
    "group": "components",
    "value": {
     "state": "on_demand",
-    "last_run": "2026-12-22T17:40:20+00:00",
+    "last_run": "2026-12-22T17:50:20+00:00",
     "last_output": null,
     "every_min": null
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -5040,15 +5028,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:33:58+00:00",
+    "last_run": "2026-12-22T17:48:58+00:00",
     "last_output": null,
     "every_min": 15
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 6 min ago (every 15 min)",
+   "why": "ran 5 min ago (every 15 min)",
    "gap": null
   },
   {
@@ -5056,13 +5044,13 @@
    "group": "components",
    "value": {
     "state": "on_demand",
-    "last_run": "2026-12-22T17:39:45+00:00",
+    "last_run": "2026-12-22T17:49:40+00:00",
     "last_output": "2026-12-22T17:39:05+00:00",
     "every_min": null
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -5072,13 +5060,13 @@
    "group": "components",
    "value": {
     "state": "on_demand",
-    "last_run": "2026-12-22T17:41:13+00:00",
-    "last_output": "2026-12-22T17:34:54+00:00",
+    "last_run": "2026-12-22T17:51:02+00:00",
+    "last_output": "2026-12-22T17:54:04+00:00",
     "every_min": null
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -5089,14 +5077,14 @@
    "value": {
     "state": "producing",
     "last_run": "2026-12-22T16:55:08+00:00",
-    "last_output": "2026-12-22T16:55:11+00:00",
+    "last_output": "2026-12-22T17:55:03+00:00",
     "every_min": 60
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 45 min ago (every 60 min)",
+   "why": "ran 59 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -5110,9 +5098,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 46 min ago (every 60 min)",
+   "why": "ran 60 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -5126,9 +5114,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 2590 min ago (every 1440 min)",
+   "why": "ran 2604 min ago (every 1440 min)",
    "gap": null
   },
   {
@@ -5142,9 +5130,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 2530 min ago (every 1440 min)",
+   "why": "ran 2544 min ago (every 1440 min)",
    "gap": null
   },
   {
@@ -5158,9 +5146,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 50 min ago (every 120 min)",
+   "why": "ran 64 min ago (every 120 min)",
    "gap": null
   },
   {
@@ -5174,7 +5162,7 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -5190,9 +5178,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 134 min ago (every 360 min)",
+   "why": "ran 148 min ago (every 360 min)",
    "gap": null
   },
   {
@@ -5206,9 +5194,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 16 min ago (every 60 min)",
+   "why": "ran 30 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -5222,9 +5210,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 1000 min ago (every 1440 min)",
+   "why": "ran 1014 min ago (every 1440 min)",
    "gap": null
   },
   {
@@ -5232,15 +5220,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:27:01+00:00",
+    "last_run": "2026-12-22T17:47:01+00:00",
     "last_output": null,
     "every_min": 20
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 13 min ago (every 20 min)",
+   "why": "ran 7 min ago (every 20 min)",
    "gap": null
   },
   {
@@ -5248,15 +5236,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:32:44+00:00",
+    "last_run": "2026-12-22T17:52:35+00:00",
     "last_output": null,
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 7 min ago (every 10 min)",
+   "why": "ran 1 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -5264,13 +5252,13 @@
    "group": "components",
    "value": {
     "state": "on_demand",
-    "last_run": "2026-12-22T17:37:13+00:00",
-    "last_output": "2026-12-22T17:37:17+00:00",
+    "last_run": "2026-12-22T17:52:01+00:00",
+    "last_output": "2026-12-22T17:52:05+00:00",
     "every_min": null
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -5286,7 +5274,7 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -5296,15 +5284,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
+    "last_run": "2026-12-22T17:50:01+00:00",
     "last_output": null,
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 5 min)",
+   "why": "ran 4 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -5318,9 +5306,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 8 min ago (every 60 min)",
+   "why": "ran 21 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -5334,9 +5322,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 42 min ago (every 60 min)",
+   "why": "ran 56 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -5350,9 +5338,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 32 min ago (every 120 min)",
+   "why": "ran 46 min ago (every 120 min)",
    "gap": null
   },
   {
@@ -5366,9 +5354,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 429 min ago (every 1440 min)",
+   "why": "ran 443 min ago (every 1440 min)",
    "gap": null
   },
   {
@@ -5376,13 +5364,13 @@
    "group": "components",
    "value": {
     "state": "on_demand",
-    "last_run": "2026-12-22T17:38:03+00:00",
+    "last_run": "2026-12-22T17:53:03+00:00",
     "last_output": "2026-12-22T17:37:11+00:00",
     "every_min": null
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -5392,13 +5380,13 @@
    "group": "components",
    "value": {
     "state": "on_demand",
-    "last_run": "2026-12-22T17:41:03+00:00",
-    "last_output": "2026-12-22T17:44:16+00:00",
+    "last_run": "2026-12-22T17:50:53+00:00",
+    "last_output": "2026-12-22T18:02:12+00:00",
     "every_min": null
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -5408,13 +5396,13 @@
    "group": "components",
    "value": {
     "state": "on_demand",
-    "last_run": "2026-12-22T17:33:29+00:00",
-    "last_output": "2026-12-22T16:45:06+00:00",
+    "last_run": "2026-12-22T17:53:29+00:00",
+    "last_output": "2026-12-22T18:01:13+00:00",
     "every_min": null
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -5430,7 +5418,7 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -5446,9 +5434,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 46 min ago (every 360 min)",
+   "why": "ran 60 min ago (every 360 min)",
    "gap": null
   },
   {
@@ -5456,15 +5444,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:33:57+00:00",
+    "last_run": "2026-12-22T17:48:56+00:00",
     "last_output": null,
     "every_min": 15
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 6 min ago (every 15 min)",
+   "why": "ran 5 min ago (every 15 min)",
    "gap": null
   },
   {
@@ -5472,15 +5460,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T16:43:06+00:00",
+    "last_run": "2026-12-22T17:43:11+00:00",
     "last_output": "2026-12-22T17:43:23+00:00",
     "every_min": 60
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 57 min ago (every 60 min)",
+   "why": "ran 11 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -5494,9 +5482,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 429 min ago (every 10080 min)",
+   "why": "ran 443 min ago (every 10080 min)",
    "gap": null
   },
   {
@@ -5504,15 +5492,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
+    "last_run": "2026-12-22T17:52:01+00:00",
     "last_output": null,
     "every_min": 2
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 2 min)",
+   "why": "ran 2 min ago (every 2 min)",
    "gap": null
   },
   {
@@ -5520,13 +5508,13 @@
    "group": "components",
    "value": {
     "state": "on_demand",
-    "last_run": "2026-12-22T17:35:35+00:00",
+    "last_run": "2026-12-22T17:45:35+00:00",
     "last_output": "2026-12-22T17:46:53+00:00",
     "every_min": null
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -5542,9 +5530,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 1740 min ago (every 10080 min)",
+   "why": "ran 1754 min ago (every 10080 min)",
    "gap": null
   },
   {
@@ -5558,9 +5546,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 261 min ago (every 360 min)",
+   "why": "ran 275 min ago (every 360 min)",
    "gap": null
   },
   {
@@ -5568,13 +5556,13 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:39:55+00:00",
-    "last_output": "2026-12-22T17:50:23+00:00",
+    "last_run": "2026-12-22T17:53:52+00:00",
+    "last_output": "2026-12-22T18:01:51+00:00",
     "every_min": 2
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "ran 0 min ago (every 2 min)",
    "gap": null
@@ -5584,15 +5572,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:30:54+00:00",
+    "last_run": "2026-12-22T17:45:54+00:00",
     "last_output": null,
     "every_min": 15
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 9 min ago (every 15 min)",
+   "why": "ran 8 min ago (every 15 min)",
    "gap": null
   },
   {
@@ -5600,31 +5588,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:41:01+00:00",
+    "last_run": "2026-12-22T17:53:01+00:00",
     "last_output": null,
     "every_min": 1
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 1 min)",
-   "gap": null
-  },
-  {
-   "metric": "component.task.Quant-SignTrain",
-   "group": "components",
-   "value": {
-    "state": "producing",
-    "last_run": "2026-12-22T17:40:01+00:00",
-    "last_output": null,
-    "every_min": 10
-   },
-   "target": "producing",
-   "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
-   "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 1 min ago (every 1 min)",
    "gap": null
   },
   {
@@ -5632,15 +5604,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:27:24+00:00",
+    "last_run": "2026-12-22T17:43:11+00:00",
     "last_output": null,
     "every_min": 15
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 13 min ago (every 15 min)",
+   "why": "ran 11 min ago (every 15 min)",
    "gap": null
   },
   {
@@ -5654,7 +5626,7 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -5664,15 +5636,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:37:27+00:00",
+    "last_run": "2026-12-22T17:47:27+00:00",
     "last_output": null,
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 3 min ago (every 10 min)",
+   "why": "ran 6 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -5680,15 +5652,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:14+00:00",
+    "last_run": "2026-12-22T17:50:11+00:00",
     "last_output": null,
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 5 min)",
+   "why": "ran 4 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -5702,9 +5674,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 100 min ago (every 120 min)",
+   "why": "ran 114 min ago (every 120 min)",
    "gap": null
   },
   {
@@ -5712,15 +5684,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:36:53+00:00",
+    "last_run": "2026-12-22T17:51:53+00:00",
     "last_output": null,
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 3 min ago (every 5 min)",
+   "why": "ran 2 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -5728,15 +5700,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:33:33+00:00",
+    "last_run": "2026-12-22T17:53:32+00:00",
     "last_output": null,
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 6 min ago (every 10 min)",
+   "why": "ran 0 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -5750,9 +5722,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 36 min ago (every 60 min)",
+   "why": "ran 50 min ago (every 60 min)",
    "gap": null
   },
   {
@@ -5766,9 +5738,9 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 29 min ago (every 360 min)",
+   "why": "ran 43 min ago (every 360 min)",
    "gap": null
   },
   {
@@ -5776,15 +5748,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:58+00:00",
-    "last_output": "2026-12-22T17:44:43+00:00",
+    "last_run": "2026-12-22T17:53:53+00:00",
+    "last_output": "2026-12-22T17:56:19+00:00",
     "every_min": 1
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 1 min)",
+   "why": "ran 0 min ago (every 1 min)",
    "gap": null
   },
   {
@@ -5792,15 +5764,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:00+00:00",
+    "last_run": "2026-12-22T17:50:00+00:00",
     "last_output": null,
     "every_min": 10
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -0 min ago (every 10 min)",
+   "why": "ran 4 min ago (every 10 min)",
    "gap": null
   },
   {
@@ -5808,15 +5780,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:41:21+00:00",
+    "last_run": "2026-12-22T17:51:22+00:00",
     "last_output": null,
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 5 min)",
+   "why": "ran 3 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -5824,15 +5796,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:39:12+00:00",
+    "last_run": "2026-12-22T17:49:12+00:00",
     "last_output": null,
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 1 min ago (every 5 min)",
+   "why": "ran 5 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -5840,15 +5812,31 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:50+00:00",
+    "last_run": "2026-12-22T17:53:45+00:00",
     "last_output": null,
     "every_min": 1
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 1 min)",
+   "why": "ran 0 min ago (every 1 min)",
+   "gap": null
+  },
+  {
+   "metric": "component.task.QuantForge-DashPush",
+   "group": "components",
+   "value": {
+    "state": "producing",
+    "last_run": "2026-12-22T17:53:52+00:00",
+    "last_output": null,
+    "every_min": 1
+   },
+   "target": "producing",
+   "status": "OK",
+   "measured_at": "2026-12-22T18:03:52+00:00",
+   "source": "schtasks /query",
+   "why": "ran 0 min ago (every 1 min)",
    "gap": null
   },
   {
@@ -5856,15 +5844,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:39:47+00:00",
+    "last_run": "2026-12-22T17:49:46+00:00",
     "last_output": null,
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 0 min ago (every 5 min)",
+   "why": "ran 4 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -5872,15 +5860,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:40:50+00:00",
+    "last_run": "2026-12-22T17:50:47+00:00",
     "last_output": null,
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 5 min)",
+   "why": "ran 3 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -5888,15 +5876,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:37:14+00:00",
+    "last_run": "2026-12-22T17:52:14+00:00",
     "last_output": null,
     "every_min": 5
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran 3 min ago (every 5 min)",
+   "why": "ran 2 min ago (every 5 min)",
    "gap": null
   },
   {
@@ -5904,15 +5892,15 @@
    "group": "components",
    "value": {
     "state": "producing",
-    "last_run": "2026-12-22T17:41:01+00:00",
+    "last_run": "2026-12-22T17:53:01+00:00",
     "last_output": null,
     "every_min": 1
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
-   "why": "ran -1 min ago (every 1 min)",
+   "why": "ran 1 min ago (every 1 min)",
    "gap": null
   },
   {
@@ -5926,7 +5914,7 @@
    },
    "target": "producing",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "schtasks /query",
    "why": "no repeating schedule",
    "gap": null
@@ -5934,7 +5922,7 @@
   {
    "metric": "crowd.book_fresh",
    "group": "crowd",
-   "value": "11 min",
+   "value": "23 min",
    "target": "< 2 h",
    "status": "OK",
    "measured_at": "2026-12-22T17:40:56+00:00",
@@ -6010,13 +5998,13 @@
    "metric": "decay.verdicts_24h",
    "group": "decay",
    "value": {
-    "verdict_changes": 160,
+    "verdict_changes": 155,
     "detector": "decay:trailing_t_w20",
     "decaying": 19
    },
    "target": ">= 1 verdict round in 24h",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/regime_arena/verdicts.jsonl",
    "why": "verdict changes logged per column",
    "gap": null
@@ -6027,7 +6015,7 @@
    "value": 0,
    "target": 0,
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "C:\\ProgramData\\QuantBox\\forge\\data\\forge.db",
    "why": "0 open PR(s) older than 2 h; each is re-tested on every LIVE push",
    "gap": null
@@ -6038,7 +6026,7 @@
    "value": 79,
    "target": ">= 3 independent mechanisms",
    "status": "OK",
-   "measured_at": "2026-12-22T17:50:05+00:00",
+   "measured_at": "2026-12-22T18:00:06+00:00",
    "source": "reports/E8_EXEC.json",
    "why": "book keys ['gold_asia']",
    "gap": 0.0
@@ -6046,12 +6034,12 @@
   {
    "metric": "edges_live.ftmo",
    "group": "edges",
-   "value": 42,
+   "value": 50,
    "target": ">= 3 independent mechanisms",
    "status": "OK",
-   "measured_at": "2026-12-22T17:50:32+00:00",
+   "measured_at": "2026-12-22T18:00:35+00:00",
    "source": "reports/FTMO_EXEC.json",
-   "why": "book keys ['AUDCAD_formula_asia', 'AUDCHF_conditioning_model_asia', 'AUDCHF_ensemble_asia', 'AUDCHF_entry_conditioned_asia', 'AUDCHF_joint_genome_asia', 'AUDCHF_lead_lag_asia']",
+   "why": "book keys ['AUDCAD_formula_asia', 'AUDCHF_conditioning_model_asia', 'AUDCHF_cross_asset_residual_asia', 'AUDCHF_ensemble_asia', 'AUDCHF_entry_conditioned_asia', 'AUDCHF_joint_genome_asia']",
    "gap": 0.0
   },
   {
@@ -6060,31 +6048,31 @@
    "value": 0.001356,
    "target": "> 0",
    "status": "OK",
-   "measured_at": "2026-12-22T17:50:05+00:00",
+   "measured_at": "2026-12-22T18:00:06+00:00",
    "source": "reports/E8_EXEC.json",
-   "why": "vs the snapshot at 2026-12-15T17:49:06+00:00",
+   "why": "vs the snapshot at 2026-12-15T17:59:53+00:00",
    "gap": null
   },
   {
    "metric": "cells_converted_24h",
    "group": "judge",
-   "value": 718329,
+   "value": 778329,
    "target": "> 0 while any waits",
    "status": "OK",
-   "measured_at": "2026-12-22T16:50:06+00:00",
+   "measured_at": "2026-12-22T17:50:16+00:00",
    "source": "C:\\opt\\quant\\desks\\mt5\\reports\\TESTABILITY_LAW.json",
-   "why": "1409629 waiting; ETA 1.96 days",
+   "why": "1269617 waiting; ETA 1.63 days",
    "gap": 0.0
   },
   {
    "metric": "moat.donations_24h",
    "group": "moat",
-   "value": 139,
+   "value": 140,
    "target": ">= 1 / 24h",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/moat_donations.jsonl",
-   "why": "miner last_mined 2026-12-22T17:33:04+00:00, over_budget Twilio/20261222.jsonl.gz at line 0",
+   "why": "miner last_mined 2026-12-22T17:48:14+00:00, over_budget USDCAD/20261221.jsonl.gz at line 0",
    "gap": null
   },
   {
@@ -6093,9 +6081,9 @@
    "value": 41,
    "target": "> 0 of the 24h donations",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/hypotheses/gate_verdict_ledger.jsonl (tail)",
-   "why": "41 moat verdicts among 11100 verdicts in 24h; newest verdict 2026-12-22T17:08:45+00:00 (0.7 h ago)",
+   "why": "41 moat verdicts among 11100 verdicts in 24h; newest verdict 2026-12-22T17:08:45+00:00 (0.9 h ago)",
    "gap": null
   },
   {
@@ -6108,9 +6096,9 @@
    },
    "target": ">= 245 symbol-files/day",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/MOAT_CAPTURE.json + <moat_root>/bronze/mt5_ticks",
-   "why": "today 266/245, 20261221 250/245; judged on 20261222; actionable re-pulls: mt5_dom 20261220 missed 22; capture report 0.4 h old",
+   "why": "today 266/245, 20261221 250/245; judged on 20261222; actionable re-pulls: mt5_dom 20261220 missed 22; capture report 0.1 h old",
    "gap": null
   },
   {
@@ -6121,12 +6109,12 @@
      2,
      3
     ],
-    "used_cores": 1.73,
-    "cores_mean_1h": 1.55
+    "used_cores": 1.82,
+    "cores_mean_1h": 1.6
    },
    "target": "<= 2 cores",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:39+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/IO_PRIORITY.json (allocator mask + CPU seconds)",
    "why": "",
    "gap": null
@@ -6136,14 +6124,14 @@
    "group": "ops",
    "value": {
     "overlap_passes_1h": 0,
-    "cores_mean_1h": 1.55,
-    "cores_max_1h": 1.97,
-    "solve_passes_1h": 144,
-    "process_overlap_passes_1h": 16
+    "cores_mean_1h": 1.6,
+    "cores_max_1h": 1.95,
+    "solve_passes_1h": 164,
+    "process_overlap_passes_1h": 14
    },
    "target": "0 FTMO+E8 overlapping passes/h",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:39+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/IO_PRIORITY.json",
    "why": "one solve slot across both lanes and venues (prop_allocator_sched.solve_slot); counted from declared solves",
    "gap": null
@@ -6153,16 +6141,16 @@
    "group": "ops",
    "value": {
     "by_trigger": {
-     "event": 40
+     "event": 39
     },
     "passes": 200,
-    "skipped": 160
+    "skipped": 161
    },
    "target": "every solve has a trigger (event / heartbeat / nightly)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:52:02+00:00",
+   "measured_at": "2026-12-22T18:03:02+00:00",
    "source": "reports/PROP_ALLOCATOR_SCHED.json",
-   "why": "160 of 200 passes skipped (no input changed or lock held)",
+   "why": "161 of 200 passes skipped (no input changed or lock held)",
    "gap": null
   },
   {
@@ -6171,7 +6159,7 @@
    "value": 1.0,
    "target": ">= 0.9 of solves start from the last good book",
    "status": "OK",
-   "measured_at": "2026-12-22T17:52:02+00:00",
+   "measured_at": "2026-12-22T18:03:02+00:00",
    "source": "reports/PROP_ALLOCATOR_SCHED.json",
    "why": "",
    "gap": null
@@ -6182,7 +6170,7 @@
    "value": 2,
    "target": "whole hours",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/gateway_state.json broker_utc_offset_h",
    "why": "broker server clock is UTC+2 (gateway_state.json)",
    "gap": null
@@ -6190,25 +6178,36 @@
   {
    "metric": "box.clock_offset_s",
    "group": "ops",
-   "value": 0.005,
+   "value": 0.0003,
    "target": "|x| <= 1 s",
    "status": "OK",
-   "measured_at": "2026-12-22T17:45:58+00:00",
+   "measured_at": "2026-12-22T18:01:12+00:00",
    "source": "SNTP median (libs/ops/clock_offset.py, data/clock_offset.json)",
-   "why": "box clock +0.005s against the median of 3 public servers",
+   "why": "box clock +0.000s against the median of 3 public servers",
+   "gap": null
+  },
+  {
+   "metric": "box.cpu_pct",
+   "group": "ops",
+   "value": 93.5,
+   "target": "< 95 (5-min mean)",
+   "status": "OK",
+   "measured_at": "2026-12-22T18:03:52+00:00",
+   "source": "PDH \\Processor(_Total)\\% Processor Time",
+   "why": "",
    "gap": null
   },
   {
    "metric": "box.disk_headroom",
    "group": "ops",
    "value": {
-    "free_gb": 240.9,
+    "free_gb": 250.2,
     "floor_gb": 128.8,
     "total_gb": 1288.1
    },
    "target": ">= 128.8 GB free",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:39+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/IO_PRIORITY.json (shutil.disk_usage C:)",
    "why": "floor = max(10% of volume, 100 GB); log + alarm only, nothing is deleted",
    "gap": null
@@ -6218,17 +6217,17 @@
    "group": "ops",
    "value": {
     "share_1h": {
-     "research": 0.14,
-     "other": 0.549,
-     "high": 0.311
+     "research": 0.131,
+     "other": 0.507,
+     "high": 0.361
     },
-    "research_under_contention": 0.14,
-    "clamped_s_1h": 3240.0,
+    "research_under_contention": 0.131,
+    "clamped_s_1h": 3208.0,
     "hard_cap": "job-object IO rate control: ERROR_INVALID_FUNCTION on C: (measured 2026-12-04); adaptive cap = kernel I/O priority (research Low, high tier High)"
    },
    "target": "research <= 0.6 of bytes while queue alarm on; 100% of spare otherwise",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:39+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/IO_PRIORITY.json",
    "why": "adaptive: I/O priority Low binds only under contention; job-object hard cap measured UNSUPPORTED on this volume (ERROR_INVALID_FUNCTION)",
    "gap": null
@@ -6238,37 +6237,37 @@
    "group": "ops",
    "value": {
     "counts": {
-     "research": 357,
-     "trading": 27,
-     "session": 128,
-     "core": 31,
-     "judge": 65,
-     "deploy": 21,
-     "git": 12,
-     "control": 15,
-     "trading_support": 12,
-     "backup": 5,
-     "session_root": 4,
+     "research": 322,
+     "session": 162,
+     "trading": 23,
+     "git": 6,
+     "judge": 49,
+     "control": 12,
+     "core": 21,
+     "trading_support": 14,
+     "backup": 4,
+     "session_root": 5,
+     "deploy": 9,
      "git_maintenance": 1
     },
-    "passes": 858,
-    "applied_total": 14960,
-    "high_refused": 76
+    "passes": 899,
+    "applied_total": 15795,
+    "high_refused": 78
    },
    "target": "re-applied every 15 s",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:39+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/IO_PRIORITY.json",
-   "why": "21 s old",
+   "why": "3 s old",
    "gap": null
   },
   {
    "metric": "compute.idle_core_pct",
    "group": "ops",
-   "value": 4.0,
+   "value": 7.3,
    "target": "<= 10.0% (work-conserving)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:41:48+00:00",
+   "measured_at": "2026-12-22T18:00:39+00:00",
    "source": "reports/COMPUTE_BROKER.json (compute_broker.py)",
    "why": "",
    "gap": null
@@ -6277,7 +6276,7 @@
    "metric": "deploy.landing_latency",
    "group": "ops",
    "value": {
-    "last_min": 6.9,
+    "last_min": 1.6,
     "p50_24h_min": 2.4,
     "max_24h_min": 37.0,
     "landed_24h": 44,
@@ -6285,9 +6284,9 @@
    },
    "target": "<= 10.0 min push -> C:\\opt\\quant HEAD",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "forge reflog vs C:\\opt\\quant HEAD reflog (reports/LANDING_LATENCY.json)",
-   "why": "last 6.9 min, worst pending 0.0 min",
+   "why": "last 1.6 min, worst pending 0.0 min",
    "gap": null
   },
   {
@@ -6296,9 +6295,9 @@
    "value": true,
    "target": true,
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "libs.ops.release",
-   "why": "running dba0a3055418 differs from sealed 6f9188a19aa7 only by 1 seal/state path(s) ['desks/mt5/data/RELEASE.json']",
+   "why": "running 0173f7423e35 differs from sealed 6f9188a19aa7 only by 1 seal/state path(s) ['desks/mt5/data/RELEASE.json']",
    "gap": null
   },
   {
@@ -6307,20 +6306,20 @@
    "value": true,
    "target": true,
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "git: forge LIVE vs C:\\opt\\quant HEAD",
-   "why": "LIVE c07bb2f11013 HEAD dba0a3055418",
+   "why": "LIVE 5a10ecabe058 HEAD 0173f7423e35",
    "gap": null
   },
   {
    "metric": "disk.free_pct",
    "group": "ops",
-   "value": 19.21,
+   "value": 19.42,
    "target": ">= 15.0",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "shutil.disk_usage(C:)",
-   "why": "247 GB free of 1288 GB; PERMANENT disk guard 85%",
+   "why": "250 GB free of 1288 GB; PERMANENT disk guard 85%",
    "gap": null
   },
   {
@@ -6337,29 +6336,29 @@
      14,
      15
     ],
-    "used_cores": 0.23,
-    "judge_cpu_share": 0.525,
+    "used_cores": 1.55,
+    "judge_cpu_share": 0.313,
     "cores_by_tier": {
-     "judge": 7.73,
-     "allocator": 1.73,
-     "trading": 1.44,
-     "core": 1.36,
-     "unclassified": 1.04,
-     "control": 0.81,
-     "research": 0.23,
-     "git": 0.12,
-     "deploy": 0.1,
-     "session_root": 0.09,
-     "session": 0.05,
-     "backup": 0.01,
-     "trading_support": 0.01,
+     "judge": 3.59,
+     "allocator": 1.82,
+     "research": 1.55,
+     "core": 1.45,
+     "unclassified": 0.88,
+     "deploy": 0.58,
+     "trading": 0.56,
+     "control": 0.46,
+     "trading_support": 0.28,
+     "session_root": 0.26,
+     "backup": 0.03,
+     "session": 0.01,
+     "git": 0.0,
      "git_maintenance": 0.0
     },
     "job_cpu_cap": null
    },
    "target": "research within its cores (hard cap)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:39+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/IO_PRIORITY.json (research mask + job object)",
    "why": "",
    "gap": null
@@ -6383,7 +6382,7 @@
    },
    "target": ">= 0.95 x baseline",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "reports/JUDGING_THROUGHPUT.json",
    "why": "candidates created per 24 h since the I/O priority split vs the frozen baseline",
    "gap": null
@@ -6414,7 +6413,7 @@
    },
    "target": 0,
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:35+00:00",
+   "measured_at": "2026-12-22T18:01:49+00:00",
    "source": "reports/GATE_VERDICT_DIGEST.json",
    "why": "cost gate failed closed on an unpriced symbol (registry gap), latest sweep report",
    "gap": 0.0
@@ -6423,13 +6422,13 @@
    "metric": "judge.gate_verdict_digest_fresh_h",
    "group": "research",
    "value": {
-    "age_h": 0.01,
+    "age_h": 0.03,
     "ledger_newer_than_digest": false,
     "ledger_rows": 3265440
    },
    "target": 6.0,
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:35+00:00",
+   "measured_at": "2026-12-22T18:01:49+00:00",
    "source": "reports/GATE_VERDICT_DIGEST.json",
    "why": "regenerated after every sweep merge and hourly; stale since 11-24 until 12-05",
    "gap": null
@@ -6447,7 +6446,7 @@
    },
    "target": "running AND elevated",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "psutil claude.exe --resume b6030b9a",
    "why": "",
    "gap": null
@@ -6536,10 +6535,10 @@
   {
    "metric": "deal_clock.e8",
    "group": "trading",
-   "value": 6.85,
+   "value": 7.05,
    "target": "<= 48 h",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/order_door_ledger.jsonl (libs/ops/deal_clock.py)",
    "why": "last accepted open 2026-12-22T11:00:59+00:00; 0 refused since (last: exception); callers e8_gold,e8_executor",
    "gap": null
@@ -6547,10 +6546,10 @@
   {
    "metric": "deal_clock.ftmo",
    "group": "trading",
-   "value": 6.86,
+   "value": 7.06,
    "target": "<= 48 h",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "data/order_door_ledger.jsonl (libs/ops/deal_clock.py)",
    "why": "last accepted open 2026-12-22T11:00:16+00:00; 0 refused since (last: send_invariant); callers ftmo_follower,ftmo_executor,ftmo_gold",
    "gap": null
@@ -6560,14 +6559,14 @@
    "group": "watchers",
    "value": {
     "state": "WORKING",
-    "last_output": "2026-12-22T17:48:59Z",
-    "age_s": 74,
+    "last_output": "2026-12-22T17:59:23Z",
+    "age_s": 3,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 7200 s)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/E8_SPREADS.json",
    "why": "WORKING; no repair this pass",
    "gap": null
@@ -6578,13 +6577,13 @@
    "value": {
     "state": "WORKING",
     "last_output": "2026-12-22T17:35:35Z",
-    "age_s": 879,
+    "age_s": 1431,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 43200 s)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/MACRO_VIEW.json",
    "why": "WORKING; no repair this pass",
    "gap": null
@@ -6594,14 +6593,14 @@
    "group": "watchers",
    "value": {
     "state": "WORKING",
-    "last_output": "2026-12-22T17:47:15Z",
-    "age_s": 179,
+    "last_output": "2026-12-22T17:58:43Z",
+    "age_s": 43,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 7200 s)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/logs/MT5-Fences.log",
    "why": "WORKING; no repair this pass",
    "gap": null
@@ -6612,13 +6611,13 @@
    "value": {
     "state": "WORKING",
     "last_output": "2026-12-22T16:27:52Z",
-    "age_s": 4941,
+    "age_s": 5494,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 21600 s)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/FOREST_GLOBAL_ACADEMIC_CODE.json",
    "why": "WORKING; no repair this pass",
    "gap": null
@@ -6628,14 +6627,14 @@
    "group": "watchers",
    "value": {
     "state": "WORKING",
-    "last_output": "2026-12-22T17:50:10Z",
-    "age_s": 1,
+    "last_output": "2026-12-22T17:58:55Z",
+    "age_s": 30,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 600 s)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/JUDGE_RESIDENT.json",
    "why": "WORKING; no repair this pass",
    "gap": null
@@ -6646,13 +6645,13 @@
    "value": {
     "state": "WORKING",
     "last_output": "2026-12-22T13:17:37Z",
-    "age_s": 16357,
+    "age_s": 16910,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 86400 s)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/logs/news_desk.log",
    "why": "WORKING; no repair this pass",
    "gap": null
@@ -6662,14 +6661,14 @@
    "group": "watchers",
    "value": {
     "state": "WORKING",
-    "last_output": "2026-12-22T16:52:33Z",
-    "age_s": 3459,
+    "last_output": "2026-12-22T17:58:53Z",
+    "age_s": 32,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 7200 s)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/BOX_ATLAS.json",
    "why": "WORKING; no repair this pass",
    "gap": null
@@ -6679,14 +6678,14 @@
    "group": "watchers",
    "value": {
     "state": "WORKING",
-    "last_output": "2026-12-22T17:50:12Z",
-    "age_s": 0,
+    "last_output": "2026-12-22T17:59:24Z",
+    "age_s": 1,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 180 s)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/IO_PRIORITY.json",
    "why": "WORKING; no repair this pass",
    "gap": null
@@ -6697,13 +6696,13 @@
    "value": {
     "state": "WORKING",
     "last_output": "2026-12-21T13:00:47Z",
-    "age_s": 103766,
+    "age_s": 104319,
     "running": false,
     "action": ""
    },
    "target": "WORKING (< 360000 s)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/RED_TEAM.json",
    "why": "WORKING; no repair this pass",
    "gap": null
@@ -6713,14 +6712,14 @@
    "group": "watchers",
    "value": {
     "state": "WORKING",
-    "last_output": "2026-12-22T17:48:08Z",
-    "age_s": 123,
-    "running": true,
+    "last_output": "2026-12-22T17:58:48Z",
+    "age_s": 37,
+    "running": false,
     "action": ""
    },
    "target": "WORKING (< 900 s)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/SCOREBOARD.json",
    "why": "WORKING; no repair this pass",
    "gap": null
@@ -6730,14 +6729,14 @@
    "group": "watchers",
    "value": {
     "state": "WORKING",
-    "last_output": "2026-12-22T17:38:58Z",
-    "age_s": 674,
+    "last_output": "2026-12-22T17:50:55Z",
+    "age_s": 510,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 1800 s)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: C:\\opt\\publisher\\publisher.log",
    "why": "WORKING; no repair this pass",
    "gap": null
@@ -6747,14 +6746,14 @@
    "group": "watchers",
    "value": {
     "state": "WORKING",
-    "last_output": "2026-12-22T17:50:10Z",
-    "age_s": 1,
+    "last_output": "2026-12-22T17:58:52Z",
+    "age_s": 33,
     "running": false,
     "action": ""
    },
    "target": "WORKING (< 600 s)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/WATCHDOG_UNREPAIRED.json",
    "why": "WORKING; no repair this pass",
    "gap": null
@@ -6764,14 +6763,14 @@
    "group": "watchers",
    "value": {
     "state": "WORKING",
-    "last_output": "2026-12-22T17:46:50Z",
-    "age_s": 202,
+    "last_output": "2026-12-22T17:56:32Z",
+    "age_s": 173,
     "running": false,
     "action": ""
    },
    "target": "WORKING (< 1200 s)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: desks/mt5/reports/SEAL_LAG.json",
    "why": "WORKING; no repair this pass",
    "gap": null
@@ -6782,13 +6781,13 @@
    "value": {
     "state": "WORKING",
     "last_output": "2026-12-22T17:45:58Z",
-    "age_s": 254,
+    "age_s": 807,
     "running": true,
     "action": ""
    },
    "target": "WORKING (< 1800 s)",
    "status": "OK",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desired-state watchers: C:\\ProgramData\\QuantBox\\forge\\ci\\state.json",
    "why": "WORKING; no repair this pass",
    "gap": null
@@ -6801,7 +6800,7 @@
    },
    "target": "producing",
    "status": "PAUSED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desks/mt5/data/MEMECOIN_PAUSED",
    "why": "paused on purpose; marker present",
    "gap": null
@@ -6814,7 +6813,7 @@
    },
    "target": "producing",
    "status": "PAUSED",
-   "measured_at": "2026-12-22T17:51:57+00:00",
+   "measured_at": "2026-12-22T18:03:52+00:00",
    "source": "desks/mt5/data/MEMECOIN_PAUSED",
    "why": "paused on purpose; marker present",
    "gap": null
