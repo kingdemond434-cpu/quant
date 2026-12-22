@@ -1,5 +1,5 @@
 {
-  "swept_at": "2026-12-22T05:15:49.222161+00:00",
+  "swept_at": "2026-12-22T10:47:15.171367+00:00",
   "sleeves": {
     "AUDCAD|carry_risk_off_asia@M5#hold_d=5_mode=harvest_risk_symbol=US500_symbol=EURUSD_z_thr=1_0": {
       "n": 0,
@@ -111219,7 +111219,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": -0.0117,
+      "shadow_exp_r": -0.0335,
       "woke_on_shadow": false
     },
     "NZDCHF|clock_transition_asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1": {
@@ -111230,7 +111230,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": 0.3213,
+      "shadow_exp_r": 0.3189,
       "woke_on_shadow": false
     },
     "NZDCHF|clock_transition_asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
@@ -111296,7 +111296,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": 0.3213,
+      "shadow_exp_r": 0.3189,
       "woke_on_shadow": false
     },
     "NZDCHF|clock_transition_asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
@@ -111329,7 +111329,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": -0.0112,
+      "shadow_exp_r": -0.0331,
       "woke_on_shadow": false
     },
     "NZDCHF|clock_transition_asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1": {
@@ -111340,7 +111340,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": -0.0112,
+      "shadow_exp_r": -0.0331,
       "woke_on_shadow": false
     },
     "NZDCHF|clock_transition_asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
@@ -115597,7 +115597,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": 0.387,
+      "shadow_exp_r": 0.3928,
       "woke_on_shadow": false
     },
     "NZDCHF|formula_asia#atr_n=20_entry_z=1_5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=1_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
@@ -115619,7 +115619,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": 0.5043,
+      "shadow_exp_r": 0.5031,
       "woke_on_shadow": false
     },
     "NZDCHF|formula_asia#atr_n=20_entry_z=1_5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=2_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
@@ -115641,7 +115641,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": 0.5345,
+      "shadow_exp_r": 0.536,
       "woke_on_shadow": false
     },
     "NZDCHF|formula_asia#atr_n=20_entry_z=1_5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=32_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
@@ -115674,7 +115674,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": 0.4648,
+      "shadow_exp_r": 0.4547,
       "woke_on_shadow": false
     },
     "NZDCHF|formula_asia#atr_n=20_entry_z=1_5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=8_norm=240_rr=1_5_side_mode=fade_stop_atr=2_0": {
@@ -115685,7 +115685,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": 0.4444,
+      "shadow_exp_r": 0.4501,
       "woke_on_shadow": false
     },
     "NZDCHF|formula_asia#atr_n=20_entry_z=1_5_expr=['neg', ['std', 'spread', 5]]_hold_bars=8_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": {
@@ -115729,7 +115729,7 @@
       "max_dd_r": 0.0,
       "flag": "ok",
       "shadow_n": 90,
-      "shadow_exp_r": 0.47,
+      "shadow_exp_r": 0.4544,
       "woke_on_shadow": false
     },
     "NZDCHF|formula_asia#atr_n=20_entry_z=1_5_expr=['neg', ['std', ['decay', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1_5_session=ny_open_side_mode=fade_stop_atr=2_0": {
@@ -137877,11 +137877,11 @@
     }
   },
   "hibernate_filter_value": {
-    "verdict": "STALE_INPUT",
+    "verdict": "STALE",
     "stale_verdict": null,
-    "age_h": 2.0,
-    "input_age_h": 1273.1,
-    "decisions_last_at": "2026-10-30T04:12:06+00:00",
-    "why": "the report is fresh but data/decision_ledger.jsonl (the gateway's decisions) has recorded nothing new; the verdict is old evidence"
+    "age_h": 7.6,
+    "max_age_h": 6.0,
+    "as_of": "2026-12-22T03:14:11.252470+00:00",
+    "why": "reports/FILTER_VALUE.json older than its max age (writer: the core `markout` leg, research/counterfactual_markout.py)"
   }
 }

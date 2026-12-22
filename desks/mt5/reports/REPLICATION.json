@@ -1,11 +1,11 @@
 {
- "at": "2026-12-22T03:40:10+00:00",
+ "at": "2026-12-22T10:50:10+00:00",
  "rule": "a second implementation from the written specification and the raw bars only; a material disagreement on fills, P&L, position state or costs is quarantined by name",
  "dry_run": false,
  "sharpe_metric_version": "daily-r-per-period-v2",
  "population": {
   "certificates": 10866,
-  "forward_rows": 11955,
+  "forward_rows": 12019,
   "spec_book": [
    "carry",
    "cross_asset_residual",
@@ -22,16 +22,16 @@
  },
  "n": 16,
  "counts": {
-  "REPLICATED": 0,
-  "MISMATCH": 8,
+  "REPLICATED": 3,
+  "MISMATCH": 5,
   "UNMEASURED": 8
  },
  "verdicts": [
   {
    "lane": "certificate",
-   "key": "CADCHF@M15.clock_transition.p=dffdf17215ece37a",
-   "certificate": "external.CADCHF@M15.clock_transition.p=dffdf17215ece37a",
-   "fp": "6524c041cf3a24d1",
+   "key": "CADCHF@M15.clock_transition.p=f5af3654be53467f",
+   "certificate": "external.CADCHF@M15.clock_transition.p=f5af3654be53467f",
+   "fp": "860fbfecaaca5d53",
    "symbol": "CADCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -43,9 +43,9 @@
   },
   {
    "lane": "certificate",
-   "key": "CADCHF@M15.clock_transition.p=e08f7eeb8e240bea",
-   "certificate": "external.CADCHF@M15.clock_transition.p=e08f7eeb8e240bea",
-   "fp": "f7198f981d8938c8",
+   "key": "CADCHF@M15.clock_transition.p=f8ba88a02f89665b",
+   "certificate": "external.CADCHF@M15.clock_transition.p=f8ba88a02f89665b",
+   "fp": "641c21d9b90484b4",
    "symbol": "CADCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -57,9 +57,9 @@
   },
   {
    "lane": "certificate",
-   "key": "CADCHF@M15.clock_transition.p=e3c5bb61ac7929cd",
-   "certificate": "external.CADCHF@M15.clock_transition.p=e3c5bb61ac7929cd",
-   "fp": "e663e775c0dd8f15",
+   "key": "CADCHF@M15.clock_transition.p=fd505f84db288311",
+   "certificate": "external.CADCHF@M15.clock_transition.p=fd505f84db288311",
+   "fp": "38af95a7b36759ea",
    "symbol": "CADCHF",
    "family": "clock_transition",
    "verdict": "UNMEASURED",
@@ -71,187 +71,187 @@
   },
   {
    "lane": "certificate",
-   "key": "CADCHF@M15.clock_transition.p=e7572e49748e7547",
-   "certificate": "external.CADCHF@M15.clock_transition.p=e7572e49748e7547",
-   "fp": "9362d7700b25013e",
+   "key": "CADCHF@M15.cross_asset_residual.p=4730c8d49202c337",
+   "certificate": "external.CADCHF@M15.cross_asset_residual.p=4730c8d49202c337",
+   "fp": "9d7d2a65bd322633",
    "symbol": "CADCHF",
-   "family": "clock_transition",
-   "verdict": "UNMEASURED",
+   "family": "cross_asset_residual",
+   "verdict": "REPLICATED",
    "why": [
-    "no written specification in the spec book for family 'clock_transition'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "CADCHF@M15.clock_transition.p=eb55b984fcfd02df",
-   "certificate": "external.CADCHF@M15.clock_transition.p=eb55b984fcfd02df",
-   "fp": "2df7a767bbe8e577",
-   "symbol": "CADCHF",
-   "family": "clock_transition",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'clock_transition'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "CADCHF@M15.clock_transition.p=ee51170b8b0e90a9",
-   "certificate": "external.CADCHF@M15.clock_transition.p=ee51170b8b0e90a9",
-   "fp": "577e1dcd06347e3d",
-   "symbol": "CADCHF",
-   "family": "clock_transition",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'clock_transition'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "CADCHF@M15.clock_transition.p=f0bb6fc5b39fe29d",
-   "certificate": "external.CADCHF@M15.clock_transition.p=f0bb6fc5b39fe29d",
-   "fp": "c0e7b2b7d4869fd1",
-   "symbol": "CADCHF",
-   "family": "clock_transition",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'clock_transition'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "certificate",
-   "key": "CADCHF@M15.clock_transition.p=f2a4937b73750601",
-   "certificate": "external.CADCHF@M15.clock_transition.p=f2a4937b73750601",
-   "fp": "c135d1ce7de9873e",
-   "symbol": "CADCHF",
-   "family": "clock_transition",
-   "verdict": "UNMEASURED",
-   "why": [
-    "no written specification in the spec book for family 'clock_transition'"
-   ],
-   "ours": {},
-   "theirs": {}
-  },
-  {
-   "lane": "forward",
-   "key": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=48_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "symbol": "CADCHF",
-   "family": "formula",
-   "verdict": "MISMATCH",
-   "why": [
-    "FILLS disagree: 2 rebuilt vs 46 in the ledger",
-    "only 2/46 ledger trades have a rebuilt fill on the same bar and side"
+    "in-sample Sharpe comes back: rebuilt +0.292 vs recorded +0.317 on 342 fill(s)"
    ],
    "ours": {
-    "n_fills": 2,
-    "pnl_R": 2.605,
-    "cost": {
-     "spread_per_lot": 2.4983,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 0.93001,
-     "basis": "universe_registry"
-    },
-    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside."
+    "sharpe": 0.2924,
+    "n_fills": 342,
+    "n_days": 245,
+    "cost_price_units": 6.21834e-05,
+    "cost_basis": "universe_registry",
+    "spec": "Join the target's closes with every named factor's closes (same chart) on the timestamps all of them carry; every factor is required. Log returns; eps[t] = r[t] - [1, f[t]] . beta[t], beta[t] least squares with a constant over the previous beta_win rows only (beta_win defaults to lookback). cum = running sum of eps (undefined where eps is); z = (cum - its strict lookback mean) / its strict lookback sample std. Stand aside under beta_win + 2 x lookback joined rows. From row beta_win + lookback on, every bar with |z| >= entry_z and ATR(atr_n) > 0 is a signal at that bar's close: revert takes the side against z, continue with it; stop stop_atr x ATR, target rr x that, entry next open, time exit after ttl_bars. Stop and target are measured from the reference: signal_close (the default, what the family does since 2026-11-06) is the signal bar's close; prev_row is the joined frame's close at the residual row's own position index, at least one joined row before the signal; any other reference stands aside. A non-positive close stays in the joined frame and only its log return is dropped. The session (the cell's own session parameter; none: every hour) is judged at the signal bar. Modifiers: regime high_vol (high_volatility) / low_vol keeps a signal only where the 20-bar std of simple returns is above / below its own 100-bar median; entry_timing delayed moves the signal one target bar later with the same stop and target; execution_style market changes nothing; any other regime, timing or style stands aside.",
+    "params": {
+     "factor_symbols": [
+      "BCHUSD",
+      "ETHUSD",
+      "BTCUSD",
+      "LTCUSD",
+      "EURUSD",
+      "EURGBP",
+      "AUDUSD",
+      "USDSGD"
+     ],
+     "lookback": 240,
+     "beta_win": 240,
+     "entry_z": 2.0,
+     "atr_n": 20,
+     "stop_atr": 2.0,
+     "rr": 1.5,
+     "ttl_bars": 32,
+     "side_mode": "revert",
+     "regime": "",
+     "entry_timing": "",
+     "execution_style": "",
+     "timeframe": "M15",
+     "reference": "signal_close"
+    }
    },
    "theirs": {
-    "n_trades": 46,
-    "cost_fields": {
-     "spread_per_lot": 4.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 100000.0,
-     "quote_per_account": 0.93001,
-     "spread_basis": "fill_hour_01",
-     "spread_pts": 4.0
-    },
-    "forward_start": "2026-12-10T07:04:14.760535+00:00"
-   },
-   "divergence": {
-    "n_ledger": 46,
-    "n_rebuilt": 2,
-    "matched": 2,
-    "match_share": 0.043,
-    "fill_ratio": 0.043,
-    "median_abs_dR": 0.0123,
-    "pnl_ledger_R": 18.371,
-    "pnl_rebuilt_R": 2.605,
-    "open_ledger": false,
-    "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 0.625,
-    "cost_ratio_commission_per_lot": 1.0,
-    "cost_ratio_quote_per_account": 1.0
+    "sharpe": 0.3168,
+    "days": 196
    }
   },
   {
-   "lane": "forward",
-   "key": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=96_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "lane": "certificate",
+   "key": "CADCHF@M15.cross_asset_residual.p=aebcc5badd11ca80",
+   "certificate": "external.CADCHF@M15.cross_asset_residual.p=aebcc5badd11ca80",
+   "fp": "d2c6c11f01982f74",
    "symbol": "CADCHF",
-   "family": "formula",
-   "verdict": "MISMATCH",
+   "family": "cross_asset_residual",
+   "verdict": "REPLICATED",
    "why": [
-    "FILLS disagree: 2 rebuilt vs 30 in the ledger",
-    "only 2/30 ledger trades have a rebuilt fill on the same bar and side",
-    "per-trade R disagrees: median |dR| = 0.428 > 0.25"
+    "in-sample Sharpe comes back: rebuilt +0.292 vs recorded +0.317 on 342 fill(s)"
    ],
    "ours": {
-    "n_fills": 2,
-    "pnl_R": 2.182,
-    "cost": {
-     "spread_per_lot": 2.4983,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 0.93001,
-     "basis": "universe_registry"
-    },
-    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside."
+    "sharpe": 0.2924,
+    "n_fills": 342,
+    "n_days": 245,
+    "cost_price_units": 6.21834e-05,
+    "cost_basis": "universe_registry",
+    "spec": "Join the target's closes with every named factor's closes (same chart) on the timestamps all of them carry; every factor is required. Log returns; eps[t] = r[t] - [1, f[t]] . beta[t], beta[t] least squares with a constant over the previous beta_win rows only (beta_win defaults to lookback). cum = running sum of eps (undefined where eps is); z = (cum - its strict lookback mean) / its strict lookback sample std. Stand aside under beta_win + 2 x lookback joined rows. From row beta_win + lookback on, every bar with |z| >= entry_z and ATR(atr_n) > 0 is a signal at that bar's close: revert takes the side against z, continue with it; stop stop_atr x ATR, target rr x that, entry next open, time exit after ttl_bars. Stop and target are measured from the reference: signal_close (the default, what the family does since 2026-11-06) is the signal bar's close; prev_row is the joined frame's close at the residual row's own position index, at least one joined row before the signal; any other reference stands aside. A non-positive close stays in the joined frame and only its log return is dropped. The session (the cell's own session parameter; none: every hour) is judged at the signal bar. Modifiers: regime high_vol (high_volatility) / low_vol keeps a signal only where the 20-bar std of simple returns is above / below its own 100-bar median; entry_timing delayed moves the signal one target bar later with the same stop and target; execution_style market changes nothing; any other regime, timing or style stands aside.",
+    "params": {
+     "factor_symbols": [
+      "BCHUSD",
+      "ETHUSD",
+      "LTCUSD",
+      "BTCUSD",
+      "EURUSD",
+      "EURGBP",
+      "AUDUSD",
+      "USDSGD"
+     ],
+     "lookback": 240,
+     "beta_win": 240,
+     "entry_z": 2.0,
+     "atr_n": 20,
+     "stop_atr": 2.0,
+     "rr": 1.5,
+     "ttl_bars": 32,
+     "side_mode": "revert",
+     "regime": "",
+     "entry_timing": "",
+     "execution_style": "",
+     "timeframe": "M15",
+     "reference": "signal_close"
+    }
    },
    "theirs": {
-    "n_trades": 30,
-    "cost_fields": {
-     "spread_per_lot": 4.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 100000.0,
-     "quote_per_account": 0.93001,
-     "spread_basis": "fill_hour_01",
-     "spread_pts": 4.0
-    },
-    "forward_start": "2026-12-10T07:04:14.760709+00:00"
-   },
-   "divergence": {
-    "n_ledger": 30,
-    "n_rebuilt": 2,
-    "matched": 2,
-    "match_share": 0.067,
-    "fill_ratio": 0.067,
-    "median_abs_dR": 0.4281,
-    "pnl_ledger_R": 15.679,
-    "pnl_rebuilt_R": 2.182,
-    "open_ledger": false,
-    "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 0.625,
-    "cost_ratio_commission_per_lot": 1.0,
-    "cost_ratio_quote_per_account": 1.0
+    "sharpe": 0.3168,
+    "days": 196
    }
   },
   {
+   "lane": "certificate",
+   "key": "CADCHF@M15.cross_asset_residual.p=f950996dc1b5a0d3",
+   "certificate": "external.CADCHF@M15.cross_asset_residual.p=f950996dc1b5a0d3",
+   "fp": "54b0cc7d3d41d8be",
+   "symbol": "CADCHF",
+   "family": "cross_asset_residual",
+   "verdict": "REPLICATED",
+   "why": [
+    "in-sample Sharpe comes back: rebuilt +0.457 vs recorded +0.315 on 241 fill(s)"
+   ],
+   "ours": {
+    "sharpe": 0.4572,
+    "n_fills": 241,
+    "n_days": 178,
+    "cost_price_units": 6.21834e-05,
+    "cost_basis": "universe_registry",
+    "spec": "Join the target's closes with every named factor's closes (same chart) on the timestamps all of them carry; every factor is required. Log returns; eps[t] = r[t] - [1, f[t]] . beta[t], beta[t] least squares with a constant over the previous beta_win rows only (beta_win defaults to lookback). cum = running sum of eps (undefined where eps is); z = (cum - its strict lookback mean) / its strict lookback sample std. Stand aside under beta_win + 2 x lookback joined rows. From row beta_win + lookback on, every bar with |z| >= entry_z and ATR(atr_n) > 0 is a signal at that bar's close: revert takes the side against z, continue with it; stop stop_atr x ATR, target rr x that, entry next open, time exit after ttl_bars. Stop and target are measured from the reference: signal_close (the default, what the family does since 2026-11-06) is the signal bar's close; prev_row is the joined frame's close at the residual row's own position index, at least one joined row before the signal; any other reference stands aside. A non-positive close stays in the joined frame and only its log return is dropped. The session (the cell's own session parameter; none: every hour) is judged at the signal bar. Modifiers: regime high_vol (high_volatility) / low_vol keeps a signal only where the 20-bar std of simple returns is above / below its own 100-bar median; entry_timing delayed moves the signal one target bar later with the same stop and target; execution_style market changes nothing; any other regime, timing or style stands aside.",
+    "params": {
+     "factor_symbols": [
+      "BTCUSD"
+     ],
+     "lookback": 240,
+     "beta_win": null,
+     "entry_z": 2.0,
+     "atr_n": 20,
+     "stop_atr": 2.0,
+     "rr": 1.5,
+     "ttl_bars": 72,
+     "side_mode": "revert",
+     "regime": "high_vol",
+     "entry_timing": "",
+     "execution_style": "",
+     "timeframe": "M15",
+     "reference": "signal_close"
+    }
+   },
+   "theirs": {
+    "sharpe": 0.3152,
+    "days": 138
+   }
+  },
+  {
+   "lane": "certificate",
+   "key": "CADCHF@M15.entry_conditioned.p=1584fa28ca6c9859",
+   "certificate": "external.CADCHF@M15.entry_conditioned.p=1584fa28ca6c9859",
+   "fp": "d958fc8b59426c48",
+   "symbol": "CADCHF",
+   "family": "entry_conditioned",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'entry_conditioned'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
+   "lane": "certificate",
+   "key": "CADCHF@M15.entry_conditioned.p=360f8227329dc80e",
+   "certificate": "external.CADCHF@M15.entry_conditioned.p=360f8227329dc80e",
+   "fp": "507be4a477574804",
+   "symbol": "CADCHF",
+   "family": "entry_conditioned",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'entry_conditioned'"
+   ],
+   "ours": {},
+   "theirs": {}
+  },
+  {
    "lane": "forward",
-   "key": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "key": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
    "symbol": "CADCHF",
    "family": "formula",
    "verdict": "MISMATCH",
    "why": [
-    "FILLS disagree: 6 rebuilt vs 180 in the ledger",
-    "only 6/180 ledger trades have a rebuilt fill on the same bar and side",
-    "per-trade R disagrees: median |dR| = 0.439 > 0.25"
+    "FILLS disagree: 6 rebuilt vs 16 in the ledger",
+    "only 0/16 ledger trades have a rebuilt fill on the same bar and side",
+    "summed P&L disagrees in SIGN: ledger -1.02R, rebuilt +3.50R",
+    "COST term spread_per_lot disagrees: rebuilt 2.498 vs frozen 57"
    ],
    "ours": {
     "n_fills": 6,
-    "pnl_R": 3.516,
+    "pnl_R": 3.504,
     "cost": {
      "spread_per_lot": 2.4983,
      "commission_per_lot": 2.0,
@@ -261,46 +261,45 @@
     "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside."
    },
    "theirs": {
-    "n_trades": 180,
+    "n_trades": 16,
     "cost_fields": {
-     "spread_per_lot": 4.0,
+     "spread_per_lot": 57.00000000000001,
      "commission_per_lot": 2.0,
      "contract_oz": 100000.0,
      "quote_per_account": 0.93001,
-     "spread_basis": "fill_hour_03",
-     "spread_pts": 4.0
+     "spread_basis": "fill_hour_00",
+     "spread_pts": 57.0
     },
-    "forward_start": "2026-12-10T12:29:49+00:00"
+    "forward_start": "2026-12-10T12:31:55+00:00"
    },
    "divergence": {
-    "n_ledger": 180,
+    "n_ledger": 16,
     "n_rebuilt": 6,
-    "matched": 6,
-    "match_share": 0.033,
-    "fill_ratio": 0.033,
-    "median_abs_dR": 0.4395,
-    "pnl_ledger_R": 41.947,
-    "pnl_rebuilt_R": 3.516,
+    "matched": 0,
+    "match_share": 0.0,
+    "fill_ratio": 0.375,
+    "pnl_ledger_R": -1.022,
+    "pnl_rebuilt_R": 3.504,
     "open_ledger": false,
     "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 0.625,
+    "cost_ratio_spread_per_lot": 0.044,
     "cost_ratio_commission_per_lot": 1.0,
     "cost_ratio_quote_per_account": 1.0
    }
   },
   {
    "lane": "forward",
-   "key": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['max', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "key": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
    "symbol": "CADCHF",
    "family": "formula",
    "verdict": "MISMATCH",
    "why": [
-    "FILLS disagree: 6 rebuilt vs 133 in the ledger",
-    "only 6/133 ledger trades have a rebuilt fill on the same bar and side"
+    "FILLS disagree: 6 rebuilt vs 97 in the ledger",
+    "only 6/97 ledger trades have a rebuilt fill on the same bar and side"
    ],
    "ours": {
     "n_fills": 6,
-    "pnl_R": 3.35,
+    "pnl_R": 3.504,
     "cost": {
      "spread_per_lot": 2.4983,
      "commission_per_lot": 2.0,
@@ -310,7 +309,7 @@
     "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside."
    },
    "theirs": {
-    "n_trades": 133,
+    "n_trades": 97,
     "cost_fields": {
      "spread_per_lot": 4.0,
      "commission_per_lot": 2.0,
@@ -319,17 +318,17 @@
      "spread_basis": "fill_hour_01",
      "spread_pts": 4.0
     },
-    "forward_start": "2026-12-10T07:04:14.760261+00:00"
+    "forward_start": "2026-12-10T07:04:14.761016+00:00"
    },
    "divergence": {
-    "n_ledger": 133,
+    "n_ledger": 97,
     "n_rebuilt": 6,
     "matched": 6,
-    "match_share": 0.045,
-    "fill_ratio": 0.045,
-    "median_abs_dR": 0.0121,
-    "pnl_ledger_R": 41.848,
-    "pnl_rebuilt_R": 3.35,
+    "match_share": 0.062,
+    "fill_ratio": 0.062,
+    "median_abs_dR": 0.0131,
+    "pnl_ledger_R": 49.928,
+    "pnl_rebuilt_R": 3.504,
     "open_ledger": false,
     "open_rebuilt": false,
     "cost_ratio_spread_per_lot": 0.625,
@@ -339,247 +338,248 @@
   },
   {
    "lane": "forward",
-   "key": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_side_mode=fade_stop_atr=2.0",
-   "symbol": "CADCHF",
+   "key": "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "symbol": "CADJPY",
    "family": "formula",
    "verdict": "MISMATCH",
    "why": [
-    "FILLS disagree: 5 rebuilt vs 36 in the ledger",
-    "only 3/36 ledger trades have a rebuilt fill on the same bar and side"
+    "FILLS disagree: 6 rebuilt vs 42 in the ledger",
+    "only 3/42 ledger trades have a rebuilt fill on the same bar and side",
+    "COST term spread_per_lot disagrees: rebuilt 100 vs frozen 350"
    ],
    "ours": {
-    "n_fills": 5,
-    "pnl_R": 2.901,
+    "n_fills": 6,
+    "pnl_R": 0.128,
     "cost": {
-     "spread_per_lot": 2.4983,
+     "spread_per_lot": 100.0,
      "commission_per_lot": 2.0,
-     "quote_per_account": 0.93001,
+     "quote_per_account": 184.575,
      "basis": "universe_registry"
     },
     "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside."
    },
    "theirs": {
-    "n_trades": 36,
+    "n_trades": 42,
     "cost_fields": {
-     "spread_per_lot": 4.0,
+     "spread_per_lot": 350.0,
      "commission_per_lot": 2.0,
      "contract_oz": 100000.0,
-     "quote_per_account": 0.93001,
+     "quote_per_account": 184.575,
      "spread_basis": "fill_hour_01",
-     "spread_pts": 4.0
+     "spread_pts": 3.5
     },
-    "forward_start": "2026-12-10T07:04:14.760618+00:00"
+    "forward_start": "2026-12-10T10:38:03+00:00"
    },
    "divergence": {
-    "n_ledger": 36,
-    "n_rebuilt": 5,
+    "n_ledger": 42,
+    "n_rebuilt": 6,
     "matched": 3,
-    "match_share": 0.083,
-    "fill_ratio": 0.139,
-    "median_abs_dR": 0.0124,
-    "pnl_ledger_R": 14.434,
-    "pnl_rebuilt_R": 2.901,
+    "match_share": 0.071,
+    "fill_ratio": 0.143,
+    "median_abs_dR": 0.0106,
+    "pnl_ledger_R": 0.425,
+    "pnl_rebuilt_R": 0.128,
     "open_ledger": false,
     "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 0.625,
+    "cost_ratio_spread_per_lot": 0.286,
     "cost_ratio_commission_per_lot": 1.0,
     "cost_ratio_quote_per_account": 1.0
    }
   },
   {
    "lane": "forward",
-   "key": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
-   "symbol": "CADCHF",
+   "key": "CHFJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "symbol": "CHFJPY",
    "family": "formula",
    "verdict": "MISMATCH",
    "why": [
-    "FILLS disagree: 5 rebuilt vs 88 in the ledger",
-    "only 4/88 ledger trades have a rebuilt fill on the same bar and side"
+    "FILLS disagree: 6 rebuilt vs 90 in the ledger",
+    "only 2/90 ledger trades have a rebuilt fill on the same bar and side",
+    "COST term spread_per_lot disagrees: rebuilt 100 vs frozen 600"
    ],
    "ours": {
-    "n_fills": 5,
-    "pnl_R": 4.464,
+    "n_fills": 6,
+    "pnl_R": 0.206,
     "cost": {
-     "spread_per_lot": 2.4983,
+     "spread_per_lot": 100.0,
      "commission_per_lot": 2.0,
-     "quote_per_account": 0.93001,
+     "quote_per_account": 184.575,
      "basis": "universe_registry"
     },
     "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside."
    },
    "theirs": {
-    "n_trades": 88,
+    "n_trades": 90,
     "cost_fields": {
-     "spread_per_lot": 4.0,
+     "spread_per_lot": 600.0,
      "commission_per_lot": 2.0,
      "contract_oz": 100000.0,
-     "quote_per_account": 0.93001,
+     "quote_per_account": 184.575,
      "spread_basis": "fill_hour_01",
-     "spread_pts": 4.0
+     "spread_pts": 6.0
     },
-    "forward_start": "2026-12-10T07:04:14.761081+00:00"
+    "forward_start": "2026-12-10T08:48:28+00:00"
    },
    "divergence": {
-    "n_ledger": 88,
-    "n_rebuilt": 5,
-    "matched": 4,
-    "match_share": 0.045,
-    "fill_ratio": 0.057,
-    "median_abs_dR": 0.0135,
-    "pnl_ledger_R": 41.305,
-    "pnl_rebuilt_R": 4.464,
-    "open_ledger": false,
-    "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 0.625,
-    "cost_ratio_commission_per_lot": 1.0,
-    "cost_ratio_quote_per_account": 1.0
-   }
-  },
-  {
-   "lane": "forward",
-   "key": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=4_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0",
-   "symbol": "CADCHF",
-   "family": "formula",
-   "verdict": "MISMATCH",
-   "why": [
-    "FILLS disagree: 2 rebuilt vs 81 in the ledger",
-    "only 2/81 ledger trades have a rebuilt fill on the same bar and side",
-    "per-trade R disagrees: median |dR| = 0.734 > 0.25"
-   ],
-   "ours": {
-    "n_fills": 2,
-    "pnl_R": 1.508,
-    "cost": {
-     "spread_per_lot": 2.4983,
-     "commission_per_lot": 2.0,
-     "quote_per_account": 0.93001,
-     "basis": "universe_registry"
-    },
-    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside."
-   },
-   "theirs": {
-    "n_trades": 81,
-    "cost_fields": {
-     "spread_per_lot": 4.0,
-     "commission_per_lot": 2.0,
-     "contract_oz": 100000.0,
-     "quote_per_account": 0.93001,
-     "spread_basis": "fill_hour_03",
-     "spread_pts": 4.0
-    },
-    "forward_start": "2026-12-10T07:04:14.760285+00:00"
-   },
-   "divergence": {
-    "n_ledger": 81,
-    "n_rebuilt": 2,
+    "n_ledger": 90,
+    "n_rebuilt": 6,
     "matched": 2,
-    "match_share": 0.025,
-    "fill_ratio": 0.025,
-    "median_abs_dR": 0.7344,
-    "pnl_ledger_R": 33.636,
-    "pnl_rebuilt_R": 1.508,
+    "match_share": 0.022,
+    "fill_ratio": 0.067,
+    "median_abs_dR": 0.0105,
+    "pnl_ledger_R": 5.798,
+    "pnl_rebuilt_R": 0.206,
     "open_ledger": false,
     "open_rebuilt": false,
-    "cost_ratio_spread_per_lot": 0.625,
+    "cost_ratio_spread_per_lot": 0.167,
     "cost_ratio_commission_per_lot": 1.0,
     "cost_ratio_quote_per_account": 1.0
    }
   },
   {
    "lane": "forward",
-   "key": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=128_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "symbol": "CADCHF",
-   "family": "formula",
+   "key": "EURAUD.clock_transition.asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
+   "symbol": "EURAUD",
+   "family": "clock_transition",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'clock_transition'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "EURCAD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
+   "symbol": "EURCAD",
+   "family": "clock_transition",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'clock_transition'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "EURCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1",
+   "symbol": "EURCAD",
+   "family": "clock_transition",
+   "verdict": "UNMEASURED",
+   "why": [
+    "no written specification in the spec book for family 'clock_transition'"
+   ],
+   "ours": {},
+   "theirs": {},
+   "divergence": {}
+  },
+  {
+   "lane": "forward",
+   "key": "EURCAD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=asia_side_mode=revert_ttl_bars=16",
+   "symbol": "EURCAD",
+   "family": "cross_asset_residual",
    "verdict": "MISMATCH",
    "why": [
-    "the rebuild produced NO fill against 12 ledger trade(s)"
+    "FILLS disagree: 3 rebuilt vs 37 in the ledger",
+    "only 0/37 ledger trades have a rebuilt fill on the same bar and side",
+    "summed P&L disagrees in SIGN: ledger -17.96R, rebuilt +0.49R",
+    "COST term spread_per_lot disagrees: rebuilt 1 vs frozen 58"
    ],
    "ours": {
-    "n_fills": 0,
-    "pnl_R": 0,
+    "n_fills": 3,
+    "pnl_R": 0.493,
     "cost": {
-     "spread_per_lot": 2.4983,
+     "spread_per_lot": 1.0,
      "commission_per_lot": 2.0,
-     "quote_per_account": 0.93001,
+     "quote_per_account": 1.54852,
      "basis": "universe_registry"
     },
-    "spec": "Evaluate the stored expression over the bars: terminals close, open, high, low, ret (log return), range ((h-l)/c), body ((c-o)/c), atr (strict atr_n mean of true range), vol (strict 24-bar sample std of ret), spread and activity (the broker's per-bar spread and tick count) and flow (sign(body) x activity); unary neg/abs/sign; windowed delay, delta, mean/std/sum/min/max (exactly w defined values, std n-1), ts_rank (share of the previous w at or below the current), zscore, decay (linear weights w..1), bars_since_max/min, atr_norm (over the mean of atr's last w defined values), ts_backfill (forward fill at most w bars), scale (over the sum of |x| over w); binary add/sub/mul/div (|den| > 1e-12), max2/min2 (an undefined side yields the other), trade_when (the second where the first is > 0, else the last such value); zscore and the normalisation read 0 on a window with no deviation (the value is its mean); corr/cov/residual over w bars where both are defined; group_rank/group_zscore against the window's bars on the same side of g's window mean. Infinities are undefined. z = (value - its strict norm-bar mean) / its strict norm-bar sample std; stand aside on fewer than max(2 x norm, 300) bars or under 5% defined z. From bar norm on, at least hold_bars after the last signal: when |z| >= entry_z and ATR(atr_n) > 0, a signal at the bar close on side sign(z) (follow) or against it (fade); stop stop_atr x ATR, target rr x that, entry next open, time exit after hold_bars. The session is the cell's own session parameter (none: every hour), never the certificate's selector. Anything the expression names outside this list stands aside."
+    "spec": "Join the target's closes with every named factor's closes (same chart) on the timestamps all of them carry; every factor is required. Log returns; eps[t] = r[t] - [1, f[t]] . beta[t], beta[t] least squares with a constant over the previous beta_win rows only (beta_win defaults to lookback). cum = running sum of eps (undefined where eps is); z = (cum - its strict lookback mean) / its strict lookback sample std. Stand aside under beta_win + 2 x lookback joined rows. From row beta_win + lookback on, every bar with |z| >= entry_z and ATR(atr_n) > 0 is a signal at that bar's close: revert takes the side against z, continue with it; stop stop_atr x ATR, target rr x that, entry next open, time exit after ttl_bars. Stop and target are measured from the reference: signal_close (the default, what the family does since 2026-11-06) is the signal bar's close; prev_row is the joined frame's close at the residual row's own position index, at least one joined row before the signal; any other reference stands aside. A non-positive close stays in the joined frame and only its log return is dropped. The session (the cell's own session parameter; none: every hour) is judged at the signal bar. Modifiers: regime high_vol (high_volatility) / low_vol keeps a signal only where the 20-bar std of simple returns is above / below its own 100-bar median; entry_timing delayed moves the signal one target bar later with the same stop and target; execution_style market changes nothing; any other regime, timing or style stands aside."
    },
    "theirs": {
-    "n_trades": 12,
+    "n_trades": 37,
     "cost_fields": {
-     "spread_per_lot": 4.0,
+     "spread_per_lot": 58.0,
      "commission_per_lot": 2.0,
      "contract_oz": 100000.0,
-     "quote_per_account": 0.93001,
-     "spread_basis": "fill_hour_01",
-     "spread_pts": 4.0
+     "quote_per_account": 1.54852,
+     "spread_basis": "fill_hour_00",
+     "spread_pts": 58.0
     },
-    "forward_start": "2026-12-10T07:04:14.760045+00:00"
+    "forward_start": "2026-12-10T08:58:58+00:00"
    },
    "divergence": {
-    "n_ledger": 12,
-    "n_rebuilt": 0
+    "n_ledger": 37,
+    "n_rebuilt": 3,
+    "matched": 0,
+    "match_share": 0.0,
+    "fill_ratio": 0.081,
+    "pnl_ledger_R": -17.962,
+    "pnl_rebuilt_R": 0.493,
+    "open_ledger": false,
+    "open_rebuilt": false,
+    "cost_ratio_spread_per_lot": 0.017,
+    "cost_ratio_commission_per_lot": 1.0,
+    "cost_ratio_quote_per_account": 1.0
    }
   }
  ],
  "quarantined": [
-  "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=48_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-  "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=96_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-  "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-  "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['max', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-  "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_side_mode=fade_stop_atr=2.0",
-  "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
-  "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=4_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0",
-  "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=128_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0"
+  "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+  "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+  "CHFJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+  "EURCAD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=asia_side_mode=revert_ttl_bars=16"
  ],
  "unmeasured": [
   {
-   "what": "CADCHF@M15.clock_transition.p=dffdf17215ece37a",
+   "what": "CADCHF@M15.clock_transition.p=f5af3654be53467f",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "CADCHF@M15.clock_transition.p=e08f7eeb8e240bea",
+   "what": "CADCHF@M15.clock_transition.p=f8ba88a02f89665b",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "CADCHF@M15.clock_transition.p=e3c5bb61ac7929cd",
+   "what": "CADCHF@M15.clock_transition.p=fd505f84db288311",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "CADCHF@M15.clock_transition.p=e7572e49748e7547",
+   "what": "CADCHF@M15.entry_conditioned.p=1584fa28ca6c9859",
+   "why": "no written specification in the spec book for family 'entry_conditioned'"
+  },
+  {
+   "what": "CADCHF@M15.entry_conditioned.p=360f8227329dc80e",
+   "why": "no written specification in the spec book for family 'entry_conditioned'"
+  },
+  {
+   "what": "EURAUD.clock_transition.asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "CADCHF@M15.clock_transition.p=eb55b984fcfd02df",
+   "what": "EURCAD.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1",
    "why": "no written specification in the spec book for family 'clock_transition'"
   },
   {
-   "what": "CADCHF@M15.clock_transition.p=ee51170b8b0e90a9",
-   "why": "no written specification in the spec book for family 'clock_transition'"
-  },
-  {
-   "what": "CADCHF@M15.clock_transition.p=f0bb6fc5b39fe29d",
-   "why": "no written specification in the spec book for family 'clock_transition'"
-  },
-  {
-   "what": "CADCHF@M15.clock_transition.p=f2a4937b73750601",
+   "what": "EURCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1",
    "why": "no written specification in the spec book for family 'clock_transition'"
   }
  ],
  "recorded": {
-  "quarantined": 8,
-  "memory": 1,
-  "candidates": 2133,
+  "quarantined": 5,
+  "memory": 4,
+  "candidates": 0,
   "registry_error": "OperationalError: database is locked"
  },
  "cursor": {
-  "forward": 4841,
-  "at": "2026-12-22T00:39:21+00:00",
+  "forward": 4849,
+  "at": "2026-12-22T03:41:04+00:00",
   "certificates": 1411
  },
  "notes": [
-  "ranker priority: ranker list is 91.5 h old (limit 6 h): not used"
+  "ranker priority: ranker list is 100.5 h old (limit 6 h): not used"
  ],
  "independence": {
   "forbidden_imports": [
@@ -606,22 +606,41 @@
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADCHF_M15.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADCHF_M15.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADCHF_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\BCHUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\ETHUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\BTCUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\LTCUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURGBP_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDSGD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADCHF_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\BCHUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\ETHUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\LTCUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\BTCUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURGBP_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\AUDUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDSGD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADCHF_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\BTCUSD_M15.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADCHF_M15.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADCHF_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADCHF_M15.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADCHF_M15.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADCHF_M30.parquet",
    "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADCHF_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADCHF_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADCHF_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADCHF_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADCHF_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADCHF_M30.parquet",
-   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADCHF_M30.parquet"
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CADJPY_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\CHFJPY_H1.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURAUD_M30.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCAD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCAD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\EURCAD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\NZDUSD_M15.parquet",
+   "C:\\opt\\quant\\desks\\mt5\\data\\universe\\USDHUF_M15.parquet"
   ],
   "why": "the lane is handed the written rule, the parameters, the data name and the cost terms; signal, fills, exits and costs are rebuilt here and never imported"
  },
- "seconds": 7823.54,
- "slowest_item_s": 5.31,
+ "seconds": 1175.35,
+ "slowest_item_s": 46.43,
  "reserve_s": 600.0
 }

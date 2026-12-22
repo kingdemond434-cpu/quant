@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T04:56:34.543118+00:00",
+ "generated_at": "2026-12-22T10:47:31.059749+00:00",
  "source": "signal_combiner",
  "status": "OK",
  "n_targets": 71,
@@ -44,59 +44,59 @@
   "population": 24,
   "top_configs": [
    {
-    "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2250,
-    "score": 0.84304,
-    "g_inner_sum": -339.752296,
-    "selected": 81
-   },
-   {
-    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 2250,
-    "score": 0.7768,
-    "g_inner_sum": -2211.752063,
-    "selected": 113
-   },
-   {
-    "key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
-    "n": 2250,
-    "score": 0.72834,
-    "g_inner_sum": -327.779008,
-    "selected": 152
-   },
-   {
-    "key": "{\"comb\": \"equal\", \"hold\": 24, \"kmax\": 16, \"m\": 1.25, \"tilt\": 0.0}",
-    "n": 2250,
-    "score": 0.67544,
-    "g_inner_sum": -531.803333,
-    "selected": 18
-   },
-   {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 148.4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 2250,
-    "score": 0.66829,
-    "g_inner_sum": -952.623067,
-    "selected": 39
-   },
-   {
-    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 16, \"m\": 1.75, \"tilt\": 0.0}",
-    "n": 2250,
-    "score": 0.65579,
-    "g_inner_sum": -657.34263,
-    "selected": 84
+    "n": 2260,
+    "score": 0.69775,
+    "g_inner_sum": -952.56693,
+    "selected": 41
    },
    {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2250,
-    "score": 0.65351,
-    "g_inner_sum": -847.191724,
+    "n": 2260,
+    "score": 0.68973,
+    "g_inner_sum": -847.271686,
     "selected": 30
    },
    {
+    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
+    "n": 2260,
+    "score": 0.67075,
+    "g_inner_sum": -2213.026113,
+    "selected": 113
+   },
+   {
+    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 115.6, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 2260,
+    "score": 0.64617,
+    "g_inner_sum": -971.617328,
+    "selected": 2
+   },
+   {
+    "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 2260,
+    "score": 0.64549,
+    "g_inner_sum": -341.062219,
+    "selected": 81
+   },
+   {
+    "key": "{\"comb\": \"enet\", \"hold\": 12, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.03, \"m\": 1.5, \"tilt\": 0.0}",
+    "n": 2260,
+    "score": 0.60632,
+    "g_inner_sum": -798.103803,
+    "selected": 15
+   },
+   {
+    "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 2260,
+    "score": 0.60519,
+    "g_inner_sum": -62549.44019,
+    "selected": 52
+   },
+   {
     "key": "{\"comb\": \"hrp\", \"hold\": 12, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2625,
-    "score": 0.6293,
-    "g_inner_sum": -1209.398648,
+    "n": 2635,
+    "score": 0.59781,
+    "g_inner_sum": -1209.965978,
     "selected": 104
    }
   ],
@@ -22845,38 +22845,38 @@
  ],
  "mode": "resident",
  "n_inputs": {
-  "certificates": 3147,
+  "certificates": 3140,
   "library": 3314,
   "targets": 71,
   "members_total": 2880
  },
  "library": {
-  "pool_cells": 28398,
+  "pool_cells": 28422,
   "by_class": {
-   "failed_positive": 25020,
-   "certified": 1072,
-   "near_miss": 2306
+   "failed_positive": 25044,
+   "certified": 1071,
+   "near_miss": 2307
   },
   "params_indexed": 18202,
-  "params_wanted": 10218,
+  "params_wanted": 10242,
   "docket_scan": {
    "status": "COMPLETE_FOR_VINTAGE",
    "found": 0,
    "rows": 0,
    "vintage": "1797540856:6385257924"
   },
-  "ledger_cursor": 1090900363,
-  "ledger_size": 1090900363,
-  "seconds": 17.5
+  "ledger_cursor": 1093089111,
+  "ledger_size": 1093089111,
+  "seconds": 150.8
  },
  "resident": {
-  "pid": 13996,
-  "started_at": "2026-12-21T20:20:19.076482+00:00",
+  "pid": 23616,
+  "started_at": "2026-12-22T10:36:03.110224+00:00",
   "steps": 2,
   "proposed_this_process": 0,
   "priority": "BELOW_NORMAL",
   "duty": {
-   "busy_s": 30793.2,
+   "busy_s": 681.3,
    "idle_s": 0.0,
    "duty_lifetime": 1.0,
    "duty_last_hour": 1.0,
