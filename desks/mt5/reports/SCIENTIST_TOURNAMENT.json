@@ -1,11 +1,11 @@
 {
- "at": "2026-12-22T00:30:14+00:00",
+ "at": "2026-12-23T04:56:24+00:00",
  "status": "OK",
- "n_critics_answered": 3,
+ "n_critics_answered": 5,
  "n_subjects_with_a_panel": 1,
  "n_subjects": 1,
  "calls_made": 14,
- "free_budget_left_after": 900,
+ "free_budget_left_after": 880,
  "roles": [
   "causal_critic",
   "statistician",
@@ -72,6 +72,7 @@
    "google",
    "liquid",
    "nvidia",
+   "particle-ai",
    "prime-intellect",
    "recursive",
    "scaledown",
@@ -79,32 +80,22 @@
    "~recursive",
    "~z-ai"
   ],
-  "n_vendors": 9,
-  "priors_caveat": "roles were dealt round-robin across 9 free VENDOR(s): google, liquid, nvidia, prime-intellect, recursive, scaledown, z-ai, ~recursive, ~z-ai. Every verdict records the model that produced it, so a reader can check whether an agreement is corroboration or duplication."
+  "n_vendors": 10,
+  "priors_caveat": "roles were dealt round-robin across 10 free VENDOR(s): google, liquid, nvidia, particle-ai, prime-intellect, recursive, scaledown, z-ai, ~recursive, ~z-ai. Every verdict records the model that produced it, so a reader can check whether an agreement is corroboration or duplication."
  },
  "results": [
   {
    "subject": {
-    "key": "external.AUDJPY.formula.p=5740e76408dac5aa",
-    "symbol": "AUDJPY",
-    "family": "formula",
+    "key": "external.EURGBP@H4.gotobi_tokyo_fix.p=385725e28c0f2249",
+    "symbol": "EURGBP",
+    "family": "gotobi_tokyo_fix",
     "params": {
-     "atr_n": 20,
-     "entry_z": 1.5,
-     "expr": [
-      "ts_backfill",
-      "spread",
-      5
-     ],
-     "hold_bars": 2,
-     "norm": 240,
-     "rr": 1.5,
-     "side_mode": "follow",
-     "stop_atr": 2.0
+     "timeframe": "H4",
+     "session": "ny"
     },
     "selector": "asia",
-    "gated_at": "2026-12-21T21:08:13.659769+00:00",
-    "days": 221,
+    "gated_at": "2026-12-23T01:10:20.358509+00:00",
+    "days": 165,
     "gates": {
      "economic_prior": {
       "passed": true,
@@ -113,68 +104,68 @@
      },
      "in_sample_screen": {
       "passed": true,
-      "sharpe": 0.2004
+      "sharpe": 0.2205
      },
      "deflated_sharpe": {
       "passed": true,
-      "dsr": 0.9906,
+      "dsr": 0.9931,
       "sr0": 0.0362,
       "sr0_frozen_charge": 0.0362,
       "sr0_basis": "frozen campaign charge",
-      "sr_observed": 0.200414,
-      "n_obs": 221,
-      "psr_denom": 1.076322,
+      "sr_observed": 0.220511,
+      "n_obs": 165,
+      "psr_denom": 0.919499,
       "n_trials": 109,
       "campaign_trials": 109,
       "lifetime_basis": "frozen campaign charge 109 (M20: lifetime and family trial counts are reported beside the verdict, never charged)",
       "variance_of_sharpes": 0.0002,
       "variance_basis": "fixed_variance_of_sharpes(0.0002)",
-      "variance_measured_this_sweep": 0.364818,
-      "lifetime_trials_reported": 2274288822
+      "variance_measured_this_sweep": 0.449747,
+      "lifetime_trials_reported": 2315241755
      },
      "pbo": {
       "passed": true,
-      "pbo": 0.0003,
+      "pbo": 0.0155,
       "basis": "cell_cscv(16)",
-      "program_pbo_reported": 0.004
+      "program_pbo_reported": 0.0007
      },
      "reality_check_spa": {
       "passed": true,
-      "p_value": 0.001,
+      "p_value": 0.016,
       "basis": "cell_spa(n_boot=1000)",
       "program_spa_p_reported": 0.0
      },
      "cpcv": {
       "passed": true,
-      "mean_oos_sharpe": 0.2098,
+      "mean_oos_sharpe": 0.2413,
       "folds": 15
      },
      "walk_forward": {
       "passed": true,
-      "oos_sharpe": 0.215,
-      "stability": 0.75
+      "oos_sharpe": 0.1165,
+      "stability": 0.5
      },
      "stress_costs": {
       "passed": true,
-      "exp_x3": 0.0822
+      "exp_x3": 0.0698
      },
      "lockbox": {
       "passed": true,
-      "lockbox_sharpe": 0.1432,
-      "n_days": 1197,
+      "lockbox_sharpe": 0.3574,
+      "n_days": 373,
       "hurdle_sr0": 0.0362,
-      "tail_sharpe": 0.2563,
-      "half_degradation_z": -1.8716,
+      "tail_sharpe": 0.2154,
+      "half_degradation_z": 0.0495,
       "basis": "reserved_final_calendar_fraction_carved_before_program_matrix; held, recent-tail and half-split reads all clear the cell's deflated hurdle sr0 (v4)",
-      "cut": "2022-01-10 00:00:00",
+      "cut": "2022-01-09 00:00:00",
       "cut_basis": "campaign"
      },
      "expected_value": {
       "passed": true,
-      "ev": 0.0822,
-      "ev_per_trade": 0.0802,
-      "n_trades": 227,
-      "trades_per_active_day": 1.025,
+      "ev": 0.0316,
+      "ev_per_trade": 0.0316,
+      "n_trades": 165,
+      "trades_per_active_day": 1.0,
       "ev_unit": "ev = R per active trade-day; ev_per_trade = R per trade"
      },
      "swap_cost": {
@@ -204,35 +195,10 @@
     },
     {
      "role": "statistician",
-     "status": "ERROR",
-     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"liquid/lfm-3-1.7b:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Liquid\",\"is_by",
+     "status": "OK",
+     "model": "liquid/lfm-3-1.7b:free",
      "saw": [
       "numbers"
-     ]
-    },
-    {
-     "role": "leakage_hunter",
-     "status": "ERROR",
-     "why": "breaker open on openrouter|nvidia/nemotron-3-ultra-550b-a55b:free (5xx x8) until 2026-12-22T03:59:02+00:00",
-     "saw": [
-      "construction"
-     ]
-    },
-    {
-     "role": "data_pit_critic",
-     "status": "ERROR",
-     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Prim",
-     "saw": [
-      "pit"
-     ]
-    },
-    {
-     "role": "execution_critic",
-     "status": "OK",
-     "model": "recursive/flint-v1.1:free",
-     "saw": [
-      "construction",
-      "costs"
      ],
      "verdict": "UNPARSED",
      "text": "",
@@ -243,17 +209,63 @@
      }
     },
     {
-     "role": "portfolio_critic",
+     "role": "leakage_hunter",
+     "status": "OK",
+     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+     "saw": [
+      "construction"
+     ],
+     "verdict": "UNPARSED",
+     "text": "**LEAKAGE VECTORS IN GOTOBI_TOKYO_FIX CONSTRUCTION**\n\n1. **Timeframe/session mismatch**: `timeframe: \"H4\"` but signals from \"CLOSED hourly bars\" \u2014 which is it? If H1 bars generate signals but H4 defines session/ATR, the H4 bar's session label (NY) may use future H1 bars inside that H4 window to decide \"in session.\"\n\n2. **H4 bar timestamp convention**: MT5 server time (GMT+2/3), NY close (17:00 ET), or Tokyo close (00:00 JST)? H4 bars aligned to 00:00 UTC vs 17:00 ET produce different OHLC; \"session: ny\" filter applied to misaligned bars leaks future session membership.\n\n3. **ATR lookback on unclosed data**: Stop/target in \"ATR units\" \u2014 if ATR(14) uses the current forming H4 bar's range, that's leakage. Must use only fully closed bars at signal time.\n\n4. **Tokyo fix timing**: \"gotobi_tokyo_fix\" implies 09:55 JST fix rate. If signal uses fix level but enters \"next bar open\" (H4), the fix publishes ~00:55 UTC; next H4 open may be 04:00 UTC \u2014 fix is known. But if H4 bars are 00/04/08/12/16/20 UTC, the 00:00\u201304:00 H4 bar *contains* the fix; using its close as \"closed bar\" leaks the fix into that bar's OHLC.\n\n5. **Gotobi calendar vs realized**: Gotobi dates (5/10/15/20/25/30) are known ahead \u2014 fine. But if strategy parameters (ATR mult, TTL) were tuned *on* gotobi vs non-gotobi performance, that's parameter leakage.\n\n6. **Resting trigger ambiguity**: \"unless a resting trigger is specified\" \u2014 if trigger is intrabar (e.g., \"limit at fix \u00b1 X pips\"), simulation must use tick/second data, not H1/H4. H4-only backtest fills at prices unseen at decision time.\n\n7. **Next-bar-open fill assumption**: FX H4 open \u2248 prior H4 close *except* week open, holiday gaps, or news gaps. Fill at \"next",
+     "intake": {
+      "verdict": "ADMIT",
+      "matched": "limit ... leakage",
+      "why": "reduces 'leakage', which is a reduction that BUYS growth rather than selling it -- it improves the estimate or the independence of the bets, not the size of them."
+     }
+    },
+    {
+     "role": "data_pit_critic",
+     "status": "OK",
+     "model": "particle-ai/particle-1:free",
+     "saw": [
+      "pit"
+     ],
+     "verdict": "UNDERMINES",
+     "text": "Zero of ten paths certified, so `naive_timestamps: []` is vacuous \u2014 it certifies nothing.\n\nThe field that most endangers a live decision: the **as-of timestamp on `live_ledger`'s equity snapshot** \u2014 specifically the interval between the ledger's last stamped balance and the decision timestamp consumed by the E[log W] allocator. Path: `live_ledger` \u2192 `decision_core` sizing \u2192 order size. Every other uncertified path corrupts a research verdict; this one corrupts the size of a position already going live.\n\nCost of a wrong answer: if the ledger lags one session and equity fell, the allocator sizes off a W that no longer exists \u2014 over-bet into a drawdown. On the E8 prop rail one daily-loss breach terminates the account; on the $100k book a 4% stale-W overstatement at target leverage is enough to turn a survivable day into a rail hit. Second-order: `cost_surface`'s effective date \u2014 a cost stamped after the entry decision flips net expectancy sign and promotes a negative candidate.\n\nI cannot rank by evidence; nothing is certified. I rank by consequence.\n\nVERDICT: UNDERMINES",
+     "intake": {
+      "verdict": "NOT_A_RECOMMENDATION",
+      "matched": null,
+      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
+     }
+    },
+    {
+     "role": "execution_critic",
      "status": "ERROR",
-     "why": "HTTP 400: {\"error\":{\"message\":\"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice\",\"code\":400,\"metadata\":{\"provider_name\":\"ScaleDown\"}},\"user_id\":\"user_3GNQ3av363TbrI2bc5pw6swFaim\"}",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Prim",
+     "saw": [
+      "construction",
+      "costs"
+     ]
+    },
+    {
+     "role": "portfolio_critic",
+     "status": "OK",
+     "model": "recursive/flint-v1.1:free",
      "saw": [
       "portfolio"
-     ]
+     ],
+     "verdict": "UNPARSED",
+     "text": "",
+     "intake": {
+      "verdict": "NOT_A_RECOMMENDATION",
+      "matched": null,
+      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
+     }
     },
     {
      "role": "novelty_critic",
      "status": "ERROR",
-     "why": "breaker open on openrouter|z-ai/glm-5.3:free (429 x8) until 2026-12-22T01:58:36+00:00",
+     "why": "HTTP 400: {\"error\":{\"message\":\"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice\",\"code\":400,\"metadata\":{\"provider_name\":\"ScaleDown\"}},\"user_id\":\"user_3GNQ3av363TbrI2bc5pw6swFaim\"}",
      "saw": [
       "mechanism",
       "known_families"
@@ -261,11 +273,20 @@
     },
     {
      "role": "alternative_explanation",
+     "status": "ERROR",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Decart\",\"is_byok\":f",
+     "saw": [
+      "mechanism",
+      "numbers"
+     ]
+    },
+    {
+     "role": "red_team",
      "status": "OK",
      "model": "~recursive/flint-latest:free",
      "saw": [
       "mechanism",
-      "numbers"
+      "construction"
      ],
      "verdict": "UNPARSED",
      "text": "",
@@ -276,42 +297,26 @@
      }
     },
     {
-     "role": "red_team",
-     "status": "ERROR",
-     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Decart\",\"is_byok\":f",
-     "saw": [
-      "mechanism",
-      "construction"
-     ]
-    },
-    {
      "role": "forward_critic",
      "status": "ERROR",
-     "why": "breaker open on openrouter|google/gemma-4-31b-it:free (429 x2) until 2026-12-22T01:02:46+00:00",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Decart\",\"is_byok\":f",
      "saw": [
       "forward"
      ]
     },
     {
      "role": "generation",
-     "status": "OK",
-     "model": "liquid/lfm-3-1.7b:free",
+     "status": "ERROR",
+     "why": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Google AI ",
      "saw": [
       "mechanism",
       "frontier"
-     ],
-     "verdict": "UNPARSED",
-     "text": "",
-     "intake": {
-      "verdict": "NOT_A_RECOMMENDATION",
-      "matched": null,
-      "why": "diagnostic or descriptive prose, not a proposal. Recorded so the intake count stays honest, and excluded from the docket."
-     }
+     ]
     },
     {
      "role": "simulation",
      "status": "ERROR",
-     "why": "breaker open on openrouter|nvidia/nemotron-3-ultra-550b-a55b:free (5xx x8) until 2026-12-22T03:59:02+00:00",
+     "why": "breaker open on openrouter|liquid/lfm-3-1.7b:free (empty x2) until 2026-12-23T05:40:23+00:00",
      "saw": [
       "construction",
       "worlds"
@@ -320,19 +325,19 @@
    ],
    "tally": {
     "supports": 0,
-    "undermines": 0,
+    "undermines": 1,
     "cannot_judge": 0,
-    "errors": 9
+    "errors": 7
    },
    "dissent_pairs": [],
    "n_dissent_pairs": 0,
    "review": {
     "status": "ERROR",
-    "text": "breaker open on openrouter|z-ai/glm-5.3:free (429 x8) until 2026-12-22T01:58:36+00:00"
+    "text": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Decart\",\"is_byok\":false,\"prov"
    },
    "meta_review": {
     "status": "ERROR",
-    "text": "breaker open on openrouter|z-ai/glm-5.3:free (429 x8) until 2026-12-22T01:58:36+00:00"
+    "text": "HTTP 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"Decart\",\"is_byok\":false,\"prov"
    },
    "refused_by_standing_order": []
   }
@@ -343,7 +348,7 @@
   "path": "C:\\opt\\quant\\desks\\mt5\\data\\scientist_tournament_ledger.jsonl"
  },
  "ledger_note": "tournament verdicts are recorded in data/scientist_tournament_ledger.jsonl and are deliberately NOT written to blind_review_ledger.jsonl: that ledger vetoes live promotion and adding a veto is refused under the never-reduce-aggressiveness standing order",
- "headline": "3 critic(s) answered and none contradicted another. Read that carefully: consensus among critics is nearly free to manufacture and carries little information, especially where the free catalogue seats them on one vendor.",
+ "headline": "5 critic(s) answered and none contradicted another. Read that carefully: consensus among critics is nearly free to manufacture and carries little information, especially where the free catalogue seats them on one vendor.",
  "boundary": "NOTHING HERE CERTIFIES, SIZES OR PROMOTES. Verdicts are opinions with an audit trail. Every recommendation passes audit_intake first: anything touching the 20% heat floor and anything proposing a smaller book is REFUSED on sight and the refusal kept on the record. A critic may be timid; the desk may not act on it.",
  "why": "consensus among critics is nearly free to manufacture -- a shared brief and a shared model produce it by construction -- and carries almost no information. Two independent readers of different evidence reaching OPPOSITE verdicts have located the exact place where the desk's belief is unsupported."
 }

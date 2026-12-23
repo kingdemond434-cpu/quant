@@ -1,10 +1,10 @@
 {
  "schema": "pr_blockers/1",
- "at": "2026-12-23T03:15+00:00",
+ "at": "2026-12-23T05:31+00:00",
  "open": 619,
  "by_blocker": {
-  "UNMEASURED": 602,
-  "AUDIT_MISSING": 17
+  "UNMEASURED": 609,
+  "AUDIT_MISSING": 10
  },
  "prs": [
   {
@@ -205,136 +205,105 @@
    "title": "ceilings: pin every knob of the two new families (hazard_shock, fx_expiry_pin)",
    "head": "b1afc02b4",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1360,
    "title": "Judge lock heartbeat test: stop failing on a busy runner",
    "head": "36f3b291c",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_PENDING"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "pending",
-    "jobs": [
-     "quality",
-     "mt5-money-path"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_NONE"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1359,
    "title": "Replay-shadow: measure the box's publish allowlist statically",
    "head": "6d8765256",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "mt5-money-path",
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1358,
    "title": "adopt_once: arm the gate's registry notices in the same double-click",
    "head": "e41e80e29",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_PENDING"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "pending",
-    "jobs": [
-     "quality",
-     "mt5-money-path"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1357,
    "title": "audit-gate: one waiting re-check per PR; cancelled triggers re-check nothing",
    "head": "d4c3ce0fa",
    "draft": true,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_PENDING"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1356,
    "title": "sign_train: a manifest-only sealed file signs with the manifest alone",
    "head": "d99263671",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "READS_FAILING"
   },
   {
    "pr": 1355,
    "title": "replay_shadow: a replay that wrote into its tree is UNMEASURED",
    "head": "27dc66d54",
    "draft": false,
-   "blocker": "AUDIT_MISSING",
-   "words": "no Auditor verdict yet",
-   "also": [
-    "CI_FAILED"
-   ],
+   "blocker": "UNMEASURED",
+   "words": "its facts could not be read this run",
+   "also": [],
    "audit": null,
    "ci": {
-    "state": "failed",
-    "jobs": [
-     "quality"
-    ]
+    "state": "unmeasured",
+    "jobs": []
    },
-   "gate": "GATE_SUCCESS"
+   "gate": "READS_FAILING"
   },
   {
    "pr": 1354,
@@ -349,7 +318,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READ_FAILED"
+   "gate": "READS_FAILING"
   },
   {
    "pr": 1353,
@@ -364,7 +333,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READ_FAILED"
+   "gate": "READS_FAILING"
   },
   {
    "pr": 1352,
@@ -379,7 +348,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READ_FAILED"
+   "gate": "READS_FAILING"
   },
   {
    "pr": 1351,
@@ -394,7 +363,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READ_FAILED"
+   "gate": "READS_FAILING"
   },
   {
    "pr": 1350,
@@ -409,7 +378,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READ_FAILED"
+   "gate": "READS_FAILING"
   },
   {
    "pr": 1349,

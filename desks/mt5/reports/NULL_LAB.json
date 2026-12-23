@@ -1,20 +1,20 @@
 {
- "generated_utc": "2026-12-16T19:30:19+00:00",
+ "generated_utc": "2026-12-23T05:27:20+00:00",
  "status": "MEASURED",
  "budget_s": 600.0,
- "elapsed_s": 577.78,
+ "elapsed_s": 2306.39,
  "docket_view": {
   "status": "PARTIAL",
-  "rows": 133999,
+  "rows": 187999,
   "bad_lines": 0,
-  "offset": 243441327,
-  "size": 6379205331,
-  "seconds": 303.81,
+  "offset": 336961004,
+  "size": 6401817660,
+  "seconds": 234.66,
   "serving": "last complete view (rebuild in progress)"
  },
- "draws_this_pass": 9,
- "run_this_pass": 9,
- "ledger_draws": 20909,
+ "draws_this_pass": 1,
+ "run_this_pass": 1,
+ "ledger_draws": 20910,
  "families_hunted": 127,
  "families_measured": 85,
  "unmeasured_families": [
@@ -14302,21 +14302,21 @@
    "fpr_charge": 1.0
   },
   "session_exit_overlay": {
-   "draws": 2,
-   "run": 2,
+   "draws": 3,
+   "run": 3,
    "not_run": 0,
    "not_run_why": [],
    "gates": {
     "deflated_sharpe_1trial": {
      "nominal": 0.050000000000000044,
-     "n": 1,
+     "n": 2,
      "passed": 0,
      "rate": 0.0,
      "wilson": [
       0.0,
-      0.793457
+      0.657628
      ],
-     "posterior_rate": 0.047619,
+     "posterior_rate": 0.045455,
      "exceeds_nominal": false,
      "unmeasured_draws": 1,
      "per_arm": {
@@ -14331,9 +14331,9 @@
        "rate": 0.0
       },
       "sign_permute": {
-       "n": 0,
+       "n": 1,
        "passed": 0,
-       "rate": null
+       "rate": 0.0
       }
      },
      "null_distribution": {
@@ -14347,14 +14347,14 @@
     },
     "screen_t": {
      "nominal": 0.025,
-     "n": 1,
+     "n": 2,
      "passed": 0,
      "rate": 0.0,
      "wilson": [
       0.0,
-      0.793457
+      0.657628
      ],
-     "posterior_rate": 0.02381,
+     "posterior_rate": 0.022727,
      "exceeds_nominal": false,
      "unmeasured_draws": 1,
      "per_arm": {
@@ -14369,30 +14369,30 @@
        "rate": 0.0
       },
       "sign_permute": {
-       "n": 0,
+       "n": 1,
        "passed": 0,
-       "rate": null
+       "rate": 0.0
       }
      },
      "null_distribution": {
-      "q05": -20.857384,
-      "q25": -20.857384,
-      "q50": -20.857384,
-      "q75": -20.857384,
-      "q95": -20.857384,
-      "q99": -20.857384
+      "q05": -20.644663,
+      "q25": -19.793776,
+      "q50": -18.730167,
+      "q75": -17.666559,
+      "q95": -16.815672,
+      "q99": -16.645495
      }
     },
     "in_sample_screen": {
      "nominal": 0.5,
-     "n": 1,
+     "n": 2,
      "passed": 0,
      "rate": 0.0,
      "wilson": [
       0.0,
-      0.793457
+      0.657628
      ],
-     "posterior_rate": 0.47619,
+     "posterior_rate": 0.454545,
      "exceeds_nominal": false,
      "unmeasured_draws": 1,
      "per_arm": {
@@ -14407,18 +14407,18 @@
        "rate": 0.0
       },
       "sign_permute": {
-       "n": 0,
+       "n": 1,
        "passed": 0,
-       "rate": null
+       "rate": 0.0
       }
      },
      "null_distribution": {
-      "q05": -0.875928,
-      "q25": -0.875928,
-      "q50": -0.875928,
-      "q75": -0.875928,
-      "q95": -0.875928,
-      "q99": -0.875928
+      "q05": -0.865945,
+      "q25": -0.826015,
+      "q50": -0.776102,
+      "q75": -0.726189,
+      "q95": -0.686259,
+      "q99": -0.678273
      }
     }
    },
