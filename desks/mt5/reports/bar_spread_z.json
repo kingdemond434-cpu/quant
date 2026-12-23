@@ -3,7 +3,7 @@
  "idea_row": 225,
  "report_only": true,
  "veto_wired": false,
- "generated_at_utc": "2026-12-23T14:52:25+00:00",
+ "generated_at_utc": "2026-12-23T15:30:25+00:00",
  "bar_clock": "broker (NY+7)",
  "bar_clock_note": "bar and leg timestamps are broker wall-clock (NY+7), not UTC",
  "login_fence": "libs.ops.login_fence.is_login_key",
@@ -26,29 +26,29 @@
    "symbol": "XAUUSD",
    "clock": "broker (NY+7)",
    "first_bar_broker": "2024-02-20T17:06",
-   "last_bar_broker": "2026-12-23T15:36",
-   "n_bars": 1007586,
+   "last_bar_broker": "2026-12-23T17:23",
+   "n_bars": 1007693,
    "rows_truncated_to_budget": false,
-   "n_z": 980006,
+   "n_z": 980113,
    "scale_floor_share": 0.0989,
    "spread_points_median": 5.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 968814,
-    "spearman_z_vs_range": -0.012,
+    "n_pairs": 968921,
+    "spearman_z_vs_range": -0.0121,
     "by_z_bucket": {
      "z<1": {
-      "n": 729662,
-      "mean_range_bps": 17.915
+      "n": 729762,
+      "mean_range_bps": 17.918
      },
      "1<=z<2": {
-      "n": 146619,
+      "n": 146623,
       "mean_range_bps": 18.143
      },
      "z>=2": {
-      "n": 92533,
-      "mean_range_bps": 17.489
+      "n": 92536,
+      "mean_range_bps": 17.49
      }
     },
     "min_bucket": 30
@@ -90,21 +90,21 @@
    "symbol": "USDJPY",
    "clock": "broker (NY+7)",
    "first_bar_broker": "2025-08-12T15:10",
-   "last_bar_broker": "2026-12-23T15:35",
-   "n_bars": 508005,
+   "last_bar_broker": "2026-12-23T17:22",
+   "n_bars": 508112,
    "rows_truncated_to_budget": false,
-   "n_z": 479249,
+   "n_z": 479356,
    "scale_floor_share": 0.9279,
    "spread_points_median": 0.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 470880,
+    "n_pairs": 470987,
     "spearman_z_vs_range": 0.0304,
     "by_z_bucket": {
      "z<1": {
-      "n": 429564,
-      "mean_range_bps": 5.802
+      "n": 429671,
+      "mean_range_bps": 5.801
      },
      "1<=z<2": {
       "n": 23243,
@@ -213,5 +213,5 @@
   "spearman_zpre_vs_r": "UNMEASURED"
  },
  "status": "PARTIAL",
- "elapsed_s": 69.705
+ "elapsed_s": 103.036
 }
