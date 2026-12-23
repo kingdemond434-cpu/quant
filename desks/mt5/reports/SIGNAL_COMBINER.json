@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-23T21:59:42.043283+00:00",
+ "generated_at": "2026-12-23T22:15:23.727965+00:00",
  "source": "signal_combiner",
  "status": "OK",
- "n_targets": 71,
- "n_groups": 355,
+ "n_targets": 72,
+ "n_groups": 360,
  "n_combined": 252,
- "n_cost_blocked": 47,
+ "n_cost_blocked": 52,
  "n_proposed": 24,
  "by_status": {
   "COMBINED": 252,
   "NO_WEIGHTS": 56,
-  "COST_BLOCKED": 47
+  "COST_BLOCKED": 52
  },
  "not_proposed_because": {
   "n_full<30": 41,
@@ -22,11 +22,11 @@
   "PBO > 0.5": 3
  },
  "selected_combiners": {
-  "ridge_1n": 60,
+  "ridge_1n": 61,
   "hrp": 75,
+  "enet": 34,
+  "ic_weight": 40,
   "equal": 34,
-  "ic_weight": 42,
-  "enet": 33,
   "mincorr": 8
  },
  "independence": {
@@ -44,59 +44,59 @@
   "population": 24,
   "top_configs": [
    {
-    "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2410,
-    "score": 0.81979,
-    "g_inner_sum": -352.151315,
-    "selected": 88
-   },
-   {
     "key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
-    "n": 2410,
-    "score": 0.78607,
-    "g_inner_sum": -344.517972,
-    "selected": 169
+    "n": 2435,
+    "score": 0.75623,
+    "g_inner_sum": -348.161463,
+    "selected": 172
    },
    {
-    "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2410,
-    "score": 0.68425,
-    "g_inner_sum": -62621.782955,
-    "selected": 55
+    "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 2435,
+    "score": 0.75601,
+    "g_inner_sum": -355.563673,
+    "selected": 89
+   },
+   {
+    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
+    "n": 2435,
+    "score": 0.74703,
+    "g_inner_sum": -2250.545729,
+    "selected": 114
    },
    {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 148.4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 2410,
-    "score": 0.67227,
-    "g_inner_sum": -983.970329,
+    "n": 2435,
+    "score": 0.72942,
+    "g_inner_sum": -987.196975,
     "selected": 45
    },
    {
+    "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 2435,
+    "score": 0.66813,
+    "g_inner_sum": -62627.058252,
+    "selected": 56
+   },
+   {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 115.6, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2410,
-    "score": 0.6259,
-    "g_inner_sum": -1020.322164,
+    "n": 2435,
+    "score": 0.65157,
+    "g_inner_sum": -1026.426093,
     "selected": 4
    },
    {
-    "key": "{\"comb\": \"equal\", \"hold\": 24, \"kmax\": 16, \"m\": 1.25, \"tilt\": 0.0}",
-    "n": 2410,
-    "score": 0.6119,
-    "g_inner_sum": -554.060653,
-    "selected": 18
-   },
-   {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2410,
-    "score": 0.57308,
-    "g_inner_sum": -896.403266,
+    "n": 2435,
+    "score": 0.64905,
+    "g_inner_sum": -915.253354,
     "selected": 33
    },
    {
     "key": "{\"comb\": \"enet\", \"hold\": 12, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.03, \"m\": 1.5, \"tilt\": 0.0}",
-    "n": 2410,
-    "score": 0.55151,
-    "g_inner_sum": -864.834711,
+    "n": 2435,
+    "score": 0.61109,
+    "g_inner_sum": -870.368735,
     "selected": 15
    }
   ],
@@ -161,26 +161,26 @@
   "per_symbol": {
    "AUDJPY": {
     "forecast": 0.0,
-    "threshold": 0.02296615,
+    "threshold": 0.02361141,
     "side": 0,
     "bar": "2026-12-23 21:00:00+00:00",
     "n_members": 14,
-    "hold_bars": 24,
-    "net_full_oos": 0.4717363,
-    "holdout_net": -0.00103445,
+    "hold_bars": 48,
+    "net_full_oos": 0.45673791,
+    "holdout_net": -0.02424121,
     "cost_frac": 8.91801471287091e-05,
     "proposed": false
    },
    "AUDUSD": {
     "forecast": 0.0,
-    "threshold": 0.03542633,
+    "threshold": 0.03535386,
     "side": 0,
-    "bar": "2026-12-23 17:00:00+00:00",
+    "bar": "2026-12-23 20:00:00+00:00",
     "n_members": 8,
     "hold_bars": 8,
-    "net_full_oos": 0.35129484,
-    "holdout_net": 0.0847864,
-    "cost_frac": 7.5865704772475e-05,
+    "net_full_oos": 0.3517669,
+    "holdout_net": 0.08490814,
+    "cost_frac": 7.571048380893774e-05,
     "proposed": true
    },
    "AUS200": {
@@ -197,14 +197,14 @@
    },
    "AVAXUSD": {
     "forecast": 0.0,
-    "threshold": 0.98098608,
+    "threshold": 0.54409464,
     "side": 0,
-    "bar": "2026-12-23 18:00:00+00:00",
+    "bar": "2026-12-23 21:00:00+00:00",
     "n_members": 16,
-    "hold_bars": 24,
-    "net_full_oos": 0.03036183,
+    "hold_bars": 12,
+    "net_full_oos": 0.0,
     "holdout_net": 0.0,
-    "cost_frac": 0.018458446842384575,
+    "cost_frac": 0.018204047452896024,
     "proposed": false
    },
    "BCHUSD": {
@@ -212,7 +212,7 @@
     "threshold": null,
     "side": 0,
     "bar": "2026-12-23 21:00:00+00:00",
-    "n_members": 6,
+    "n_members": 7,
     "hold_bars": 12,
     "net_full_oos": 0.0,
     "holdout_net": 0.0,
@@ -254,13 +254,25 @@
     "holdout_net": 0.10880158,
     "cost_frac": 8.327934036869059e-05,
     "proposed": false
+   },
+   "ADAUSD": {
+    "forecast": 0.0,
+    "threshold": null,
+    "side": 0,
+    "bar": "2026-12-23 21:00:00+00:00",
+    "n_members": 7,
+    "hold_bars": 12,
+    "net_full_oos": 0.0,
+    "holdout_net": 0.0,
+    "cost_frac": 0.40077502001601273,
+    "proposed": false
    }
   },
   "portfolio": {
-   "n_symbols": 8,
+   "n_symbols": 9,
    "n_long": 0,
    "n_short": 0,
-   "n_flat": 8,
+   "n_flat": 9,
    "n_oos_net_positive": 4,
    "currency_legs": {}
   },
@@ -589,17 +601,17 @@
   {
    "symbol": "AUDUSD",
    "n_members_offered": 47,
-   "n_members_built": 41,
-   "cost_frac": 7.5865704772475e-05,
+   "n_members_built": 42,
+   "cost_frac": 7.571048380893774e-05,
    "cell": "AUDUSD.ensemble.all",
    "session": "all",
    "train_hours": null,
    "trade_hours": "all (the ensemble family has no hour gate)",
    "lockbox_frac": 0.2,
    "embargo_bars": 24,
-   "dev_end": "2025-07-11 01:00:00+00:00",
+   "dev_end": "2025-07-11 03:00:00+00:00",
    "cost_surface": {
-    "base": 7.5865704772475e-05,
+    "base": 7.571048380893774e-05,
     "fusion_hour_ratio_max": 1.0,
     "ftmo_refused_hours": 1,
     "ftmo_hours_lifted": 23,
@@ -616,28 +628,28 @@
     "tilt": 0.0
    },
    "selected_key": "{\"comb\": \"hrp\", \"hold\": 8, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.552355,
-   "g_full": 0.566399,
-   "g_best_member": -0.259271,
-   "d_elogw": 0.825669,
+   "g_inner": 0.553783,
+   "g_full": 0.567903,
+   "g_best_member": -0.258747,
+   "d_elogw": 0.826649,
    "n_full": 1496,
-   "t_full": 2.328,
-   "t_deflated": 0.348,
-   "holdout_net": 0.0847864,
+   "t_full": 2.331,
+   "t_deflated": 0.351,
+   "holdout_net": 0.08490814,
    "holdout_n": 386,
-   "net_full": 0.35129484,
+   "net_full": 0.3517669,
    "by_regime": {
     "high_vol": {
      "n": 753,
-     "net": 0.23365752
+     "net": 0.23389524
     },
     "low_vol": {
      "n": 743,
-     "net": 0.11763733
+     "net": 0.11787166
     }
    },
    "forecast_now": 0.0,
-   "forecast_bar": "2026-12-23 17:00:00+00:00",
+   "forecast_bar": "2026-12-23 20:00:00+00:00",
    "members": [
     {
      "symbol": "AUDUSD",
@@ -691,6 +703,20 @@
      "symbol": "AUDJPY",
      "family": "clock_transition",
      "params": {
+      "hold_bars": 64,
+      "label": "cme_fx_close",
+      "lead_bars": 1,
+      "mode": "into",
+      "stamp_hour": 1
+     },
+     "cell": "AUDJPY.clock_transition.p=47d33712a5a59359",
+     "kind": "near_miss",
+     "bars": "own"
+    },
+    {
+     "symbol": "AUDJPY",
+     "family": "clock_transition",
+     "params": {
       "hold_bars": 128,
       "label": "cme_fx_close",
       "lead_bars": 1,
@@ -699,20 +725,6 @@
       "stamp_hour": 1
      },
      "cell": "AUDJPY.clock_transition.p=571b0e8f85d322e5",
-     "kind": "near_miss",
-     "bars": "own"
-    },
-    {
-     "symbol": "AUDJPY",
-     "family": "clock_transition",
-     "params": {
-      "hold_bars": 64,
-      "label": "cme_fx_close",
-      "lead_bars": 1,
-      "mode": "into",
-      "stamp_hour": 1
-     },
-     "cell": "AUDJPY.clock_transition.p=47d33712a5a59359",
      "kind": "near_miss",
      "bars": "own"
     },
@@ -750,17 +762,17 @@
    ],
    "n_members": 8,
    "weights": [
-    0.0002313309,
-    0.0003041132,
-    0.0001786991,
-    0.0005203399,
-    0.0001418383,
-    0.0002049129,
-    0.0002915268,
-    0.0002687448
+    0.0002313302,
+    0.0003041126,
+    0.000178699,
+    0.0005203405,
+    0.0001418385,
+    0.0002049127,
+    0.0002915266,
+    0.000268745
    ],
    "hold_bars": 8,
-   "threshold": 0.03542633,
+   "threshold": 0.03535386,
    "combiner": {
     "comb": "hrp",
     "hold": 8,
@@ -770,8 +782,8 @@
    },
    "n_exotic_or_cross_inputs": 3,
    "capacity": {
-    "median_ticks_per_bar": 1949.5,
-    "participation_1pct_ticks": 19.5,
+    "median_ticks_per_bar": 1946.0,
+    "participation_1pct_ticks": 19.46,
     "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
    },
    "proposed": true,
@@ -7396,6 +7408,72 @@
    "proposal_verdict": "COST_BLOCKED"
   },
   {
+   "symbol": "ADAUSD",
+   "n_members_offered": 9,
+   "n_members_built": 7,
+   "cost_frac": 0.40077502001601273,
+   "cell": "ADAUSD.ensemble.london",
+   "session": "london",
+   "train_hours": [
+    8,
+    16
+   ],
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-10-23 05:00:00+00:00",
+   "cost_surface": {
+    "base": 0.40077502001601273,
+    "fusion_hour_ratio_max": 1.0,
+    "ftmo_hours_lifted": 0,
+    "max_over_base": 1.0
+   },
+   "status": "COST_BLOCKED",
+   "n_configs": 24,
+   "pbo": 0.0,
+   "selected": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+   "g_inner": 0.0,
+   "g_full": 0.0,
+   "g_best_member": -12765.716265,
+   "d_elogw": 12765.716265,
+   "n_full": 0,
+   "t_full": 0.0,
+   "t_deflated": -1.98,
+   "holdout_net": 0.0,
+   "holdout_n": 0,
+   "net_full": 0.0,
+   "by_regime": null,
+   "forecast_now": 0.0,
+   "forecast_bar": "2026-12-23 21:00:00+00:00",
+   "n_members": 3,
+   "weights": [
+    -0.0011982441,
+    -0.0011982441,
+    -0.0006637964
+   ],
+   "hold_bars": 12,
+   "threshold": null,
+   "combiner": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "n_exotic_or_cross_inputs": 2,
+   "proposed": false,
+   "proposal_verdict": "COST_BLOCKED"
+  },
+  {
    "symbol": "DOTUSD",
    "n_members_offered": 48,
    "n_members_built": 45,
@@ -7546,6 +7624,207 @@
    "proposal_verdict": "COST_BLOCKED"
   },
   {
+   "symbol": "ADAUSD",
+   "n_members_offered": 9,
+   "n_members_built": 7,
+   "cost_frac": 0.40077502001601273,
+   "cell": "ADAUSD.ensemble.ldn_ny",
+   "session": "ldn_ny",
+   "train_hours": [
+    15,
+    19
+   ],
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-10-23 05:00:00+00:00",
+   "cost_surface": {
+    "base": 0.40077502001601273,
+    "fusion_hour_ratio_max": 1.0,
+    "ftmo_hours_lifted": 0,
+    "max_over_base": 1.0
+   },
+   "status": "COST_BLOCKED",
+   "n_configs": 24,
+   "pbo": 0.0,
+   "selected": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+   "g_inner": 0.0,
+   "g_full": 0.0,
+   "g_best_member": -10471.479045,
+   "d_elogw": 10471.479045,
+   "n_full": 0,
+   "t_full": 0.0,
+   "t_deflated": -1.98,
+   "holdout_net": 0.0,
+   "holdout_n": 0,
+   "net_full": 0.0,
+   "by_regime": null,
+   "forecast_now": 0.0,
+   "forecast_bar": "2026-12-23 21:00:00+00:00",
+   "n_members": 3,
+   "weights": [
+    -0.0006217582,
+    -0.0006217582,
+    -0.0007303543
+   ],
+   "hold_bars": 12,
+   "threshold": null,
+   "combiner": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "n_exotic_or_cross_inputs": 2,
+   "proposed": false,
+   "proposal_verdict": "COST_BLOCKED"
+  },
+  {
+   "symbol": "ADAUSD",
+   "n_members_offered": 9,
+   "n_members_built": 7,
+   "cost_frac": 0.40077502001601273,
+   "cell": "ADAUSD.ensemble.asia",
+   "session": "asia",
+   "train_hours": [
+    0,
+    8
+   ],
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-10-23 05:00:00+00:00",
+   "cost_surface": {
+    "base": 0.40077502001601273,
+    "fusion_hour_ratio_max": 1.0,
+    "ftmo_hours_lifted": 0,
+    "max_over_base": 1.0
+   },
+   "status": "COST_BLOCKED",
+   "n_configs": 24,
+   "pbo": 0.0,
+   "selected": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+   "g_inner": 0.0,
+   "g_full": 0.0,
+   "g_best_member": -10144.560692,
+   "d_elogw": 10144.560692,
+   "n_full": 0,
+   "t_full": 0.0,
+   "t_deflated": -1.98,
+   "holdout_net": 0.0,
+   "holdout_n": 0,
+   "net_full": 0.0,
+   "by_regime": null,
+   "forecast_now": 0.0,
+   "forecast_bar": "2026-12-23 21:00:00+00:00",
+   "n_members": 5,
+   "weights": [
+    0.0287001843,
+    0.0028184714,
+    0.0028184714,
+    -0.0005650401,
+    -0.0005650401
+   ],
+   "hold_bars": 12,
+   "threshold": null,
+   "combiner": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "n_exotic_or_cross_inputs": 5,
+   "proposed": false,
+   "proposal_verdict": "COST_BLOCKED"
+  },
+  {
+   "symbol": "ADAUSD",
+   "n_members_offered": 9,
+   "n_members_built": 7,
+   "cost_frac": 0.40077502001601273,
+   "cell": "ADAUSD.ensemble.all",
+   "session": "all",
+   "train_hours": null,
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-10-23 05:00:00+00:00",
+   "cost_surface": {
+    "base": 0.40077502001601273,
+    "fusion_hour_ratio_max": 1.0,
+    "ftmo_hours_lifted": 0,
+    "max_over_base": 1.0
+   },
+   "status": "COST_BLOCKED",
+   "n_configs": 24,
+   "pbo": 0.0,
+   "selected": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+   "g_inner": 0.0,
+   "g_full": 0.0,
+   "g_best_member": -10144.560692,
+   "d_elogw": 10144.560692,
+   "n_full": 0,
+   "t_full": 0.0,
+   "t_deflated": -1.98,
+   "holdout_net": 0.0,
+   "holdout_n": 0,
+   "net_full": 0.0,
+   "by_regime": null,
+   "forecast_now": 0.0,
+   "forecast_bar": "2026-12-23 21:00:00+00:00",
+   "n_members": 7,
+   "weights": [
+    0.0291810165,
+    0.0026286897,
+    0.0026286897,
+    0.002173882,
+    -0.0002348829,
+    -0.0002348829,
+    0.0003872118
+   ],
+   "hold_bars": 12,
+   "threshold": null,
+   "combiner": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "n_exotic_or_cross_inputs": 6,
+   "proposed": false,
+   "proposal_verdict": "COST_BLOCKED"
+  },
+  {
    "symbol": "DOTUSD",
    "n_members_offered": 48,
    "n_members_built": 45,
@@ -7690,6 +7969,72 @@
     "k": 190.6
    },
    "n_exotic_or_cross_inputs": 0,
+   "proposed": false,
+   "proposal_verdict": "COST_BLOCKED"
+  },
+  {
+   "symbol": "ADAUSD",
+   "n_members_offered": 9,
+   "n_members_built": 7,
+   "cost_frac": 0.40077502001601273,
+   "cell": "ADAUSD.ensemble.ny",
+   "session": "ny",
+   "train_hours": [
+    14,
+    22
+   ],
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-10-23 05:00:00+00:00",
+   "cost_surface": {
+    "base": 0.40077502001601273,
+    "fusion_hour_ratio_max": 1.0,
+    "ftmo_hours_lifted": 0,
+    "max_over_base": 1.0
+   },
+   "status": "COST_BLOCKED",
+   "n_configs": 24,
+   "pbo": 0.0,
+   "selected": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+   "g_inner": 0.0,
+   "g_full": 0.0,
+   "g_best_member": -1786.318692,
+   "d_elogw": 1786.318692,
+   "n_full": 0,
+   "t_full": 0.0,
+   "t_deflated": -1.98,
+   "holdout_net": 0.0,
+   "holdout_n": 0,
+   "net_full": 0.0,
+   "by_regime": null,
+   "forecast_now": 0.0,
+   "forecast_bar": "2026-12-23 21:00:00+00:00",
+   "n_members": 3,
+   "weights": [
+    -0.0006533983,
+    -0.0006533983,
+    -0.0016988479
+   ],
+   "hold_bars": 12,
+   "threshold": null,
+   "combiner": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "n_exotic_or_cross_inputs": 2,
    "proposed": false,
    "proposal_verdict": "COST_BLOCKED"
   },
@@ -8016,8 +8361,8 @@
   },
   {
    "symbol": "BCHUSD",
-   "n_members_offered": 11,
-   "n_members_built": 6,
+   "n_members_offered": 12,
+   "n_members_built": 7,
    "cost_frac": 0.037537731685789937,
    "cell": "BCHUSD.ensemble.ny",
    "session": "ny",
@@ -8081,8 +8426,8 @@
   },
   {
    "symbol": "BCHUSD",
-   "n_members_offered": 11,
-   "n_members_built": 6,
+   "n_members_offered": 12,
+   "n_members_built": 7,
    "cost_frac": 0.037537731685789937,
    "cell": "BCHUSD.ensemble.ldn_ny",
    "session": "ldn_ny",
@@ -8146,8 +8491,8 @@
   },
   {
    "symbol": "BCHUSD",
-   "n_members_offered": 11,
-   "n_members_built": 6,
+   "n_members_offered": 12,
+   "n_members_built": 7,
    "cost_frac": 0.037537731685789937,
    "cell": "BCHUSD.ensemble.london",
    "session": "london",
@@ -8440,74 +8785,6 @@
    "proposal_verdict": "inner-fold growth <= 0"
   },
   {
-   "symbol": "BCHUSD",
-   "n_members_offered": 11,
-   "n_members_built": 6,
-   "cost_frac": 0.037537731685789937,
-   "cell": "BCHUSD.ensemble.asia",
-   "session": "asia",
-   "train_hours": [
-    0,
-    8
-   ],
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-08-21 17:00:00+00:00",
-   "cost_surface": {
-    "base": 0.037537731685789937,
-    "fusion_hour_ratio_max": 1.014,
-    "ftmo_hours_lifted": 0,
-    "max_over_base": 1.014
-   },
-   "status": "COST_BLOCKED",
-   "n_configs": 24,
-   "pbo": 0.0,
-   "selected": {
-    "comb": "ridge_1n",
-    "hold": 12,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0,
-    "k": 190.6
-   },
-   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.0,
-   "g_full": 0.0,
-   "g_best_member": -54.470128,
-   "d_elogw": 54.470128,
-   "n_full": 0,
-   "t_full": 0.0,
-   "t_deflated": -1.98,
-   "holdout_net": 0.0,
-   "holdout_n": 0,
-   "net_full": 0.0,
-   "by_regime": null,
-   "forecast_now": 0.0,
-   "forecast_bar": "2026-12-23 21:00:00+00:00",
-   "n_members": 5,
-   "weights": [
-    0.0033756264,
-    -0.0008035555,
-    -0.0008035555,
-    -0.0004892037,
-    -0.0004892037
-   ],
-   "hold_bars": 12,
-   "threshold": null,
-   "combiner": {
-    "comb": "ridge_1n",
-    "hold": 12,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0,
-    "k": 190.6
-   },
-   "n_exotic_or_cross_inputs": 5,
-   "proposed": false,
-   "proposal_verdict": "COST_BLOCKED"
-  },
-  {
    "symbol": "XPDUSD",
    "n_members_offered": 20,
    "n_members_built": 20,
@@ -8724,8 +9001,77 @@
   },
   {
    "symbol": "BCHUSD",
-   "n_members_offered": 11,
-   "n_members_built": 6,
+   "n_members_offered": 12,
+   "n_members_built": 7,
+   "cost_frac": 0.037537731685789937,
+   "cell": "BCHUSD.ensemble.asia",
+   "session": "asia",
+   "train_hours": [
+    0,
+    8
+   ],
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-08-21 17:00:00+00:00",
+   "cost_surface": {
+    "base": 0.037537731685789937,
+    "fusion_hour_ratio_max": 1.014,
+    "ftmo_hours_lifted": 0,
+    "max_over_base": 1.014
+   },
+   "status": "COST_BLOCKED",
+   "n_configs": 24,
+   "pbo": 0.0,
+   "selected": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+   "g_inner": 0.0,
+   "g_full": 0.0,
+   "g_best_member": -42.64438,
+   "d_elogw": 42.64438,
+   "n_full": 0,
+   "t_full": 0.0,
+   "t_deflated": -1.98,
+   "holdout_net": 0.0,
+   "holdout_n": 0,
+   "net_full": 0.0,
+   "by_regime": null,
+   "forecast_now": 0.0,
+   "forecast_bar": "2026-12-23 21:00:00+00:00",
+   "n_members": 6,
+   "weights": [
+    0.0043157108,
+    0.0034873782,
+    -0.000811739,
+    -0.000811739,
+    -0.0004930624,
+    -0.0004930624
+   ],
+   "hold_bars": 12,
+   "threshold": null,
+   "combiner": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "n_exotic_or_cross_inputs": 5,
+   "proposed": false,
+   "proposal_verdict": "COST_BLOCKED"
+  },
+  {
+   "symbol": "BCHUSD",
+   "n_members_offered": 12,
+   "n_members_built": 7,
    "cost_frac": 0.037537731685789937,
    "cell": "BCHUSD.ensemble.all",
    "session": "all",
@@ -8754,8 +9100,8 @@
    "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
    "g_inner": 0.0,
    "g_full": 0.0,
-   "g_best_member": -33.429208,
-   "d_elogw": 33.429208,
+   "g_best_member": -42.64438,
+   "d_elogw": 42.64438,
    "n_full": 0,
    "t_full": 0.0,
    "t_deflated": -1.98,
@@ -8765,14 +9111,15 @@
    "by_regime": null,
    "forecast_now": 0.0,
    "forecast_bar": "2026-12-23 21:00:00+00:00",
-   "n_members": 6,
+   "n_members": 7,
    "weights": [
-    0.0034194955,
-    0.0038262333,
-    -0.0008125022,
-    -0.0008125022,
-    -0.0002659298,
-    -0.0002659298
+    0.0043283931,
+    0.0034929095,
+    0.0041283654,
+    -0.0008238871,
+    -0.0008238871,
+    -0.0002686776,
+    -0.0002686776
    ],
    "hold_bars": 12,
    "threshold": null,
@@ -9104,8 +9451,8 @@
   {
    "symbol": "AVAXUSD",
    "n_members_offered": 40,
-   "n_members_built": 35,
-   "cost_frac": 0.018458446842384575,
+   "n_members_built": 36,
+   "cost_frac": 0.018204047452896024,
    "cell": "AVAXUSD.ensemble.asia",
    "session": "asia",
    "train_hours": [
@@ -9115,9 +9462,9 @@
    "trade_hours": "all (the ensemble family has no hour gate)",
    "lockbox_frac": 0.2,
    "embargo_bars": 24,
-   "dev_end": "2026-01-04 10:00:00+00:00",
+   "dev_end": "2026-01-04 13:00:00+00:00",
    "cost_surface": {
-    "base": 0.018458446842384575,
+    "base": 0.018204047452896024,
     "fusion_hour_ratio_max": 1.051,
     "max_over_base": 1.051
    },
@@ -9135,8 +9482,8 @@
    "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
    "g_inner": 0.0,
    "g_full": 0.0,
-   "g_best_member": -25.147337,
-   "d_elogw": 25.147337,
+   "g_best_member": -24.386655,
+   "d_elogw": 24.386655,
    "n_full": 0,
    "t_full": 0.0,
    "t_deflated": -1.98,
@@ -9145,26 +9492,27 @@
    "net_full": 0.0,
    "by_regime": null,
    "forecast_now": 0.0,
-   "forecast_bar": "2026-12-23 18:00:00+00:00",
-   "n_members": 14,
+   "forecast_bar": "2026-12-23 21:00:00+00:00",
+   "n_members": 15,
    "weights": [
-    0.0041958652,
-    0.0033391315,
-    0.0033391315,
-    0.0033391315,
-    0.0003734668,
-    0.0003734668,
-    0.0003734668,
-    0.0003734668,
-    0.0003734668,
-    0.0003734668,
-    -0.0015962365,
-    -0.0002631141,
-    0.0020032479,
-    0.0001680341
+    0.004058463,
+    0.0046483162,
+    0.0046483162,
+    0.001888221,
+    0.001888221,
+    0.000377826,
+    0.000377826,
+    0.000377826,
+    0.000377826,
+    0.000377826,
+    0.000377826,
+    -0.0017030068,
+    -0.0002478764,
+    0.0020279092,
+    0.0002333732
    ],
    "hold_bars": 12,
-   "threshold": 0.90108486,
+   "threshold": 0.77100971,
    "combiner": {
     "comb": "ridge_1n",
     "hold": 12,
@@ -9175,8 +9523,8 @@
    },
    "n_exotic_or_cross_inputs": 0,
    "capacity": {
-    "median_ticks_per_bar": 1187.5,
-    "participation_1pct_ticks": 11.88,
+    "median_ticks_per_bar": 1185.5,
+    "participation_1pct_ticks": 11.86,
     "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
    },
    "proposed": false,
@@ -9329,98 +9677,6 @@
    "capacity": {
     "median_ticks_per_bar": 219.5,
     "participation_1pct_ticks": 2.19,
-    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
-   },
-   "proposed": false,
-   "proposal_verdict": "n_full<30"
-  },
-  {
-   "symbol": "AVAXUSD",
-   "n_members_offered": 40,
-   "n_members_built": 35,
-   "cost_frac": 0.018458446842384575,
-   "cell": "AVAXUSD.ensemble.ny",
-   "session": "ny",
-   "train_hours": [
-    14,
-    22
-   ],
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2026-01-04 10:00:00+00:00",
-   "cost_surface": {
-    "base": 0.018458446842384575,
-    "fusion_hour_ratio_max": 1.051,
-    "max_over_base": 1.051
-   },
-   "status": "COMBINED",
-   "n_configs": 24,
-   "pbo": 0.3333,
-   "selected": {
-    "comb": "ridge_1n",
-    "hold": 12,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0,
-    "k": 518.0
-   },
-   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.005424,
-   "g_full": 0.004068,
-   "g_best_member": -23.031489,
-   "d_elogw": 23.035556,
-   "n_full": 6,
-   "t_full": 0.19,
-   "t_deflated": -1.79,
-   "holdout_net": 0.0,
-   "holdout_n": 0,
-   "net_full": 0.03608974,
-   "by_regime": {
-    "high_vol": {
-     "n": 5,
-     "net": 0.02161653
-    },
-    "low_vol": {
-     "n": 1,
-     "net": 0.01447321
-    }
-   },
-   "forecast_now": 0.0,
-   "forecast_bar": "2026-12-23 18:00:00+00:00",
-   "n_members": 16,
-   "weights": [
-    -0.0012324689,
-    0.0063750548,
-    0.0015793858,
-    0.0015793858,
-    0.0015793858,
-    0.0015345833,
-    -0.0013695071,
-    -0.0014811038,
-    0.0020169291,
-    -0.0021161042,
-    0.0015413471,
-    0.0018083674,
-    -0.0007379771,
-    -6.11501e-05,
-    -4.2897e-06,
-    0.0014309281
-   ],
-   "hold_bars": 12,
-   "threshold": 0.6979155,
-   "combiner": {
-    "comb": "ridge_1n",
-    "hold": 12,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0,
-    "k": 518.0
-   },
-   "n_exotic_or_cross_inputs": 0,
-   "capacity": {
-    "median_ticks_per_bar": 1187.5,
-    "participation_1pct_ticks": 11.88,
     "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
    },
    "proposed": false,
@@ -10635,6 +10891,259 @@
    "n_exotic_or_cross_inputs": 0,
    "proposed": false,
    "proposal_verdict": "COST_BLOCKED"
+  },
+  {
+   "symbol": "AVAXUSD",
+   "n_members_offered": 40,
+   "n_members_built": 36,
+   "cost_frac": 0.018204047452896024,
+   "cell": "AVAXUSD.ensemble.ny",
+   "session": "ny",
+   "train_hours": [
+    14,
+    22
+   ],
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2026-01-04 13:00:00+00:00",
+   "cost_surface": {
+    "base": 0.018204047452896024,
+    "fusion_hour_ratio_max": 1.051,
+    "max_over_base": 1.051
+   },
+   "status": "COMBINED",
+   "n_configs": 24,
+   "pbo": 0.5,
+   "selected": {
+    "comb": "equal",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0
+   },
+   "selected_key": "{\"comb\": \"equal\", \"hold\": 12, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+   "g_inner": 0.0,
+   "g_full": 0.0,
+   "g_best_member": -7.641728,
+   "d_elogw": 7.641728,
+   "n_full": 3,
+   "t_full": -0.245,
+   "t_deflated": -2.225,
+   "holdout_net": 0.0,
+   "holdout_n": 0,
+   "net_full": -0.0307715,
+   "by_regime": {
+    "high_vol": {
+     "n": 3,
+     "net": -0.0307715
+    },
+    "low_vol": {
+     "n": 0,
+     "net": 0.0
+    }
+   },
+   "forecast_now": 0.0,
+   "forecast_bar": "2026-12-23 21:00:00+00:00",
+   "n_members": 16,
+   "weights": [
+    0.0013389216,
+    0.0013389216,
+    -0.0013389216,
+    0.0013389216,
+    0.0013389216,
+    0.0013389216,
+    0.0013389216,
+    0.0013389216,
+    0.0013389216,
+    -0.0013389216,
+    -0.0013389216,
+    -0.0013389216,
+    0.0013389216,
+    0.0013389216,
+    -0.0013389216,
+    -0.0013389216
+   ],
+   "hold_bars": 12,
+   "threshold": 0.84975323,
+   "combiner": {
+    "comb": "equal",
+    "hold": 12,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0
+   },
+   "n_exotic_or_cross_inputs": 0,
+   "capacity": {
+    "median_ticks_per_bar": 1185.5,
+    "participation_1pct_ticks": 11.86,
+    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
+   },
+   "proposed": false,
+   "proposal_verdict": "n_full<30"
+  },
+  {
+   "symbol": "AVAXUSD",
+   "n_members_offered": 40,
+   "n_members_built": 36,
+   "cost_frac": 0.018204047452896024,
+   "cell": "AVAXUSD.ensemble.ldn_ny",
+   "session": "ldn_ny",
+   "train_hours": [
+    15,
+    19
+   ],
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2026-01-04 13:00:00+00:00",
+   "cost_surface": {
+    "base": 0.018204047452896024,
+    "fusion_hour_ratio_max": 1.051,
+    "max_over_base": 1.051
+   },
+   "status": "COMBINED",
+   "n_configs": 24,
+   "pbo": 0.3333,
+   "selected": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.5,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.5, \"tilt\": 0.0}",
+   "g_inner": 0.0,
+   "g_full": 0.0,
+   "g_best_member": -7.641728,
+   "d_elogw": 7.641728,
+   "n_full": 0,
+   "t_full": 0.0,
+   "t_deflated": -1.98,
+   "holdout_net": 0.0,
+   "holdout_n": 0,
+   "net_full": 0.0,
+   "by_regime": null,
+   "forecast_now": 0.0,
+   "forecast_bar": "2026-12-23 21:00:00+00:00",
+   "n_members": 16,
+   "weights": [
+    0.0054560509,
+    0.0030113509,
+    0.0043268297,
+    0.0043268297,
+    0.006341962,
+    0.0005607371,
+    0.0005607371,
+    0.0005607371,
+    0.0005607371,
+    0.0005607371,
+    0.0005607371,
+    0.0025920681,
+    0.0008377164,
+    0.002153395,
+    0.0039777156,
+    0.0013155671
+   ],
+   "hold_bars": 12,
+   "threshold": 0.7242239,
+   "combiner": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.5,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "n_exotic_or_cross_inputs": 0,
+   "capacity": {
+    "median_ticks_per_bar": 1185.5,
+    "participation_1pct_ticks": 11.86,
+    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
+   },
+   "proposed": false,
+   "proposal_verdict": "n_full<30"
+  },
+  {
+   "symbol": "AVAXUSD",
+   "n_members_offered": 40,
+   "n_members_built": 36,
+   "cost_frac": 0.018204047452896024,
+   "cell": "AVAXUSD.ensemble.all",
+   "session": "all",
+   "train_hours": null,
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2026-01-04 13:00:00+00:00",
+   "cost_surface": {
+    "base": 0.018204047452896024,
+    "fusion_hour_ratio_max": 1.051,
+    "max_over_base": 1.051
+   },
+   "status": "COMBINED",
+   "n_configs": 24,
+   "pbo": 0.5,
+   "selected": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.5,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 16, \"m\": 1.5, \"tilt\": 0.0}",
+   "g_inner": 0.0,
+   "g_full": 0.0,
+   "g_best_member": -7.641728,
+   "d_elogw": 7.641728,
+   "n_full": 0,
+   "t_full": 0.0,
+   "t_deflated": -1.98,
+   "holdout_net": 0.0,
+   "holdout_n": 0,
+   "net_full": 0.0,
+   "by_regime": null,
+   "forecast_now": 0.0,
+   "forecast_bar": "2026-12-23 21:00:00+00:00",
+   "n_members": 16,
+   "weights": [
+    0.0044284312,
+    0.0024596257,
+    0.0067351141,
+    0.0063438122,
+    0.0050694128,
+    0.0050694128,
+    0.0035220569,
+    -0.0005071772,
+    0.0022913706,
+    0.0012214813,
+    0.0036087996,
+    0.0019646456,
+    0.0025024387,
+    -0.0014874914,
+    -0.0014874914,
+    -0.0014874914
+   ],
+   "hold_bars": 12,
+   "threshold": 0.54409464,
+   "combiner": {
+    "comb": "ridge_1n",
+    "hold": 12,
+    "m": 1.5,
+    "kmax": 16,
+    "tilt": 0.0,
+    "k": 190.6
+   },
+   "n_exotic_or_cross_inputs": 0,
+   "capacity": {
+    "median_ticks_per_bar": 1185.5,
+    "participation_1pct_ticks": 11.86,
+    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
+   },
+   "proposed": false,
+   "proposal_verdict": "n_full<30"
   },
   {
    "symbol": "COTTON",
@@ -12127,93 +12636,6 @@
    "proposal_verdict": "COST_BLOCKED"
   },
   {
-   "symbol": "AVAXUSD",
-   "n_members_offered": 40,
-   "n_members_built": 35,
-   "cost_frac": 0.018458446842384575,
-   "cell": "AVAXUSD.ensemble.all",
-   "session": "all",
-   "train_hours": null,
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2026-01-04 10:00:00+00:00",
-   "cost_surface": {
-    "base": 0.018458446842384575,
-    "fusion_hour_ratio_max": 1.051,
-    "max_over_base": 1.051
-   },
-   "status": "COMBINED",
-   "n_configs": 24,
-   "pbo": 0.6667,
-   "selected": {
-    "comb": "ic_weight",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0
-   },
-   "selected_key": "{\"comb\": \"ic_weight\", \"hold\": 24, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.004814,
-   "g_full": 0.003611,
-   "g_best_member": -1.91241,
-   "d_elogw": 1.916021,
-   "n_full": 7,
-   "t_full": 0.179,
-   "t_deflated": -1.801,
-   "holdout_net": 0.0,
-   "holdout_n": 0,
-   "net_full": 0.03036183,
-   "by_regime": {
-    "high_vol": {
-     "n": 6,
-     "net": 0.07806729
-    },
-    "low_vol": {
-     "n": 1,
-     "net": -0.04770546
-    }
-   },
-   "forecast_now": 0.0,
-   "forecast_bar": "2026-12-23 18:00:00+00:00",
-   "n_members": 16,
-   "weights": [
-    0.0023150628,
-    0.0016335864,
-    0.0012561731,
-    0.0012561731,
-    0.0012561731,
-    0.0011611222,
-    0.0010321883,
-    0.0010006057,
-    0.0010006057,
-    0.0010006057,
-    0.0009839868,
-    0.0009839868,
-    0.0009839868,
-    0.0009839868,
-    0.0009839868,
-    0.0009839868
-   ],
-   "hold_bars": 24,
-   "threshold": 0.98098608,
-   "combiner": {
-    "comb": "ic_weight",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0
-   },
-   "n_exotic_or_cross_inputs": 0,
-   "capacity": {
-    "median_ticks_per_bar": 1187.5,
-    "participation_1pct_ticks": 11.88,
-    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
-   },
-   "proposed": false,
-   "proposal_verdict": "n_full<30"
-  },
-  {
    "symbol": "UK100",
    "n_members_offered": 40,
    "n_members_built": 39,
@@ -13687,17 +14109,17 @@
   {
    "symbol": "AUDUSD",
    "n_members_offered": 47,
-   "n_members_built": 41,
-   "cost_frac": 7.5865704772475e-05,
+   "n_members_built": 42,
+   "cost_frac": 7.571048380893774e-05,
    "cell": "AUDUSD.ensemble.all",
    "session": "all",
    "train_hours": null,
    "trade_hours": "all (the ensemble family has no hour gate)",
    "lockbox_frac": 0.2,
    "embargo_bars": 24,
-   "dev_end": "2025-07-11 01:00:00+00:00",
+   "dev_end": "2025-07-11 03:00:00+00:00",
    "cost_surface": {
-    "base": 7.5865704772475e-05,
+    "base": 7.571048380893774e-05,
     "fusion_hour_ratio_max": 1.0,
     "ftmo_refused_hours": 1,
     "ftmo_hours_lifted": 23,
@@ -13714,41 +14136,41 @@
     "tilt": 0.0
    },
    "selected_key": "{\"comb\": \"hrp\", \"hold\": 8, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.552355,
-   "g_full": 0.566399,
-   "g_best_member": -0.259271,
-   "d_elogw": 0.825669,
+   "g_inner": 0.553783,
+   "g_full": 0.567903,
+   "g_best_member": -0.258747,
+   "d_elogw": 0.826649,
    "n_full": 1496,
-   "t_full": 2.328,
-   "t_deflated": 0.348,
-   "holdout_net": 0.0847864,
+   "t_full": 2.331,
+   "t_deflated": 0.351,
+   "holdout_net": 0.08490814,
    "holdout_n": 386,
-   "net_full": 0.35129484,
+   "net_full": 0.3517669,
    "by_regime": {
     "high_vol": {
      "n": 753,
-     "net": 0.23365752
+     "net": 0.23389524
     },
     "low_vol": {
      "n": 743,
-     "net": 0.11763733
+     "net": 0.11787166
     }
    },
    "forecast_now": 0.0,
-   "forecast_bar": "2026-12-23 17:00:00+00:00",
+   "forecast_bar": "2026-12-23 20:00:00+00:00",
    "n_members": 8,
    "weights": [
-    0.0002313309,
-    0.0003041132,
-    0.0001786991,
-    0.0005203399,
-    0.0001418383,
-    0.0002049129,
-    0.0002915268,
-    0.0002687448
+    0.0002313302,
+    0.0003041126,
+    0.000178699,
+    0.0005203405,
+    0.0001418385,
+    0.0002049127,
+    0.0002915266,
+    0.000268745
    ],
    "hold_bars": 8,
-   "threshold": 0.03542633,
+   "threshold": 0.03535386,
    "combiner": {
     "comb": "hrp",
     "hold": 8,
@@ -13758,8 +14180,8 @@
    },
    "n_exotic_or_cross_inputs": 3,
    "capacity": {
-    "median_ticks_per_bar": 1949.5,
-    "participation_1pct_ticks": 19.5,
+    "median_ticks_per_bar": 1946.0,
+    "participation_1pct_ticks": 19.46,
     "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
    },
    "proposed": true,
@@ -14633,96 +15055,6 @@
    },
    "proposed": false,
    "proposal_verdict": "holdout fold net <= 0"
-  },
-  {
-   "symbol": "AVAXUSD",
-   "n_members_offered": 40,
-   "n_members_built": 35,
-   "cost_frac": 0.018458446842384575,
-   "cell": "AVAXUSD.ensemble.ldn_ny",
-   "session": "ldn_ny",
-   "train_hours": [
-    15,
-    19
-   ],
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2026-01-04 10:00:00+00:00",
-   "cost_surface": {
-    "base": 0.018458446842384575,
-    "fusion_hour_ratio_max": 1.051,
-    "max_over_base": 1.051
-   },
-   "status": "COMBINED",
-   "n_configs": 24,
-   "pbo": 0.6667,
-   "selected": {
-    "comb": "ic_weight",
-    "hold": 48,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 2.0
-   },
-   "selected_key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
-   "g_inner": 0.0,
-   "g_full": 0.022611,
-   "g_best_member": -0.586784,
-   "d_elogw": 0.609395,
-   "n_full": 8,
-   "t_full": 0.448,
-   "t_deflated": -1.532,
-   "holdout_net": -0.12031706,
-   "holdout_n": 4,
-   "net_full": 0.11342467,
-   "by_regime": {
-    "high_vol": {
-     "n": 2,
-     "net": 0.03405258
-    },
-    "low_vol": {
-     "n": 6,
-     "net": 0.07937209
-    }
-   },
-   "forecast_now": 0.0,
-   "forecast_bar": "2026-12-23 18:00:00+00:00",
-   "n_members": 16,
-   "weights": [
-    0.0020752863,
-    0.0019891401,
-    0.0019810015,
-    0.0016468559,
-    0.0016216907,
-    0.0015912566,
-    0.0014786029,
-    0.0013378246,
-    0.0013378246,
-    0.0013378246,
-    0.0013083224,
-    0.0012600689,
-    0.0012600689,
-    0.0012600689,
-    0.0012600689,
-    0.0012600689
-   ],
-   "hold_bars": 48,
-   "threshold": 0.76891053,
-   "combiner": {
-    "comb": "ic_weight",
-    "hold": 48,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 2.0
-   },
-   "n_exotic_or_cross_inputs": 0,
-   "capacity": {
-    "median_ticks_per_bar": 1187.5,
-    "participation_1pct_ticks": 11.88,
-    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
-   },
-   "proposed": false,
-   "proposal_verdict": "n_full<30"
   },
   {
    "symbol": "XNIUSD",
@@ -16147,6 +16479,93 @@
    "proposal_verdict": "OOS t not above the configs' expected max"
   },
   {
+   "symbol": "AUDJPY",
+   "n_members_offered": 14,
+   "n_members_built": 14,
+   "cost_frac": 8.91801471287091e-05,
+   "cell": "AUDJPY.ensemble.all",
+   "session": "all",
+   "train_hours": null,
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-07-11 04:00:00+00:00",
+   "cost_surface": {
+    "base": 8.91801471287091e-05,
+    "fusion_hour_ratio_max": 20.0,
+    "ftmo_refused_hours": 1,
+    "ftmo_hours_lifted": 23,
+    "max_over_base": 20.0
+   },
+   "status": "COMBINED",
+   "n_configs": 24,
+   "pbo": 0.5,
+   "selected": {
+    "comb": "equal",
+    "hold": 48,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0
+   },
+   "selected_key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+   "g_inner": 0.804711,
+   "g_full": 0.359337,
+   "g_best_member": -0.037554,
+   "d_elogw": 0.396891,
+   "n_full": 600,
+   "t_full": 1.854,
+   "t_deflated": -0.126,
+   "holdout_net": -0.02424121,
+   "holdout_n": 151,
+   "net_full": 0.45673791,
+   "by_regime": {
+    "high_vol": {
+     "n": 313,
+     "net": 0.3568238
+    },
+    "low_vol": {
+     "n": 287,
+     "net": 0.09991411
+    }
+   },
+   "forecast_now": 0.0,
+   "forecast_bar": "2026-12-23 21:00:00+00:00",
+   "n_members": 14,
+   "weights": [
+    0.0002697853,
+    0.0002697853,
+    0.0002697853,
+    0.0002697853,
+    -0.0002697853,
+    -0.0002697853,
+    -0.0002697853,
+    0.0002697853,
+    -0.0002697853,
+    0.0002697853,
+    0.0002697853,
+    0.0002697853,
+    -0.0002697853,
+    0.0002697853
+   ],
+   "hold_bars": 48,
+   "threshold": 0.02361141,
+   "combiner": {
+    "comb": "equal",
+    "hold": 48,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 0.0
+   },
+   "n_exotic_or_cross_inputs": 8,
+   "capacity": {
+    "median_ticks_per_bar": 4529.0,
+    "participation_1pct_ticks": 45.29,
+    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
+   },
+   "proposed": false,
+   "proposal_verdict": "holdout fold net <= 0"
+  },
+  {
    "symbol": "EURCAD",
    "n_members_offered": 48,
    "n_members_built": 35,
@@ -16640,95 +17059,6 @@
    "proposal_verdict": "holdout fold net <= 0"
   },
   {
-   "symbol": "AUDJPY",
-   "n_members_offered": 14,
-   "n_members_built": 14,
-   "cost_frac": 8.91801471287091e-05,
-   "cell": "AUDJPY.ensemble.asia",
-   "session": "asia",
-   "train_hours": [
-    0,
-    8
-   ],
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-07-11 04:00:00+00:00",
-   "cost_surface": {
-    "base": 8.91801471287091e-05,
-    "fusion_hour_ratio_max": 20.0,
-    "ftmo_refused_hours": 1,
-    "ftmo_hours_lifted": 23,
-    "max_over_base": 20.0
-   },
-   "status": "COMBINED",
-   "n_configs": 24,
-   "pbo": 0.3333,
-   "selected": {
-    "comb": "equal",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0
-   },
-   "selected_key": "{\"comb\": \"equal\", \"hold\": 24, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.872981,
-   "g_full": 0.425446,
-   "g_best_member": 0.068181,
-   "d_elogw": 0.357265,
-   "n_full": 1179,
-   "t_full": 2.017,
-   "t_deflated": 0.037,
-   "holdout_net": -0.00103445,
-   "holdout_n": 301,
-   "net_full": 0.48681494,
-   "by_regime": {
-    "high_vol": {
-     "n": 570,
-     "net": 0.28734793
-    },
-    "low_vol": {
-     "n": 609,
-     "net": 0.19946701
-    }
-   },
-   "forecast_now": 0.0,
-   "forecast_bar": "2026-12-23 21:00:00+00:00",
-   "n_members": 13,
-   "weights": [
-    0.0002161227,
-    0.0002161227,
-    0.0002161227,
-    0.0002161227,
-    0.0002161227,
-    -0.0002161227,
-    0.0002161227,
-    0.0002161227,
-    0.0002161227,
-    0.0002161227,
-    0.0002161227,
-    0.0002161227,
-    0.0002161227
-   ],
-   "hold_bars": 24,
-   "threshold": 0.03174128,
-   "combiner": {
-    "comb": "equal",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0
-   },
-   "n_exotic_or_cross_inputs": 7,
-   "capacity": {
-    "median_ticks_per_bar": 4529.0,
-    "participation_1pct_ticks": 45.29,
-    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
-   },
-   "proposed": false,
-   "proposal_verdict": "holdout fold net <= 0"
-  },
-  {
    "symbol": "XTIUSD",
    "n_members_offered": 48,
    "n_members_built": 34,
@@ -16972,93 +17302,6 @@
    },
    "proposed": false,
    "proposal_verdict": "n_full<30"
-  },
-  {
-   "symbol": "AUDJPY",
-   "n_members_offered": 14,
-   "n_members_built": 14,
-   "cost_frac": 8.91801471287091e-05,
-   "cell": "AUDJPY.ensemble.all",
-   "session": "all",
-   "train_hours": null,
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-07-11 04:00:00+00:00",
-   "cost_surface": {
-    "base": 8.91801471287091e-05,
-    "fusion_hour_ratio_max": 20.0,
-    "ftmo_refused_hours": 1,
-    "ftmo_hours_lifted": 23,
-    "max_over_base": 20.0
-   },
-   "status": "COMBINED",
-   "n_configs": 24,
-   "pbo": 0.5,
-   "selected": {
-    "comb": "equal",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0
-   },
-   "selected_key": "{\"comb\": \"equal\", \"hold\": 24, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.823126,
-   "g_full": 0.400568,
-   "g_best_member": 0.074008,
-   "d_elogw": 0.326559,
-   "n_full": 1179,
-   "t_full": 1.958,
-   "t_deflated": -0.022,
-   "holdout_net": -0.00103445,
-   "holdout_n": 301,
-   "net_full": 0.4717363,
-   "by_regime": {
-    "high_vol": {
-     "n": 571,
-     "net": 0.25666804
-    },
-    "low_vol": {
-     "n": 608,
-     "net": 0.21506826
-    }
-   },
-   "forecast_now": 0.0,
-   "forecast_bar": "2026-12-23 21:00:00+00:00",
-   "n_members": 14,
-   "weights": [
-    0.0002773652,
-    0.0002773652,
-    0.0002773652,
-    0.0002773652,
-    0.0002773652,
-    -0.0002773652,
-    0.0002773652,
-    0.0002773652,
-    0.0002773652,
-    -0.0002773652,
-    0.0002773652,
-    0.0002773652,
-    0.0002773652,
-    0.0002773652
-   ],
-   "hold_bars": 24,
-   "threshold": 0.02296615,
-   "combiner": {
-    "comb": "equal",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0
-   },
-   "n_exotic_or_cross_inputs": 8,
-   "capacity": {
-    "median_ticks_per_bar": 4529.0,
-    "participation_1pct_ticks": 45.29,
-    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
-   },
-   "proposed": false,
-   "proposal_verdict": "holdout fold net <= 0"
   },
   {
    "symbol": "FRA40",
@@ -17428,6 +17671,99 @@
    },
    "proposed": false,
    "proposal_verdict": "OOS t not above the configs' expected max"
+  },
+  {
+   "symbol": "AUDJPY",
+   "n_members_offered": 14,
+   "n_members_built": 14,
+   "cost_frac": 8.91801471287091e-05,
+   "cell": "AUDJPY.ensemble.asia",
+   "session": "asia",
+   "train_hours": [
+    0,
+    8
+   ],
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2025-07-11 04:00:00+00:00",
+   "cost_surface": {
+    "base": 8.91801471287091e-05,
+    "fusion_hour_ratio_max": 20.0,
+    "ftmo_refused_hours": 1,
+    "ftmo_hours_lifted": 23,
+    "max_over_base": 20.0
+   },
+   "status": "COMBINED",
+   "n_configs": 24,
+   "pbo": 0.8333,
+   "selected": {
+    "comb": "enet",
+    "hold": 24,
+    "m": 1.0,
+    "kmax": 24,
+    "tilt": 0.0,
+    "lam": 0.42,
+    "l1": 0.6
+   },
+   "selected_key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
+   "g_inner": 0.781882,
+   "g_full": 0.345507,
+   "g_best_member": 0.068181,
+   "d_elogw": 0.277327,
+   "n_full": 1069,
+   "t_full": 1.818,
+   "t_deflated": -0.162,
+   "holdout_net": -0.01660979,
+   "holdout_n": 302,
+   "net_full": 0.42989878,
+   "by_regime": {
+    "high_vol": {
+     "n": 509,
+     "net": 0.1727155
+    },
+    "low_vol": {
+     "n": 560,
+     "net": 0.25718328
+    }
+   },
+   "forecast_now": 0.0,
+   "forecast_bar": "2026-12-23 21:00:00+00:00",
+   "n_members": 13,
+   "weights": [
+    0.0012463457,
+    2.58118e-05,
+    0.0005162532,
+    5.772e-06,
+    3.28e-08,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "hold_bars": 24,
+   "threshold": 0.04970426,
+   "combiner": {
+    "comb": "enet",
+    "hold": 24,
+    "m": 1.0,
+    "kmax": 24,
+    "tilt": 0.0,
+    "lam": 0.42,
+    "l1": 0.6
+   },
+   "n_exotic_or_cross_inputs": 7,
+   "capacity": {
+    "median_ticks_per_bar": 4529.0,
+    "participation_1pct_ticks": 45.29,
+    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
+   },
+   "proposed": false,
+   "proposal_verdict": "holdout fold net <= 0"
   },
   {
    "symbol": "XAGUSD",
@@ -18619,8 +18955,8 @@
   {
    "symbol": "AUDUSD",
    "n_members_offered": 47,
-   "n_members_built": 41,
-   "cost_frac": 7.5865704772475e-05,
+   "n_members_built": 42,
+   "cost_frac": 7.571048380893774e-05,
    "cell": "AUDUSD.ensemble.ny",
    "session": "ny",
    "train_hours": [
@@ -18630,9 +18966,9 @@
    "trade_hours": "all (the ensemble family has no hour gate)",
    "lockbox_frac": 0.2,
    "embargo_bars": 24,
-   "dev_end": "2025-07-11 01:00:00+00:00",
+   "dev_end": "2025-07-11 03:00:00+00:00",
    "cost_surface": {
-    "base": 7.5865704772475e-05,
+    "base": 7.571048380893774e-05,
     "fusion_hour_ratio_max": 1.0,
     "ftmo_refused_hours": 1,
     "ftmo_hours_lifted": 23,
@@ -18649,28 +18985,28 @@
     "tilt": 2.0
    },
    "selected_key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
-   "g_inner": 0.087748,
-   "g_full": 0.014965,
-   "g_best_member": -0.155276,
-   "d_elogw": 0.170241,
+   "g_inner": 0.08789,
+   "g_full": 0.01443,
+   "g_best_member": -0.158473,
+   "d_elogw": 0.172903,
    "n_full": 556,
-   "t_full": 0.378,
-   "t_deflated": -1.602,
-   "holdout_net": -0.07156776,
+   "t_full": 0.372,
+   "t_deflated": -1.608,
+   "holdout_net": -0.07317117,
    "holdout_n": 145,
-   "net_full": 0.0843566,
+   "net_full": 0.08288306,
    "by_regime": {
     "high_vol": {
-     "n": 252,
-     "net": 0.1843226
+     "n": 253,
+     "net": 0.18004225
     },
     "low_vol": {
-     "n": 304,
-     "net": -0.09996599
+     "n": 303,
+     "net": -0.0971592
     }
    },
    "forecast_now": 0.0,
-   "forecast_bar": "2026-12-23 17:00:00+00:00",
+   "forecast_bar": "2026-12-23 20:00:00+00:00",
    "n_members": 16,
    "weights": [
     0.0007984889,
@@ -18691,7 +19027,7 @@
     2.01989e-05
    ],
    "hold_bars": 48,
-   "threshold": 0.0163081,
+   "threshold": 0.01627473,
    "combiner": {
     "comb": "ic_weight",
     "hold": 48,
@@ -18701,8 +19037,8 @@
    },
    "n_exotic_or_cross_inputs": 1,
    "capacity": {
-    "median_ticks_per_bar": 1949.5,
-    "participation_1pct_ticks": 19.5,
+    "median_ticks_per_bar": 1946.0,
+    "participation_1pct_ticks": 19.46,
     "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
    },
    "proposed": false,
@@ -22238,96 +22574,6 @@
    "proposal_verdict": "OOS t not above the configs' expected max"
   },
   {
-   "symbol": "AVAXUSD",
-   "n_members_offered": 40,
-   "n_members_built": 35,
-   "cost_frac": 0.018458446842384575,
-   "cell": "AVAXUSD.ensemble.london",
-   "session": "london",
-   "train_hours": [
-    8,
-    16
-   ],
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2026-01-04 10:00:00+00:00",
-   "cost_surface": {
-    "base": 0.018458446842384575,
-    "fusion_hour_ratio_max": 1.051,
-    "max_over_base": 1.051
-   },
-   "status": "COMBINED",
-   "n_configs": 24,
-   "pbo": 0.1667,
-   "selected": {
-    "comb": "ic_weight",
-    "hold": 48,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 2.0
-   },
-   "selected_key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
-   "g_inner": 7.3e-05,
-   "g_full": -0.040229,
-   "g_best_member": -0.085881,
-   "d_elogw": 0.045652,
-   "n_full": 21,
-   "t_full": -0.598,
-   "t_deflated": -2.578,
-   "holdout_net": -0.18751335,
-   "holdout_n": 5,
-   "net_full": -0.18145159,
-   "by_regime": {
-    "high_vol": {
-     "n": 12,
-     "net": -0.17417317
-    },
-    "low_vol": {
-     "n": 9,
-     "net": -0.00727842
-    }
-   },
-   "forecast_now": 0.0,
-   "forecast_bar": "2026-12-23 18:00:00+00:00",
-   "n_members": 16,
-   "weights": [
-    0.0036180172,
-    0.0030933568,
-    0.0028428926,
-    0.0023401071,
-    0.0019743486,
-    0.0019743486,
-    0.0019743486,
-    0.0019743486,
-    0.0019743486,
-    0.0019743486,
-    0.0018433202,
-    0.0018433202,
-    0.0018433202,
-    0.0013318191,
-    0.0012764524,
-    0.0011825713
-   ],
-   "hold_bars": 48,
-   "threshold": 0.5583103,
-   "combiner": {
-    "comb": "ic_weight",
-    "hold": 48,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 2.0
-   },
-   "n_exotic_or_cross_inputs": 0,
-   "capacity": {
-    "median_ticks_per_bar": 1187.5,
-    "participation_1pct_ticks": 11.88,
-    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
-   },
-   "proposed": false,
-   "proposal_verdict": "n_full<30"
-  },
-  {
    "symbol": "GBPUSD",
    "n_members_offered": 48,
    "n_members_built": 48,
@@ -22410,6 +22656,96 @@
    },
    "proposed": false,
    "proposal_verdict": "OOS t not above the configs' expected max"
+  },
+  {
+   "symbol": "AVAXUSD",
+   "n_members_offered": 40,
+   "n_members_built": 36,
+   "cost_frac": 0.018204047452896024,
+   "cell": "AVAXUSD.ensemble.london",
+   "session": "london",
+   "train_hours": [
+    8,
+    16
+   ],
+   "trade_hours": "all (the ensemble family has no hour gate)",
+   "lockbox_frac": 0.2,
+   "embargo_bars": 24,
+   "dev_end": "2026-01-04 13:00:00+00:00",
+   "cost_surface": {
+    "base": 0.018204047452896024,
+    "fusion_hour_ratio_max": 1.051,
+    "max_over_base": 1.051
+   },
+   "status": "COMBINED",
+   "n_configs": 24,
+   "pbo": 0.6667,
+   "selected": {
+    "comb": "ic_weight",
+    "hold": 48,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 2.0
+   },
+   "selected_key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
+   "g_inner": 0.000255,
+   "g_full": -0.037234,
+   "g_best_member": -0.078838,
+   "d_elogw": 0.041604,
+   "n_full": 21,
+   "t_full": -0.575,
+   "t_deflated": -2.555,
+   "holdout_net": -0.18587659,
+   "holdout_n": 5,
+   "net_full": -0.1745772,
+   "by_regime": {
+    "high_vol": {
+     "n": 12,
+     "net": -0.17024494
+    },
+    "low_vol": {
+     "n": 9,
+     "net": -0.00433226
+    }
+   },
+   "forecast_now": 0.0,
+   "forecast_bar": "2026-12-23 21:00:00+00:00",
+   "n_members": 16,
+   "weights": [
+    0.0036900664,
+    0.0031549579,
+    0.0028995059,
+    0.0023867079,
+    0.0020136657,
+    0.0020136657,
+    0.0020136657,
+    0.0020136657,
+    0.0020136657,
+    0.0020136657,
+    0.0018800281,
+    0.0018800281,
+    0.0018800281,
+    0.0013018716,
+    0.001206121,
+    0.0011759951
+   ],
+   "hold_bars": 48,
+   "threshold": 0.54279996,
+   "combiner": {
+    "comb": "ic_weight",
+    "hold": 48,
+    "m": 1.0,
+    "kmax": 16,
+    "tilt": 2.0
+   },
+   "n_exotic_or_cross_inputs": 0,
+   "capacity": {
+    "median_ticks_per_bar": 1185.5,
+    "participation_1pct_ticks": 11.86,
+    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
+   },
+   "proposed": false,
+   "proposal_verdict": "n_full<30"
   },
   {
    "symbol": "XAUEUR",
@@ -22980,487 +23316,43 @@
    },
    "proposed": false,
    "proposal_verdict": "inner-fold growth <= 0"
-  },
-  {
-   "symbol": "BTCUSD",
-   "n_members_offered": 44,
-   "n_members_built": 42,
-   "cost_frac": 0.0008615993669252574,
-   "cell": "BTCUSD.ensemble.asia",
-   "session": "asia",
-   "train_hours": [
-    0,
-    8
-   ],
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-08-21 13:00:00+00:00",
-   "cost_surface": {
-    "base": 0.0008615993669252574,
-    "fusion_hour_ratio_max": 1.031,
-    "ftmo_hours_lifted": 0,
-    "max_over_base": 1.031
-   },
-   "status": "COMBINED",
-   "n_configs": 24,
-   "pbo": 0.3333,
-   "selected": {
-    "comb": "ic_weight",
-    "hold": 48,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 2.0
-   },
-   "selected_key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
-   "g_inner": 0.068027,
-   "g_full": 0.031235,
-   "g_best_member": -0.005193,
-   "d_elogw": 0.036428,
-   "n_full": 622,
-   "t_full": 0.62,
-   "t_deflated": -1.36,
-   "holdout_net": -0.1157909,
-   "holdout_n": 165,
-   "net_full": 0.66633781,
-   "by_regime": {
-    "high_vol": {
-     "n": 264,
-     "net": 0.78169848
-    },
-    "low_vol": {
-     "n": 358,
-     "net": -0.11536067
-    }
-   },
-   "forecast_now": 0.0,
-   "forecast_bar": "2026-12-23 19:00:00+00:00",
-   "n_members": 16,
-   "weights": [
-    0.0051308724,
-    0.0027140365,
-    0.0026299832,
-    0.0026299832,
-    0.0022466827,
-    0.002236663,
-    -0.001301508,
-    0.000803356,
-    0.0007406531,
-    0.0005254358,
-    0.0005254358,
-    0.0004884193,
-    0.000115051,
-    0.0001008813,
-    -7.68094e-05,
-    4.7791e-06
-   ],
-   "hold_bars": 48,
-   "threshold": 0.03868784,
-   "combiner": {
-    "comb": "ic_weight",
-    "hold": 48,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 2.0
-   },
-   "n_exotic_or_cross_inputs": 6,
-   "capacity": {
-    "median_ticks_per_bar": 21713.0,
-    "participation_1pct_ticks": 217.13,
-    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
-   },
-   "proposed": false,
-   "proposal_verdict": "holdout fold net <= 0"
-  },
-  {
-   "symbol": "EURJPY",
-   "n_members_offered": 48,
-   "n_members_built": 48,
-   "cost_frac": 5.4266958930729946e-05,
-   "cell": "EURJPY.ensemble.london",
-   "session": "london",
-   "train_hours": [
-    8,
-    16
-   ],
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-07-09 12:00:00+00:00",
-   "cost_surface": {
-    "base": 5.4266958930729946e-05,
-    "fusion_hour_ratio_max": 41.125,
-    "ftmo_refused_hours": 1,
-    "ftmo_hours_lifted": 23,
-    "max_over_base": 41.125
-   },
-   "status": "COMBINED",
-   "n_configs": 24,
-   "pbo": 0.8333,
-   "selected": {
-    "comb": "ridge_1n",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0,
-    "k": 854.1
-   },
-   "selected_key": "{\"comb\": \"ridge_1n\", \"hold\": 24, \"k\": 854.1, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": -0.016613,
-   "g_full": -0.005313,
-   "g_best_member": -0.037408,
-   "d_elogw": 0.032095,
-   "n_full": 328,
-   "t_full": -0.225,
-   "t_deflated": -2.205,
-   "holdout_net": 0.00886481,
-   "holdout_n": 108,
-   "net_full": -0.02756191,
-   "by_regime": {
-    "high_vol": {
-     "n": 116,
-     "net": 0.08700052
-    },
-    "low_vol": {
-     "n": 212,
-     "net": -0.11456244
-    }
-   },
-   "n_members": 4,
-   "weights": [
-    0.0003745495,
-    0.0002973017,
-    0.00029073,
-    8.52259e-05
-   ],
-   "hold_bars": 24,
-   "threshold": 0.05179098,
-   "combiner": {
-    "comb": "ridge_1n",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 16,
-    "tilt": 0.0,
-    "k": 854.1
-   },
-   "n_exotic_or_cross_inputs": 0,
-   "capacity": {
-    "median_ticks_per_bar": 5249.0,
-    "participation_1pct_ticks": 52.49,
-    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
-   },
-   "proposed": false,
-   "proposal_verdict": "inner-fold growth <= 0"
-  },
-  {
-   "symbol": "XBRUSD",
-   "n_members_offered": 48,
-   "n_members_built": 43,
-   "cost_frac": 0.00039722922905418694,
-   "cell": "XBRUSD.ensemble.ny",
-   "session": "ny",
-   "train_hours": [
-    14,
-    22
-   ],
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-10-10 22:00:00+00:00",
-   "cost_surface": {
-    "base": 0.00039722922905418694,
-    "fusion_hour_ratio_max": 2.0,
-    "max_over_base": 2.0
-   },
-   "status": "COMBINED",
-   "n_configs": 24,
-   "pbo": 0.1667,
-   "selected": {
-    "comb": "enet",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 24,
-    "tilt": 0.0,
-    "lam": 0.3,
-    "l1": 0.8
-   },
-   "selected_key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.8, \"lam\": 0.3, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.345834,
-   "g_full": 0.036565,
-   "g_best_member": 0.005803,
-   "d_elogw": 0.030762,
-   "n_full": 265,
-   "t_full": 0.493,
-   "t_deflated": -1.487,
-   "holdout_net": -0.27819241,
-   "holdout_n": 71,
-   "net_full": 0.20412005,
-   "by_regime": {
-    "high_vol": {
-     "n": 139,
-     "net": -0.12198572
-    },
-    "low_vol": {
-     "n": 126,
-     "net": 0.32610577
-    }
-   },
-   "n_members": 13,
-   "weights": [
-    0.0046047263,
-    0.0038659647,
-    0.0,
-    0.0,
-    -0.0051866292,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "hold_bars": 24,
-   "threshold": 0.02908544,
-   "combiner": {
-    "comb": "enet",
-    "hold": 24,
-    "m": 1.0,
-    "kmax": 24,
-    "tilt": 0.0,
-    "lam": 0.3,
-    "l1": 0.8
-   },
-   "n_exotic_or_cross_inputs": 2,
-   "capacity": {
-    "median_ticks_per_bar": 2424.5,
-    "participation_1pct_ticks": 24.25,
-    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
-   },
-   "proposed": false,
-   "proposal_verdict": "holdout fold net <= 0"
-  },
-  {
-   "symbol": "NZDCHF",
-   "n_members_offered": 48,
-   "n_members_built": 48,
-   "cost_frac": 0.00016597768365833208,
-   "cell": "NZDCHF.ensemble.asia",
-   "session": "asia",
-   "train_hours": [
-    0,
-    8
-   ],
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-07-08 23:00:00+00:00",
-   "cost_surface": {
-    "base": 0.00016597768365833208,
-    "fusion_hour_ratio_max": 33.0,
-    "ftmo_refused_hours": 1,
-    "ftmo_hours_lifted": 23,
-    "max_over_base": 33.0
-   },
-   "status": "COMBINED",
-   "n_configs": 24,
-   "pbo": 0.0,
-   "selected": {
-    "comb": "hrp",
-    "hold": 6,
-    "m": 1.5,
-    "kmax": 16,
-    "tilt": 0.0
-   },
-   "selected_key": "{\"comb\": \"hrp\", \"hold\": 6, \"kmax\": 16, \"m\": 1.5, \"tilt\": 0.0}",
-   "g_inner": 1.598949,
-   "g_full": 1.059114,
-   "g_best_member": 1.029196,
-   "d_elogw": 0.029918,
-   "n_full": 1202,
-   "t_full": 3.18,
-   "t_deflated": 1.2,
-   "holdout_net": 0.04083304,
-   "holdout_n": 301,
-   "net_full": 0.32717024,
-   "by_regime": {
-    "high_vol": {
-     "n": 567,
-     "net": 0.27070431
-    },
-    "low_vol": {
-     "n": 635,
-     "net": 0.05646594
-    }
-   },
-   "n_members": 16,
-   "weights": [
-    5.16088e-05,
-    5.16088e-05,
-    5.16088e-05,
-    5.16088e-05,
-    5.16088e-05,
-    5.16088e-05,
-    5.16088e-05,
-    5.16088e-05,
-    5.16088e-05,
-    5.16088e-05,
-    5.16088e-05,
-    5.16088e-05,
-    5.16088e-05,
-    5.16088e-05,
-    5.16088e-05,
-    5.16088e-05
-   ],
-   "hold_bars": 6,
-   "threshold": 0.30150695,
-   "combiner": {
-    "comb": "hrp",
-    "hold": 6,
-    "m": 1.5,
-    "kmax": 16,
-    "tilt": 0.0
-   },
-   "n_exotic_or_cross_inputs": 0,
-   "capacity": {
-    "median_ticks_per_bar": 2683.5,
-    "participation_1pct_ticks": 26.84,
-    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
-   },
-   "proposed": true,
-   "proposal_verdict": "ok",
-   "independence": {
-    "bar": 0.9,
-    "min_days": 60,
-    "n_book_columns": 4,
-    "n_members": 16,
-    "max_corr_book": 0.4691,
-    "max_corr_book_column": "NZDCHF_ensemble_asia",
-    "max_corr_members": 0.4802,
-    "max_corr_member": "external.NZDCHF.clock_transition.p=01927c8af8edef0e",
-    "n_book_measured": 4,
-    "n_members_measured": 16,
-    "verdict": "INDEPENDENT",
-    "why": "max |corr| 0.4691 to 4 of 4 live column(s) and 0.4802 to 16 member(s), all below 0.9"
-   }
-  },
-  {
-   "symbol": "XAUAUD",
-   "n_members_offered": 48,
-   "n_members_built": 22,
-   "cost_frac": 2.175867228854528e-05,
-   "cell": "XAUAUD.ensemble.ny",
-   "session": "ny",
-   "train_hours": [
-    14,
-    22
-   ],
-   "trade_hours": "all (the ensemble family has no hour gate)",
-   "lockbox_frac": 0.2,
-   "embargo_bars": 24,
-   "dev_end": "2025-06-27 04:00:00+00:00",
-   "cost_surface": {
-    "base": 2.175867228854528e-05,
-    "fusion_hour_ratio_max": 1.182,
-    "ftmo_refused_hours": 23,
-    "ftmo_hours_lifted": 0,
-    "max_over_base": 1.182
-   },
-   "status": "COMBINED",
-   "n_configs": 24,
-   "pbo": 0.0,
-   "selected": {
-    "comb": "hrp",
-    "hold": 6,
-    "m": 1.5,
-    "kmax": 16,
-    "tilt": 0.0
-   },
-   "selected_key": "{\"comb\": \"hrp\", \"hold\": 6, \"kmax\": 16, \"m\": 1.5, \"tilt\": 0.0}",
-   "g_inner": 0.013924,
-   "g_full": 0.041487,
-   "g_best_member": 0.011972,
-   "d_elogw": 0.029515,
-   "n_full": 405,
-   "t_full": 0.615,
-   "t_deflated": -1.365,
-   "holdout_net": 0.03501194,
-   "holdout_n": 29,
-   "net_full": 0.06852891,
-   "by_regime": {
-    "high_vol": {
-     "n": 236,
-     "net": 0.0358462
-    },
-    "low_vol": {
-     "n": 169,
-     "net": 0.0326827
-    }
-   },
-   "n_members": 6,
-   "weights": [
-    0.0003183661,
-    0.0006723265,
-    0.0003183661,
-    -1.38363e-05,
-    -0.0002366667,
-    -7.7621e-06
-   ],
-   "hold_bars": 6,
-   "threshold": 0.02082404,
-   "combiner": {
-    "comb": "hrp",
-    "hold": 6,
-    "m": 1.5,
-    "kmax": 16,
-    "tilt": 0.0
-   },
-   "n_exotic_or_cross_inputs": 1,
-   "capacity": {
-    "median_ticks_per_bar": 13589.5,
-    "participation_1pct_ticks": 135.9,
-    "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
-   },
-   "proposed": false,
-   "proposal_verdict": "OOS t not above the configs' expected max"
   }
  ],
  "mode": "resident",
  "n_inputs": {
-  "certificates": 3172,
-  "library": 3328,
-  "targets": 61,
-  "members_total": 1978
+  "certificates": 3179,
+  "library": 3362,
+  "targets": 63,
+  "members_total": 1988
  },
  "library": {
-  "pool_cells": 30442,
+  "pool_cells": 30525,
   "by_class": {
-   "failed_positive": 27042,
-   "certified": 1092,
-   "near_miss": 2308
+   "failed_positive": 27113,
+   "certified": 1095,
+   "near_miss": 2317
   },
-  "params_indexed": 18919,
-  "params_wanted": 11617,
+  "params_indexed": 21203,
+  "params_wanted": 11694,
   "docket_scan": {
-   "status": "BUDGET_EXHAUSTED",
-   "found": 6,
-   "rows": 427008,
+   "status": "COMPLETE_FOR_VINTAGE",
+   "found": 2284,
+   "rows": 2084891,
    "vintage": "1798041419:6483671641",
-   "offset": 2925259904
+   "offset": 6483671638
   },
-  "ledger_cursor": 1150569772,
-  "ledger_size": 1150569772,
-  "seconds": 301.2
+  "ledger_cursor": 1158825093,
+  "ledger_size": 1158825093,
+  "seconds": 284.9
  },
  "resident": {
   "pid": 20208,
   "started_at": "2026-12-23T18:16:28.325687+00:00",
-  "steps": 9,
+  "steps": 14,
   "proposed_this_process": 0,
   "priority": "BELOW_NORMAL",
   "duty": {
-   "busy_s": 12706.0,
+   "busy_s": 13483.7,
    "idle_s": 0.0,
    "duty_lifetime": 1.0,
    "duty_last_hour": 1.0,
