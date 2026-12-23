@@ -6997,7 +6997,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1": {
     "n": 1,
@@ -17568,7 +17569,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 10,
@@ -23365,7 +23367,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_session=ny_open_stop_atr=2.5_thr=0.0_weekday=0": {
     "n": 0,
@@ -30306,7 +30309,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 2]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -36965,7 +36969,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "CADCHF.overnight_gap_decay.asia#regime=high_vol_session=afternoon": {
     "n": 0,
@@ -41840,7 +41845,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 4/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -65877,7 +65883,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 1/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "EURCAD.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1": {
     "n": 4,
@@ -76336,7 +76343,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -82247,7 +82255,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 6/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 3,
@@ -89446,7 +89455,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -91489,7 +91499,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 4,
@@ -92455,7 +92466,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=48_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -94852,7 +94864,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 5], 3]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 4,
@@ -94966,7 +94979,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 4/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 1,
@@ -125509,7 +125523,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 6/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDJPY.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1": {
     "n": 6,
@@ -126227,7 +126242,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 1,
@@ -127386,7 +127402,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCHF.clock_transition.asia@M15#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
     "n": 0,
@@ -142697,7 +142714,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 4/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['delta', 'spread', 5], 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 18,
@@ -144060,7 +144078,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 10,
@@ -149345,7 +149364,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 3,
@@ -159797,7 +159817,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 4/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 1,
@@ -161956,7 +161977,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 3,
@@ -176923,7 +176945,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "CADCHF.overnight_gap_decay.asia#session=ny_open": {
     "n": 0,
@@ -193695,7 +193718,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPAUD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -197588,7 +197612,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "XAGEUR.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=london_am_stamp_hour=1": {
     "n": 1,
@@ -211922,7 +211947,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -216074,7 +216100,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 10,
@@ -217507,7 +217534,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "BTCUSD.monday_gap.asia#regime=low_vol_session=asia": {
     "n": 0,
@@ -243649,7 +243677,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 4/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCHF.joint_genome.asia#atr_n=20_base_family=formula_entry_z=1.5_expr=['delay', ['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24], 120]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_state_band=active_stop_atr=2.0": {
     "n": 0,
@@ -255728,7 +255757,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=48_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -263236,7 +263266,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 4/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['sum', 'spread', 3], 3]]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -272596,7 +272627,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=12_norm=240_regime=low_vol_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -273789,7 +273821,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -279250,7 +279283,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -283851,7 +283885,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -291319,7 +291354,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 4,
@@ -298222,7 +298258,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
     "n": 0,
@@ -309100,7 +309137,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -310454,7 +310492,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDJPY.clock_transition.asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1": {
     "n": 0,
@@ -313483,7 +313522,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "CADCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
     "n": 0,
@@ -322781,7 +322821,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -325972,7 +326013,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -334240,7 +334282,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPNZD.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
     "n": 0,
@@ -334453,7 +334496,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', 'spread', 240], 48]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 3,
@@ -334817,7 +334861,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 4/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "XAGUSD.entry_conditioned.asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=NZDSGD": {
     "n": 0,
@@ -336658,7 +336703,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 1/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -354320,7 +354366,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 3,
@@ -354429,7 +354476,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -359574,7 +359622,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['max', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 5,
@@ -362906,7 +362955,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['delay', 'spread', 24], 3]]_hold_bars=2_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0": {
     "n": 1,
@@ -365030,7 +365080,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 1/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "CADCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1": {
     "n": 0,
@@ -369573,7 +369624,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 6/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -370789,7 +370841,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1": {
     "n": 2,
@@ -373927,7 +373980,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=6_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -378417,7 +378471,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -380664,7 +380719,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -381827,7 +381883,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -391315,7 +391372,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 5/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -397181,7 +397239,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 4,
@@ -404154,7 +404213,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=1": {
     "n": 0,
@@ -408629,7 +408689,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 10,
@@ -410893,7 +410954,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCHF.cross_asset_residual.asia@M15#factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_session=asia": {
     "n": 0,
@@ -420659,7 +420721,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -422394,7 +422457,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 4,
@@ -422910,7 +422974,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 4/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDJPY.entry_conditioned.asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_dows=[0]_symbol=GBPJPY": {
     "n": 0,
@@ -424757,7 +424822,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -432667,7 +432733,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -435058,7 +435125,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "CADJPY.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1": {
     "n": 0,
@@ -439053,7 +439121,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDJPY.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1": {
     "n": 2,
@@ -443149,7 +443218,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDNZD.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1": {
     "n": 1,
@@ -449020,7 +449090,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=16_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -449462,7 +449533,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -451333,7 +451405,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 2,
@@ -464058,7 +464131,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCHF.ensemble.asia#hold_bars=12_members=[{'symbol': 'CHFJPY', 'family': 'entry_conditioned', 'params': {'base_family': 'clock_transition', 'base_params': {'hold_bars': 2, 'label': 'tokyo_open', 'lead_bars': 2, 'mode': 'out_of', 'side': 1, 'stamp_hour': 0, 'timeframe': 'M30'}, 'cond_lookback_d': 5, 'cond_sign': -1, 'cond_symbol': 'USDJPY', 'symbol': 'CHFJPY'}, 'cell': 'CHFJPY.entry_conditioned.p=8ba6e6486cb208ec', 'sharpe': 0.0371}, {'symbol': 'CHFJPY', 'family': 'clock_transition', 'params': {'hold_bars': 2, 'label': 'tokyo_open', 'lead_bars': 2, 'mode': 'out_of', 'session': 'asia', 'side': 1, 'stamp_hour': 0}, 'cell': 'CHFJPY.clock_transition.p=2c78693e5ddc2632', 'sharpe': 0.027}, {'symbol': 'CHFJPY', 'family': 'clock_transition', 'params': {'hold_bars': 2, 'label': 'broker_rollover', 'lead_bars': 2, 'mode': 'out_of', 'session': 'asia', 'side': 1, 'stamp_hour': 0}, 'cell': 'CHFJPY.clock_transition.p=c6e30bbd4abefa53', 'sharpe': 0.027}, {'symbol': 'CHFJPY', 'family': 'clock_transition', 'params': {'hold_bars': 2, 'label': 'broker_rollover', 'lead_bars': 2, 'mode': 'out_of', 'side': 1, 'stamp_hour': 0}, 'cell': 'CHFJPY.clock_transition.p=7f79288b204e4928', 'sharpe': 0.027}, {'symbol': 'CHFJPY', 'family': 'clock_transition', 'params': {'hold_bars': 2, 'label': 'tokyo_open', 'lead_bars': 2, 'mode': 'out_of', 'side': 1, 'stamp_hour': 0}, 'cell': 'CHFJPY.clock_transition.p=27f6de7869c87e1e', 'sharpe': 0.027}, {'symbol': 'CHFJPY', 'family': 'clock_transition', 'params': {'hold_bars': 2, 'label': 'tokyo_open', 'lead_bars': 2, 'mode': 'out_of', 'side': 1, 'stamp_hour': 0, 'timeframe': 'H1'}, 'cell': 'CHFJPY.clock_transition.p=21c6e6953fcfa711', 'sharpe': 0.027}, {'symbol': 'CHFJPY', 'family': 'clock_transition', 'params': {'hold_bars': 2, 'label': 'broker_rollover', 'lead_bars': 2, 'mode': 'out_of', 'side': 1, 'stamp_hour': 0, 'timeframe': 'H1'}, 'cell': 'CHFJPY.clock_transition.p=647b33c18cb3d33e', 'sharpe': 0.027}, {'symbol': 'CHFJPY', 'family': 'entry_conditioned', 'params': {'base_family': 'clock_transition', 'base_params': {'hold_bars': 2, 'label': 'tokyo_open', 'lead_bars': 2, 'mode': 'out_of', 'side': 1, 'stamp_hour': 0, 'timeframe': 'M30'}, 'dows': [0], 'symbol': 'CHFJPY'}, 'cell': 'CHFJPY.entry_conditioned.p=e2506e8f9f29d7fb', 'sharpe': 0.0115}]_session=asia_threshold=0.5_weights=[0.256022, 0.103144, 0.103144, 0.103144, 0.103144, 0.103144, 0.103144, 0.125112]": {
     "n": 0,
@@ -465908,7 +465982,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=1_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -466374,7 +466449,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 1,
@@ -468161,7 +468237,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 2/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPCAD.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
     "n": 0,
@@ -468733,7 +468810,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -472566,7 +472644,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 8,
@@ -476001,7 +476080,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDNZD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=8_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -477123,7 +477203,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_side=1_stamp_hour=1": {
     "n": 0,
@@ -478067,7 +478148,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -486084,7 +486166,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 2,
@@ -486533,7 +486616,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=8_norm=240_regime=low_vol_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -487862,7 +487946,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 4/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCAD.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
     "n": 7,
@@ -492027,7 +492112,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDNZD.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1": {
     "n": 0,
@@ -497211,7 +497297,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 8,
@@ -501970,7 +502057,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 3,
@@ -503115,7 +503203,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 2,
@@ -506385,7 +506474,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "EURCAD.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1": {
     "n": 2,
@@ -507843,7 +507933,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "USDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -511352,7 +511443,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -517604,7 +517696,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 5], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -521338,7 +521431,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 10,
@@ -522105,7 +522199,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "CADCHF.rule_builder.asia#add_every_r=0.0_add_frac=0.0_add_max=0_atr_n=14_entry_tree=['gt', 'spread', 0.43]_exit_tree=['not', ['gt', 'spread', 0.43]]_expansion_mult=0.0_filters=[]_invert=False_max_hold_bars=8_stop_atr=2.5": {
     "n": 1,
@@ -530304,7 +530399,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 1/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -532279,7 +532375,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 24]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 5,
@@ -534766,7 +534863,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -540247,7 +540345,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 1/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -551224,7 +551323,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', ['abs', 'spread'], 12], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 13,
@@ -574471,7 +574571,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 1/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -576940,7 +577041,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 1,
@@ -583862,7 +583964,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCHF.conditioning_model.asia#backend=heavy_features=['ts_rank:{\"of\": \"range_frac\", \"w\": 240}', 'ts_rank:{\"of\": \"column\", \"of_params\": {\"col\": \"tick_volume\"}, \"w\": 240}', 'hour:{}']_horizon=6_island=nonlinear_prior_model_family=neural_net_gain=0.002017": {
     "n": 17,
@@ -586313,7 +586416,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -589360,7 +589464,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1": {
     "n": 0,
@@ -591723,7 +591828,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_side=1_stamp_hour=1": {
     "n": 0,
@@ -597669,7 +597775,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "CADCHF.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1": {
     "n": 0,
@@ -597885,7 +597992,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "EURNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=2_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -601213,7 +601321,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 5/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -605792,7 +605901,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -606297,7 +606407,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -619451,7 +619562,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -636784,7 +636896,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPCAD.clock_transition.asia@M15#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
     "n": 16,
@@ -652671,7 +652784,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "USDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 24]_hold_bars=32_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 3,
@@ -659480,7 +659594,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPJPY.entry_conditioned.asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=GBPJPY": {
     "n": 0,
@@ -660264,7 +660379,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['std', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 10,
@@ -660635,7 +660751,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=32": {
     "n": 0,
@@ -670470,7 +670587,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 4/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_side=-1_stamp_hour=21": {
     "n": 1,
@@ -703747,7 +703865,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCHF.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
     "n": 15,
@@ -711440,7 +711559,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPCAD.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1": {
     "n": 0,
@@ -712124,7 +712244,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=64_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -713963,7 +714084,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 2,
@@ -714831,7 +714953,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 7,
@@ -717910,7 +718033,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 6/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 7,
@@ -718646,7 +718770,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -728283,7 +728408,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1": {
     "n": 0,
@@ -734150,7 +734276,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDUSD.overnight_gap_decay.asia@M15#session=asia": {
     "n": 0,
@@ -735118,7 +735245,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 5,
@@ -741240,7 +741368,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -758106,7 +758235,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 2,
@@ -760974,7 +761104,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 1/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=16_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -762733,7 +762864,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1": {
     "n": 0,
@@ -768837,7 +768969,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 3,
@@ -769316,7 +769449,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCHF.overnight_gap_decay.asia#representation=price_only_session=overlap": {
     "n": 0,
@@ -770600,7 +770734,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -776871,7 +777006,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "USDCHF.entry_conditioned.asia#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=asia_symbol=NZDSGD": {
     "n": 2,
@@ -780730,7 +780866,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 3,
@@ -781877,7 +782014,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -782415,7 +782553,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 1/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['std', ['decay', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -785402,7 +785541,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 2/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -801112,7 +801252,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -802969,7 +803110,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -810029,7 +810171,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "GBPAUD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 9,
@@ -815686,7 +815829,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 6/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 1,
@@ -819293,7 +819437,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -823545,7 +823690,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 3/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "CADCHF.clock_transition.asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1": {
     "n": 8,
@@ -830907,7 +831053,8 @@
     "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
     "e_kill_supported": false,
     "e_status": "UNMEASURED: 0/20 trades",
-    "promoted_instant": true
+    "promoted_instant": true,
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0": {
     "n": 0,

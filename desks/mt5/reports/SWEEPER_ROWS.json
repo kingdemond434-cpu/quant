@@ -1,49 +1,49 @@
 {
- "at": "2026-12-23T20:45:23+00:00",
+ "at": "2026-12-23T20:50:29+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=546/1079, swarm=11/33, judge=61/102, allocator=32/40, execution=45/69, data=45/90, risk=12/25",
+   "why": "components with at least one measured scoreboard row: miners=553/1094, swarm=11/34, judge=62/104, allocator=32/40, execution=58/82, data=47/92, risk=13/27",
    "gap": null
   },
   {
    "metric": "sweeper.component.miners",
    "value": {
-    "ok": 546,
-    "below": 477,
+    "ok": 553,
+    "below": 485,
     "unmeasured": 56
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "coverage_map.cross_asset.forests; coverage_map.discretionary.forests; coverage_map.flow.forests; coverage_map.microstructure.forests; coverage_map.seasonal.forests; coverage_map.stat.forests",
-   "gap": 0.4421
+   "gap": 0.4433
   },
   {
    "metric": "sweeper.component.swarm",
    "value": {
     "ok": 11,
-    "below": 19,
+    "below": 20,
     "unmeasured": 3
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "coverage_map.macro.swarm; swarm.topics_covered_today; component.seat.agentrouter; component.seat.cerebras; component.seat.cohere; component.seat.freellmapi",
-   "gap": 0.5758
+   "why": "coverage_map.macro.swarm; watcher.Quant-SwarmSupervisor; swarm.topics_covered_today; component.seat.agentrouter; component.seat.cerebras; component.seat.cohere",
+   "gap": 0.5882
   },
   {
    "metric": "sweeper.component.judge",
    "value": {
-    "ok": 61,
-    "below": 33,
-    "unmeasured": 8
+    "ok": 62,
+    "below": 35,
+    "unmeasured": 7
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "convert.cell_types_unsupported; convert.untestable_in; judge.idle_seconds_between_builds; verdicts_first_terminal.1h; paperclip.judge_survivors_7d; candidates_created.24h",
-   "gap": 0.3235
+   "gap": 0.3365
   },
   {
    "metric": "sweeper.component.allocator",
@@ -60,38 +60,38 @@
   {
    "metric": "sweeper.component.execution",
    "value": {
-    "ok": 45,
-    "below": 13,
-    "unmeasured": 11
+    "ok": 58,
+    "below": 14,
+    "unmeasured": 10
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "executor.fusion_gateway; log_growth.ftmo.7d; crowd.book_fresh; component.e8-executor; component.e8-gold-lane; component.ftmo-executor",
-   "gap": 0.1884
+   "why": "log_growth.ftmo.7d; component.task.MT5-FTMO-Executor; crowd.book_fresh; component.e8-executor; component.ftmo-executor; component.task.E8-Gold",
+   "gap": 0.1707
   },
   {
    "metric": "sweeper.component.data",
    "value": {
-    "ok": 45,
+    "ok": 47,
     "below": 42,
     "unmeasured": 3
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "coverage_map.alt_data.books; coverage_map.alt_data.copy_trade; coverage_map.alt_data.forests; coverage_map.alt_data.forums; coverage_map.alt_data.leaderboards; coverage_map.alt_data.papers",
-   "gap": 0.4667
+   "gap": 0.4565
   },
   {
    "metric": "sweeper.component.risk",
    "value": {
-    "ok": 12,
-    "below": 7,
+    "ok": 13,
+    "below": 8,
     "unmeasured": 6
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "box.disk_queue; component.task.MT5-MoatBackup; optflow.fx_risk_reversal; producer.auto_disk_census; producer.auto_drawdown_alpha; producer.drawdown_alpha_miner",
-   "gap": 0.28
+   "why": "box.disk_queue; component.task.MT5-MoatBackup; component.task.Quant-RiskEngine; optflow.fx_risk_reversal; producer.auto_disk_census; producer.auto_drawdown_alpha",
+   "gap": 0.2963
   },
   {
    "metric": "sweeper.swarm.providers_live",
@@ -24753,7 +24753,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 37.9,
+   "value": 43.0,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -24793,7 +24793,7 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 2.2,
+   "value": 2.1,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",
