@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-23T16:54:35+00:00",
+  "updated_at": "2026-12-23T17:14:31+00:00",
   "certificate_lookup_error": null,
   "shadow_start": "2026-08-22T18:00:00+00:00",
   "source": {
-    "fetched_at": "2026-12-23T15:13:29+00:00",
+    "fetched_at": "2026-12-23T17:02:58+00:00",
     "source_server": "FusionMarkets-Live",
     "source_company": "Fusion Markets Pty Ltd",
     "account_trade_allowed": true,
     "symbol": "XAUUSD",
     "rows": {
-      "M1": 1007681,
-      "M5": 433772,
-      "M15": 100818
+      "M1": 1007792,
+      "M5": 433794,
+      "M15": 100826
     },
     "promotion_authority": true
   },
@@ -67,7 +67,7 @@
       },
       "forward_t": 1.7367660633923496,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-12-23T17:25:00+00:00",
+      "last_source_bar": "2026-12-23T19:00:00+00:00",
       "matured": true,
       "source_trading_lag_hours": 0.0,
       "source_stale": false,
@@ -94,9 +94,9 @@
         "mode": "append",
         "kept": 716,
         "appended": 0,
-        "drift": 702,
+        "drift": 703,
         "drift_fields": {
-          "r": 702,
+          "r": 703,
           "closed_at": 9
         },
         "derived_not_recorded": 31,
@@ -105,12 +105,12 @@
       },
       "days_active": 123,
       "forward_empty_reason": "",
-      "expectancy_r": 0.014491253164333225,
+      "expectancy_r": 0.014490083806960851,
       "max_drawdown_r": -7.967790810129381,
       "forward_verdict": {
-        "n_eff": 742.48,
+        "n_eff": 742.49,
         "n_eff_basis": "acf_adjusted(rho_sum=0.003)",
-        "seq_lower_bound": -0.180173,
+        "seq_lower_bound": -0.180175,
         "significant": false,
         "independent": true,
         "reason": "747 trades (n_eff 742.5), 123d, always-valid lower bound -0.1802R > 0",
@@ -120,9 +120,9 @@
         "e_kill_supported": false,
         "e_status": "MEASURED"
       },
-      "forward_t": 0.9409920900121439,
+      "forward_t": 0.9409144892746413,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-12-23T17:25:00+00:00",
+      "last_source_bar": "2026-12-23T19:00:00+00:00",
       "matured": true,
       "source_trading_lag_hours": 0.0,
       "source_stale": false,
@@ -177,7 +177,7 @@
       },
       "forward_t": 2.180411114331237,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-12-23T17:15:00+00:00",
+      "last_source_bar": "2026-12-23T19:00:00+00:00",
       "matured": true,
       "source_trading_lag_hours": 0.0,
       "source_stale": false,
@@ -208,8 +208,8 @@
         "drift_fields": {
           "r": 1139,
           "closed_at": 34,
-          "risk_allocated_r": 4,
-          "depth": 4
+          "depth": 4,
+          "risk_allocated_r": 4
         },
         "derived_not_recorded": 0,
         "recorded_not_derived": 0,
@@ -234,7 +234,7 @@
       },
       "forward_t": 0.3881004875168467,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
-      "last_source_bar": "2026-12-23T17:15:00+00:00",
+      "last_source_bar": "2026-12-23T19:00:00+00:00",
       "matured": true,
       "source_trading_lag_hours": 0.0,
       "source_stale": false,
