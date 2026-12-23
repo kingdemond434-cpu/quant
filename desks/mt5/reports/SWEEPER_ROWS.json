@@ -1,25 +1,25 @@
 {
- "at": "2026-12-23T00:50:24+00:00",
+ "at": "2026-12-23T01:04:22+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=473/1048, swarm=10/33, judge=59/101, allocator=27/38, execution=67/82, data=39/91, risk=13/26",
+   "why": "components with at least one measured scoreboard row: miners=473/1048, swarm=10/33, judge=59/101, allocator=26/38, execution=68/82, data=40/91, risk=12/26",
    "gap": null
   },
   {
    "metric": "sweeper.component.miners",
    "value": {
     "ok": 473,
-    "below": 519,
-    "unmeasured": 56
+    "below": 520,
+    "unmeasured": 55
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "compiler.forest_unprocessed; coverage_map.cross_asset.forests; coverage_map.discretionary.forests; coverage_map.flow.forests; coverage_map.microstructure.forests; coverage_map.seasonal.forests",
-   "gap": 0.4952
+   "gap": 0.4962
   },
   {
    "metric": "sweeper.component.swarm",
@@ -42,56 +42,56 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "convert.cell_types_unsupported; paperclip.judge_survivors_7d; candidates_created.24h; verdicts_first_terminal.24h; judge.first_verdicts_24h; judge.first_verdicts_per_day_vs_100k",
+   "why": "convert.cell_types_unsupported; paperclip.judge_survivors_7d; candidates_created.24h; verdicts_first_terminal.24h; judge.idle_seconds_between_builds; judge.first_verdicts_24h",
    "gap": 0.3465
   },
   {
    "metric": "sweeper.component.allocator",
    "value": {
-    "ok": 27,
-    "below": 8,
+    "ok": 26,
+    "below": 9,
     "unmeasured": 3
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "missed_growth; producer.allocator_join; producer.auto_check_sizing_derivation; producer.auto_research_allocator; producer.auto_run_allocation; producer.auto_run_allocator",
-   "gap": 0.2105
+   "why": "component.task.MT5-AllocatorFast; missed_growth; producer.allocator_join; producer.auto_check_sizing_derivation; producer.auto_research_allocator; producer.auto_run_allocation",
+   "gap": 0.2368
   },
   {
    "metric": "sweeper.component.execution",
    "value": {
-    "ok": 67,
-    "below": 7,
+    "ok": 68,
+    "below": 6,
     "unmeasured": 8
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "deploy.release_accepted; crowd.book_fresh; log_growth.ftmo.7d; producer.auto_deploy_run_proof; producer.release_identity; log_growth.ftmo.today",
-   "gap": 0.0854
+   "why": "crowd.book_fresh; log_growth.ftmo.7d; producer.auto_deploy_run_proof; producer.release_identity; log_growth.ftmo.today; log_growth.e8.today",
+   "gap": 0.0732
   },
   {
    "metric": "sweeper.component.data",
    "value": {
-    "ok": 39,
-    "below": 49,
+    "ok": 40,
+    "below": 48,
     "unmeasured": 3
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "coverage_map.alt_data.books; coverage_map.alt_data.copy_trade; coverage_map.alt_data.forests; coverage_map.alt_data.forums; coverage_map.alt_data.leaderboards; coverage_map.alt_data.papers",
-   "gap": 0.5385
+   "gap": 0.5275
   },
   {
    "metric": "sweeper.component.risk",
    "value": {
-    "ok": 13,
-    "below": 7,
+    "ok": 12,
+    "below": 8,
     "unmeasured": 6
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "box.disk_queue; component.task.Quant-RiskEngine; producer.auto_combined_prop_risk; producer.auto_disk_census; producer.auto_drawdown_alpha; producer.drawdown_alpha_miner",
-   "gap": 0.2692
+   "why": "box.disk_queue; component.task.Quant-RiskEngine; component.task.Quant-Watchdog; producer.auto_combined_prop_risk; producer.auto_disk_census; producer.auto_drawdown_alpha",
+   "gap": 0.3077
   },
   {
    "metric": "sweeper.swarm.providers_live",
@@ -24004,7 +24004,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 6.3,
+   "value": 20.3,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -24023,7 +24023,7 @@
    "value": "119/168",
    "target": ">= 165/168 (rising)",
    "status": "BELOW",
-   "why": "by asset class: {'fx': 119, 'metals': 119, 'energy': 0, 'indices': 119, 'softs': 0, 'crypto': 0, 'equity': 0}; books {'e8': 87, 'ftmo': 57}",
+   "why": "by asset class: {'fx': 119, 'metals': 35, 'energy': 0, 'indices': 119, 'softs': 0, 'crypto': 0, 'equity': 0}; books {'e8': 5, 'ftmo': 7}",
    "gap": 0.2917
   },
   {
@@ -24044,7 +24044,7 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 1.0,
+   "value": 0.0,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",

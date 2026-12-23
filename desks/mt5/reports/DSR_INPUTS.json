@@ -2,15 +2,15 @@
  "schema": "dsr_inputs/v1",
  "status": "MEASURED",
  "unmeasured_reason": null,
- "measured_at": "2026-12-22T22:56:11+00:00",
+ "measured_at": "2026-12-23T00:57:12+00:00",
  "max_age_s": 14400,
  "variance": {
   "units": "per-period (daily) Sharpe, not annualised: the units of libs.validation.dsr.expected_max_sharpe",
   "method": "sample variance (ddof=1) of the latest per-period Sharpe (libs.validation.dsr.sharpe_ratio on the development-window daily series, the units expected_max_sharpe takes; not annualised) of every distinct cell judged in the window; no winsorising, floor or shrinkage",
   "window": {
    "days": 30,
-   "start": "2026-11-22T22:56:11+00:00",
-   "end": "2026-12-22T22:56:11+00:00"
+   "start": "2026-11-23T00:57:12+00:00",
+   "end": "2026-12-23T00:57:12+00:00"
   },
   "min_family_n": 30,
   "min_pooled_n": 100,
@@ -1250,11 +1250,10 @@
   ],
   "harvest": {
    "status": "MEASURED",
-   "appended": 4964,
+   "appended": 0,
    "sweep_id": "e883ba83109794c2",
    "sha256": "e883ba83109794c200d9a9999155ec85961cd54632677cf3d89c57db8d78e4e5",
-   "swept_at": "2026-12-22T20:37:09+00:00",
-   "campaign": "external_discoveries"
+   "why": "this sweep is already in the ledger"
   },
   "code": {
    "path": "libs/research/dsr_inputs.py",
@@ -1263,14 +1262,14 @@
   "n": 173925,
   "window": {
    "days": 30,
-   "start": "2026-11-22T22:56:11+00:00",
-   "end": "2026-12-22T22:56:11+00:00"
+   "start": "2026-11-23T00:57:12+00:00",
+   "end": "2026-12-23T00:57:12+00:00"
   },
   "method": {
    "variance": "sample variance (ddof=1) of the latest per-period Sharpe (libs.validation.dsr.sharpe_ratio on the development-window daily series, the units expected_max_sharpe takes; not annualised) of every distinct cell judged in the window; no winsorising, floor or shrinkage",
    "effective_trials": "lifetime per family: sum over distinct judged cells of rho = n_effective / n_raw of the judge's own correlation census (null-calibrated participation ratio of the eigenvalues of the sweep's daily-return correlation matrix) for the sweep that first judged the cell, 1.0 when that census was unmeasurable; ceil, floored at the family's distinct symbols, capped at its distinct cells"
   },
-  "timestamp": "2026-12-22T22:56:11+00:00"
+  "timestamp": "2026-12-23T00:57:12+00:00"
  },
- "content_sha256": "6b6767422b2091975c46d01b12d4baea761f5bfcc128bf82c202aca3f67da72e"
+ "content_sha256": "f8ef4d0bd63318cfdd750bb065cfed81d3e8b912ad8e70312c92f5ff8844cce4"
 }
