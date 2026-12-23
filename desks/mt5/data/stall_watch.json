@@ -1,10 +1,12 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "STACKED orthogonal_sweep: killed duplicate pid 47212 (kept oldest 32280)",
+                    "STACKED moat_silver: killed duplicate pid 49888 (kept oldest 14000)",
                     "FAILING MT5-MoatSilver: last result -1, but its work is ALREADY RUNNING -- not re-run (a stale result is not an idle task)",
                     "DISABLED MT5-UniversalGate: re-enabled",
                     "DISABLED MT5-QQuantGatesCertify: re-enabled",
+                    "TASK CENSUS UNMEASURED: MT5-Shadow could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Hourly could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-MoatRecorder could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
@@ -12,78 +14,74 @@
                     "TASK CENSUS UNMEASURED: MT5-Universe could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
-                    "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 831.7h old -- delivery is broken, the desk is not idle | unpushed local commits: 4291 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-23T21:50:45.5340430+01:00 DEFER: origin/claude/llm-auto-upgrade-verify-gcjac3 requires canonical adoption (8 inbound commit(s)); publisher will not merge code or hold the git-writer lock through adoption"
+                    "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 832.0h old -- delivery is broken, the desk is not idle | unpushed local commits: 4301 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-23T22:08:00.9102161+01:00 SKIP: another state-sync pass held Global\\MT5-StateSync-v1 for the full 2 min; this pass yields"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
                   "moat_silver.tree2.14000":  {
-                                                  "cpu":  3024.25,
-                                                  "at":  "2026-12-23T22:02:16.6180202+01:00"
+                                                  "cpu":  3144.234375,
+                                                  "at":  "2026-12-23T22:32:59.8094944+01:00"
                                               },
-                  "external_gauntlet.tree2.37612":  {
-                                                        "cpu":  1019.3125,
-                                                        "at":  "2026-12-23T22:02:16.6180202+01:00"
-                                                    },
-                  "orthogonal_sweep.tree2.32280":  {
-                                                       "cpu":  39.6875,
-                                                       "at":  "2026-12-23T22:02:16.6180202+01:00"
-                                                   },
-                  "shadow_cycle.tree2.32512":  {
-                                                   "cpu":  112.84375,
-                                                   "at":  "2026-12-23T22:02:16.6180202+01:00"
+                  "shadow_cycle.tree2.24720":  {
+                                                   "cpu":  49.125,
+                                                   "at":  "2026-12-23T22:32:59.8094944+01:00"
                                                },
+                  "external_gauntlet.tree2.49600":  {
+                                                        "cpu":  326.265625,
+                                                        "at":  "2026-12-23T22:32:59.8094944+01:00"
+                                                    },
                   "fail.MT5-MoatSilver":  {
                                               "cpu":  -1,
-                                              "at":  "2026-12-23T22:02:16.6180202+01:00"
+                                              "at":  "2026-12-23T22:32:59.8094944+01:00"
                                           }
               },
     "alerts_line":  null,
-    "free_gb":  187.8,
+    "free_gb":  180.6,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  40531,
+                   "free_phys_mb":  27373,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  42416,
+                                          "pid":  38992,
+                                          "name":  "git.exe",
+                                          "commit_mb":  8228,
+                                          "rss_mb":  11173
+                                      },
+                                      {
+                                          "pid":  41232,
+                                          "name":  "prop_challenge_allocator.py",
+                                          "commit_mb":  7349,
+                                          "rss_mb":  11017
+                                      },
+                                      {
+                                          "pid":  15824,
                                           "name":  "solve_cal.py",
-                                          "commit_mb":  5554,
-                                          "rss_mb":  4214
+                                          "commit_mb":  6650,
+                                          "rss_mb":  5377
                                       },
                                       {
                                           "pid":  46316,
                                           "name":  "run_sharded_gauntlet.py",
                                           "commit_mb":  4399,
-                                          "rss_mb":  1832
+                                          "rss_mb":  1833
                                       },
                                       {
-                                          "pid":  8128,
+                                          "pid":  1600,
+                                          "name":  "terminal64.exe",
+                                          "commit_mb":  3670,
+                                          "rss_mb":  1932
+                                      },
+                                      {
+                                          "pid":  3388,
                                           "name":  "python.exe",
-                                          "commit_mb":  3760,
-                                          "rss_mb":  2122
-                                      },
-                                      {
-                                          "pid":  43172,
-                                          "name":  "wo2.py",
-                                          "commit_mb":  3397,
-                                          "rss_mb":  1641
-                                      },
-                                      {
-                                          "pid":  32580,
-                                          "name":  "python.exe",
-                                          "commit_mb":  3300,
-                                          "rss_mb":  1894
-                                      },
-                                      {
-                                          "pid":  15344,
-                                          "name":  "python.exe",
-                                          "commit_mb":  3062,
-                                          "rss_mb":  1519
+                                          "commit_mb":  3421,
+                                          "rss_mb":  1871
                                       }
                                   ],
-                   "free_commit_mb":  123196
+                   "free_commit_mb":  117907
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-23T21:09:03.0622398Z"
+    "checked_at":  "2026-12-23T21:42:59.8284594Z"
 }
