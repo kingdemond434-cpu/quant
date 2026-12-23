@@ -1,19 +1,20 @@
 {
- "generated_at": "2026-12-22T22:05:09+00:00",
+ "generated_at": "2026-12-23T09:38:24+00:00",
  "source": "loss_learner",
  "stage_seconds": {
   "inputs": 0.0,
-  "graph": 88.42,
-  "diagnose": 5.72,
-  "donate": 321.99
+  "graph": 30.64,
+  "diagnose": 7.23,
+  "donate": 0.0,
+  "replacements": 42.39
  },
  "trail_days": 60,
  "books": {
   "fusion": "MEASURED: 283 rows in live_ledger.jsonl",
-  "e8": "MEASURED: 119 rows in live_ledger_prop.jsonl",
-  "ftmo": "MEASURED: 306 rows in live_ledger_prop.jsonl"
+  "e8": "MEASURED: 35 rows in live_ledger_prop.jsonl",
+  "ftmo": "MEASURED: 108 rows in live_ledger_prop.jsonl"
  },
- "graph": "37862970 graph rows folded (0 bytes read this pass), grid for 20 of 21 live families",
+ "graph": "37862970 graph rows folded (0 bytes read this pass), grid for 17 of 17 live families",
  "sleeves": {
   "AUDCAD.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
    "books": [
@@ -265,105 +266,6 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "AUDCAD_exit_operated_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00167,
-   "identity": {
-    "clock": "external.AUDCAD.exit_operated.p=336be2abe491a8ba",
-    "symbol": "AUDCAD",
-    "family": "exit_operated",
-    "selector": "asia",
-    "params": {
-     "base_family": "overnight_gap_decay",
-     "base_params": {},
-     "exit_on_anchor_flip": false,
-     "expansion_mult": 1.25,
-     "timeframe": "H1"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "AUDCAD_formula_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00487,
-   "identity": {
-    "clock": "external.AUDCAD.formula.p=00ea57e2de4e9336",
-    "symbol": "AUDCAD",
-    "family": "formula",
-    "selector": "asia",
-    "params": {
-     "atr_n": 20,
-     "entry_z": 1.5,
-     "expr": [
-      "std",
-      "spread",
-      12
-     ],
-     "hold_bars": 2,
-     "norm": 240,
-     "rr": 1.5,
-     "session": "asia",
-     "side_mode": "follow",
-     "stop_atr": 1.5
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 12,
-   "losses": 3,
-   "sum_r": 2.5922,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 4,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 12,
-   "bar_offset_h": 0,
-   "modes": {
-    "RAN_PAST_TARGET": {
-     "episodes": 1,
-     "of": 12,
-     "share": 0.083,
-     "active": false
-    },
-    "TIME_EXIT_CONTINUATION": {
-     "episodes": 3,
-     "of": 12,
-     "share": 0.25,
-     "active": true
-    }
-   },
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": [
-    "loss_hold_bars_up"
-   ]
-  },
   "AUDCHF.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23": {
    "books": [
     "fusion"
@@ -483,6 +385,85 @@
    "unmapped_modes": [],
    "minted": []
   },
+  "AUDCHF.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
+   "books": [
+    "fusion"
+   ],
+   "frac": 0.03,
+   "identity": {
+    "clock": "AUDCHF.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+    "symbol": "AUDCHF",
+    "family": "clock_transition",
+    "selector": "asia",
+    "params": {
+     "hold_bars": 256,
+     "label": "cme_fx_close",
+     "lead_bars": 1,
+     "mode": "into",
+     "stamp_hour": 1,
+     "timeframe": "M30"
+    },
+    "direction": "LONG"
+   },
+   "identity_how": "roster certificate",
+   "trades": 0,
+   "losses": 0,
+   "sum_r": 0,
+   "missed": {
+    "fusion": {
+     "status": "MEASURED",
+     "traded_days": 0,
+     "missed_days": 0,
+     "missed": []
+    }
+   },
+   "episodes": 0,
+   "bar_offset_h": 0,
+   "modes": {},
+   "unread": {},
+   "unmapped_modes": [],
+   "minted": []
+  },
+  "AUDCHF.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1": {
+   "books": [
+    "fusion"
+   ],
+   "frac": 0.03,
+   "identity": {
+    "clock": "AUDCHF.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+    "symbol": "AUDCHF",
+    "family": "clock_transition",
+    "selector": "asia",
+    "params": {
+     "hold_bars": 2,
+     "label": "cme_fx_close",
+     "lead_bars": 2,
+     "mode": "into",
+     "session": "asia",
+     "stamp_hour": 1,
+     "timeframe": "M30"
+    },
+    "direction": "LONG"
+   },
+   "identity_how": "roster certificate",
+   "trades": 0,
+   "losses": 0,
+   "sum_r": 0,
+   "missed": {
+    "fusion": {
+     "status": "MEASURED",
+     "traded_days": 0,
+     "missed_days": 0,
+     "missed": []
+    }
+   },
+   "episodes": 0,
+   "bar_offset_h": 0,
+   "modes": {},
+   "unread": {},
+   "unmapped_modes": [],
+   "minted": []
+  },
   "AUDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_session=asia_stamp_hour=1": {
    "books": [
     "fusion"
@@ -500,6 +481,45 @@
      "mode": "into",
      "regime": "month_end",
      "session": "asia",
+     "stamp_hour": 1,
+     "timeframe": "M30"
+    },
+    "direction": "LONG"
+   },
+   "identity_how": "roster certificate",
+   "trades": 0,
+   "losses": 0,
+   "sum_r": 0,
+   "missed": {
+    "fusion": {
+     "status": "MEASURED",
+     "traded_days": 0,
+     "missed_days": 0,
+     "missed": []
+    }
+   },
+   "episodes": 0,
+   "bar_offset_h": 0,
+   "modes": {},
+   "unread": {},
+   "unmapped_modes": [],
+   "minted": []
+  },
+  "AUDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
+   "books": [
+    "fusion"
+   ],
+   "frac": 0.001216,
+   "identity": {
+    "clock": "AUDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
+    "symbol": "AUDCHF",
+    "family": "clock_transition",
+    "selector": "asia",
+    "params": {
+     "hold_bars": 4,
+     "label": "cme_fx_close",
+     "lead_bars": 1,
+     "mode": "into",
      "stamp_hour": 1,
      "timeframe": "M30"
     },
@@ -628,52 +648,6 @@
      "hold_bars": 2,
      "norm": 240,
      "regime": "low_vol",
-     "rr": 1.5,
-     "side_mode": "follow",
-     "stop_atr": 2.0
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "roster certificate",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "fusion": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=4_norm=240_regime=month_end_rr=1.5_side_mode=follow_stop_atr=2.0": {
-   "books": [
-    "fusion"
-   ],
-   "frac": 3.6e-05,
-   "identity": {
-    "clock": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=4_norm=240_regime=month_end_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "symbol": "AUDCHF",
-    "family": "formula",
-    "selector": "asia",
-    "params": {
-     "atr_n": 20,
-     "entry_z": 1.5,
-     "expr": [
-      "delta",
-      "spread",
-      8
-     ],
-     "hold_bars": 4,
-     "norm": 240,
-     "regime": "month_end",
      "rr": 1.5,
      "side_mode": "follow",
      "stop_atr": 2.0
@@ -1035,24 +1009,34 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "AUDCHF_clock_transition_asia": {
+  "AUDCHF_cross_asset_residual_asia": {
    "books": [
     "ftmo"
    ],
-   "frac": 0.00105,
+   "frac": 0.001,
    "identity": {
-    "clock": "external.AUDCHF.clock_transition.p=01927c8af8edef0e",
+    "clock": "external.AUDCHF@M15.cross_asset_residual.p=0743885e57c74656",
     "symbol": "AUDCHF",
-    "family": "clock_transition",
+    "family": "cross_asset_residual",
     "selector": "asia",
     "params": {
-     "hold_bars": 32,
-     "label": "cme_fx_close",
-     "lead_bars": 1,
-     "mode": "into",
+     "beta_win": 240,
+     "entry_z": 2.0,
+     "factor_symbols": [
+      "BCHUSD",
+      "ETHUSD",
+      "BTCUSD",
+      "LTCUSD",
+      "AUDUSD",
+      "EURGBP",
+      "NZDJPY",
+      "AUDNZD"
+     ],
+     "lookback": 240,
      "session": "asia",
-     "stamp_hour": 1,
-     "stop_atr": 1.0
+     "side_mode": "revert",
+     "timeframe": "M15",
+     "ttl_bars": 32
     },
     "direction": "LONG"
    },
@@ -1072,304 +1056,6 @@
    "bar_offset_h": 0,
    "modes": {},
    "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "AUDCHF_conditioning_model_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00015,
-   "identity": {
-    "clock": "external.AUDCHF.conditioning_model.p=139ae5324b0a4227",
-    "symbol": "AUDCHF",
-    "family": "conditioning_model",
-    "selector": "asia",
-    "params": {
-     "backend": "heavy",
-     "features": [
-      "ts_rank:{\"of\": \"range_frac\", \"w\": 240}",
-      "ts_rank:{\"of\": \"column\", \"of_params\": {\"col\": \"tick_volume\"}, \"w\": 240}",
-      "hour:{}"
-     ],
-     "horizon": 6,
-     "island": "nonlinear_prior",
-     "model_family": "neural",
-     "net_gain": 0.08005
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "AUDCHF_entry_conditioned_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.001152,
-   "identity": {
-    "clock": "external.AUDCHF.entry_conditioned.p=083d502cb8e322b0",
-    "symbol": "AUDCHF",
-    "family": "entry_conditioned",
-    "selector": "asia",
-    "params": {
-     "base_family": "overnight_gap_decay",
-     "cond_lookback_d": 5,
-     "cond_sign": -1,
-     "cond_symbol": "USDJPY",
-     "session": "asia",
-     "symbol": "GBPZAR"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 1,
-   "losses": 0,
-   "sum_r": 0.1374,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 1,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 1,
-   "bar_offset_h": 0,
-   "modes": {
-    "TIME_EXIT_CONTINUATION": {
-     "episodes": 1,
-     "of": 1,
-     "share": 1.0,
-     "active": false
-    }
-   },
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "AUDCHF_joint_genome_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00134,
-   "identity": {
-    "clock": "external.AUDCHF.joint_genome.p=cdcba4c4cebbf214",
-    "symbol": "AUDCHF",
-    "family": "joint_genome",
-    "selector": "asia",
-    "params": {
-     "base_family": "formula",
-     "norm": 240,
-     "entry_z": 1.5,
-     "hold_bars": 8,
-     "atr_n": 20,
-     "stop_atr": 1.5,
-     "rr": 1.5,
-     "expr": [
-      "delay",
-      [
-       "zscore",
-       [
-        "scale",
-        [
-         "trade_when",
-         "range",
-         "spread"
-        ],
-        240
-       ],
-       24
-      ],
-      120
-     ],
-     "side_mode": "follow",
-     "state_band": "active",
-     "session": "asia"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 3,
-   "losses": 1,
-   "sum_r": 0.8319,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 3,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 3,
-   "bar_offset_h": 0,
-   "modes": {
-    "TIME_EXIT_CONTINUATION": {
-     "episodes": 2,
-     "of": 3,
-     "share": 0.667,
-     "active": false
-    }
-   },
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "AUDCHF_lead_lag_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00014,
-   "identity": {
-    "clock": "external.AUDCHF.lead_lag.p=139810efc12c7d8a",
-    "symbol": "AUDCHF",
-    "family": "lead_lag",
-    "selector": "asia",
-    "params": {
-     "direction": "opposite",
-     "driver_symbol": "GBPNOK",
-     "hold_bars": 2,
-     "lag": 2,
-     "conditioner": "alt:fred_ust:y_DGS10_pct:gt:0.5",
-     "session": "asia",
-     "stop_atr": 1.0
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "AUDCHF_overnight_gap_decay_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00085,
-   "identity": {
-    "clock": "external.AUDCHF.overnight_gap_decay.p=036315af6f3a4b09",
-    "symbol": "AUDCHF",
-    "family": "overnight_gap_decay",
-    "selector": "asia",
-    "params": {
-     "representation": "price_only",
-     "session": "overlap",
-     "stop_atr": 1.0
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 3,
-   "losses": 0,
-   "sum_r": 0.5894,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 3,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 3,
-   "bar_offset_h": 0,
-   "modes": {
-    "TIME_EXIT_CONTINUATION": {
-     "episodes": 1,
-     "of": 3,
-     "share": 0.333,
-     "active": false
-    }
-   },
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "AUDCHF_rule_builder_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00049,
-   "identity": {
-    "clock": "external.AUDCHF.rule_builder.p=d94a05279599fd11",
-    "symbol": "AUDCHF",
-    "family": "rule_builder",
-    "selector": "asia",
-    "params": {
-     "entry_tree": [
-      "gt",
-      "spread",
-      0.1144
-     ],
-     "exit_tree": [
-      "not",
-      [
-       "gt",
-       "spread",
-       0.1144
-      ]
-     ],
-     "invert": false,
-     "atr_n": 14,
-     "stop_atr": 1.875,
-     "rr": 2.0,
-     "max_hold_bars": 8,
-     "expansion_mult": 0.0,
-     "add_every_r": 0.0,
-     "add_max": 0,
-     "add_frac": 0.0,
-     "filters": [],
-     "timeframe": "H1"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 1,
-   "losses": 0,
-   "sum_r": 0.0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 1,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {
-    "UNMEASURED: entry, stop, exit or times missing": 1
-   },
    "unmapped_modes": [],
    "minted": []
   },
@@ -1467,104 +1153,6 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "AUDJPY_carry_risk_off_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.001,
-   "identity": {
-    "clock": "external.AUDJPY@M5.carry_risk_off.p=81dc2cdec6f2d4fa",
-    "symbol": "AUDJPY",
-    "family": "carry_risk_off",
-    "selector": "asia",
-    "params": {
-     "hold_d": 5,
-     "mode": "harvest",
-     "risk_symbol": "US500",
-     "symbol": "EURUSD",
-     "timeframe": "M5",
-     "z_thr": 1.0
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "AUDJPY_ensemble_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00033,
-   "identity": {
-    "clock": "external.AUDJPY@M15.ensemble.p=1d47e7b5ec060ce6",
-    "symbol": "AUDJPY",
-    "family": "ensemble",
-    "selector": "asia",
-    "params": {
-     "hold_bars": 4,
-     "members": [
-      {
-       "family": "clock_transition",
-       "params": {
-        "hold_bars": 4,
-        "label": "broker_rollover",
-        "lead_bars": 1,
-        "mode": "into",
-        "side": -1,
-        "stamp_hour": 23
-       },
-       "symbol": "AUDJPY"
-      },
-      {
-       "family": "session_range_breakout",
-       "params": {
-        "lot": "auto_ramp",
-        "risk_frac": 0.0
-       },
-       "symbol": "AUDJPY"
-      }
-     ],
-     "regime": "month_end",
-     "threshold": 0.5,
-     "timeframe": "M15"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
   "AUDNZD.clock_transition.asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
    "books": [
     "fusion"
@@ -1604,46 +1192,6 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "AUDNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21": {
-   "books": [
-    "fusion"
-   ],
-   "frac": 0.013712,
-   "identity": {
-    "clock": "AUDNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21",
-    "symbol": "AUDNZD",
-    "family": "clock_transition",
-    "selector": "asia",
-    "params": {
-     "hold_bars": 2,
-     "label": "comex_settle",
-     "lead_bars": 2,
-     "mode": "out_of",
-     "session": "ny",
-     "side": -1,
-     "stamp_hour": 21
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "roster certificate",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "fusion": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
   "AUDNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_side=-1_stamp_hour=21": {
    "books": [
     "fusion"
@@ -1661,45 +1209,6 @@
      "mode": "out_of",
      "side": -1,
      "stamp_hour": 21
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "roster certificate",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "fusion": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "AUDNZD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23": {
-   "books": [
-    "fusion"
-   ],
-   "frac": 0.015504,
-   "identity": {
-    "clock": "AUDNZD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
-    "symbol": "AUDNZD",
-    "family": "clock_transition",
-    "selector": "asia",
-    "params": {
-     "hold_bars": 4,
-     "label": "broker_rollover",
-     "lead_bars": 1,
-     "mode": "into",
-     "side": -1,
-     "stamp_hour": 23
     },
     "direction": "LONG"
    },
@@ -1857,53 +1366,6 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "AUDNZD_exit_operated_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00205,
-   "identity": {
-    "clock": "external.AUDNZD.exit_operated.p=336be2abe491a8ba",
-    "symbol": "AUDNZD",
-    "family": "exit_operated",
-    "selector": "asia",
-    "params": {
-     "base_family": "overnight_gap_decay",
-     "base_params": {},
-     "exit_on_anchor_flip": false,
-     "expansion_mult": 1.25,
-     "timeframe": "H1"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 2,
-   "losses": 0,
-   "sum_r": 1.056,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 1,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 2,
-   "bar_offset_h": 0,
-   "modes": {
-    "RAN_PAST_TARGET": {
-     "episodes": 1,
-     "of": 1,
-     "share": 1.0,
-     "active": false
-    }
-   },
-   "unread": {
-    "UNMEASURED: entry, stop, exit or times missing": 1
-   },
-   "unmapped_modes": [],
-   "minted": []
-  },
   "AUDUSD.overnight_gap_decay.asia@M15#gap_atr=1.0_session=asia_ttl_bars=128": {
    "books": [
     "fusion"
@@ -1976,95 +1438,6 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "AUDUSD_mass_screen_clock_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00033,
-   "identity": {
-    "clock": "external.AUDUSD.mass_screen_clock.p=4b780fd3bf25eb69",
-    "symbol": "AUDUSD",
-    "family": "mass_screen_clock",
-    "selector": "asia",
-    "params": {
-     "atr_n": 20,
-     "cond_feat": "",
-     "cond_hi": 1e+300,
-     "cond_lo": -1e+300,
-     "direction": 1,
-     "feat": "",
-     "gv": 1,
-     "hold": 2,
-     "hour": 23,
-     "leader": "",
-     "op": "gt",
-     "stop_atr": 2.5,
-     "thr": 0.0,
-     "weekday": -1
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "AUDUSD_overnight_gap_decay_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00405,
-   "identity": {
-    "clock": "external.AUDUSD@M15.overnight_gap_decay.p=03ddf2cd7b18fea5",
-    "symbol": "AUDUSD",
-    "family": "overnight_gap_decay",
-    "selector": "asia",
-    "params": {
-     "selector": "asia",
-     "timeframe": "M15"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 1,
-   "losses": 0,
-   "sum_r": 0.75,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 1,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 1,
-   "bar_offset_h": 0,
-   "modes": {
-    "RAN_PAST_TARGET": {
-     "episodes": 1,
-     "of": 1,
-     "share": 1.0,
-     "active": false
-    }
-   },
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
   "BTCUSD.monday_gap.asia#regime=low_vol": {
    "books": [
     "fusion"
@@ -2112,6 +1485,125 @@
     "params": {
      "regime": "low_vol",
      "selector": "asia"
+    },
+    "direction": "LONG"
+   },
+   "identity_how": "roster certificate",
+   "trades": 0,
+   "losses": 0,
+   "sum_r": 0,
+   "missed": {
+    "fusion": {
+     "status": "MEASURED",
+     "traded_days": 0,
+     "missed_days": 0,
+     "missed": []
+    }
+   },
+   "episodes": 0,
+   "bar_offset_h": 0,
+   "modes": {},
+   "unread": {},
+   "unmapped_modes": [],
+   "minted": []
+  },
+  "CADCHF.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_session=afternoon_side=-1_stamp_hour=23": {
+   "books": [
+    "fusion"
+   ],
+   "frac": 0.018477,
+   "identity": {
+    "clock": "CADCHF.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_session=afternoon_side=-1_stamp_hour=23",
+    "symbol": "CADCHF",
+    "family": "clock_transition",
+    "selector": "asia",
+    "params": {
+     "hold_bars": 2,
+     "label": "broker_rollover",
+     "lead_bars": 1,
+     "mode": "into",
+     "session": "afternoon",
+     "side": -1,
+     "stamp_hour": 23
+    },
+    "direction": "LONG"
+   },
+   "identity_how": "roster certificate",
+   "trades": 0,
+   "losses": 0,
+   "sum_r": 0,
+   "missed": {
+    "fusion": {
+     "status": "MEASURED",
+     "traded_days": 0,
+     "missed_days": 0,
+     "missed": []
+    }
+   },
+   "episodes": 0,
+   "bar_offset_h": 0,
+   "modes": {},
+   "unread": {},
+   "unmapped_modes": [],
+   "minted": []
+  },
+  "CADCHF.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_session=ny_open_side=-1_stamp_hour=23": {
+   "books": [
+    "fusion"
+   ],
+   "frac": 0.03,
+   "identity": {
+    "clock": "CADCHF.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_session=ny_open_side=-1_stamp_hour=23",
+    "symbol": "CADCHF",
+    "family": "clock_transition",
+    "selector": "asia",
+    "params": {
+     "hold_bars": 2,
+     "label": "broker_rollover",
+     "lead_bars": 1,
+     "mode": "into",
+     "session": "ny_open",
+     "side": -1,
+     "stamp_hour": 23
+    },
+    "direction": "LONG"
+   },
+   "identity_how": "roster certificate",
+   "trades": 0,
+   "losses": 0,
+   "sum_r": 0,
+   "missed": {
+    "fusion": {
+     "status": "MEASURED",
+     "traded_days": 0,
+     "missed_days": 0,
+     "missed": []
+    }
+   },
+   "episodes": 0,
+   "bar_offset_h": 0,
+   "modes": {},
+   "unread": {},
+   "unmapped_modes": [],
+   "minted": []
+  },
+  "CADCHF.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23": {
+   "books": [
+    "fusion"
+   ],
+   "frac": 0.021203,
+   "identity": {
+    "clock": "CADCHF.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
+    "symbol": "CADCHF",
+    "family": "clock_transition",
+    "selector": "asia",
+    "params": {
+     "hold_bars": 2,
+     "label": "broker_rollover",
+     "lead_bars": 1,
+     "mode": "into",
+     "side": -1,
+     "stamp_hour": 23
     },
     "direction": "LONG"
    },
@@ -2215,6 +1707,46 @@
    "unmapped_modes": [],
    "minted": []
   },
+  "CADCHF.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1": {
+   "books": [
+    "fusion"
+   ],
+   "frac": 0.03,
+   "identity": {
+    "clock": "CADCHF.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+    "symbol": "CADCHF",
+    "family": "clock_transition",
+    "selector": "asia",
+    "params": {
+     "hold_bars": 32,
+     "label": "cme_fx_close",
+     "lead_bars": 2,
+     "mode": "into",
+     "session": "asia",
+     "stamp_hour": 1,
+     "timeframe": "M30"
+    },
+    "direction": "LONG"
+   },
+   "identity_how": "roster certificate",
+   "trades": 0,
+   "losses": 0,
+   "sum_r": 0,
+   "missed": {
+    "fusion": {
+     "status": "MEASURED",
+     "traded_days": 0,
+     "missed_days": 0,
+     "missed": []
+    }
+   },
+   "episodes": 0,
+   "bar_offset_h": 0,
+   "modes": {},
+   "unread": {},
+   "unmapped_modes": [],
+   "minted": []
+  },
   "CADCHF.clock_transition.asia@M30#hold_bars=4096_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
    "books": [
     "fusion"
@@ -2229,6 +1761,87 @@
      "hold_bars": 4096,
      "label": "cme_fx_close",
      "lead_bars": 1,
+     "mode": "into",
+     "session": "asia",
+     "stamp_hour": 1,
+     "timeframe": "M30"
+    },
+    "direction": "LONG"
+   },
+   "identity_how": "roster certificate",
+   "trades": 0,
+   "losses": 0,
+   "sum_r": 0,
+   "missed": {
+    "fusion": {
+     "status": "MEASURED",
+     "traded_days": 0,
+     "missed_days": 0,
+     "missed": []
+    }
+   },
+   "episodes": 0,
+   "bar_offset_h": 0,
+   "modes": {},
+   "unread": {},
+   "unmapped_modes": [],
+   "minted": []
+  },
+  "CADCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_side=1_stamp_hour=1": {
+   "books": [
+    "fusion"
+   ],
+   "frac": 0.021017,
+   "identity": {
+    "clock": "CADCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_side=1_stamp_hour=1",
+    "symbol": "CADCHF",
+    "family": "clock_transition",
+    "selector": "asia",
+    "params": {
+     "hold_bars": 4,
+     "label": "cme_fx_close",
+     "lead_bars": 2,
+     "mode": "into",
+     "session": "asia",
+     "side": 1,
+     "stamp_hour": 1,
+     "timeframe": "M30"
+    },
+    "direction": "LONG"
+   },
+   "identity_how": "roster certificate",
+   "trades": 0,
+   "losses": 0,
+   "sum_r": 0,
+   "missed": {
+    "fusion": {
+     "status": "MEASURED",
+     "traded_days": 0,
+     "missed_days": 0,
+     "missed": []
+    }
+   },
+   "episodes": 0,
+   "bar_offset_h": 0,
+   "modes": {},
+   "unread": {},
+   "unmapped_modes": [],
+   "minted": []
+  },
+  "CADCHF.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1": {
+   "books": [
+    "fusion"
+   ],
+   "frac": 0.011936,
+   "identity": {
+    "clock": "CADCHF.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+    "symbol": "CADCHF",
+    "family": "clock_transition",
+    "selector": "asia",
+    "params": {
+     "hold_bars": 64,
+     "label": "cme_fx_close",
+     "lead_bars": 2,
      "mode": "into",
      "session": "asia",
      "stamp_hour": 1,
@@ -2323,6 +1936,56 @@
      "side_mode": "fade",
      "stop_atr": 2.0,
      "timeframe": "M15"
+    },
+    "direction": "LONG"
+   },
+   "identity_how": "roster certificate",
+   "trades": 0,
+   "losses": 0,
+   "sum_r": 0,
+   "missed": {
+    "fusion": {
+     "status": "MEASURED",
+     "traded_days": 0,
+     "missed_days": 0,
+     "missed": []
+    }
+   },
+   "episodes": 0,
+   "bar_offset_h": 0,
+   "modes": {},
+   "unread": {},
+   "unmapped_modes": [],
+   "minted": []
+  },
+  "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
+   "books": [
+    "fusion"
+   ],
+   "frac": 0.02341,
+   "identity": {
+    "clock": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "symbol": "CADCHF",
+    "family": "formula",
+    "selector": "asia",
+    "params": {
+     "atr_n": 20,
+     "entry_z": 1.5,
+     "expr": [
+      "abs",
+      [
+       "std",
+       "spread",
+       3
+      ]
+     ],
+     "hold_bars": 2,
+     "norm": 240,
+     "rr": 1.5,
+     "session": "asia",
+     "side_mode": "follow",
+     "stop_atr": 2.0,
+     "timeframe": "M30"
     },
     "direction": "LONG"
    },
@@ -2537,6 +2200,54 @@
      "state_band": "active",
      "stop_atr": 2.0,
      "timeframe": "M30"
+    },
+    "direction": "LONG"
+   },
+   "identity_how": "roster certificate",
+   "trades": 0,
+   "losses": 0,
+   "sum_r": 0,
+   "missed": {
+    "fusion": {
+     "status": "MEASURED",
+     "traded_days": 0,
+     "missed_days": 0,
+     "missed": []
+    }
+   },
+   "episodes": 0,
+   "bar_offset_h": 0,
+   "modes": {},
+   "unread": {},
+   "unmapped_modes": [],
+   "minted": []
+  },
+  "CADCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=-1": {
+   "books": [
+    "fusion"
+   ],
+   "frac": 0.007272,
+   "identity": {
+    "clock": "CADCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=-1",
+    "symbol": "CADCHF",
+    "family": "mass_screen_clock",
+    "selector": "asia",
+    "params": {
+     "atr_n": 20,
+     "cond_feat": "",
+     "cond_hi": 1e+300,
+     "cond_lo": -1e+300,
+     "direction": -1,
+     "feat": "",
+     "gv": 1,
+     "hold": 1,
+     "hour": 22,
+     "leader": "",
+     "op": "gt",
+     "session": "ny_open",
+     "stop_atr": 2.5,
+     "thr": 0.0,
+     "weekday": -1
     },
     "direction": "LONG"
    },
@@ -2786,678 +2497,6 @@
    "sum_r": 0,
    "missed": {
     "fusion": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "CADCHF_carry_risk_off_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00099,
-   "identity": {
-    "clock": "external.CADCHF@M5.carry_risk_off.p=81dc2cdec6f2d4fa",
-    "symbol": "CADCHF",
-    "family": "carry_risk_off",
-    "selector": "asia",
-    "params": {
-     "hold_d": 5,
-     "mode": "harvest",
-     "risk_symbol": "US500",
-     "symbol": "EURUSD",
-     "timeframe": "M5",
-     "z_thr": 1.0,
-     "rr": 2.5
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "CADCHF_clock_transition_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00049,
-   "identity": {
-    "clock": "external.CADCHF.clock_transition.p=1433ce0fd805045f",
-    "symbol": "CADCHF",
-    "family": "clock_transition",
-    "selector": "asia",
-    "params": {
-     "hold_bars": 2,
-     "label": "cme_fx_close",
-     "lead_bars": 1,
-     "mode": "into",
-     "stamp_hour": 1,
-     "stop_atr": 1.0
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "CADCHF_ensemble_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.001,
-   "identity": {
-    "clock": "external.CADCHF@M30.ensemble.p=35bd1a2d996ec863",
-    "symbol": "CADCHF",
-    "family": "ensemble",
-    "selector": "asia",
-    "params": {
-     "members": [
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "mean",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 6,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=79c92792aa23d9bc",
-       "sharpe": 0.2116
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "sum",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 6,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=6056b1c689844a47",
-       "sharpe": 0.2116
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "decay",
-         "spread",
-         12
-        ],
-        "hold_bars": 2,
-        "norm": 240,
-        "rr": 1.5,
-        "side_mode": "follow",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=050f3252434ab473",
-       "sharpe": 0.2107
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "ts_backfill",
-          [
-           "mean",
-           "spread",
-           5
-          ],
-          2
-         ]
-        ],
-        "hold_bars": 2,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=e3afd8baf1c7003b",
-       "sharpe": 0.2012
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "mean",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 2,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=96077f66ef5330a3",
-       "sharpe": 0.2012
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "sum",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 2,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=02a130abf24c0b3a",
-       "sharpe": 0.2012
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "mean",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 3,
-        "norm": 240,
-        "rr": 1.5,
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=5706b4f8f132404a",
-       "sharpe": 0.1937
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "sum",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 3,
-        "norm": 240,
-        "rr": 1.5,
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=6e1609299a9f76e7",
-       "sharpe": 0.1937
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "mean",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 8,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=92874672324c0380",
-       "sharpe": 0.1932
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "sum",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 8,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=a53eedef818f3ca1",
-       "sharpe": 0.1932
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "ts_backfill",
-          [
-           "mean",
-           "spread",
-           5
-          ],
-          2
-         ]
-        ],
-        "hold_bars": 8,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=c13459f4f084e890",
-       "sharpe": 0.1932
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "ts_backfill",
-          [
-           "mean",
-           "spread",
-           5
-          ],
-          2
-         ]
-        ],
-        "hold_bars": 2,
-        "norm": 240,
-        "rr": 1.5,
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=30694ca7a22bf540",
-       "sharpe": 0.1909
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "mean",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 2,
-        "norm": 240,
-        "rr": 1.5,
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=3175a6097d785c81",
-       "sharpe": 0.1909
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "sum",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 2,
-        "norm": 240,
-        "rr": 1.5,
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=49a9a96547df0067",
-       "sharpe": 0.1909
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "mass_screen_clock",
-       "params": {
-        "atr_n": 20,
-        "cond_feat": "",
-        "cond_hi": 1e+300,
-        "cond_lo": -1e+300,
-        "direction": -1,
-        "feat": "",
-        "gv": 1,
-        "hold": 2,
-        "hour": 21,
-        "leader": "",
-        "op": "gt",
-        "stop_atr": 2.5,
-        "thr": 0.0,
-        "weekday": 0
-       },
-       "cell": "GBPCAD.mass_screen_clock.p=f0b3e02916f98b97",
-       "sharpe": 0.1833
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "mean",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 3,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=2d13954f8826c160",
-       "sharpe": 0.181
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "sum",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 3,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=9fa9e7c5c93564a0",
-       "sharpe": 0.181
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "ts_backfill",
-         [
-          "std",
-          "spread",
-          12
-         ],
-         3
-        ],
-        "hold_bars": 64,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "follow",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=984ac056d8cf0309",
-       "sharpe": 0.1751
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "ts_backfill",
-          [
-           "mean",
-           "spread",
-           5
-          ],
-          2
-         ]
-        ],
-        "hold_bars": 4,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=9c4c89ddfecd2512",
-       "sharpe": 0.1746
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "mean",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 4,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=f6beabd0b6869252",
-       "sharpe": 0.1746
-      },
-      {
-       "symbol": "GBPCAD",
-       "family": "formula",
-       "params": {
-        "atr_n": 20,
-        "entry_z": 1.5,
-        "expr": [
-         "neg",
-         [
-          "sum",
-          "spread",
-          5
-         ]
-        ],
-        "hold_bars": 4,
-        "norm": 240,
-        "rr": 1.5,
-        "session": "asia",
-        "side_mode": "fade",
-        "stop_atr": 2.0,
-        "timeframe": "H1"
-       },
-       "cell": "GBPCAD.formula.p=812150eb7e693724",
-       "sharpe": 0.1746
-      }
-     ],
-     "weights": [
-      0.055669,
-      0.055669,
-      0.044519,
-      0.044322,
-      0.044322,
-      0.044322,
-      0.057431,
-      0.057431,
-      0.046513,
-      0.046513,
-      0.046513,
-      0.044322,
-      0.044322,
-      0.044322,
-      0.018304,
-      0.057431,
-      0.057431,
-      0.042427,
-      0.049406,
-      0.049406,
-      0.049406
-     ],
-     "threshold": 0.5,
-     "hold_bars": 12,
-     "timeframe": "M30",
-     "session": "asia",
-     "stop_atr": 1.0
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
      "status": "MEASURED",
      "traded_days": 0,
      "missed_days": 0,
@@ -3960,46 +2999,6 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "CADJPY_clock_transition_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.001,
-   "identity": {
-    "clock": "external.CADJPY.clock_transition.p=2defe48a0461e548",
-    "symbol": "CADJPY",
-    "family": "clock_transition",
-    "selector": "asia",
-    "params": {
-     "hold_bars": 2,
-     "label": "broker_rollover",
-     "lead_bars": 1,
-     "mode": "into",
-     "side": -1,
-     "stamp_hour": 23,
-     "stop_atr": 1.0
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
   "CHFJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0": {
    "books": [
     "fusion"
@@ -4090,176 +3089,6 @@
    "sum_r": 0,
    "missed": {
     "fusion": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "CHFJPY_clock_transition_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00029,
-   "identity": {
-    "clock": "external.CHFJPY.clock_transition.p=52ee3c44bb880a72",
-    "symbol": "CHFJPY",
-    "family": "clock_transition",
-    "selector": "asia",
-    "params": {
-     "hold_bars": 8,
-     "label": "cme_fx_close",
-     "lead_bars": 1,
-     "mode": "into",
-     "regime": "high_vol",
-     "session": "ny_open",
-     "stamp_hour": 1,
-     "stop_atr": 1.0
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "CHFJPY_cross_asset_residual_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00024,
-   "identity": {
-    "clock": "external.CHFJPY.cross_asset_residual.p=a1468b1791e0afe3",
-    "symbol": "CHFJPY",
-    "family": "cross_asset_residual",
-    "selector": "asia",
-    "params": {
-     "beta_win": 240,
-     "entry_z": 3.0,
-     "factor_symbols": [
-      "USDCHF",
-      "USDJPY"
-     ],
-     "lookback": 240,
-     "session": "asia",
-     "side_mode": "revert",
-     "ttl_bars": 8
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "CHFJPY_entry_conditioned_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00046,
-   "identity": {
-    "clock": "external.CHFJPY@M30.entry_conditioned.p=6951d2c22b1294cc",
-    "symbol": "CHFJPY",
-    "family": "entry_conditioned",
-    "selector": "asia",
-    "params": {
-     "base_family": "clock_transition",
-     "base_params": {
-      "hold_bars": 32,
-      "label": "cme_fx_close",
-      "lead_bars": 1,
-      "mode": "into",
-      "session": "asia",
-      "stamp_hour": 1
-     },
-     "cond_lookback_d": 5,
-     "cond_sign": -1,
-     "cond_symbol": "USDJPY",
-     "regime": "high_vol",
-     "symbol": "GBPJPY",
-     "timeframe": "M30"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 2,
-   "losses": 1,
-   "sum_r": 0.0442,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 2,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 2,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "CHFJPY_overnight_gap_decay_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00134,
-   "identity": {
-    "clock": "external.CHFJPY@M15.overnight_gap_decay.p=46224cabbf512600",
-    "symbol": "CHFJPY",
-    "family": "overnight_gap_decay",
-    "selector": "asia",
-    "params": {
-     "representation": "seasonality",
-     "conditioner": "alt:cz_season_CHFJPY:season_pct:gt:0.5",
-     "timeframe": "M15",
-     "session": "asia",
-     "regime": "low_vol"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
      "status": "MEASURED",
      "traded_days": 0,
      "missed_days": 0,
@@ -4513,49 +3342,6 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "EURCAD_cross_asset_residual_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.0006,
-   "identity": {
-    "clock": "external.EURCAD@M15.cross_asset_residual.p=132361e67b6ffbe7",
-    "symbol": "EURCAD",
-    "family": "cross_asset_residual",
-    "selector": "asia",
-    "params": {
-     "beta_win": 240,
-     "entry_z": 2.0,
-     "factor_symbols": [
-      "USDX"
-     ],
-     "lookback": 240,
-     "session": "asia",
-     "side_mode": "revert",
-     "timeframe": "M15",
-     "ttl_bars": 144
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 1,
-   "losses": 0,
-   "sum_r": 1.2183,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 1,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 1,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
   "EURCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1": {
    "books": [
     "fusion"
@@ -4674,13 +3460,13 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
+  "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
    "books": [
     "fusion"
    ],
-   "frac": 0.010888,
+   "frac": 0.03,
    "identity": {
-    "clock": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+    "clock": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
     "symbol": "EURCHF",
     "family": "formula",
     "selector": "asia",
@@ -4689,16 +3475,13 @@
      "entry_z": 1.5,
      "expr": [
       "delay",
-      [
-       "decay",
-       "spread",
-       3
-      ],
+      "spread",
       3
      ],
-     "hold_bars": 32,
+     "hold_bars": 4,
      "norm": 240,
      "rr": 1.5,
+     "session": "asia",
      "side_mode": "follow",
      "stop_atr": 2.0,
      "timeframe": "M15"
@@ -4775,13 +3558,13 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
+  "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
    "books": [
     "fusion"
    ],
-   "frac": 0.017601,
+   "frac": 0.03,
    "identity": {
-    "clock": "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+    "clock": "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
     "symbol": "EURCHF",
     "family": "formula",
     "selector": "asia",
@@ -4797,63 +3580,10 @@
         "spread",
         3
        ],
-       3
-      ]
-     ],
-     "hold_bars": 2,
-     "norm": 240,
-     "rr": 1.5,
-     "side_mode": "fade",
-     "stop_atr": 2.0,
-     "timeframe": "M30"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "roster certificate",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "fusion": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-   "books": [
-    "fusion"
-   ],
-   "frac": 0.001961,
-   "identity": {
-    "clock": "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "symbol": "EURCHF",
-    "family": "formula",
-    "selector": "asia",
-    "params": {
-     "atr_n": 20,
-     "entry_z": 1.5,
-     "expr": [
-      "neg",
-      [
-       "ts_backfill",
-       [
-        "mean",
-        "spread",
-        5
-       ],
        2
       ]
      ],
-     "hold_bars": 4,
+     "hold_bars": 2,
      "norm": 240,
      "rr": 1.5,
      "side_mode": "fade",
@@ -5004,87 +3734,58 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "EURCHF_monday_gap_asia": {
+  "EURCHF_mass_screen_cond_asia": {
    "books": [
     "ftmo"
    ],
-   "frac": 0.00406,
+   "frac": 0.001,
    "identity": {
-    "clock": "external.EURCHF.monday_gap.p=d2e8468a1463ec76",
+    "clock": "external.EURCHF.mass_screen_cond.p=718023ba02486189",
     "symbol": "EURCHF",
-    "family": "monday_gap",
+    "family": "mass_screen_cond",
     "selector": "asia",
     "params": {
-     "atr_n": 14,
-     "min_gap_atr": 0.25,
-     "mode": "fade",
-     "rr": 1.995,
+     "atr_n": 20,
+     "cond_feat": "hour",
+     "cond_hi": 8.0,
+     "cond_lo": 0.0,
+     "direction": 1,
+     "feat": "ret_1",
+     "gv": 1,
+     "hold": 2,
+     "hour": -1,
+     "leader": "",
+     "op": "lt",
      "session": "asia",
-     "ttl_bars": 4
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 2,
-   "losses": 1,
-   "sum_r": 0.4557,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 2,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 2,
-   "bar_offset_h": 0,
-   "modes": {
-    "TIME_EXIT_CONTINUATION": {
-     "episodes": 1,
-     "of": 2,
-     "share": 0.5,
-     "active": false
-    }
-   },
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "EURCHF_overnight_gap_decay_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.001003,
-   "identity": {
-    "clock": "external.EURCHF.overnight_gap_decay.p=32364e878d216910",
-    "symbol": "EURCHF",
-    "family": "overnight_gap_decay",
-    "selector": "asia",
-    "params": {
-     "gap_atr": 1.0,
-     "session": "asia",
-     "ttl_bars": 64
+     "stop_atr": 1.875,
+     "thr": -1.06971,
+     "weekday": -1
     },
     "direction": "LONG"
    },
    "identity_how": "allocator spec",
    "trades": 1,
-   "losses": 0,
-   "sum_r": 0.0078,
+   "losses": 1,
+   "sum_r": -0.6037,
    "missed": {
     "ftmo": {
      "status": "MEASURED",
-     "traded_days": 0,
+     "traded_days": 1,
      "missed_days": 0,
      "missed": []
     }
    },
    "episodes": 1,
    "bar_offset_h": 0,
-   "modes": {},
-   "unread": {
-    "UNMEASURED: entry, stop, exit or times missing": 1
+   "modes": {
+    "TIME_EXIT_CONTINUATION": {
+     "episodes": 1,
+     "of": 1,
+     "share": 1.0,
+     "active": false
+    }
    },
+   "unread": {},
    "unmapped_modes": [],
    "minted": []
   },
@@ -5309,247 +4010,6 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "EURGBP_clock_transition_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.001,
-   "identity": {
-    "clock": "external.EURGBP.clock_transition.p=be9d183e037b3637",
-    "symbol": "EURGBP",
-    "family": "clock_transition",
-    "selector": "asia",
-    "params": {
-     "hold_bars": 16,
-     "label": "cme_fx_close",
-     "lead_bars": 1,
-     "mode": "into",
-     "session": "asia",
-     "stamp_hour": 1,
-     "stop_atr": 1.0
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "EURGBP_entry_conditioned_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00121,
-   "identity": {
-    "clock": "external.EURGBP@M30.entry_conditioned.p=064e53bc746903a8",
-    "symbol": "EURGBP",
-    "family": "entry_conditioned",
-    "selector": "asia",
-    "params": {
-     "base_family": "clock_transition",
-     "base_params": {
-      "hold_bars": 32,
-      "label": "cme_fx_close",
-      "lead_bars": 1,
-      "mode": "into",
-      "session": "asia",
-      "stamp_hour": 1
-     },
-     "dows": [
-      0
-     ],
-     "symbol": "GBPJPY",
-     "timeframe": "M30"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "EURGBP_joint_genome_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00268,
-   "identity": {
-    "clock": "external.EURGBP@M30.joint_genome.p=1b4c5250e0d35db8",
-    "symbol": "EURGBP",
-    "family": "joint_genome",
-    "selector": "asia",
-    "params": {
-     "base_family": "formula",
-     "atr_n": 20,
-     "entry_z": 1.5,
-     "expr": [
-      "abs",
-      [
-       "std",
-       [
-        "decay",
-        "spread",
-        2
-       ],
-       3
-      ]
-     ],
-     "hold_bars": 2,
-     "norm": 240,
-     "rr": 1.5,
-     "side_mode": "follow",
-     "stop_atr": 2.0,
-     "state_band": "active",
-     "session": "asia",
-     "timeframe": "M30"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 7,
-   "losses": 2,
-   "sum_r": 2.8137,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 5,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 7,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {
-    "UNMEASURED: entry, stop, exit or times missing": 2,
-    "UNMEASURED: no bars inside the trade": 2
-   },
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "EURGBP_mass_screen_cond_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00057,
-   "identity": {
-    "clock": "external.EURGBP@M15.mass_screen_cond.p=0feacb490ae006e9",
-    "symbol": "EURGBP",
-    "family": "mass_screen_cond",
-    "selector": "asia",
-    "params": {
-     "atr_n": 20,
-     "cond_feat": "hour",
-     "cond_hi": 8.0,
-     "cond_lo": 0.0,
-     "direction": 1,
-     "feat": "ret_2",
-     "gv": 1,
-     "hold": 8,
-     "hour": -1,
-     "leader": "",
-     "op": "lt",
-     "stop_atr": 3.325,
-     "thr": -1.56257,
-     "timeframe": "M15",
-     "weekday": -1
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 4,
-   "losses": 2,
-   "sum_r": 0.6722,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 4,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 4,
-   "bar_offset_h": 0,
-   "modes": {
-    "TIME_EXIT_CONTINUATION": {
-     "episodes": 2,
-     "of": 3,
-     "share": 0.667,
-     "active": false
-    }
-   },
-   "unread": {
-    "UNMEASURED: no bars inside the trade": 1
-   },
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "EURGBP_triangle_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.001,
-   "identity": {
-    "clock": "external.EURGBP.triangle.p=13740a732bcd07fb",
-    "symbol": "EURGBP",
-    "family": "triangle",
-    "selector": "asia",
-    "params": {
-     "leg_b_symbol": "EURUSD",
-     "leg_c_symbol": "GBPUSD",
-     "sign_b": 1,
-     "sign_c": -1,
-     "conditioner": "alt:cot_eurgbp_x:legacy_noncomm_net_oi_pct:gt:0.5"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
   "EURJPY.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23": {
    "books": [
     "fusion"
@@ -5576,48 +4036,6 @@
    "sum_r": 0,
    "missed": {
     "fusion": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "EURJPY_clock_transition_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00016,
-   "identity": {
-    "clock": "external.EURJPY.clock_transition.p=b850413bda893ab5",
-    "symbol": "EURJPY",
-    "family": "clock_transition",
-    "selector": "asia",
-    "params": {
-     "conditioner": "alt:ks_bis_policy_rates__policy_rate_JP:chg_z:gt:0",
-     "hold_bars": 8,
-     "label": "broker_rollover",
-     "lead_bars": 1,
-     "mode": "into",
-     "regime": "month_end",
-     "side": -1,
-     "stamp_hour": 23,
-     "stop_atr": 1.0
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
      "status": "MEASURED",
      "traded_days": 0,
      "missed_days": 0,
@@ -5707,92 +4125,6 @@
    "sum_r": 0,
    "missed": {
     "fusion": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "EURUSD_mass_screen_clock_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00016,
-   "identity": {
-    "clock": "external.EURUSD.mass_screen_clock.p=a24b305f334d7189",
-    "symbol": "EURUSD",
-    "family": "mass_screen_clock",
-    "selector": "asia",
-    "params": {
-     "atr_n": 20,
-     "cond_hi": 1e+300,
-     "cond_lo": -1e+300,
-     "conditioner": "alt:ks_bis_policy_rates__policy_rate_AU:chg_z:gt:0",
-     "direction": 1,
-     "feat": "",
-     "gv": 1,
-     "hold": 2,
-     "hour": 23,
-     "op": "gt",
-     "stop_atr": 2.5,
-     "thr": 0.0,
-     "weekday": -1
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "EURUSD_overnight_gap_decay_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00252,
-   "identity": {
-    "clock": "external.EURUSD@M15.overnight_gap_decay.p=6414185919373583",
-    "symbol": "EURUSD",
-    "family": "overnight_gap_decay",
-    "selector": "asia",
-    "params": {
-     "atr_n": 14,
-     "gap_atr": 1.0,
-     "rr": 1.5,
-     "session": "asia",
-     "stop_atr": 1.8,
-     "timeframe": "M15",
-     "ttl_bars": 10
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
      "status": "MEASURED",
      "traded_days": 0,
      "missed_days": 0,
@@ -5990,127 +4322,6 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "GBPAUD_mass_screen_clock_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.0004,
-   "identity": {
-    "clock": "external.GBPAUD.mass_screen_clock.p=1e46639384b544d2",
-    "symbol": "GBPAUD",
-    "family": "mass_screen_clock",
-    "selector": "asia",
-    "params": {
-     "atr_n": 20,
-     "cond_feat": "",
-     "cond_hi": 1e+300,
-     "cond_lo": -1e+300,
-     "direction": -1,
-     "feat": "",
-     "gv": 1,
-     "hold": 2,
-     "hour": 21,
-     "leader": "",
-     "op": "gt",
-     "session": "afternoon",
-     "stop_atr": 1.875,
-     "thr": 0.0,
-     "weekday": 1
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "GBPAUD_monday_gap_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 7e-05,
-   "identity": {
-    "clock": "external.GBPAUD@H4.monday_gap.p=f3291274c8df49b6",
-    "symbol": "GBPAUD",
-    "family": "monday_gap",
-    "selector": "asia",
-    "params": {
-     "representation": "cross_asset",
-     "timeframe": "H4",
-     "conditioner": "alt:xfer_spx_vix_levmoney:x_pct:gt:0.5"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "GBPAUD_session_range_breakout_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00016,
-   "identity": {
-    "clock": "external.GBPAUD.session_range_breakout.p=143c3fcf31eab37b",
-    "symbol": "GBPAUD",
-    "family": "session_range_breakout",
-    "selector": "asia",
-    "params": {
-     "rr": 1.5,
-     "wait_bars": 12,
-     "range_start": 7,
-     "session": "asia"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
   "GBPCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
    "books": [
     "fusion"
@@ -6204,68 +4415,28 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "GBPCAD_overnight_gap_decay_asia": {
+  "GBPCAD_turn_of_month_asia": {
    "books": [
     "ftmo"
    ],
-   "frac": 0.00318,
+   "frac": 0.001,
    "identity": {
-    "clock": "external.GBPCAD.overnight_gap_decay.p=138ffe029df141b1",
+    "clock": "external.GBPCAD@M15.turn_of_month.p=dd57d3a4a1855f7a",
     "symbol": "GBPCAD",
-    "family": "overnight_gap_decay",
+    "family": "turn_of_month",
     "selector": "asia",
     "params": {
-     "representation": "macro",
-     "conditioner": "alt:cot_msci_eafe:legacy_comm_net_oi_pct:gt:0.75",
+     "timeframe": "M15",
      "session": "asia"
     },
     "direction": "LONG"
    },
    "identity_how": "allocator spec",
-   "trades": 4,
-   "losses": 0,
-   "sum_r": 0.6998,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 4,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 4,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "GBPCHF.carry_risk_off.asia@M5#hold_d=5_mode=harvest_risk_symbol=US500_symbol=EURUSD_z_thr=1.0": {
-   "books": [
-    "fusion"
-   ],
-   "frac": 0.008871,
-   "identity": {
-    "clock": "GBPCHF.carry_risk_off.asia@M5#hold_d=5_mode=harvest_risk_symbol=US500_symbol=EURUSD_z_thr=1.0",
-    "symbol": "GBPCHF",
-    "family": "carry_risk_off",
-    "selector": "asia",
-    "params": {
-     "hold_d": 5,
-     "mode": "harvest",
-     "risk_symbol": "US500",
-     "symbol": "EURUSD",
-     "timeframe": "M5",
-     "z_thr": 1.0
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "roster certificate",
    "trades": 0,
    "losses": 0,
    "sum_r": 0,
    "missed": {
-    "fusion": {
+    "ftmo": {
      "status": "MEASURED",
      "traded_days": 0,
      "missed_days": 0,
@@ -6506,6 +4677,65 @@
    "unmapped_modes": [],
    "minted": []
   },
+  "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0": {
+   "books": [
+    "fusion"
+   ],
+   "frac": 0.014778,
+   "identity": {
+    "clock": "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
+    "symbol": "GBPCHF",
+    "family": "formula",
+    "selector": "asia",
+    "params": {
+     "atr_n": 20,
+     "entry_z": 1.5,
+     "expr": [
+      "ts_backfill",
+      [
+       "min2",
+       [
+        "max",
+        "spread",
+        12
+       ],
+       [
+        "delta",
+        "spread",
+        2
+       ]
+      ],
+      3
+     ],
+     "hold_bars": 2,
+     "norm": 240,
+     "rr": 1.5,
+     "session": "afternoon",
+     "side_mode": "follow",
+     "stop_atr": 2.0,
+     "timeframe": "M30"
+    },
+    "direction": "LONG"
+   },
+   "identity_how": "roster certificate",
+   "trades": 0,
+   "losses": 0,
+   "sum_r": 0,
+   "missed": {
+    "fusion": {
+     "status": "MEASURED",
+     "traded_days": 0,
+     "missed_days": 0,
+     "missed": []
+    }
+   },
+   "episodes": 0,
+   "bar_offset_h": 0,
+   "modes": {},
+   "unread": {},
+   "unmapped_modes": [],
+   "minted": []
+  },
   "GBPCHF.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active": {
    "books": [
     "fusion"
@@ -6672,169 +4902,6 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "GBPCHF_carry_risk_off_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00132,
-   "identity": {
-    "clock": "external.GBPCHF@M5.carry_risk_off.p=81dc2cdec6f2d4fa",
-    "symbol": "GBPCHF",
-    "family": "carry_risk_off",
-    "selector": "asia",
-    "params": {
-     "hold_d": 5,
-     "mode": "harvest",
-     "risk_symbol": "US500",
-     "symbol": "EURUSD",
-     "timeframe": "M5",
-     "z_thr": 1.0,
-     "rr": 2.5
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "GBPCHF_clock_transition_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00033,
-   "identity": {
-    "clock": "external.GBPCHF.clock_transition.p=18775642cc9da651",
-    "symbol": "GBPCHF",
-    "family": "clock_transition",
-    "selector": "asia",
-    "params": {
-     "hold_bars": 512,
-     "label": "cme_fx_close",
-     "lead_bars": 1,
-     "mode": "into",
-     "regime": "high_vol",
-     "session": "asia",
-     "stamp_hour": 1,
-     "stop_atr": 1.0
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "GBPCHF_entry_conditioned_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.0019,
-   "identity": {
-    "clock": "external.GBPCHF.entry_conditioned.p=47d96d40950a96ba",
-    "symbol": "GBPCHF",
-    "family": "entry_conditioned",
-    "selector": "asia",
-    "params": {
-     "base_family": "overnight_gap_decay",
-     "cond_lookback_d": 5,
-     "cond_sign": -1,
-     "cond_symbol": "USDJPY",
-     "symbol": "CHFDKK"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "GBPCHF_overnight_gap_decay_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00195,
-   "identity": {
-    "clock": "external.GBPCHF.overnight_gap_decay.p=05b747a1b8de2f64",
-    "symbol": "GBPCHF",
-    "family": "overnight_gap_decay",
-    "selector": "asia",
-    "params": {
-     "conditioner": "alt:bis_rdiff_gbpchf:diff_pct:gt:0.5",
-     "session": "asia",
-     "regime": "low_vol",
-     "stop_atr": 1.0
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 1,
-   "losses": 0,
-   "sum_r": 0.0529,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 1,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 1,
-   "bar_offset_h": 0,
-   "modes": {
-    "TIME_EXIT_CONTINUATION": {
-     "episodes": 1,
-     "of": 1,
-     "share": 1.0,
-     "active": false
-    }
-   },
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
   "GBPJPY.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1": {
    "books": [
     "fusion"
@@ -6891,6 +4958,57 @@
      "mode": "into",
      "session": "london_am",
      "stamp_hour": 1,
+     "timeframe": "M15"
+    },
+    "direction": "LONG"
+   },
+   "identity_how": "roster certificate",
+   "trades": 0,
+   "losses": 0,
+   "sum_r": 0,
+   "missed": {
+    "fusion": {
+     "status": "MEASURED",
+     "traded_days": 0,
+     "missed_days": 0,
+     "missed": []
+    }
+   },
+   "episodes": 0,
+   "bar_offset_h": 0,
+   "modes": {},
+   "unread": {},
+   "unmapped_modes": [],
+   "minted": []
+  },
+  "GBPJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
+   "books": [
+    "fusion"
+   ],
+   "frac": 0.003301,
+   "identity": {
+    "clock": "GBPJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "symbol": "GBPJPY",
+    "family": "formula",
+    "selector": "asia",
+    "params": {
+     "atr_n": 20,
+     "entry_z": 1.5,
+     "expr": [
+      "max",
+      [
+       "decay",
+       "spread",
+       3
+      ],
+      3
+     ],
+     "hold_bars": 4,
+     "norm": 240,
+     "rr": 1.5,
+     "session": "asia",
+     "side_mode": "follow",
+     "stop_atr": 2.0,
      "timeframe": "M15"
     },
     "direction": "LONG"
@@ -7238,166 +5356,11 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "GBPNZD_formula_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00082,
-   "identity": {
-    "clock": "external.GBPNZD.formula.p=2461881cdce428cf",
-    "symbol": "GBPNZD",
-    "family": "formula",
-    "selector": "asia",
-    "params": {
-     "atr_n": 20,
-     "entry_z": 1.5,
-     "expr": [
-      "neg",
-      [
-       "ts_backfill",
-       [
-        "ts_backfill",
-        "spread",
-        3
-       ],
-       3
-      ]
-     ],
-     "hold_bars": 1,
-     "norm": 240,
-     "rr": 1.5,
-     "session": "asia",
-     "side_mode": "fade",
-     "stop_atr": 1.5
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 4,
-   "losses": 3,
-   "sum_r": -0.2475,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 3,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 4,
-   "bar_offset_h": 0,
-   "modes": {
-    "TIME_EXIT_CONTINUATION": {
-     "episodes": 2,
-     "of": 4,
-     "share": 0.5,
-     "active": false
-    }
-   },
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "GBPUSD_mass_screen_clock_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00024,
-   "identity": {
-    "clock": "external.GBPUSD.mass_screen_clock.p=51120deeae09413d",
-    "symbol": "GBPUSD",
-    "family": "mass_screen_clock",
-    "selector": "asia",
-    "params": {
-     "atr_n": 20,
-     "cond_hi": 1e+300,
-     "cond_lo": -1e+300,
-     "conditioner": "alt:ks_oecd_cli_bci__cli_AUS:chg_z:gt:0",
-     "direction": 1,
-     "feat": "",
-     "gv": 1,
-     "hold": 2,
-     "hour": 23,
-     "op": "gt",
-     "regime": "high_vol",
-     "stop_atr": 2.5,
-     "thr": 0.0,
-     "weekday": -1
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "NAS100_mass_screen_lead_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00135,
-   "identity": {
-    "clock": "external.NAS100@M5.mass_screen_lead.p=4a8d4e793e45f009",
-    "symbol": "NAS100",
-    "family": "mass_screen_lead",
-    "selector": "asia",
-    "params": {
-     "atr_n": 20,
-     "cond_feat": "",
-     "cond_hi": 1e+300,
-     "cond_lo": -1e+300,
-     "direction": 1,
-     "feat": "lead_ret_1",
-     "gv": 1,
-     "hold": 24,
-     "hour": -1,
-     "leader": "GER40",
-     "op": "gt",
-     "stop_atr": 2.5,
-     "thr": 0.767606,
-     "timeframe": "M5",
-     "weekday": -1
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
   "NZDCAD.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23": {
    "books": [
     "fusion"
    ],
-   "frac": 0.02767,
+   "frac": 0.003165,
    "identity": {
     "clock": "NZDCAD.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
     "symbol": "NZDCAD",
@@ -7451,84 +5414,6 @@
      "session": "afternoon",
      "stamp_hour": 1,
      "timeframe": "M15"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "roster certificate",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "fusion": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "NZDCAD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
-   "books": [
-    "fusion"
-   ],
-   "frac": 0.007133,
-   "identity": {
-    "clock": "NZDCAD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-    "symbol": "NZDCAD",
-    "family": "clock_transition",
-    "selector": "asia",
-    "params": {
-     "hold_bars": 1,
-     "label": "cme_fx_close",
-     "lead_bars": 1,
-     "mode": "into",
-     "stamp_hour": 1,
-     "timeframe": "M30"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "roster certificate",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "fusion": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "NZDCAD.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
-   "books": [
-    "fusion"
-   ],
-   "frac": 0.00284,
-   "identity": {
-    "clock": "NZDCAD.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-    "symbol": "NZDCAD",
-    "family": "clock_transition",
-    "selector": "asia",
-    "params": {
-     "hold_bars": 512,
-     "label": "cme_fx_close",
-     "lead_bars": 1,
-     "mode": "into",
-     "stamp_hour": 1,
-     "timeframe": "M30"
     },
     "direction": "LONG"
    },
@@ -7646,84 +5531,6 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "NZDCAD_clock_transition_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00033,
-   "identity": {
-    "clock": "external.NZDCAD.clock_transition.p=01927c8af8edef0e",
-    "symbol": "NZDCAD",
-    "family": "clock_transition",
-    "selector": "asia",
-    "params": {
-     "hold_bars": 32,
-     "label": "cme_fx_close",
-     "lead_bars": 1,
-     "mode": "into",
-     "session": "asia",
-     "stamp_hour": 1
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "NZDCAD_entry_conditioned_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00016,
-   "identity": {
-    "clock": "external.NZDCAD.entry_conditioned.p=083d502cb8e322b0",
-    "symbol": "NZDCAD",
-    "family": "entry_conditioned",
-    "selector": "asia",
-    "params": {
-     "base_family": "overnight_gap_decay",
-     "cond_lookback_d": 5,
-     "cond_sign": -1,
-     "cond_symbol": "USDJPY",
-     "session": "asia",
-     "symbol": "GBPZAR"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
   "NZDCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=afternoon_stamp_hour=1": {
    "books": [
     "fusion"
@@ -7803,200 +5610,6 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
-   "books": [
-    "fusion"
-   ],
-   "frac": 0.001966,
-   "identity": {
-    "clock": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "symbol": "NZDCHF",
-    "family": "formula",
-    "selector": "asia",
-    "params": {
-     "atr_n": 20,
-     "entry_z": 1.5,
-     "expr": [
-      "abs",
-      "spread"
-     ],
-     "hold_bars": 2,
-     "norm": 240,
-     "rr": 1.5,
-     "session": "asia",
-     "side_mode": "follow",
-     "stop_atr": 2.0
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "roster certificate",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "fusion": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
-   "books": [
-    "fusion"
-   ],
-   "frac": 0.001471,
-   "identity": {
-    "clock": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-    "symbol": "NZDCHF",
-    "family": "formula",
-    "selector": "asia",
-    "params": {
-     "atr_n": 20,
-     "entry_z": 1.5,
-     "expr": [
-      "abs",
-      [
-       "std",
-       [
-        "decay",
-        "spread",
-        3
-       ],
-       2
-      ]
-     ],
-     "hold_bars": 2,
-     "norm": 240,
-     "rr": 1.5,
-     "side_mode": "follow",
-     "stop_atr": 2.0
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "roster certificate",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "fusion": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['abs', 'spread']]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
-   "books": [
-    "fusion"
-   ],
-   "frac": 2.3e-05,
-   "identity": {
-    "clock": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['abs', 'spread']]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-    "symbol": "NZDCHF",
-    "family": "formula",
-    "selector": "asia",
-    "params": {
-     "atr_n": 20,
-     "entry_z": 1.5,
-     "expr": [
-      "neg",
-      [
-       "abs",
-       "spread"
-      ]
-     ],
-     "hold_bars": 1,
-     "norm": 240,
-     "rr": 1.5,
-     "side_mode": "fade",
-     "stop_atr": 2.0
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "roster certificate",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "fusion": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
-   "books": [
-    "fusion"
-   ],
-   "frac": 0.028654,
-   "identity": {
-    "clock": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-    "symbol": "NZDCHF",
-    "family": "formula",
-    "selector": "asia",
-    "params": {
-     "atr_n": 20,
-     "entry_z": 1.5,
-     "expr": [
-      "abs",
-      [
-       "mean",
-       "spread",
-       5
-      ]
-     ],
-     "hold_bars": 2,
-     "norm": 240,
-     "rr": 1.5,
-     "session": "asia",
-     "side_mode": "follow",
-     "stop_atr": 2.0,
-     "timeframe": "M30"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "roster certificate",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "fusion": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
    "books": [
     "fusion"
@@ -8044,113 +5657,13 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
+  "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
    "books": [
     "fusion"
    ],
-   "frac": 0.000291,
+   "frac": 0.03,
    "identity": {
-    "clock": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-    "symbol": "NZDCHF",
-    "family": "formula",
-    "selector": "asia",
-    "params": {
-     "atr_n": 20,
-     "entry_z": 1.5,
-     "expr": [
-      "neg",
-      [
-       "mean",
-       "spread",
-       5
-      ]
-     ],
-     "hold_bars": 2,
-     "norm": 240,
-     "rr": 1.5,
-     "session": "asia",
-     "side_mode": "fade",
-     "stop_atr": 2.0,
-     "timeframe": "M30"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "roster certificate",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "fusion": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0": {
-   "books": [
-    "fusion"
-   ],
-   "frac": 0.012986,
-   "identity": {
-    "clock": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0",
-    "symbol": "NZDCHF",
-    "family": "formula",
-    "selector": "asia",
-    "params": {
-     "atr_n": 20,
-     "entry_z": 1.5,
-     "expr": [
-      "neg",
-      [
-       "mean",
-       "spread",
-       5
-      ]
-     ],
-     "hold_bars": 8,
-     "norm": 240,
-     "rr": 1.5,
-     "session": "london_am",
-     "side_mode": "fade",
-     "stop_atr": 2.0,
-     "timeframe": "M30"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "roster certificate",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "fusion": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
-   "books": [
-    "fusion"
-   ],
-   "frac": 0.006168,
-   "identity": {
-    "clock": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "clock": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
     "symbol": "NZDCHF",
     "family": "formula",
     "selector": "asia",
@@ -8165,7 +5678,7 @@
        5
       ]
      ],
-     "hold_bars": 2,
+     "hold_bars": 3,
      "norm": 240,
      "rr": 1.5,
      "session": "asia",
@@ -8194,13 +5707,13 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
+  "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
    "books": [
     "fusion"
    ],
-   "frac": 0.03,
+   "frac": 0.004974,
    "identity": {
-    "clock": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "clock": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
     "symbol": "NZDCHF",
     "family": "formula",
     "selector": "asia",
@@ -8208,22 +5721,22 @@
      "atr_n": 20,
      "entry_z": 1.5,
      "expr": [
-      "neg",
+      "zscore",
       [
        "ts_backfill",
        [
-        "mean",
+        "decay",
         "spread",
-        5
+        3
        ],
-       2
-      ]
+       3
+      ],
+      48
      ],
      "hold_bars": 2,
      "norm": 240,
      "rr": 1.5,
-     "session": "asia",
-     "side_mode": "fade",
+     "side_mode": "follow",
      "stop_atr": 2.0,
      "timeframe": "M30"
     },
@@ -8326,46 +5839,6 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "NZDCHF_clock_transition_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00089,
-   "identity": {
-    "clock": "external.NZDCHF.clock_transition.p=01927c8af8edef0e",
-    "symbol": "NZDCHF",
-    "family": "clock_transition",
-    "selector": "asia",
-    "params": {
-     "hold_bars": 32,
-     "label": "cme_fx_close",
-     "lead_bars": 1,
-     "mode": "into",
-     "session": "asia",
-     "stamp_hour": 1,
-     "stop_atr": 1.0
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
   "NZDJPY.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1": {
    "books": [
     "fusion"
@@ -8420,6 +5893,46 @@
      "hold_bars": 4,
      "label": "cme_fx_close",
      "lead_bars": 1,
+     "mode": "into",
+     "session": "asia",
+     "stamp_hour": 1,
+     "timeframe": "M30"
+    },
+    "direction": "LONG"
+   },
+   "identity_how": "roster certificate",
+   "trades": 0,
+   "losses": 0,
+   "sum_r": 0,
+   "missed": {
+    "fusion": {
+     "status": "MEASURED",
+     "traded_days": 0,
+     "missed_days": 0,
+     "missed": []
+    }
+   },
+   "episodes": 0,
+   "bar_offset_h": 0,
+   "modes": {},
+   "unread": {},
+   "unmapped_modes": [],
+   "minted": []
+  },
+  "NZDJPY.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1": {
+   "books": [
+    "fusion"
+   ],
+   "frac": 0.03,
+   "identity": {
+    "clock": "NZDJPY.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+    "symbol": "NZDJPY",
+    "family": "clock_transition",
+    "selector": "asia",
+    "params": {
+     "hold_bars": 64,
+     "label": "cme_fx_close",
+     "lead_bars": 2,
      "mode": "into",
      "session": "asia",
      "stamp_hour": 1,
@@ -8629,102 +6142,6 @@
    "unmapped_modes": [],
    "minted": []
   },
-  "NZDJPY_formula_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00035,
-   "identity": {
-    "clock": "external.NZDJPY.formula.p=000445d8dbe85662",
-    "symbol": "NZDJPY",
-    "family": "formula",
-    "selector": "asia",
-    "params": {
-     "atr_n": 20,
-     "entry_z": 1.5,
-     "expr": [
-      "ts_backfill",
-      [
-       "delta",
-       "spread",
-       5
-      ],
-      8
-     ],
-     "hold_bars": 4,
-     "norm": 240,
-     "rr": 1.5,
-     "side_mode": "follow",
-     "stop_atr": 1.5
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 3,
-   "losses": 2,
-   "sum_r": -0.6721,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 2,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 3,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "NZDJPY_mass_screen_clock_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00116,
-   "identity": {
-    "clock": "external.NZDJPY.mass_screen_clock.p=1528d8b5d91a23c7",
-    "symbol": "NZDJPY",
-    "family": "mass_screen_clock",
-    "selector": "asia",
-    "params": {
-     "atr_n": 20,
-     "cond_feat": "",
-     "cond_hi": 1e+300,
-     "cond_lo": -1e+300,
-     "direction": 1,
-     "feat": "",
-     "gv": 1,
-     "hold": 1,
-     "hour": 0,
-     "leader": "",
-     "op": "gt",
-     "stop_atr": 1.875,
-     "thr": 0.0,
-     "weekday": 4
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
   "USDCHF.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1": {
    "books": [
     "fusion"
@@ -8743,47 +6160,6 @@
      "session": "afternoon",
      "side": 1,
      "stamp_hour": 1
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "roster certificate",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "fusion": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "USDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_side=1_stamp_hour=1": {
-   "books": [
-    "fusion"
-   ],
-   "frac": 0.024209,
-   "identity": {
-    "clock": "USDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_side=1_stamp_hour=1",
-    "symbol": "USDCHF",
-    "family": "clock_transition",
-    "selector": "asia",
-    "params": {
-     "hold_bars": 4,
-     "label": "cme_fx_close",
-     "lead_bars": 1,
-     "mode": "into",
-     "session": "london_am",
-     "side": 1,
-     "stamp_hour": 1,
-     "timeframe": "M30"
     },
     "direction": "LONG"
    },
@@ -8846,92 +6222,6 @@
    "sum_r": 0,
    "missed": {
     "fusion": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "USDCHF_clock_transition_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00099,
-   "identity": {
-    "clock": "external.USDCHF.clock_transition.p=134fd0a64756c42d",
-    "symbol": "USDCHF",
-    "family": "clock_transition",
-    "selector": "asia",
-    "params": {
-     "label": "tokyo_open",
-     "representation": "event",
-     "side": 1,
-     "stamp_hour": 0,
-     "conditioner": "alt:cz_event_US:intensity_pct:gt:0.5",
-     "stop_atr": 1.0
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
-     "status": "MEASURED",
-     "traded_days": 0,
-     "missed_days": 0,
-     "missed": []
-    }
-   },
-   "episodes": 0,
-   "bar_offset_h": 0,
-   "modes": {},
-   "unread": {},
-   "unmapped_modes": [],
-   "minted": []
-  },
-  "USDCHF_entry_conditioned_asia": {
-   "books": [
-    "ftmo"
-   ],
-   "frac": 0.00091,
-   "identity": {
-    "clock": "external.USDCHF.entry_conditioned.p=6fa3956e5c43f055",
-    "symbol": "USDCHF",
-    "family": "entry_conditioned",
-    "selector": "asia",
-    "params": {
-     "base_family": "clock_transition",
-     "base_params": {
-      "hold_bars": 32,
-      "label": "cme_fx_close",
-      "lead_bars": 1,
-      "mode": "into",
-      "session": "asia",
-      "stamp_hour": 1
-     },
-     "cond_lookback_d": 5,
-     "cond_sign": -1,
-     "cond_symbol": "USDJPY",
-     "symbol": "NZDSGD",
-     "session": "asia"
-    },
-    "direction": "LONG"
-   },
-   "identity_how": "allocator spec",
-   "trades": 0,
-   "losses": 0,
-   "sum_r": 0,
-   "missed": {
-    "ftmo": {
      "status": "MEASURED",
      "traded_days": 0,
      "missed_days": 0,
@@ -9195,6 +6485,44 @@
    "unmapped_modes": [],
    "minted": []
   },
+  "XAUUSD_session_range_breakout_asia": {
+   "books": [
+    "ftmo"
+   ],
+   "frac": 0.001,
+   "identity": {
+    "clock": "external.XAUUSD.session_range_breakout.p=03342178dd63af20",
+    "symbol": "XAUUSD",
+    "family": "session_range_breakout",
+    "selector": "asia",
+    "params": {
+     "rr": 2.5,
+     "wait_bars": 12,
+     "vol_filter": "high",
+     "session": "asia",
+     "range_start": 7
+    },
+    "direction": "LONG"
+   },
+   "identity_how": "allocator spec",
+   "trades": 0,
+   "losses": 0,
+   "sum_r": 0,
+   "missed": {
+    "ftmo": {
+     "status": "MEASURED",
+     "traded_days": 0,
+     "missed_days": 0,
+     "missed": []
+    }
+   },
+   "episodes": 0,
+   "bar_offset_h": 0,
+   "modes": {},
+   "unread": {},
+   "unmapped_modes": [],
+   "minted": []
+  },
   "audchf_overnight_gap_decay_asia_p_44136fa355b3678a": {
    "books": [
     "fusion"
@@ -9281,7 +6609,7 @@
     "ftmo",
     "fusion"
    ],
-   "frac": 0.0075,
+   "frac": 0.02305,
    "identity": {
     "clock": "XAUUSD.asia",
     "symbol": "XAUUSD",
@@ -9347,32 +6675,30 @@
    "modes": {
     "GIVEBACK_ON_TIME": {
      "episodes": 2,
-     "of": 19,
-     "share": 0.105,
+     "of": 20,
+     "share": 0.1,
      "active": false
     },
     "GIVEBACK_TO_STOP": {
      "episodes": 2,
-     "of": 19,
-     "share": 0.105,
+     "of": 20,
+     "share": 0.1,
      "active": false
     },
     "STOP_THEN_TARGET": {
      "episodes": 1,
-     "of": 19,
-     "share": 0.053,
+     "of": 20,
+     "share": 0.05,
      "active": false
     },
     "TIME_EXIT_CONTINUATION": {
      "episodes": 2,
-     "of": 19,
-     "share": 0.105,
+     "of": 20,
+     "share": 0.1,
      "active": false
     }
    },
-   "unread": {
-    "UNMEASURED: no bars inside the trade": 1
-   },
+   "unread": {},
    "unmapped_modes": [],
    "minted": []
   },
@@ -9424,22 +6750,22 @@
    }
   }
  },
- "minted": 1,
+ "minted": 0,
  "donation": {
-  "donated": 1,
-  "refused_unstamped": 0,
-  "refused_wrong_lane": 0,
-  "path": "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\loss_learner\\discoveries_20261222_2207.json"
+  "donated": 0,
+  "refused_unstamped": null,
+  "refused_wrong_lane": null,
+  "path": null
  },
  "lineage_total": 3,
  "replacements": {
-  "status": "UNMEASURED: the forward clocks are being read in this pass",
+  "status": "MEASURED",
+  "certified_variants": 0,
   "verdicts": []
  },
  "dry_run": false,
  "rule": "variants are hypotheses: the gauntlet judges each at the charged trial count, and a parent is replaced only on forward superiority at alpha / lineage trials",
- "partial": true,
- "generated_utc": "2026-12-22T22:12:08+00:00",
- "complete": false,
- "stopped_by": "deadline"
+ "partial": false,
+ "generated_utc": "2026-12-23T09:39:50+00:00",
+ "complete": true
 }

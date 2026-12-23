@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T09:11:57+00:00",
+ "at": "2026-12-23T09:33:46+00:00",
  "legs": {
   "alpha_evolution": {
    "leg": "alpha_evolution",
@@ -217,9 +217,9 @@
     "mutate_survivor",
     "combine_survivors"
    ],
-   "at": "2026-12-23T07:05:16+00:00",
+   "at": "2026-12-23T09:33:14+00:00",
    "bandit_at": "2026-12-22T19:30:24.615610+00:00",
-   "hour": "2026-12-23T07",
+   "hour": "2026-12-23T09",
    "arm": "treated",
    "wanted_s": 360,
    "floor_s": 180,
@@ -269,15 +269,15 @@
     "mutate_survivor",
     "combine_survivors"
    ],
-   "at": "2026-12-23T07:05:16+00:00",
+   "at": "2026-12-23T09:33:44+00:00",
    "bandit_at": "2026-12-22T19:30:24.615610+00:00",
-   "hour": "2026-12-23T07",
-   "arm": "control",
+   "hour": "2026-12-23T09",
+   "arm": "treated",
    "wanted_s": 360,
    "floor_s": 180,
    "extra_wanted_s": 180,
    "extra_due_s": 180,
-   "extra_s": 0,
+   "extra_s": 180,
    "surplus_s": Infinity,
    "surplus_why": "hypgen_ge_builder's budget is a count, not seconds on a clock",
    "contract": {
@@ -289,7 +289,7 @@
    },
    "trial": true,
    "authoritative": false,
-   "governed_why": "held-out hour (control arm): the floor runs so the uplift's gain can be measured; +180s was due",
+   "governed_why": "+180s of measured surplus granted above the floor (hypgen_ge_builder's budget is a count, not seconds on a clock); contract UNMEASURED: this hour is the trial that measures it",
    "share": 0.3172,
    "baseline": 0.2727,
    "ladder_factor": 1.0,
@@ -308,10 +308,10 @@
    "paradigm_factor": 1.0,
    "paradigm_why": "paradigm census: leg 'hypgen_ge_builder' belongs to no paradigm; par",
    "factor": 2.0,
-   "applied_s": 180,
+   "applied_s": 360,
    "applied": true,
-   "granted": false,
-   "why": "share 0.317 of arms ['new_mechanism', 'mutate_survivor', 'combine_survivors'] vs equal-share baseline 0.273 -> x2.00, clipped to [1.0, 2.0]; department factor x1.00 (reported only); held-out hour (control arm): the floor runs so the uplift's gain can be measured; +180s was due"
+   "granted": true,
+   "why": "share 0.317 of arms ['new_mechanism', 'mutate_survivor', 'combine_survivors'] vs equal-share baseline 0.273 -> x2.00, clipped to [1.0, 2.0]; department factor x1.00 (reported only); +180s of measured surplus granted above the floor (hypgen_ge_builder's budget is a count, not seconds on a clock); contract UNMEASURED: this hour is the trial that measures it"
   },
   "hypgen_gbm_learner": {
    "leg": "hypgen_gbm_learner",
@@ -320,9 +320,9 @@
     "model_architecture",
     "new_mechanism"
    ],
-   "at": "2026-12-23T07:05:16+00:00",
+   "at": "2026-12-23T09:33:46+00:00",
    "bandit_at": "2026-12-22T19:30:24.615610+00:00",
-   "hour": "2026-12-23T07",
+   "hour": "2026-12-23T09",
    "arm": "treated",
    "wanted_s": 360,
    "floor_s": 180,
@@ -419,7 +419,7 @@
   }
  },
  "authoritative": false,
- "authority_why": "not authoritative -- alpha_evolution: no uplift due (wanted +240; surplus: department 'discovery' measured spare 0s/hour); the floor runs; strategy_builder: uplift ran as the trial, contract UNMEASURED (fewer than 3 units in an arm); hypgen_knn_analog: held-out hour (control arm): the floor runs so the uplift's gain can be measured; +180s was due; hypgen_rank_learner: uplift ran as the trial, contract UNMEASURED (fewer than 3 units in an arm); hypgen_neat_evolver: uplift ran as the trial, contract UNMEASURED (fewer than 3 units in an arm); hypgen_ge_builder: held-out hour (control arm): the floor runs so the uplift's gain can be measured; +180s was due; hypgen_gbm_learner: uplift ran as the trial, contract UNMEASURED (fewer than 3 units in an arm); deepen: the base is the leg's unlimited sentinel; nothing to govern",
+ "authority_why": "not authoritative -- alpha_evolution: no uplift due (wanted +240; surplus: department 'discovery' measured spare 0s/hour); the floor runs; strategy_builder: uplift ran as the trial, contract UNMEASURED (fewer than 3 units in an arm); hypgen_knn_analog: held-out hour (control arm): the floor runs so the uplift's gain can be measured; +180s was due; hypgen_rank_learner: uplift ran as the trial, contract UNMEASURED (fewer than 3 units in an arm); hypgen_neat_evolver: uplift ran as the trial, contract UNMEASURED (fewer than 3 units in an arm); hypgen_ge_builder: uplift ran as the trial, contract UNMEASURED (fewer than 3 units in an arm); hypgen_gbm_learner: uplift ran as the trial, contract UNMEASURED (fewer than 3 units in an arm); deepen: the base is the leg's unlimited sentinel; nothing to govern",
  "contract": {
   "gain": "INFO_PER_COMPUTE",
   "metric": "control_arm.admitted",
