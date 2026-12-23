@@ -1,5 +1,5 @@
 {
-  "swept_at": "2026-12-23T03:13:03.013690+00:00",
+  "swept_at": "2026-12-23T03:30:54.218681+00:00",
   "sleeves": {
     "AUDCAD|carry_risk_off_asia@M5#hold_d=5_mode=harvest_risk_symbol=US500_symbol=EURUSD_z_thr=1_0": {
       "n": 0,
@@ -25290,6 +25290,17 @@
       "shadow_exp_r": 0.0564,
       "woke_on_shadow": false
     },
+    "AUDJPY|formula_continuous#atr_n=20_entry_z=1_5_expr=['abs', ['std', ['decay', 'spread', 5], 3]]_hold_bars=1_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0586,
+      "woke_on_shadow": false
+    },
     "AUDJPY|formula_continuous#atr_n=20_entry_z=1_5_expr=['decay', 'spread', 3]_hold_bars=8_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0": {
       "n": 0,
       "exp_r": 0.0,
@@ -25299,6 +25310,28 @@
       "flag": "ok",
       "shadow_n": 90,
       "shadow_exp_r": -0.0028,
+      "woke_on_shadow": false
+    },
+    "AUDJPY|formula_continuous#atr_n=20_entry_z=1_5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=2_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0623,
+      "woke_on_shadow": false
+    },
+    "AUDJPY|formula_continuous#atr_n=20_entry_z=1_5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=2_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 90,
+      "shadow_exp_r": 0.0623,
       "woke_on_shadow": false
     },
     "AUDJPY|formula_continuous#atr_n=20_entry_z=1_5_expr=['ts_backfill', 'spread', 5]_hold_bars=2_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0": {
@@ -138227,6 +138260,17 @@
       "shadow_exp_r": -0.181,
       "woke_on_shadow": false
     },
+    "xau|m15_anti_breakout": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 0,
+      "shadow_exp_r": 0.0,
+      "woke_on_shadow": false
+    },
     "xau|m15_anti_momentum": {
       "n": 0,
       "exp_r": 0.0,
@@ -138264,8 +138308,8 @@
   "hibernate_filter_value": {
     "verdict": "STALE_INPUT",
     "stale_verdict": null,
-    "age_h": 0.6,
-    "input_age_h": 1295.0,
+    "age_h": 0.9,
+    "input_age_h": 1295.3,
     "decisions_last_at": "2026-10-30T04:12:06+00:00",
     "why": "the report is fresh but data/decision_ledger.jsonl (the gateway's decisions) has recorded nothing new; the verdict is old evidence"
   }
