@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T07:47:31+00:00",
+ "at": "2026-12-23T09:11:57+00:00",
  "legs": {
   "alpha_evolution": {
    "leg": "alpha_evolution",
@@ -61,15 +61,15 @@
     "mutate_survivor",
     "combine_survivors"
    ],
-   "at": "2026-12-23T06:37:09+00:00",
+   "at": "2026-12-23T09:11:45+00:00",
    "bandit_at": "2026-12-22T19:30:24.615610+00:00",
-   "hour": "2026-12-23T06",
-   "arm": "control",
+   "hour": "2026-12-23T09",
+   "arm": "treated",
    "wanted_s": 480,
    "floor_s": 240,
    "extra_wanted_s": 240,
    "extra_due_s": 240,
-   "extra_s": 0,
+   "extra_s": 240,
    "surplus_s": Infinity,
    "surplus_why": "strategy_builder's budget is a count, not seconds on a clock",
    "contract": {
@@ -81,7 +81,7 @@
    },
    "trial": true,
    "authoritative": false,
-   "governed_why": "held-out hour (control arm): the floor runs so the uplift's gain can be measured; +240s was due",
+   "governed_why": "+240s of measured surplus granted above the floor (strategy_builder's budget is a count, not seconds on a clock); contract UNMEASURED: this hour is the trial that measures it",
    "share": 0.3172,
    "baseline": 0.2727,
    "ladder_factor": 1.0,
@@ -100,10 +100,10 @@
    "paradigm_factor": 1.0,
    "paradigm_why": "paradigm census: leg 'strategy_builder' belongs to no paradigm; par",
    "factor": 2.0,
-   "applied_s": 240,
+   "applied_s": 480,
    "applied": true,
-   "granted": false,
-   "why": "share 0.317 of arms ['new_mechanism', 'mutate_survivor', 'combine_survivors'] vs equal-share baseline 0.273 -> x2.00, clipped to [1.0, 2.0]; department factor x1.00 (reported only); held-out hour (control arm): the floor runs so the uplift's gain can be measured; +240s was due"
+   "granted": true,
+   "why": "share 0.317 of arms ['new_mechanism', 'mutate_survivor', 'combine_survivors'] vs equal-share baseline 0.273 -> x2.00, clipped to [1.0, 2.0]; department factor x1.00 (reported only); +240s of measured surplus granted above the floor (strategy_builder's budget is a count, not seconds on a clock); contract UNMEASURED: this hour is the trial that measures it"
   },
   "hypgen_knn_analog": {
    "leg": "hypgen_knn_analog",
@@ -113,15 +113,15 @@
     "mutate_survivor",
     "combine_survivors"
    ],
-   "at": "2026-12-23T06:37:12+00:00",
+   "at": "2026-12-23T09:11:48+00:00",
    "bandit_at": "2026-12-22T19:30:24.615610+00:00",
-   "hour": "2026-12-23T06",
-   "arm": "treated",
+   "hour": "2026-12-23T09",
+   "arm": "control",
    "wanted_s": 360,
    "floor_s": 180,
    "extra_wanted_s": 180,
    "extra_due_s": 180,
-   "extra_s": 180,
+   "extra_s": 0,
    "surplus_s": Infinity,
    "surplus_why": "hypgen_knn_analog's budget is a count, not seconds on a clock",
    "contract": {
@@ -133,7 +133,7 @@
    },
    "trial": true,
    "authoritative": false,
-   "governed_why": "+180s of measured surplus granted above the floor (hypgen_knn_analog's budget is a count, not seconds on a clock); contract UNMEASURED: this hour is the trial that measures it",
+   "governed_why": "held-out hour (control arm): the floor runs so the uplift's gain can be measured; +180s was due",
    "share": 0.3172,
    "baseline": 0.2727,
    "ladder_factor": 1.0,
@@ -152,10 +152,10 @@
    "paradigm_factor": 1.0,
    "paradigm_why": "paradigm census: leg 'hypgen_knn_analog' belongs to no paradigm; par",
    "factor": 2.0,
-   "applied_s": 360,
+   "applied_s": 180,
    "applied": true,
-   "granted": true,
-   "why": "share 0.317 of arms ['new_mechanism', 'mutate_survivor', 'combine_survivors'] vs equal-share baseline 0.273 -> x2.00, clipped to [1.0, 2.0]; department factor x1.00 (reported only); +180s of measured surplus granted above the floor (hypgen_knn_analog's budget is a count, not seconds on a clock); contract UNMEASURED: this hour is the trial that measures it"
+   "granted": false,
+   "why": "share 0.317 of arms ['new_mechanism', 'mutate_survivor', 'combine_survivors'] vs equal-share baseline 0.273 -> x2.00, clipped to [1.0, 2.0]; department factor x1.00 (reported only); held-out hour (control arm): the floor runs so the uplift's gain can be measured; +180s was due"
   },
   "hypgen_rank_learner": {
    "leg": "hypgen_rank_learner",
@@ -165,9 +165,9 @@
     "mutate_survivor",
     "combine_survivors"
    ],
-   "at": "2026-12-23T06:37:13+00:00",
+   "at": "2026-12-23T09:11:56+00:00",
    "bandit_at": "2026-12-22T19:30:24.615610+00:00",
-   "hour": "2026-12-23T06",
+   "hour": "2026-12-23T09",
    "arm": "treated",
    "wanted_s": 360,
    "floor_s": 180,
@@ -419,7 +419,7 @@
   }
  },
  "authoritative": false,
- "authority_why": "not authoritative -- alpha_evolution: no uplift due (wanted +240; surplus: department 'discovery' measured spare 0s/hour); the floor runs; strategy_builder: held-out hour (control arm): the floor runs so the uplift's gain can be measured; +240s was due; hypgen_knn_analog: uplift ran as the trial, contract UNMEASURED (fewer than 3 units in an arm); hypgen_rank_learner: uplift ran as the trial, contract UNMEASURED (fewer than 3 units in an arm); hypgen_neat_evolver: uplift ran as the trial, contract UNMEASURED (fewer than 3 units in an arm); hypgen_ge_builder: held-out hour (control arm): the floor runs so the uplift's gain can be measured; +180s was due; hypgen_gbm_learner: uplift ran as the trial, contract UNMEASURED (fewer than 3 units in an arm); deepen: the base is the leg's unlimited sentinel; nothing to govern",
+ "authority_why": "not authoritative -- alpha_evolution: no uplift due (wanted +240; surplus: department 'discovery' measured spare 0s/hour); the floor runs; strategy_builder: uplift ran as the trial, contract UNMEASURED (fewer than 3 units in an arm); hypgen_knn_analog: held-out hour (control arm): the floor runs so the uplift's gain can be measured; +180s was due; hypgen_rank_learner: uplift ran as the trial, contract UNMEASURED (fewer than 3 units in an arm); hypgen_neat_evolver: uplift ran as the trial, contract UNMEASURED (fewer than 3 units in an arm); hypgen_ge_builder: held-out hour (control arm): the floor runs so the uplift's gain can be measured; +180s was due; hypgen_gbm_learner: uplift ran as the trial, contract UNMEASURED (fewer than 3 units in an arm); deepen: the base is the leg's unlimited sentinel; nothing to govern",
  "contract": {
   "gain": "INFO_PER_COMPUTE",
   "metric": "control_arm.admitted",

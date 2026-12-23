@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T04:56:11+00:00",
+ "at": "2026-12-23T09:02:59+00:00",
  "attestation_in_force": {
   "version": "mt5-original-universal-10-v3-reserved-lockbox",
   "fingerprint": "1d037d9fa4c0acca",
@@ -15,8 +15,8 @@
   "version": "mt5-original-universal-10-v3-reserved-lockbox",
   "fingerprint": "1d037d9fa4c0acca",
   "differs_in": [],
-  "swept_at": "2026-12-23T01:10:22.339171+00:00",
-  "n": 10927,
+  "swept_at": "2026-12-23T05:18:29.357240+00:00",
+  "n": 10810,
   "restamped_not_rejudged": [],
   "undated_unmeasured": [],
   "pending_rejudge": 7327,
@@ -43,13 +43,33 @@
  "enrolment_frozen": false,
  "authorized_runs": {
   "status": "MEASURED",
-  "n": 10927
+  "n": 10810
  },
- "certificates_pending_rejudge": 9074,
- "queueable_cells": 9074,
+ "certificates_pending_rejudge": 9075,
+ "queueable_cells": 9075,
  "not_queueable": [],
  "restamped_not_rejudged": [],
  "lockbox_restamped": [],
+ "judged_on_an_input_since_repaired": [
+  "external.CADCHF.overnight_gap_decay.p=dceaffdb9e917670"
+ ],
+ "input_repairs_seen": {
+  "cot_whole_market:cot_platinum": "2026-12-23T07:27:12.113445+00:00"
+ },
+ "input_repairs_waiting": [
+  "cot_whole_market:cot_bbg_commodity",
+  "cot_whole_market:cot_bitcoin",
+  "cot_whole_market:cot_cad",
+  "cot_whole_market:cot_djia",
+  "cot_whole_market:cot_eur",
+  "cot_whole_market:cot_eurgbp_x",
+  "cot_whole_market:cot_eurjpy_x",
+  "cot_whole_market:cot_gbp",
+  "cot_whole_market:cot_msci_eafe",
+  "cot_whole_market:cot_nzd",
+  "cot_whole_market:cot_russell",
+  "cot_whole_market:cot_wheat_srw"
+ ],
  "restamp_holds": {
   "status": "MEASURED",
   "n": 0,
@@ -57,26 +77,26 @@
   "clocks": []
  },
  "oldest_pending_since": "2026-12-16T06:10:17+00:00",
- "oldest_pending_age_hours": 166.77,
+ "oldest_pending_age_hours": 170.88,
  "oldest_pending_evidence_at": "2026-09-24T18:32:14+00:00",
  "sealed_patch_applied": true,
  "eta": {
   "status": "FRONT_OF_DOCKET",
-  "hours": 5.13,
+  "hours": 3.7,
   "basis": "pending certificates / measured verdicts per hour; they are judged first, so the next sweep reaches them before any other cell",
   "rate": {
    "status": "MEASURED",
-   "verdicts_per_hour": 1768.25,
-   "measured_at": "2026-12-23T04:37:34+00:00",
+   "verdicts_per_hour": 2450.625,
+   "measured_at": "2026-12-23T05:38:00+00:00",
    "backlog": "UNMEASURED",
    "eta_to_drain": {
     "status": "UNMEASURED",
-    "why": "JUDGE_COVERAGE.json: stale: 176.3h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
+    "why": "JUDGE_COVERAGE.json: stale: 177.3h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
     "missing_inputs": [
      "JUDGE_COVERAGE.json",
      "GAUNTLET_BACKPRESSURE.json"
     ],
-    "unmeasured_readings": 155,
+    "unmeasured_readings": 156,
     "unmeasured_since": "2026-12-15T22:28:52+00:00"
    },
    "source": "JUDGING_RATE.json verdicts_per_hour (24h window of the gate ledger)"
@@ -84,8 +104,8 @@
  },
  "frozen_at": null,
  "first_sweep_started_after_freeze": null,
- "last_sweep_started_at": "2026-12-23T01:53:39+00:00",
- "last_sweep_completed_at": "2026-12-23T01:06:05+00:00",
+ "last_sweep_started_at": "2026-12-23T05:57:15+00:00",
+ "last_sweep_completed_at": "2026-12-23T05:11:24+00:00",
  "reminted_at": null,
  "frozen_hours": 0.0,
  "breach": false,
@@ -93,7 +113,7 @@
  "rule": "a certificate whose gates predate the attestation in force is re-JUDGED under it, at the front of the next sweep, never re-stamped; enrolment may stay frozen for at most one sweep",
  "applied": {
   "queued": 0,
-  "already_on_docket": 9074,
+  "already_on_docket": 9075,
   "priority": "C:\\opt\\quant\\desks\\mt5\\data\\hypotheses\\priority_remint.json"
  },
  "queued_cells": [
@@ -13269,6 +13289,13 @@
    "symbol": "CADCHF",
    "family": "monday_gap",
    "cell_id": "CADCHF.monday_gap.p=8dbecd9701a94b46",
+   "identity_matches_certificate": true
+  },
+  {
+   "key": "external.CADCHF.overnight_gap_decay.p=dceaffdb9e917670",
+   "symbol": "CADCHF",
+   "family": "overnight_gap_decay",
+   "cell_id": "CADCHF.overnight_gap_decay.p=dceaffdb9e917670",
    "identity_matches_certificate": true
   },
   {

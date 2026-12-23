@@ -1228,7 +1228,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -1281,7 +1281,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:13:13+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -1553,7 +1555,7 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:30:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -1617,7 +1619,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:14:52+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 1,
@@ -10888,9 +10892,9 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 00:45:00+00:00",
     "last_entry": "2026-12-23 00:45:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "1 forward observation(s) since the clock froze; 92 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.AUDJPY@M15.formula.p=003843b0db63118c",
@@ -10951,7 +10955,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:36:27+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -15411,7 +15417,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -15431,7 +15437,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T04:37:42+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -16507,7 +16515,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -16517,7 +16525,9 @@
     "certificate_test_ids": [
       "external.GBPCAD@M30.formula.p=6772559c27d16263"
     ],
-    "forward_start": "2026-12-22T04:48:35.816204+00:00"
+    "forward_start": "2026-12-22T04:48:35.816204+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDJPY.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1": {
     "n": 0,
@@ -20506,9 +20516,9 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "1 forward observation(s) since the clock froze; 92 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.AUDJPY.formula.p=91c4c08bdd795788",
@@ -20566,7 +20576,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T03:04:44+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -24702,7 +24714,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -24756,7 +24768,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-22T12:10:45+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['ts_backfill', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -30093,7 +30107,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -30112,7 +30126,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T02:46:26+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPAUD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=2_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -37296,7 +37312,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -37316,7 +37332,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T04:36:22+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "EURCHF.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1": {
     "n": 0,
@@ -49504,7 +49522,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -49524,7 +49542,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-22T20:30:08+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=2_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -49751,7 +49771,7 @@
     "max_dd_r": -0.018613728129202922,
     "first_entry": "2026-12-23 00:45:00+00:00",
     "last_entry": "2026-12-23 01:15:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -49815,7 +49835,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:11:58+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -59548,7 +59570,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -59567,7 +59589,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T03:03:34+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 8]_hold_bars=1_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -59710,7 +59734,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -59729,7 +59753,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T03:02:45+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -59887,7 +59913,7 @@
     "max_dd_r": -0.3337067669173497,
     "first_entry": "2026-12-21 01:00:00+00:00",
     "last_entry": "2026-12-21 01:45:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -59972,7 +59998,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:12:50+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 2,
@@ -61714,7 +61742,7 @@
     "max_dd_r": -1.1466525423728697,
     "first_entry": "2026-12-23 00:45:00+00:00",
     "last_entry": "2026-12-23 01:45:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -61778,7 +61806,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:20:20+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -67046,9 +67076,9 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "1 forward observation(s) since the clock froze; 92 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.AUDJPY.formula.p=7dda6da34802c1f6",
@@ -67108,7 +67138,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T03:01:52+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -69832,7 +69864,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -69904,7 +69936,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:11:30+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['delay', 'spread', 24], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -78573,7 +78607,7 @@
     "max_dd_r": -0.018613728129202922,
     "first_entry": "2026-12-23 00:45:00+00:00",
     "last_entry": "2026-12-23 01:15:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -78637,7 +78671,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:16:22+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -81117,7 +81153,7 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:30:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -81184,7 +81220,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:12:33+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -83162,7 +83200,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -83212,7 +83250,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:11:38+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -83714,7 +83754,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -83734,7 +83774,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T04:20:15+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPNZD.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23": {
     "n": 0,
@@ -84361,7 +84403,7 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:30:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -84426,7 +84468,9 @@
       "status": "MEASURED",
       "at": "2026-12-23T03:41:39+00:00"
     },
-    "certificate_drift": true
+    "certificate_drift": true,
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDCAD.overnight_gap_decay.asia#representation=macro": {
     "n": 0,
@@ -85069,7 +85113,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -85119,7 +85163,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:12:07+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -87582,7 +87628,7 @@
     "max_dd_r": -0.018613728129202922,
     "first_entry": "2026-12-23 00:45:00+00:00",
     "last_entry": "2026-12-23 01:15:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -87666,7 +87712,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T03:41:55+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPNZD.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_session=ny_open_side=-1_stamp_hour=23": {
     "n": 0,
@@ -87917,7 +87965,7 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -87977,7 +88025,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T02:46:41+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=london_am_stamp_hour=1": {
     "n": 0,
@@ -89128,9 +89178,9 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "1 forward observation(s) since the clock froze; 92 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.AUDJPY.formula.p=3a8234d6514a67da",
@@ -89188,7 +89238,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T03:07:22+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=1_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -101046,7 +101098,7 @@
     "max_dd_r": -1.1728930743401915,
     "first_entry": "2026-12-22 00:45:00+00:00",
     "last_entry": "2026-12-23 01:15:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -101138,7 +101190,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:15:47+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 5], 3]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -104585,7 +104639,7 @@
     "max_dd_r": -0.3337067669173497,
     "first_entry": "2026-12-21 01:00:00+00:00",
     "last_entry": "2026-12-21 01:45:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -104670,7 +104724,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T03:41:02+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=CADCHF": {
     "n": 1,
@@ -105170,7 +105226,7 @@
     "max_dd_r": -0.018613728129202922,
     "first_entry": "2026-12-23 00:45:00+00:00",
     "last_entry": "2026-12-23 01:15:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -105254,7 +105310,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:11:56+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delay', 'spread', 120]]_hold_bars=1_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -107911,7 +107969,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -107931,7 +107989,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T04:18:03+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.clock_transition.asia@M15#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
     "n": 0,
@@ -112494,7 +112554,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -112513,7 +112573,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T02:49:33+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCHF.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_side=-1_stamp_hour=21": {
     "n": 0,
@@ -116591,7 +116653,7 @@
     "max_dd_r": -0.018613728129202922,
     "first_entry": "2026-12-23 00:45:00+00:00",
     "last_entry": "2026-12-23 01:15:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -116655,7 +116717,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T03:43:13+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -118098,7 +118162,7 @@
     "max_dd_r": -0.3337067669173497,
     "first_entry": "2026-12-21 01:00:00+00:00",
     "last_entry": "2026-12-21 01:45:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -118183,7 +118247,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T03:43:28+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCHF.overnight_gap_decay.asia": {
     "n": 0,
@@ -120269,7 +120335,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -120289,7 +120355,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T04:37:53+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.clock_transition.asia@M15#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1": {
     "n": 0,
@@ -128139,9 +128207,9 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-22 06:00:00+00:00",
     "last_entry": "2026-12-22 06:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "1 forward observation(s) since the clock froze; 136 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.AUDCHF@M15.formula.p=8153a05859b687f6",
@@ -128202,7 +128270,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-22T20:32:43+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCHF.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1": {
     "n": 0,
@@ -147895,9 +147965,9 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 93 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.AUDJPY.formula.p=585e8c6cf6b4f007",
@@ -147968,7 +148038,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T02:47:03+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', ['abs', 'spread'], 12], 3]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -148925,7 +148997,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -148934,7 +149006,9 @@
     "certificate_test_ids": [
       "external.GBPCAD@M30.formula.p=75a35b145d99162c"
     ],
-    "forward_start": "2026-12-22T04:48:35.837122+00:00"
+    "forward_start": "2026-12-22T04:48:35.837122+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "CADJPY.clock_transition.asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1": {
     "n": 0,
@@ -149509,7 +149583,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -149519,7 +149593,9 @@
     "certificate_test_ids": [
       "external.GBPJPY@M15.formula.p=a8542e1d510cd612"
     ],
-    "forward_start": "2026-12-22T04:48:35.837160+00:00"
+    "forward_start": "2026-12-22T04:48:35.837160+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "EURAUD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=8_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -151673,7 +151749,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -151682,7 +151758,9 @@
     "certificate_test_ids": [
       "external.GBPJPY@M15.formula.p=d923d51e61e2f04e"
     ],
-    "forward_start": "2026-12-22T04:48:35.837624+00:00"
+    "forward_start": "2026-12-22T04:48:35.837624+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.entry_conditioned.asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_dows=[0]_session=asia_symbol=GBPJPY": {
     "n": 0,
@@ -154576,7 +154654,7 @@
     "max_dd_r": -0.018613728129202922,
     "first_entry": "2026-12-23 00:45:00+00:00",
     "last_entry": "2026-12-23 01:15:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -154640,7 +154718,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T03:42:06+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -155000,7 +155080,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -155009,7 +155089,9 @@
     "certificate_test_ids": [
       "external.GBPJPY@M15.formula.p=11a6815e376fac28"
     ],
-    "forward_start": "2026-12-22T04:48:35.838048+00:00"
+    "forward_start": "2026-12-22T04:48:35.838048+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -161319,7 +161401,7 @@
     "max_dd_r": -0.3337067669173497,
     "first_entry": "2026-12-21 01:00:00+00:00",
     "last_entry": "2026-12-21 01:45:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -161404,7 +161486,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T03:42:15+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -161910,9 +161994,9 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 93 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.AUDJPY.formula.p=e64ddeed5e0fbb30",
@@ -161985,7 +162069,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T03:01:52+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -164073,7 +164159,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -164126,7 +164212,9 @@
       "status": "MEASURED",
       "at": "2026-12-23T03:41:10+00:00"
     },
-    "certificate_drift": true
+    "certificate_drift": true,
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -165941,7 +166029,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -165960,7 +166048,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T02:46:13+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -169064,7 +169154,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -169136,7 +169226,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:13:12+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "EURGBP.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['abs', 'spread']]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -173222,7 +173314,7 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:30:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -173305,7 +173397,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T03:43:37+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -176437,7 +176531,7 @@
     "max_dd_r": -0.018613728129202922,
     "first_entry": "2026-12-23 00:45:00+00:00",
     "last_entry": "2026-12-23 01:15:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -176521,7 +176615,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:12:38+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_representation=macro": {
     "n": 0,
@@ -178208,7 +178304,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -178217,7 +178313,9 @@
     "certificate_test_ids": [
       "external.GBPJPY@M15.formula.p=a9c973907f96430d"
     ],
-    "forward_start": "2026-12-22T04:48:35.841252+00:00"
+    "forward_start": "2026-12-22T04:48:35.841252+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDCHF.clock_transition.asia@M15#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
     "n": 31,
@@ -183821,7 +183919,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -183893,7 +183991,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:12:03+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDCAD.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23": {
     "n": 0,
@@ -190680,7 +190780,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -190700,7 +190800,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T02:47:23+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -199622,7 +199724,7 @@
     "max_dd_r": -0.018613728129202922,
     "first_entry": "2026-12-23 00:45:00+00:00",
     "last_entry": "2026-12-23 01:15:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -199706,7 +199808,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:11:21+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['sum', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -200123,7 +200227,7 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:30:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -200187,7 +200291,9 @@
       "status": "MEASURED",
       "at": "2026-12-23T03:43:01+00:00"
     },
-    "certificate_drift": true
+    "certificate_drift": true,
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=afternoon_stamp_hour=1": {
     "n": 0,
@@ -201767,7 +201873,7 @@
     "max_dd_r": -0.018613728129202922,
     "first_entry": "2026-12-23 00:45:00+00:00",
     "last_entry": "2026-12-23 01:15:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -201831,7 +201937,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:11:22+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -202049,7 +202157,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -202068,7 +202176,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T04:37:22+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDCHF.joint_genome.asia@M15#base_family=clock_transition_hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1_state_band=calm": {
     "n": 0,
@@ -205399,7 +205509,7 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -205458,7 +205568,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T02:47:33+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -209346,7 +209458,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -209365,7 +209477,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T02:49:21+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['sum', 'spread', 5], 24]_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -213226,7 +213340,7 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -213285,7 +213399,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T02:50:04+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -221834,7 +221950,7 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:30:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -221897,7 +222013,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:11:19+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "EURCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_lookback=240_session=asia_side_mode=revert_ttl_bars=1152": {
     "n": 0,
@@ -224758,7 +224876,7 @@
     "max_dd_r": -1.5013280040421746,
     "first_entry": "2026-12-04 01:00:00+00:00",
     "last_entry": "2026-12-23 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -224918,7 +225036,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T02:25:50+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -237888,7 +238008,7 @@
     "max_dd_r": -0.018613728129202922,
     "first_entry": "2026-12-23 00:45:00+00:00",
     "last_entry": "2026-12-23 01:15:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -237972,7 +238092,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T03:42:24+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['mean', 'spread', 8], 48]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -240507,7 +240629,7 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:30:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -240590,7 +240712,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:11:45+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -242994,7 +243118,7 @@
     ],
     "forward_start": "2026-12-22T04:48:35.849333+00:00"
   },
-  "updated_at": "2026-12-23T07:56:27+00:00",
+  "updated_at": "2026-12-23T09:25:18+00:00",
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
     "cum_r": 0.0,
@@ -248338,7 +248462,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -248357,7 +248481,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T03:06:55+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -249647,9 +249773,9 @@
     "max_dd_r": -1.1466525423728697,
     "first_entry": "2026-12-23 00:45:00+00:00",
     "last_entry": "2026-12-23 01:45:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "2 forward observation(s) since the clock froze; 120 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.AUDJPY@M15.formula.p=8ba9d1b73f1f89dc",
@@ -249711,7 +249837,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:36:49+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "EURNZD.clock_transition.asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1": {
     "n": 8,
@@ -254921,7 +255049,7 @@
     "max_dd_r": -0.018613728129202922,
     "first_entry": "2026-12-23 00:45:00+00:00",
     "last_entry": "2026-12-23 01:15:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -255005,7 +255133,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T03:43:08+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -257908,7 +258038,7 @@
     "max_dd_r": -0.28618544600933893,
     "first_entry": "2026-12-22 01:00:00+00:00",
     "last_entry": "2026-12-23 01:30:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -258003,7 +258133,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:14:13+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -259086,7 +259218,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -259096,7 +259228,9 @@
     "certificate_test_ids": [
       "external.EURCHF@M15.cross_asset_residual.p=4730c8d49202c337"
     ],
-    "forward_start": "2026-12-22T04:48:35.850824+00:00"
+    "forward_start": "2026-12-22T04:48:35.850824+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -267554,7 +267688,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -267574,7 +267708,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T04:20:24+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -278400,7 +278536,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -278420,7 +278556,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T04:37:20+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -279833,7 +279971,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -279842,7 +279980,9 @@
     "certificate_test_ids": [
       "external.GBPJPY@M15.formula.p=ffbdf4849072e7e4"
     ],
-    "forward_start": "2026-12-22T04:48:35.853106+00:00"
+    "forward_start": "2026-12-22T04:48:35.853106+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -282041,7 +282181,7 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -282103,7 +282243,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T03:02:00+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "EURCAD.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_side=1_stamp_hour=1": {
     "n": 0,
@@ -282777,7 +282919,7 @@
     "max_dd_r": -0.05280722891566092,
     "first_entry": "2026-12-22 01:00:00+00:00",
     "last_entry": "2026-12-23 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -282865,7 +283007,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:37:30+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -286013,7 +286157,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -286022,7 +286166,9 @@
     "certificate_test_ids": [
       "external.GBPJPY@M15.formula.p=37f80e9f0afd2e70"
     ],
-    "forward_start": "2026-12-22T04:48:35.853477+00:00"
+    "forward_start": "2026-12-22T04:48:35.853477+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['delay', 'spread', 24], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -300782,7 +300928,7 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -300842,7 +300988,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T02:48:05+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -300991,7 +301139,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -301011,7 +301159,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T04:37:48+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['max', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -306180,7 +306330,7 @@
     "max_dd_r": -1.1434116022099412,
     "first_entry": "2026-12-23 00:30:00+00:00",
     "last_entry": "2026-12-23 02:30:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -306249,7 +306399,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:37:45+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1": {
     "n": 0,
@@ -311982,7 +312134,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -312002,7 +312154,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T04:37:19+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -313922,7 +314076,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -313932,7 +314086,9 @@
     "certificate_test_ids": [
       "external.GBPJPY@M15.formula.p=4b607e1ee7c251bb"
     ],
-    "forward_start": "2026-12-22T04:48:35.856910+00:00"
+    "forward_start": "2026-12-22T04:48:35.856910+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -315694,7 +315850,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -315750,7 +315906,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-22T20:32:44+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDNZD.clock_transition.asia#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
     "n": 0,
@@ -317975,7 +318133,7 @@
     "max_dd_r": -0.3337067669173497,
     "first_entry": "2026-12-21 01:00:00+00:00",
     "last_entry": "2026-12-21 01:45:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -318060,7 +318218,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T03:42:32+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=-1": {
     "n": 0,
@@ -318367,7 +318527,7 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:30:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -318450,7 +318610,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T03:42:52+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDCHF.clock_transition.asia@M15#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": {
     "n": 0,
@@ -318603,7 +318765,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -318613,7 +318775,9 @@
     "certificate_test_ids": [
       "external.EURCHF@M15.cross_asset_residual.p=aebcc5badd11ca80"
     ],
-    "forward_start": "2026-12-22T04:48:35.857380+00:00"
+    "forward_start": "2026-12-22T04:48:35.857380+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=2_norm=240_regime=month_end_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -318879,9 +319043,9 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-22 06:00:00+00:00",
     "last_entry": "2026-12-22 06:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "1 forward observation(s) since the clock froze; 112 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.AUDCHF@M15.formula.p=b14e229bfe2443d4",
@@ -318942,7 +319106,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-22T20:32:44+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=96_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -320906,7 +321072,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -320926,7 +321092,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T04:37:05+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -326468,7 +326636,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -326487,7 +326655,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-22T11:14:03+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -327895,7 +328065,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -327945,7 +328115,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:11:23+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCHF.clock_transition.asia#label=tokyo_open_regime=high_vol_representation=price_only_side=1_stamp_hour=0": {
     "n": 0,
@@ -331729,7 +331901,7 @@
     "max_dd_r": -0.018613728129202922,
     "first_entry": "2026-12-23 00:45:00+00:00",
     "last_entry": "2026-12-23 01:15:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -331793,7 +331965,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:12:43+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -332192,9 +332366,9 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "1 forward observation(s) since the clock froze; 92 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.AUDJPY.formula.p=a7d0c964ae7ca656",
@@ -332252,7 +332426,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T02:46:20+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -333835,7 +334011,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -333854,7 +334030,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T04:36:05+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -335926,7 +336104,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -335945,7 +336123,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T02:50:42+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -340145,7 +340325,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -340165,7 +340345,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T04:37:38+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=afternoon_stamp_hour=1": {
     "n": 0,
@@ -341756,7 +341938,7 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:30:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -341839,7 +342021,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:12:09+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -346350,7 +346534,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -346370,7 +346554,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T04:36:03+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -347611,7 +347797,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -347630,7 +347816,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T02:45:47+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "EURNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21": {
     "n": 0,
@@ -350073,9 +350261,9 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "1 forward observation(s) since the clock froze; 92 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.AUDJPY.formula.p=56a5bb90bb9e4c53",
@@ -350133,7 +350321,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T02:46:02+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -355112,7 +355302,7 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:30:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -355175,7 +355365,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:11:50+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPAUD.monday_gap.asia@H4#conditioner=alt:xfer_spx_vix_levmoney:x_pct:gt:0.5_representation=cross_asset": {
     "n": 0,
@@ -357536,7 +357728,7 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:30:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -357617,7 +357809,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T03:42:20+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=4_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -357820,7 +358014,7 @@
     "max_dd_r": -1.1434116022099412,
     "first_entry": "2026-12-23 00:30:00+00:00",
     "last_entry": "2026-12-23 02:30:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -357889,7 +358083,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:18:27+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "EURCHF.entry_conditioned.asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_dows=[0]_session=asia_symbol=GBPJPY": {
     "n": 0,
@@ -358154,7 +358350,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -358229,7 +358425,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T03:02:00+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['abs', 'spread']]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 2,
@@ -359851,7 +360049,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -359861,7 +360059,9 @@
     "certificate_test_ids": [
       "external.GBPJPY@M15.formula.p=6527950d87abea13"
     ],
-    "forward_start": "2026-12-22T04:48:35.862479+00:00"
+    "forward_start": "2026-12-22T04:48:35.862479+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -364867,7 +365067,7 @@
     "max_dd_r": -1.1728930743401915,
     "first_entry": "2026-12-22 00:45:00+00:00",
     "last_entry": "2026-12-23 01:15:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -364959,7 +365159,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:12:56+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDJPY.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": {
     "n": 4,
@@ -369470,7 +369672,7 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:30:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -369553,7 +369755,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T03:41:20+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -371431,7 +371635,7 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -371491,7 +371695,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T02:49:45+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -373775,7 +373981,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -373825,7 +374031,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T03:42:45+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDJPY.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1": {
     "n": 0,
@@ -374715,7 +374923,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -374735,7 +374943,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T02:47:56+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=16_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -375119,7 +375329,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -375138,7 +375348,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T04:17:44+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPJPY.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1": {
     "n": 0,
@@ -375652,9 +375864,9 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:00:00+00:00",
     "last_entry": "2026-12-23 01:00:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "1 forward observation(s) since the clock froze; 92 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.AUDJPY.formula.p=c790f253b692f85f",
@@ -375712,7 +375924,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T03:03:11+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -379083,7 +379297,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -379103,7 +379317,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-23T04:37:51+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -384962,7 +385178,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -384982,7 +385198,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-22T14:28:32+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -387538,7 +387756,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -387548,7 +387766,9 @@
     "certificate_test_ids": [
       "external.NZDCAD@M15.formula.p=e1ac18444845a479"
     ],
-    "forward_start": "2026-12-22T18:03:44.345404+00:00"
+    "forward_start": "2026-12-22T18:03:44.345404+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -387556,7 +387776,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -387565,7 +387785,9 @@
     "certificate_test_ids": [
       "external.NZDCAD@M30.formula.p=5d1016626266c069"
     ],
-    "forward_start": "2026-12-22T18:03:44.345412+00:00"
+    "forward_start": "2026-12-22T18:03:44.345412+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "XAUUSD.asia@M15#atr_n=20_entry_timing=delayed_execution_style=market_midpoint_filter=off_range_filter=all_session=asia_spread_gate=False_trend_filter=none_ttl_bars=24_vol_filter=all_wait_bars=16": {
     "n": 0,
@@ -387646,7 +387868,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -387655,7 +387877,9 @@
     "certificate_test_ids": [
       "external.NZDCAD@M15.formula.p=db5391f056bc1840"
     ],
-    "forward_start": "2026-12-22T18:03:44.345434+00:00"
+    "forward_start": "2026-12-22T18:03:44.345434+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=24_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 1,
@@ -387663,9 +387887,9 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-23 01:15:00+00:00",
     "last_entry": "2026-12-23 01:15:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "1 forward observation(s) since the clock froze; 90 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.GBPCAD@M15.formula.p=e4a7392772a2fba4",
@@ -387725,7 +387949,9 @@
       "status": "MEASURED",
       "at": "2026-12-23T01:43:00+00:00"
     },
-    "certificate_drift": true
+    "certificate_drift": true,
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -387787,7 +388013,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -387807,7 +388033,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-22T21:28:36+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDJPY.formula.continuous@M15#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -387856,7 +388084,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -387865,7 +388093,9 @@
     "certificate_test_ids": [
       "external.NZDCAD@M30.formula.p=8185e10d49cb4390"
     ],
-    "forward_start": "2026-12-22T18:03:44.345478+00:00"
+    "forward_start": "2026-12-22T18:03:44.345478+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDCHF.carry.asia@M15#require_quiet=True_session=asia": {
     "n": 23,
@@ -388063,7 +388293,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -388113,7 +388343,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T00:26:05+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "CHFJPY.formula.continuous@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 24]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -388162,7 +388394,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -388172,7 +388404,9 @@
     "certificate_test_ids": [
       "external.NZDCHF@M15.formula.p=1807e51ccdadfa4b"
     ],
-    "forward_start": "2026-12-22T18:03:44.345503+00:00"
+    "forward_start": "2026-12-22T18:03:44.345503+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['mean', 'spread', 8], 48]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -388180,7 +388414,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -388189,7 +388423,9 @@
     "certificate_test_ids": [
       "external.NZDCHF@M15.formula.p=7c6072a6b72c62fe"
     ],
-    "forward_start": "2026-12-22T18:03:44.345997+00:00"
+    "forward_start": "2026-12-22T18:03:44.345997+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 1,
@@ -388265,7 +388501,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -388275,7 +388511,9 @@
     "certificate_test_ids": [
       "external.EURCAD@M30.formula.p=2bd916b1962cea41"
     ],
-    "forward_start": "2026-12-22T18:03:44.346039+00:00"
+    "forward_start": "2026-12-22T18:03:44.346039+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', ['decay', 'spread', 3], 3]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -388283,7 +388521,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -388293,7 +388531,9 @@
     "certificate_test_ids": [
       "external.GBPJPY@M30.formula.p=960b38cfc0092f0c"
     ],
-    "forward_start": "2026-12-22T18:03:44.346127+00:00"
+    "forward_start": "2026-12-22T18:03:44.346127+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -388301,7 +388541,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -388310,7 +388550,9 @@
     "certificate_test_ids": [
       "external.NZDCAD.formula.p=9e48e9b180b5bee4"
     ],
-    "forward_start": "2026-12-22T18:03:44.346142+00:00"
+    "forward_start": "2026-12-22T18:03:44.346142+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -388318,7 +388560,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -388338,7 +388580,9 @@
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-22T17:40:56+00:00"
     },
-    "forward_start": "2026-12-22T18:03:44.346148+00:00"
+    "forward_start": "2026-12-22T18:03:44.346148+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -388346,7 +388590,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -388355,7 +388599,9 @@
     "certificate_test_ids": [
       "external.NZDCAD@M30.formula.p=5694d939911f5d77"
     ],
-    "forward_start": "2026-12-22T18:03:44.346152+00:00"
+    "forward_start": "2026-12-22T18:03:44.346152+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDCHF.carry.asia@M15#input_symbol=GBPJPY_session=asia": {
     "n": 23,
@@ -388613,9 +388859,9 @@
     "max_dd_r": -41.89686506448923,
     "first_entry": "2026-12-11 00:15:00+00:00",
     "last_entry": "2026-12-22 05:45:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
-    "promotion_authority": true,
+    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "23 forward observation(s) since the clock froze; 231 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
     "certificate_test_id": "external.AUDCHF@M15.carry.p=a71b91e8d1af1004",
@@ -388787,7 +389033,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-22T17:40:06+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -388795,7 +389043,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -388805,7 +389053,9 @@
     "certificate_test_ids": [
       "external.EURCHF@M15.formula.p=7540acc7fbdca38d"
     ],
-    "forward_start": "2026-12-22T18:03:44.346186+00:00"
+    "forward_start": "2026-12-22T18:03:44.346186+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDJPY.formula.continuous@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -388873,7 +389123,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -388882,7 +389132,9 @@
     "certificate_test_ids": [
       "external.NZDCAD@M30.formula.p=525e31f44da02812"
     ],
-    "forward_start": "2026-12-22T18:03:44.346210+00:00"
+    "forward_start": "2026-12-22T18:03:44.346210+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -388890,7 +389142,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -388899,7 +389151,9 @@
     "certificate_test_ids": [
       "external.NZDCHF@M15.formula.p=07a1cdfc5dfd51c2"
     ],
-    "forward_start": "2026-12-22T18:03:44.346214+00:00"
+    "forward_start": "2026-12-22T18:03:44.346214+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -388907,7 +389161,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -388916,7 +389170,9 @@
     "certificate_test_ids": [
       "external.NZDCAD@M30.formula.p=6279e399adf1d7cd"
     ],
-    "forward_start": "2026-12-22T18:03:44.346218+00:00"
+    "forward_start": "2026-12-22T18:03:44.346218+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDCHF.carry.asia@M15#input_symbol=CHFNOK_require_quiet=True_session=asia": {
     "n": 23,
@@ -389114,7 +389370,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "BLOCKED_SLEEVE_ERROR",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -389134,7 +389390,9 @@
       "status": "UNMEASURED",
       "why": "FileNotFoundError: [WinError 3] The system cannot find the path specified",
       "at": "2026-12-22T20:32:39+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=128_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -389142,7 +389400,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -389195,7 +389453,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T04:36:16+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCAD.formula.continuous@M15#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -389436,7 +389696,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -389445,7 +389705,9 @@
     "certificate_test_ids": [
       "external.NZDCAD@M30.formula.p=8d13ed8cd772686f"
     ],
-    "forward_start": "2026-12-22T18:03:44.346243+00:00"
+    "forward_start": "2026-12-22T18:03:44.346243+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 20,
@@ -389453,7 +389715,7 @@
     "max_dd_r": -3.308043546542512,
     "first_entry": "2026-12-11 00:30:00+00:00",
     "last_entry": "2026-12-21 05:30:00+00:00",
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -389611,7 +389873,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T00:27:06+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "NZDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 3]]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -389619,7 +389883,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -389629,7 +389893,9 @@
     "certificate_test_ids": [
       "external.NZDCAD.formula.p=1f6608bbe4dce2fc"
     ],
-    "forward_start": "2026-12-22T18:03:44.346251+00:00"
+    "forward_start": "2026-12-22T18:03:44.346251+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "GBPCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -389637,7 +389903,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -389647,7 +389913,9 @@
     "certificate_test_ids": [
       "external.GBPCAD@M30.formula.p=8d911f5f36f3605e"
     ],
-    "forward_start": "2026-12-22T18:03:44.346255+00:00"
+    "forward_start": "2026-12-22T18:03:44.346255+00:00",
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "AUDCHF.carry.asia@M15#input_symbol=AUDCHF_session=asia": {
     "n": 19,
@@ -390032,7 +390300,7 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "PROMOTION CANDIDATE",
+    "status": "RETIRED_ORPHAN",
     "enrolled_at": "2026-12-22T17:38:29+00:00",
     "promotion_authority": false,
     "order_authority": false,
@@ -390087,7 +390355,9 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-22T17:40:58+00:00"
-    }
+    },
+    "retired_at": "2026-12-23T08:01:07+00:00",
+    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
   },
   "XAUUSD.session_exit_overlay.continuous@M30": {
     "n": 0,
@@ -393083,15 +393353,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.446795+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.541107+00:00"
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -393099,14 +393366,11 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
-    "forward_start": "2026-12-23T05:46:27.446836+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.541209+00:00"
   },
   "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -393114,15 +393378,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.446853+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.541220+00:00"
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=192_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -393130,15 +393391,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.446866+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.541227+00:00"
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -393146,15 +393404,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.446876+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.541236+00:00"
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -393162,15 +393417,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.446881+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.541243+00:00"
   },
   "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -393178,15 +393430,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.446893+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.541258+00:00"
   },
   "AUDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=4_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -393211,15 +393460,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.446909+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.541991+00:00"
   },
   "AUDNZD.overnight_gap_decay.asia#conditioner=alt:cz_season_AUDNZD:season_pct:gt:0.5_regime=low_vol_representation=seasonality": {
     "n": 0,
@@ -393227,15 +393473,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.446912+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542009+00:00"
   },
   "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -393243,15 +393486,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.446923+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542015+00:00"
   },
   "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -393259,15 +393499,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.446936+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542019+00:00"
   },
   "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -393275,15 +393512,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.446941+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542034+00:00"
   },
   "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -393291,15 +393525,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.446946+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542058+00:00"
   },
   "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -393307,15 +393538,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.446959+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542064+00:00"
   },
   "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -393340,15 +393568,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.446973+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542071+00:00"
   },
   "CHFJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -393356,15 +393581,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.446976+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542076+00:00"
   },
   "CHFJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -393372,15 +393594,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.446987+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542081+00:00"
   },
   "EURCAD.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=asia_side_mode=revert_ttl_bars=16": {
     "n": 0,
@@ -393388,15 +393607,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.446999+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542086+00:00"
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 5,
@@ -393404,12 +393620,11 @@
     "max_dd_r": -0.03636574923545943,
     "first_entry": "2026-12-15 01:00:00+00:00",
     "last_entry": "2026-12-22 01:00:00+00:00",
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "5 forward observation(s) since the clock froze; 36 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
-    "forward_start": "2026-12-10T01:07:16+00:00",
+    "forward_start": "2026-12-23T09:02:53.542091+00:00",
     "certificate_test_id": "external.EURCHF.formula.p=415c8a3bb185d77b",
     "certificate_test_ids": [
       "external.EURCHF.formula.p=415c8a3bb185d77b"
@@ -393501,9 +393716,7 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T06:09:22+00:00"
-    },
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 5], 3]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 2,
@@ -393511,12 +393724,11 @@
     "max_dd_r": 0.0,
     "first_entry": "2026-12-21 01:00:00+00:00",
     "last_entry": "2026-12-22 01:00:00+00:00",
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "2 forward observation(s) since the clock froze; 38 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
-    "forward_start": "2026-12-19T09:23:29+00:00",
+    "forward_start": "2026-12-23T09:02:53.542098+00:00",
     "certificate_test_id": "external.EURCHF.formula.p=5c143fa442e478d2",
     "certificate_test_ids": [
       "external.EURCHF.formula.p=5c143fa442e478d2"
@@ -393597,9 +393809,7 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T06:09:31+00:00"
-    },
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -393607,12 +393817,11 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 14 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
-    "forward_start": "2026-12-19T09:23:33+00:00",
+    "forward_start": "2026-12-23T09:02:53.542104+00:00",
     "certificate_test_id": "external.EURCHF.formula.p=3dde7a8d54d0e642",
     "certificate_test_ids": [
       "external.EURCHF.formula.p=3dde7a8d54d0e642"
@@ -393683,9 +393892,7 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T06:10:18+00:00"
-    },
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    }
   },
   "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -393693,12 +393900,11 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "0 forward observation(s) since the clock froze; 14 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
-    "forward_start": "2026-12-23T05:46:27.447046+00:00",
+    "forward_start": "2026-12-23T09:02:53.542110+00:00",
     "certificate_test_id": "external.EURCHF.formula.p=54ca3391de3640ca",
     "certificate_test_ids": [
       "external.EURCHF.formula.p=54ca3391de3640ca"
@@ -393749,9 +393955,7 @@
     "forward_evidence": {
       "status": "MEASURED",
       "at": "2026-12-23T06:11:29+00:00"
-    },
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    }
   },
   "GBPJPY.entry_conditioned.asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_dows=[0]_symbol=GBPJPY": {
     "n": 0,
@@ -393759,15 +393963,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.447060+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542116+00:00"
   },
   "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -393775,15 +393976,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_REPLICATION_MISMATCH: an independent rebuild from the written spec disagrees with the desk's implementation (Sharpe MAGNITUDE disagrees: rebuilt/recorded = 0.35 outside [0.5, 2])",
-    "forward_start": "2026-12-23T05:46:27.447068+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542121+00:00"
   },
   "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -393791,15 +393989,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_REPLICATION_MISMATCH: an independent rebuild from the written spec disagrees with the desk's implementation (Sharpe MAGNITUDE disagrees: rebuilt/recorded = 0.35 outside [0.5, 2])",
-    "forward_start": "2026-12-23T05:46:27.447081+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542127+00:00"
   },
   "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -393807,15 +394002,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_REPLICATION_MISMATCH: an independent rebuild from the written spec disagrees with the desk's implementation (Sharpe MAGNITUDE disagrees: rebuilt/recorded = 0.35 outside [0.5, 2])",
-    "forward_start": "2026-12-23T05:46:27.447092+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542132+00:00"
   },
   "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -393823,15 +394015,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.447096+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542138+00:00"
   },
   "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_base_params={}_dows=[0]_symbol=CADCHF": {
     "n": 0,
@@ -393839,15 +394028,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.447101+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542142+00:00"
   },
   "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=CADCHF": {
     "n": 0,
@@ -393855,15 +394041,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.447114+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542147+00:00"
   },
   "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPMXN": {
     "n": 0,
@@ -393871,15 +394054,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.447123+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542151+00:00"
   },
   "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPNOK": {
     "n": 0,
@@ -393887,15 +394067,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.447127+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542155+00:00"
   },
   "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=GBPSEK": {
     "n": 0,
@@ -393903,15 +394080,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.447130+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542161+00:00"
   },
   "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=USDSEK": {
     "n": 0,
@@ -393919,15 +394093,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.447141+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542166+00:00"
   },
   "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=CADCHF": {
     "n": 0,
@@ -393935,15 +394106,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.447153+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542172+00:00"
   },
   "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPMXN": {
     "n": 0,
@@ -393951,15 +394119,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.447157+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542180+00:00"
   },
   "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPNOK": {
     "n": 0,
@@ -393967,15 +394132,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.447161+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542185+00:00"
   },
   "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPSEK": {
     "n": 0,
@@ -393983,15 +394145,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.447164+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542189+00:00"
   },
   "NZDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=USDSEK": {
     "n": 0,
@@ -393999,15 +394158,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.447167+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542193+00:00"
   },
   "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -394015,14 +394171,11 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
-    "forward_start": "2026-12-23T05:46:27.447171+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542199+00:00"
   },
   "NZDCAD.overnight_gap_decay.asia#regime=low_vol": {
     "n": 0,
@@ -394030,14 +394183,11 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
-    "forward_start": "2026-12-23T05:46:27.447175+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542203+00:00"
   },
   "NZDCAD.overnight_gap_decay.asia#regime=low_vol_representation=cross_asset": {
     "n": 0,
@@ -394061,14 +394211,11 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
-    "forward_start": "2026-12-23T05:46:27.447182+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542209+00:00"
   },
   "NZDCAD.overnight_gap_decay.asia#regime=low_vol_representation=macro": {
     "n": 0,
@@ -394092,14 +394239,11 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
-    "forward_start": "2026-12-23T05:46:27.447188+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542216+00:00"
   },
   "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=64_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0": {
     "n": 0,
@@ -394107,15 +394251,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.447192+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542221+00:00"
   },
   "XAUAUD.asia#session=asia_ttl_bars=24": {
     "n": 0,
@@ -394123,14 +394264,11 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
-    "forward_start": "2026-12-23T05:46:27.447195+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542226+00:00"
   },
   "XAUEUR.style_premia.asia@M15": {
     "n": 0,
@@ -394138,15 +394276,12 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNMEASURED): no independent replication under this spec yet -- no written specification in the spec book for family 'style_premia'",
-    "forward_start": "2026-12-23T05:46:27.447198+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542231+00:00"
   },
   "XBRUSD.carry.asia": {
     "n": 0,
@@ -394154,14 +394289,11 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "RETIRED_ORPHAN",
+    "status": "ACTIVE",
     "enrolled_at": "2026-12-23T05:30:23+00:00",
-    "promotion_authority": false,
     "order_authority": false,
     "evidence_note": "clock enrolled; forward replay pending",
     "integrity_hold": "HELD_UNREPLICATED (UNREACHED): no independent replication under this spec yet -- the replication lane has not judged this certificate yet; it judges never-judged certificates first, so this clears within about one hourly pass",
-    "forward_start": "2026-12-23T05:46:27.447203+00:00",
-    "retired_at": "2026-12-23T05:00:15+00:00",
-    "retire_reason": "no engine enrols this row; its day count and trade count are FROZEN. A stopped clock counted as forward evidence would take a day-14 verdict on stale trades. Evidence preserved; revive only through a fresh certificate and a new pre-registered window."
+    "forward_start": "2026-12-23T09:02:53.542236+00:00"
   }
 }

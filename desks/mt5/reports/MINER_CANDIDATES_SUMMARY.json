@@ -1,38 +1,39 @@
 {
- "compiled_at": "2026-12-23T08:36:45+00:00",
+ "compiled_at": "2026-12-23T09:01:12+00:00",
  "freshness": {
-  "written_at": "2026-12-23T08:41:18+00:00",
+  "written_at": "2026-12-23T09:05:51+00:00",
   "max_age_s": 7200,
   "budget_s": 2100.0,
-  "elapsed_s": 273.3,
+  "elapsed_s": 279.5,
   "phase_s": {
-   "setup_s": 6.6,
-   "intake_s": 33.0,
-   "compile_s": 75.6,
-   "graph_s": 116.6,
-   "steer_s": 260.1,
-   "stamp_s": 273.3
+   "setup_s": 10.7,
+   "intake_s": 31.4,
+   "compile_s": 108.1,
+   "graph_s": 131.0,
+   "steer_s": 264.8,
+   "stamp_s": 279.5
   },
   "partial": false,
   "rows_deferred_uncompiled": 0,
   "rule": "RED when now - compiled_at > max_age_s; scripts/check_desk_health.py"
  },
  "source_artifact": "desks/mt5/data/hypotheses/miner_candidates.json (box-local, ~70 MB)",
- "rows_accounted": 4776,
- "executable_candidates": 26807,
- "deepening_tasks": 117,
+ "rows_accounted": 5546,
+ "executable_candidates": 21325,
+ "deepening_tasks": 108,
  "docket_cells_by_source": {
-  "session_structure": 18900,
+  "transfer": 12216,
   "ftmo_allocator": 5922,
-  "qd_frontier:explorer": 942,
-  "moat_tape": 440,
-  "keyed_sources": 384,
-  "dataset_translator": 109,
-  "qd_frontier:exploiter": 42,
-  "mql_code_github": 42,
-  "qd_frontier:connector": 18,
-  "gplearn_factory": 5,
-  "lens_map": 3
+  "central_bank": 1050,
+  "swarm": 921,
+  "moat_tape": 600,
+  "evolution": 288,
+  "cot": 126,
+  "mql_code_github": 105,
+  "cell_emitter": 42,
+  "deep_forest": 42,
+  "method_nsga2": 12,
+  "boost_alpha": 1
  },
  "moat_lanes": {
   "moat_factory": {
@@ -95,214 +96,166 @@
    "owes_convertible_rows": 0,
    "convertible_conversion_rate": 1.0
   },
-  "session_structure": {
-   "rows": 1560,
-   "candidates": 18900,
+  "transfer": {
+   "rows": 2000,
+   "candidates": 12222,
    "deepening": 0,
-   "convertible_rows": 900,
-   "converted_rows": 900,
-   "valid_refusals": 660,
-   "invalid_cells": 0,
-   "unresolved_rows": 0,
-   "deepening_recovered": 0,
-   "deepening_terminal_refusals": 0,
-   "dispositions": {
-    "EXACT_RECIPE": 1560
-   },
-   "exotic_untradable_cells": 13860,
-   "owes_convertible_rows": 0,
-   "convertible_conversion_rate": 1.0
-  },
-  "keyed_sources": {
-   "rows": 346,
-   "candidates": 384,
-   "deepening": 0,
-   "convertible_rows": 346,
-   "converted_rows": 346,
+   "convertible_rows": 2000,
+   "converted_rows": 2000,
    "valid_refusals": 0,
    "invalid_cells": 0,
    "unresolved_rows": 0,
    "deepening_recovered": 0,
    "deepening_terminal_refusals": 0,
    "dispositions": {
-    "EXACT_RECIPE": 346
+    "EXACT_RECIPE": 2000
    },
    "owes_convertible_rows": 0,
    "convertible_conversion_rate": 1.0
   },
-  "index_discovery": {
-   "rows": 301,
-   "candidates": 0,
-   "deepening": 11,
-   "convertible_rows": 0,
-   "converted_rows": 0,
-   "valid_refusals": 301,
+  "central_bank": {
+   "rows": 706,
+   "candidates": 1050,
+   "deepening": 0,
+   "convertible_rows": 682,
+   "converted_rows": 682,
+   "valid_refusals": 24,
    "invalid_cells": 0,
    "unresolved_rows": 0,
-   "deepening_recovered": 0,
-   "deepening_terminal_refusals": 290,
+   "deepening_recovered": 3,
+   "deepening_terminal_refusals": 23,
    "dispositions": {
-    "EMPTY_CAPTURE": 301
+    "STRUCTURED_EVENT": 681,
+    "EMPTY_CAPTURE": 23,
+    "STRUCTURED_CB_SPEECH": 2
    },
+   "exotic_untradable_cells": 115416,
    "owes_convertible_rows": 0,
    "convertible_conversion_rate": 1.0
   },
-  "moat_tape": {
-   "rows": 72,
-   "candidates": 440,
-   "deepening": 1,
-   "convertible_rows": 23,
-   "converted_rows": 23,
-   "valid_refusals": 27,
-   "invalid_cells": 0,
-   "unresolved_rows": 22,
-   "deepening_recovered": 0,
-   "deepening_terminal_refusals": 0,
-   "dispositions": {
-    "EXACT_RECIPE": 50,
-    "NEEDS_SYMBOL_EXTRACTION": 22
-   },
-   "exotic_untradable_cells": 540,
-   "owes_convertible_rows": 0,
-   "convertible_conversion_rate": 1.0
-  },
-  "dataset_translator": {
-   "rows": 69,
-   "candidates": 109,
+  "evolution": {
+   "rows": 216,
+   "candidates": 288,
    "deepening": 0,
-   "convertible_rows": 69,
-   "converted_rows": 69,
+   "convertible_rows": 216,
+   "converted_rows": 216,
    "valid_refusals": 0,
    "invalid_cells": 0,
    "unresolved_rows": 0,
    "deepening_recovered": 0,
    "deepening_terminal_refusals": 0,
    "dispositions": {
-    "EXACT_RECIPE": 69
-   },
-   "owes_convertible_rows": 0,
-   "convertible_conversion_rate": 1.0
-  },
-  "mql_code_github": {
-   "rows": 62,
-   "candidates": 42,
-   "deepening": 17,
-   "convertible_rows": 3,
-   "converted_rows": 3,
-   "valid_refusals": 42,
-   "invalid_cells": 0,
-   "unresolved_rows": 17,
-   "deepening_recovered": 2,
-   "deepening_terminal_refusals": 42,
-   "dispositions": {
-    "NEEDS_SYMBOL_EXTRACTION": 53,
-    "NEEDS_EXACT_RULE_EXTRACTION": 6,
-    "TEXT_EXTRACTED": 1,
-    "RECOVERED_BY_DEEPENING": 2
+    "EXACT_RECIPE": 216
    },
    "owes_convertible_rows": 0,
    "convertible_conversion_rate": 1.0
   },
   "deep_forest": {
-   "rows": 35,
-   "candidates": 0,
-   "deepening": 5,
-   "convertible_rows": 0,
-   "converted_rows": 0,
-   "valid_refusals": 30,
+   "rows": 158,
+   "candidates": 63,
+   "deepening": 47,
+   "convertible_rows": 3,
+   "converted_rows": 3,
+   "valid_refusals": 107,
    "invalid_cells": 0,
-   "unresolved_rows": 5,
+   "unresolved_rows": 48,
    "deepening_recovered": 0,
-   "deepening_terminal_refusals": 30,
+   "deepening_terminal_refusals": 107,
    "dispositions": {
-    "NEEDS_EXACT_RULE_EXTRACTION": 6,
-    "NEEDS_SYMBOL_EXTRACTION": 29
+    "NEEDS_SYMBOL_EXTRACTION": 104,
+    "NEEDS_EXACT_RULE_EXTRACTION": 51,
+    "TEXT_EXTRACTED": 3
    },
    "owes_convertible_rows": 0,
    "convertible_conversion_rate": 1.0
   },
-  "shipping": {
-   "rows": 28,
-   "candidates": 0,
-   "deepening": 28,
-   "convertible_rows": 0,
-   "converted_rows": 0,
-   "valid_refusals": 0,
+  "mql_code_github": {
+   "rows": 106,
+   "candidates": 105,
+   "deepening": 32,
+   "convertible_rows": 8,
+   "converted_rows": 8,
+   "valid_refusals": 66,
    "invalid_cells": 0,
-   "unresolved_rows": 28,
+   "unresolved_rows": 32,
+   "deepening_recovered": 4,
+   "deepening_terminal_refusals": 66,
+   "dispositions": {
+    "NEEDS_SYMBOL_EXTRACTION": 67,
+    "NEEDS_EXACT_RULE_EXTRACTION": 31,
+    "TEXT_EXTRACTED": 4,
+    "RECOVERED_BY_DEEPENING": 4
+   },
+   "owes_convertible_rows": 0,
+   "convertible_conversion_rate": 1.0
+  },
+  "moat_tape": {
+   "rows": 69,
+   "candidates": 600,
+   "deepening": 1,
+   "convertible_rows": 31,
+   "converted_rows": 31,
+   "valid_refusals": 23,
+   "invalid_cells": 0,
+   "unresolved_rows": 15,
    "deepening_recovered": 0,
    "deepening_terminal_refusals": 0,
    "dispositions": {
-    "NEEDS_EXACT_RULE_EXTRACTION": 28
+    "EXACT_RECIPE": 54,
+    "NEEDS_SYMBOL_EXTRACTION": 15
    },
+   "exotic_untradable_cells": 460,
    "owes_convertible_rows": 0,
    "convertible_conversion_rate": 1.0
   },
-  "tradingview": {
-   "rows": 16,
-   "candidates": 0,
-   "deepening": 14,
-   "convertible_rows": 0,
-   "converted_rows": 0,
-   "valid_refusals": 2,
-   "invalid_cells": 0,
-   "unresolved_rows": 14,
-   "deepening_recovered": 0,
-   "deepening_terminal_refusals": 2,
-   "dispositions": {
-    "NEEDS_SYMBOL_EXTRACTION": 13,
-    "NEEDS_EXACT_RULE_EXTRACTION": 3
-   },
-   "owes_convertible_rows": 0,
-   "convertible_conversion_rate": 1.0
-  },
-  "qd_frontier:exploiter": {
-   "rows": 15,
-   "candidates": 45,
+  "swarm": {
+   "rows": 41,
+   "candidates": 921,
    "deepening": 0,
-   "convertible_rows": 15,
-   "converted_rows": 15,
+   "convertible_rows": 41,
+   "converted_rows": 41,
    "valid_refusals": 0,
    "invalid_cells": 0,
    "unresolved_rows": 0,
    "deepening_recovered": 0,
    "deepening_terminal_refusals": 0,
    "dispositions": {
-    "EXACT_RECIPE": 15
+    "EXACT_RECIPE": 41
    },
    "owes_convertible_rows": 0,
    "convertible_conversion_rate": 1.0
   },
-  "qd_frontier:connector": {
-   "rows": 15,
-   "candidates": 100,
+  "method_nsga2": {
+   "rows": 12,
+   "candidates": 12,
    "deepening": 0,
-   "convertible_rows": 15,
-   "converted_rows": 15,
+   "convertible_rows": 12,
+   "converted_rows": 12,
    "valid_refusals": 0,
    "invalid_cells": 0,
    "unresolved_rows": 0,
    "deepening_recovered": 0,
    "deepening_terminal_refusals": 0,
    "dispositions": {
-    "EXACT_RECIPE": 15
+    "EXACT_RECIPE": 12
    },
    "owes_convertible_rows": 0,
    "convertible_conversion_rate": 1.0
   },
-  "qd_frontier:explorer": {
-   "rows": 15,
-   "candidates": 942,
-   "deepening": 0,
-   "convertible_rows": 15,
-   "converted_rows": 15,
+  "mql5_codebase": {
+   "rows": 12,
+   "candidates": 21,
+   "deepening": 11,
+   "convertible_rows": 1,
+   "converted_rows": 1,
    "valid_refusals": 0,
    "invalid_cells": 0,
-   "unresolved_rows": 0,
+   "unresolved_rows": 11,
    "deepening_recovered": 0,
    "deepening_terminal_refusals": 0,
    "dispositions": {
-    "EXACT_RECIPE": 15
+    "NEEDS_EXACT_RULE_EXTRACTION": 11,
+    "TEXT_EXTRACTED": 1
    },
    "owes_convertible_rows": 0,
    "convertible_conversion_rate": 1.0
@@ -325,43 +278,44 @@
    "owes_convertible_rows": 0,
    "convertible_conversion_rate": 1.0
   },
-  "mql5_articles": {
-   "rows": 11,
-   "candidates": 0,
-   "deepening": 11,
-   "convertible_rows": 0,
-   "converted_rows": 0,
-   "valid_refusals": 0,
+  "cot": {
+   "rows": 10,
+   "candidates": 126,
+   "deepening": 0,
+   "convertible_rows": 9,
+   "converted_rows": 9,
+   "valid_refusals": 1,
    "invalid_cells": 0,
-   "unresolved_rows": 11,
+   "unresolved_rows": 0,
    "deepening_recovered": 0,
    "deepening_terminal_refusals": 0,
    "dispositions": {
-    "NEEDS_EXACT_RULE_EXTRACTION": 7,
-    "NEEDS_SYMBOL_EXTRACTION": 4
+    "STRUCTURED_COT": 10
    },
+   "exotic_untradable_cells": 21,
    "owes_convertible_rows": 0,
    "convertible_conversion_rate": 1.0
   },
-  "mql5_codebase": {
+  "tradingview": {
    "rows": 9,
-   "candidates": 0,
-   "deepening": 9,
-   "convertible_rows": 0,
-   "converted_rows": 0,
-   "valid_refusals": 0,
+   "candidates": 21,
+   "deepening": 7,
+   "convertible_rows": 1,
+   "converted_rows": 1,
+   "valid_refusals": 1,
    "invalid_cells": 0,
-   "unresolved_rows": 9,
-   "deepening_recovered": 0,
-   "deepening_terminal_refusals": 0,
+   "unresolved_rows": 7,
+   "deepening_recovered": 1,
+   "deepening_terminal_refusals": 1,
    "dispositions": {
-    "NEEDS_SYMBOL_EXTRACTION": 3,
-    "NEEDS_EXACT_RULE_EXTRACTION": 6
+    "NEEDS_SYMBOL_EXTRACTION": 7,
+    "RECOVERED_BY_DEEPENING": 1,
+    "NEEDS_EXACT_RULE_EXTRACTION": 1
    },
    "owes_convertible_rows": 0,
    "convertible_conversion_rate": 1.0
   },
-  "reddit": {
+  "mql5_articles": {
    "rows": 7,
    "candidates": 0,
    "deepening": 7,
@@ -373,65 +327,32 @@
    "deepening_recovered": 0,
    "deepening_terminal_refusals": 0,
    "dispositions": {
-    "NEEDS_EXACT_RULE_EXTRACTION": 7
+    "NEEDS_SYMBOL_EXTRACTION": 6,
+    "NEEDS_EXACT_RULE_EXTRACTION": 1
    },
    "owes_convertible_rows": 0,
    "convertible_conversion_rate": 1.0
   },
-  "google_trends": {
-   "rows": 6,
-   "candidates": 0,
-   "deepening": 6,
-   "convertible_rows": 0,
-   "converted_rows": 0,
-   "valid_refusals": 0,
-   "invalid_cells": 0,
-   "unresolved_rows": 6,
-   "deepening_recovered": 0,
-   "deepening_terminal_refusals": 0,
-   "dispositions": {
-    "NEEDS_EXACT_RULE_EXTRACTION": 6
-   },
-   "owes_convertible_rows": 0,
-   "convertible_conversion_rate": 1.0
-  },
-  "earnings": {
-   "rows": 5,
-   "candidates": 0,
-   "deepening": 5,
-   "convertible_rows": 0,
-   "converted_rows": 0,
-   "valid_refusals": 0,
-   "invalid_cells": 0,
-   "unresolved_rows": 5,
-   "deepening_recovered": 0,
-   "deepening_terminal_refusals": 0,
-   "dispositions": {
-    "NEEDS_EXACT_RULE_EXTRACTION": 5
-   },
-   "owes_convertible_rows": 0,
-   "convertible_conversion_rate": 1.0
-  },
-  "gplearn_factory": {
-   "rows": 5,
-   "candidates": 5,
+  "cell_emitter": {
+   "rows": 1,
+   "candidates": 42,
    "deepening": 0,
-   "convertible_rows": 5,
-   "converted_rows": 5,
+   "convertible_rows": 1,
+   "converted_rows": 1,
    "valid_refusals": 0,
    "invalid_cells": 0,
    "unresolved_rows": 0,
    "deepening_recovered": 0,
    "deepening_terminal_refusals": 0,
    "dispositions": {
-    "EXACT_RECIPE": 5
+    "STRUCTURED_HYPOTHESIS": 1
    },
    "owes_convertible_rows": 0,
    "convertible_conversion_rate": 1.0
   },
-  "lens_map": {
+  "boost_alpha": {
    "rows": 1,
-   "candidates": 3,
+   "candidates": 1,
    "deepening": 0,
    "convertible_rows": 1,
    "converted_rows": 1,
@@ -464,25 +385,34 @@
   "kimi_k3_deep_forest"
  ],
  "intake": {
-  "max_rows_per_pass": 266211,
+  "max_rows_per_pass": 223821,
   "deferred_files": 0,
-  "files_seen": 17,
+  "files_seen": 48,
   "bound_hit": false,
-  "cursor_start": "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\ftmo_allocator\\ftmo_gap_hypotheses.jsonl",
+  "cursor_start": "C:\\opt\\quant\\desks\\mt5\\data\\intelligence\\swarm\\swarm_20261223T090116_openrouter-0626ba9761.jsonl",
   "cursor_next": "",
   "cursor_row_offset": 0,
   "cursor_file_size": 0,
   "cursor_prefix_sha256": null,
-  "cycle_cutoff_utc": "2026-12-16T08:36:45+00:00",
-  "files_already_compiled": 7609,
-  "files_pending": 17,
+  "cycle_cutoff_utc": "2026-12-16T09:01:12+00:00",
+  "files_already_compiled": 7594,
+  "files_pending": 48,
   "rows_deferred_uncompiled": 0,
-  "pass_compiled_at": "2026-12-23T08:36:45.356779+00:00",
+  "pass_compiled_at": "2026-12-23T09:01:12.512604+00:00",
   "resumed_path": null,
   "files_unmerged_requeued": 0,
   "merge_ack_gating": true,
   "files_unmerged": 0,
   "by_seat": {
+   "swarm": {
+    "listed": 2170,
+    "already_compiled": 154,
+    "pending": 10,
+    "before_cycle_unrecorded": 1993,
+    "compiled_in_window": 154,
+    "completed_this_pass": 10,
+    "duplicate_rows": 0
+   },
    "ftmo_allocator": {
     "listed": 1,
     "already_compiled": 0,
@@ -492,93 +422,57 @@
     "completed_this_pass": 1,
     "duplicate_rows": 0
    },
-   "world": {
-    "listed": 7536,
-    "already_compiled": 197,
-    "pending": 2,
-    "before_cycle_unrecorded": 7337,
-    "compiled_in_window": 197,
-    "completed_this_pass": 2,
-    "duplicate_rows": 0
-   },
-   "macro_state_engine": {
-    "listed": 600,
-    "already_compiled": 261,
+   "cot": {
+    "listed": 672,
+    "already_compiled": 106,
     "pending": 1,
-    "before_cycle_unrecorded": 338,
-    "compiled_in_window": 261,
+    "before_cycle_unrecorded": 565,
+    "compiled_in_window": 106,
     "completed_this_pass": 1,
     "duplicate_rows": 0
    },
-   "intelligence": {
-    "listed": 13,
+   "cell_emitter": {
+    "listed": 19,
     "already_compiled": 1,
     "pending": 1,
-    "before_cycle_unrecorded": 11,
+    "before_cycle_unrecorded": 17,
     "compiled_in_window": 1,
     "completed_this_pass": 1,
     "duplicate_rows": 0
    },
-   "dataset_translator": {
-    "listed": 17,
-    "already_compiled": 6,
-    "pending": 1,
-    "before_cycle_unrecorded": 10,
-    "compiled_in_window": 6,
-    "completed_this_pass": 1,
+   "method_nsga2": {
+    "listed": 6,
+    "already_compiled": 0,
+    "pending": 6,
+    "before_cycle_unrecorded": 0,
+    "compiled_in_window": 0,
+    "completed_this_pass": 6,
     "duplicate_rows": 0
    },
-   "index_discovery": {
-    "listed": 199,
-    "already_compiled": 8,
-    "pending": 1,
-    "before_cycle_unrecorded": 190,
-    "compiled_in_window": 8,
-    "completed_this_pass": 1,
+   "world": {
+    "listed": 7538,
+    "already_compiled": 196,
+    "pending": 3,
+    "before_cycle_unrecorded": 7337,
+    "compiled_in_window": 196,
+    "completed_this_pass": 3,
     "duplicate_rows": 0
    },
-   "gplearn_factory": {
-    "listed": 380,
-    "already_compiled": 158,
+   "forexfactory": {
+    "listed": 735,
+    "already_compiled": 94,
     "pending": 2,
-    "before_cycle_unrecorded": 220,
-    "compiled_in_window": 158,
+    "before_cycle_unrecorded": 639,
+    "compiled_in_window": 94,
     "completed_this_pass": 2,
     "duplicate_rows": 0
    },
-   "keyed_sources": {
-    "listed": 28,
-    "already_compiled": 3,
+   "physics_lab": {
+    "listed": 45,
+    "already_compiled": 0,
     "pending": 1,
-    "before_cycle_unrecorded": 24,
-    "compiled_in_window": 3,
-    "completed_this_pass": 1,
-    "duplicate_rows": 0
-   },
-   "session_structure": {
-    "listed": 86,
-    "already_compiled": 12,
-    "pending": 1,
-    "before_cycle_unrecorded": 73,
-    "compiled_in_window": 12,
-    "completed_this_pass": 1,
-    "duplicate_rows": 0
-   },
-   "lens_map": {
-    "listed": 10,
-    "already_compiled": 5,
-    "pending": 1,
-    "before_cycle_unrecorded": 4,
-    "compiled_in_window": 5,
-    "completed_this_pass": 1,
-    "duplicate_rows": 0
-   },
-   "qd_frontier": {
-    "listed": 256,
-    "already_compiled": 92,
-    "pending": 1,
-    "before_cycle_unrecorded": 163,
-    "compiled_in_window": 92,
+    "before_cycle_unrecorded": 44,
+    "compiled_in_window": 0,
     "completed_this_pass": 1,
     "duplicate_rows": 0
    },
@@ -591,14 +485,185 @@
     "completed_this_pass": 2,
     "duplicate_rows": 0
    },
+   "central_banks": {
+    "listed": 1544,
+    "already_compiled": 100,
+    "pending": 2,
+    "before_cycle_unrecorded": 1442,
+    "compiled_in_window": 100,
+    "completed_this_pass": 2,
+    "duplicate_rows": 1
+   },
+   "transfer": {
+    "listed": 153,
+    "already_compiled": 19,
+    "pending": 1,
+    "before_cycle_unrecorded": 133,
+    "compiled_in_window": 19,
+    "completed_this_pass": 1,
+    "duplicate_rows": 0
+   },
+   "evolution": {
+    "listed": 299,
+    "already_compiled": 32,
+    "pending": 1,
+    "before_cycle_unrecorded": 266,
+    "compiled_in_window": 32,
+    "completed_this_pass": 1,
+    "duplicate_rows": 0
+   },
+   "quantconnect": {
+    "listed": 1661,
+    "already_compiled": 105,
+    "pending": 2,
+    "before_cycle_unrecorded": 1554,
+    "compiled_in_window": 105,
+    "completed_this_pass": 2,
+    "duplicate_rows": 0
+   },
+   "tradingview": {
+    "listed": 449,
+    "already_compiled": 102,
+    "pending": 2,
+    "before_cycle_unrecorded": 345,
+    "compiled_in_window": 102,
+    "completed_this_pass": 2,
+    "duplicate_rows": 0
+   },
+   "boost_alpha": {
+    "listed": 123,
+    "already_compiled": 119,
+    "pending": 2,
+    "before_cycle_unrecorded": 2,
+    "compiled_in_window": 119,
+    "completed_this_pass": 2,
+    "duplicate_rows": 0
+   },
+   "mql_code_github": {
+    "listed": 344,
+    "already_compiled": 103,
+    "pending": 1,
+    "before_cycle_unrecorded": 240,
+    "compiled_in_window": 103,
+    "completed_this_pass": 1,
+    "duplicate_rows": 0
+   },
+   "mql5": {
+    "listed": 5348,
+    "already_compiled": 408,
+    "pending": 8,
+    "before_cycle_unrecorded": 4932,
+    "compiled_in_window": 408,
+    "completed_this_pass": 8,
+    "duplicate_rows": 0
+   },
+   "github": {
+    "listed": 962,
+    "already_compiled": 104,
+    "pending": 1,
+    "before_cycle_unrecorded": 857,
+    "compiled_in_window": 104,
+    "completed_this_pass": 1,
+    "duplicate_rows": 0
+   },
+   "youtube": {
+    "listed": 1183,
+    "already_compiled": 107,
+    "pending": 1,
+    "before_cycle_unrecorded": 1075,
+    "compiled_in_window": 107,
+    "completed_this_pass": 1,
+    "duplicate_rows": 0
+   },
+   "macro_state_engine": {
+    "listed": 600,
+    "already_compiled": 262,
+    "pending": 0,
+    "before_cycle_unrecorded": 338,
+    "compiled_in_window": 262,
+    "completed_this_pass": 0,
+    "duplicate_rows": 0
+   },
+   "intelligence": {
+    "listed": 13,
+    "already_compiled": 2,
+    "pending": 0,
+    "before_cycle_unrecorded": 11,
+    "compiled_in_window": 2,
+    "completed_this_pass": 0,
+    "duplicate_rows": 0
+   },
+   "dataset_translator": {
+    "listed": 17,
+    "already_compiled": 7,
+    "pending": 0,
+    "before_cycle_unrecorded": 10,
+    "compiled_in_window": 7,
+    "completed_this_pass": 0,
+    "duplicate_rows": 0
+   },
+   "index_discovery": {
+    "listed": 199,
+    "already_compiled": 9,
+    "pending": 0,
+    "before_cycle_unrecorded": 190,
+    "compiled_in_window": 9,
+    "completed_this_pass": 0,
+    "duplicate_rows": 0
+   },
+   "gplearn_factory": {
+    "listed": 380,
+    "already_compiled": 160,
+    "pending": 0,
+    "before_cycle_unrecorded": 220,
+    "compiled_in_window": 160,
+    "completed_this_pass": 0,
+    "duplicate_rows": 0
+   },
+   "keyed_sources": {
+    "listed": 28,
+    "already_compiled": 4,
+    "pending": 0,
+    "before_cycle_unrecorded": 24,
+    "compiled_in_window": 4,
+    "completed_this_pass": 0,
+    "duplicate_rows": 0
+   },
+   "session_structure": {
+    "listed": 86,
+    "already_compiled": 12,
+    "pending": 0,
+    "before_cycle_unrecorded": 73,
+    "compiled_in_window": 12,
+    "completed_this_pass": 0,
+    "duplicate_rows": 0
+   },
+   "lens_map": {
+    "listed": 10,
+    "already_compiled": 6,
+    "pending": 0,
+    "before_cycle_unrecorded": 4,
+    "compiled_in_window": 6,
+    "completed_this_pass": 0,
+    "duplicate_rows": 0
+   },
+   "qd_frontier": {
+    "listed": 256,
+    "already_compiled": 93,
+    "pending": 0,
+    "before_cycle_unrecorded": 163,
+    "compiled_in_window": 93,
+    "completed_this_pass": 0,
+    "duplicate_rows": 0
+   },
    "shipping": {
     "listed": 483,
-    "already_compiled": 104,
-    "pending": 2,
+    "already_compiled": 106,
+    "pending": 0,
     "before_cycle_unrecorded": 377,
-    "compiled_in_window": 104,
-    "completed_this_pass": 2,
-    "duplicate_rows": 28
+    "compiled_in_window": 106,
+    "completed_this_pass": 0,
+    "duplicate_rows": 0
    },
    "event_response_atlas": {
     "listed": 402,
@@ -638,10 +703,10 @@
    },
    "academic": {
     "listed": 845,
-    "already_compiled": 103,
+    "already_compiled": 102,
     "pending": 0,
     "before_cycle_unrecorded": 742,
-    "compiled_in_window": 103,
+    "compiled_in_window": 102,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
@@ -656,10 +721,10 @@
    },
    "propfirm_boards": {
     "listed": 1443,
-    "already_compiled": 103,
+    "already_compiled": 102,
     "pending": 0,
     "before_cycle_unrecorded": 1340,
-    "compiled_in_window": 103,
+    "compiled_in_window": 102,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
@@ -735,15 +800,6 @@
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
-   "quantconnect": {
-    "listed": 1660,
-    "already_compiled": 106,
-    "pending": 0,
-    "before_cycle_unrecorded": 1554,
-    "compiled_in_window": 106,
-    "completed_this_pass": 0,
-    "duplicate_rows": 0
-   },
    "collective2": {
     "listed": 1216,
     "already_compiled": 1,
@@ -798,24 +854,6 @@
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
-   "transfer": {
-    "listed": 152,
-    "already_compiled": 19,
-    "pending": 0,
-    "before_cycle_unrecorded": 132,
-    "compiled_in_window": 19,
-    "completed_this_pass": 0,
-    "duplicate_rows": 0
-   },
-   "evolution": {
-    "listed": 298,
-    "already_compiled": 32,
-    "pending": 0,
-    "before_cycle_unrecorded": 265,
-    "compiled_in_window": 32,
-    "completed_this_pass": 0,
-    "duplicate_rows": 0
-   },
    "mql5_survivors": {
     "listed": 2230,
     "already_compiled": 1,
@@ -847,17 +885,8 @@
     "listed": 1468,
     "already_compiled": 155,
     "pending": 0,
-    "before_cycle_unrecorded": 1310,
+    "before_cycle_unrecorded": 1313,
     "compiled_in_window": 155,
-    "completed_this_pass": 0,
-    "duplicate_rows": 0
-   },
-   "swarm": {
-    "listed": 2160,
-    "already_compiled": 167,
-    "pending": 0,
-    "before_cycle_unrecorded": 1993,
-    "compiled_in_window": 167,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
@@ -875,60 +904,6 @@
     "already_compiled": 107,
     "pending": 0,
     "before_cycle_unrecorded": 702,
-    "compiled_in_window": 107,
-    "completed_this_pass": 0,
-    "duplicate_rows": 0
-   },
-   "tradingview": {
-    "listed": 448,
-    "already_compiled": 103,
-    "pending": 0,
-    "before_cycle_unrecorded": 345,
-    "compiled_in_window": 103,
-    "completed_this_pass": 0,
-    "duplicate_rows": 0
-   },
-   "mql_code_github": {
-    "listed": 343,
-    "already_compiled": 103,
-    "pending": 0,
-    "before_cycle_unrecorded": 240,
-    "compiled_in_window": 103,
-    "completed_this_pass": 0,
-    "duplicate_rows": 0
-   },
-   "mql5": {
-    "listed": 5344,
-    "already_compiled": 412,
-    "pending": 0,
-    "before_cycle_unrecorded": 4932,
-    "compiled_in_window": 412,
-    "completed_this_pass": 0,
-    "duplicate_rows": 0
-   },
-   "boost_alpha": {
-    "listed": 121,
-    "already_compiled": 119,
-    "pending": 0,
-    "before_cycle_unrecorded": 2,
-    "compiled_in_window": 119,
-    "completed_this_pass": 0,
-    "duplicate_rows": 0
-   },
-   "github": {
-    "listed": 961,
-    "already_compiled": 104,
-    "pending": 0,
-    "before_cycle_unrecorded": 857,
-    "compiled_in_window": 104,
-    "completed_this_pass": 0,
-    "duplicate_rows": 0
-   },
-   "youtube": {
-    "listed": 1182,
-    "already_compiled": 107,
-    "pending": 0,
-    "before_cycle_unrecorded": 1075,
     "compiled_in_window": 107,
     "completed_this_pass": 0,
     "duplicate_rows": 0
@@ -1007,10 +982,10 @@
    },
    "correlations": {
     "listed": 1530,
-    "already_compiled": 103,
+    "already_compiled": 102,
     "pending": 0,
     "before_cycle_unrecorded": 1427,
-    "compiled_in_window": 103,
+    "compiled_in_window": 102,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
@@ -1050,15 +1025,6 @@
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
-   "cot": {
-    "listed": 671,
-    "already_compiled": 106,
-    "pending": 0,
-    "before_cycle_unrecorded": 565,
-    "compiled_in_window": 106,
-    "completed_this_pass": 0,
-    "duplicate_rows": 0
-   },
    "gen_coint_pairs": {
     "listed": 1,
     "already_compiled": 1,
@@ -1073,15 +1039,6 @@
     "already_compiled": 1,
     "pending": 0,
     "before_cycle_unrecorded": 0,
-    "compiled_in_window": 1,
-    "completed_this_pass": 0,
-    "duplicate_rows": 0
-   },
-   "cell_emitter": {
-    "listed": 18,
-    "already_compiled": 1,
-    "pending": 0,
-    "before_cycle_unrecorded": 17,
     "compiled_in_window": 1,
     "completed_this_pass": 0,
     "duplicate_rows": 0
@@ -1232,10 +1189,10 @@
    },
    "combiner": {
     "listed": 390,
-    "already_compiled": 138,
+    "already_compiled": 137,
     "pending": 0,
     "before_cycle_unrecorded": 252,
-    "compiled_in_window": 138,
+    "compiled_in_window": 137,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
@@ -1371,24 +1328,6 @@
     "pending": 0,
     "before_cycle_unrecorded": 7,
     "compiled_in_window": 2,
-    "completed_this_pass": 0,
-    "duplicate_rows": 0
-   },
-   "forexfactory": {
-    "listed": 734,
-    "already_compiled": 95,
-    "pending": 0,
-    "before_cycle_unrecorded": 639,
-    "compiled_in_window": 95,
-    "completed_this_pass": 0,
-    "duplicate_rows": 0
-   },
-   "central_banks": {
-    "listed": 1543,
-    "already_compiled": 101,
-    "pending": 0,
-    "before_cycle_unrecorded": 1442,
-    "compiled_in_window": 101,
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
@@ -1968,15 +1907,6 @@
     "completed_this_pass": 0,
     "duplicate_rows": 0
    },
-   "physics_lab": {
-    "listed": 44,
-    "already_compiled": 0,
-    "pending": 0,
-    "before_cycle_unrecorded": 44,
-    "compiled_in_window": 0,
-    "completed_this_pass": 0,
-    "duplicate_rows": 0
-   },
    "retail_sentiment": {
     "listed": 8,
     "already_compiled": 0,
@@ -2529,18 +2459,18 @@
   }
  },
  "conversion_contract": {
-  "convertible_rows": 2661,
-  "converted_rows": 2661,
+  "convertible_rows": 4275,
+  "converted_rows": 4275,
   "convertible_conversion_rate": 1.0,
   "silent_loss": 0,
   "conversion_debt": 0,
   "invalid_cells": 0,
-  "deepening_recovered_rows": 2,
-  "deepening_terminal_refusals": 372,
-  "unresolved_rows": 127,
-  "disposition_debt": 127,
-  "terminally_disposed_rows": 4649,
-  "disposition_coverage": 0.973409,
+  "deepening_recovered_rows": 8,
+  "deepening_terminal_refusals": 205,
+  "unresolved_rows": 123,
+  "disposition_debt": 123,
+  "terminally_disposed_rows": 5423,
+  "disposition_coverage": 0.977822,
   "complete": false,
   "rule": "100% of genuinely convertible rows emit a valid executable AlphaCell; 100% of all rows must ultimately become a cell or named refusal; pending deepening stays UNRESOLVED and is never forged into strategy yield",
   "producers_with_debt": []
