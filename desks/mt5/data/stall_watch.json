@@ -1,83 +1,90 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "STACKED moat_silver: killed duplicate pid 38744 (kept oldest 14000)",
+                    "STACKED moat_silver: killed duplicate pid 48272 (kept oldest 14000)",
+                    "STACKED moat_silver: killed duplicate pid 43704 (kept oldest 14000)",
+                    "STACKED moat_silver: killed duplicate pid 18028 (kept oldest 14000)",
+                    "FAILING MT5-Hourly: last result -2147020576, but its work is ALREADY RUNNING -- not re-run (a stale result is not an idle task)",
                     "FAILING MT5-MoatSilver: last result -1, but its work is ALREADY RUNNING -- not re-run (a stale result is not an idle task)",
                     "DISABLED MT5-UniversalGate: re-enabled",
                     "DISABLED MT5-QQuantGatesCertify: re-enabled",
-                    "TASK CENSUS UNMEASURED: MT5-Gauntlet could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-Shadow could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-Hourly could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Universe could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
-                    "STATE FLOW STALLED: local state is 0.0h old but origin\u0027s newest box-published state is 828.3h old -- delivery is broken, the desk is not idle | unpushed local commits: 4215 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-23T18:24:31.4511868+01:00 SKIP report desks/mt5/reports/CERTIFICATE_CLOCK_LAW.json: 16,133,472 bytes exceeds the 4,194,304-byte cap for this wire"
+                    "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 828.8h old -- delivery is broken, the desk is not idle | unpushed local commits: 4221 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-23T18:55:17.6992600+01:00 SKIP: another state-sync pass held Global\\MT5-StateSync-v1 for the full 2 min; this pass yields"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
                   "moat_silver.tree2.14000":  {
-                                                  "cpu":  1503.515625,
-                                                  "at":  "2026-12-23T18:28:11.9182453+01:00"
+                                                  "cpu":  2208.328125,
+                                                  "at":  "2026-12-23T18:58:28.3052375+01:00"
                                               },
-                  "shadow_cycle.tree2.10844":  {
-                                                   "cpu":  129.1875,
-                                                   "at":  "2026-12-23T18:28:11.9182453+01:00"
-                                               },
+                  "external_gauntlet.tree2.29648":  {
+                                                        "cpu":  17.765625,
+                                                        "at":  "2026-12-23T18:58:28.3052375+01:00"
+                                                    },
                   "fail.MT5-MoatSilver":  {
                                               "cpu":  -1,
-                                              "at":  "2026-12-23T18:28:11.9182453+01:00"
+                                              "at":  "2026-12-23T18:58:28.3052375+01:00"
                                           },
+                  "shadow_cycle.tree2.48444":  {
+                                                   "cpu":  30.40625,
+                                                   "at":  "2026-12-23T18:58:28.3052375+01:00"
+                                               },
                   "fail.MT5-Hourly":  {
                                           "cpu":  -2147020576,
-                                          "at":  "2026-12-23T18:28:11.9182453+01:00"
+                                          "at":  "2026-12-23T18:58:28.3052375+01:00"
                                       }
               },
     "alerts_line":  null,
-    "free_gb":  195.8,
+    "free_gb":  196.5,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  44142,
+                   "free_phys_mb":  39287,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
                                           "pid":  39624,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  13776,
-                                          "rss_mb":  12681
+                                          "commit_mb":  11509,
+                                          "rss_mb":  10423
                                       },
                                       {
-                                          "pid":  4756,
-                                          "name":  "solve_dry.py",
-                                          "commit_mb":  6363,
-                                          "rss_mb":  5102
-                                      },
-                                      {
-                                          "pid":  35884,
-                                          "name":  "exit_accounts.py",
-                                          "commit_mb":  5400,
-                                          "rss_mb":  284
-                                      },
-                                      {
-                                          "pid":  28208,
-                                          "name":  "par.py",
-                                          "commit_mb":  3775,
-                                          "rss_mb":  2528
-                                      },
-                                      {
-                                          "pid":  34340,
-                                          "name":  "limit_study.py",
-                                          "commit_mb":  2865,
-                                          "rss_mb":  1388
+                                          "pid":  1600,
+                                          "name":  "terminal64.exe",
+                                          "commit_mb":  3063,
+                                          "rss_mb":  1530
                                       },
                                       {
                                           "pid":  39284,
                                           "name":  "tier_s.py",
-                                          "commit_mb":  2792,
-                                          "rss_mb":  2758
+                                          "commit_mb":  2847,
+                                          "rss_mb":  2816
+                                      },
+                                      {
+                                          "pid":  9848,
+                                          "name":  "python.exe",
+                                          "commit_mb":  2822,
+                                          "rss_mb":  1492
+                                      },
+                                      {
+                                          "pid":  29436,
+                                          "name":  "python.exe",
+                                          "commit_mb":  2802,
+                                          "rss_mb":  1566
+                                      },
+                                      {
+                                          "pid":  34340,
+                                          "name":  "limit_study.py",
+                                          "commit_mb":  2798,
+                                          "rss_mb":  1320
                                       }
                                   ],
-                   "free_commit_mb":  165523
+                   "free_commit_mb":  133982
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-23T17:31:17.6234331Z"
+    "checked_at":  "2026-12-23T18:00:57.1213757Z"
 }

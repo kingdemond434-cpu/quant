@@ -3,7 +3,7 @@
  "idea_row": 225,
  "report_only": true,
  "veto_wired": false,
- "generated_at_utc": "2026-12-23T17:32:41+00:00",
+ "generated_at_utc": "2026-12-23T18:04:08+00:00",
  "bar_clock": "broker (NY+7)",
  "bar_clock_note": "bar and leg timestamps are broker wall-clock (NY+7), not UTC",
  "login_fence": "libs.ops.login_fence.is_login_key",
@@ -26,24 +26,24 @@
    "symbol": "XAUUSD",
    "clock": "broker (NY+7)",
    "first_bar_broker": "2024-02-20T17:06",
-   "last_bar_broker": "2026-12-23T19:02",
-   "n_bars": 1007792,
+   "last_bar_broker": "2026-12-23T19:32",
+   "n_bars": 1007822,
    "rows_truncated_to_budget": false,
-   "n_z": 980212,
+   "n_z": 980242,
    "scale_floor_share": 0.0989,
    "spread_points_median": 5.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 969020,
+    "n_pairs": 969050,
     "spearman_z_vs_range": -0.0122,
     "by_z_bucket": {
      "z<1": {
-      "n": 729852,
+      "n": 729879,
       "mean_range_bps": 17.918
      },
      "1<=z<2": {
-      "n": 146625,
+      "n": 146628,
       "mean_range_bps": 18.143
      },
      "z>=2": {
@@ -58,20 +58,20 @@
    "symbol": "EURUSD",
    "clock": "broker (NY+7)",
    "first_bar_broker": "2025-08-12T04:38",
-   "last_bar_broker": "2026-12-23T17:49",
-   "n_bars": 508140,
+   "last_bar_broker": "2026-12-23T19:45",
+   "n_bars": 508256,
    "rows_truncated_to_budget": false,
-   "n_z": 479384,
+   "n_z": 479500,
    "scale_floor_share": 0.9819,
    "spread_points_median": 0.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 466066,
+    "n_pairs": 466182,
     "spearman_z_vs_range": -0.003,
     "by_z_bucket": {
      "z<1": {
-      "n": 464234,
+      "n": 464350,
       "mean_range_bps": 4.976
      },
      "1<=z<2": {
@@ -122,20 +122,20 @@
    "symbol": "GBPUSD",
    "clock": "broker (NY+7)",
    "first_bar_broker": "2025-08-12T16:44",
-   "last_bar_broker": "2026-12-23T18:01",
-   "n_bars": 508147,
+   "last_bar_broker": "2026-12-23T19:51",
+   "n_bars": 508257,
    "rows_truncated_to_budget": false,
-   "n_z": 479391,
+   "n_z": 479501,
    "scale_floor_share": 0.9337,
    "spread_points_median": 0.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 470903,
+    "n_pairs": 471013,
     "spearman_z_vs_range": -0.0827,
     "by_z_bucket": {
      "z<1": {
-      "n": 459492,
+      "n": 459602,
       "mean_range_bps": 5.548
      },
      "1<=z<2": {
@@ -213,5 +213,5 @@
   "spearman_zpre_vs_r": "UNMEASURED"
  },
  "status": "PARTIAL",
- "elapsed_s": 75.874
+ "elapsed_s": 72.636
 }
