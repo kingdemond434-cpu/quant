@@ -1,32 +1,32 @@
 {
- "at": "2026-12-23T11:20:23+00:00",
+ "at": "2026-12-23T11:36:23+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=548/1069, swarm=25/66, judge=59/102, allocator=29/40, execution=66/82, data=50/98, risk=12/25",
+   "why": "components with at least one measured scoreboard row: miners=547/1069, swarm=26/66, judge=57/102, allocator=28/40, execution=66/82, data=50/98, risk=12/25",
    "gap": null
   },
   {
    "metric": "sweeper.component.miners",
    "value": {
-    "ok": 548,
-    "below": 465,
+    "ok": 547,
+    "below": 466,
     "unmeasured": 56
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "compiler.forest_unprocessed; coverage_map.cross_asset.forests; coverage_map.discretionary.forests; coverage_map.flow.forests; coverage_map.microstructure.forests; coverage_map.seasonal.forests",
-   "gap": 0.435
+   "gap": 0.4359
   },
   {
    "metric": "sweeper.component.swarm",
    "value": {
-    "ok": 25,
+    "ok": 26,
     "below": 40,
-    "unmeasured": 1
+    "unmeasured": 0
    },
    "target": "0 below",
    "status": "BELOW",
@@ -36,26 +36,26 @@
   {
    "metric": "sweeper.component.judge",
    "value": {
-    "ok": 59,
-    "below": 31,
-    "unmeasured": 12
+    "ok": 57,
+    "below": 29,
+    "unmeasured": 16
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "convert.cell_types_unsupported; judge.idle_seconds_between_builds; paperclip.judge_survivors_7d; convert.repair_rate_by_reason; convert.untestable_in; judge.testable_share",
-   "gap": 0.3039
+   "why": "judge.idle_seconds_between_builds; paperclip.judge_survivors_7d; component.task.MT5-GateAttest; judge.testable_share; judge.build_core_utilisation; component.judge-throughput-report",
+   "gap": 0.2843
   },
   {
    "metric": "sweeper.component.allocator",
    "value": {
-    "ok": 29,
-    "below": 8,
+    "ok": 28,
+    "below": 9,
     "unmeasured": 3
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "component.task.Quant-ComputeAllocation; missed_growth; producer.allocator_join; producer.auto_check_sizing_derivation; producer.auto_research_allocator; producer.auto_run_allocation",
-   "gap": 0.2
+   "why": "component.task.Quant-ComputeAllocation; component.task.MT5-AllocatorFast; missed_growth; producer.allocator_join; producer.auto_check_sizing_derivation; producer.auto_research_allocator",
+   "gap": 0.225
   },
   {
    "metric": "sweeper.component.execution",
@@ -25249,7 +25249,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 28.0,
+   "value": 44.0,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -25289,7 +25289,7 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 3.0,
+   "value": 4.0,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",

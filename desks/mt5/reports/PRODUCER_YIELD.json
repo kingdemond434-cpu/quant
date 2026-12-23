@@ -1,27 +1,19 @@
 {
- "generated_utc": "2026-12-23T05:12:46+00:00",
+ "generated_utc": "2026-12-23T11:04:52+00:00",
  "law": "EVERY PRODUCER PRODUCES, OR IT IS REPLACED BY A NAMED ALTERNATIVE. Zero output is DEAD and carries a replacement; low output is STARVED and carries a budget question; no artifact is UNMEASURED and carries neither; a one-off donation seat that cannot write again is RETIRED and carries its reason.",
  "window_days": 3.0,
- "median_rows": 35,
- "n_producers": 228,
+ "median_rows": 379,
+ "n_producers": 240,
  "census": {
-  "PRODUCING": 120,
-  "DEAD": 93,
-  "STARVED": 3,
+  "PRODUCING": 146,
+  "DEAD": 73,
+  "STARVED": 9,
   "UNMEASURED": 5,
   "RETIRED": 7
  },
  "dead_without_a_declared_replacement": [
   {
    "producer": "alpha_capture",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "alpha_recombination",
    "rows_in_window": 0,
    "window_days": 3.0,
    "verdict": "DEAD",
@@ -45,14 +37,6 @@
    "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
   },
   {
-   "producer": "axis_ingest_all",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
    "producer": "brain_triage",
    "rows_in_window": 0,
    "window_days": 3.0,
@@ -62,22 +46,6 @@
   },
   {
    "producer": "brain_upgrades",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "collective2",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "committees",
    "rows_in_window": 0,
    "window_days": 3.0,
    "verdict": "DEAD",
@@ -110,14 +78,6 @@
   },
   {
    "producer": "cross_sectional_breadth",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "darwinex",
    "rows_in_window": 0,
    "window_days": 3.0,
    "verdict": "DEAD",
@@ -165,62 +125,6 @@
    "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
   },
   {
-   "producer": "forexpeacearmy",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "forextsd_cdx",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "fxblue",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "github_depth",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "global_coverage",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "global_frontier",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "global_methods",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
    "producer": "gold_no_oco",
    "rows_in_window": 0,
    "window_days": 3.0,
@@ -238,14 +142,6 @@
   },
   {
    "producer": "hand_refit",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "knn_analog",
    "rows_in_window": 0,
    "window_days": 3.0,
    "verdict": "DEAD",
@@ -301,14 +197,6 @@
    "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
   },
   {
-   "producer": "method_lab_wavelet",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
    "producer": "microstructure",
    "rows_in_window": 0,
    "window_days": 3.0,
@@ -318,30 +206,6 @@
   },
   {
    "producer": "moat_factory",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "mql5_signals",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "mql5_survivors",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "myfxbook_outlook",
    "rows_in_window": 0,
    "window_days": 3.0,
    "verdict": "DEAD",
@@ -397,14 +261,6 @@
    "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
   },
   {
-   "producer": "regional_survivors",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
    "producer": "representation_forge",
    "rows_in_window": 0,
    "window_days": 3.0,
@@ -453,6 +309,14 @@
    "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
   },
   {
+   "producer": "seasonality",
+   "rows_in_window": 0,
+   "window_days": 3.0,
+   "verdict": "DEAD",
+   "why": "zero rows in 3 day(s)",
+   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
+  },
+  {
    "producer": "spec_repair",
    "rows_in_window": 0,
    "window_days": 3.0,
@@ -462,14 +326,6 @@
   },
   {
    "producer": "tick_cells",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "tradingview_scripts",
    "rows_in_window": 0,
    "window_days": 3.0,
    "verdict": "DEAD",
@@ -519,44 +375,8 @@
    "replacement": "asia_transmission"
   },
   {
-   "producer": "expression_factory",
-   "replacement": "alpha_recombination"
-  },
-  {
-   "producer": "followme_cn",
-   "replacement": "regional_survivors"
-  },
-  {
-   "producer": "frontier",
-   "replacement": "global_frontier"
-  },
-  {
-   "producer": "fxmerge",
-   "replacement": "fxblue"
-  },
-  {
-   "producer": "lab_probability",
-   "replacement": "alpha_recombination"
-  },
-  {
    "producer": "lab_timeseries",
    "replacement": "representation_forge"
-  },
-  {
-   "producer": "minfx_jp",
-   "replacement": "regional_survivors"
-  },
-  {
-   "producer": "mql5_catalog",
-   "replacement": "mql5_signals"
-  },
-  {
-   "producer": "mql5_prospector",
-   "replacement": "mql5_survivors"
-  },
-  {
-   "producer": "mql5_reputation",
-   "replacement": "mql5_survivors"
   },
   {
    "producer": "residual_queue",
@@ -579,14 +399,6 @@
    "verdict": "DEAD",
    "why": "zero rows in 3 day(s)",
    "replacement": "representation_discovery -- same expression search, driven by measured representations rather than by a funded book it does not have"
-  },
-  {
-   "producer": "alpha_recombination",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
   },
   {
    "producer": "analyst_pipeline",
@@ -614,14 +426,6 @@
    "replacement_is_dead": true
   },
   {
-   "producer": "axis_ingest_all",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
    "producer": "brain",
    "rows_in_window": 0,
    "window_days": 3.0,
@@ -639,30 +443,6 @@
   },
   {
    "producer": "brain_upgrades",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "cell_emitter",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "github_topics -- repo_miner's watched GitHub/Gitee repos, PRODUCING; cell_emitter's fixed grounds are digest-deduped (cell_emitter.py:917)"
-  },
-  {
-   "producer": "collective2",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "committees",
    "rows_in_window": 0,
    "window_days": 3.0,
    "verdict": "DEAD",
@@ -704,14 +484,6 @@
   },
   {
    "producer": "cross_sectional_breadth",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "darwinex",
    "rows_in_window": 0,
    "window_days": 3.0,
    "verdict": "DEAD",
@@ -764,8 +536,7 @@
    "window_days": 3.0,
    "verdict": "DEAD",
    "why": "zero rows in 3 day(s)",
-   "replacement": "alpha_recombination -- the same expression search over measured parents; llm_lab lab H (program_synthesis) once #332 lands",
-   "replacement_is_dead": true
+   "replacement": "alpha_recombination -- the same expression search over measured parents; llm_lab lab H (program_synthesis) once #332 lands"
   },
   {
    "producer": "firm_lanes",
@@ -781,24 +552,7 @@
    "window_days": 3.0,
    "verdict": "DEAD",
    "why": "zero rows in 3 day(s)",
-   "replacement": "regional_survivors -- the hunter's live regional seats; followme 403s from the box range (blocked_sources HTTP_BLOCKED)",
-   "replacement_is_dead": true
-  },
-  {
-   "producer": "forexpeacearmy",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "forextsd_cdx",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
+   "replacement": "regional_survivors -- the hunter's live regional seats; followme 403s from the box range (blocked_sources HTTP_BLOCKED)"
   },
   {
    "producer": "frontier",
@@ -806,8 +560,7 @@
    "window_days": 3.0,
    "verdict": "DEAD",
    "why": "zero rows in 3 day(s)",
-   "replacement": "global_frontier -- seed_miners.mine_global_frontier, the same locale source discovery on the box; frontier was the VPS world_frontier, cut off 2026-09-11",
-   "replacement_is_dead": true
+   "replacement": "global_frontier -- seed_miners.mine_global_frontier, the same locale source discovery on the box; frontier was the VPS world_frontier, cut off 2026-09-11"
   },
   {
    "producer": "fund_playbook",
@@ -818,53 +571,12 @@
    "replacement": "institutional_cards -- the same mechanism claims, declared rather than mined"
   },
   {
-   "producer": "fxblue",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
    "producer": "fxmerge",
    "rows_in_window": 0,
    "window_days": 3.0,
    "verdict": "DEAD",
    "why": "zero rows in 3 day(s)",
-   "replacement": "fxblue -- the same public MT4/MT5 account statistics, from a live route",
-   "replacement_is_dead": true
-  },
-  {
-   "producer": "github_depth",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "global_coverage",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "global_frontier",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "global_methods",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
+   "replacement": "fxblue -- the same public MT4/MT5 account statistics, from a live route"
   },
   {
    "producer": "gold_no_oco",
@@ -915,14 +627,6 @@
    "replacement": "deepseek_cycle -- the same deep-forest seat shape on the free chain; kimi itself now donates per wave on a 1,020 s leg cap"
   },
   {
-   "producer": "knn_analog",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
    "producer": "lab_crossasset",
    "rows_in_window": 0,
    "window_days": 3.0,
@@ -944,8 +648,7 @@
    "window_days": 3.0,
    "verdict": "DEAD",
    "why": "zero rows in 3 day(s)",
-   "replacement": "alpha_recombination -- the live formula/expression search, until mathlab (stochastic_processes, extreme_value) is revived; llm_lab lab C (mathematical) once #332 lands",
-   "replacement_is_dead": true
+   "replacement": "alpha_recombination -- the live formula/expression search, until mathlab (stochastic_processes, extreme_value) is revived; llm_lab lab C (mathematical) once #332 lands"
   },
   {
    "producer": "lab_timeseries",
@@ -1013,14 +716,6 @@
    "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
   },
   {
-   "producer": "method_lab_wavelet",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
    "producer": "microstructure",
    "rows_in_window": 0,
    "window_days": 3.0,
@@ -1042,8 +737,7 @@
    "window_days": 3.0,
    "verdict": "DEAD",
    "why": "zero rows in 3 day(s)",
-   "replacement": "regional_survivors -- the hunter's live regional seats; minfx_jp's listing 404s (blocked_sources); the JP ground is also mined by MT5-Dept-Japan",
-   "replacement_is_dead": true
+   "replacement": "regional_survivors -- the hunter's live regional seats; minfx_jp's listing 404s (blocked_sources); the JP ground is also mined by MT5-Dept-Japan"
   },
   {
    "producer": "moat_factory",
@@ -1059,8 +753,7 @@
    "window_days": 3.0,
    "verdict": "DEAD",
    "why": "zero rows in 3 day(s)",
-   "replacement": "mql5_signals -- the catalogue is a crawl of what the signals seat already reads",
-   "replacement_is_dead": true
+   "replacement": "mql5_signals -- the catalogue is a crawl of what the signals seat already reads"
   },
   {
    "producer": "mql5_prospector",
@@ -1068,8 +761,7 @@
    "window_days": 3.0,
    "verdict": "DEAD",
    "why": "zero rows in 3 day(s)",
-   "replacement": "mql5_survivors -- survivorship-aware and still writing",
-   "replacement_is_dead": true
+   "replacement": "mql5_survivors -- survivorship-aware and still writing"
   },
   {
    "producer": "mql5_reputation",
@@ -1077,32 +769,7 @@
    "window_days": 3.0,
    "verdict": "DEAD",
    "why": "zero rows in 3 day(s)",
-   "replacement": "mql5_survivors -- reputation is one of its phenotypes",
-   "replacement_is_dead": true
-  },
-  {
-   "producer": "mql5_signals",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "mql5_survivors",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "myfxbook_outlook",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
+   "replacement": "mql5_survivors -- reputation is one of its phenotypes"
   },
   {
    "producer": "octa_masters",
@@ -1145,14 +812,6 @@
    "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
   },
   {
-   "producer": "physics_lab",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "descendants -- as mathlab: physics_lab shares math_lab.donation_rows' donated-once filter"
-  },
-  {
    "producer": "redteam_claude",
    "rows_in_window": 0,
    "window_days": 3.0,
@@ -1162,14 +821,6 @@
   },
   {
    "producer": "redteam_glm",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "regional_survivors",
    "rows_in_window": 0,
    "window_days": 3.0,
    "verdict": "DEAD",
@@ -1242,6 +893,14 @@
    "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
   },
   {
+   "producer": "seasonality",
+   "rows_in_window": 0,
+   "window_days": 3.0,
+   "verdict": "DEAD",
+   "why": "zero rows in 3 day(s)",
+   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
+  },
+  {
    "producer": "spec_repair",
    "rows_in_window": 0,
    "window_days": 3.0,
@@ -1259,14 +918,6 @@
   },
   {
    "producer": "tick_cells",
-   "rows_in_window": 0,
-   "window_days": 3.0,
-   "verdict": "DEAD",
-   "why": "zero rows in 3 day(s)",
-   "replacement": "NONE DECLARED -- a dead producer with no named alternative is an open decision, which is the defect"
-  },
-  {
-   "producer": "tradingview_scripts",
    "rows_in_window": 0,
    "window_days": 3.0,
    "verdict": "DEAD",
@@ -1323,25 +974,25 @@
   },
   {
    "producer": "descendants",
-   "rows_in_window": 3317025,
+   "rows_in_window": 3184578,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "world",
-   "rows_in_window": 2145779,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "amarkets",
-   "rows_in_window": 148544,
+   "rows_in_window": 2174235,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "session_structure",
-   "rows_in_window": 140410,
+   "rows_in_window": 196166,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "cohorts",
+   "rows_in_window": 185196,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
@@ -1352,8 +1003,14 @@
    "verdict": "PRODUCING"
   },
   {
-   "producer": "sec_edgar",
-   "rows_in_window": 113828,
+   "producer": "amarkets",
+   "rows_in_window": 129850,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "mql5_signals",
+   "rows_in_window": 111522,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
@@ -1370,62 +1027,74 @@
    "verdict": "PRODUCING"
   },
   {
-   "producer": "mql_code_github",
-   "rows_in_window": 91243,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "alphagen_factory",
-   "rows_in_window": 73097,
+   "producer": "sec_edgar",
+   "rows_in_window": 100593,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "keyed_sources",
-   "rows_in_window": 72874,
+   "rows_in_window": 96070,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "mql_code_github",
+   "rows_in_window": 82724,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "discovery_compiler",
-   "rows_in_window": 60680,
+   "rows_in_window": 80341,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "qd_frontier",
-   "rows_in_window": 55633,
+   "rows_in_window": 60036,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "academic",
-   "rows_in_window": 54168,
+   "rows_in_window": 50722,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "alphagen_factory",
+   "rows_in_window": 46226,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "deep_forest_miner",
+   "rows_in_window": 43590,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "pooled_peers",
-   "rows_in_window": 38311,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "gplearn_factory",
-   "rows_in_window": 38098,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "axis_registry",
-   "rows_in_window": 33967,
+   "rows_in_window": 37567,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "broker_swaps",
-   "rows_in_window": 31956,
+   "rows_in_window": 36904,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "gplearn_factory",
+   "rows_in_window": 33168,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "axis_registry",
+   "rows_in_window": 30184,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
@@ -1436,26 +1105,38 @@
    "verdict": "PRODUCING"
   },
   {
-   "producer": "mql5",
-   "rows_in_window": 26913,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
    "producer": "breadth_llm",
-   "rows_in_window": 26310,
+   "rows_in_window": 25038,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
-   "producer": "deep_forest_miner",
-   "rows_in_window": 22469,
+   "producer": "mql5",
+   "rows_in_window": 24412,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
-   "producer": "litefinance",
-   "rows_in_window": 21781,
+   "producer": "regional_survivors",
+   "rows_in_window": 23824,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "method_motif",
+   "rows_in_window": 22905,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "transfer",
+   "rows_in_window": 22788,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "conditioning_backfill",
+   "rows_in_window": 21498,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
@@ -1466,68 +1147,68 @@
    "verdict": "PRODUCING"
   },
   {
-   "producer": "trading_latam",
-   "rows_in_window": 19776,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "conditioning_backfill",
-   "rows_in_window": 18420,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "shipping",
-   "rows_in_window": 18273,
+   "producer": "litefinance",
+   "rows_in_window": 18940,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "dataset_translator",
-   "rows_in_window": 15321,
+   "rows_in_window": 18593,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "trading_latam",
+   "rows_in_window": 17304,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "shipping",
+   "rows_in_window": 16870,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "propfirm_boards",
-   "rows_in_window": 14862,
+   "rows_in_window": 15200,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
-   "producer": "transfer",
-   "rows_in_window": 14786,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "seasonality",
-   "rows_in_window": 14368,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "china",
-   "rows_in_window": 12877,
+   "producer": "research_feeds",
+   "rows_in_window": 12500,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "combiner",
-   "rows_in_window": 12571,
+   "rows_in_window": 11758,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "forced_actor",
+   "rows_in_window": 11710,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "global_methods",
+   "rows_in_window": 11446,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "flow_sources",
+   "rows_in_window": 11104,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "moat_tape",
-   "rows_in_window": 11140,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "github",
-   "rows_in_window": 10258,
+   "rows_in_window": 10437,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
@@ -1538,26 +1219,32 @@
    "verdict": "PRODUCING"
   },
   {
-   "producer": "flow_sources",
-   "rows_in_window": 9302,
+   "producer": "china",
+   "rows_in_window": 10126,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "github",
+   "rows_in_window": 9424,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "index_discovery",
+   "rows_in_window": 9067,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "cot",
-   "rows_in_window": 9154,
+   "rows_in_window": 8358,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "neat_evolver",
-   "rows_in_window": 9034,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "research_feeds",
-   "rows_in_window": 8350,
+   "rows_in_window": 8039,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
@@ -1568,38 +1255,8 @@
    "verdict": "PRODUCING"
   },
   {
-   "producer": "feed_clock_lab",
-   "rows_in_window": 7815,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "index_discovery",
-   "rows_in_window": 7605,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "investing",
-   "rows_in_window": 7568,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
    "producer": "judge_testability_repair",
-   "rows_in_window": 7407,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "reddit",
-   "rows_in_window": 7342,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "ge_builder",
-   "rows_in_window": 6754,
+   "rows_in_window": 7914,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
@@ -1610,14 +1267,38 @@
    "verdict": "PRODUCING"
   },
   {
-   "producer": "google_trends",
-   "rows_in_window": 5911,
+   "producer": "reddit",
+   "rows_in_window": 6527,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
-   "producer": "earnings",
-   "rows_in_window": 5272,
+   "producer": "investing",
+   "rows_in_window": 6509,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "ge_builder",
+   "rows_in_window": 6282,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "google_trends",
+   "rows_in_window": 5623,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "feed_clock_lab",
+   "rows_in_window": 5424,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "gen_regime_measures",
+   "rows_in_window": 5222,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
@@ -1628,26 +1309,8 @@
    "verdict": "PRODUCING"
   },
   {
-   "producer": "instaforex_copy",
-   "rows_in_window": 5078,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "boost_alpha",
-   "rows_in_window": 5029,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "korea",
-   "rows_in_window": 4809,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "signal_combiner",
-   "rows_in_window": 4804,
+   "producer": "earnings",
+   "rows_in_window": 4921,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
@@ -1658,32 +1321,68 @@
    "verdict": "PRODUCING"
   },
   {
+   "producer": "gen_coint_pairs",
+   "rows_in_window": 4548,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "signal_combiner",
+   "rows_in_window": 4489,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "korea",
+   "rows_in_window": 4466,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
    "producer": "card_explosion",
    "rows_in_window": 4296,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
-   "producer": "contradiction_miner",
-   "rows_in_window": 4256,
+   "producer": "instaforex_copy",
+   "rows_in_window": 4262,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "rank_learner",
-   "rows_in_window": 3792,
+   "rows_in_window": 4126,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "alpha_recombination",
+   "rows_in_window": 4012,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "method_lab_symreg",
-   "rows_in_window": 3730,
+   "rows_in_window": 3829,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "evolution",
+   "rows_in_window": 3672,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "contradiction_miner",
+   "rows_in_window": 3608,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "tradingview",
-   "rows_in_window": 3595,
+   "rows_in_window": 3561,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
@@ -1694,14 +1393,38 @@
    "verdict": "PRODUCING"
   },
   {
+   "producer": "ff_calendar_vintage",
+   "rows_in_window": 3372,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "method_positioning_gap",
+   "rows_in_window": 3288,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "causal_discovery",
+   "rows_in_window": 3038,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
    "producer": "method_families",
    "rows_in_window": 2873,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
-   "producer": "readitrades_africa",
-   "rows_in_window": 2544,
+   "producer": "boost_alpha",
+   "rows_in_window": 2721,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "global_journals",
+   "rows_in_window": 2692,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
@@ -1712,32 +1435,26 @@
    "verdict": "PRODUCING"
   },
   {
-   "producer": "strategy_builder",
-   "rows_in_window": 2491,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "evolution",
-   "rows_in_window": 2376,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "duplitrade",
-   "rows_in_window": 2331,
+   "producer": "axis_ingest_all",
+   "rows_in_window": 2494,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "ftmo_allocator",
-   "rows_in_window": 2160,
+   "rows_in_window": 2268,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
-   "producer": "cohorts",
-   "rows_in_window": 2027,
+   "producer": "method_multi_speed_trend",
+   "rows_in_window": 2084,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "readitrades_africa",
+   "rows_in_window": 2067,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
@@ -1748,38 +1465,56 @@
    "verdict": "PRODUCING"
   },
   {
+   "producer": "duplitrade",
+   "rows_in_window": 1998,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "strategy_builder",
+   "rows_in_window": 1991,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "method_graveyard_mutation",
+   "rows_in_window": 1942,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "bis_speeches",
+   "rows_in_window": 1926,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "method_intraday_momentum",
+   "rows_in_window": 1924,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "mql5_survivors",
+   "rows_in_window": 1850,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "quant_se",
+   "rows_in_window": 1842,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "github_depth",
+   "rows_in_window": 1677,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
    "producer": "roboforex_copyfx",
-   "rows_in_window": 1938,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "plumbing",
-   "rows_in_window": 1858,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "plumbing_miner",
-   "rows_in_window": 1858,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "mylivefx_br",
-   "rows_in_window": 1819,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "macro_state_engine",
-   "rows_in_window": 1675,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "method_positioning_gap",
-   "rows_in_window": 1644,
+   "rows_in_window": 1632,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
@@ -1790,20 +1525,62 @@
    "verdict": "PRODUCING"
   },
   {
-   "producer": "mql5dev",
-   "rows_in_window": 1152,
+   "producer": "mylivefx_br",
+   "rows_in_window": 1498,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
-   "producer": "ff_calendar_vintage",
-   "rows_in_window": 1124,
+   "producer": "method_orb_supertrend",
+   "rows_in_window": 1444,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "plumbing",
+   "rows_in_window": 1406,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "plumbing_miner",
+   "rows_in_window": 1406,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "standing_questions",
+   "rows_in_window": 1383,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "macro_state_engine",
+   "rows_in_window": 1285,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "quantconnect",
+   "rows_in_window": 1237,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "arxiv_qfin",
+   "rows_in_window": 1056,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "central_banks",
-   "rows_in_window": 1009,
+   "rows_in_window": 1030,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "mql5dev",
+   "rows_in_window": 1019,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
@@ -1820,68 +1597,26 @@
    "verdict": "PRODUCING"
   },
   {
-   "producer": "asia_endpoints",
-   "rows_in_window": 966,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "method_intraday_momentum",
-   "rows_in_window": 962,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "quantconnect",
-   "rows_in_window": 902,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
    "producer": "event_response_atlas",
-   "rows_in_window": 893,
+   "rows_in_window": 974,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "asia_endpoints",
+   "rows_in_window": 959,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "share4you",
-   "rows_in_window": 836,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "committee_ensembles",
-   "rows_in_window": 791,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "mathlab",
-   "rows_in_window": 733,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "bis_speeches",
-   "rows_in_window": 642,
+   "rows_in_window": 704,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "fear_greed",
-   "rows_in_window": 640,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "quant_se",
-   "rows_in_window": 614,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "standing_questions",
-   "rows_in_window": 604,
+   "rows_in_window": 612,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
@@ -1892,44 +1627,74 @@
    "verdict": "PRODUCING"
   },
   {
+   "producer": "committee_ensembles",
+   "rows_in_window": 574,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "breadth",
+   "rows_in_window": 560,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
    "producer": "rea_clone",
    "rows_in_window": 546,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
-   "producer": "aaii",
-   "rows_in_window": 528,
+   "producer": "knn_analog",
+   "rows_in_window": 532,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
-   "producer": "breadth",
+   "producer": "gen_feature_cross",
+   "rows_in_window": 514,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "mathlab",
+   "rows_in_window": 495,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "aaii",
    "rows_in_window": 480,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
-   "producer": "arxiv_qfin",
-   "rows_in_window": 352,
+   "producer": "method_nsga2",
+   "rows_in_window": 384,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
-   "producer": "forexfactory",
-   "rows_in_window": 308,
+   "producer": "tradingview_scripts",
+   "rows_in_window": 379,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "method_lab_wavelet",
+   "rows_in_window": 302,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "event_surprise",
-   "rows_in_window": 246,
+   "rows_in_window": 253,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
-   "producer": "fbs_tape",
-   "rows_in_window": 221,
+   "producer": "swarm",
+   "rows_in_window": 233,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
@@ -1940,8 +1705,8 @@
    "verdict": "PRODUCING"
   },
   {
-   "producer": "factor_residual",
-   "rows_in_window": 180,
+   "producer": "fbs_tape",
+   "rows_in_window": 170,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
@@ -1952,8 +1717,8 @@
    "verdict": "PRODUCING"
   },
   {
-   "producer": "swarm",
-   "rows_in_window": 143,
+   "producer": "forexfactory",
+   "rows_in_window": 133,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
@@ -1964,80 +1729,122 @@
    "verdict": "PRODUCING"
   },
   {
+   "producer": "factor_residual",
+   "rows_in_window": 111,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
    "producer": "discretionary",
    "rows_in_window": 106,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
-   "producer": "youtube",
-   "rows_in_window": 46,
+   "producer": "committees",
+   "rows_in_window": 99,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
-   "producer": "correlations",
-   "rows_in_window": 41,
+   "producer": "abandoned_capacity",
+   "rows_in_window": 94,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
-   "producer": "weather",
-   "rows_in_window": 38,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "net_edge",
-   "rows_in_window": 35,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "trend_core",
-   "rows_in_window": 35,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "paper_funnel",
-   "rows_in_window": 31,
-   "window_days": 3.0,
-   "verdict": "PRODUCING"
-  },
-  {
-   "producer": "builder_triage",
-   "rows_in_window": 26,
+   "producer": "cell_emitter",
+   "rows_in_window": 84,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
    "producer": "github_topics",
-   "rows_in_window": 17,
+   "rows_in_window": 51,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
-   "producer": "redteam_swarm",
-   "rows_in_window": 9,
+   "producer": "net_edge",
+   "rows_in_window": 49,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
-   "producer": "free_stack_proposer",
-   "rows_in_window": 7,
+   "producer": "trend_core",
+   "rows_in_window": 49,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
-   "producer": "moat_depth",
-   "rows_in_window": 7,
+   "producer": "paper_funnel",
+   "rows_in_window": 47,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
   {
-   "producer": "tier1_ideas",
-   "rows_in_window": 7,
+   "producer": "builder_triage",
+   "rows_in_window": 43,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "youtube",
+   "rows_in_window": 43,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "correlations",
+   "rows_in_window": 38,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "myfxbook_outlook",
+   "rows_in_window": 38,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "weather",
+   "rows_in_window": 36,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "collective2",
+   "rows_in_window": 35,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "darwinex",
+   "rows_in_window": 34,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "forexpeacearmy",
+   "rows_in_window": 34,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "forextsd_cdx",
+   "rows_in_window": 34,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "fxblue",
+   "rows_in_window": 34,
+   "window_days": 3.0,
+   "verdict": "PRODUCING"
+  },
+  {
+   "producer": "global_frontier",
+   "rows_in_window": 34,
    "window_days": 3.0,
    "verdict": "PRODUCING"
   },
@@ -2091,25 +1898,67 @@
    "why": "box-only seat directory with no writer anywhere in the code (last file 2026-09-25); its stat-arb cluster was donated once through firm_mining (statarb_multistrat) and is mined live by the pair families"
   },
   {
+   "producer": "tier1_ideas",
+   "rows_in_window": 14,
+   "window_days": 3.0,
+   "verdict": "STARVED",
+   "why": "14 row(s) against a median of 379. A budget or input problem, NOT a reason to replace the producer."
+  },
+  {
+   "producer": "redteam_swarm",
+   "rows_in_window": 9,
+   "window_days": 3.0,
+   "verdict": "STARVED",
+   "why": "9 row(s) against a median of 379. A budget or input problem, NOT a reason to replace the producer."
+  },
+  {
+   "producer": "free_stack_proposer",
+   "rows_in_window": 7,
+   "window_days": 3.0,
+   "verdict": "STARVED",
+   "why": "7 row(s) against a median of 379. A budget or input problem, NOT a reason to replace the producer."
+  },
+  {
+   "producer": "moat_depth",
+   "rows_in_window": 7,
+   "window_days": 3.0,
+   "verdict": "STARVED",
+   "why": "7 row(s) against a median of 379. A budget or input problem, NOT a reason to replace the producer."
+  },
+  {
+   "producer": "physics_lab",
+   "rows_in_window": 7,
+   "window_days": 3.0,
+   "verdict": "STARVED",
+   "why": "7 row(s) against a median of 379. A budget or input problem, NOT a reason to replace the producer."
+  },
+  {
+   "producer": "global_coverage",
+   "rows_in_window": 5,
+   "window_days": 3.0,
+   "verdict": "STARVED",
+   "why": "5 row(s) against a median of 379. A budget or input problem, NOT a reason to replace the producer."
+  },
+  {
+   "producer": "lens_map",
+   "rows_in_window": 2,
+   "window_days": 3.0,
+   "verdict": "STARVED",
+   "why": "2 row(s) against a median of 379. A budget or input problem, NOT a reason to replace the producer."
+  },
+  {
    "producer": "alpha_periodic_table",
    "rows_in_window": 1,
    "window_days": 3.0,
    "verdict": "STARVED",
-   "why": "1 row(s) against a median of 35. A budget or input problem, NOT a reason to replace the producer."
-  },
-  {
-   "producer": "lens_map",
-   "rows_in_window": 1,
-   "window_days": 3.0,
-   "verdict": "STARVED",
-   "why": "1 row(s) against a median of 35. A budget or input problem, NOT a reason to replace the producer."
+   "why": "1 row(s) against a median of 379. A budget or input problem, NOT a reason to replace the producer."
   },
   {
    "producer": "spec_door",
    "rows_in_window": 1,
    "window_days": 3.0,
    "verdict": "STARVED",
-   "why": "1 row(s) against a median of 35. A budget or input problem, NOT a reason to replace the producer."
+   "why": "1 row(s) against a median of 379. A budget or input problem, NOT a reason to replace the producer."
   },
   {
    "producer": "anomaly_factory",
@@ -2163,13 +2012,13 @@
   },
   "census_at": "2026-11-22T15:18:17+00:00",
   "breadth": {
-   "total": 4.209,
-   "columns": 467,
+   "total": 4.4093,
+   "columns": 591,
    "basis": "participation ratio of the singular-value spectrum of the system x (family|symbol|horizon) indicator matrix; marginal = the drop when the system's row is removed (libs.risk.fx_exposure.effective_rank)",
    "available": true
   },
-  "n_producers": 3741,
-  "n_owing": 63,
+  "n_producers": 3746,
+  "n_owing": 60,
   "n_declared": 22,
   "compute_unattributed": 1093,
   "compute_unattributed_why": "producers with a declared self-turning clock and no ledger hour and no registry second: `cost_by_run` keys on the LEG name, and a leg that runs many producers prices none of them individually",
@@ -2195,13 +2044,13 @@
    "check_blueprint_coverage",
    "check_box_tasks"
   ],
-  "cells_to_judge_per_hour": 150.375,
-  "orthogonal_cells_to_judge_per_hour": 31.6464,
-  "orthogonality_weight": 0.2104,
+  "cells_to_judge_per_hour": 186.2083,
+  "orthogonal_cells_to_judge_per_hour": 31.5788,
+  "orthogonality_weight": 0.1696,
   "set_aside": {
    "available": true,
    "path": "desks\\mt5\\reports\\SET_ASIDE_LEDGER.json",
-   "at": "2026-12-23T05:30:22+00:00",
+   "at": "2026-12-23T10:52:08+00:00",
    "organs": [
     "alpha_lineage_search",
     "alpha_rl_run",
@@ -2213,7 +2062,7 @@
     "sares"
    ],
    "stages": 21,
-   "set_aside_total": 9534690,
+   "set_aside_total": 9546149,
    "worst": [
     {
      "stage": "sares/usable_systems",
@@ -2225,15 +2074,15 @@
     {
      "stage": "alpha_lineage_search/shared_ancestors",
      "set_aside": 3313755,
-     "kept": 209844,
-     "considered": 3523599,
+     "kept": 209856,
+     "considered": 3523611,
      "ordering": "-len(families), -n_descendants"
     },
     {
      "stage": "conversion_maximiser/unconverted_leftover",
-     "set_aside": 2368572,
+     "set_aside": 2375238,
      "kept": 219538,
-     "considered": 2588110,
+     "considered": 2594776,
      "ordering": "carry first, then oldest created_at, then thinnest grid_cell"
     },
     {
@@ -2245,9 +2094,9 @@
     },
     {
      "stage": "causal_lab/global_streams",
-     "set_aside": 50963,
-     "kept": 8000,
-     "considered": 58963,
+     "set_aside": 54089,
+     "kept": 8400,
+     "considered": 62489,
      "ordering": "-n_observations, name"
     },
     {
@@ -2259,16 +2108,16 @@
     },
     {
      "stage": "alpha_rl_run/ranked_prefixes",
-     "set_aside": 34124,
-     "kept": 1200,
-     "considered": 35324,
+     "set_aside": 35551,
+     "kept": 1240,
+     "considered": 36791,
      "ordering": "rank order from run_episodes (value of the decision prefix)"
     },
     {
      "stage": "physics_lab/cards_reviewed",
-     "set_aside": 6806,
-     "kept": 2148,
-     "considered": 8954,
+     "set_aside": 6989,
+     "kept": 2149,
+     "considered": 9138,
      "ordering": "-card.value (cards are sorted by value before review)"
     },
     {
@@ -2295,9 +2144,9 @@
   },
   "failures": [
    "1 producer(s) have convertible source rows that emitted no valid AlphaCell; declarations and prose volume do not excuse row loss. Owing: moat_factory=12",
-   "63 producer(s) owe cells against a ratchet of 0: the count of producers burning compute with no unique cell, no declared exemption and no named blocker may only FALL. Make them produce, declare what they make instead and who reads it in docs\\research\\productivity_blockers.json, or retire them with a reason -- never throttle a producing one. Owing: alpha_capture, alpha_evolution, alpha_recombination, analyst_pipeline, breadth_sweep, battery:desks/mt5/research/counterexample_agent.py, battery:desks/mt5/research/counterfactual_attribution.py, coverage_tensor, cross_asset_graph, data_acquisition_scientist, data_scout, dislocation_lab",
-   "cells reaching the judge fell to 150.375/h against a best of 3127.04/h (floor 0.5x) with no stated reason: set `regression_reason` in docs\\research\\producer_yield_ratchet.json or find the lane that stopped",
-   "ORTHOGONAL cells reaching the judge fell to 31.6464/h against a best of 505.481/h with no stated reason: the desk is still emitting volume but the producers have collapsed onto each other's cells, which is the failure this column exists to catch"
+   "60 producer(s) owe cells against a ratchet of 0: the count of producers burning compute with no unique cell, no declared exemption and no named blocker may only FALL. Make them produce, declare what they make instead and who reads it in docs\\research\\productivity_blockers.json, or retire them with a reason -- never throttle a producing one. Owing: alpha_capture, alpha_evolution, analyst_pipeline, breadth_sweep, battery:desks/mt5/research/counterexample_agent.py, battery:desks/mt5/research/counterfactual_attribution.py, coverage_tensor, cross_asset_graph, data_acquisition_scientist, data_scout, dislocation_lab, battery:desks/mt5/research/engine_registry.py",
+   "cells reaching the judge fell to 186.208/h against a best of 3127.04/h (floor 0.5x) with no stated reason: set `regression_reason` in docs\\research\\producer_yield_ratchet.json or find the lane that stopped",
+   "ORTHOGONAL cells reaching the judge fell to 31.5788/h against a best of 505.481/h with no stated reason: the desk is still emitting volume but the producers have collapsed onto each other's cells, which is the failure this column exists to catch"
   ],
   "owing": [
    {
@@ -2319,20 +2168,6 @@
     "unique_cells_per_hour": 0.0,
     "cells_to_judge_per_hour": 0.0,
     "orthogonality_added": 0.0
-   },
-   {
-    "producer": "alpha_recombination",
-    "key": "alpha_recombination",
-    "clock": "hourly_cycle:alpha_recombination",
-    "compute_hours_window7d": 86.2261,
-    "cells_emitted_per_hour": 0.0,
-    "unique_cells_per_hour": 0.0,
-    "cells_to_judge_per_hour": 0.0,
-    "orthogonality_added": 0.0,
-    "convertible_rows": 23,
-    "converted_rows": 23,
-    "convertible_conversion_rate": 1.0,
-    "convertible_rows_owed": 0
    },
    {
     "producer": "analyst_pipeline",
@@ -2457,16 +2292,6 @@
     "key": "execution_alpha_miner",
     "clock": null,
     "compute_hours_window7d": 573.9689,
-    "cells_emitted_per_hour": 0.0,
-    "unique_cells_per_hour": 0.0,
-    "cells_to_judge_per_hour": 0.0,
-    "orthogonality_added": 0.0
-   },
-   {
-    "producer": "expression_factory",
-    "key": "expression_factory",
-    "clock": "hourly_cycle:expression_factory",
-    "compute_hours_window7d": 2.5866,
     "cells_emitted_per_hour": 0.0,
     "unique_cells_per_hour": 0.0,
     "cells_to_judge_per_hour": 0.0,
@@ -2653,16 +2478,6 @@
     "key": "srb_uncorrelated_sweep",
     "clock": "hourly_cycle:srb_uncorrelated_sweep",
     "compute_hours_window7d": 0.8348,
-    "cells_emitted_per_hour": 0.0,
-    "unique_cells_per_hour": 0.0,
-    "cells_to_judge_per_hour": 0.0,
-    "orthogonality_added": 0.0
-   },
-   {
-    "producer": "standing_questions",
-    "key": "standing_questions",
-    "clock": "hourly_cycle:standing_questions",
-    "compute_hours_window7d": 0.5688,
     "cells_emitted_per_hour": 0.0,
     "unique_cells_per_hour": 0.0,
     "cells_to_judge_per_hour": 0.0,
@@ -3304,37 +3119,71 @@
     "cells_emitted_per_hour": 93.125,
     "unique_cells_per_hour": 0.0417,
     "cells_to_judge_per_hour": 93.125,
-    "orthogonality_added": 0.6944
+    "orthogonality_added": 0.6036
    },
    {
     "producer": "discovery_compiler",
     "key": "discovery_compiler",
     "clock": "hourly_cycle:discovery_compiler",
     "compute_hours_window7d": 103.5424,
-    "cells_emitted_per_hour": 39.4583,
-    "unique_cells_per_hour": 1.7917,
-    "cells_to_judge_per_hour": 38.7083,
+    "cells_emitted_per_hour": 59.4167,
+    "unique_cells_per_hour": 4.2917,
+    "cells_to_judge_per_hour": 53.0833,
     "orthogonality_added": 0.0
+   },
+   {
+    "producer": "forced_actor",
+    "key": "forced_actor",
+    "clock": null,
+    "compute_hours_window7d": "UNMEASURED",
+    "cells_emitted_per_hour": 9.5833,
+    "unique_cells_per_hour": 1.2083,
+    "cells_to_judge_per_hour": 9.5,
+    "orthogonality_added": 0.3007
    },
    {
     "producer": "descendants",
     "key": "descendants",
     "clock": "hourly_cycle:descendants",
     "compute_hours_window7d": 453.7196,
-    "cells_emitted_per_hour": 7.1667,
+    "cells_emitted_per_hour": 7.7083,
     "unique_cells_per_hour": 2.7083,
     "cells_to_judge_per_hour": 6.1667,
-    "orthogonality_added": 0.5336
+    "orthogonality_added": 0.4566
+   },
+   {
+    "producer": "keyed_sources",
+    "key": "keyed_sources",
+    "clock": null,
+    "compute_hours_window7d": "UNMEASURED",
+    "cells_emitted_per_hour": 5.0417,
+    "unique_cells_per_hour": 1.8333,
+    "cells_to_judge_per_hour": 4.875,
+    "orthogonality_added": 0.1574,
+    "convertible_rows": 344,
+    "converted_rows": 344,
+    "convertible_conversion_rate": 1.0,
+    "convertible_rows_owed": 0
    },
    {
     "producer": "breadth_llm",
     "key": "breadth_llm",
     "clock": null,
     "compute_hours_window7d": "UNMEASURED",
-    "cells_emitted_per_hour": 5.0,
-    "unique_cells_per_hour": 4.9583,
-    "cells_to_judge_per_hour": 4.6667,
-    "orthogonality_added": 0.9682
+    "cells_emitted_per_hour": 5.125,
+    "unique_cells_per_hour": 5.0,
+    "cells_to_judge_per_hour": 4.0417,
+    "orthogonality_added": 0.8322
+   },
+   {
+    "producer": "battery:desks/mt5/research/axis_ingest_all.py",
+    "key": "axis_ingest_all",
+    "clock": "hourly_cycle:organ_battery",
+    "compute_hours_window7d": 0.0,
+    "cells_emitted_per_hour": 3.0,
+    "unique_cells_per_hour": 3.0,
+    "cells_to_judge_per_hour": 3.0,
+    "orthogonality_added": 0.0398
    },
    {
     "producer": "formula_library",
@@ -3344,9 +3193,23 @@
     "cells_emitted_per_hour": 2.3333,
     "unique_cells_per_hour": 2.2083,
     "cells_to_judge_per_hour": 2.3333,
-    "orthogonality_added": 0.5161,
+    "orthogonality_added": 0.4419,
     "convertible_rows": 200,
     "converted_rows": 200,
+    "convertible_conversion_rate": 1.0,
+    "convertible_rows_owed": 0
+   },
+   {
+    "producer": "alpha_recombination",
+    "key": "alpha_recombination",
+    "clock": "hourly_cycle:alpha_recombination",
+    "compute_hours_window7d": 86.2261,
+    "cells_emitted_per_hour": 3.4583,
+    "unique_cells_per_hour": 1.0417,
+    "cells_to_judge_per_hour": 2.0,
+    "orthogonality_added": 0.0675,
+    "convertible_rows": 23,
+    "converted_rows": 23,
     "convertible_conversion_rate": 1.0,
     "convertible_rows_owed": 0
    },
@@ -3355,13 +3218,13 @@
     "key": "judge_testability_repair",
     "clock": null,
     "compute_hours_window7d": "UNMEASURED",
-    "cells_emitted_per_hour": 1.0417,
-    "unique_cells_per_hour": 1.0417,
-    "cells_to_judge_per_hour": 1.0,
-    "orthogonality_added": 0.4188,
+    "cells_emitted_per_hour": 1.2917,
+    "unique_cells_per_hour": 1.2917,
+    "cells_to_judge_per_hour": 1.25,
+    "orthogonality_added": 0.3551,
     "child_producers": 1,
-    "family_cells_to_judge_per_hour": 1.0,
-    "family_unique_cells_per_hour": 1.625,
+    "family_cells_to_judge_per_hour": 1.25,
+    "family_unique_cells_per_hour": 2.3333,
     "convertible_rows": 9,
     "converted_rows": 9,
     "convertible_conversion_rate": 1.0,
@@ -3372,10 +3235,34 @@
     "key": "method_lab_symreg",
     "clock": null,
     "compute_hours_window7d": "UNMEASURED",
-    "cells_emitted_per_hour": 2.7917,
+    "cells_emitted_per_hour": 4.25,
     "unique_cells_per_hour": 2.2917,
     "cells_to_judge_per_hour": 0.9583,
-    "orthogonality_added": 0.0485
+    "orthogonality_added": 0.0403
+   },
+   {
+    "producer": "gplearn_factory",
+    "key": "gplearn_factory",
+    "clock": null,
+    "compute_hours_window7d": "UNMEASURED",
+    "cells_emitted_per_hour": 6.9167,
+    "unique_cells_per_hour": 3.1667,
+    "cells_to_judge_per_hour": 0.9167,
+    "orthogonality_added": 0.0802,
+    "convertible_rows": 11,
+    "converted_rows": 11,
+    "convertible_conversion_rate": 1.0,
+    "convertible_rows_owed": 0
+   },
+   {
+    "producer": "dataset_translator",
+    "key": "dataset_translator",
+    "clock": null,
+    "compute_hours_window7d": "UNMEASURED",
+    "cells_emitted_per_hour": 0.875,
+    "unique_cells_per_hour": 0.875,
+    "cells_to_judge_per_hour": 0.875,
+    "orthogonality_added": 0.1818
    },
    {
     "producer": "plumbing",
@@ -3385,7 +3272,21 @@
     "cells_emitted_per_hour": 0.7083,
     "unique_cells_per_hour": 0.4583,
     "cells_to_judge_per_hour": 0.7083,
-    "orthogonality_added": 0.0803
+    "orthogonality_added": 0.0668
+   },
+   {
+    "producer": "alphagen_factory",
+    "key": "alphagen_factory",
+    "clock": null,
+    "compute_hours_window7d": "UNMEASURED",
+    "cells_emitted_per_hour": 2.7917,
+    "unique_cells_per_hour": 2.4583,
+    "cells_to_judge_per_hour": 0.6667,
+    "orthogonality_added": 0.0926,
+    "convertible_rows": 22,
+    "converted_rows": 22,
+    "convertible_conversion_rate": 1.0,
+    "convertible_rows_owed": 0
    },
    {
     "producer": "miner:descendants:cross_market",
@@ -3395,65 +3296,57 @@
     "cells_emitted_per_hour": 0.6667,
     "unique_cells_per_hour": 0.0417,
     "cells_to_judge_per_hour": 0.6667,
-    "orthogonality_added": 0.0167
-   },
-   {
-    "producer": "alphagen_factory",
-    "key": "alphagen_factory",
-    "clock": null,
-    "compute_hours_window7d": "UNMEASURED",
-    "cells_emitted_per_hour": 2.0,
-    "unique_cells_per_hour": 1.7917,
-    "cells_to_judge_per_hour": 0.625,
-    "orthogonality_added": 0.0954,
-    "convertible_rows": 22,
-    "converted_rows": 22,
-    "convertible_conversion_rate": 1.0,
-    "convertible_rows_owed": 0
+    "orthogonality_added": 0.0138
    },
    {
     "producer": "specialist_cell",
     "key": "specialist_cell",
     "clock": "hourly_cycle:specialist_cell",
     "compute_hours_window7d": 0.1638,
-    "cells_emitted_per_hour": 0.5,
+    "cells_emitted_per_hour": 0.5417,
     "unique_cells_per_hour": 0.0417,
-    "cells_to_judge_per_hour": 0.5,
-    "orthogonality_added": 0.1134
+    "cells_to_judge_per_hour": 0.5417,
+    "orthogonality_added": 0.0942
    },
    {
-    "producer": "gplearn_factory",
-    "key": "gplearn_factory",
+    "producer": "external_ml_sandbox",
+    "key": "external_ml_sandbox",
     "clock": null,
     "compute_hours_window7d": "UNMEASURED",
-    "cells_emitted_per_hour": 4.6667,
-    "unique_cells_per_hour": 2.5,
-    "cells_to_judge_per_hour": 0.25,
-    "orthogonality_added": 0.033,
-    "convertible_rows": 11,
-    "converted_rows": 11,
-    "convertible_conversion_rate": 1.0,
-    "convertible_rows_owed": 0
+    "cells_emitted_per_hour": 0.3333,
+    "unique_cells_per_hour": 0.0417,
+    "cells_to_judge_per_hour": 0.3333,
+    "orthogonality_added": 0.1072
+   },
+   {
+    "producer": "rank_learner",
+    "key": "rank_learner",
+    "clock": null,
+    "compute_hours_window7d": "UNMEASURED",
+    "cells_emitted_per_hour": 2.5417,
+    "unique_cells_per_hour": 2.0417,
+    "cells_to_judge_per_hour": 0.2917,
+    "orthogonality_added": 0.0545
    },
    {
     "producer": "boost_alpha",
     "key": "boost_alpha",
     "clock": null,
     "compute_hours_window7d": "UNMEASURED",
-    "cells_emitted_per_hour": 0.125,
-    "unique_cells_per_hour": 0.125,
-    "cells_to_judge_per_hour": 0.125,
-    "orthogonality_added": 0.0167
+    "cells_emitted_per_hour": 0.5417,
+    "unique_cells_per_hour": 0.5417,
+    "cells_to_judge_per_hour": 0.2083,
+    "orthogonality_added": 0.0411
    },
    {
     "producer": "ge_builder",
     "key": "ge_builder",
     "clock": null,
     "compute_hours_window7d": "UNMEASURED",
-    "cells_emitted_per_hour": 3.125,
-    "unique_cells_per_hour": 2.0,
+    "cells_emitted_per_hour": 4.7083,
+    "unique_cells_per_hour": 3.0,
     "cells_to_judge_per_hour": 0.125,
-    "orthogonality_added": 0.0333
+    "orthogonality_added": 0.0275
    },
    {
     "producer": "miner:descendants:session",
@@ -3463,7 +3356,7 @@
     "cells_emitted_per_hour": 0.125,
     "unique_cells_per_hour": 0.0417,
     "cells_to_judge_per_hour": 0.125,
-    "orthogonality_added": 0.0164
+    "orthogonality_added": 0.0136
    },
    {
     "producer": "neat_evolver",
@@ -3473,7 +3366,27 @@
     "cells_emitted_per_hour": 2.2083,
     "unique_cells_per_hour": 1.5,
     "cells_to_judge_per_hour": 0.125,
-    "orthogonality_added": 0.0331
+    "orthogonality_added": 0.0274
+   },
+   {
+    "producer": "signal_combiner",
+    "key": "signal_combiner",
+    "clock": null,
+    "compute_hours_window7d": "UNMEASURED",
+    "cells_emitted_per_hour": 0.125,
+    "unique_cells_per_hour": 0.125,
+    "cells_to_judge_per_hour": 0.125,
+    "orthogonality_added": 0.0274
+   },
+   {
+    "producer": "event_response_atlas",
+    "key": "event_response_atlas",
+    "clock": "hourly_cycle:event_response_atlas",
+    "compute_hours_window7d": 0.2837,
+    "cells_emitted_per_hour": 0.0833,
+    "unique_cells_per_hour": 0.0833,
+    "cells_to_judge_per_hour": 0.0833,
+    "orthogonality_added": 0.0275
    },
    {
     "producer": "miner:descendants:horizon",
@@ -3483,27 +3396,7 @@
     "cells_emitted_per_hour": 0.0833,
     "unique_cells_per_hour": 0.0417,
     "cells_to_judge_per_hour": 0.0833,
-    "orthogonality_added": 0.0164
-   },
-   {
-    "producer": "event_response_atlas",
-    "key": "event_response_atlas",
-    "clock": "hourly_cycle:event_response_atlas",
-    "compute_hours_window7d": 0.2837,
-    "cells_emitted_per_hour": 0.0417,
-    "unique_cells_per_hour": 0.0417,
-    "cells_to_judge_per_hour": 0.0417,
-    "orthogonality_added": 0.0167
-   },
-   {
-    "producer": "signal_combiner",
-    "key": "signal_combiner",
-    "clock": null,
-    "compute_hours_window7d": "UNMEASURED",
-    "cells_emitted_per_hour": 0.0417,
-    "unique_cells_per_hour": 0.0417,
-    "cells_to_judge_per_hour": 0.0417,
-    "orthogonality_added": 0.0166
+    "orthogonality_added": 0.0136
    },
    {
     "producer": "<sym>",
@@ -3520,8 +3413,8 @@
     "key": "_unattributed_generator",
     "clock": null,
     "compute_hours_window7d": "UNMEASURED",
-    "cells_emitted_per_hour": 56.0417,
-    "unique_cells_per_hour": 5.7917,
+    "cells_emitted_per_hour": 57.6667,
+    "unique_cells_per_hour": 7.3333,
     "cells_to_judge_per_hour": 0.0,
     "orthogonality_added": 0.0
    },
@@ -3624,20 +3517,6 @@
     "unique_cells_per_hour": 0.0,
     "cells_to_judge_per_hour": 0.0,
     "orthogonality_added": 0.0
-   },
-   {
-    "producer": "alpha_recombination",
-    "key": "alpha_recombination",
-    "clock": "hourly_cycle:alpha_recombination",
-    "compute_hours_window7d": 86.2261,
-    "cells_emitted_per_hour": 0.0,
-    "unique_cells_per_hour": 0.0,
-    "cells_to_judge_per_hour": 0.0,
-    "orthogonality_added": 0.0,
-    "convertible_rows": 23,
-    "converted_rows": 23,
-    "convertible_conversion_rate": 1.0,
-    "convertible_rows_owed": 0
    },
    {
     "producer": "alpha_registry",
@@ -4186,16 +4065,6 @@
    {
     "producer": "battery:desks/mt5/research/asia_transmission.py",
     "key": "asia_transmission",
-    "clock": "hourly_cycle:organ_battery",
-    "compute_hours_window7d": 0.0,
-    "cells_emitted_per_hour": 0.0,
-    "unique_cells_per_hour": 0.0,
-    "cells_to_judge_per_hour": 0.0,
-    "orthogonality_added": 0.0
-   },
-   {
-    "producer": "battery:desks/mt5/research/axis_ingest_all.py",
-    "key": "axis_ingest_all",
     "clock": "hourly_cycle:organ_battery",
     "compute_hours_window7d": 0.0,
     "cells_emitted_per_hour": 0.0,
@@ -6628,8 +6497,8 @@
     "key": "conditioning_backfill",
     "clock": null,
     "compute_hours_window7d": "UNMEASURED",
-    "cells_emitted_per_hour": 0.0417,
-    "unique_cells_per_hour": 0.0417,
+    "cells_emitted_per_hour": 0.125,
+    "unique_cells_per_hour": 0.125,
     "cells_to_judge_per_hour": 0.0,
     "orthogonality_added": 0.0
    },
@@ -12454,8 +12323,8 @@
     "key": "expression_factory",
     "clock": "hourly_cycle:expression_factory",
     "compute_hours_window7d": 2.5866,
-    "cells_emitted_per_hour": 0.0,
-    "unique_cells_per_hour": 0.0,
+    "cells_emitted_per_hour": 0.125,
+    "unique_cells_per_hour": 0.125,
     "cells_to_judge_per_hour": 0.0,
     "orthogonality_added": 0.0
    },
@@ -14262,8 +14131,8 @@
     "key": "forest_runner:north_america:practitioner",
     "clock": null,
     "compute_hours_window7d": 0.0,
-    "cells_emitted_per_hour": 0.0,
-    "unique_cells_per_hour": 0.0,
+    "cells_emitted_per_hour": 0.4583,
+    "unique_cells_per_hour": 0.375,
     "cells_to_judge_per_hour": 0.0,
     "orthogonality_added": 0.0
    },
@@ -14412,8 +14281,8 @@
     "key": "forest_runner:russia_cis:practitioner",
     "clock": null,
     "compute_hours_window7d": 0.0,
-    "cells_emitted_per_hour": 0.0,
-    "unique_cells_per_hour": 0.0,
+    "cells_emitted_per_hour": 0.375,
+    "unique_cells_per_hour": 0.3333,
     "cells_to_judge_per_hour": 0.0,
     "orthogonality_added": 0.0
    },
@@ -15757,8 +15626,8 @@
     "key": "judge_testability_repair:swarm",
     "clock": null,
     "compute_hours_window7d": "UNMEASURED",
-    "cells_emitted_per_hour": 1.0417,
-    "unique_cells_per_hour": 0.5833,
+    "cells_emitted_per_hour": 1.5,
+    "unique_cells_per_hour": 1.0417,
     "cells_to_judge_per_hour": 0.0,
     "orthogonality_added": 0.0
    },
@@ -15811,6 +15680,20 @@
     "unique_cells_per_hour": 0.0,
     "cells_to_judge_per_hour": 0.0,
     "orthogonality_added": 0.0
+   },
+   {
+    "producer": "keyed_sources_indirect",
+    "key": "keyed_sources_indirect",
+    "clock": null,
+    "compute_hours_window7d": "UNMEASURED",
+    "cells_emitted_per_hour": 0.1667,
+    "unique_cells_per_hour": 0.1667,
+    "cells_to_judge_per_hour": 0.0,
+    "orthogonality_added": 0.0,
+    "convertible_rows": 84,
+    "converted_rows": 84,
+    "convertible_conversion_rate": 1.0,
+    "convertible_rows_owed": 0
    },
    {
     "producer": "korea",
@@ -19041,8 +18924,8 @@
     "key": "qd_frontier",
     "clock": "hourly_cycle:qd_frontier",
     "compute_hours_window7d": 0.0,
-    "cells_emitted_per_hour": 0.0,
-    "unique_cells_per_hour": 0.0,
+    "cells_emitted_per_hour": 0.75,
+    "unique_cells_per_hour": 0.5833,
     "cells_to_judge_per_hour": 0.0,
     "orthogonality_added": 0.0
    },
@@ -19631,8 +19514,8 @@
     "key": "leg:session_structure",
     "clock": "hourly_cycle:session_structure",
     "compute_hours_window7d": 0.0,
-    "cells_emitted_per_hour": 1.3333,
-    "unique_cells_per_hour": 0.5833,
+    "cells_emitted_per_hour": 2.5833,
+    "unique_cells_per_hour": 0.9583,
     "cells_to_judge_per_hour": 0.0,
     "orthogonality_added": 0.0
    },
@@ -22859,7 +22742,7 @@
     "key": "moat_tape",
     "clock": null,
     "compute_hours_window7d": "UNMEASURED",
-    "cells_emitted_per_hour": 14.625,
+    "cells_emitted_per_hour": 16.125,
     "unique_cells_per_hour": 0.9583,
     "cells_to_judge_per_hour": 0.0,
     "orthogonality_added": 0.0,
@@ -23645,7 +23528,7 @@
     "key": "pack_cells",
     "clock": "hourly_cycle:pack_cells",
     "compute_hours_window7d": 0.0,
-    "cells_emitted_per_hour": 22.375,
+    "cells_emitted_per_hour": 24.3333,
     "unique_cells_per_hour": 0.5417,
     "cells_to_judge_per_hour": 0.0,
     "orthogonality_added": 0.0
@@ -23665,7 +23548,7 @@
     "key": "paperclip",
     "clock": null,
     "compute_hours_window7d": "UNMEASURED",
-    "cells_emitted_per_hour": 3.0,
+    "cells_emitted_per_hour": 4.5,
     "unique_cells_per_hour": 1.0,
     "cells_to_judge_per_hour": 0.0,
     "orthogonality_added": 0.0,
@@ -24305,16 +24188,6 @@
     "converted_rows": 0,
     "convertible_conversion_rate": 1.0,
     "convertible_rows_owed": 0
-   },
-   {
-    "producer": "rank_learner",
-    "key": "rank_learner",
-    "clock": null,
-    "compute_hours_window7d": "UNMEASURED",
-    "cells_emitted_per_hour": 0.6667,
-    "unique_cells_per_hour": 0.625,
-    "cells_to_judge_per_hour": 0.0,
-    "orthogonality_added": 0.0
    },
    {
     "producer": "red_sea:calendar_settlement",
@@ -37467,9 +37340,9 @@
     "unique_cells_per_hour": 0.0,
     "cells_to_judge_per_hour": 0.0,
     "orthogonality_added": 0.0,
-    "child_producers": 14,
+    "child_producers": 15,
     "family_cells_to_judge_per_hour": 0.0,
-    "family_unique_cells_per_hour": 10.4167
+    "family_unique_cells_per_hour": 13.7917
    },
    {
     "producer": "sec_edgar",
@@ -37510,8 +37383,8 @@
     "key": "session_transfer",
     "clock": null,
     "compute_hours_window7d": "UNMEASURED",
-    "cells_emitted_per_hour": 6.625,
-    "unique_cells_per_hour": 3.5,
+    "cells_emitted_per_hour": 20.1667,
+    "unique_cells_per_hour": 8.125,
     "cells_to_judge_per_hour": 0.0,
     "orthogonality_added": 0.0
    },
@@ -37714,8 +37587,8 @@
     "key": "standing_questions",
     "clock": "hourly_cycle:standing_questions",
     "compute_hours_window7d": 0.5688,
-    "cells_emitted_per_hour": 0.0,
-    "unique_cells_per_hour": 0.0,
+    "cells_emitted_per_hour": 0.2083,
+    "unique_cells_per_hour": 0.2083,
     "cells_to_judge_per_hour": 0.0,
     "orthogonality_added": 0.0
    },
@@ -41059,10 +40932,10 @@
  },
  "miners": {
   "law": "EVERY MINER PRODUCES, MEASURED PER PASS: claims per run-hour, then candidates, then certified strategies; ZERO and STALE are named here the hour they happen",
-  "at": "2026-12-23T10:37:01+00:00",
+  "at": "2026-12-23T11:29:21+00:00",
   "census": {
-   "STALE": 4,
-   "ZERO": 15,
+   "STALE": 5,
+   "ZERO": 14,
    "PRODUCING": 3
   },
   "zero_or_stale": [
@@ -41092,9 +40965,9 @@
     "miner": "deep_forest",
     "report": "DEEP_FOREST.json",
     "verdict": "STALE",
-    "why": "last pass 72.7h ago > its 6h cadence",
+    "why": "last pass 73.5h ago > its 6h cadence",
     "at": "2026-12-20T09:57:42+00:00",
-    "age_h": 72.66,
+    "age_h": 73.53,
     "stale_after_h": 6.0,
     "run_seconds": 1946.6,
     "claims": 0.0,
@@ -41108,7 +40981,7 @@
     "verdict": "ZERO",
     "why": "last pass yielded None (claims_new)",
     "at": "2026-12-23T10:14:20+00:00",
-    "age_h": 0.38,
+    "age_h": 1.25,
     "stale_after_h": 6.0,
     "run_seconds": 1206.0,
     "claims": null,
@@ -41122,7 +40995,7 @@
     "verdict": "ZERO",
     "why": "last pass yielded None (claims_new)",
     "at": "2026-12-23T07:44:27+00:00",
-    "age_h": 2.88,
+    "age_h": 3.75,
     "stale_after_h": 6.0,
     "run_seconds": 1239.7,
     "claims": null,
@@ -41136,7 +41009,7 @@
     "verdict": "ZERO",
     "why": "last pass yielded None (claims_new)",
     "at": "2026-12-23T09:23:26+00:00",
-    "age_h": 1.23,
+    "age_h": 2.1,
     "stale_after_h": 6.0,
     "run_seconds": 1512.5,
     "claims": null,
@@ -41150,7 +41023,7 @@
     "verdict": "ZERO",
     "why": "last pass yielded None (claims_new)",
     "at": "2026-12-23T10:34:26+00:00",
-    "age_h": 0.04,
+    "age_h": 0.92,
     "stale_after_h": 6.0,
     "run_seconds": 1291.8,
     "claims": null,
@@ -41164,7 +41037,7 @@
     "verdict": "ZERO",
     "why": "last pass yielded None (claims_new)",
     "at": "2026-12-23T09:37:08+00:00",
-    "age_h": 1.0,
+    "age_h": 1.87,
     "stale_after_h": 6.0,
     "run_seconds": 1776.6,
     "claims": null,
@@ -41178,7 +41051,7 @@
     "verdict": "ZERO",
     "why": "last pass yielded None (claims_new)",
     "at": "2026-12-23T09:16:49+00:00",
-    "age_h": 1.34,
+    "age_h": 2.21,
     "stale_after_h": 6.0,
     "run_seconds": 936.1,
     "claims": null,
@@ -41190,9 +41063,9 @@
     "miner": "deep_forest:global_market_data",
     "report": "DEEP_FOREST_global_market_data.json",
     "verdict": "STALE",
-    "why": "last pass 270.7h ago > its 6h cadence",
+    "why": "last pass 271.5h ago > its 6h cadence",
     "at": "2026-12-12T03:57:03+00:00",
-    "age_h": 270.67,
+    "age_h": 271.54,
     "stale_after_h": 6.0,
     "run_seconds": 776.4,
     "claims": 0.0,
@@ -41206,7 +41079,7 @@
     "verdict": "ZERO",
     "why": "last pass yielded None (claims_new)",
     "at": "2026-12-23T09:59:33+00:00",
-    "age_h": 0.62,
+    "age_h": 1.5,
     "stale_after_h": 6.0,
     "run_seconds": 1189.6,
     "claims": null,
@@ -41220,7 +41093,7 @@
     "verdict": "PRODUCING",
     "why": "7 in the last pass",
     "at": "2026-12-23T08:59:00+00:00",
-    "age_h": 1.63,
+    "age_h": 2.51,
     "stale_after_h": 6.0,
     "run_seconds": 1754.5,
     "claims": 7.0,
@@ -41233,10 +41106,10 @@
     "report": "DEEP_FOREST_japan.json",
     "verdict": "ZERO",
     "why": "last pass yielded None (claims_new)",
-    "at": "2026-12-23T10:35:14+00:00",
-    "age_h": 0.03,
+    "at": "2026-12-23T10:39:06+00:00",
+    "age_h": 0.84,
     "stale_after_h": 6.0,
-    "run_seconds": 897.5,
+    "run_seconds": 1122.6,
     "claims": null,
     "claims_per_run_hour": null,
     "candidates": "UNMEASURED: the report carries no per-pass candidate count",
@@ -41248,7 +41121,7 @@
     "verdict": "ZERO",
     "why": "last pass yielded None (claims_new)",
     "at": "2026-12-23T10:10:09+00:00",
-    "age_h": 0.45,
+    "age_h": 1.32,
     "stale_after_h": 6.0,
     "run_seconds": 2384.8,
     "claims": null,
@@ -41260,9 +41133,9 @@
     "miner": "deep_forest:latam",
     "report": "DEEP_FOREST_latam.json",
     "verdict": "STALE",
-    "why": "last pass 276.7h ago > its 6h cadence",
+    "why": "last pass 277.5h ago > its 6h cadence",
     "at": "2026-12-11T21:57:29+00:00",
-    "age_h": 276.66,
+    "age_h": 277.53,
     "stale_after_h": 6.0,
     "run_seconds": 1358.0,
     "claims": 13.0,
@@ -41276,7 +41149,7 @@
     "verdict": "ZERO",
     "why": "last pass yielded None (claims_new)",
     "at": "2026-12-23T10:12:52+00:00",
-    "age_h": 0.4,
+    "age_h": 1.27,
     "stale_after_h": 6.0,
     "run_seconds": 1096.8,
     "claims": null,
@@ -41287,10 +41160,10 @@
    {
     "miner": "deep_forest:north_america",
     "report": "DEEP_FOREST_north_america.json",
-    "verdict": "ZERO",
-    "why": "last pass yielded None (claims_new)",
+    "verdict": "STALE",
+    "why": "last pass 6.0h ago > its 6h cadence",
     "at": "2026-12-23T05:26:12+00:00",
-    "age_h": 5.18,
+    "age_h": 6.05,
     "stale_after_h": 6.0,
     "run_seconds": 2728.6,
     "claims": null,
@@ -41302,13 +41175,13 @@
     "miner": "deep_forest:oceania",
     "report": "DEEP_FOREST_oceania.json",
     "verdict": "ZERO",
-    "why": "last pass yielded None (claims_new)",
-    "at": "2026-12-23T10:27:21+00:00",
-    "age_h": 0.16,
+    "why": "last pass yielded 0.0 (claims_new)",
+    "at": "2026-12-23T10:37:58+00:00",
+    "age_h": 0.86,
     "stale_after_h": 6.0,
-    "run_seconds": 773.3,
-    "claims": null,
-    "claims_per_run_hour": null,
+    "run_seconds": 1410.2,
+    "claims": 0.0,
+    "claims_per_run_hour": 0.0,
     "candidates": "UNMEASURED: the report carries no per-pass candidate count",
     "certified": "UNMEASURED: no certificate join for this miner (llm_yield generators)"
    },
@@ -41318,7 +41191,7 @@
     "verdict": "ZERO",
     "why": "last pass yielded None (claims_new)",
     "at": "2026-12-23T10:27:14+00:00",
-    "age_h": 0.16,
+    "age_h": 1.04,
     "stale_after_h": 6.0,
     "run_seconds": 932.6,
     "claims": null,
@@ -41332,7 +41205,7 @@
     "verdict": "ZERO",
     "why": "last pass yielded None (claims_new)",
     "at": "2026-12-23T10:16:52+00:00",
-    "age_h": 0.34,
+    "age_h": 1.21,
     "stale_after_h": 6.0,
     "run_seconds": 1296.9,
     "claims": null,
@@ -41344,9 +41217,9 @@
     "miner": "onion_forest",
     "report": "ONION_FOREST.json",
     "verdict": "STALE",
-    "why": "last pass 322.9h ago > its 6h cadence",
+    "why": "last pass 323.8h ago > its 6h cadence",
     "at": "2026-12-09T23:42:18+00:00",
-    "age_h": 322.91,
+    "age_h": 323.78,
     "stale_after_h": 6.0,
     "run_seconds": null,
     "claims": 1.0,
@@ -41360,7 +41233,7 @@
     "verdict": "ZERO",
     "why": "last pass yielded 0.0 (discoveries_recorded)",
     "at": "2026-12-22T16:38:04+00:00",
-    "age_h": 17.98,
+    "age_h": 18.85,
     "stale_after_h": 26.0,
     "run_seconds": 7210.33,
     "claims": 0.0,
@@ -41373,12 +41246,12 @@
     "report": "REPLICATION.json",
     "verdict": "PRODUCING",
     "why": "8 in the last pass",
-    "at": "2026-12-23T09:53:15+00:00",
-    "age_h": 0.73,
+    "at": "2026-12-23T11:17:32+00:00",
+    "age_h": 0.2,
     "stale_after_h": 6.0,
-    "run_seconds": 151.33,
+    "run_seconds": 22.22,
     "claims": 8.0,
-    "claims_per_run_hour": 190.31,
+    "claims_per_run_hour": 1296.13,
     "candidates": 0.0,
     "certified": "UNMEASURED: no certificate join for this miner (llm_yield generators)"
    },
@@ -41388,7 +41261,7 @@
     "verdict": "PRODUCING",
     "why": "56 in the last pass",
     "at": "2026-12-23T10:19:06+00:00",
-    "age_h": 0.3,
+    "age_h": 1.17,
     "stale_after_h": 3.0,
     "run_seconds": 984.92,
     "claims": 56.0,
@@ -41397,6 +41270,5 @@
     "certified": "UNMEASURED: no certificate join for this miner (llm_yield generators)"
    }
   ]
- },
- "miners_generated_utc": "2026-12-23T10:37:02+00:00"
+ }
 }

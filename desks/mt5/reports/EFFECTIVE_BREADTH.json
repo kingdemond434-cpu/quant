@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-22T15:47:24.215834+00:00",
+ "generated_utc": "2026-12-23T11:36:39.952986+00:00",
  "headline": {
-  "effective_breadth_point": 6.534,
+  "effective_breadth_point": 6.541,
   "ci95": [
-   2.784,
+   2.785,
    10.423
   ],
   "binding_reading": "realised_returns",
-  "conservative_minimum": 2.784,
-  "n_nominal": 12060,
+  "conservative_minimum": 2.785,
+  "n_nominal": 12095,
   "readings": [
    {
     "name": "exposure_full_sample",
@@ -20,62 +20,62 @@
    {
     "name": "exposure_systematic",
     "status": "MEASURED",
-    "n_eff": 10.927,
+    "n_eff": 10.924,
     "ci95": null,
     "n_obs": 1382
    },
    {
     "name": "exposure_stress",
     "status": "MEASURED",
-    "n_eff": 13.937,
+    "n_eff": 13.947,
     "ci95": null,
     "n_obs": 269
    },
    {
     "name": "realised_returns",
     "status": "MEASURED",
-    "n_eff": 6.534,
+    "n_eff": 6.541,
     "ci95": [
-     2.784,
-     10938.0
+     2.785,
+     10971.0
     ],
     "n_obs": 20
    },
    {
     "name": "timestamp_overlap",
     "status": "MEASURED",
-    "n_eff": 4.101,
+    "n_eff": 4.106,
     "ci95": null,
-    "n_obs": 172141440,
+    "n_obs": 172802205,
     "informational": true
    },
    {
     "name": "exposure_notional_rank",
     "status": "MEASURED",
-    "n_eff": 1.2013,
+    "n_eff": 1.1857,
     "ci95": null,
-    "n_obs": 18,
+    "n_obs": 17,
     "informational": true
    }
   ],
   "rule": "point estimate of the minimum over the measured readings, with the 95% interval of that minimum; the capital organs keep reading the conservative minimum in effective.effective_breadth"
  },
  "gaps": {
-  "stress_reading_above_full_sample": "exposure_stress reads 13.94 against a full-sample 10.42. The regime is defined on the WHOLE panel, so a high-volatility window can belong to one instrument rather than to the book; this reading did not bind and is not evidence that the book diversifies under stress"
+  "stress_reading_above_full_sample": "exposure_stress reads 13.95 against a full-sample 10.42. The regime is defined on the WHOLE panel, so a high-volatility window can belong to one instrument rather than to the book; this reading did not bind and is not evidence that the book diversifies under stress"
  },
  "timestamp_overlap": {
   "name": "timestamp_overlap",
   "status": "MEASURED",
-  "n_eff": 4.101,
-  "n_nominal": 12437,
-  "n_obs": 172141440,
+  "n_eff": 4.106,
+  "n_nominal": 12470,
+  "n_obs": 172802205,
   "informational": true,
   "in_headline": false,
-  "why": "12437 sleeves, 77333266 pairs, 3850900 never in the market at the same minute; 2690814 of 67441823 same-mechanism pairs fire in disjoint hours",
+  "why": "12470 sleeves, 77744215 pairs, 3863685 never in the market at the same minute; 2697501 of 67780148 same-mechanism pairs fire in disjoint hours",
   "rule": "Jaccard of the calendar minutes each pair of sleeves held a position, from the shadow ledgers' entry/exit stamps; n_eff = n^2 / sum_ij J_ij with J_ii = 1. INFORMATIONAL: published beside the readings and excluded from the headline minimum until the allocator consumes it. It can only raise measured breadth where same-mechanism sleeves fire in different hours; it never lowers the headline",
-  "n_pairs": 77333266,
-  "mean_jaccard": 0.2438,
-  "n_disjoint_pairs": 3850900,
+  "n_pairs": 77744215,
+  "mean_jaccard": 0.2435,
+  "n_disjoint_pairs": 3863685,
   "most_overlapping": [
    [
     "AUDCAD_clock_transition_asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
@@ -119,9 +119,9 @@
    ]
   ],
   "same_mechanism": {
-   "n_pairs": 67441823,
-   "mean_jaccard": 0.2697,
-   "n_disjoint_pairs": 2690814,
+   "n_pairs": 67780148,
+   "mean_jaccard": 0.2695,
+   "n_disjoint_pairs": 2697501,
    "disjoint_pairs": [
     [
      "AUDCAD_clock_transition_asia#entry_timing=delayed_execution_style=market_label=broker_rollover_representation=event_stamp_hour=23",
@@ -186,14 +186,14 @@
    ]
   },
   "headline_unchanged": true,
-  "would_raise_headline_to": 4.101
+  "would_raise_headline_to": 4.106
  },
  "factor_rank": {
   "name": "exposure_notional_rank",
-  "n_eff": 1.2013,
-  "n_obs": 18,
+  "n_eff": 1.1857,
+  "n_obs": 17,
   "status": "MEASURED",
-  "why": "participation ratio of the sleeve x factor notional matrix over 5 factors, basis notional_from_lots; a pair is a DIFFERENCE of two currency factors, so n currencies cap the book at n-1 directions",
+  "why": "participation ratio of the sleeve x factor notional matrix over 3 factors, basis notional_from_lots; a pair is a DIFFERENCE of two currency factors, so n currencies cap the book at n-1 directions",
   "source": "netting_report",
   "artifact": "C:\\opt\\quant\\desks\\mt5\\reports\\NETTING.json",
   "informational": true,
@@ -208,39 +208,39 @@
   "source": "C:\\opt\\quant\\desks\\mt5\\data\\pf_allocator_cache\\daily_r.parquet",
   "provenance": "backtest_replay (pf_allocator.build_evidence): gold windows + hunt survivors, not the funded book; never a headline or capital input",
   "status": "MEASURED",
-  "n_eff": 3.26,
+  "n_eff": 3.261,
   "n_nominal": 6,
-  "n_obs": 372,
-  "why": "15 pair(s) cleared the 20-day overlap floor, thinnest overlap 372d; rho <= 0.168 at the 95% upper bound (point 0.109), not the point estimate",
+  "n_obs": 373,
+  "why": "15 pair(s) cleared the 20-day overlap floor, thinnest overlap 373d; rho <= 0.168 at the 95% upper bound (point 0.109), not the point estimate",
   "detail": {
    "n_pairs": 15,
-   "rho_upper": 0.1682,
-   "n_eff_point": 3.882,
+   "rho_upper": 0.168,
+   "n_eff_point": 3.884,
    "n_eff_ci95": [
-    3.26,
-    4.813
+    3.261,
+    4.816
    ],
    "rho_ci95": [
-    0.0493,
-    0.1682
+    0.0492,
+    0.168
    ],
-   "rho_point": 0.1091,
+   "rho_point": 0.1089,
    "se_z": 0.0366,
    "se_rule": "mean_of_pair_se",
-   "evidence_ceiling": 4.613,
+   "evidence_ceiling": 4.614,
    "n_sleeves_with_returns": 6,
    "n_in_cleared_pairs": 6,
    "pair_coverage": 1.0,
    "evidence_limited": false
   },
   "n_sleeves": 6,
-  "source_mtime": "2026-12-22T15:25:40.355531+00:00",
+  "source_mtime": "2026-12-23T11:20:32.949877+00:00",
   "unit": "R (per-trade R multiples summed per date, as build_daily writes them)",
   "rows_summed_into_a_day": 0
  },
  "nominal": {
-  "sleeves_with_ledgers": 12437,
-  "sleeves_in_the_measurement": 12060,
+  "sleeves_with_ledgers": 12470,
+  "sleeves_in_the_measurement": 12095,
   "instruments": 60,
   "instruments_with_bars": 60,
   "dropped": {
@@ -348,19 +348,15 @@
     "EURCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=1_norm=240_rr=1_5_session=ny_open_side_mode=follow_stop_atr=2_0",
     "EURCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=1_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0",
     "EURCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=1_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0",
+    "EURCHF_formula_asia#atr_n=20_entry_z=1_5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0",
     "EURCHF_formula_asia#atr_n=20_entry_z=1_5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0",
-    "EURCHF_formula_asia#atr_n=20_entry_z=1_5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1_5_side_mode=fade_stop_atr=2_0",
     "EURCHF_formula_asia#atr_n=20_entry_z=1_5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=4_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0",
-    "EURCHF_formula_asia#atr_n=20_entry_z=1_5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=4_norm=240_rr=1_5_side_mode=fade_stop_atr=2_0",
-    "EURCHF_formula_asia#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=2_norm=240_rr=1_5_session=afternoon_side_mode=follow_stop_atr=2_0",
     "EURCHF_formula_asia#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=2_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0",
     "EURCHF_formula_asia#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=2_norm=240_rr=1_5_session=london_am_side_mode=follow_stop_atr=2_0",
     "EURCHF_formula_asia#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=2_norm=240_rr=1_5_session=ny_open_side_mode=follow_stop_atr=2_0",
     "EURCHF_formula_asia#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=2_norm=240_regime=month_end_rr=1_5_side_mode=follow_stop_atr=2_0",
     "EURCHF_formula_asia#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=2_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0",
-    "EURCHF_formula_asia#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=2_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0",
     "EURCHF_formula_asia#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=4_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0",
-    "EURCHF_formula_asia#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=4_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0",
     "EURCHF_formula_asia@M30#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0",
     "EURCHF_formula_asia@M30#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=2_norm=240_rr=1_5_session=london_am_side_mode=follow_stop_atr=2_0",
     "EURCHF_formula_asia@M30#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=2_norm=240_rr=1_5_session=ny_open_side_mode=follow_stop_atr=2_0",
@@ -371,7 +367,9 @@
     "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0",
     "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['delta', 'spread', 8]_hold_bars=1_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0",
     "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0",
+    "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0",
     "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0",
+    "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0",
     "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0",
     "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1_5_session=ny_open_side_mode=follow_stop_atr=2_0",
     "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0",
@@ -624,21 +622,21 @@
     "XAUUSD_cross_asset_residual_asia@M30#beta_win=240_entry_z=2_5_factor_symbols=['USDZAR', 'USDJPY']_lookback=240_session=ny_side_mode=revert_ttl_bars=8"
    ]
   },
-  "measured_share_of_sleeves": 0.9697
+  "measured_share_of_sleeves": 0.9699
  },
  "effective": {
-  "n_nominal": 12060,
-  "effective_breadth": 2.784,
+  "n_nominal": 12095,
+  "effective_breadth": 2.785,
   "binding_reading": "realised_returns",
   "breadth_ratio": 0.0002,
-  "sharpe_multiplier_vs_one_bet": 1.668,
+  "sharpe_multiplier_vs_one_bet": 1.669,
   "status": "MEASURED",
   "readings": [
    {
     "name": "exposure_full_sample",
     "status": "MEASURED",
     "n_eff": 10.423,
-    "n_nominal": 12060,
+    "n_nominal": 12095,
     "n_obs": 1382,
     "why": "(sum|w|)^2 / x'Cx on 60 instruments over 1382 observations",
     "detail": {
@@ -711,8 +709,8 @@
    {
     "name": "exposure_systematic",
     "status": "MEASURED",
-    "n_eff": 10.927,
-    "n_nominal": 12060,
+    "n_eff": 10.924,
+    "n_nominal": 12095,
     "n_obs": 1382,
     "why": "3-factor systematic correlation explaining 87.2% of panel variance; idiosyncratic risk excluded from the diversification claim",
     "detail": {
@@ -723,8 +721,8 @@
    {
     "name": "exposure_stress",
     "status": "MEASURED",
-    "n_eff": 13.937,
-    "n_nominal": 12060,
+    "n_eff": 13.947,
+    "n_nominal": 12095,
     "n_obs": 269,
     "why": "correlation inside the top 20% of a LAGGED regime conditioner (269 observations); the conditioner is known before the returns it labels, so this selects a regime and not a realisation",
     "detail": {
@@ -736,41 +734,41 @@
    {
     "name": "realised_returns",
     "status": "MEASURED",
-    "n_eff": 2.784,
-    "n_nominal": 10938,
+    "n_eff": 2.785,
+    "n_nominal": 10971,
     "n_obs": 20,
-    "why": "57743967 pair(s) cleared the 20-day overlap floor, thinnest overlap 20d; rho <= 0.359 at the 95% upper bound (point 0.153), not the point estimate",
+    "why": "58080329 pair(s) cleared the 20-day overlap floor, thinnest overlap 20d; rho <= 0.359 at the 95% upper bound (point 0.153), not the point estimate",
     "detail": {
-     "n_pairs": 57743967,
-     "rho_upper": 0.3592,
-     "n_eff_point": 6.534,
+     "n_pairs": 58080329,
+     "rho_upper": 0.359,
+     "n_eff_point": 6.541,
      "n_eff_ci95": [
-      2.784,
-      10938.0
+      2.785,
+      10971.0
      ],
      "rho_ci95": [
-      -0.0675,
-      0.3592
+      -0.0677,
+      0.359
      ],
-     "rho_point": 0.153,
+     "rho_point": 0.1528,
      "se_z": 0.1348,
      "se_rule": "mean_of_pair_se",
-     "evidence_ceiling": 4.581,
-     "n_sleeves_with_returns": 12437,
-     "n_in_cleared_pairs": 10938,
-     "pair_coverage": 0.9654,
+     "evidence_ceiling": 4.582,
+     "n_sleeves_with_returns": 12470,
+     "n_in_cleared_pairs": 10971,
+     "pair_coverage": 0.9652,
      "evidence_limited": false
     }
    }
   ],
   "unmeasured": [],
-  "rule": "effective breadth is the MINIMUM over the measured readings, because a book is only as diversified as its worst true answer; combined Sharpe scales as sqrt(k_eff), so 12060 nominal sleeves at k_eff 2.78 compound like 2.78 bets, not like 12060"
+  "rule": "effective breadth is the MINIMUM over the measured readings, because a book is only as diversified as its worst true answer; combined Sharpe scales as sqrt(k_eff), so 12095 nominal sleeves at k_eff 2.78 compound like 2.78 bets, not like 12095"
  },
  "exposure_by_instrument": {
   "AUDCAD": 615.0,
-  "AUDCHF": 1020.0,
+  "AUDCHF": 1029.0,
   "AUDHUF": -1.0,
-  "AUDJPY": 445.0,
+  "AUDJPY": 451.0,
   "AUDNZD": 230.0,
   "AUDSGD": 741.0,
   "AUDUSD": 11.0,
@@ -781,8 +779,8 @@
   "CHFJPY": 67.0,
   "CHFNOK": 1.0,
   "EURAUD": 25.0,
-  "EURCAD": 322.0,
-  "EURCHF": 813.0,
+  "EURCAD": 328.0,
+  "EURCHF": 821.0,
   "EURGBP": 162.0,
   "EURILS": -1.0,
   "EURJPY": 1.0,
@@ -792,7 +790,7 @@
   "EURZAR": 1.0,
   "FRA40": 2.0,
   "GBPAUD": 75.0,
-  "GBPCAD": 941.0,
+  "GBPCAD": 947.0,
   "GBPCHF": 433.0,
   "GBPDKK": 2.0,
   "GBPJPY": 543.0,
@@ -869,29 +867,29 @@
    "crisis_drawdown"
   ],
   "n_unclassified_traded": 82,
-  "n_unclassified_certified": 7850,
+  "n_unclassified_certified": 7862,
   "counts_traded": {
-   "session_liquidity": 11605,
+   "session_liquidity": 11634,
    "cross_asset_lead_lag": 2,
    "macro_rates": 69,
    "relative_value": 313,
    "fixing_roll_calendar": 14,
    "trend": 9,
-   "mean_reversion": 342,
+   "mean_reversion": 346,
    "cross_sectional_fx": 1,
    "UNCLASSIFIED": 82
   },
   "counts_certified": {
-   "session_liquidity": 2395,
-   "cross_asset_lead_lag": 3,
-   "macro_rates": 6,
-   "relative_value": 62,
+   "session_liquidity": 2415,
+   "cross_asset_lead_lag": 4,
+   "macro_rates": 7,
+   "relative_value": 67,
    "fixing_roll_calendar": 8,
-   "mean_reversion": 259,
+   "mean_reversion": 262,
    "cross_sectional_fx": 1,
-   "UNCLASSIFIED": 7850
+   "UNCLASSIFIED": 7862
   },
-  "largest_cluster_share_traded": 0.9331,
+  "largest_cluster_share_traded": 0.933,
   "target_band": [
    8,
    15
@@ -1640,6 +1638,7 @@
   "AUDCHF_clock_transition_asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M15#entry_timing=delayed_execution_style=market_hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1": "session_liquidity",
+  "AUDCHF_clock_transition_asia@M15#entry_timing=delayed_execution_style=market_hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=london_am_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M15#entry_timing=delayed_execution_style=market_hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M15#entry_timing=delayed_execution_style=market_label=broker_rollover_representation=event_stamp_hour=0": "session_liquidity",
   "AUDCHF_clock_transition_asia@M15#entry_timing=delayed_execution_style=market_label=broker_rollover_stamp_hour=0": "session_liquidity",
@@ -1751,9 +1750,11 @@
   "AUDCHF_clock_transition_asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=london_am_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=ny_open_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_regime=low_vol_session=asia_stamp_hour=1": "session_liquidity",
+  "AUDCHF_clock_transition_asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_regime=low_vol_session=london_am_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_regime=low_vol_session=ny_open_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=afternoon_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1": "session_liquidity",
+  "AUDCHF_clock_transition_asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=london_am_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=ny_open_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=afternoon_stamp_hour=1": "session_liquidity",
@@ -1790,11 +1791,15 @@
   "AUDCHF_clock_transition_asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1": "session_liquidity",
+  "AUDCHF_clock_transition_asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "session_liquidity",
+  "AUDCHF_clock_transition_asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=afternoon_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=afternoon_stamp_hour=1": "session_liquidity",
+  "AUDCHF_clock_transition_asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": "session_liquidity",
+  "AUDCHF_clock_transition_asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M30#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_session=asia_stamp_hour=1": "session_liquidity",
@@ -1837,6 +1842,7 @@
   "AUDCHF_clock_transition_asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": "session_liquidity",
+  "AUDCHF_clock_transition_asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_regime=low_vol_session=asia_side=1_stamp_hour=1": "session_liquidity",
   "AUDCHF_clock_transition_asia@M5#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1": "session_liquidity",
@@ -2482,6 +2488,7 @@
   "AUDCHF_formula_asia@M30#atr_n=20_entry_z=1_5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_regime=month_end_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "AUDCHF_formula_asia@M30#atr_n=20_entry_z=1_5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_regime=low_vol_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "AUDCHF_formula_asia@M30#atr_n=20_entry_z=1_5_expr=['max', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": "session_liquidity",
+  "AUDCHF_formula_asia@M30#atr_n=20_entry_z=1_5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1_5_session=afternoon_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "AUDCHF_formula_asia@M30#atr_n=20_entry_z=1_5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1_5_session=ny_open_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "AUDCHF_formula_asia@M30#atr_n=20_entry_z=1_5_expr=['mean', 'spread', 8]_hold_bars=8_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "AUDCHF_formula_asia@M30#atr_n=20_entry_z=1_5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=128_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": "session_liquidity",
@@ -3066,6 +3073,7 @@
   "AUDJPY_formula_asia@M15#atr_n=20_entry_z=1_5_expr=['delay', 'spread', 3]_hold_bars=8_norm=240_regime=high_vol_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "AUDJPY_formula_asia@M15#atr_n=20_entry_z=1_5_expr=['delay', 'spread', 3]_hold_bars=8_norm=240_regime=low_vol_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "AUDJPY_formula_asia@M15#atr_n=20_entry_z=1_5_expr=['delay', 'spread', 3]_hold_bars=8_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": "session_liquidity",
+  "AUDJPY_formula_asia@M15#atr_n=20_entry_z=1_5_expr=['delay', 'spread', 3]_hold_bars=8_norm=240_rr=1_5_session=ny_open_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "AUDJPY_formula_asia@M15#atr_n=20_entry_z=1_5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=128_norm=240_regime=low_vol_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "AUDJPY_formula_asia@M15#atr_n=20_entry_z=1_5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=128_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "AUDJPY_formula_asia@M15#atr_n=20_entry_z=1_5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=128_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0": "session_liquidity",
@@ -3189,7 +3197,10 @@
   "AUDJPY_formula_asia@M30#atr_n=20_entry_z=1_5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "AUDJPY_formula_asia@M30#atr_n=20_entry_z=1_5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "AUDJPY_formula_continuous#atr_n=20_entry_z=1_5_expr=['abs', ['std', ['decay', 'spread', 5], 3]]_hold_bars=1_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": "session_liquidity",
+  "AUDJPY_formula_continuous#atr_n=20_entry_z=1_5_expr=['abs', ['std', ['decay', 'spread', 5], 3]]_hold_bars=1_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "AUDJPY_formula_continuous#atr_n=20_entry_z=1_5_expr=['decay', 'spread', 3]_hold_bars=8_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0": "session_liquidity",
+  "AUDJPY_formula_continuous#atr_n=20_entry_z=1_5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=2_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": "session_liquidity",
+  "AUDJPY_formula_continuous#atr_n=20_entry_z=1_5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=2_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "AUDJPY_formula_continuous#atr_n=20_entry_z=1_5_expr=['ts_backfill', 'spread', 5]_hold_bars=2_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "AUDJPY_formula_continuous#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "AUDJPY_formula_continuous#atr_n=20_entry_z=1_5_expr=['zscore', 'spread', 240]_hold_bars=2_norm=240_regime=low_vol_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": "session_liquidity",
@@ -3198,6 +3209,7 @@
   "AUDJPY_formula_continuous#atr_n=20_entry_z=1_5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=64_norm=240_rr=1_5_session=ny_ope#h1cb3f1c018b2f203": "session_liquidity",
   "AUDJPY_formula_continuous#atr_n=20_entry_z=1_5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=2_norm=240_rr=1_5_session=asia_side_#h781b4a4fcc332642": "session_liquidity",
   "AUDJPY_formula_continuous#atr_n=20_entry_z=1_5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1_5_session=asia_side_#h3443bde5776d7637": "session_liquidity",
+  "AUDJPY_formula_continuous#atr_n=20_entry_z=1_5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "AUDJPY_formula_continuous@M15#atr_n=20_entry_z=1_5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=4_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "AUDJPY_formula_continuous@M15#atr_n=20_entry_z=1_5_expr=['decay', 'spread', 24]_hold_bars=4_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "AUDJPY_formula_continuous@M15#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=4_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": "session_liquidity",
@@ -3212,6 +3224,7 @@
   "AUDJPY_mass_screen_clock_asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=london_am_stop_atr=2_5_thr=0_0_weekday=-1": "session_liquidity",
   "AUDJPY_mass_screen_clock_asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_stop_atr=2_5_thr=0_0_weekday=-1": "session_liquidity",
   "AUDJPY_overnight_gap_decay_asia#gap_atr=1_0_session=asia_ttl_bars=1": "mean_reversion",
+  "AUDJPY_overnight_gap_decay_continuous#gap_atr=1_0_session=asia_ttl_bars=1": "mean_reversion",
   "AUDNZD_carry_risk_off_asia@M5#hold_d=5_mode=harvest_risk_symbol=US500_symbol=EURUSD_z_thr=1_0": "macro_rates",
   "AUDNZD_clock_transition_asia#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": "session_liquidity",
   "AUDNZD_clock_transition_asia#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "session_liquidity",
@@ -5929,6 +5942,7 @@
   "EURCAD_clock_transition_asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "session_liquidity",
   "EURCAD_clock_transition_asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1": "session_liquidity",
   "EURCAD_clock_transition_asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1": "session_liquidity",
+  "EURCAD_clock_transition_asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1": "session_liquidity",
   "EURCAD_clock_transition_asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1": "session_liquidity",
   "EURCAD_clock_transition_asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1": "session_liquidity",
   "EURCAD_clock_transition_asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "session_liquidity",
@@ -5970,6 +5984,10 @@
   "EURCAD_clock_transition_asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=afternoon_stamp_hour=1": "session_liquidity",
   "EURCAD_clock_transition_asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1": "session_liquidity",
   "EURCAD_clock_transition_asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "session_liquidity",
+  "EURCAD_clock_transition_continuous@M15#hold_bars=128_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_stamp_hour=1": "session_liquidity",
+  "EURCAD_clock_transition_continuous@M15#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1": "session_liquidity",
+  "EURCAD_clock_transition_continuous@M15#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=london_am_stamp_hour=1": "session_liquidity",
+  "EURCAD_clock_transition_continuous@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_stamp_hour=1": "session_liquidity",
   "EURCAD_cross_asset_residual_asia@M15#beta_win=240_entry_z=2_0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=asia_side_mode=revert_ttl_bars=16": "relative_value",
   "EURCAD_cross_asset_residual_asia@M15#beta_win=240_entry_z=2_0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=asia_side_mode=revert_ttl_bars=8": "relative_value",
   "EURCAD_cross_asset_residual_asia@M15#beta_win=240_entry_z=2_0_factor_symbols=['USDX']_lookback=240_session=asia_side_mode=revert_ttl_bars=144": "relative_value",
@@ -6208,6 +6226,7 @@
   "EURCAD_formula_continuous#atr_n=20_entry_z=1_5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=8_norm=240_rr=1_5_side_mode=fade_stop_atr=2_0": "session_liquidity",
   "EURCAD_formula_continuous#atr_n=20_entry_z=1_5_expr=['std', 'spread', 8]_hold_bars=8_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "EURCAD_formula_continuous#atr_n=20_entry_z=1_5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=4_norm=240_regime=high_vol_rr=1_5_session=asia_si#ha1b345636f327278": "session_liquidity",
+  "EURCAD_formula_continuous@M15#atr_n=20_entry_z=1_5_expr=['delay', 'spread', 3]_hold_bars=64_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "EURCAD_formula_continuous@M30#atr_n=20_entry_z=1_5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=12_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": "session_liquidity",
   "EURCAD_formula_continuous@M30#atr_n=20_entry_z=1_5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_regime=month_end_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": "session_liquidity",
   "EURCAD_formula_continuous@M5#atr_n=20_entry_z=1_5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=24_norm=240_regime=high_vol_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": "session_liquidity",
@@ -6231,6 +6250,7 @@
   "EURCHF_clock_transition_asia#atr_n=178_label=tokyo_open_side=1_stamp_hour=0": "session_liquidity",
   "EURCHF_clock_transition_asia#atr_n=179_label=tokyo_open_session=asia_side=1_stamp_hour=0": "session_liquidity",
   "EURCHF_clock_transition_asia#atr_n=179_label=tokyo_open_side=1_stamp_hour=0": "session_liquidity",
+  "EURCHF_clock_transition_asia#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1": "session_liquidity",
   "EURCHF_clock_transition_asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "session_liquidity",
   "EURCHF_clock_transition_asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1": "session_liquidity",
   "EURCHF_clock_transition_asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "session_liquidity",
@@ -7046,6 +7066,9 @@
   "EURCHF_mass_screen_cond_asia@M30#atr_n=20_cond_feat=hour_cond_hi=8_0_cond_lo=0_0_direction=1_feat=ret_2_gv=1_hold=8_hour=-1_leader=_op=lt_session=asia_stop_atr=2_5_thr=-1_56257_weekday=-1": "UNCLASSIFIED",
   "EURCHF_mass_screen_cond_asia@M30#atr_n=20_cond_feat=hour_cond_hi=8_0_cond_lo=0_0_direction=1_feat=ret_2_gv=1_hold=8_hour=-1_leader=_op=lt_stop_atr=2_5_thr=-1_56257_weekday=-1": "UNCLASSIFIED",
   "EURCHF_monday_gap_asia#atr_n=14_min_gap_atr=0_25_mode=fade_rr=1_5_session=asia_ttl_bars=4": "fixing_roll_calendar",
+  "EURCHF_overnight_gap_decay_asia#conditioner=alt-ecb_eurusd_ref-eurusd_ref_pct-gt-0_5_regime=high_vol_representation=macro#h472c43dbc7f8e933": "mean_reversion",
+  "EURCHF_overnight_gap_decay_asia#conditioner=alt-ecb_eurusd_ref-eurusd_ref_pct-gt-0_5_representation=macro#h8a92cbc7617e93fc": "mean_reversion",
+  "EURCHF_overnight_gap_decay_asia#conditioner=alt-ecb_yc_aaa_1y-aaa_1y_pct-gt-0_5_regime=high_vol_representation=macro_session=asia#he9cadfd70d88bfdb": "mean_reversion",
   "EURCHF_overnight_gap_decay_asia#gap_atr=1_0_session=asia_ttl_bars=64": "mean_reversion",
   "EURCHF_overnight_gap_decay_asia#gap_atr=1_0_session=london_am_ttl_bars=64": "mean_reversion",
   "EURCHF_overnight_gap_decay_asia#gap_atr=1_0_ttl_bars=128": "mean_reversion",
@@ -7489,6 +7512,7 @@
   "GBPCAD_clock_transition_asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "session_liquidity",
+  "GBPCAD_clock_transition_asia@M15#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M15#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M15#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M15#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "session_liquidity",
@@ -7547,10 +7571,12 @@
   "GBPCAD_clock_transition_asia@M30#hold_bars=128_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=london_am_stamp_hour=1": "session_liquidity",
+  "GBPCAD_clock_transition_asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M30#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "session_liquidity",
+  "GBPCAD_clock_transition_asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=afternoon_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=london_am_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_session=asia_stamp_hour=1": "session_liquidity",
@@ -7579,6 +7605,7 @@
   "GBPCAD_clock_transition_asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": "session_liquidity",
+  "GBPCAD_clock_transition_asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_side=1_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_side=1_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_session=asia_stamp_hour=1": "session_liquidity",
@@ -7586,6 +7613,7 @@
   "GBPCAD_clock_transition_asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M30#hold_bars=8192_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1": "session_liquidity",
+  "GBPCAD_clock_transition_asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=afternoon_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=london_am_stamp_hour=1": "session_liquidity",
   "GBPCAD_clock_transition_asia@M30#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=ny_open_stamp_hour=1": "session_liquidity",
@@ -7984,6 +8012,7 @@
   "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=2_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=2_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=4_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": "session_liquidity",
+  "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=8_norm=240_rr=1_5_session=afternoon_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=8_norm=240_rr=1_5_session=london_am_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=8_norm=240_rr=1_5_session=ny_open_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=8_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0": "session_liquidity",
@@ -8171,6 +8200,7 @@
   "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_regime=high_vol_rr=1_5_session=afte#h44d99ffa68808ed0": "session_liquidity",
   "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_regime=high_vol_rr=1_5_session=asia#h94f593654f727e4b": "session_liquidity",
   "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_regime=high_vol_rr=1_5_session=lond#h81d296e10f37e8bc": "session_liquidity",
+  "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_regime=high_vol_rr=1_5_session=ny_o#hc3c608827a946b11": "session_liquidity",
   "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1_5_session=asia_side_mode=follow_stop_atr=2_0": "session_liquidity",
   "GBPCAD_formula_asia#atr_n=20_entry_z=1_5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1_5_side_mode=follow_stop_atr=2_0": "session_liquidity",
@@ -8235,6 +8265,7 @@
   "GBPCAD_formula_asia@M15#atr_n=20_entry_z=1_5_expr=['neg', ['mean', ['delta', 'spread', 5], 5]]_hold_bars=4_norm=240_rr=1_5_side_mode=fade_stop_atr=2_0": "session_liquidity",
   "GBPCAD_formula_asia@M15#atr_n=20_entry_z=1_5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=24_norm=240_rr=1_5_side_mode=fade_stop_atr=2_0": "session_liquidity",
   "GBPCAD_formula_asia@M15#atr_n=20_entry_z=1_5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=48_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": "session_liquidity",
+  "GBPCAD_formula_asia@M15#atr_n=20_entry_z=1_5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=48_norm=240_rr=1_5_session=ny_open_side_mode=fade_stop_atr=2_0": "session_liquidity",
   "GBPCAD_formula_asia@M15#atr_n=20_entry_z=1_5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=48_norm=240_rr=1_5_side_mode=fade_stop_atr=2_0": "session_liquidity",
   "GBPCAD_formula_asia@M15#atr_n=20_entry_z=1_5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=6_norm=240_regime=high_vol_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": "session_liquidity",
   "GBPCAD_formula_asia@M15#atr_n=20_entry_z=1_5_expr=['neg', ['std', ['decay', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1_5_session=asia_side_mode=fade_stop_atr=2_0": "session_liquidity",
