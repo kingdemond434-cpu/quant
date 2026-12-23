@@ -3,47 +3,63 @@
  "create_time": 1798003199.9035585,
  "status": "RUNNING",
  "started_utc": "2026-12-23T05:20:15+00:00",
- "beat_utc": "2026-12-23T08:24:31+00:00",
- "beats": 358,
+ "beat_utc": "2026-12-23T08:56:24+00:00",
+ "beats": 417,
  "beat_every_s": 30.0,
- "phase": "build_shards",
- "phase_started_utc": "2026-12-23T06:24:26+00:00",
- "phase_elapsed_s": 7205.4,
+ "phase": "rule_shards",
+ "phase_started_utc": "2026-12-23T08:52:33+00:00",
+ "phase_elapsed_s": 230.8,
  "phases_done": {
   "plan": 3764.7,
-  "prewarm": 14.1
+  "prewarm": 14.1,
+  "build_shards": 8694.8,
+  "collect_and_cut": 192.2
  },
  "deadlines": {
   "kind": "SLOW thresholds (amber, never a kill); only no_progress_s kills",
   "run_s": 64800.0,
   "run_deadline_utc": "2026-12-23T23:20:15+00:00",
-  "phase_s": 64800.0,
-  "phase_deadline_utc": "2026-12-24T00:24:26+00:00",
+  "phase_s": 3600.0,
+  "phase_deadline_utc": "2026-12-23T09:52:33+00:00",
   "no_progress_s": 1800.0,
   "consecutive_stalls": 0
  },
  "run_deadline_utc": "2026-12-23T23:20:15+00:00",
  "slow": [],
  "shards": {
-  "phase": "build",
+  "phase": "rule",
   "total": 15,
-  "done": 9,
+  "done": 4,
   "failed": 0,
-  "running": 6,
+  "running": 8,
   "stalled": 0,
   "slow": 0,
   "retrying": 0,
-  "shard_slow_s": 42781.5,
+  "shard_slow_s": 1800.0,
   "shard_idle_kill_s": 1800.0,
-  "wave_started_utc": "2026-12-23T06:24:28+00:00"
+  "wave_started_utc": "2026-12-23T08:52:35+00:00",
+  "admission": {
+   "floor": 6,
+   "widest": 8,
+   "last": {
+    "running": 8,
+    "available_mb": 32489.4,
+    "wave_rss_mb": 9244.2,
+    "estimate_mb": 4595.8,
+    "estimate_basis": "historic_peak",
+    "room_mb": 371.4,
+    "reserve_mb": 9829.8,
+    "admitted": false
+   }
+  }
  },
  "tree": {
-  "procs": 13,
-  "rss_mb": 19753.2,
-  "cpu_s": 11343.5
+  "procs": 17,
+  "rss_mb": 13364.3,
+  "cpu_s": 4288.5
  },
  "progress": "MEASURED",
- "last_progress_utc": "2026-12-23T08:24:31+00:00",
+ "last_progress_utc": "2026-12-23T08:56:24+00:00",
  "idle_s": 0.0,
  "progress_gaps": 0
 }
