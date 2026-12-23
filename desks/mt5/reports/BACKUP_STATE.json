@@ -1,26 +1,26 @@
 {
  "schema": "backup_state/1",
- "at": "2026-12-23T01:45:53+00:00",
+ "at": "2026-12-23T02:02:10+00:00",
  "host": "vmi3571445",
- "last_backup_at": "2026-12-22T17:44:37+00:00",
- "last_restore_drill_at": "2026-12-22T17:44:37+00:00",
+ "last_backup_at": "2026-12-23T00:40:29+00:00",
+ "last_restore_drill_at": "2026-12-23T00:40:29+00:00",
  "restore_drill": {
-  "state": "FAILED",
-  "why": "last restore drill verdict FAIL",
-  "at": "2026-12-22T17:44:37+00:00",
-  "verdict": "FAIL",
-  "age_days": 0.33,
+  "state": "OK",
+  "why": "restore drill passed 0.1 days ago",
+  "at": "2026-12-23T00:40:29+00:00",
+  "verdict": "PASS",
+  "age_days": 0.06,
   "max_age_days": 8.0
  },
  "offsite": {
   "job": "MT5-OffsiteBackup",
-  "state": "PARTIAL",
+  "state": "OK",
   "verdict": "UNMEASURED",
-  "at": "2026-12-22T17:44:37+00:00",
-  "last_success_at": "2026-12-22T17:44:37+00:00",
+  "at": "2026-12-23T00:40:29+00:00",
+  "last_success_at": "2026-12-23T00:40:29+00:00",
   "last_check_at": "2026-12-16T11:48:30+00:00",
   "last_check_ok": true,
-  "last_prune_at": "2026-12-17T00:14:33+00:00",
+  "last_prune_at": "2026-12-23T00:40:29+00:00",
   "encrypted": true,
   "key_escrowed_off_box": false,
   "n_included": 7,
@@ -56,9 +56,9 @@
   "matches": true,
   "box_local": true
  },
- "status": "ATTENTION",
+ "status": "OK",
  "page": {
   "sent": false,
-  "reason": "deduplicated"
+  "reason": "OK: nothing to page"
  }
 }
