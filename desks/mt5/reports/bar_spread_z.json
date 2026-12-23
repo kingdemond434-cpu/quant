@@ -3,7 +3,7 @@
  "idea_row": 225,
  "report_only": true,
  "veto_wired": false,
- "generated_at_utc": "2026-12-23T03:44:48+00:00",
+ "generated_at_utc": "2026-12-23T04:25:41+00:00",
  "bar_clock": "broker (NY+7)",
  "bar_clock_note": "bar and leg timestamps are broker wall-clock (NY+7), not UTC",
  "login_fence": "libs.ops.login_fence.is_login_key",
@@ -26,24 +26,24 @@
    "symbol": "XAUUSD",
    "clock": "broker (NY+7)",
    "first_bar_broker": "2024-02-20T17:06",
-   "last_bar_broker": "2026-12-23T04:20",
-   "n_bars": 1006910,
+   "last_bar_broker": "2026-12-23T06:01",
+   "n_bars": 1007011,
    "rows_truncated_to_budget": false,
-   "n_z": 979330,
+   "n_z": 979431,
    "scale_floor_share": 0.0989,
    "spread_points_median": 5.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 968138,
+    "n_pairs": 968239,
     "spearman_z_vs_range": -0.0119,
     "by_z_bucket": {
      "z<1": {
-      "n": 729043,
+      "n": 729143,
       "mean_range_bps": 17.917
      },
      "1<=z<2": {
-      "n": 146583,
+      "n": 146584,
       "mean_range_bps": 18.144
      },
      "z>=2": {
@@ -213,5 +213,5 @@
   "spearman_zpre_vs_r": "UNMEASURED"
  },
  "status": "PARTIAL",
- "elapsed_s": 96.117
+ "elapsed_s": 88.776
 }
