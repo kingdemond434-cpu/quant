@@ -3,7 +3,7 @@
  "idea_row": 225,
  "report_only": true,
  "veto_wired": false,
- "generated_at_utc": "2026-12-23T04:25:41+00:00",
+ "generated_at_utc": "2026-12-23T10:45:09+00:00",
  "bar_clock": "broker (NY+7)",
  "bar_clock_note": "bar and leg timestamps are broker wall-clock (NY+7), not UTC",
  "login_fence": "libs.ops.login_fence.is_login_key",
@@ -26,28 +26,28 @@
    "symbol": "XAUUSD",
    "clock": "broker (NY+7)",
    "first_bar_broker": "2024-02-20T17:06",
-   "last_bar_broker": "2026-12-23T06:01",
-   "n_bars": 1007011,
+   "last_bar_broker": "2026-12-23T12:03",
+   "n_bars": 1007373,
    "rows_truncated_to_budget": false,
-   "n_z": 979431,
+   "n_z": 979793,
    "scale_floor_share": 0.0989,
    "spread_points_median": 5.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 968239,
-    "spearman_z_vs_range": -0.0119,
+    "n_pairs": 968601,
+    "spearman_z_vs_range": -0.012,
     "by_z_bucket": {
      "z<1": {
-      "n": 729143,
-      "mean_range_bps": 17.917
+      "n": 729471,
+      "mean_range_bps": 17.916
      },
      "1<=z<2": {
-      "n": 146584,
-      "mean_range_bps": 18.144
+      "n": 146608,
+      "mean_range_bps": 18.143
      },
      "z>=2": {
-      "n": 92512,
+      "n": 92522,
       "mean_range_bps": 17.489
      }
     },
@@ -122,29 +122,29 @@
    "symbol": "GBPUSD",
    "clock": "broker (NY+7)",
    "first_bar_broker": "2025-08-12T16:44",
-   "last_bar_broker": "2026-12-21T05:41",
-   "n_bars": 504537,
+   "last_bar_broker": "2026-12-23T06:34",
+   "n_bars": 507460,
    "rows_truncated_to_budget": false,
-   "n_z": 475781,
-   "scale_floor_share": 0.9337,
+   "n_z": 478704,
+   "scale_floor_share": 0.9336,
    "spread_points_median": 0.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 467365,
-    "spearman_z_vs_range": -0.0829,
+    "n_pairs": 470216,
+    "spearman_z_vs_range": -0.0828,
     "by_z_bucket": {
      "z<1": {
-      "n": 455966,
-      "mean_range_bps": 5.55
+      "n": 458805,
+      "mean_range_bps": 5.548
      },
      "1<=z<2": {
-      "n": 5331,
-      "mean_range_bps": 3.504
+      "n": 5339,
+      "mean_range_bps": 3.501
      },
      "z>=2": {
-      "n": 6068,
-      "mean_range_bps": 3.662
+      "n": 6072,
+      "mean_range_bps": 3.661
      }
     },
     "min_bucket": 30
@@ -213,5 +213,5 @@
   "spearman_zpre_vs_r": "UNMEASURED"
  },
  "status": "PARTIAL",
- "elapsed_s": 88.776
+ "elapsed_s": 74.256
 }
