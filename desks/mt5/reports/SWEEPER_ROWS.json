@@ -1,12 +1,12 @@
 {
- "at": "2026-12-23T03:05:28+00:00",
+ "at": "2026-12-23T03:21:23+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=472/1048, swarm=10/33, judge=59/102, allocator=28/38, execution=64/82, data=36/91, risk=12/25",
+   "why": "components with at least one measured scoreboard row: miners=472/1048, swarm=10/33, judge=58/101, allocator=27/38, execution=65/82, data=36/91, risk=11/25",
    "gap": null
   },
   {
@@ -36,38 +36,38 @@
   {
    "metric": "sweeper.component.judge",
    "value": {
-    "ok": 59,
+    "ok": 58,
     "below": 32,
     "unmeasured": 11
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "judge.idle_seconds_between_builds; verdicts_first_terminal.1h; judge.compiler_docket_fresh_h; paperclip.judge_survivors_7d; candidates_created.24h; verdicts_first_terminal.24h",
-   "gap": 0.3137
+   "gap": 0.3168
   },
   {
    "metric": "sweeper.component.allocator",
    "value": {
-    "ok": 28,
-    "below": 6,
+    "ok": 27,
+    "below": 7,
     "unmeasured": 4
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "producer.allocator_join; producer.auto_check_sizing_derivation; producer.auto_research_allocator; producer.auto_run_allocation; producer.auto_run_allocator; producer.kelly_survival",
-   "gap": 0.1579
+   "why": "component.task.MT5-AllocatorFast; producer.allocator_join; producer.auto_check_sizing_derivation; producer.auto_research_allocator; producer.auto_run_allocation; producer.auto_run_allocator",
+   "gap": 0.1842
   },
   {
    "metric": "sweeper.component.execution",
    "value": {
-    "ok": 64,
-    "below": 10,
+    "ok": 65,
+    "below": 9,
     "unmeasured": 8
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "executor.ftmo; edges_live.ftmo; component.ftmo-executor; log_growth.ftmo.7d; log_growth.ftmo.today; producer.auto_deploy_run_proof",
-   "gap": 0.122
+   "why": "edges_live.e8; log_growth.ftmo.7d; deploy.landing_latency; log_growth.ftmo.today; producer.auto_deploy_run_proof; producer.edges_macro_fusion_sweep",
+   "gap": 0.1098
   },
   {
    "metric": "sweeper.component.data",
@@ -84,14 +84,14 @@
   {
    "metric": "sweeper.component.risk",
    "value": {
-    "ok": 12,
-    "below": 7,
+    "ok": 11,
+    "below": 8,
     "unmeasured": 6
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "box.disk_queue; component.task.Quant-RiskEngine; producer.auto_combined_prop_risk; producer.auto_disk_census; producer.auto_drawdown_alpha; producer.drawdown_alpha_miner",
-   "gap": 0.28
+   "why": "box.disk_queue; component.task.Quant-RiskEngine; component.task.Quant-Watchdog; producer.auto_combined_prop_risk; producer.auto_disk_census; producer.auto_drawdown_alpha",
+   "gap": 0.32
   },
   {
    "metric": "sweeper.swarm.providers_live",
@@ -23978,7 +23978,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 19.8,
+   "value": 35.7,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -23994,11 +23994,11 @@
   },
   {
    "metric": "live_coverage.slots_covered",
-   "value": "168/168",
+   "value": "35/168",
    "target": ">= 165/168 (rising)",
-   "status": "OK",
-   "why": "by asset class: {'fx': 119, 'metals': 119, 'energy': 0, 'indices': 119, 'softs': 0, 'crypto': 168, 'equity': 0}; books {'e8': 192}",
-   "gap": null
+   "status": "BELOW",
+   "why": "by asset class: {'fx': 35, 'metals': 35, 'energy': 0, 'indices': 0, 'softs': 0, 'crypto': 0, 'equity': 0}; books {'ftmo': 2}",
+   "gap": 0.7917
   },
   {
    "metric": "live_coverage.slots_traded_28d",
@@ -24010,15 +24010,15 @@
   },
   {
    "metric": "live_coverage.thin_slots",
-   "value": 49,
+   "value": 84,
    "target": "0",
    "status": "BELOW",
    "why": "open-market slots with < 2 independent live clusters (reports/LIVE_COVERAGE.json thin_labels)",
-   "gap": 0.2917
+   "gap": 0.5
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 4.0,
+   "value": 0.0,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",
