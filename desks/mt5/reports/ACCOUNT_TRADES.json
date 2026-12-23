@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-23T04:06:24+00:00",
- "at": "2026-12-23T04:06:24+00:00",
+ "generated_utc": "2026-12-23T04:16:29+00:00",
+ "at": "2026-12-23T04:16:29+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
   "e8": {
    "status": "MEASURED",
-   "deals_24h": 27,
+   "deals_24h": 26,
    "deals_7d": 52,
    "deals_30d": 133,
    "last_deal_utc": "2026-12-23T03:44:03+00:00",
@@ -91,10 +91,10 @@
    "r_sum_30d": -24.4252,
    "allocator_join_30d": {
     "status": "MEASURED",
-    "allocator_generated_at": "2026-12-23T04:05:04+00:00",
+    "allocator_generated_at": "2026-12-23T04:15:46+00:00",
     "join": "allocator column (row sleeve, else parsed from the certificate key), never the certificate id",
     "deals_30d": 133,
-    "in_priced_columns_now": 1,
+    "in_priced_columns_now": 10,
     "in_funded_columns_now": 0,
     "no_column_by_lane": {
      "e8_gold": 13
@@ -121,9 +121,7 @@
      "NZDCHF_mass_screen_cond_asia": 1,
      "XAUUSD_macro_conditional_asia": 1,
      "AUDCHF_carry_asia": 1,
-     "EURCHF_mass_screen_cond_asia": 2,
      "NZDCHF_mass_screen_clock_asia": 3,
-     "CHFJPY_formula_asia": 7,
      "EURJPY_formula_asia": 2,
      "CADCHF_mass_screen_clock_asia": 4,
      "EURAUD_formula_asia": 1,
@@ -161,7 +159,7 @@
   },
   "ftmo": {
    "status": "MEASURED",
-   "deals_24h": 30,
+   "deals_24h": 28,
    "deals_7d": 116,
    "deals_30d": 312,
    "last_deal_utc": "2026-12-23T05:24:21+00:00",
@@ -262,10 +260,10 @@
    "r_sum_30d": -32.4621,
    "allocator_join_30d": {
     "status": "MEASURED",
-    "allocator_generated_at": "2026-12-23T04:01:00+00:00",
+    "allocator_generated_at": "2026-12-23T04:15:05+00:00",
     "join": "allocator column (row sleeve, else parsed from the certificate key), never the certificate id",
     "deals_30d": 312,
-    "in_priced_columns_now": 21,
+    "in_priced_columns_now": 34,
     "in_funded_columns_now": 19,
     "no_column_by_lane": {},
     "columns_not_priced_now": {
@@ -312,9 +310,7 @@
      "AUDUSD_entry_conditioned_asia": 1,
      "RV2_EURCAD_formula": 4,
      "GBPNZD_spread_state_asia": 2,
-     "EURCHF_mass_screen_cond_asia": 1,
      "RV_NZDCAD_formula": 1,
-     "CHFJPY_formula_asia": 12,
      "RV_NZDCAD_overnight_ga": 1,
      "NZDCHF_jump_asia": 1,
      "GBPCAD_overnight_gap_decay_asia": 5,
@@ -392,20 +388,20 @@
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-23T04:06:24+00:00",
+   "measured_at": "2026-12-23T04:16:29+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-23T03:44:03+00:00",
-   "deals_24h": 27,
+   "deals_24h": 26,
    "deals_7d": 52,
    "deals_30d": 133
   },
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-23T04:06:24+00:00",
+   "measured_at": "2026-12-23T04:16:29+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-23T05:24:21+00:00",
-   "deals_24h": 30,
+   "deals_24h": 28,
    "deals_7d": 116,
    "deals_30d": 312
   }
