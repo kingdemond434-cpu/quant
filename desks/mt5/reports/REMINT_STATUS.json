@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T12:08:42+00:00",
+ "at": "2026-12-23T12:11:58+00:00",
  "attestation_in_force": {
   "version": "mt5-original-universal-10-v3-reserved-lockbox",
   "fingerprint": "1d037d9fa4c0acca",
@@ -97,7 +97,7 @@
   "clocks": []
  },
  "oldest_pending_since": "2026-12-16T06:10:17+00:00",
- "oldest_pending_age_hours": 173.97,
+ "oldest_pending_age_hours": 174.03,
  "oldest_pending_evidence_at": "2026-09-24T18:32:14+00:00",
  "sealed_patch_applied": true,
  "eta": {
@@ -132,8 +132,8 @@
  "breach_why": [],
  "rule": "a certificate whose gates predate the attestation in force is re-JUDGED under it, at the front of the next sweep, never re-stamped; enrolment may stay frozen for at most one sweep",
  "applied": {
-  "queued": 0,
-  "already_on_docket": 9095,
+  "queued": 5,
+  "already_on_docket": 9090,
   "priority": "C:\\opt\\quant\\desks\\mt5\\data\\hypotheses\\priority_remint.json"
  },
  "queued_cells": [
