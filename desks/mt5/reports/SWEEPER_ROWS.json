@@ -1,12 +1,12 @@
 {
- "at": "2026-12-23T02:53:48+00:00",
+ "at": "2026-12-23T03:05:28+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
    "value": "7/7",
    "target": "7/7",
    "status": "OK",
-   "why": "components with at least one measured scoreboard row: miners=472/1048, swarm=10/33, judge=58/101, allocator=27/38, execution=66/82, data=36/91, risk=12/25",
+   "why": "components with at least one measured scoreboard row: miners=472/1048, swarm=10/33, judge=59/102, allocator=28/38, execution=64/82, data=36/91, risk=12/25",
    "gap": null
   },
   {
@@ -36,38 +36,38 @@
   {
    "metric": "sweeper.component.judge",
    "value": {
-    "ok": 58,
+    "ok": 59,
     "below": 32,
     "unmeasured": 11
    },
    "target": "0 below",
    "status": "BELOW",
    "why": "judge.idle_seconds_between_builds; verdicts_first_terminal.1h; judge.compiler_docket_fresh_h; paperclip.judge_survivors_7d; candidates_created.24h; verdicts_first_terminal.24h",
-   "gap": 0.3168
+   "gap": 0.3137
   },
   {
    "metric": "sweeper.component.allocator",
    "value": {
-    "ok": 27,
-    "below": 7,
+    "ok": 28,
+    "below": 6,
     "unmeasured": 4
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "component.task.MT5-AllocatorFast; producer.allocator_join; producer.auto_check_sizing_derivation; producer.auto_research_allocator; producer.auto_run_allocation; producer.auto_run_allocator",
-   "gap": 0.1842
+   "why": "producer.allocator_join; producer.auto_check_sizing_derivation; producer.auto_research_allocator; producer.auto_run_allocation; producer.auto_run_allocator; producer.kelly_survival",
+   "gap": 0.1579
   },
   {
    "metric": "sweeper.component.execution",
    "value": {
-    "ok": 66,
-    "below": 8,
+    "ok": 64,
+    "below": 10,
     "unmeasured": 8
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "deploy.release_accepted; log_growth.ftmo.7d; producer.auto_deploy_run_proof; producer.edges_macro_fusion_sweep; producer.release_identity; log_growth.ftmo.today",
-   "gap": 0.0976
+   "why": "executor.ftmo; edges_live.ftmo; component.ftmo-executor; log_growth.ftmo.7d; log_growth.ftmo.today; producer.auto_deploy_run_proof",
+   "gap": 0.122
   },
   {
    "metric": "sweeper.component.data",
@@ -23978,7 +23978,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 8.2,
+   "value": 19.8,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -23997,7 +23997,7 @@
    "value": "168/168",
    "target": ">= 165/168 (rising)",
    "status": "OK",
-   "why": "by asset class: {'fx': 119, 'metals': 119, 'energy': 0, 'indices': 119, 'softs': 0, 'crypto': 168, 'equity': 0}; books {'e8': 186, 'ftmo': 2}",
+   "why": "by asset class: {'fx': 119, 'metals': 119, 'energy': 0, 'indices': 119, 'softs': 0, 'crypto': 168, 'equity': 0}; books {'e8': 192}",
    "gap": null
   },
   {
@@ -24018,7 +24018,7 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 1.7,
+   "value": 4.0,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",
