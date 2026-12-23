@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T14:32:44+00:00",
+ "at": "2026-12-23T15:11:15+00:00",
  "attestation_in_force": {
   "version": "mt5-original-universal-10-v3-reserved-lockbox",
   "fingerprint": "1d037d9fa4c0acca",
@@ -95,26 +95,26 @@
   "clocks": []
  },
  "oldest_pending_since": "2026-12-16T06:10:17+00:00",
- "oldest_pending_age_hours": 176.37,
+ "oldest_pending_age_hours": 177.02,
  "oldest_pending_evidence_at": "2026-09-24T18:32:14+00:00",
  "sealed_patch_applied": true,
  "eta": {
   "status": "FRONT_OF_DOCKET",
-  "hours": 2.67,
+  "hours": 2.01,
   "basis": "pending certificates / measured verdicts per hour; they are judged first, so the next sweep reaches them before any other cell",
   "rate": {
    "status": "MEASURED",
-   "verdicts_per_hour": 3405.875,
-   "measured_at": "2026-12-23T12:26:59+00:00",
+   "verdicts_per_hour": 4515.0,
+   "measured_at": "2026-12-23T14:45:45+00:00",
    "backlog": "UNMEASURED",
    "eta_to_drain": {
     "status": "UNMEASURED",
-    "why": "JUDGE_COVERAGE.json: stale: 184.1h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
+    "why": "JUDGE_COVERAGE.json: stale: 186.4h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
     "missing_inputs": [
      "JUDGE_COVERAGE.json",
      "GAUNTLET_BACKPRESSURE.json"
     ],
-    "unmeasured_readings": 157,
+    "unmeasured_readings": 158,
     "unmeasured_since": "2026-12-15T22:28:52+00:00"
    },
    "source": "JUDGING_RATE.json verdicts_per_hour (24h window of the gate ledger)"
@@ -130,8 +130,8 @@
  "breach_why": [],
  "rule": "a certificate whose gates predate the attestation in force is re-JUDGED under it, at the front of the next sweep, never re-stamped; enrolment may stay frozen for at most one sweep",
  "applied": {
-  "queued": 0,
-  "already_on_docket": 9093,
+  "queued": 5,
+  "already_on_docket": 9088,
   "priority": "C:\\opt\\quant\\desks\\mt5\\data\\hypotheses\\priority_remint.json"
  },
  "queued_cells": [
