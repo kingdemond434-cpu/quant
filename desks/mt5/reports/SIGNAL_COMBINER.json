@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:12:55.932967+00:00",
+ "generated_at": "2026-12-23T10:20:59.605337+00:00",
  "source": "signal_combiner",
  "status": "OK",
  "n_targets": 71,
@@ -45,59 +45,59 @@
   "top_configs": [
    {
     "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2340,
-    "score": 0.77914,
-    "g_inner_sum": -346.419728,
+    "n": 2345,
+    "score": 0.82788,
+    "g_inner_sum": -345.615994,
     "selected": 84
    },
    {
-    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 2340,
-    "score": 0.70935,
-    "g_inner_sum": -2211.708997,
-    "selected": 114
-   },
-   {
     "key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
-    "n": 2340,
-    "score": 0.70369,
-    "g_inner_sum": -336.685104,
+    "n": 2345,
+    "score": 0.74107,
+    "g_inner_sum": -336.611892,
     "selected": 157
    },
    {
+    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
+    "n": 2345,
+    "score": 0.73217,
+    "g_inner_sum": -2211.408211,
+    "selected": 114
+   },
+   {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 148.4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 2340,
-    "score": 0.68647,
-    "g_inner_sum": -968.123218,
+    "n": 2345,
+    "score": 0.68944,
+    "g_inner_sum": -969.600948,
     "selected": 43
    },
    {
+    "key": "{\"comb\": \"equal\", \"hold\": 24, \"kmax\": 16, \"m\": 1.25, \"tilt\": 0.0}",
+    "n": 2345,
+    "score": 0.66434,
+    "g_inner_sum": -541.18586,
+    "selected": 18
+   },
+   {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2340,
-    "score": 0.66443,
-    "g_inner_sum": -858.677788,
+    "n": 2345,
+    "score": 0.65864,
+    "g_inner_sum": -861.643108,
     "selected": 32
    },
    {
     "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 16, \"m\": 1.75, \"tilt\": 0.0}",
-    "n": 2340,
-    "score": 0.63812,
-    "g_inner_sum": -647.97232,
+    "n": 2345,
+    "score": 0.62798,
+    "g_inner_sum": -647.669765,
     "selected": 91
    },
    {
     "key": "{\"comb\": \"hrp\", \"hold\": 12, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2715,
-    "score": 0.6366,
-    "g_inner_sum": -1208.133432,
+    "n": 2720,
+    "score": 0.62477,
+    "g_inner_sum": -1207.607556,
     "selected": 106
-   },
-   {
-    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 115.6, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2340,
-    "score": 0.61533,
-    "g_inner_sum": -983.686122,
-    "selected": 3
    }
   ],
   "last_evolution": {
@@ -11810,7 +11810,7 @@
    "symbol": "AUDJPY",
    "n_members_offered": 48,
    "n_members_built": 42,
-   "cost_frac": 8.957603413875072e-05,
+   "cost_frac": 8.923103258078627e-05,
    "cell": "AUDJPY.ensemble.asia",
    "session": "asia",
    "train_hours": [
@@ -11820,9 +11820,9 @@
    "trade_hours": "all (the ensemble family has no hour gate)",
    "lockbox_frac": 0.2,
    "embargo_bars": 24,
-   "dev_end": "2025-07-09 21:00:00+00:00",
+   "dev_end": "2025-07-10 08:00:00+00:00",
    "cost_surface": {
-    "base": 8.957603413875072e-05,
+    "base": 8.923103258078627e-05,
     "fusion_hour_ratio_max": 20.0,
     "ftmo_refused_hours": 1,
     "ftmo_hours_lifted": 23,
@@ -11839,55 +11839,55 @@
     "tilt": 0.0
    },
    "selected_key": "{\"comb\": \"hrp\", \"hold\": 24, \"kmax\": 24, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.662041,
-   "g_full": 0.290432,
-   "g_best_member": -2.10733,
-   "d_elogw": 2.397762,
-   "n_full": 1202,
-   "t_full": 1.666,
-   "t_deflated": -0.314,
-   "holdout_net": -0.02622057,
+   "g_inner": 0.678994,
+   "g_full": 0.303552,
+   "g_best_member": -2.137311,
+   "d_elogw": 2.440863,
+   "n_full": 1203,
+   "t_full": 1.704,
+   "t_deflated": -0.276,
+   "holdout_net": -0.02252488,
    "holdout_n": 301,
-   "net_full": 0.40840678,
+   "net_full": 0.41780167,
    "by_regime": {
     "high_vol": {
      "n": 584,
-     "net": 0.21990831
+     "net": 0.2205525
     },
     "low_vol": {
-     "n": 618,
-     "net": 0.18849847
+     "n": 619,
+     "net": 0.19724917
     }
    },
    "n_members": 24,
    "weights": [
-    -2.87471e-05,
-    4.57576e-05,
-    4.57576e-05,
-    4.00502e-05,
-    2.09746e-05,
-    2.09746e-05,
-    4.19492e-05,
-    2.09746e-05,
-    2.09746e-05,
-    4.19492e-05,
-    2.09746e-05,
-    2.09746e-05,
-    4.19492e-05,
-    2.09746e-05,
-    2.09746e-05,
-    4.19492e-05,
-    2.0784e-05,
-    2.0784e-05,
-    4.1568e-05,
-    2.0784e-05,
-    2.0784e-05,
-    4.1568e-05,
-    2.00222e-05,
-    2.00222e-05
+    -2.90553e-05,
+    4.62178e-05,
+    4.62178e-05,
+    4.04391e-05,
+    2.11805e-05,
+    2.11805e-05,
+    4.2361e-05,
+    2.11805e-05,
+    2.11805e-05,
+    4.2361e-05,
+    2.11805e-05,
+    2.11805e-05,
+    4.2361e-05,
+    2.11805e-05,
+    2.11805e-05,
+    4.2361e-05,
+    2.09876e-05,
+    2.09876e-05,
+    4.19753e-05,
+    2.09876e-05,
+    2.09876e-05,
+    4.19753e-05,
+    2.02165e-05,
+    2.02165e-05
    ],
    "hold_bars": 24,
-   "threshold": 0.12756075,
+   "threshold": 0.12582779,
    "combiner": {
     "comb": "hrp",
     "hold": 24,
@@ -11897,8 +11897,8 @@
    },
    "n_exotic_or_cross_inputs": 4,
    "capacity": {
-    "median_ticks_per_bar": 4612.0,
-    "participation_1pct_ticks": 46.12,
+    "median_ticks_per_bar": 4593.0,
+    "participation_1pct_ticks": 45.93,
     "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
    },
    "proposed": false,
@@ -11908,16 +11908,16 @@
    "symbol": "AUDJPY",
    "n_members_offered": 48,
    "n_members_built": 42,
-   "cost_frac": 8.957603413875072e-05,
+   "cost_frac": 8.923103258078627e-05,
    "cell": "AUDJPY.ensemble.all",
    "session": "all",
    "train_hours": null,
    "trade_hours": "all (the ensemble family has no hour gate)",
    "lockbox_frac": 0.2,
    "embargo_bars": 24,
-   "dev_end": "2025-07-09 21:00:00+00:00",
+   "dev_end": "2025-07-10 08:00:00+00:00",
    "cost_surface": {
-    "base": 8.957603413875072e-05,
+    "base": 8.923103258078627e-05,
     "fusion_hour_ratio_max": 20.0,
     "ftmo_refused_hours": 1,
     "ftmo_hours_lifted": 23,
@@ -11934,55 +11934,55 @@
     "tilt": 0.0
    },
    "selected_key": "{\"comb\": \"hrp\", \"hold\": 24, \"kmax\": 24, \"m\": 1.0, \"tilt\": 0.0}",
-   "g_inner": 0.662041,
-   "g_full": 0.290432,
-   "g_best_member": -2.10733,
-   "d_elogw": 2.397762,
-   "n_full": 1202,
-   "t_full": 1.666,
-   "t_deflated": -0.314,
-   "holdout_net": -0.02622057,
+   "g_inner": 0.678994,
+   "g_full": 0.303552,
+   "g_best_member": -2.137311,
+   "d_elogw": 2.440863,
+   "n_full": 1203,
+   "t_full": 1.704,
+   "t_deflated": -0.276,
+   "holdout_net": -0.02252488,
    "holdout_n": 301,
-   "net_full": 0.40840678,
+   "net_full": 0.41780167,
    "by_regime": {
     "high_vol": {
      "n": 584,
-     "net": 0.21990831
+     "net": 0.2205525
     },
     "low_vol": {
-     "n": 618,
-     "net": 0.18849847
+     "n": 619,
+     "net": 0.19724917
     }
    },
    "n_members": 24,
    "weights": [
-    -2.85107e-05,
-    4.55542e-05,
-    4.55542e-05,
-    2.09475e-05,
-    2.09475e-05,
-    4.1895e-05,
-    2.09475e-05,
-    2.09475e-05,
-    4.1895e-05,
-    2.09475e-05,
-    2.09475e-05,
-    4.1895e-05,
-    2.09475e-05,
-    2.09475e-05,
-    4.1895e-05,
-    2.07612e-05,
-    2.07612e-05,
-    4.15225e-05,
-    2.07612e-05,
-    2.07612e-05,
-    4.15225e-05,
-    2.00208e-05,
-    2.00208e-05,
-    4.00416e-05
+    -2.88211e-05,
+    4.60133e-05,
+    4.60133e-05,
+    2.11538e-05,
+    2.11538e-05,
+    4.23077e-05,
+    2.11538e-05,
+    2.11538e-05,
+    4.23077e-05,
+    2.11538e-05,
+    2.11538e-05,
+    4.23077e-05,
+    2.11538e-05,
+    2.11538e-05,
+    4.23077e-05,
+    2.09654e-05,
+    2.09654e-05,
+    4.19307e-05,
+    2.09654e-05,
+    2.09654e-05,
+    4.19307e-05,
+    2.02159e-05,
+    2.02159e-05,
+    4.04318e-05
    ],
    "hold_bars": 24,
-   "threshold": 0.12779194,
+   "threshold": 0.12605112,
    "combiner": {
     "comb": "hrp",
     "hold": 24,
@@ -11992,8 +11992,8 @@
    },
    "n_exotic_or_cross_inputs": 3,
    "capacity": {
-    "median_ticks_per_bar": 4612.0,
-    "participation_1pct_ticks": 46.12,
+    "median_ticks_per_bar": 4593.0,
+    "participation_1pct_ticks": 45.93,
     "basis": "median MT5 tick_volume per H1 bar, last 60 days, at the hours the book traded out of sample; a depth proxy, not a fill measurement"
    },
    "proposed": false,
@@ -23133,33 +23133,33 @@
   "members_total": 2894
  },
  "library": {
-  "pool_cells": 28648,
+  "pool_cells": 28772,
   "by_class": {
-   "failed_positive": 25265,
-   "certified": 1093,
-   "near_miss": 2290
+   "failed_positive": 25376,
+   "certified": 1105,
+   "near_miss": 2291
   },
-  "params_indexed": 18882,
-  "params_wanted": 9987,
+  "params_indexed": 18893,
+  "params_wanted": 9923,
   "docket_scan": {
    "status": "BUDGET_EXHAUSTED",
-   "found": 189,
-   "rows": 502784,
-   "vintage": "1797997484:6401817660",
-   "offset": 3177419968
+   "found": 11,
+   "rows": 208896,
+   "vintage": "1798013328:6430059440",
+   "offset": 373441371
   },
-  "ledger_cursor": 1114762718,
-  "ledger_size": 1114762718,
-  "seconds": 306.1
+  "ledger_cursor": 1123045879,
+  "ledger_size": 1123045879,
+  "seconds": 304.9
  },
  "resident": {
   "pid": 17008,
   "started_at": "2026-12-23T04:42:12.405567+00:00",
-  "steps": 2,
+  "steps": 3,
   "proposed_this_process": 0,
   "priority": "BELOW_NORMAL",
   "duty": {
-   "busy_s": 15830.8,
+   "busy_s": 19856.1,
    "idle_s": 0.0,
    "duty_lifetime": 1.0,
    "duty_last_hour": 1.0,
