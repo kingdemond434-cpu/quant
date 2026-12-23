@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-23T18:00:32+00:00",
+ "generated_utc": "2026-12-23T19:22:50+00:00",
  "idea_queue_row": 13,
  "report_only": true,
  "inputs": {
-  "gold_price": 3591.04,
-  "atr_h1_now": 13.931,
+  "gold_price": 3610.48,
+  "atr_h1_now": 14.297,
   "stop_dist_median_recent": 41.845,
   "stop_dist_p10_recent": 29.268,
   "recent_days": 60,
   "eurusd": 1.06725,
-  "audchf": 0.56219,
-  "eurchf": 0.92473,
+  "audchf": 0.56281,
+  "eurchf": 0.92423,
   "legs": 2,
   "e8_risk_per_leg": 0.006,
   "ftmo_risk_per_leg": 0.009,
@@ -20,8 +20,8 @@
   "flash_crash": {
    "atr_mult": 17.556758255423894,
    "at": "2021-08-09T01:00:00+00:00",
-   "p999_atr_mult": 5.827371235961045,
-   "n_bars": 43278
+   "p999_atr_mult": 5.827342861096176,
+   "n_bars": 43279
   },
   "weekend_gap": {
    "pct": 0.02391509063799724,
@@ -36,7 +36,7 @@
   "snb_basis": "EXTERNAL (repo bars start 2018)",
   "xau_bars": [
    "2018-01-02T00:00:00+00:00",
-   "2026-12-23T18:00:00+00:00"
+   "2026-12-23T19:00:00+00:00"
   ]
  },
  "accounts": {
@@ -59,113 +59,113 @@
    "currency": "EUR",
    "daily_limit_frac_of_start": 0.1,
    "max_room_frac_of_start": -999.0,
-   "state_basis": "MEASURED account_state.json updated_at=2026-12-23T17:45:06+00:00"
+   "state_basis": "MEASURED account_state.json updated_at=2026-12-23T19:15:08+00:00"
   }
  },
  "scenarios": {
   "snb_2015_fill_near_close": {
-   "adverse_points_per_leg": 517.11,
+   "adverse_points_per_leg": 519.91,
    "legs": 2,
    "accounts": {
     "E8": {
-     "loss_frac_of_start": 0.14829,
-     "pct_of_daily_limit": 593.2,
-     "pct_of_max_room": 148.3,
+     "loss_frac_of_start": 0.1491,
+     "pct_of_daily_limit": 596.4,
+     "pct_of_max_room": 149.1,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "UNMEASURED"
     },
     "FTMO": {
-     "loss_frac_of_start": 0.22244,
-     "pct_of_daily_limit": 444.9,
-     "pct_of_max_room": 222.4,
+     "loss_frac_of_start": 0.22364,
+     "pct_of_daily_limit": 447.3,
+     "pct_of_max_room": 223.6,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "UNMEASURED"
     },
     "Fusion": {
-     "loss_frac_of_start": 105659.57121,
-     "pct_of_daily_limit": 105659571.2,
-     "pct_of_max_room": -10576.5,
+     "loss_frac_of_start": 106198.56035,
+     "pct_of_daily_limit": 106198560.3,
+     "pct_of_max_room": -10630.5,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "BREACH_MAX"
     }
    }
   },
   "snb_2015_fill_at_low": {
-   "adverse_points_per_leg": 1048.58,
+   "adverse_points_per_leg": 1054.26,
    "legs": 2,
    "accounts": {
     "E8": {
-     "loss_frac_of_start": 0.30071,
-     "pct_of_daily_limit": 1202.8,
-     "pct_of_max_room": 300.7,
+     "loss_frac_of_start": 0.30233,
+     "pct_of_daily_limit": 1209.3,
+     "pct_of_max_room": 302.3,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "UNMEASURED"
     },
     "FTMO": {
-     "loss_frac_of_start": 0.45106,
-     "pct_of_daily_limit": 902.1,
-     "pct_of_max_room": 451.1,
+     "loss_frac_of_start": 0.4535,
+     "pct_of_daily_limit": 907.0,
+     "pct_of_max_room": 453.5,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "UNMEASURED"
     },
     "Fusion": {
-     "loss_frac_of_start": 214254.1305,
-     "pct_of_daily_limit": 214254130.5,
-     "pct_of_max_room": -21446.9,
+     "loss_frac_of_start": 215347.08071,
+     "pct_of_daily_limit": 215347080.7,
+     "pct_of_max_room": -21556.3,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "BREACH_MAX"
     }
    }
   },
   "flash_crash": {
-   "adverse_points_per_leg": 268.72,
+   "adverse_points_per_leg": 275.14,
    "legs": 2,
    "accounts": {
     "E8": {
-     "loss_frac_of_start": 0.07706,
-     "pct_of_daily_limit": 308.2,
-     "pct_of_max_room": 77.1,
+     "loss_frac_of_start": 0.0789,
+     "pct_of_daily_limit": 315.6,
+     "pct_of_max_room": 78.9,
      "verdict_vs_full_room": "BREACH_DAILY",
      "verdict_vs_current_room": "UNMEASURED"
     },
     "FTMO": {
-     "loss_frac_of_start": 0.11559,
-     "pct_of_daily_limit": 231.2,
-     "pct_of_max_room": 115.6,
+     "loss_frac_of_start": 0.11836,
+     "pct_of_daily_limit": 236.7,
+     "pct_of_max_room": 118.4,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "UNMEASURED"
     },
     "Fusion": {
-     "loss_frac_of_start": 50357.32777,
-     "pct_of_daily_limit": 50357327.8,
-     "pct_of_max_room": -5040.8,
+     "loss_frac_of_start": 51561.2802,
+     "pct_of_daily_limit": 51561280.2,
+     "pct_of_max_room": -5161.3,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "BREACH_MAX"
     }
    }
   },
   "weekend_gap": {
-   "adverse_points_per_leg": 110.01,
+   "adverse_points_per_leg": 110.47,
    "legs": 2,
    "accounts": {
     "E8": {
-     "loss_frac_of_start": 0.03155,
-     "pct_of_daily_limit": 126.2,
-     "pct_of_max_room": 31.5,
+     "loss_frac_of_start": 0.03168,
+     "pct_of_daily_limit": 126.7,
+     "pct_of_max_room": 31.7,
      "verdict_vs_full_room": "BREACH_DAILY",
      "verdict_vs_current_room": "UNMEASURED"
     },
     "FTMO": {
-     "loss_frac_of_start": 0.04732,
-     "pct_of_daily_limit": 94.6,
-     "pct_of_max_room": 47.3,
+     "loss_frac_of_start": 0.04752,
+     "pct_of_daily_limit": 95.0,
+     "pct_of_max_room": 47.5,
      "verdict_vs_full_room": "SURVIVES_FULL_ROOM",
      "verdict_vs_current_room": "UNMEASURED"
     },
     "Fusion": {
-     "loss_frac_of_start": 20615.60967,
-     "pct_of_daily_limit": 20615609.7,
-     "pct_of_max_room": -2063.6,
+     "loss_frac_of_start": 20702.73253,
+     "pct_of_daily_limit": 20702732.5,
+     "pct_of_max_room": -2072.3,
      "verdict_vs_full_room": "BREACH_MAX",
      "verdict_vs_current_room": "BREACH_MAX"
     }
@@ -232,12 +232,12 @@
   "E8": {
    "adverse_points_per_leg_to_daily": 87.18,
    "adverse_points_per_leg_to_max": 348.71,
-   "as_pct_of_price_to_daily": 2.428
+   "as_pct_of_price_to_daily": 2.415
   },
   "FTMO": {
    "adverse_points_per_leg_to_daily": 116.24,
    "adverse_points_per_leg_to_max": 232.47,
-   "as_pct_of_price_to_daily": 3.237
+   "as_pct_of_price_to_daily": 3.219
   },
   "Fusion": {
    "adverse_points_per_leg_to_daily": 0.0,
