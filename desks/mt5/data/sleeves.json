@@ -615418,6 +615418,226 @@
       "cell_id_how": "forward clock key",
       "admit_streak": 0,
       "admit_scan": "2026-12-22T20:40:36.605196+00:00"
+    },
+    {
+      "name": "GBPCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=-1",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpcad|asia' prices 'conditioning_model', not 'mass_screen_clock'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-23T01:16:30+00:00",
+      "shadow_exp": 0.146067062539475,
+      "family": "mass_screen_clock",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=-1",
+      "sleeve_id": "7d555e157dfb7a045aa5",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "cond_feat": "",
+        "cond_hi": 1e+300,
+        "cond_lo": -1e+300,
+        "direction": -1,
+        "feat": "",
+        "gv": 1,
+        "hold": 1,
+        "hour": 22,
+        "leader": "",
+        "op": "gt",
+        "session": "london_am",
+        "stop_atr": 2.5,
+        "thr": 0.0,
+        "weekday": -1
+      },
+      "exec": "family_market",
+      "standby_class": "unpriced_mechanism",
+      "current_standby_reason": "standby on the current reading -- the only allocator row on 'gbpcad|asia' prices 'conditioning_model', not 'mass_screen_clock'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
+      "current_standby_reason_at": "2026-12-23T01:16:55+00:00",
+      "cell_id": "GBPCAD.mass_screen_clock.p=64a8ccd4abab1053",
+      "cert_key": "external.GBPCAD.mass_screen_clock.p=64a8ccd4abab1053",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=1",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpcad|asia' prices 'conditioning_model', not 'mass_screen_clock'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-23T01:16:31+00:00",
+      "shadow_exp": 0.3070915411954561,
+      "family": "mass_screen_clock",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=1",
+      "sleeve_id": "ebe3345c44b41bc4d0e1",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "cond_feat": "",
+        "cond_hi": 1e+300,
+        "cond_lo": -1e+300,
+        "direction": -1,
+        "feat": "",
+        "gv": 1,
+        "hold": 2,
+        "hour": 21,
+        "leader": "",
+        "op": "gt",
+        "stop_atr": 2.5,
+        "thr": 0.0,
+        "weekday": 1,
+        "session": "ny_open"
+      },
+      "exec": "family_market",
+      "standby_class": "unpriced_mechanism",
+      "current_standby_reason": "standby on the current reading -- the only allocator row on 'gbpcad|asia' prices 'conditioning_model', not 'mass_screen_clock'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
+      "current_standby_reason_at": "2026-12-23T01:16:55+00:00",
+      "cell_id": "GBPCAD.mass_screen_clock.p=2f7076fa89186372",
+      "cert_key": "external.GBPCAD.mass_screen_clock.p=2f7076fa89186372",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpcad|asia' prices 'conditioning_model', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-23T01:16:32+00:00",
+      "shadow_exp": 0.21727153912297692,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
+      "sleeve_id": "b497a1af179ed2f64d06",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          [
+            "ts_backfill",
+            [
+              "trade_when",
+              "range",
+              [
+                "neg",
+                [
+                  "delta",
+                  "spread",
+                  5
+                ]
+              ]
+            ],
+            240
+          ],
+          24
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "rr": 1.5,
+        "side_mode": "fade",
+        "stop_atr": 2.0,
+        "session": "ny_open"
+      },
+      "exec": "family_market",
+      "standby_class": "unpriced_mechanism",
+      "current_standby_reason": "standby on the current reading -- the only allocator row on 'gbpcad|asia' prices 'conditioning_model', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
+      "current_standby_reason_at": "2026-12-23T01:16:55+00:00",
+      "cell_id": "GBPCAD.formula.p=1e0ce9b2ee2ed2ac",
+      "cert_key": "external.GBPCAD.formula.p=1e0ce9b2ee2ed2ac",
+      "cell_id_how": "forward clock key"
+    },
+    {
+      "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
+      "symbol": "GBPCAD",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "STANDBY",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": 0.0,
+        "joined": "joined on 'gbpcad|asia' (different mechanism: not a reading for this sleeve)",
+        "why": "standby on the current reading -- the only allocator row on 'gbpcad|asia' prices 'conditioning_model', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's"
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-23T01:16:33+00:00",
+      "shadow_exp": 0.0,
+      "family": "formula",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
+      "sleeve_id": "ea431e6ea04d198939c6",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "atr_n": 20,
+        "entry_z": 1.5,
+        "expr": [
+          "zscore",
+          [
+            "ts_rank",
+            [
+              "trade_when",
+              "range",
+              "spread"
+            ],
+            240
+          ],
+          24
+        ],
+        "hold_bars": 1,
+        "norm": 240,
+        "regime": "high_vol",
+        "rr": 1.5,
+        "side_mode": "follow",
+        "stop_atr": 2.0,
+        "session": "ny_open"
+      },
+      "exec": "family_market",
+      "standby_class": "unpriced_mechanism",
+      "current_standby_reason": "standby on the current reading -- the only allocator row on 'gbpcad|asia' prices 'conditioning_model', not 'formula'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
+      "current_standby_reason_at": "2026-12-23T01:16:55+00:00",
+      "cell_id": "GBPCAD.formula.p=caa77a7a8f920293",
+      "cert_key": "external.GBPCAD.formula.p=caa77a7a8f920293",
+      "cell_id_how": "forward clock key"
     }
   ]
 }

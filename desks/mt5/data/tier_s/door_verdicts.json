@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22T21:08:53.743323+00:00",
+ "generated_utc": "2026-12-23T01:10:45.211770+00:00",
  "rows": {
   "external.AUDCAD.clock_transition.p=1433ce0fd805045f": {
    "verdict": "CHALLENGED",
@@ -6133,9 +6133,9 @@
    "review_failed": [],
    "family": "conditioning_model",
    "theory": {
-    "n_oos": 1,
-    "confidence": 0.2,
-    "sd": 0.1633,
+    "n_oos": 2,
+    "confidence": 0.125,
+    "sd": 0.1102,
     "status": "UNMEASURED"
    }
   },
@@ -6144,9 +6144,9 @@
    "review_failed": [],
    "family": "conditioning_model",
    "theory": {
-    "n_oos": 1,
-    "confidence": 0.2,
-    "sd": 0.1633,
+    "n_oos": 2,
+    "confidence": 0.125,
+    "sd": 0.1102,
     "status": "UNMEASURED"
    }
   },
@@ -64328,9 +64328,9 @@
    "review_failed": [],
    "family": "conditioning_model",
    "theory": {
-    "n_oos": 1,
-    "confidence": 0.2,
-    "sd": 0.1633,
+    "n_oos": 2,
+    "confidence": 0.125,
+    "sd": 0.1102,
     "status": "UNMEASURED"
    }
   },
@@ -116861,9 +116861,9 @@
    "review_failed": [],
    "family": "conditioning_model",
    "theory": {
-    "n_oos": 1,
-    "confidence": 0.2,
-    "sd": 0.1633,
+    "n_oos": 2,
+    "confidence": 0.125,
+    "sd": 0.1102,
     "status": "UNMEASURED"
    }
   },
@@ -116872,9 +116872,9 @@
    "review_failed": [],
    "family": "conditioning_model",
    "theory": {
-    "n_oos": 1,
-    "confidence": 0.2,
-    "sd": 0.1633,
+    "n_oos": 2,
+    "confidence": 0.125,
+    "sd": 0.1102,
     "status": "UNMEASURED"
    }
   },
@@ -117565,9 +117565,9 @@
    "review_failed": [],
    "family": "conditioning_model",
    "theory": {
-    "n_oos": 1,
-    "confidence": 0.2,
-    "sd": 0.1633,
+    "n_oos": 2,
+    "confidence": 0.125,
+    "sd": 0.1102,
     "status": "UNMEASURED"
    }
   },
@@ -119985,9 +119985,9 @@
    "review_failed": [],
    "family": "conditioning_model",
    "theory": {
-    "n_oos": 1,
-    "confidence": 0.2,
-    "sd": 0.1633,
+    "n_oos": 2,
+    "confidence": 0.125,
+    "sd": 0.1102,
     "status": "UNMEASURED"
    }
   },
@@ -119996,9 +119996,9 @@
    "review_failed": [],
    "family": "conditioning_model",
    "theory": {
-    "n_oos": 1,
-    "confidence": 0.2,
-    "sd": 0.1633,
+    "n_oos": 2,
+    "confidence": 0.125,
+    "sd": 0.1102,
     "status": "UNMEASURED"
    }
   },
@@ -120011,6 +120011,165 @@
     "confidence": 0.1538,
     "sd": 0.0694,
     "status": "UNMEASURED"
+   }
+  },
+  "external.CHFJPY@H4.lead_lag.p=26bb68b415045c86": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "lead_lag",
+   "theory": {
+    "n_oos": 1,
+    "confidence": 0.2,
+    "sd": 0.1633,
+    "status": "UNMEASURED"
+   }
+  },
+  "external.AUDNZD.triangle.p=338ec91b8cd6583b": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "triangle",
+   "theory": {
+    "n_oos": 2,
+    "confidence": 0.125,
+    "sd": 0.1102,
+    "status": "UNMEASURED"
+   }
+  },
+  "external.AUDJPY@M30.clock_transition.p=96170854c45153ee": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 8,
+    "confidence": 0.1538,
+    "sd": 0.0694,
+    "status": "UNMEASURED"
+   }
+  },
+  "external.AUDJPY@M15.formula.p=ddac3872eaf8ee46": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 22,
+    "confidence": 0.2766,
+    "sd": 0.0646,
+    "status": "CONTESTED"
+   }
+  },
+  "external.GBPAUD@M5.pca_residual.p=7f4f8d924a5bfa4f": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "pca_residual",
+   "theory": {
+    "status": "UNMEASURED",
+    "n_oos": 0
+   }
+  },
+  "external.GBPAUD@M5.pca_residual.p=d89c9f4a8e51ee64": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "pca_residual",
+   "theory": {
+    "status": "UNMEASURED",
+    "n_oos": 0
+   }
+  },
+  "external.AUDJPY@M30.clock_transition.p=e67021cefb5863a8": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 8,
+    "confidence": 0.1538,
+    "sd": 0.0694,
+    "status": "UNMEASURED"
+   }
+  },
+  "external.AUDCHF@M15.clock_transition.p=f4b4a25499fa5dfd": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 8,
+    "confidence": 0.1538,
+    "sd": 0.0694,
+    "status": "UNMEASURED"
+   }
+  },
+  "external.AUDCHF@M15.clock_transition.p=8e808f45a7a6e143": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 8,
+    "confidence": 0.1538,
+    "sd": 0.0694,
+    "status": "UNMEASURED"
+   }
+  },
+  "external.AUDCHF@M15.clock_transition.p=3185b7b8e2351185": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 8,
+    "confidence": 0.1538,
+    "sd": 0.0694,
+    "status": "UNMEASURED"
+   }
+  },
+  "external.AUDJPY@M15.formula.p=c2d01c800f163bce": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "formula",
+   "theory": {
+    "n_oos": 22,
+    "confidence": 0.2766,
+    "sd": 0.0646,
+    "status": "CONTESTED"
+   }
+  },
+  "external.GBPJPY@M5.ensemble.p=ea5ba33250a60f2c": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "ensemble",
+   "theory": {
+    "n_oos": 3,
+    "confidence": 0.0909,
+    "sd": 0.083,
+    "status": "UNMEASURED"
+   }
+  },
+  "external.GBPCAD@M30.ensemble.p=e787e6fcb37badc4": {
+   "verdict": "FAILED",
+   "review_failed": [],
+   "family": "ensemble",
+   "theory": {
+    "n_oos": 3,
+    "confidence": 0.0909,
+    "sd": 0.083,
+    "status": "UNMEASURED"
+   }
+  },
+  "external.EURCAD@M15.clock_transition.p=062e0ac1be5113d8": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "clock_transition",
+   "theory": {
+    "n_oos": 8,
+    "confidence": 0.1538,
+    "sd": 0.0694,
+    "status": "UNMEASURED"
+   }
+  },
+  "external.EURGBP@H4.gotobi_tokyo_fix.p=385725e28c0f2249": {
+   "verdict": "CHALLENGED",
+   "review_failed": [],
+   "family": "gotobi_tokyo_fix",
+   "theory": {
+    "status": "UNMEASURED",
+    "n_oos": 0
    }
   }
  },

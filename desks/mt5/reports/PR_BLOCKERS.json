@@ -1,10 +1,10 @@
 {
  "schema": "pr_blockers/1",
- "at": "2026-12-22T23:07+00:00",
+ "at": "2026-12-23T01:11+00:00",
  "open": 619,
  "by_blocker": {
-  "UNMEASURED": 602,
-  "AUDIT_MISSING": 17
+  "UNMEASURED": 589,
+  "AUDIT_MISSING": 30
  },
  "prs": [
   {
@@ -341,195 +341,249 @@
    "title": "journal: Fusion USDJPY/EURUSD hand-add closed as superseded",
    "head": "2b04c10f9",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READ_FAILED"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1353,
    "title": "replay_child: replay the scenario's clock; sandbox the slip file, the loss latch and e8 ev",
    "head": "ee29c97f2",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READ_FAILED"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1352,
    "title": "Final terminal: one dashboard with Quant, Memecoin and Agents tabs (C row 14)",
    "head": "1099ceb0a",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READ_FAILED"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1351,
    "title": "Press-conference speech to text: per-minute policy tone, terms first (C row 48)",
    "head": "8fd63b213",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READ_FAILED"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1350,
    "title": "H3 causal prior: gate 1 requires the six-field EconomicPrior for new mechanisms; full_pipe",
    "head": "9a0a644b6",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "mt5-money-path",
+     "quality"
+    ]
    },
-   "gate": "READ_FAILED"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1349,
    "title": "MONEY PATH: spread-regime liquidity-stress state and a shadow-first entry-timing gate (C r",
    "head": "e839ac5ec",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1348,
    "title": "Conviction scaling: evidence strength x independent agreement, two-sided, shadow-first",
    "head": "6f31a6ef0",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1347,
    "title": "free_data: every fetch through the refused-hosts fence; BoJ RSS UNMEASURED (MONEY PATH)",
    "head": "7df41b1b2",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1346,
    "title": "Refuse SAFE, MAS, RBI, SARB and the BoJ on their own terms; fence every consumer",
    "head": "99faa60ef",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1345,
    "title": "Hurst/DFA regime-flip cells: rolling DFA state + regime_transition conditioner (money path",
    "head": "5bc2db0a2",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1344,
    "title": "Policy-document NLP (fenced on terms) and the retail-heavy cluster's exploration floor (ro",
    "head": "96bc9acb1",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "mt5-money-path",
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1343,
    "title": "Robots.txt reads fail closed through one shared reader",
    "head": "b5055987f",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1342,
    "title": "Refuse HKEX and SSE on their own terms; fence every consumer",
    "head": "cc4f3fb9e",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1341,
@@ -544,7 +598,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1340,
@@ -559,7 +613,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1339,
@@ -574,7 +628,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1338,
@@ -589,7 +643,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1337,
@@ -604,7 +658,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1336,

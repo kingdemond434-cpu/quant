@@ -3,7 +3,7 @@
  "idea_row": 225,
  "report_only": true,
  "veto_wired": false,
- "generated_at_utc": "2026-12-23T00:22:02+00:00",
+ "generated_at_utc": "2026-12-23T01:06:58+00:00",
  "bar_clock": "broker (NY+7)",
  "bar_clock_note": "bar and leg timestamps are broker wall-clock (NY+7), not UTC",
  "login_fence": "libs.ops.login_fence.is_login_key",
@@ -26,20 +26,20 @@
    "symbol": "XAUUSD",
    "clock": "broker (NY+7)",
    "first_bar_broker": "2024-02-20T17:06",
-   "last_bar_broker": "2026-12-23T01:11",
-   "n_bars": 1006721,
+   "last_bar_broker": "2026-12-23T02:57",
+   "n_bars": 1006827,
    "rows_truncated_to_budget": false,
-   "n_z": 979141,
+   "n_z": 979247,
    "scale_floor_share": 0.0989,
    "spread_points_median": 5.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 967952,
-    "spearman_z_vs_range": -0.0119,
+    "n_pairs": 968055,
+    "spearman_z_vs_range": -0.0118,
     "by_z_bucket": {
      "z<1": {
-      "n": 728859,
+      "n": 728962,
       "mean_range_bps": 17.917
      },
      "1<=z<2": {
@@ -90,29 +90,29 @@
    "symbol": "USDJPY",
    "clock": "broker (NY+7)",
    "first_bar_broker": "2025-08-12T15:10",
-   "last_bar_broker": "2026-12-22T00:48",
-   "n_bars": 505683,
+   "last_bar_broker": "2026-12-23T02:55",
+   "n_bars": 507245,
    "rows_truncated_to_budget": false,
-   "n_z": 476927,
+   "n_z": 478489,
    "scale_floor_share": 0.9278,
    "spread_points_median": 0.0,
    "status": "MEASURED",
    "next15_range": {
     "status": "MEASURED",
-    "n_pairs": 468574,
-    "spearman_z_vs_range": 0.0298,
+    "n_pairs": 470120,
+    "spearman_z_vs_range": 0.0302,
     "by_z_bucket": {
      "z<1": {
-      "n": 427269,
-      "mean_range_bps": 5.816
+      "n": 428804,
+      "mean_range_bps": 5.807
      },
      "1<=z<2": {
-      "n": 23239,
-      "mean_range_bps": 6.398
+      "n": 23243,
+      "mean_range_bps": 6.397
      },
      "z>=2": {
-      "n": 18066,
-      "mean_range_bps": 5.869
+      "n": 18073,
+      "mean_range_bps": 5.867
      }
     },
     "min_bucket": 30
@@ -213,5 +213,5 @@
   "spearman_zpre_vs_r": "UNMEASURED"
  },
  "status": "PARTIAL",
- "elapsed_s": 106.369
+ "elapsed_s": 113.25
 }
