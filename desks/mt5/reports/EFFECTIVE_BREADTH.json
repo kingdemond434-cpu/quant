@@ -1,61 +1,45 @@
 {
- "generated_utc": "2026-12-23T13:33:28.024953+00:00",
+ "generated_utc": "2026-12-23T22:32:40.443751+00:00",
  "headline": {
-  "effective_breadth_point": 6.544,
+  "effective_breadth_point": 7.885,
   "ci95": [
-   2.785,
-   10.418
+   2.97,
+   10.471
   ],
   "binding_reading": "realised_returns",
-  "conservative_minimum": 2.785,
-  "n_nominal": 12104,
+  "conservative_minimum": 2.97,
+  "n_nominal": 12682,
   "readings": [
    {
     "name": "exposure_full_sample",
     "status": "MEASURED",
-    "n_eff": 10.418,
+    "n_eff": 10.471,
     "ci95": null,
-    "n_obs": 1382
+    "n_obs": 1385
    },
    {
     "name": "exposure_systematic",
     "status": "MEASURED",
-    "n_eff": 10.92,
+    "n_eff": 10.976,
     "ci95": null,
-    "n_obs": 1382
+    "n_obs": 1385
    },
    {
     "name": "exposure_stress",
     "status": "MEASURED",
-    "n_eff": 13.933,
+    "n_eff": 14.046,
     "ci95": null,
     "n_obs": 269
    },
    {
     "name": "realised_returns",
     "status": "MEASURED",
-    "n_eff": 6.544,
+    "n_eff": 7.885,
     "ci95": [
-     2.785,
-     10978.0
+     2.97,
+     11438.0
     ],
     "n_obs": 20
-   },
-   {
-    "name": "timestamp_overlap",
-    "status": "MEASURED",
-    "n_eff": 4.107,
-    "ci95": null,
-    "n_obs": 172838550,
-    "informational": true
-   },
-   {
-    "name": "exposure_notional_rank",
-    "status": "MEASURED",
-    "n_eff": 1.1855,
-    "ci95": null,
-    "n_obs": 17,
-    "informational": true
    }
   ],
   "rule": "point estimate of the minimum over the measured readings, with the 95% interval of that minimum; the capital organs keep reading the conservative minimum in effective.effective_breadth"
@@ -625,20 +609,20 @@
   "measured_share_of_sleeves": 0.9699
  },
  "effective": {
-  "n_nominal": 12104,
-  "effective_breadth": 2.785,
+  "n_nominal": 12682,
+  "effective_breadth": 2.97,
   "binding_reading": "realised_returns",
   "breadth_ratio": 0.0002,
-  "sharpe_multiplier_vs_one_bet": 1.669,
+  "sharpe_multiplier_vs_one_bet": 1.723,
   "status": "MEASURED",
   "readings": [
    {
     "name": "exposure_full_sample",
     "status": "MEASURED",
-    "n_eff": 10.418,
-    "n_nominal": 12104,
-    "n_obs": 1382,
-    "why": "(sum|w|)^2 / x'Cx on 60 instruments over 1382 observations",
+    "n_eff": 10.471,
+    "n_nominal": 12682,
+    "n_obs": 1385,
+    "why": "(sum|w|)^2 / x'Cx on 60 instruments over 1385 observations",
     "detail": {
      "instruments": [
       "AUDCAD",
@@ -702,67 +686,67 @@
       "XPTUSD",
       "XTIUSD"
      ],
-     "mean_pairwise_corr": 0.3297,
+     "mean_pairwise_corr": 0.3298,
      "max_pairwise_corr": 0.9998
     }
    },
    {
     "name": "exposure_systematic",
     "status": "MEASURED",
-    "n_eff": 10.92,
-    "n_nominal": 12104,
-    "n_obs": 1382,
+    "n_eff": 10.976,
+    "n_nominal": 12682,
+    "n_obs": 1385,
     "why": "3-factor systematic correlation explaining 87.2% of panel variance; idiosyncratic risk excluded from the diversification claim",
     "detail": {
      "k_factors": 3,
-     "variance_explained": 0.8725
+     "variance_explained": 0.8724
     }
    },
    {
     "name": "exposure_stress",
     "status": "MEASURED",
-    "n_eff": 13.933,
-    "n_nominal": 12104,
+    "n_eff": 14.046,
+    "n_nominal": 12682,
     "n_obs": 269,
     "why": "correlation inside the top 20% of a LAGGED regime conditioner (269 observations); the conditioner is known before the returns it labels, so this selects a regime and not a realisation",
     "detail": {
      "quantile": 0.2,
      "high": true,
-     "mean_pairwise_corr": 0.2594
+     "mean_pairwise_corr": 0.2599
     }
    },
    {
     "name": "realised_returns",
     "status": "MEASURED",
-    "n_eff": 2.785,
-    "n_nominal": 10978,
+    "n_eff": 2.97,
+    "n_nominal": 11438,
     "n_obs": 20,
-    "why": "58144367 pair(s) cleared the 20-day overlap floor, thinnest overlap 20d; rho <= 0.359 at the 95% upper bound (point 0.153), not the point estimate",
+    "why": "62787095 pair(s) cleared the 20-day overlap floor, thinnest overlap 20d; rho <= 0.337 at the 95% upper bound (point 0.127), not the point estimate",
     "detail": {
-     "n_pairs": 58144367,
-     "rho_upper": 0.359,
-     "n_eff_point": 6.544,
+     "n_pairs": 62787095,
+     "rho_upper": 0.3367,
+     "n_eff_point": 7.885,
      "n_eff_ci95": [
-      2.785,
-      10978.0
+      2.97,
+      11438.0
      ],
      "rho_ci95": [
-      -0.0678,
-      0.359
+      -0.0952,
+      0.3367
      ],
-     "rho_point": 0.1527,
-     "se_z": 0.1348,
+     "rho_point": 0.1267,
+     "se_z": 0.1355,
      "se_rule": "mean_of_pair_se",
-     "evidence_ceiling": 4.58,
-     "n_sleeves_with_returns": 12479,
-     "n_in_cleared_pairs": 10978,
-     "pair_coverage": 0.965,
+     "evidence_ceiling": 4.559,
+     "n_sleeves_with_returns": 13068,
+     "n_in_cleared_pairs": 11438,
+     "pair_coverage": 0.9599,
      "evidence_limited": false
     }
    }
   ],
   "unmeasured": [],
-  "rule": "effective breadth is the MINIMUM over the measured readings, because a book is only as diversified as its worst true answer; combined Sharpe scales as sqrt(k_eff), so 12104 nominal sleeves at k_eff 2.78 compound like 2.78 bets, not like 12104"
+  "rule": "effective breadth is the MINIMUM over the measured readings, because a book is only as diversified as its worst true answer; combined Sharpe scales as sqrt(k_eff), so 12682 nominal sleeves at k_eff 2.97 compound like 2.97 bets, not like 12682"
  },
  "exposure_by_instrument": {
   "AUDCAD": 615.0,
@@ -13430,5 +13414,6 @@
   "No sleeve monetises unscheduled news reaction",
   "No sleeve monetises crisis and drawdown alpha"
  ],
- "rule": "nominal counts labels; effective counts bets. The headline is the MINIMUM over the MEASURED readings and never an average of them, and an UNMEASURED reading is listed by name with its reason rather than folded into the verdict"
+ "rule": "nominal counts labels; effective counts bets. The headline is the MINIMUM over the MEASURED readings and never an average of them, and an UNMEASURED reading is listed by name with its reason rather than folded into the verdict",
+ "partial": true
 }
