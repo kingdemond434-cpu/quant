@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T21:03:24+00:00",
+ "at": "2026-12-23T21:16:36+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
@@ -25647,7 +25647,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 1.9,
+   "value": 15.1,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -25666,7 +25666,7 @@
    "value": "119/168",
    "target": ">= 165/168 (rising)",
    "status": "BELOW",
-   "why": "by asset class: {'fx': 0, 'metals': 119, 'energy': 0, 'indices': 0, 'softs': 0, 'crypto': 0, 'equity': 0}; books {'e8': 3, 'ftmo': 5}",
+   "why": "by asset class: {'fx': 35, 'metals': 119, 'energy': 0, 'indices': 0, 'softs': 0, 'crypto': 0, 'equity': 0}; books {'e8': 5, 'ftmo': 6}",
    "gap": 0.2917
   },
   {
@@ -25679,15 +25679,15 @@
   },
   {
    "metric": "live_coverage.thin_slots",
-   "value": 84,
+   "value": 0,
    "target": "0",
-   "status": "BELOW",
+   "status": "OK",
    "why": "open-market slots with < 2 independent live clusters (reports/LIVE_COVERAGE.json thin_labels)",
-   "gap": 0.5
+   "gap": null
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 1.9,
+   "value": 3.1,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",

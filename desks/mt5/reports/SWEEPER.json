@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T21:03:24+00:00",
+ "at": "2026-12-23T21:16:36+00:00",
  "heavy": false,
  "components": {
   "miners": {
@@ -306,6 +306,7 @@
    "data.feeds",
    "deploy.log_unwritable",
    "disk.orphan_temps",
+   "git.maintenance",
    "judge.compiler",
    "judge.cpu_starvation",
    "judge.verdicts",
@@ -429,7 +430,7 @@
  "detectors": {
   "provider": {
    "found": 39,
-   "confirmed": 259591,
+   "confirmed": 259811,
    "cleared": 19,
    "precision": 1.0,
    "stick_rate": 0.487
@@ -443,28 +444,28 @@
   },
   "coverage": {
    "found": 6,
-   "confirmed": 17183,
+   "confirmed": 17194,
    "cleared": 5,
    "precision": 1.0,
    "stick_rate": 0.833
   },
   "plan": {
    "found": 364,
-   "confirmed": 230021,
+   "confirmed": 230186,
    "cleared": 349,
    "precision": 0.998,
    "stick_rate": 0.959
   },
   "watchdog:row": {
    "found": 16649,
-   "confirmed": 11282262,
+   "confirmed": 11290963,
    "cleared": 15858,
    "precision": 0.999,
    "stick_rate": 0.952
   },
   "watchdog:task": {
    "found": 2009,
-   "confirmed": 144977,
+   "confirmed": 145032,
    "cleared": 2004,
    "precision": 0.986,
    "stick_rate": 0.998
@@ -478,21 +479,21 @@
   },
   "logsig": {
    "found": 589,
-   "confirmed": 91051,
+   "confirmed": 91095,
    "cleared": 585,
    "precision": 0.994,
    "stick_rate": 0.993
   },
   "asks": {
    "found": 5,
-   "confirmed": 76780,
+   "confirmed": 76835,
    "cleared": 0,
    "precision": 1.0,
    "stick_rate": 0.0
   },
   "forest": {
    "found": 154,
-   "confirmed": 55380,
+   "confirmed": 55545,
    "cleared": 139,
    "precision": 0.997,
    "stick_rate": 0.903
@@ -513,21 +514,21 @@
   },
   "regime": {
    "found": 1,
-   "confirmed": 15347,
+   "confirmed": 15358,
    "cleared": 0,
    "precision": 1.0,
    "stick_rate": 0.0
   },
   "tier1": {
    "found": 18,
-   "confirmed": 44148,
+   "confirmed": 44181,
    "cleared": 15,
    "precision": 1.0,
    "stick_rate": 0.833
   },
   "watchdog:component": {
    "found": 4575,
-   "confirmed": 35948,
+   "confirmed": 35970,
    "cleared": 4573,
    "precision": 0.887,
    "stick_rate": 1.0
@@ -541,28 +542,28 @@
   },
   "pass_jobs": {
    "found": 29,
-   "confirmed": 20489,
+   "confirmed": 20511,
    "cleared": 27,
    "precision": 0.999,
    "stick_rate": 0.931
   },
   "asia": {
    "found": 1253,
-   "confirmed": 315962,
+   "confirmed": 316600,
    "cleared": 1195,
    "precision": 0.996,
    "stick_rate": 0.954
   },
   "cadence": {
    "found": 2535,
-   "confirmed": 1937595,
+   "confirmed": 1939894,
    "cleared": 2326,
    "precision": 0.999,
    "stick_rate": 0.918
   },
   "producer": {
    "found": 94,
-   "confirmed": 62204,
+   "confirmed": 62237,
    "cleared": 91,
    "precision": 0.998,
    "stick_rate": 0.968
@@ -576,7 +577,7 @@
   },
   "paperclip": {
    "found": 2,
-   "confirmed": 13785,
+   "confirmed": 13796,
    "cleared": 1,
    "precision": 1.0,
    "stick_rate": 0.5
@@ -26236,7 +26237,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 1.9,
+   "value": 15.1,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -26255,7 +26256,7 @@
    "value": "119/168",
    "target": ">= 165/168 (rising)",
    "status": "BELOW",
-   "why": "by asset class: {'fx': 0, 'metals': 119, 'energy': 0, 'indices': 0, 'softs': 0, 'crypto': 0, 'equity': 0}; books {'e8': 3, 'ftmo': 5}",
+   "why": "by asset class: {'fx': 35, 'metals': 119, 'energy': 0, 'indices': 0, 'softs': 0, 'crypto': 0, 'equity': 0}; books {'e8': 5, 'ftmo': 6}",
    "gap": 0.2917
   },
   {
@@ -26268,20 +26269,20 @@
   },
   {
    "metric": "live_coverage.thin_slots",
-   "value": 84,
+   "value": 0,
    "target": "0",
-   "status": "BELOW",
+   "status": "OK",
    "why": "open-market slots with < 2 independent live clusters (reports/LIVE_COVERAGE.json thin_labels)",
-   "gap": 0.5
+   "gap": null
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 1.9,
+   "value": 3.1,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",
    "gap": null
   }
  ],
- "elapsed_s": 10.2
+ "elapsed_s": 6.41
 }
