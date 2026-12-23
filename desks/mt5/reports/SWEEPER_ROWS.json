@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T05:39:23+00:00",
+ "at": "2026-12-23T05:44:23+00:00",
  "rows": [
   {
    "metric": "sweeper.components_covered",
@@ -42,7 +42,7 @@
    },
    "target": "0 below",
    "status": "BELOW",
-   "why": "convert.cell_types_unsupported; verdicts_first_terminal.1h; judge.compiler_docket_fresh_h; paperclip.judge_survivors_7d; judge.idle_seconds_between_builds; candidates_created.24h",
+   "why": "convert.cell_types_unsupported; judge.idle_seconds_between_builds; judge.compiler_docket_fresh_h; paperclip.judge_survivors_7d; candidates_created.24h; verdicts_first_terminal.24h",
    "gap": 0.3645
   },
   {
@@ -25008,7 +25008,7 @@
   },
   {
    "metric": "sweeper.digest.fresh_min",
-   "value": 49.3,
+   "value": 54.3,
    "target": "<= 65 min",
    "status": "OK",
    "why": "reports/cio/GAP_DIGEST.md (published) and box_handoff/cio/GAP_DIGEST.md",
@@ -25048,7 +25048,7 @@
   },
   {
    "metric": "sweeper.snapshot.fresh_min",
-   "value": 1.5,
+   "value": 2.0,
    "target": "<= 6 min",
    "status": "OK",
    "why": "reports/STATE_SNAPSHOT.json (+ box_handoff/cio copy), rewritten every 5 min",

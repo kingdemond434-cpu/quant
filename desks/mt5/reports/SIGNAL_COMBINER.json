@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:19:51.929429+00:00",
+ "generated_at": "2026-12-23T05:44:07.926930+00:00",
  "source": "signal_combiner",
  "status": "OK",
  "n_targets": 71,
@@ -45,59 +45,59 @@
   "top_configs": [
    {
     "key": "{\"comb\": \"equal\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2330,
-    "score": 0.63839,
+    "n": 2335,
+    "score": 0.78648,
     "g_inner_sum": -346.439268,
     "selected": 84
    },
    {
     "key": "{\"comb\": \"ic_weight\", \"hold\": 48, \"kmax\": 16, \"m\": 1.0, \"tilt\": 2.0}",
-    "n": 2330,
-    "score": 0.63492,
+    "n": 2335,
+    "score": 0.76662,
     "g_inner_sum": -336.314646,
     "selected": 157
    },
    {
     "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 148.4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
-    "n": 2330,
-    "score": 0.61644,
+    "n": 2335,
+    "score": 0.72009,
     "g_inner_sum": -968.120413,
     "selected": 43
    },
    {
     "key": "{\"comb\": \"enet\", \"hold\": 24, \"kmax\": 24, \"l1\": 0.6, \"lam\": 0.42, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2330,
-    "score": 0.5941,
+    "n": 2335,
+    "score": 0.6713,
     "g_inner_sum": -62576.228385,
     "selected": 53
    },
    {
-    "key": "{\"comb\": \"hrp\", \"hold\": 12, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2705,
-    "score": 0.5915,
-    "g_inner_sum": -1210.915904,
-    "selected": 106
+    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 518.0, \"kmax\": 16, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 2335,
+    "score": 0.64849,
+    "g_inner_sum": -859.015674,
+    "selected": 32
+   },
+   {
+    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 115.6, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
+    "n": 2335,
+    "score": 0.60808,
+    "g_inner_sum": -984.024008,
+    "selected": 3
    },
    {
     "key": "{\"comb\": \"equal\", \"hold\": 24, \"kmax\": 16, \"m\": 1.25, \"tilt\": 0.0}",
-    "n": 2330,
-    "score": 0.57989,
+    "n": 2335,
+    "score": 0.59168,
     "g_inner_sum": -542.578375,
     "selected": 18
    },
    {
-    "key": "{\"comb\": \"ridge_1n\", \"hold\": 12, \"k\": 190.6, \"kmax\": 8, \"m\": 1.0, \"tilt\": 0.0}",
-    "n": 2705,
-    "score": 0.54342,
-    "g_inner_sum": -1166.486343,
-    "selected": 26
-   },
-   {
-    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 16, \"m\": 1.75, \"tilt\": 0.0}",
-    "n": 2330,
-    "score": 0.54004,
-    "g_inner_sum": -655.403168,
-    "selected": 89
+    "key": "{\"comb\": \"hrp\", \"hold\": 4, \"kmax\": 8, \"m\": 1.0, \"tilt\": 4.0}",
+    "n": 2335,
+    "score": 0.58666,
+    "g_inner_sum": -2219.386808,
+    "selected": 114
    }
   ],
   "last_evolution": {
@@ -144,7 +144,7 @@
    "live": 0,
    "independent_live_edges": 0.0,
    "independent_certified": 0.0,
-   "status": "STALE"
+   "status": "OK"
   }
  },
  "funnel": {
@@ -155,7 +155,7 @@
   "live": 0,
   "independent_live_edges": 0.0,
   "independent_certified": 0.0,
-  "status": "STALE"
+  "status": "OK"
  },
  "proposals": [
   {
@@ -23127,38 +23127,39 @@
  ],
  "mode": "resident",
  "n_inputs": {
-  "certificates": 3148,
-  "library": 3314,
+  "certificates": 3165,
+  "library": 3327,
   "targets": 71,
-  "members_total": 2880
+  "members_total": 2893
  },
  "library": {
-  "pool_cells": 28423,
+  "pool_cells": 28596,
   "by_class": {
-   "failed_positive": 25046,
-   "certified": 1071,
-   "near_miss": 2306
+   "failed_positive": 25205,
+   "certified": 1074,
+   "near_miss": 2317
   },
-  "params_indexed": 18202,
-  "params_wanted": 10243,
+  "params_indexed": 18693,
+  "params_wanted": 10418,
   "docket_scan": {
-   "status": "COMPLETE_FOR_VINTAGE",
-   "found": 0,
-   "rows": 0,
-   "vintage": "1797540856:6385257924"
+   "status": "BUDGET_EXHAUSTED",
+   "found": 491,
+   "rows": 1300480,
+   "vintage": "1797997484:6401817660",
+   "offset": 2274945469
   },
-  "ledger_cursor": 1093809569,
-  "ledger_size": 1093809569,
-  "seconds": 50.1
+  "ledger_cursor": 1107618367,
+  "ledger_size": 1107618367,
+  "seconds": 399.6
  },
  "resident": {
-  "pid": 8028,
-  "started_at": "2026-12-22T13:16:42.380850+00:00",
-  "steps": 13,
-  "proposed_this_process": 1,
+  "pid": 17008,
+  "started_at": "2026-12-23T04:42:12.405567+00:00",
+  "steps": 1,
+  "proposed_this_process": 0,
   "priority": "BELOW_NORMAL",
   "duty": {
-   "busy_s": 21477.5,
+   "busy_s": 3700.4,
    "idle_s": 0.0,
    "duty_lifetime": 1.0,
    "duty_last_hour": 1.0,
