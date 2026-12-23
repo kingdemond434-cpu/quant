@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T23:22:54+00:00",
+ "at": "2026-12-23T00:12:45+00:00",
  "ladder": {
   "counts": "first terminal verdicts (JUDGING_RATE verdicts.first_terminal_counts.24h)",
   "floor_now": 100000,
@@ -17,10 +17,10 @@
  },
  "before": {
   "first_verdicts_24h": 9186.0,
-  "first_verdicts_per_day_7d": 11612.9,
+  "first_verdicts_per_day_7d": 11608.9,
   "changed_verdicts_24h": 22995.0,
-  "created_24h": 4291.0,
-  "created_per_day_7d": 5780.3,
+  "created_24h": 4257.0,
+  "created_per_day_7d": 4340.4,
   "judged_cells_last_sweep": 4982.0,
   "last_sweep_s": 12422.7,
   "judged_cells_per_day": 34649.9,
@@ -30,13 +30,13 @@
   "cores": {
    "n_cpus": 18.0,
    "reserved": 6,
-   "judge_busy_sampled": 0.85,
-   "others_busy_sampled": 12.22,
-   "idle_sampled": 4.93,
-   "judge_tree_avg_this_sweep": 0.83,
+   "judge_busy_sampled": 0.97,
+   "others_busy_sampled": 13.02,
+   "idle_sampled": 4.02,
+   "judge_tree_avg_this_sweep": 0.43,
    "samples": "JUDGING_THROUGHPUT.box and JUDGE_STALL.cores_idle: two 1-s instants; judge_tree_avg = GAUNTLET_HEARTBEAT tree.cpu_s / run wall"
   },
-  "reservation_utilisation": 0.142,
+  "reservation_utilisation": 0.161,
   "time_split": {
    "plan_s": 3554.3,
    "cache_prune_s": 116.5,
@@ -53,8 +53,8 @@
     "yield_allocation": 975.1,
     "prewarm": 0.5
    },
-   "phase_now": "build_shards",
-   "phase_now_elapsed_s": 5840.5,
+   "phase_now": "collect_and_cut",
+   "phase_now_elapsed_s": 137.5,
    "prewarm_main_thread_waiting_share": null,
    "prewarm_write_bytes": null,
    "build_vs_evaluate": "UNMEASURED",
@@ -71,9 +71,9 @@
   "never_judged_in_sweep_docket": null,
   "per_core": {
    "first_verdicts_per_day_per_reserved_core": 1531.0,
-   "first_verdicts_per_day_per_busy_core": 10807.1,
+   "first_verdicts_per_day_per_busy_core": 9519.2,
    "judged_cells_per_day_per_reserved_core": 5775.0,
-   "judged_cells_per_day_per_busy_core": 40764.5
+   "judged_cells_per_day_per_busy_core": 35906.6
   },
   "elastic": "UNMEASURED"
  },
@@ -86,7 +86,7 @@
   },
   "elastic_cores": {
    "granted_cores_at_sample": 6,
-   "usable_cores": 0.85,
+   "usable_cores": 0.97,
    "speedup": 1.0,
    "method": "granted = clamp(n - 2 live reserve - others busy, 6, floor(0.75 n)); usable = granted x measured reservation fill (judge busy / 6); speedup = usable / judge busy, on the two sampled instants",
    "full_borrow_speedup_bound": 2.167
@@ -95,7 +95,7 @@
   "combined_speedup": 1.0,
   "first_verdicts_per_day_after": {
    "compute_bound": 34650.0,
-   "supply_bound_steady_state": 4291.0,
+   "supply_bound_steady_state": 4257.0,
    "backlog_unjudged": 2822100,
    "estimate": 9186.0,
    "method": "without the reorder and with today's docket: measured first verdicts x the combined speedup. With the reorder applied and a docket whose never-judged tier is as deep as the sweep's reach, first verdicts approach the compute bound until the coverage backlog drains, then the creation rate"
