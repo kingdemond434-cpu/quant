@@ -1,87 +1,88 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "STACKED moat_silver: killed duplicate pid 22048 (kept oldest 14000)",
                     "FAILING MT5-MoatSilver: last result -1, but its work is ALREADY RUNNING -- not re-run (a stale result is not an idle task)",
-                    "DISABLED MT5-UniversalGate: re-enabled",
+                    "TASK CENSUS UNMEASURED: MT5-Gauntlet could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-Shadow could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Hourly could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-MoatRecorder could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 828.8h old -- delivery is broken, the desk is not idle | unpushed local commits: 4221 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-23T18:55:17.6992600+01:00 SKIP: another state-sync pass held Global\\MT5-StateSync-v1 for the full 2 min; this pass yields"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
                   "fail.MT5-MoatSilver":  {
                                               "cpu":  -1,
-                                              "at":  "2026-12-23T20:30:23.3011083+01:00"
+                                              "at":  "2026-12-23T20:38:36.4199539+01:00"
                                           },
                   "moat_silver.tree2.14000":  {
-                                                  "cpu":  2907.40625,
-                                                  "at":  "2026-12-23T20:30:23.3011083+01:00"
+                                                  "cpu":  2907.59375,
+                                                  "at":  "2026-12-23T20:38:36.4199539+01:00"
                                               },
                   "orthogonal_sweep.tree2.36144":  {
-                                                       "cpu":  15.390625,
-                                                       "at":  "2026-12-23T20:30:23.3011083+01:00"
+                                                       "cpu":  60.25,
+                                                       "at":  "2026-12-23T20:38:36.4199539+01:00"
                                                    },
                   "external_gauntlet.tree2.30676":  {
-                                                        "cpu":  108.109375,
-                                                        "at":  "2026-12-23T20:30:23.3011083+01:00"
+                                                        "cpu":  514.640625,
+                                                        "at":  "2026-12-23T20:38:36.4199539+01:00"
                                                     },
                   "shadow_cycle.tree2.38408":  {
-                                                   "cpu":  1.625,
-                                                   "at":  "2026-12-23T20:30:23.3011083+01:00"
+                                                   "cpu":  93.03125,
+                                                   "at":  "2026-12-23T20:38:36.4199539+01:00"
                                                },
                   "qquant_gates.tree2.17160":  {
-                                                   "cpu":  164.28125,
-                                                   "at":  "2026-12-23T20:30:23.3011083+01:00"
+                                                   "cpu":  339.234375,
+                                                   "at":  "2026-12-23T20:38:36.4199539+01:00"
                                                }
               },
     "alerts_line":  null,
-    "free_gb":  190.7,
+    "free_gb":  195.6,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  23436,
+                   "free_phys_mb":  2145,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
                                           "pid":  3864,
                                           "name":  "negative_knowledge.py",
-                                          "commit_mb":  10907,
-                                          "rss_mb":  7512
+                                          "commit_mb":  22508,
+                                          "rss_mb":  3790
                                       },
                                       {
                                           "pid":  7888,
                                           "name":  "alpha_evolution.py",
-                                          "commit_mb":  10880,
-                                          "rss_mb":  10597
+                                          "commit_mb":  13700,
+                                          "rss_mb":  236
                                       },
                                       {
                                           "pid":  25800,
                                           "name":  "solve_dry2.py",
-                                          "commit_mb":  6273,
-                                          "rss_mb":  4166
+                                          "commit_mb":  8968,
+                                          "rss_mb":  7342
                                       },
                                       {
-                                          "pid":  39284,
-                                          "name":  "tier_s.py",
-                                          "commit_mb":  4417,
-                                          "rss_mb":  3730
+                                          "pid":  37664,
+                                          "name":  "grep.exe",
+                                          "commit_mb":  4618,
+                                          "rss_mb":  2693
                                       },
                                       {
                                           "pid":  46316,
                                           "name":  "run_sharded_gauntlet.py",
                                           "commit_mb":  4399,
-                                          "rss_mb":  3176
+                                          "rss_mb":  3091
                                       },
                                       {
-                                          "pid":  48140,
-                                          "name":  "kelly_survival.py",
-                                          "commit_mb":  3119,
-                                          "rss_mb":  2017
+                                          "pid":  4300,
+                                          "name":  "python.exe",
+                                          "commit_mb":  3159,
+                                          "rss_mb":  1516
                                       }
                                   ],
-                   "free_commit_mb":  116070
+                   "free_commit_mb":  85486
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-23T19:34:47.4114329Z"
+    "checked_at":  "2026-12-23T19:46:29.9963037Z"
 }
