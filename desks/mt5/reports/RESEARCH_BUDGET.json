@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T09:33:46+00:00",
+ "at": "2026-12-23T19:18:30+00:00",
  "legs": {
   "alpha_evolution": {
    "leg": "alpha_evolution",
@@ -9,9 +9,9 @@
     "combine_survivors",
     "new_mechanism"
    ],
-   "at": "2026-12-23T07:46:01+00:00",
+   "at": "2026-12-23T19:17:39+00:00",
    "bandit_at": "2026-12-22T19:30:24.615610+00:00",
-   "hour": "2026-12-23T07",
+   "hour": "2026-12-23T19",
    "arm": "none",
    "wanted_s": 480,
    "floor_s": 240,
@@ -32,7 +32,7 @@
    "governed_why": "no uplift due (wanted +240; surplus: department 'discovery' measured spare 0s/hour); the floor runs",
    "share": 0.3172,
    "baseline": 0.2727,
-   "ladder_factor": 1.0,
+   "ladder_factor": 0.866,
    "department_factor": 1.0,
    "department_authoritative": false,
    "department_why": "exchange not authoritative: sample binds but the desk measures no per-department denominator for it (None); reported, never spent; x compute policy (compute policy MEASURED from compute_policy.json: split {'exploitation': 0.6272, 'exploration': 0.2832, 'frontier': 0.0896} learned from survivors per hour, two-sided)",
@@ -42,7 +42,7 @@
    "engine_factor": 1.0,
    "engine_why": "engine registry: no share for leg 'alpha_evolution'; par",
    "meta_factor": 2.0,
-   "meta_why": "meta controller: leg 'alpha_evolution' serves kind(s) ['new_hypothesis', 'evolve_family'] priced 0.1931 on the info_per_cell board vs median 0.04931 = x3.92 -> x2.00 (one-sided: it may fund above par and never below it)",
+   "meta_why": "meta controller: leg 'alpha_evolution' serves kind(s) ['new_hypothesis', 'evolve_family'] priced 0.1931 on the info_per_cell board vs median 0.09657 = x2.00 -> x2.00 (one-sided: it may fund above par and never below it)",
    "graveyard_factor": 1.0,
    "graveyard_why": "graveyard: no judged row in the hypothesis graph; par",
    "paradigm_factor": 1.0,
