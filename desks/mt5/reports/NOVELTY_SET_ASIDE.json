@@ -1,7 +1,98 @@
 {
- "at": "2026-12-23T02:00:30+00:00",
+ "at": "2026-12-23T06:04:41+00:00",
  "screened": 1500,
- "set_aside": 0,
- "rows": [],
+ "set_aside": 15,
+ "rows": [
+  {
+   "sym": "AUDCHF",
+   "family": "spread_state",
+   "twin": "AUDCHF.spread_state.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS AUDCHF.spread_state.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "AUS200",
+   "family": "spread_state",
+   "twin": "AUS200.spread_state.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS AUS200.spread_state.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "NZDUSD",
+   "family": "carry",
+   "twin": "NZDUSD.carry.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS NZDUSD.carry.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "AUDCHF",
+   "family": "comex_settlement",
+   "twin": "AUDCHF.comex_settlement.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS AUDCHF.comex_settlement.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "AUDNZD",
+   "family": "comex_settlement",
+   "twin": "AUDNZD.comex_settlement.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS AUDNZD.comex_settlement.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "AUDUSD",
+   "family": "carry",
+   "twin": "AUDUSD.carry.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS AUDUSD.carry.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "AUDUSD",
+   "family": "overnight_gap_decay",
+   "twin": "AUDUSD.overnight_gap_decay.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS AUDUSD.overnight_gap_decay.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered questio"
+  },
+  {
+   "sym": "EURUSD",
+   "family": "range_reversion",
+   "twin": "EURUSD.range_reversion.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS EURUSD.range_reversion.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "EURJPY",
+   "family": "london_close_momentum",
+   "twin": "EURJPY.london_close_momentum.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS EURJPY.london_close_momentum.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered quest"
+  },
+  {
+   "sym": "EURUSD",
+   "family": "spread_state",
+   "twin": "EURUSD.spread_state.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS EURUSD.spread_state.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "AUDUSD",
+   "family": "overnight_drift",
+   "twin": "AUDUSD.overnight_drift.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS AUDUSD.overnight_drift.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "AUDNZD",
+   "family": "mass_screen_clock",
+   "twin": "external.AUDNZD.mass_screen_clock.p=64a8ccd4abab1053",
+   "why": "same family, instrument and chart as external.AUDNZD.mass_screen_clock.p=64a8ccd4abab1053, every parameter inside 10%: a sweep step, not a hypothesis; realised "
+  },
+  {
+   "sym": "EURUSD",
+   "family": "ict_fvg",
+   "twin": "EURUSD.ict_fvg.p=44136fa355b3678a",
+   "why": "exact cell identity: this IS EURUSD.ict_fvg.p=44136fa355b3678a (judged), already in the library. Re-testing it spends a trial on an answered question"
+  },
+  {
+   "sym": "AUDNZD",
+   "family": "mass_screen_clock",
+   "twin": "external.AUDNZD.mass_screen_clock.p=c0a2d1d4f72064c2",
+   "why": "every measurable dimension reads as a twin of external.AUDNZD.mass_screen_clock.p=c0a2d1d4f72064c2 (feature 0.90, semantic 0.92); the twin is NAMED rather than "
+  },
+  {
+   "sym": "AUDNZD",
+   "family": "clock_transition",
+   "twin": "external.AUDNZD.clock_transition.p=39ec47e132030e47",
+   "why": "every measurable dimension reads as a twin of external.AUDNZD.clock_transition.p=39ec47e132030e47 (feature 1.00, semantic 1.00); the twin is NAMED rather than t"
+  }
+ ],
  "rule": "REDUNDANT on every measurable economic dimension, twin named"
 }
