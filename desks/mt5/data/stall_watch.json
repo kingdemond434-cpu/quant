@@ -1,39 +1,38 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "STALLED moat_silver: pid 40964 alive 51m, TREE CPU +3.1s in 31m -- killed; next trigger resumes",
-                    "TASK CENSUS UNMEASURED: MT5-Gauntlet could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-MoatRecorder could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
+                    "STACKED moat_silver: killed duplicate pid 13420 (kept oldest 4144)",
+                    "STACKED moat_silver: killed duplicate pid 25048 (kept oldest 4144)",
+                    "FAILING MT5-MoatSilver: last result -1, but its work is ALREADY RUNNING -- not re-run (a stale result is not an idle task)",
+                    "TASK CENSUS UNMEASURED: MT5-Hourly could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 817.6h old -- delivery is broken, the desk is not idle | unpushed local commits: 4132 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-23T07:41:44.8985499+01:00 SKIP: another state-sync pass held Global\\MT5-StateSync-v1 for the full 2 min; this pass yields",
-                    "FEED LAG: 22 CLOCKED symbol(s) \u003e6h stale: AUDJPY,AUDNZD,AUDUSD,BTCUSD,CADJPY,EURAUD,EURCAD,EURCHF,EURGBP,EURJPY,NAS100,NZDCAD,NZDCHF,NZDJPY,USDCAD,USDCHF,XAGEUR,XAGUSD,XAUAUD,XAUEUR,XAUUSD,XPTUSD",
-                    "FEED LAG fixer: re-selected 22 symbol(s) in MarketWatch"
+                    "FEED LAG: 21 CLOCKED symbol(s) \u003e6h stale: AUDJPY,AUDNZD,AUDUSD,BTCUSD,CADJPY,EURAUD,EURCAD,EURCHF,EURGBP,EURJPY,NZDCAD,NZDCHF,NZDJPY,USDCAD,USDCHF,XAGEUR,XAGUSD,XAUAUD,XAUEUR,XAUUSD,XPTUSD",
+                    "FEED LAG fixer: re-selected 21 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "shadow_cycle.tree2.6072":  {
-                                                  "cpu":  94.21875,
-                                                  "at":  "2026-12-23T08:20:38.1095088+01:00"
-                                              },
-                  "external_gauntlet.tree2.49664":  {
-                                                        "cpu":  1547.859375,
-                                                        "at":  "2026-12-23T08:20:38.1095088+01:00"
-                                                    },
-                  "qquant_gates.tree2.9160":  {
-                                                  "cpu":  176.953125,
-                                                  "at":  "2026-12-23T08:20:38.1095088+01:00"
-                                              },
                   "fail.MT5-MoatSilver":  {
                                               "cpu":  -1,
-                                              "at":  "2026-12-23T08:20:38.1095088+01:00"
-                                          }
+                                              "at":  "2026-12-23T08:50:06.8338790+01:00"
+                                          },
+                  "shadow_cycle.tree2.34968":  {
+                                                   "cpu":  29.6875,
+                                                   "at":  "2026-12-23T08:50:06.8338790+01:00"
+                                               },
+                  "qquant_gates.tree2.9160":  {
+                                                  "cpu":  292.296875,
+                                                  "at":  "2026-12-23T08:50:06.8338790+01:00"
+                                              },
+                  "external_gauntlet.tree2.49664":  {
+                                                        "cpu":  2460.078125,
+                                                        "at":  "2026-12-23T08:50:06.8338790+01:00"
+                                                    }
               },
     "alerts_line":  null,
-    "free_gb":  238.1,
+    "free_gb":  240.1,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  30337,
+                   "free_phys_mb":  20532,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
@@ -44,38 +43,38 @@
                                           "rss_mb":  10374
                                       },
                                       {
-                                          "pid":  33740,
-                                          "name":  "merge_hypotheses.py",
-                                          "commit_mb":  9039,
-                                          "rss_mb":  7896
+                                          "pid":  47976,
+                                          "name":  "alpha_evolution.py",
+                                          "commit_mb":  7912,
+                                          "rss_mb":  2853
                                       },
                                       {
-                                          "pid":  9984,
-                                          "name":  "prop_challenge_allocator.py",
-                                          "commit_mb":  4807,
-                                          "rss_mb":  4666
-                                      },
-                                      {
-                                          "pid":  9768,
-                                          "name":  "python.exe",
-                                          "commit_mb":  3254,
-                                          "rss_mb":  1948
+                                          "pid":  34008,
+                                          "name":  "pf_allocator.py",
+                                          "commit_mb":  3747,
+                                          "rss_mb":  3653
                                       },
                                       {
                                           "pid":  26240,
                                           "name":  "python.exe",
-                                          "commit_mb":  3234,
-                                          "rss_mb":  2020
+                                          "commit_mb":  3600,
+                                          "rss_mb":  2451
                                       },
                                       {
-                                          "pid":  41852,
-                                          "name":  "trajectory_evolution.py",
-                                          "commit_mb":  3085,
-                                          "rss_mb":  102
+                                          "pid":  19128,
+                                          "name":  "merge_hypotheses.py",
+                                          "commit_mb":  3512,
+                                          "rss_mb":  4172
+                                      },
+                                      {
+                                          "pid":  9768,
+                                          "name":  "python.exe",
+                                          "commit_mb":  3440,
+                                          "rss_mb":  2150
                                       }
                                   ],
-                   "free_commit_mb":  93362
+                   "free_commit_mb":  88584
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-23T07:25:34.1091947Z"
+    "checked_at":  "2026-12-23T07:54:04.6080055Z"
 }
