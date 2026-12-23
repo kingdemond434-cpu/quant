@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T01:58:44+00:00",
+ "at": "2026-12-23T02:49:56+00:00",
  "attestation_in_force": {
   "version": "mt5-original-universal-10-v3-reserved-lockbox",
   "fingerprint": "1d037d9fa4c0acca",
@@ -57,7 +57,7 @@
   "clocks": []
  },
  "oldest_pending_since": "2026-12-16T06:10:17+00:00",
- "oldest_pending_age_hours": 163.81,
+ "oldest_pending_age_hours": 164.66,
  "oldest_pending_evidence_at": "2026-09-24T18:32:14+00:00",
  "sealed_patch_applied": true,
  "eta": {
@@ -67,16 +67,16 @@
   "rate": {
    "status": "MEASURED",
    "verdicts_per_hour": 1768.25,
-   "measured_at": "2026-12-23T01:36:17+00:00",
+   "measured_at": "2026-12-23T02:44:09+00:00",
    "backlog": "UNMEASURED",
    "eta_to_drain": {
     "status": "UNMEASURED",
-    "why": "JUDGE_COVERAGE.json: stale: 173.3h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
+    "why": "JUDGE_COVERAGE.json: stale: 174.4h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
     "missing_inputs": [
      "JUDGE_COVERAGE.json",
      "GAUNTLET_BACKPRESSURE.json"
     ],
-    "unmeasured_readings": 151,
+    "unmeasured_readings": 153,
     "unmeasured_since": "2026-12-15T22:28:52+00:00"
    },
    "source": "JUDGING_RATE.json verdicts_per_hour (24h window of the gate ledger)"
