@@ -1,5 +1,5 @@
 {
-  "swept_at": "2026-12-23T11:01:38.937247+00:00",
+  "swept_at": "2026-12-23T11:16:37.839512+00:00",
   "sleeves": {
     "AUDCAD|carry_risk_off_asia@M5#hold_d=5_mode=harvest_risk_symbol=US500_symbol=EURUSD_z_thr=1_0": {
       "n": 0,
@@ -68122,6 +68122,28 @@
       "flag": "ok",
       "shadow_n": 5,
       "shadow_exp_r": 0.5392,
+      "woke_on_shadow": false
+    },
+    "EURCHF|overnight_gap_decay_asia#conditioner=alt-ecb_eurusd_ref-eurusd_ref_pct-gt-0_5_representation=macro#h8a92cbc7617e93fc": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 10,
+      "shadow_exp_r": 0.4401,
+      "woke_on_shadow": false
+    },
+    "EURCHF|overnight_gap_decay_asia#conditioner=alt-ecb_yc_aaa_1y-aaa_1y_pct-gt-0_5_regime=high_vol_representation=macro_session=asia#he9cadfd70d88bfdb": {
+      "n": 0,
+      "exp_r": 0.0,
+      "avg_win_r": 0.0,
+      "avg_loss_r": 0.0,
+      "max_dd_r": 0.0,
+      "flag": "ok",
+      "shadow_n": 34,
+      "shadow_exp_r": 0.5812,
       "woke_on_shadow": false
     },
     "EURCHF|overnight_gap_decay_asia#gap_atr=1_0_session=asia_ttl_bars=64": {
@@ -138363,8 +138385,8 @@
   "hibernate_filter_value": {
     "verdict": "STALE_INPUT",
     "stale_verdict": null,
-    "age_h": 5.6,
-    "input_age_h": 1302.8,
+    "age_h": 5.9,
+    "input_age_h": 1303.1,
     "decisions_last_at": "2026-10-30T04:12:06+00:00",
     "why": "the report is fresh but data/decision_ledger.jsonl (the gateway's decisions) has recorded nothing new; the verdict is old evidence"
   }

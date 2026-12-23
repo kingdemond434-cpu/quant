@@ -16996,16 +16996,80 @@
     "max_dd_r": 0.0,
     "first_entry": null,
     "last_entry": null,
-    "status": "ACTIVE",
+    "status": "PROMOTION CANDIDATE",
     "enrolled_at": "2026-12-22T04:31:55+00:00",
-    "promotion_authority": false,
+    "promotion_authority": true,
     "order_authority": false,
-    "evidence_note": "clock enrolled; forward replay pending",
-    "certificate_test_id": "external.EURCHF.overnight_gap_decay.p=f074ece5b87b02ce",
+    "evidence_note": "0 forward observation(s) since the clock froze; 34 earlier observation(s) retained as HISTORICAL and excluded from every threshold (they predate pre-registration)",
+    "certificate_test_id": "external.EURCHF.overnight_gap_decay.p=9ac2f442f8599153",
     "certificate_test_ids": [
+      "external.EURCHF.overnight_gap_decay.p=9ac2f442f8599153",
       "external.EURCHF.overnight_gap_decay.p=f074ece5b87b02ce"
     ],
-    "forward_start": "2026-12-22T04:48:35.816224+00:00"
+    "forward_start": "2026-12-19T08:28:48+00:00",
+    "spread_basis": "fill_hour_01",
+    "spread_pts_charged": 3.0,
+    "runtime_windows_before": [
+      {
+        "version": "legacy-unfiltered",
+        "summary": {
+          "n": 0,
+          "cum_r": 0.0,
+          "max_dd_r": 0.0,
+          "first_entry": null,
+          "last_entry": null,
+          "forward_start": "2026-12-22T04:48:35.816224+00:00",
+          "status": "ACTIVE"
+        },
+        "legacy_ledger_may_be_shared": true,
+        "archived_ledger": null,
+        "ended_at": "2026-12-19T08:28:48+00:00"
+      }
+    ],
+    "identity": "session-6b08b9bfc3f81de2",
+    "runtime_version": "session-6b08b9bfc3f81de2",
+    "runtime_contract": "contract-d65ab4faccecc78a",
+    "exp_r": 0.0,
+    "days_active": 4,
+    "n_historical": 34,
+    "ledger_append": {
+      "mode": "fresh",
+      "kept": 0,
+      "appended": 34,
+      "drift": 0,
+      "drift_fields": {},
+      "derived_not_recorded": 0,
+      "recorded_not_derived": 0,
+      "unordered": 0
+    },
+    "broker_offset_h": 0.0,
+    "cost_rebased_why": "cost model corrected after the clock froze (2.0->2.0 commission, 1.0->3.0000000000000004 spread per lot; round-trip charge 5.3239->7.4535 in account units). forward_start unchanged; the engine replays, so every observation is repriced at the new cost.",
+    "sleeve_id": "3f52a865cf5e3702f796",
+    "last_attempt_at": "2026-12-23T11:09:23+00:00",
+    "bar_source": "MT5:FusionMarkets-Live",
+    "evidence_venue": "MT5:FusionMarkets-Live",
+    "bar_source_stale": false,
+    "gate_admission": "ORIGINAL_UNIVERSAL_10_PASS",
+    "sum_r2": 0.0,
+    "r_tail": [],
+    "entry_hours": {},
+    "entry_hours_venue": "MT5:FusionMarkets-Live",
+    "forward_t": 0.0,
+    "e_value": "UNMEASURED",
+    "e_crossed_at": null,
+    "e_crossed_stamp": null,
+    "e_n": 0,
+    "e_alpha": 0.01,
+    "e_threshold": 100.0,
+    "e_null": "mean R >= 0 (the sleeve is not losing); growth is evidence it LOSES -- kill-only",
+    "e_kill_supported": false,
+    "e_status": "UNMEASURED: 0/20 trades",
+    "promoted_instant": true,
+    "forward_evidence": {
+      "status": "MEASURED",
+      "at": "2026-12-23T11:09:23+00:00"
+    },
+    "certificate_drift": true
   },
   "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0": {
     "n": 0,
@@ -245259,7 +245323,7 @@
     ],
     "forward_start": "2026-12-22T04:48:35.849333+00:00"
   },
-  "updated_at": "2026-12-23T11:02:59+00:00",
+  "updated_at": "2026-12-23T11:09:23+00:00",
   "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0": {
     "n": 0,
     "cum_r": 0.0,
@@ -390828,27 +390892,30 @@
   },
   "engine_pass": {
     "started_at": "2026-12-23T10:55:51+00:00",
-    "rows_reached": 43,
+    "rows_reached": 44,
     "rows": 8619,
     "complete": false,
+    "budget_s": 600.0,
+    "budget_exhausted": true,
+    "finished_at": "2026-12-23T11:09:23+00:00",
     "profile": {
-      "seconds": 1391.0,
-      "rows_timed": 43,
+      "seconds": 1774.7,
+      "rows_timed": 44,
       "phase_seconds": {
-        "backtest": 7.8,
+        "backtest": 8.4,
         "fetch": 0.9,
         "resolve": 0.1,
-        "signals": 17.9
+        "signals": 33.7
       },
       "phase_calls": {
-        "backtest": 43,
+        "backtest": 44,
         "fetch": 1,
-        "resolve": 43,
-        "signals": 43
+        "resolve": 44,
+        "signals": 44
       },
       "reused": {},
       "family_seconds": {
-        "overnight_gap_decay": 188.9,
+        "overnight_gap_decay": 572.7,
         "formula": 121.4,
         "mass_screen_clock": 32.6,
         "clock_transition": 11.5,
@@ -390856,16 +390923,20 @@
         "monday_gap": 6.6
       },
       "chart_seconds": {
-        "H1": 371.0
+        "H1": 754.7
       },
       "slowest_rows": [
         {
-          "key": "EURCHF.overnight_gap_decay.asia#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_regime=high_vol_representation=macro",
-          "seconds": 118.7
+          "key": "EURCHF.overnight_gap_decay.asia#conditioner=alt:ecb_yc_aaa_1y:aaa_1y_pct:gt:0.5_regime=high_vol_representation=macro_session=asia",
+          "seconds": 317.1
         },
         {
           "key": "EURCHF.overnight_gap_decay.asia#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_representation=macro",
-          "seconds": 70.2
+          "seconds": 136.85
+        },
+        {
+          "key": "EURCHF.overnight_gap_decay.asia#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_regime=high_vol_representation=macro",
+          "seconds": 118.7
         },
         {
           "key": "EURCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_session=asia_stop_atr=2.5_thr=0.0_weekday=4",
@@ -390914,10 +390985,6 @@
         {
           "key": "EURCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=4",
           "seconds": 5.78
-        },
-        {
-          "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-          "seconds": 5.74
         }
       ]
     }
