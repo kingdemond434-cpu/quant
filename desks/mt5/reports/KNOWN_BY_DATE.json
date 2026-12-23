@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22T16:34:06+00:00",
+ "generated_utc": "2026-12-23T16:48:22+00:00",
  "trees": [
   "desks/mt5/research",
   "desks/mt5/mt5desk",
@@ -30,7 +30,7 @@
   "wgc_goldhub",
   "xauusd_scalp_bars"
  ],
- "readers": 83,
+ "readers": 88,
  "routed": {
   "desks/mt5/research/alt_proxies.py": [
    "gdelt",
@@ -42,6 +42,9 @@
   ],
   "desks/mt5/research/data_acquisition_scientist.py": [
    "shfe_gold"
+  ],
+  "desks/mt5/research/deep_forest_miner.py": [
+   "gdelt"
   ],
   "desks/mt5/research/dislocation_lab.py": [
    "cot"
@@ -130,8 +133,14 @@
    "desks/mt5/research/asia_parser.py": [
     "sge_benchmark"
    ],
+   "desks/mt5/research/asia_physical.py": [
+    "shfe_gold"
+   ],
    "desks/mt5/research/asia_plane.py": [
     "sge_benchmark"
+   ],
+   "desks/mt5/research/axis_ingest.py": [
+    "shfe_gold"
    ],
    "desks/mt5/research/countries/ar/pack.py": [
     "cot"
@@ -388,13 +397,20 @@
   },
   "undeclared": {
    "desks/mt5/research/instrument_coverage.py": [
+    "gdelt",
     "shfe_gold"
    ],
    "desks/mt5/research/labs/scientists.py": [
     "fred_macro"
    ],
+   "desks/mt5/research/method_rings.py": [
+    "cot_fx"
+   ],
    "desks/mt5/research/science_labs.py": [
     "fred_macro"
+   ],
+   "desks/mt5/research/shfe_curve_axis.py": [
+    "shfe_gold"
    ],
    "libs/research/holdout_seal.py": [
     "cot_fx"
@@ -405,14 +421,14 @@
   ]
  },
  "accounting": {
-  "readers": 83,
-  "joining": 22,
-  "joining_routed": 22,
-  "no_join_routed_in_code": 42,
+  "readers": 88,
+  "joining": 23,
+  "joining_routed": 23,
+  "no_join_routed_in_code": 44,
   "no_join_declared": 15,
-  "undeclared": 4,
+  "undeclared": 6,
   "offenders": 0,
-  "routed_or_declared": 79
+  "routed_or_declared": 82
  },
  "floor": [],
  "arrived": [],

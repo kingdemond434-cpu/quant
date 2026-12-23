@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T14:57:31+00:00",
+ "generated_utc": "2026-12-23T16:47:24+00:00",
  "idea_queue_row": 199,
  "report_only": true,
  "e8_risk_per_leg": 0.006,
@@ -59,7 +59,7 @@
  "variants": {
   "base": {
    "days": 1871,
-   "mean_day_r": 0.0752,
+   "mean_day_r": 0.0748,
    "worst_day_r": -1.001,
    "worst_intraday_r": -1.001,
    "same_day_daily_breach": {
@@ -195,9 +195,9 @@
     },
     {
      "ftmo_risk": 0.011,
-     "p_ftmo_fail": 0.0395,
+     "p_ftmo_fail": 0.0398,
      "p_both_fail": 0.0003,
-     "p_either_fail": 0.0395,
+     "p_either_fail": 0.0398,
      "p_both_daily_same_day": 0.0
     },
     {
@@ -209,16 +209,16 @@
     },
     {
      "ftmo_risk": 0.013,
-     "p_ftmo_fail": 0.0742,
+     "p_ftmo_fail": 0.0747,
      "p_both_fail": 0.0003,
-     "p_either_fail": 0.0742,
+     "p_either_fail": 0.0747,
      "p_both_daily_same_day": 0.0
     },
     {
      "ftmo_risk": 0.014,
-     "p_ftmo_fail": 0.0975,
+     "p_ftmo_fail": 0.0978,
      "p_both_fail": 0.0003,
-     "p_either_fail": 0.0975,
+     "p_either_fail": 0.0978,
      "p_both_daily_same_day": 0.0
     },
     {
@@ -252,7 +252,7 @@
   },
   "slip_tail": {
    "days": 1871,
-   "mean_day_r": -0.3917,
+   "mean_day_r": -0.3924,
    "worst_day_r": -3.389,
    "worst_intraday_r": -3.389,
    "same_day_daily_breach": {
@@ -309,22 +309,22 @@
    },
    "paths": {
     "21": {
-     "p_e8_fail": 0.156,
-     "p_ftmo_fail": 0.43225,
-     "p_both_fail": 0.156,
-     "p_either_fail": 0.43225,
+     "p_e8_fail": 0.15625,
+     "p_ftmo_fail": 0.4335,
+     "p_both_fail": 0.15625,
+     "p_either_fail": 0.4335,
      "p_both_daily_same_day": 0.0,
-     "p_both_given_either": 0.3609022556390977,
+     "p_both_given_either": 0.3604382929642445,
      "paths": 4000,
      "horizon_days": 21
     },
     "30": {
-     "p_e8_fail": 0.33575,
-     "p_ftmo_fail": 0.622,
-     "p_both_fail": 0.33575,
-     "p_either_fail": 0.622,
+     "p_e8_fail": 0.3365,
+     "p_ftmo_fail": 0.6225,
+     "p_both_fail": 0.3365,
+     "p_either_fail": 0.6225,
      "p_both_daily_same_day": 0.0,
-     "p_both_given_either": 0.5397909967845659,
+     "p_both_given_either": 0.5405622489959839,
      "paths": 4000,
      "horizon_days": 30
     }
@@ -334,91 +334,91 @@
      "ftmo_risk": 0.003,
      "p_ftmo_fail": 0.0103,
      "p_both_fail": 0.0103,
-     "p_either_fail": 0.3357,
+     "p_either_fail": 0.3365,
      "p_both_daily_same_day": 0.0
     },
     {
      "ftmo_risk": 0.004,
      "p_ftmo_fail": 0.075,
      "p_both_fail": 0.075,
-     "p_either_fail": 0.3357,
+     "p_either_fail": 0.3365,
      "p_both_daily_same_day": 0.0
     },
     {
      "ftmo_risk": 0.005,
-     "p_ftmo_fail": 0.2055,
-     "p_both_fail": 0.2055,
-     "p_either_fail": 0.3357,
+     "p_ftmo_fail": 0.2057,
+     "p_both_fail": 0.2057,
+     "p_either_fail": 0.3365,
      "p_both_daily_same_day": 0.0
     },
     {
      "ftmo_risk": 0.006,
-     "p_ftmo_fail": 0.3357,
-     "p_both_fail": 0.3357,
-     "p_either_fail": 0.3357,
+     "p_ftmo_fail": 0.3365,
+     "p_both_fail": 0.3365,
+     "p_either_fail": 0.3365,
      "p_both_daily_same_day": 0.0
     },
     {
      "ftmo_risk": 0.007,
-     "p_ftmo_fail": 0.4417,
-     "p_both_fail": 0.3357,
-     "p_either_fail": 0.4417,
+     "p_ftmo_fail": 0.4432,
+     "p_both_fail": 0.3365,
+     "p_either_fail": 0.4432,
      "p_both_daily_same_day": 0.0
     },
     {
      "ftmo_risk": 0.008,
-     "p_ftmo_fail": 0.5425,
-     "p_both_fail": 0.3357,
-     "p_either_fail": 0.5425,
+     "p_ftmo_fail": 0.545,
+     "p_both_fail": 0.3365,
+     "p_either_fail": 0.545,
      "p_both_daily_same_day": 0.0
     },
     {
      "ftmo_risk": 0.009,
-     "p_ftmo_fail": 0.622,
-     "p_both_fail": 0.3357,
-     "p_either_fail": 0.622,
+     "p_ftmo_fail": 0.6225,
+     "p_both_fail": 0.3365,
+     "p_either_fail": 0.6225,
      "p_both_daily_same_day": 0.0
     },
     {
      "ftmo_risk": 0.01,
-     "p_ftmo_fail": 0.6785,
-     "p_both_fail": 0.3357,
-     "p_either_fail": 0.6785,
+     "p_ftmo_fail": 0.6787,
+     "p_both_fail": 0.3365,
+     "p_either_fail": 0.6787,
      "p_both_daily_same_day": 0.0
     },
     {
      "ftmo_risk": 0.011,
-     "p_ftmo_fail": 0.7125,
-     "p_both_fail": 0.3352,
-     "p_either_fail": 0.713,
+     "p_ftmo_fail": 0.7135,
+     "p_both_fail": 0.336,
+     "p_either_fail": 0.714,
      "p_both_daily_same_day": 0.0
     },
     {
      "ftmo_risk": 0.012,
-     "p_ftmo_fail": 0.7438,
-     "p_both_fail": 0.3347,
-     "p_either_fail": 0.7448,
+     "p_ftmo_fail": 0.745,
+     "p_both_fail": 0.3355,
+     "p_either_fail": 0.746,
      "p_both_daily_same_day": 0.0
     },
     {
      "ftmo_risk": 0.013,
-     "p_ftmo_fail": 0.7725,
-     "p_both_fail": 0.3337,
-     "p_either_fail": 0.7745,
+     "p_ftmo_fail": 0.7735,
+     "p_both_fail": 0.3345,
+     "p_either_fail": 0.7755,
      "p_both_daily_same_day": 0.0
     },
     {
      "ftmo_risk": 0.014,
-     "p_ftmo_fail": 0.7925,
-     "p_both_fail": 0.3332,
-     "p_either_fail": 0.795,
+     "p_ftmo_fail": 0.7937,
+     "p_both_fail": 0.334,
+     "p_either_fail": 0.7963,
      "p_both_daily_same_day": 0.0
     },
     {
      "ftmo_risk": 0.015,
-     "p_ftmo_fail": 0.8075,
-     "p_both_fail": 0.333,
-     "p_either_fail": 0.8103,
+     "p_ftmo_fail": 0.8085,
+     "p_both_fail": 0.3337,
+     "p_either_fail": 0.8113,
      "p_both_daily_same_day": 0.0
     }
    ],
@@ -431,9 +431,9 @@
     "ftmo_risk": 0.009,
     "row": {
      "ftmo_risk": 0.009,
-     "p_ftmo_fail": 0.622,
-     "p_both_fail": 0.3357,
-     "p_either_fail": 0.622,
+     "p_ftmo_fail": 0.6225,
+     "p_both_fail": 0.3365,
+     "p_either_fail": 0.6225,
      "p_both_daily_same_day": 0.0
     },
     "within_target": {
@@ -445,7 +445,7 @@
   },
   "oco_fail": {
    "days": 1871,
-   "mean_day_r": -0.555,
+   "mean_day_r": -0.5557,
    "worst_day_r": -6.54,
    "worst_intraday_r": -6.54,
    "same_day_daily_breach": {
@@ -503,21 +503,21 @@
    "paths": {
     "21": {
      "p_e8_fail": 0.7385,
-     "p_ftmo_fail": 0.63275,
-     "p_both_fail": 0.58725,
-     "p_either_fail": 0.784,
+     "p_ftmo_fail": 0.6335,
+     "p_both_fail": 0.5875,
+     "p_either_fail": 0.7845,
      "p_both_daily_same_day": 0.15425,
-     "p_both_given_either": 0.7490433673469388,
+     "p_both_given_either": 0.7488846398980242,
      "paths": 4000,
      "horizon_days": 21
     },
     "30": {
      "p_e8_fail": 0.8525,
-     "p_ftmo_fail": 0.796,
-     "p_both_fail": 0.75725,
+     "p_ftmo_fail": 0.79675,
+     "p_both_fail": 0.758,
      "p_either_fail": 0.89125,
-     "p_both_daily_same_day": 0.17525,
-     "p_both_given_either": 0.8496493688639551,
+     "p_both_daily_same_day": 0.175,
+     "p_both_given_either": 0.8504908835904629,
      "paths": 4000,
      "horizon_days": 30
     }
@@ -532,8 +532,8 @@
     },
     {
      "ftmo_risk": 0.004,
-     "p_ftmo_fail": 0.2365,
-     "p_both_fail": 0.2365,
+     "p_ftmo_fail": 0.238,
+     "p_both_fail": 0.238,
      "p_either_fail": 0.8525,
      "p_both_daily_same_day": 0.0
     },
@@ -546,31 +546,31 @@
     },
     {
      "ftmo_risk": 0.006,
-     "p_ftmo_fail": 0.5433,
-     "p_both_fail": 0.5433,
+     "p_ftmo_fail": 0.5443,
+     "p_both_fail": 0.5443,
      "p_either_fail": 0.8525,
      "p_both_daily_same_day": 0.0
     },
     {
      "ftmo_risk": 0.007,
-     "p_ftmo_fail": 0.6408,
-     "p_both_fail": 0.6278,
-     "p_either_fail": 0.8655,
+     "p_ftmo_fail": 0.6418,
+     "p_both_fail": 0.6285,
+     "p_either_fail": 0.8658,
      "p_both_daily_same_day": 0.0
     },
     {
      "ftmo_risk": 0.008,
-     "p_ftmo_fail": 0.7183,
+     "p_ftmo_fail": 0.719,
      "p_both_fail": 0.6927,
-     "p_either_fail": 0.878,
+     "p_either_fail": 0.8788,
      "p_both_daily_same_day": 0.019
     },
     {
      "ftmo_risk": 0.009,
-     "p_ftmo_fail": 0.796,
-     "p_both_fail": 0.7572,
+     "p_ftmo_fail": 0.7967,
+     "p_both_fail": 0.758,
      "p_either_fail": 0.8912,
-     "p_both_daily_same_day": 0.1752
+     "p_both_daily_same_day": 0.175
     },
     {
      "ftmo_risk": 0.01,
@@ -581,38 +581,38 @@
     },
     {
      "ftmo_risk": 0.011,
-     "p_ftmo_fail": 0.8895,
+     "p_ftmo_fail": 0.8898,
      "p_both_fail": 0.8315,
-     "p_either_fail": 0.9105,
-     "p_both_daily_same_day": 0.597
+     "p_either_fail": 0.9107,
+     "p_both_daily_same_day": 0.5968
     },
     {
      "ftmo_risk": 0.012,
      "p_ftmo_fail": 0.8972,
      "p_both_fail": 0.8335,
      "p_either_fail": 0.9163,
-     "p_both_daily_same_day": 0.673
+     "p_both_daily_same_day": 0.6725
     },
     {
      "ftmo_risk": 0.013,
-     "p_ftmo_fail": 0.9018,
-     "p_both_fail": 0.8245,
-     "p_either_fail": 0.9297,
-     "p_both_daily_same_day": 0.6158
+     "p_ftmo_fail": 0.9022,
+     "p_both_fail": 0.8247,
+     "p_either_fail": 0.93,
+     "p_both_daily_same_day": 0.6155
     },
     {
      "ftmo_risk": 0.014,
-     "p_ftmo_fail": 0.9052,
-     "p_both_fail": 0.819,
-     "p_either_fail": 0.9387,
-     "p_both_daily_same_day": 0.5665
+     "p_ftmo_fail": 0.9058,
+     "p_both_fail": 0.8193,
+     "p_either_fail": 0.939,
+     "p_both_daily_same_day": 0.5667
     },
     {
      "ftmo_risk": 0.015,
      "p_ftmo_fail": 0.913,
      "p_both_fail": 0.8135,
      "p_either_fail": 0.952,
-     "p_both_daily_same_day": 0.503
+     "p_both_daily_same_day": 0.5028
     }
    ],
    "ftmo_pick_by_target": {
@@ -624,10 +624,10 @@
     "ftmo_risk": 0.009,
     "row": {
      "ftmo_risk": 0.009,
-     "p_ftmo_fail": 0.796,
-     "p_both_fail": 0.7572,
+     "p_ftmo_fail": 0.7967,
+     "p_both_fail": 0.758,
      "p_either_fail": 0.8912,
-     "p_both_daily_same_day": 0.1752
+     "p_both_daily_same_day": 0.175
     },
     "within_target": {
      "0.01": false,
