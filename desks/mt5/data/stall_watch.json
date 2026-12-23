@@ -1,15 +1,10 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "STACKED moat_silver: killed duplicate pid 48272 (kept oldest 14000)",
-                    "STACKED moat_silver: killed duplicate pid 43704 (kept oldest 14000)",
-                    "STACKED moat_silver: killed duplicate pid 18028 (kept oldest 14000)",
-                    "FAILING MT5-Hourly: last result -2147020576, but its work is ALREADY RUNNING -- not re-run (a stale result is not an idle task)",
+                    "STACKED moat_silver: killed duplicate pid 18296 (kept oldest 14000)",
+                    "STACKED moat_silver: killed duplicate pid 18724 (kept oldest 14000)",
+                    "STACKED moat_silver: killed duplicate pid 35448 (kept oldest 14000)",
                     "FAILING MT5-MoatSilver: last result -1, but its work is ALREADY RUNNING -- not re-run (a stale result is not an idle task)",
-                    "DISABLED MT5-UniversalGate: re-enabled",
-                    "DISABLED MT5-QQuantGatesCertify: re-enabled",
-                    "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-Universe could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
@@ -17,74 +12,78 @@
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "moat_silver.tree2.14000":  {
-                                                  "cpu":  2208.328125,
-                                                  "at":  "2026-12-23T18:58:28.3052375+01:00"
-                                              },
-                  "external_gauntlet.tree2.29648":  {
-                                                        "cpu":  17.765625,
-                                                        "at":  "2026-12-23T18:58:28.3052375+01:00"
-                                                    },
                   "fail.MT5-MoatSilver":  {
                                               "cpu":  -1,
-                                              "at":  "2026-12-23T18:58:28.3052375+01:00"
+                                              "at":  "2026-12-23T19:29:33.6367086+01:00"
                                           },
-                  "shadow_cycle.tree2.48444":  {
-                                                   "cpu":  30.40625,
-                                                   "at":  "2026-12-23T18:58:28.3052375+01:00"
+                  "moat_silver.tree2.14000":  {
+                                                  "cpu":  2577.140625,
+                                                  "at":  "2026-12-23T19:29:33.6367086+01:00"
+                                              },
+                  "external_gauntlet.tree2.48984":  {
+                                                        "cpu":  524.59375,
+                                                        "at":  "2026-12-23T19:29:33.6367086+01:00"
+                                                    },
+                  "qquant_gates.tree2.50008":  {
+                                                   "cpu":  186.078125,
+                                                   "at":  "2026-12-23T19:29:33.6367086+01:00"
                                                },
-                  "fail.MT5-Hourly":  {
-                                          "cpu":  -2147020576,
-                                          "at":  "2026-12-23T18:58:28.3052375+01:00"
-                                      }
+                  "shadow_cycle.tree2.48444":  {
+                                                   "cpu":  65.28125,
+                                                   "at":  "2026-12-23T19:29:33.6367086+01:00"
+                                               },
+                  "orthogonal_sweep.tree2.45932":  {
+                                                       "cpu":  2.171875,
+                                                       "at":  "2026-12-23T19:29:33.6367086+01:00"
+                                                   }
               },
     "alerts_line":  null,
-    "free_gb":  196.5,
+    "free_gb":  193.5,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  39287,
+                   "free_phys_mb":  38989,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
                                           "pid":  39624,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  11509,
-                                          "rss_mb":  10423
+                                          "commit_mb":  11512,
+                                          "rss_mb":  10426
                                       },
                                       {
-                                          "pid":  1600,
-                                          "name":  "terminal64.exe",
-                                          "commit_mb":  3063,
-                                          "rss_mb":  1530
-                                      },
-                                      {
-                                          "pid":  39284,
-                                          "name":  "tier_s.py",
-                                          "commit_mb":  2847,
-                                          "rss_mb":  2816
-                                      },
-                                      {
-                                          "pid":  9848,
+                                          "pid":  1940,
                                           "name":  "python.exe",
-                                          "commit_mb":  2822,
-                                          "rss_mb":  1492
+                                          "commit_mb":  3012,
+                                          "rss_mb":  1743
                                       },
                                       {
-                                          "pid":  29436,
+                                          "pid":  49144,
                                           "name":  "python.exe",
-                                          "commit_mb":  2802,
-                                          "rss_mb":  1566
+                                          "commit_mb":  2935,
+                                          "rss_mb":  1742
                                       },
                                       {
-                                          "pid":  34340,
-                                          "name":  "limit_study.py",
-                                          "commit_mb":  2798,
-                                          "rss_mb":  1320
+                                          "pid":  35048,
+                                          "name":  "warm_gauntlet_cache.py",
+                                          "commit_mb":  2760,
+                                          "rss_mb":  1695
+                                      },
+                                      {
+                                          "pid":  5244,
+                                          "name":  "cst.py",
+                                          "commit_mb":  2757,
+                                          "rss_mb":  1925
+                                      },
+                                      {
+                                          "pid":  36084,
+                                          "name":  "python.exe",
+                                          "commit_mb":  2748,
+                                          "rss_mb":  1414
                                       }
                                   ],
-                   "free_commit_mb":  133982
+                   "free_commit_mb":  123240
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-23T18:00:57.1213757Z"
+    "checked_at":  "2026-12-23T18:32:56.4109680Z"
 }

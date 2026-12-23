@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:44:53+00:00",
+  "updated_at": "2026-12-23T18:05:22+00:00",
   "certificate_lookup_error": null,
   "shadow_start": "2026-08-22T18:00:00+00:00",
   "source": {
@@ -202,14 +202,14 @@
       "days": 123,
       "ledger_append": {
         "mode": "append",
-        "kept": 1150,
-        "appended": 1,
-        "drift": 1139,
+        "kept": 1151,
+        "appended": 0,
+        "drift": 1140,
         "drift_fields": {
-          "r": 1139,
+          "r": 1140,
           "closed_at": 34,
-          "depth": 4,
-          "risk_allocated_r": 4
+          "risk_allocated_r": 4,
+          "depth": 4
         },
         "derived_not_recorded": 0,
         "recorded_not_derived": 0,
@@ -217,7 +217,7 @@
       },
       "days_active": 123,
       "forward_empty_reason": "",
-      "expectancy_r": 0.004364377910898215,
+      "expectancy_r": 0.00436437791089821,
       "max_drawdown_r": -11.520521181084487,
       "forward_verdict": {
         "n_eff": 1151.0,
@@ -232,7 +232,7 @@
         "e_kill_supported": false,
         "e_status": "MEASURED"
       },
-      "forward_t": 0.36946507531584993,
+      "forward_t": 0.3694650753158495,
       "certificate": "forward_clock (no ten-gate certificate for this cell yet; scripts/scalp_gauntlet.py judges it daily -> reports/SCALP_GAUNTLET.json)",
       "last_source_bar": "2026-12-23T19:15:00+00:00",
       "matured": true,
