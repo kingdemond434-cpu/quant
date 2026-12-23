@@ -1,77 +1,71 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "STACKED moat_silver: killed duplicate pid 12308 (kept oldest 14000)",
+                    "STACKED moat_silver: killed duplicate pid 26180 (kept oldest 14000)",
+                    "STACKED moat_silver: killed duplicate pid 45864 (kept oldest 14000)",
+                    "STACKED moat_silver: killed duplicate pid 22724 (kept oldest 14000)",
                     "DISABLED MT5-UniversalGate: re-enabled",
                     "DISABLED MT5-QQuantGatesCertify: re-enabled",
-                    "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
-                    "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 827.2h old -- delivery is broken, the desk is not idle | unpushed local commits: 4197 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-23T17:21:09.7804663+01:00 ABORT: box state was not handed to the forge state stage this pass; the next slot retries"
+                    "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 827.5h old -- delivery is broken, the desk is not idle | unpushed local commits: 4205 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-23T17:39:32.6163348+01:00 SKIP: another state-sync pass held Global\\MT5-StateSync-v1 for the full 2 min; this pass yields"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
+                  "fail.MT5-MoatSilver":  {
+                                              "cpu":  -1,
+                                              "at":  "2026-12-23T17:59:27.9186292+01:00"
+                                          },
                   "moat_silver.tree2.14000":  {
-                                                  "cpu":  155.8125,
-                                                  "at":  "2026-12-23T17:27:55.4544372+01:00"
-                                              },
-                  "fail.MT5-Shadow":  {
-                                          "cpu":  3,
-                                          "at":  "2026-12-23T17:27:55.4544372+01:00"
-                                      },
-                  "fail.MT5-Hourly":  {
-                                          "cpu":  3,
-                                          "at":  "2026-12-23T17:27:55.4544372+01:00"
-                                      }
+                                                  "cpu":  836.046875,
+                                                  "at":  "2026-12-23T17:59:27.9186292+01:00"
+                                              }
               },
     "alerts_line":  null,
-    "free_gb":  195.5,
+    "free_gb":  193.4,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  41424,
+                   "free_phys_mb":  34686,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
                                           "pid":  39624,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  10127,
-                                          "rss_mb":  9045
+                                          "commit_mb":  13698,
+                                          "rss_mb":  12605
                                       },
                                       {
                                           "pid":  35884,
                                           "name":  "exit_accounts.py",
                                           "commit_mb":  5400,
-                                          "rss_mb":  365
+                                          "rss_mb":  1005
                                       },
                                       {
-                                          "pid":  19096,
-                                          "name":  "python.exe",
-                                          "commit_mb":  3645,
-                                          "rss_mb":  2414
+                                          "pid":  12460,
+                                          "name":  "prop_challenge_allocator.py",
+                                          "commit_mb":  4365,
+                                          "rss_mb":  4274
                                       },
                                       {
-                                          "pid":  4620,
+                                          "pid":  34340,
+                                          "name":  "limit_study.py",
+                                          "commit_mb":  3458,
+                                          "rss_mb":  1961
+                                      },
+                                      {
+                                          "pid":  8052,
                                           "name":  "kelly_survival.py",
-                                          "commit_mb":  3515,
-                                          "rss_mb":  2341
+                                          "commit_mb":  3162,
+                                          "rss_mb":  2046
                                       },
                                       {
-                                          "pid":  34156,
-                                          "name":  "python.exe",
-                                          "commit_mb":  3150,
-                                          "rss_mb":  1881
-                                      },
-                                      {
-                                          "pid":  41444,
-                                          "name":  "python.exe",
-                                          "commit_mb":  3018,
-                                          "rss_mb":  1831
+                                          "pid":  1908,
+                                          "name":  "abm.py",
+                                          "commit_mb":  3008,
+                                          "rss_mb":  2440
                                       }
                                   ],
-                   "free_commit_mb":  139747
+                   "free_commit_mb":  147629
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-23T16:30:30.3216393Z"
+    "checked_at":  "2026-12-23T17:04:34.8373924Z"
 }

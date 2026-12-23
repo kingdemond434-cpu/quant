@@ -1,21 +1,21 @@
 {
- "at": "2026-12-23T14:46:48+00:00",
+ "at": "2026-12-23T17:03:28+00:00",
  "status": "MEASURED",
  "box": {
   "cores": 18,
   "market_closed": false,
   "source": "GlobalMemoryStatusEx",
   "total_phys_mb": 98297,
-  "free_phys_mb": 47004,
+  "free_phys_mb": 29777,
   "commit_limit_mb": 262137,
-  "commit_free_mb": 154816,
+  "commit_free_mb": 133276,
   "cpu_source": "psutil",
-  "busy_other_cores": 13.67,
-  "busy_judge_cores": 3.68,
+  "busy_other_cores": 16.23,
+  "busy_judge_cores": 1.03,
   "cpu_sample_s": 1.0,
   "terminal_running": true,
   "gateway_running": true,
-  "n_python": 162,
+  "n_python": 160,
   "terminal_source": "psutil",
   "is_judging_box": true
  },
@@ -40,21 +40,21 @@
   "judge_env_status": "MEASURED",
   "judge_env_reach_rate": 0.45,
   "judge_env_passes_closed": 60,
-  "judge_env_commit_headroom_gb": 122.12,
+  "judge_env_commit_headroom_gb": 151.52,
   "judge_env_commit_ceiling_touched": false,
   "judge_env_torn_frames": 0,
   "judge_env_source": "GAUNTLET_PASSES.json",
   "source_at": "2026-12-23T01:04:06.416410+00:00",
-  "source_age_seconds": 49298.827104,
+  "source_age_seconds": 57526.42434,
   "file_at": "2026-12-23T01:10:55+00:00",
-  "file_age_seconds": 48890.243544,
+  "file_age_seconds": 57117.840919,
   "why": "backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
   "alarm": {
    "code": "BACKPRESSURE_STALE",
    "severity": "ALARM",
    "owner": "desks/mt5/research/gauntlet_backpressure.py",
-   "file_age_seconds": 48890.243544,
-   "sweep_age_seconds": 49298.827104,
+   "file_age_seconds": 57117.840919,
+   "sweep_age_seconds": 57526.42434,
    "max_age_seconds": 21600,
    "queue_reads": "UNMEASURED",
    "why": "the backpressure file itself has not been republished inside 6h: its producer is not running or not finishing"
@@ -71,7 +71,7 @@
   "shards_why": "the judge's fail-closed SHARD_PROTOCOL=2 partitions cell-local work across the measured worker allocation and computes program-level gates once on the union",
   "limiting_resource": "cores",
   "stood_down": false,
-  "why": "cores 15 (reserved 3), memory 30, commit 100 at 768MB a worker; the binding one is cores",
+  "why": "cores 15 (reserved 3), memory 19, commit 86 at 768MB a worker; the binding one is cores",
   "baseline": {
    "workers": 10,
    "memory_budget_mb": 8192.0,
@@ -98,7 +98,8 @@
     "2026-12-23T01:11:04+00:00",
     "2026-12-23T05:19:11+00:00",
     "2026-12-23T10:47:36+00:00",
-    "2026-12-23T13:58:47+00:00"
+    "2026-12-23T13:58:47+00:00",
+    "2026-12-23T16:02:21+00:00"
    ],
    "baseline_vph": 253.102,
    "hold_left": 1,
@@ -107,14 +108,14 @@
    "state_written": true
   },
   "fresh_budget_s": 8111.699999999999,
-  "fresh_budget_why": "task execution is unlimited; build step: measuring 8112s, 4 of 2 whole sweeps over 17.2 h",
+  "fresh_budget_why": "task execution is unlimited; build step: measuring 8112s, 5 of 2 whole sweeps over 19.3 h",
   "e10_build_cap": {
    "window_s": 43200.0,
-   "overhead_s": 6288.4,
-   "cap_s": 36911.6,
+   "overhead_s": 5833.6,
+   "cap_s": 37366.4,
    "phases": {
     "plan": {
-     "s": 3764.7,
+     "s": 3554.3,
      "basis": "median of 5 measured"
     },
     "plan_handoff": {
@@ -122,30 +123,30 @@
      "basis": "median of 5 measured"
     },
     "collect_and_cut": {
-     "s": 141.7,
+     "s": 148.5,
      "basis": "median of 5 measured"
     },
     "rule_shards": {
-     "s": 415.6,
+     "s": 556.6,
      "basis": "median of 5 measured"
     },
     "merge_and_publish": {
-     "s": 1637.4,
+     "s": 1245.2,
      "basis": "median of 5 measured"
     }
    },
    "floored": false
   },
   "task_time_limit_s": 0.0,
-  "task_time_limit_basis": "previous_pass (re-read in the apply phase)"
+  "task_time_limit_basis": "schtasks"
  },
  "floor": {
-  "at": "2026-12-23T14:46:47+00:00",
+  "at": "2026-12-23T17:03:28+00:00",
   "status": "BELOW",
   "floor_first_verdicts_per_day": 100000,
-  "first_verdicts_last_24h": 43780,
-  "gap_per_day": 56220,
-  "share_of_floor": 0.4378,
+  "first_verdicts_last_24h": 57957,
+  "gap_per_day": 42043,
+  "share_of_floor": 0.5796,
   "streak_met_days": 0,
   "ratchet_after_days": 7,
   "ratchet_factor": 1.25,
@@ -224,8 +225,8 @@
    "code": "BACKPRESSURE_STALE",
    "severity": "ALARM",
    "owner": "desks/mt5/research/gauntlet_backpressure.py",
-   "file_age_seconds": 48890.243544,
-   "sweep_age_seconds": 49298.827104,
+   "file_age_seconds": 57117.840919,
+   "sweep_age_seconds": 57526.42434,
    "max_age_seconds": 21600,
    "queue_reads": "UNMEASURED",
    "why": "the backpressure file itself has not been republished inside 6h: its producer is not running or not finishing"
@@ -233,114 +234,114 @@
  ],
  "rule": "throughput is raised from OUTSIDE the sealed gauntlet, never by editing it; the plan is floored at the sealed baseline so this organ can never throttle the judge; the live terminal always wins and standing down means returning to that baseline, not below it",
  "rate": {
-  "at": "2026-12-23T14:45:45+00:00",
+  "at": "2026-12-23T17:02:52+00:00",
   "status": "MEASURED",
   "verdicts": {
    "status": "MEASURED",
-   "rows_total": 3371668,
+   "rows_total": 3398990,
    "rows_unstamped": 0,
-   "last_verdict_at": "2026-12-23T13:50:26+00:00",
+   "last_verdict_at": "2026-12-23T15:53:41+00:00",
    "counts": {
-    "1h": 1285,
-    "24h": 108360,
-    "7d": 324923,
-    "build_step_lo": 91474,
+    "1h": 0,
+    "24h": 133747,
+    "7d": 351010,
+    "build_step_lo": 118796,
     "build_step_hi": 0
    },
    "count_basis": "changed verdict events; unchanged retests do not append",
    "first_terminal_counts": {
-    "1h": 1080,
-    "24h": 43780,
-    "7d": 105980,
-    "build_step_lo": 37525,
+    "1h": 0,
+    "24h": 57957,
+    "7d": 121117,
+    "build_step_lo": 53045,
     "build_step_hi": 0
    },
-   "first_terminal_cells": 1433558,
+   "first_terminal_cells": 1449078,
    "first_terminal_per_hour": {
-    "1h": 1080.0,
-    "24h": 1824.167,
-    "7d": 630.833
+    "1h": 0.0,
+    "24h": 2414.875,
+    "7d": 720.935
    },
    "per_hour": {
-    "1h": 1285.0,
-    "24h": 4515.0,
-    "7d": 1934.065
+    "1h": 0.0,
+    "24h": 5572.792,
+    "7d": 2089.345
    },
-   "resumed_from_row": 3345049,
+   "resumed_from_row": 3371668,
    "checkpoint": "saved",
    "classes": {
     "status": "MEASURED",
     "tail_bytes": 201326592,
-    "oldest_row_read": "2026-12-13T23:58:21+00:00",
+    "oldest_row_read": "2026-12-14T07:14:48+00:00",
     "windows": {
      "24h": {
       "status": "MEASURED",
-      "rows": 108360,
+      "rows": 133747,
       "by_class": {
-       "blocked": 63549,
-       "screened": 41551,
-       "backtested": 3009,
-       "validated": 251
+       "blocked": 74731,
+       "screened": 53728,
+       "backtested": 5001,
+       "validated": 287
       },
       "per_hour": {
-       "blocked": 2647.9,
-       "screened": 1731.3,
-       "backtested": 125.4,
-       "validated": 10.5
+       "blocked": 3113.8,
+       "screened": 2238.7,
+       "backtested": 208.4,
+       "validated": 12.0
       },
-      "verdicts_per_hour": 1867.1,
-      "fully_backtested_per_hour": 135.8,
-      "blocked_share_of_rows": 0.5865,
+      "verdicts_per_hour": 2459.0,
+      "fully_backtested_per_hour": 220.3,
+      "blocked_share_of_rows": 0.5587,
       "by_gate": {
-       "screened:in_sample_screen": 41551,
-       "blocked:no_signals": 30406,
-       "blocked:short_history_after_cut": 15072,
-       "blocked:too_rare": 9430,
-       "blocked:lockbox_consumed_history": 6999,
-       "backtested:deflated_sharpe": 2788,
-       "blocked:no_trades": 1188,
-       "blocked:signals_no_trades": 454,
-       "validated:PASSED": 251,
-       "backtested:lockbox": 101,
-       "backtested:cpcv": 56,
+       "screened:in_sample_screen": 53728,
+       "blocked:no_signals": 32807,
+       "blocked:short_history_after_cut": 18141,
+       "blocked:too_rare": 12562,
+       "blocked:lockbox_consumed_history": 9488,
+       "backtested:deflated_sharpe": 4736,
+       "blocked:no_trades": 1251,
+       "blocked:signals_no_trades": 482,
+       "validated:PASSED": 287,
+       "backtested:lockbox": 113,
+       "backtested:cpcv": 86,
        "backtested:stress_costs": 44,
-       "backtested:reality_check_spa": 17,
+       "backtested:reality_check_spa": 19,
        "backtested:pbo": 2,
        "backtested:walk_forward": 1
       }
      },
      "72h": {
       "status": "MEASURED",
-      "rows": 147446,
+      "rows": 174615,
       "by_class": {
-       "blocked": 87417,
-       "screened": 55575,
-       "backtested": 4004,
-       "validated": 450
+       "blocked": 99167,
+       "screened": 69119,
+       "backtested": 5846,
+       "validated": 483
       },
       "per_hour": {
-       "blocked": 1214.1,
-       "screened": 771.9,
-       "backtested": 55.6,
-       "validated": 6.2
+       "blocked": 1377.3,
+       "screened": 960.0,
+       "backtested": 81.2,
+       "validated": 6.7
       },
-      "verdicts_per_hour": 833.7,
-      "fully_backtested_per_hour": 61.9,
-      "blocked_share_of_rows": 0.5929,
+      "verdicts_per_hour": 1047.9,
+      "fully_backtested_per_hour": 87.9,
+      "blocked_share_of_rows": 0.5679,
       "by_gate": {
-       "screened:in_sample_screen": 55575,
-       "blocked:no_signals": 35549,
-       "blocked:short_history_after_cut": 20985,
-       "blocked:too_rare": 14109,
-       "blocked:lockbox_consumed_history": 9301,
-       "blocked:no_trades": 6994,
-       "backtested:deflated_sharpe": 3693,
-       "blocked:signals_no_trades": 479,
-       "validated:PASSED": 450,
-       "backtested:lockbox": 149,
-       "backtested:cpcv": 79,
+       "screened:in_sample_screen": 69119,
+       "blocked:no_signals": 37987,
+       "blocked:short_history_after_cut": 24381,
+       "blocked:too_rare": 17310,
+       "blocked:lockbox_consumed_history": 11867,
+       "blocked:no_trades": 7115,
+       "backtested:deflated_sharpe": 5497,
+       "blocked:signals_no_trades": 507,
+       "validated:PASSED": 483,
+       "backtested:lockbox": 156,
+       "backtested:cpcv": 108,
        "backtested:stress_costs": 55,
-       "backtested:reality_check_spa": 25,
+       "backtested:reality_check_spa": 27,
        "backtested:pbo": 2,
        "backtested:walk_forward": 1
       }
@@ -352,31 +353,31 @@
   "created": {
    "status": "MEASURED",
    "counts": {
-    "24h": 8426,
-    "7d": 29802
+    "24h": 8409,
+    "7d": 29808
    },
    "per_hour": {
-    "24h": 351.083,
-    "7d": 177.393
+    "24h": 350.375,
+    "7d": 177.429
    }
   },
-  "verdicts_per_hour": 4515.0,
-  "verdicts_per_day": 108360.0,
+  "verdicts_per_hour": 5572.792,
+  "verdicts_per_day": 133747.0,
   "verdict_rate_basis": "changed verdict events, not total completed tests",
-  "first_judged_per_day": 43780.0,
+  "first_judged_per_day": 57957.0,
   "eta_basis": "first terminal cell dispositions, never repeated changed verdicts",
   "coverage_backlog_fresh": false,
-  "created_per_day": 8426.0,
+  "created_per_day": 8409.0,
   "backlog": "UNMEASURED",
   "backlog_source": "C:\\opt\\quant\\desks\\mt5\\reports\\GAUNTLET_BACKPRESSURE.json",
   "eta_to_drain": {
    "status": "UNMEASURED",
-   "why": "JUDGE_COVERAGE.json: stale: 186.4h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
+   "why": "JUDGE_COVERAGE.json: stale: 188.7h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: backpressure timestamp missing, invalid, future or stale; historical sweep is not current queue capacity",
    "missing_inputs": [
     "JUDGE_COVERAGE.json",
     "GAUNTLET_BACKPRESSURE.json"
    ],
-   "unmeasured_readings": 158,
+   "unmeasured_readings": 159,
    "unmeasured_since": "2026-12-15T22:28:52+00:00"
   },
   "workers_planned": 15,
@@ -384,61 +385,61 @@
   "cores_basis": "fixed_reservation",
   "attempt": {
    "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-   "started_at": "2026-12-23T14:44:20+00:00",
-   "pid": 4276
+   "started_at": "2026-12-23T17:02:34+00:00",
+   "pid": 48912
   }
  },
  "judge_batches": {
   "status": "MEASURED",
   "last": {
-   "started_utc": "2026-12-23T10:49:58+00:00",
-   "ended_utc": "2026-12-23T13:58:39+00:00",
-   "wall_s": 11321.0,
-   "gap_before_s": 5408.0,
-   "killed_in_gap_s": 5108.0,
+   "started_utc": "2026-12-23T13:59:33+00:00",
+   "ended_utc": "2026-12-23T16:02:11+00:00",
+   "wall_s": 7358.0,
+   "gap_before_s": 54.0,
+   "killed_in_gap_s": 0.0,
    "phases_s": {
-    "plan": 1605.6,
-    "prewarm": 16.2,
-    "build_shards": 8131.6,
-    "collect_and_cut": 168.1,
-    "rule_shards": 415.6,
-    "merge_and_publish": 983.1
+    "plan": 649.9,
+    "prewarm": 7.7,
+    "build_shards": 4760.1,
+    "collect_and_cut": 148.5,
+    "rule_shards": 556.6,
+    "merge_and_publish": 1234.7
    },
-   "built": 29163,
-   "first_verdicts": 14075,
-   "unknown": 15088,
-   "unknown_share_of_built": 0.5174,
+   "built": 29960,
+   "first_verdicts": 15661,
+   "unknown": 14299,
+   "unknown_share_of_built": 0.4773,
    "sufficiency_set_aside": null,
    "testability_fresh": true,
    "plan_steps": {
-    "lane_and_docket": 87.3,
-    "docket_grouping": 0.0,
-    "gate0": 83.0,
-    "preflight": 133.2,
+    "lane_and_docket": 72.5,
+    "docket_grouping": 0.3,
+    "gate0": 55.2,
+    "preflight": 48.9,
     "cache_prune": 0.0,
-    "order": 1017.7,
-    "yield_allocation": 284.3,
-    "prewarm": 16.2
+    "order": 381.5,
+    "yield_allocation": 91.5,
+    "prewarm": 7.7
    },
    "plan_alt_cache": {
-    "hits": 156041,
-    "misses": 607,
-    "stats": 2032,
+    "hits": 156224,
+    "misses": 620,
+    "stats": 966,
     "evictions": 0,
-    "bytes": 19696384,
-    "series": 607,
+    "bytes": 19718960,
+    "series": 620,
     "legacy": 0
    }
   },
   "window_s": 86400.0,
-  "batches_in_window": 6,
-  "built": 145563,
-  "first_verdicts": 49597,
-  "unknown_share_of_built": 0.6593,
+  "batches_in_window": 7,
+  "built": 175523,
+  "first_verdicts": 65258,
+  "unknown_share_of_built": 0.6282,
   "unknown_share_target": 0.0,
-  "gap_s_total": 34388.0,
+  "gap_s_total": 34442.0,
   "gap_s_max": 28476.0,
-  "first_verdicts_per_day": 36428.0,
+  "first_verdicts_per_day": 45090.0,
   "first_verdicts_per_day_target": 300000,
   "target_met": false,
   "basis": "first_verdicts = cells of each batch that reached a terminal gate (SWEEP_TESTABILITY kept); per_day = window first verdicts / (batch walls + gaps) x 86400"
@@ -464,7 +465,7 @@
    "why": "desks/mt5/data/JUDGE_BLAS_SINGLE_THREAD.json absent or not exactly {\"enabled\": true}: defaults"
   },
   "identity": {
-   "release_id": "7be147a84c43",
+   "release_id": "ac97dad7da36",
    "cores": 18,
    "numpy": "2.5.3",
    "python": "3.14.0",
@@ -472,11 +473,11 @@
    "cpu": "AMD64 AMD64 Family 23 Model 1 Stepping 2, AuthenticAMD"
   }
  },
- "measure_seconds": 151.4,
+ "measure_seconds": 58.3,
  "attempt": {
   "marker": "desks/mt5/reports/JUDGING_RATE.attempt.json",
-  "started_at": "2026-12-23T14:44:20+00:00",
-  "pid": 4276
+  "started_at": "2026-12-23T17:02:34+00:00",
+  "pid": 48912
  },
- "seconds": 194.4
+ "seconds": 59.4
 }
