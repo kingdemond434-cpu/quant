@@ -1,91 +1,85 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "STACKED moat_silver: killed duplicate pid 49016 (kept oldest 22060)",
-                    "STACKED moat_silver: killed duplicate pid 24720 (kept oldest 22060)",
-                    "FAILING MT5-Hourly: last result -2147020576, but its work is ALREADY RUNNING -- not re-run (a stale result is not an idle task)",
+                    "STACKED moat_silver: killed duplicate pid 32848 (kept oldest 3428)",
+                    "STACKED moat_silver: killed duplicate pid 14644 (kept oldest 3428)",
                     "FAILING MT5-MoatSilver: last result -1, but its work is ALREADY RUNNING -- not re-run (a stale result is not an idle task)",
-                    "DISABLED MT5-UniversalGate: re-enabled",
-                    "TASK CENSUS UNMEASURED: MT5-Hourly could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Shadow could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-MoatRecorder could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Universe could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.1h old but origin\u0027s newest box-published state is never -- delivery is broken, the desk is not idle | unpushed local commits: 4113 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-23T04:50:29.1178231+01:00 DEFER: origin/claude/llm-auto-upgrade-verify-gcjac3 requires canonical adoption (3 inbound commit(s)); publisher will not merge code or hold the git-writer lock through adoption",
-                    "FEED LAG: 12 CLOCKED symbol(s) \u003e6h stale: AUDNZD,AUDUSD,BTCUSD,CADJPY,GBPUSD,NAS100,USDCAD,XAGEUR,XAGUSD,XAUAUD,XAUEUR,XPTUSD",
-                    "FEED LAG fixer: re-selected 12 symbol(s) in MarketWatch"
+                    "FEED LAG: 11 CLOCKED symbol(s) \u003e6h stale: AUDNZD,AUDUSD,BTCUSD,CADJPY,NAS100,USDCAD,XAGEUR,XAGUSD,XAUAUD,XAUEUR,XPTUSD",
+                    "FEED LAG fixer: re-selected 11 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
+                  "shadow_cycle.tree2.25428":  {
+                                                   "cpu":  114.46875,
+                                                   "at":  "2026-12-23T05:50:21.6185254+01:00"
+                                               },
                   "fail.MT5-MoatSilver":  {
                                               "cpu":  -1,
-                                              "at":  "2026-12-23T05:20:05.9610395+01:00"
+                                              "at":  "2026-12-23T05:50:21.6185254+01:00"
                                           },
-                  "shadow_cycle.tree2.27916":  {
-                                                   "cpu":  72.171875,
-                                                   "at":  "2026-12-23T05:20:05.9610395+01:00"
-                                               },
-                  "external_gauntlet.tree2.26300":  {
-                                                        "cpu":  2807.625,
-                                                        "at":  "2026-12-23T05:20:05.9610395+01:00"
-                                                    },
-                  "qquant_gates.tree2.41044":  {
-                                                   "cpu":  888.796875,
-                                                   "at":  "2026-12-23T05:20:05.9610395+01:00"
-                                               },
-                  "fail.MT5-Hourly":  {
-                                          "cpu":  -2147020576,
-                                          "at":  "2026-12-23T05:20:05.9610395+01:00"
-                                      },
-                  "moat_silver.tree2.22060":  {
-                                                  "cpu":  0.28125,
-                                                  "at":  "2026-12-23T05:20:05.9610395+01:00"
+                  "moat_silver.tree2.3428":  {
+                                                 "cpu":  0.25,
+                                                 "at":  "2026-12-23T05:50:21.6185254+01:00"
+                                             },
+                  "edge_search.tree2.44604":  {
+                                                  "cpu":  0,
+                                                  "at":  "2026-12-23T05:50:21.6185254+01:00"
                                               }
               },
     "alerts_line":  null,
-    "free_gb":  238.7,
+    "free_gb":  242.1,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  32128,
+                   "free_phys_mb":  3136,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
                                           "pid":  9920,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  13099,
-                                          "rss_mb":  12018
+                                          "commit_mb":  16563,
+                                          "rss_mb":  15470
                                       },
                                       {
-                                          "pid":  26500,
-                                          "name":  "python.exe",
-                                          "commit_mb":  3428,
-                                          "rss_mb":  2284
+                                          "pid":  37148,
+                                          "name":  "git.exe",
+                                          "commit_mb":  15902,
+                                          "rss_mb":  14044
                                       },
                                       {
-                                          "pid":  42764,
-                                          "name":  "python.exe",
-                                          "commit_mb":  3307,
-                                          "rss_mb":  1884
+                                          "pid":  43568,
+                                          "name":  "pf_allocator.py",
+                                          "commit_mb":  3493,
+                                          "rss_mb":  3403
                                       },
                                       {
-                                          "pid":  41700,
-                                          "name":  "python.exe",
-                                          "commit_mb":  3146,
-                                          "rss_mb":  1851
+                                          "pid":  16992,
+                                          "name":  "miner_candidate_compiler.py",
+                                          "commit_mb":  3473,
+                                          "rss_mb":  2415
                                       },
                                       {
-                                          "pid":  28576,
-                                          "name":  "python.exe",
-                                          "commit_mb":  3125,
-                                          "rss_mb":  1845
+                                          "pid":  10788,
+                                          "name":  "fast_admission.py",
+                                          "commit_mb":  3321,
+                                          "rss_mb":  1216
                                       },
                                       {
-                                          "pid":  2916,
-                                          "name":  "python.exe",
-                                          "commit_mb":  2790,
-                                          "rss_mb":  1619
+                                          "pid":  13428,
+                                          "name":  "shadow_cycle.py",
+                                          "commit_mb":  3158,
+                                          "rss_mb":  1784
                                       }
                                   ],
-                   "free_commit_mb":  125789
+                   "free_commit_mb":  79055
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-23T04:24:27.3307955Z"
+    "checked_at":  "2026-12-23T04:57:53.3030517Z"
 }
