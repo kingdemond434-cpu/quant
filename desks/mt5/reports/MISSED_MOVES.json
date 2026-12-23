@@ -63,7 +63,7 @@
    "unclassified_share": 0.1926
   },
   "commodities": {
-   "coverage_floor": 26.0667,
+   "coverage_floor": 43.9965,
    "coverage_pct": 48.885,
    "live_coverage_pct": 4.896,
    "mass_atr": 9071.906,
@@ -188,7 +188,7 @@
   },
   "energy": {
    "coverage_floor": 20.7774,
-   "coverage_pct": 22.917,
+   "coverage_pct": 24.571,
    "live_coverage_pct": 0.0,
    "mass_atr": 3852.013,
    "n_moves": 808,
@@ -196,27 +196,27 @@
    "status": "STALE",
    "top_gaps": [
     {
-     "mass_share": 0.2906,
+     "mass_share": 0.278,
      "timeframe": "H1",
      "type": "session_open_close"
     },
     {
-     "mass_share": 0.248,
+     "mass_share": 0.2398,
      "timeframe": "H1",
      "type": "trend_continuation"
     },
     {
-     "mass_share": 0.0988,
-     "timeframe": "H1",
-     "type": "regime_shift"
-    },
-    {
-     "mass_share": 0.0955,
+     "mass_share": 0.0931,
      "timeframe": "H1",
      "type": "breakout"
     },
     {
-     "mass_share": 0.0306,
+     "mass_share": 0.0832,
+     "timeframe": "H1",
+     "type": "regime_shift"
+    },
+    {
+     "mass_share": 0.0296,
      "timeframe": "H4",
      "type": "breakout"
     },
@@ -236,22 +236,22 @@
      "type": "trend_continuation"
     },
     {
-     "mass_share": 0.0024,
-     "timeframe": "H4",
-     "type": "regime_shift"
-    },
-    {
      "mass_share": 0.002,
      "timeframe": "H4",
      "type": "gap"
+    },
+    {
+     "mass_share": 0.0014,
+     "timeframe": "H4",
+     "type": "regime_shift"
     }
    ],
    "unclassified_share": 0.1951
   },
   "forex_cross": {
-   "coverage_floor": 37.9386,
+   "coverage_floor": 37.9899,
    "coverage_pct": 42.211,
-   "live_coverage_pct": 9.902,
+   "live_coverage_pct": 7.858,
    "mass_atr": 16121.513,
    "n_moves": 3543,
    "stale": true,
@@ -311,7 +311,7 @@
    "unclassified_share": 0.1973
   },
   "forex_usd": {
-   "coverage_floor": 13.5387,
+   "coverage_floor": 16.0641,
    "coverage_pct": 17.849,
    "live_coverage_pct": 0.056,
    "mass_atr": 6861.247,
@@ -499,9 +499,9 @@
  },
  "by_session": {
   "asia": {
-   "coverage_floor": 9.5337,
+   "coverage_floor": 12.3849,
    "coverage_pct": 13.761,
-   "live_coverage_pct": 1.584,
+   "live_coverage_pct": 1.137,
    "mass_atr": 15771.925,
    "n_moves": 3489,
    "stale": true,
@@ -571,9 +571,9 @@
    "unclassified_share": 0.1885
   },
   "london": {
-   "coverage_floor": 14.5089,
-   "coverage_pct": 19.245,
-   "live_coverage_pct": 3.102,
+   "coverage_floor": 17.3205,
+   "coverage_pct": 19.313,
+   "live_coverage_pct": 2.609,
    "mass_atr": 22415.997,
    "n_moves": 4749,
    "stale": true,
@@ -643,9 +643,9 @@
    "unclassified_share": 0.2647
   },
   "ny": {
-   "coverage_floor": 3.8628,
-   "coverage_pct": 14.983,
-   "live_coverage_pct": 1.814,
+   "coverage_floor": 13.4847,
+   "coverage_pct": 15.018,
+   "live_coverage_pct": 1.532,
    "mass_atr": 19280.802,
    "n_moves": 4119,
    "stale": true,
@@ -715,9 +715,9 @@
    "unclassified_share": 0.1142
   },
   "overlap": {
-   "coverage_floor": 16.1478,
-   "coverage_pct": 19.982,
-   "live_coverage_pct": 3.104,
+   "coverage_floor": 17.9838,
+   "coverage_pct": 20.159,
+   "live_coverage_pct": 2.705,
    "mass_atr": 23564.269,
    "n_moves": 5128,
    "stale": true,
@@ -773,7 +773,7 @@
     },
     {
      "class": "energy",
-     "mass_share": 0.0337,
+     "mass_share": 0.0319,
      "timeframe": "H1",
      "type": "session_open_close"
     },
@@ -950,11 +950,11 @@
   },
   "AUDJPY": {
    "class": "forex_cross",
-   "coverage_floor": 31.7349,
+   "coverage_floor": 31.9941,
    "coverage_pct": 35.549,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 22.559,
+   "live_coverage_pct": 0.0,
    "mass_atr": 755.234,
    "n_moves": 166,
    "stale": true,
@@ -1040,7 +1040,7 @@
   },
   "AUDUSD": {
    "class": "forex_usd",
-   "coverage_floor": 0.0,
+   "coverage_floor": 25.1874,
    "coverage_pct": 27.986,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -1355,7 +1355,7 @@
   },
   "BTCUSD": {
    "class": "crypto",
-   "coverage_floor": 11.1285,
+   "coverage_floor": 11.3211,
    "coverage_pct": 12.579,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -2390,7 +2390,7 @@
   },
   "EURCHF": {
    "class": "forex_cross",
-   "coverage_floor": 37.7523,
+   "coverage_floor": 37.7757,
    "coverage_pct": 41.973,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -2515,7 +2515,7 @@
   },
   "EURJPY": {
    "class": "forex_cross",
-   "coverage_floor": 21.7305,
+   "coverage_floor": 21.9618,
    "coverage_pct": 24.402,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -2765,7 +2765,7 @@
   },
   "FRA40": {
    "class": "indices",
-   "coverage_floor": 12.1563,
+   "coverage_floor": 12.8421,
    "coverage_pct": 14.269,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -2970,7 +2970,7 @@
   },
   "GBPJPY": {
    "class": "forex_cross",
-   "coverage_floor": 61.3503,
+   "coverage_floor": 61.4862,
    "coverage_pct": 68.318,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -3019,7 +3019,7 @@
    "coverage_pct": 32.903,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
-   "live_coverage_pct": 25.61,
+   "live_coverage_pct": 0.0,
    "mass_atr": 621.532,
    "n_moves": 143,
    "stale": true,
@@ -3730,7 +3730,7 @@
   },
   "NZDJPY": {
    "class": "forex_cross",
-   "coverage_floor": 39.3615,
+   "coverage_floor": 39.6171,
    "coverage_pct": 44.019,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5060,7 +5060,7 @@
   },
   "XAGEUR": {
    "class": "commodities",
-   "coverage_floor": 37.9881,
+   "coverage_floor": 53.091,
    "coverage_pct": 58.99,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5105,7 +5105,7 @@
   },
   "XAGUSD": {
    "class": "commodities",
-   "coverage_floor": 35.3367,
+   "coverage_floor": 51.6726,
    "coverage_pct": 57.414,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5145,7 +5145,7 @@
   },
   "XALUSD": {
    "class": "commodities",
-   "coverage_floor": 0.0,
+   "coverage_floor": 25.5096,
    "coverage_pct": 28.344,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5210,7 +5210,7 @@
   },
   "XAUAUD": {
    "class": "commodities",
-   "coverage_floor": 56.268,
+   "coverage_floor": 71.0469,
    "coverage_pct": 78.941,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5230,7 +5230,7 @@
   },
   "XAUEUR": {
    "class": "commodities",
-   "coverage_floor": 55.0575,
+   "coverage_floor": 71.9109,
    "coverage_pct": 79.901,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5250,7 +5250,7 @@
   },
   "XAUUSD": {
    "class": "commodities",
-   "coverage_floor": 50.4243,
+   "coverage_floor": 65.7081,
    "coverage_pct": 73.009,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5271,7 +5271,7 @@
   "XBRUSD": {
    "class": "energy",
    "coverage_floor": 17.3313,
-   "coverage_pct": 18.599,
+   "coverage_pct": 25.305,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
    "live_coverage_pct": 0.0,
@@ -5281,27 +5281,22 @@
    "status": "STALE",
    "top_gaps": [
     {
-     "mass_share": 0.4336,
+     "mass_share": 0.3826,
      "timeframe": "H1",
      "type": "session_open_close"
     },
     {
-     "mass_share": 0.1976,
+     "mass_share": 0.1644,
      "timeframe": "H1",
      "type": "trend_continuation"
     },
     {
-     "mass_share": 0.1416,
+     "mass_share": 0.1316,
      "timeframe": "H1",
      "type": "breakout"
     },
     {
-     "mass_share": 0.0632,
-     "timeframe": "H1",
-     "type": "regime_shift"
-    },
-    {
-     "mass_share": 0.0467,
+     "mass_share": 0.0428,
      "timeframe": "H4",
      "type": "breakout"
     },
@@ -5319,18 +5314,13 @@
      "mass_share": 0.0074,
      "timeframe": "D1",
      "type": "trend_continuation"
-    },
-    {
-     "mass_share": 0.0039,
-     "timeframe": "H4",
-     "type": "regime_shift"
     }
    ],
    "unclassified_share": 0.1486
   },
   "XCUUSD": {
    "class": "commodities",
-   "coverage_floor": 11.7882,
+   "coverage_floor": 31.3974,
    "coverage_pct": 34.886,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5500,7 +5490,7 @@
   },
   "XNIUSD": {
    "class": "commodities",
-   "coverage_floor": 0.0,
+   "coverage_floor": 21.8718,
    "coverage_pct": 24.302,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5560,7 +5550,7 @@
   },
   "XPBUSD": {
    "class": "commodities",
-   "coverage_floor": 0.0,
+   "coverage_floor": 15.7302,
    "coverage_pct": 17.478,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5620,7 +5610,7 @@
   },
   "XPDUSD": {
    "class": "commodities",
-   "coverage_floor": 0.0,
+   "coverage_floor": 19.8594,
    "coverage_pct": 22.066,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5670,7 +5660,7 @@
   },
   "XPTUSD": {
    "class": "commodities",
-   "coverage_floor": 30.3345,
+   "coverage_floor": 42.1632,
    "coverage_pct": 46.848,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5785,7 +5775,7 @@
   },
   "XZNUSD": {
    "class": "commodities",
-   "coverage_floor": 0.0,
+   "coverage_floor": 21.3741,
    "coverage_pct": 23.749,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5841,7 +5831,7 @@
  },
  "by_timeframe": {
   "D1": {
-   "coverage_floor": 2.0106,
+   "coverage_floor": 8.9919,
    "coverage_pct": 9.991,
    "live_coverage_pct": 0.807,
    "mass_atr": 2220.018,
@@ -5903,9 +5893,9 @@
    "unclassified_share": 0.2022
   },
   "H1": {
-   "coverage_floor": 10.2555,
-   "coverage_pct": 18.748,
-   "live_coverage_pct": 2.892,
+   "coverage_floor": 16.8732,
+   "coverage_pct": 18.837,
+   "live_coverage_pct": 2.402,
    "mass_atr": 67206.33,
    "n_moves": 14334,
    "stale": true,
@@ -5965,8 +5955,8 @@
    "unclassified_share": 0.1596
   },
   "H4": {
-   "coverage_floor": 4.2057,
-   "coverage_pct": 10.719,
+   "coverage_floor": 9.6471,
+   "coverage_pct": 10.746,
    "live_coverage_pct": 0.598,
    "mass_atr": 13826.662,
    "n_moves": 3151,
@@ -6029,7 +6019,7 @@
  },
  "by_type": {
   "breakout": {
-   "coverage_floor": 4.3587,
+   "coverage_floor": 6.8787,
    "coverage_pct": 7.643,
    "live_coverage_pct": 0.915,
    "mass_atr": 26880.699,
@@ -6123,7 +6113,7 @@
    "unclassified_share": 0.0
   },
   "gap": {
-   "coverage_floor": 1.0143,
+   "coverage_floor": 4.4451,
    "coverage_pct": 4.939,
    "live_coverage_pct": 0.508,
    "mass_atr": 757.001,
@@ -6185,7 +6175,7 @@
    "unclassified_share": 0.0
   },
   "mean_reversion": {
-   "coverage_floor": 18.8586,
+   "coverage_floor": 29.1321,
    "coverage_pct": 32.369,
    "live_coverage_pct": 2.452,
    "mass_atr": 12138.789,
@@ -6247,8 +6237,8 @@
    "unclassified_share": 0.0
   },
   "regime_shift": {
-   "coverage_floor": 3.4668,
-   "coverage_pct": 6.699,
+   "coverage_floor": 6.0291,
+   "coverage_pct": 7.441,
    "live_coverage_pct": 0.523,
    "mass_atr": 12749.429,
    "n_moves": 2198,
@@ -6297,7 +6287,7 @@
     },
     {
      "class": "energy",
-     "mass_share": 0.0441,
+     "mass_share": 0.037,
      "timeframe": "H1"
     },
     {
@@ -6309,9 +6299,9 @@
    "unclassified_share": 0.0
   },
   "session_open_close": {
-   "coverage_floor": 17.208,
+   "coverage_floor": 23.1183,
    "coverage_pct": 25.687,
-   "live_coverage_pct": 5.433,
+   "live_coverage_pct": 4.225,
    "mass_atr": 27289.167,
    "n_moves": 5896,
    "stale": true,
@@ -6356,7 +6346,7 @@
    "unclassified_share": 0.0
   },
   "trend_continuation": {
-   "coverage_floor": 0.0,
+   "coverage_floor": 9.4707,
    "coverage_pct": 10.523,
    "live_coverage_pct": 0.0,
    "mass_atr": 22507.234,
@@ -6443,7 +6433,7 @@
    "H4": 6
   }
  },
- "elapsed_s": 126.88,
+ "elapsed_s": 4.07,
  "gap_targets": {
   "classes": [
    {
@@ -6487,14 +6477,6 @@
     "type": "session_open_close"
    },
    {
-    "class": "energy",
-    "lane": "hypothesis",
-    "level": "class",
-    "mass_share": 0.2906,
-    "timeframe": "H1",
-    "type": "session_open_close"
-   },
-   {
     "class": "bonds",
     "lane": "hypothesis",
     "level": "class",
@@ -6506,7 +6488,15 @@
     "class": "energy",
     "lane": "hypothesis",
     "level": "class",
-    "mass_share": 0.248,
+    "mass_share": 0.278,
+    "timeframe": "H1",
+    "type": "session_open_close"
+   },
+   {
+    "class": "energy",
+    "lane": "hypothesis",
+    "level": "class",
+    "mass_share": 0.2398,
     "timeframe": "H1",
     "type": "trend_continuation"
    },
@@ -6682,15 +6672,7 @@
     "class": "energy",
     "lane": "hypothesis",
     "level": "class",
-    "mass_share": 0.0988,
-    "timeframe": "H1",
-    "type": "regime_shift"
-   },
-   {
-    "class": "energy",
-    "lane": "hypothesis",
-    "level": "class",
-    "mass_share": 0.0955,
+    "mass_share": 0.0931,
     "timeframe": "H1",
     "type": "breakout"
    },
@@ -6699,6 +6681,14 @@
     "lane": "hypothesis",
     "level": "class",
     "mass_share": 0.0835,
+    "timeframe": "H1",
+    "type": "regime_shift"
+   },
+   {
+    "class": "energy",
+    "lane": "hypothesis",
+    "level": "class",
+    "mass_share": 0.0832,
     "timeframe": "H1",
     "type": "regime_shift"
    },
@@ -6823,20 +6813,20 @@
     "type": "regime_shift"
    },
    {
-    "class": "energy",
-    "lane": "hypothesis",
-    "level": "class",
-    "mass_share": 0.0306,
-    "timeframe": "H4",
-    "type": "breakout"
-   },
-   {
     "class": "forex_usd",
     "lane": "hypothesis",
     "level": "class",
     "mass_share": 0.0305,
     "timeframe": "H4",
     "type": "trend_continuation"
+   },
+   {
+    "class": "energy",
+    "lane": "hypothesis",
+    "level": "class",
+    "mass_share": 0.0296,
+    "timeframe": "H4",
+    "type": "breakout"
    },
    {
     "class": "soft_commodity",
@@ -6957,15 +6947,6 @@
     "type": "session_open_close"
    },
    {
-    "class": "energy",
-    "lane": "hypothesis",
-    "level": "symbol",
-    "mass_share": 0.4336,
-    "symbol": "XBRUSD",
-    "timeframe": "H1",
-    "type": "session_open_close"
-   },
-   {
     "class": "crypto",
     "lane": "hypothesis",
     "level": "symbol",
@@ -7025,6 +7006,15 @@
     "level": "symbol",
     "mass_share": 0.3912,
     "symbol": "EOSUSD",
+    "timeframe": "H1",
+    "type": "session_open_close"
+   },
+   {
+    "class": "energy",
+    "lane": "hypothesis",
+    "level": "symbol",
+    "mass_share": 0.3826,
+    "symbol": "XBRUSD",
     "timeframe": "H1",
     "type": "session_open_close"
    },
@@ -7472,7 +7462,7 @@
   ],
   "rule": "hunt a GENERAL mechanism of this type on this symbol / class and timeframe; no move, date or price is given on purpose -- the judge and forward clocks decide, every trial is charged"
  },
- "generated_at": "2026-12-23T19:24:56+00:00",
+ "generated_at": "2026-12-23T21:35:02+00:00",
  "inputs": {
   "certificates": "READ",
   "family_map": "READ",
@@ -7547,9 +7537,9 @@
  "status": "OK",
  "summary": {
   "deferred_by_budget": 0,
-  "desk_coverage_pct": 17.181,
-  "n_edges": 19077,
-  "relabelled_this_pass": 261,
+  "desk_coverage_pct": 17.257,
+  "n_edges": 22253,
+  "relabelled_this_pass": 0,
   "symbols_measured": 87,
   "symbols_set_aside": {
    "exotic": 58,
@@ -7558,34 +7548,34 @@
   "symbols_unmeasured": 0
  },
  "unmapped_families": {
-  "asia": 8,
-  "carry": 13,
-  "conditioning_model": 13,
+  "asia": 9,
+  "carry": 14,
+  "conditioning_model": 18,
   "dav_range_filter_adx": 2,
   "dav_supertrend_trail": 1,
-  "discovered": 17,
+  "discovered": 18,
   "dow_effect": 2,
-  "ensemble": 42,
-  "entry_conditioned": 685,
+  "ensemble": 48,
+  "entry_conditioned": 745,
   "exit_operated": 12,
-  "exogenous_conditioner": 9,
-  "formula": 12708,
+  "exogenous_conditioner": 11,
+  "formula": 15540,
   "gotobi_tokyo_fix": 4,
-  "joint_genome": 105,
-  "lead_lag": 11,
+  "joint_genome": 121,
+  "lead_lag": 9,
   "macro_conditional": 37,
-  "mass_screen_clock": 231,
-  "mass_screen_cond": 26,
+  "mass_screen_clock": 273,
+  "mass_screen_cond": 28,
   "mass_screen_lead": 4,
   "mass_screen_thresh": 2,
-  "neural_policy": 1,
-  "rule_builder": 4,
+  "neural_policy": 3,
+  "rule_builder": 6,
   "session_exit_overlay": 1,
-  "spread_state": 47,
-  "style_premia": 8,
-  "triangle": 31,
+  "spread_state": 54,
+  "style_premia": 4,
+  "triangle": 45,
   "turn_of_month": 5,
-  "volume_spike": 2
+  "volume_spike": 3
  },
  "unmapped_on_purpose": {
   "calendar_month": "a calendar drift, not one of the seven move types",
