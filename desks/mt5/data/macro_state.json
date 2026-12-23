@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:46:47.114186+00:00",
+ "updated": "2026-12-23T01:45:12.422173+00:00",
  "cadence": {
   "interval_s": 3600,
   "max_age_h": 6.0,
@@ -15,13 +15,13 @@
     "native": "CES0000000001",
     "publisher": "US BLS (CES)",
     "status": "MEASURED",
-    "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+    "reason": "cache",
     "fetched_at": "2026-12-22T23:45:10.330192+00:00"
    },
    "last": 159209.0,
    "last_date": "2026-11-30",
    "frequency": "monthly",
-   "age_days": 22,
+   "age_days": 23,
    "z": 1.6283468843685842,
    "mom": 0.004796496033424004
   },
@@ -33,13 +33,13 @@
     "native": "LNS14000000",
     "publisher": "US BLS (CPS)",
     "status": "MEASURED",
-    "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+    "reason": "cache",
     "fetched_at": "2026-12-22T23:45:10.330192+00:00"
    },
    "last": 4.0,
    "last_date": "2026-11-30",
    "frequency": "monthly",
-   "age_days": 22,
+   "age_days": 23,
    "z": -0.8138030734720548
   },
   "INDPRO": {
@@ -92,13 +92,13 @@
     "native": "CUSR0000SA0",
     "publisher": "US BLS (CPI-U SA)",
     "status": "MEASURED",
-    "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+    "reason": "cache",
     "fetched_at": "2026-12-22T23:45:10.330192+00:00"
    },
    "last": 337.196,
    "last_date": "2026-11-30",
    "frequency": "monthly",
-   "age_days": 22,
+   "age_days": 23,
    "z": 2.2276752685097168,
    "mom_yoy": 0.03732507237058674
   },
@@ -110,13 +110,13 @@
     "native": "CUSR0000SA0L1E",
     "publisher": "US BLS (CPI-U core SA)",
     "status": "MEASURED",
-    "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+    "reason": "cache",
     "fetched_at": "2026-12-22T23:45:10.330192+00:00"
    },
    "last": 340.732,
    "last_date": "2026-11-30",
    "frequency": "monthly",
-   "age_days": 22,
+   "age_days": 23,
    "z": 2.164187676373241,
    "mom_yoy": 0.029268101122814926
   },
@@ -296,13 +296,13 @@
     "native": "RWTC",
     "publisher": "US EIA (Cushing WTI spot, daily)",
     "status": "MEASURED",
-    "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+    "reason": "cache",
     "fetched_at": "2026-12-22T23:45:10.330192+00:00"
    },
    "last": 77.73,
    "last_date": "2026-12-15",
    "frequency": "daily",
-   "age_days": 7,
+   "age_days": 8,
    "z": 0.9186963123912701,
    "mom": 0.3644023170089522
   },
@@ -347,15 +347,15 @@
     "native": "ICP.M.U2.N.000000.4.INX",
     "publisher": "Eurostat HICP via ECB Data Portal",
     "status": "MEASURED",
-    "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+    "reason": "cache",
     "fetched_at": "2026-12-22T23:45:10.330192+00:00"
    },
    "last": 129.54,
    "last_date": "2025-12-31",
    "frequency": "monthly",
-   "age_days": 356,
+   "age_days": 357,
    "stale": true,
-   "reason": "stale: last observation 2025-12-31 is 356 days old, past the 75-day ceiling for a monthly series"
+   "reason": "stale: last observation 2025-12-31 is 357 days old, past the 75-day ceiling for a monthly series"
   },
   "JPNCPIALLMINMEI": {
    "series": "JPNCPIALLMINMEI",
@@ -466,7 +466,7 @@
  "sources": {
   "bls": {
    "status": "MEASURED",
-   "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+   "reason": "cache",
    "fetched_at": "2026-12-22T23:45:10.330192+00:00",
    "series": [
     "PAYEMS",
@@ -477,7 +477,7 @@
   },
   "eia_xls": {
    "status": "MEASURED",
-   "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+   "reason": "cache",
    "fetched_at": "2026-12-22T23:45:10.330192+00:00",
    "series": [
     "DCOILWTICO"
@@ -485,7 +485,7 @@
   },
   "ecb_sdmx": {
    "status": "MEASURED",
-   "reason": "fetched; terms: terms gate lifted: zuck 2026-12-08: terms/robots/licence/review gates lifted; revert file per family",
+   "reason": "cache",
    "fetched_at": "2026-12-22T23:45:10.330192+00:00",
    "series": [
     "CP0000EZ19M086NEST"

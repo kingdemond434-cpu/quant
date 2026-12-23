@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T00:02:54+00:00",
+ "at": "2026-12-23T01:49:08+00:00",
  "attestation_in_force": {
   "version": "mt5-original-universal-10-v3-reserved-lockbox",
   "fingerprint": "1d037d9fa4c0acca",
@@ -15,8 +15,8 @@
   "version": "mt5-original-universal-10-v3-reserved-lockbox",
   "fingerprint": "1d037d9fa4c0acca",
   "differs_in": [],
-  "swept_at": "2026-12-22T20:43:23.703465+00:00",
-  "n": 10912,
+  "swept_at": "2026-12-23T01:10:22.339171+00:00",
+  "n": 10927,
   "restamped_not_rejudged": [],
   "undated_unmeasured": [],
   "pending_rejudge": 7327,
@@ -28,8 +28,8 @@
   "version": "mt5-original-universal-10-v3-reserved-lockbox",
   "fingerprint": "1d037d9fa4c0acca",
   "differs_in": [],
-  "swept_at": "2026-12-22T20:43:23.703465+00:00",
-  "n": 10590,
+  "swept_at": "2026-12-23T01:10:22.339171+00:00",
+  "n": 10605,
   "restamped_not_rejudged": [],
   "undated_unmeasured": [],
   "pending_rejudge": 8906,
@@ -43,7 +43,7 @@
  "enrolment_frozen": false,
  "authorized_runs": {
   "status": "MEASURED",
-  "n": 10912
+  "n": 10927
  },
  "certificates_pending_rejudge": 9074,
  "queueable_cells": 9074,
@@ -57,26 +57,26 @@
   "clocks": []
  },
  "oldest_pending_since": "2026-12-16T06:10:17+00:00",
- "oldest_pending_age_hours": 161.88,
+ "oldest_pending_age_hours": 163.65,
  "oldest_pending_evidence_at": "2026-09-24T18:32:14+00:00",
  "sealed_patch_applied": true,
  "eta": {
   "status": "FRONT_OF_DOCKET",
-  "hours": 9.47,
+  "hours": 5.13,
   "basis": "pending certificates / measured verdicts per hour; they are judged first, so the next sweep reaches them before any other cell",
   "rate": {
    "status": "MEASURED",
-   "verdicts_per_hour": 958.125,
-   "measured_at": "2026-12-22T23:22:23+00:00",
+   "verdicts_per_hour": 1768.25,
+   "measured_at": "2026-12-23T01:36:17+00:00",
    "backlog": "UNMEASURED",
    "eta_to_drain": {
     "status": "UNMEASURED",
-    "why": "JUDGE_COVERAGE.json: stale: 171.0h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
+    "why": "JUDGE_COVERAGE.json: stale: 173.3h old, past the 2h lease (leg judge_coverage did not complete); GAUNTLET_BACKPRESSURE.json: one sweep's remainder, never the full backlog (refused as a fallback)",
     "missing_inputs": [
      "JUDGE_COVERAGE.json",
      "GAUNTLET_BACKPRESSURE.json"
     ],
-    "unmeasured_readings": 147,
+    "unmeasured_readings": 151,
     "unmeasured_since": "2026-12-15T22:28:52+00:00"
    },
    "source": "JUDGING_RATE.json verdicts_per_hour (24h window of the gate ledger)"
@@ -85,7 +85,7 @@
  "frozen_at": null,
  "first_sweep_started_after_freeze": null,
  "last_sweep_started_at": "2026-12-22T21:19:50+00:00",
- "last_sweep_completed_at": "2026-12-22T20:39:35+00:00",
+ "last_sweep_completed_at": "2026-12-23T01:06:05+00:00",
  "reminted_at": null,
  "frozen_hours": 0.0,
  "breach": false,
