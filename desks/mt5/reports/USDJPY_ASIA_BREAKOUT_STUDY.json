@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-22T11:00:27+00:00",
+ "generated_utc": "2026-12-23T07:00:14+00:00",
  "prereg": "docs/research/USDJPY_ASIA_BREAKOUT_PREREGISTRATION.md",
  "bars": {
   "path": "desks/mt5/data/universe/USDJPY_H1.parquet",
   "first": "2018-01-02 00:00:00+00:00",
-  "last": "2026-12-21 23:00:00+00:00"
+  "last": "2026-12-23 01:00:00+00:00"
  },
  "registry_median_spread_pts": 0.3727,
  "arms": {
@@ -40,7 +40,7 @@
     "rr": 2.0,
     "wait_bars": 12
    },
-   "signals": 3672,
+   "signals": 3674,
    "gauntlet_cost_basis": "fill_hour_19_spread",
    "fill_hour": 19,
    "arms": {
@@ -121,13 +121,13 @@
       }
      },
      "post_start_local": {
-      "n": 84,
-      "mean_r": 0.1855,
-      "sd_r": 0.9485,
-      "win_rate": 0.5119,
-      "sharpe_per_trade": 0.1956,
-      "t_context_only": 1.792,
-      "sum_r": 15.581
+      "n": 85,
+      "mean_r": 0.1753,
+      "sd_r": 0.9475,
+      "win_rate": 0.5059,
+      "sharpe_per_trade": 0.1851,
+      "t_context_only": 1.706,
+      "sum_r": 14.903
      }
     },
     "BENCH": {
@@ -207,13 +207,13 @@
       }
      },
      "post_start_local": {
-      "n": 84,
-      "mean_r": 0.1787,
-      "sd_r": 0.9557,
-      "win_rate": 0.5119,
-      "sharpe_per_trade": 0.1869,
-      "t_context_only": 1.713,
-      "sum_r": 15.007
+      "n": 85,
+      "mean_r": 0.1683,
+      "sd_r": 0.9548,
+      "win_rate": 0.5059,
+      "sharpe_per_trade": 0.1763,
+      "t_context_only": 1.625,
+      "sum_r": 14.309
      }
     },
     "PRIMARY": {
@@ -293,13 +293,13 @@
       }
      },
      "post_start_local": {
-      "n": 82,
-      "mean_r": 0.1532,
-      "sd_r": 0.9597,
-      "win_rate": 0.5,
-      "sharpe_per_trade": 0.1596,
-      "t_context_only": 1.445,
-      "sum_r": 12.559
+      "n": 83,
+      "mean_r": 0.1425,
+      "sd_r": 0.9588,
+      "win_rate": 0.494,
+      "sharpe_per_trade": 0.1487,
+      "t_context_only": 1.355,
+      "sum_r": 11.832
      },
      "entry_hour_counts": {
       "8": 480,
@@ -467,13 +467,13 @@
       }
      },
      "post_start_local": {
-      "n": 82,
-      "mean_r": 0.1526,
-      "sd_r": 0.9655,
-      "win_rate": 0.5122,
-      "sharpe_per_trade": 0.1581,
-      "t_context_only": 1.432,
-      "sum_r": 12.517
+      "n": 83,
+      "mean_r": 0.1418,
+      "sd_r": 0.9647,
+      "win_rate": 0.506,
+      "sharpe_per_trade": 0.147,
+      "t_context_only": 1.339,
+      "sum_r": 11.771
      }
     },
     "STRESS": {
@@ -553,13 +553,13 @@
       }
      },
      "post_start_local": {
-      "n": 81,
-      "mean_r": 0.1154,
-      "sd_r": 0.9901,
-      "win_rate": 0.5062,
-      "sharpe_per_trade": 0.1165,
-      "t_context_only": 1.049,
-      "sum_r": 9.346
+      "n": 82,
+      "mean_r": 0.1043,
+      "sd_r": 0.9891,
+      "win_rate": 0.5,
+      "sharpe_per_trade": 0.1054,
+      "t_context_only": 0.955,
+      "sum_r": 8.55
      }
     }
    }
@@ -570,7 +570,7 @@
     "wait_bars": 12,
     "spread_gate": true
    },
-   "signals": 3654,
+   "signals": 3656,
    "gauntlet_cost_basis": "fill_hour_19_spread",
    "fill_hour": 19,
    "arms": {
@@ -651,13 +651,13 @@
       }
      },
      "post_start_local": {
-      "n": 84,
-      "mean_r": 0.1855,
-      "sd_r": 0.9485,
-      "win_rate": 0.5119,
-      "sharpe_per_trade": 0.1956,
-      "t_context_only": 1.792,
-      "sum_r": 15.581
+      "n": 85,
+      "mean_r": 0.1753,
+      "sd_r": 0.9475,
+      "win_rate": 0.5059,
+      "sharpe_per_trade": 0.1851,
+      "t_context_only": 1.706,
+      "sum_r": 14.903
      }
     },
     "BENCH": {
@@ -737,13 +737,13 @@
       }
      },
      "post_start_local": {
-      "n": 84,
-      "mean_r": 0.1787,
-      "sd_r": 0.9557,
-      "win_rate": 0.5119,
-      "sharpe_per_trade": 0.1869,
-      "t_context_only": 1.713,
-      "sum_r": 15.007
+      "n": 85,
+      "mean_r": 0.1683,
+      "sd_r": 0.9548,
+      "win_rate": 0.5059,
+      "sharpe_per_trade": 0.1763,
+      "t_context_only": 1.625,
+      "sum_r": 14.309
      }
     },
     "PRIMARY": {
@@ -823,13 +823,13 @@
       }
      },
      "post_start_local": {
-      "n": 82,
-      "mean_r": 0.1532,
-      "sd_r": 0.9597,
-      "win_rate": 0.5,
-      "sharpe_per_trade": 0.1596,
-      "t_context_only": 1.445,
-      "sum_r": 12.559
+      "n": 83,
+      "mean_r": 0.1425,
+      "sd_r": 0.9588,
+      "win_rate": 0.494,
+      "sharpe_per_trade": 0.1487,
+      "t_context_only": 1.355,
+      "sum_r": 11.832
      },
      "entry_hour_counts": {
       "8": 478,
@@ -997,13 +997,13 @@
       }
      },
      "post_start_local": {
-      "n": 82,
-      "mean_r": 0.1526,
-      "sd_r": 0.9655,
-      "win_rate": 0.5122,
-      "sharpe_per_trade": 0.1581,
-      "t_context_only": 1.432,
-      "sum_r": 12.517
+      "n": 83,
+      "mean_r": 0.1418,
+      "sd_r": 0.9647,
+      "win_rate": 0.506,
+      "sharpe_per_trade": 0.147,
+      "t_context_only": 1.339,
+      "sum_r": 11.771
      }
     },
     "STRESS": {
@@ -1083,13 +1083,13 @@
       }
      },
      "post_start_local": {
-      "n": 81,
-      "mean_r": 0.1154,
-      "sd_r": 0.9901,
-      "win_rate": 0.5062,
-      "sharpe_per_trade": 0.1165,
-      "t_context_only": 1.049,
-      "sum_r": 9.346
+      "n": 82,
+      "mean_r": 0.1043,
+      "sd_r": 0.9891,
+      "win_rate": 0.5,
+      "sharpe_per_trade": 0.1054,
+      "t_context_only": 0.955,
+      "sum_r": 8.55
      }
     }
    }
@@ -1099,7 +1099,7 @@
     "rr": 2.0,
     "wait_bars": 8
    },
-   "signals": 3672,
+   "signals": 3674,
    "gauntlet_cost_basis": "fill_hour_15_spread",
    "fill_hour": 15,
    "arms": {
@@ -1180,13 +1180,13 @@
       }
      },
      "post_start_local": {
-      "n": 80,
-      "mean_r": 0.1951,
-      "sd_r": 0.9741,
-      "win_rate": 0.5125,
-      "sharpe_per_trade": 0.2003,
-      "t_context_only": 1.791,
-      "sum_r": 15.607
+      "n": 81,
+      "mean_r": 0.1843,
+      "sd_r": 0.9729,
+      "win_rate": 0.5062,
+      "sharpe_per_trade": 0.1894,
+      "t_context_only": 1.705,
+      "sum_r": 14.928
      }
     },
     "BENCH": {
@@ -1266,13 +1266,13 @@
       }
      },
      "post_start_local": {
-      "n": 80,
-      "mean_r": 0.1889,
-      "sd_r": 0.9808,
-      "win_rate": 0.5125,
-      "sharpe_per_trade": 0.1926,
-      "t_context_only": 1.723,
-      "sum_r": 15.112
+      "n": 81,
+      "mean_r": 0.1779,
+      "sd_r": 0.9796,
+      "win_rate": 0.5062,
+      "sharpe_per_trade": 0.1816,
+      "t_context_only": 1.635,
+      "sum_r": 14.413
      }
     },
     "PRIMARY": {
@@ -1352,13 +1352,13 @@
       }
      },
      "post_start_local": {
-      "n": 80,
-      "mean_r": 0.158,
-      "sd_r": 0.9729,
-      "win_rate": 0.5,
-      "sharpe_per_trade": 0.1624,
-      "t_context_only": 1.452,
-      "sum_r": 12.637
+      "n": 81,
+      "mean_r": 0.147,
+      "sd_r": 0.9717,
+      "win_rate": 0.4938,
+      "sharpe_per_trade": 0.1513,
+      "t_context_only": 1.362,
+      "sum_r": 11.909
      },
      "entry_hour_counts": {
       "8": 517,
@@ -1522,13 +1522,13 @@
       }
      },
      "post_start_local": {
-      "n": 80,
-      "mean_r": 0.1591,
-      "sd_r": 0.9779,
-      "win_rate": 0.5125,
-      "sharpe_per_trade": 0.1627,
-      "t_context_only": 1.455,
-      "sum_r": 12.73
+      "n": 81,
+      "mean_r": 0.1479,
+      "sd_r": 0.9769,
+      "win_rate": 0.5062,
+      "sharpe_per_trade": 0.1514,
+      "t_context_only": 1.363,
+      "sum_r": 11.983
      }
     },
     "STRESS": {
@@ -1608,13 +1608,13 @@
       }
      },
      "post_start_local": {
-      "n": 79,
-      "mean_r": 0.1231,
-      "sd_r": 1.001,
-      "win_rate": 0.5063,
-      "sharpe_per_trade": 0.123,
-      "t_context_only": 1.093,
-      "sum_r": 9.725
+      "n": 80,
+      "mean_r": 0.1116,
+      "sd_r": 1.0,
+      "win_rate": 0.5,
+      "sharpe_per_trade": 0.1116,
+      "t_context_only": 0.998,
+      "sum_r": 8.929
      }
     }
    }
@@ -2154,7 +2154,7 @@
     "rr": 2.5,
     "wait_bars": 12
    },
-   "signals": 3672,
+   "signals": 3674,
    "gauntlet_cost_basis": "fill_hour_19_spread",
    "fill_hour": 19,
    "arms": {
@@ -2235,13 +2235,13 @@
       }
      },
      "post_start_local": {
-      "n": 84,
-      "mean_r": 0.2143,
-      "sd_r": 1.0191,
-      "win_rate": 0.5119,
-      "sharpe_per_trade": 0.2103,
-      "t_context_only": 1.928,
-      "sum_r": 18.003
+      "n": 85,
+      "mean_r": 0.2038,
+      "sd_r": 1.0176,
+      "win_rate": 0.5059,
+      "sharpe_per_trade": 0.2003,
+      "t_context_only": 1.847,
+      "sum_r": 17.325
      }
     },
     "BENCH": {
@@ -2321,13 +2321,13 @@
       }
      },
      "post_start_local": {
-      "n": 84,
-      "mean_r": 0.2075,
-      "sd_r": 1.0265,
-      "win_rate": 0.5119,
-      "sharpe_per_trade": 0.2021,
-      "t_context_only": 1.852,
-      "sum_r": 17.427
+      "n": 85,
+      "mean_r": 0.1968,
+      "sd_r": 1.0251,
+      "win_rate": 0.5059,
+      "sharpe_per_trade": 0.192,
+      "t_context_only": 1.77,
+      "sum_r": 16.729
      }
     },
     "PRIMARY": {
@@ -2407,13 +2407,13 @@
       }
      },
      "post_start_local": {
-      "n": 82,
-      "mean_r": 0.1769,
-      "sd_r": 1.0227,
-      "win_rate": 0.5,
-      "sharpe_per_trade": 0.1729,
-      "t_context_only": 1.566,
-      "sum_r": 14.503
+      "n": 83,
+      "mean_r": 0.166,
+      "sd_r": 1.0213,
+      "win_rate": 0.494,
+      "sharpe_per_trade": 0.1625,
+      "t_context_only": 1.48,
+      "sum_r": 13.775
      },
      "entry_hour_counts": {
       "8": 480,
@@ -2581,13 +2581,13 @@
       }
      },
      "post_start_local": {
-      "n": 82,
-      "mean_r": 0.1765,
-      "sd_r": 1.0295,
-      "win_rate": 0.5122,
-      "sharpe_per_trade": 0.1714,
-      "t_context_only": 1.552,
-      "sum_r": 14.472
+      "n": 83,
+      "mean_r": 0.1654,
+      "sd_r": 1.0282,
+      "win_rate": 0.506,
+      "sharpe_per_trade": 0.1608,
+      "t_context_only": 1.465,
+      "sum_r": 13.726
      }
     },
     "STRESS": {
@@ -2667,13 +2667,13 @@
       }
      },
      "post_start_local": {
-      "n": 81,
-      "mean_r": 0.1338,
-      "sd_r": 1.0473,
-      "win_rate": 0.5062,
-      "sharpe_per_trade": 0.1278,
-      "t_context_only": 1.15,
-      "sum_r": 10.838
+      "n": 82,
+      "mean_r": 0.1225,
+      "sd_r": 1.0459,
+      "win_rate": 0.5,
+      "sharpe_per_trade": 0.1171,
+      "t_context_only": 1.06,
+      "sum_r": 10.042
      }
     }
    }
@@ -2782,11 +2782,11 @@
    "spread13_as_r_median": 0.0313
   },
   "post_start_local": {
-   "days": 91,
-   "atr_median": 0.1716,
-   "span_median": 0.404,
-   "stop_median": 0.404,
-   "spread13_as_r_median": 0.0322
+   "days": 92,
+   "atr_median": 0.1714,
+   "span_median": 0.3985,
+   "stop_median": 0.3985,
+   "spread13_as_r_median": 0.0326
   },
   "box_forward_2026-09-18_to_10-19": {
    "status": "UNMEASURED",
