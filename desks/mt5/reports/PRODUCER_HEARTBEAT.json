@@ -11831,13 +11831,13 @@
    "kind": "box_task",
    "artifact": "desks/mt5/data/gateway_state.json",
    "max_age_min": 10,
-   "age_min": -1.9,
-   "mtime": "2026-12-23T19:23:03+00:00",
+   "age_min": -1.0,
+   "mtime": "2026-12-23T19:22:13+00:00",
    "rows": 183,
    "bytes": 19329,
-   "last_ok_at": "2026-12-23T19:23:03+00:00",
+   "last_ok_at": "2026-12-23T19:22:13+00:00",
    "status": "OK",
-   "why": "-2 min old against a 10 min contract"
+   "why": "-1 min old against a 10 min contract"
   },
   {
    "producer": "MT5-Gauntlet",
@@ -14205,8 +14205,8 @@
   {
    "producer": "ftmo_allocator",
    "kind": "seat",
-   "last_write_at": "2026-12-23T19:56:14+00:00",
-   "last_ok_at": "2026-12-23T19:56:14+00:00",
+   "last_write_at": "2026-12-23T19:52:56+00:00",
+   "last_ok_at": "2026-12-23T19:52:56+00:00",
    "files_window": 1,
    "rows_window": 2704,
    "rows_exact": true,
@@ -14413,13 +14413,13 @@
   {
    "producer": "gplearn_factory",
    "kind": "seat",
-   "last_write_at": "2026-12-23T20:05:19+00:00",
-   "last_ok_at": "2026-12-23T20:05:19+00:00",
-   "files_window": 10,
-   "rows_window": 18592,
+   "last_write_at": "2026-12-23T18:28:43+00:00",
+   "last_ok_at": "2026-12-23T18:28:43+00:00",
+   "files_window": 8,
+   "rows_window": 3009,
    "rows_exact": true,
    "status": "OK",
-   "why": "10 file(s) written in 24 h"
+   "why": "8 file(s) written in 24 h"
   },
   {
    "producer": "graveyard_resurrection",
@@ -15569,13 +15569,13 @@
   {
    "producer": "sec_edgar",
    "kind": "seat",
-   "last_write_at": "2026-12-23T18:45:48+00:00",
-   "last_ok_at": "2026-12-23T18:45:48+00:00",
-   "files_window": 6,
-   "rows_window": 13236,
+   "last_write_at": "2026-12-23T20:24:24+00:00",
+   "last_ok_at": "2026-12-23T20:24:24+00:00",
+   "files_window": 7,
+   "rows_window": 15882,
    "rows_exact": true,
    "status": "OK",
-   "why": "6 file(s) written in 24 h"
+   "why": "7 file(s) written in 24 h"
   },
   {
    "producer": "session_structure",
@@ -15755,13 +15755,13 @@
   {
    "producer": "tier1_ideas",
    "kind": "seat",
-   "last_write_at": "2026-12-23T20:00:19+00:00",
-   "last_ok_at": "2026-12-23T20:00:19+00:00",
-   "files_window": 3,
-   "rows_window": 2964,
+   "last_write_at": "2026-12-23T20:36:45+00:00",
+   "last_ok_at": "2026-12-23T20:36:45+00:00",
+   "files_window": 4,
+   "rows_window": 3233,
    "rows_exact": true,
    "status": "OK",
-   "why": "3 file(s) written in 24 h"
+   "why": "4 file(s) written in 24 h"
   },
   {
    "producer": "tier1_ideas_nas_a",
@@ -15906,13 +15906,13 @@
   {
    "producer": "world",
    "kind": "seat",
-   "last_write_at": "2026-12-23T18:58:53+00:00",
-   "last_ok_at": "2026-12-23T18:58:53+00:00",
-   "files_window": 32,
-   "rows_window": 2623292,
+   "last_write_at": "2026-12-23T20:27:38+00:00",
+   "last_ok_at": "2026-12-23T20:27:38+00:00",
+   "files_window": 33,
+   "rows_window": 2634968,
    "rows_exact": false,
    "status": "OK",
-   "why": "32 file(s) written in 24 h"
+   "why": "33 file(s) written in 24 h"
   },
   {
    "producer": "world_lab",
@@ -15956,5 +15956,5 @@
    "why": "6 file(s) written in 24 h"
   }
  ],
- "elapsed_s": 3417.72
+ "elapsed_s": 4664.78
 }

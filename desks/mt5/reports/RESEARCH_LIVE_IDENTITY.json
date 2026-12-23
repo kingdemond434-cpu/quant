@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-23T02:29:45+00:00",
+ "generated_utc": "2026-12-23T20:32:50+00:00",
  "status": "MEASURED",
  "inputs": {
   "sleeves": "desks/mt5/data/sleeves.json",
   "survivors": "desks/mt5/reports/UNIVERSAL_SURVIVORS.json",
-  "survivor_rows": 10927,
-  "registry_rows": 12081,
-  "docket_cells": 3677017
+  "survivor_rows": 11002,
+  "registry_rows": 12226,
+  "docket_cells": 3735297
  },
  "fields": [
   "family",
@@ -15,186 +15,71 @@
   "params",
   "code"
  ],
- "n_live": 141,
+ "n_live": 52,
  "counts": {
-  "MATCH": 1,
+  "MATCH": 0,
   "MISMATCH": 0,
-  "UNMEASURED": 140
+  "UNMEASURED": 52
  },
  "mismatched": [],
  "unmeasured": [
   "AUDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=CADCHF",
-  "AUDCAD.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-  "AUDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPNOK",
-  "AUDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=12_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0",
-  "AUDCAD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=16",
-  "AUDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=USDSEK",
-  "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-  "AUDNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_side=-1_stamp_hour=21",
-  "AUDNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21",
   "AUDNZD.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=GBPZAR",
-  "AUDNZD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
   "XAUUSD.london_am@M15#atr_n=20_rr=3.0_session=london",
   "AUDUSD.overnight_gap_decay.asia@M15#representation=price_only",
-  "BTCUSD.monday_gap.asia#regime=low_vol_selector=asia",
-  "CADCHF.relative_value.asia@M15#peer_symbol=AUDNZD_session=asia",
-  "BTCUSD.monday_gap.asia#regime=low_vol",
-  "CADJPY.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
   "EURCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=US500_symbol=GBPNOK",
-  "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-  "GBPCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
   "GBPNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0",
   "GBPNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['min', 'vol', 8]_hold_bars=24_norm=240_rr=1.5_session=ny_side_mode=fade_stop_atr=2.0",
-  "GBPNZD.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
   "NZDCHF.jump.asia@M30#session=london_side_mode=revert",
-  "NZDJPY.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-  "EURCHF.spread_state.asia#hold_bars=8_min_move_atr=0.5_mode=spike_reversion_session=asia_spike_pct=0.95",
   "CADCHF.joint_genome.asia@M30#atr_n=20_base_family=formula_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_state_band=active_stop_atr=2.0",
-  "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-  "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-  "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-  "GBPJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=0",
-  "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-  "NZDJPY.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+  "GBPJPY.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
   "AUDUSD.overnight_gap_decay.asia@M15#gap_atr=1.0_session=asia_ttl_bars=128",
-  "AUDJPY.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
-  "AUDNZD.clock_transition.asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+  "AUDCHF.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
   "CADCHF.monday_gap.asia#atr_n=20_min_gap_atr=0.2_mode=fade_rr=1.8_session=asia_ttl_bars=48",
-  "CADCHF.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=4",
-  "EURGBP.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "EURJPY.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
   "EURJPY.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
-  "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-  "GBPAUD.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-  "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-  "NZDJPY.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=1",
-  "NZDJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=1",
   "AUDCAD.exit_operated.asia#base_family=overnight_gap_decay_base_params={}_exit_on_anchor_flip=False_expansion_mult=1.25_session=asia",
   "AUDCHF.clock_transition.asia#hold_bars=2_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
   "AUDCHF.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
-  "EURGBP.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+  "GBPJPY.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
   "GBPAUD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0",
-  "NZDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=afternoon_stamp_hour=1",
-  "EURNZD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-  "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=4_norm=240_regime=month_end_rr=1.5_side_mode=follow_stop_atr=2.0",
-  "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_side_mode=follow_stop_atr=2.0",
-  "AUDCHF.joint_genome.asia@M15#atr_n=20_base_family=formula_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_state_band=active_stop_atr=2.0",
   "EURUSD.overnight_gap_decay.asia@M15#atr_n=14_gap_atr=1.0_rr=1.5_stop_atr=1.8_ttl_bars=10",
-  "XAUEUR.asia@M15#atr_n=20_midpoint_filter=off_range_filter=all_regime=high_vol_spread_gate=False_trend_filter=none_ttl_bars=96_vol_filter=all_wait_bars=16",
-  "NZDJPY.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-  "CADJPY.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_side=1_stamp_hour=1",
   "GBPCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_session=afternoon_stop_atr=2.5_thr=0.0_weekday=0",
   "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['mean', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+  "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
   "XAUUSD.asia#regime=low_vol_rr=2.5_session=asia_ttl_bars=24_vol_filter=high",
-  "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-  "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-  "GBPCHF.spread_state.asia#hold_bars=8_min_move_atr=0.5_mode=spike_reversion_regime=month_end_session=asia_spike_pct=0.95",
-  "GBPCHF.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+  "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['delta', 'spread', 5], 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
   "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=4_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-  "CADJPY.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
-  "CADJPY.joint_genome.asia@M30#base_family=clock_transition_hold_bars=4096_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=calm",
+  "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
   "CADCHF.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+  "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['sum', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
   "CADCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_side=1_stamp_hour=1",
   "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['mean', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-  "CADCHF.clock_transition.asia@M30#hold_bars=4096_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-  "EURCAD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1",
-  "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+  "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+  "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+  "CADCHF.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+  "CADCHF.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
   "GBPCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'LTCUSD', 'BTCUSD', 'EURUSD', 'EURGBP', 'AUDUSD', 'USDSGD']_lookback=240_session=asia_side_mode=revert_ttl_bars=32",
-  "CADJPY.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1",
-  "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['mean', 'spread', 2], 2]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-  "EURAUD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=2_hour=23_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=-1",
-  "USDCHF.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1",
   "EURCHF.cross_asset_residual.asia@M15#factor_symbols=['BTCUSD']_regime=high_vol_session=asia",
-  "USDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_side=1_stamp_hour=1",
-  "AUDCHF.clock_transition.asia@M15#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
-  "AUDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_session=asia_stamp_hour=1",
-  "EURCHF.overnight_gap_decay.asia#gap_atr=1.0_session=london_am_ttl_bars=64",
-  "GBPCHF.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=london_am_stamp_hour=1",
-  "CADCHF.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
-  "EURCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['sum', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-  "EURCAD.joint_genome.asia@M30#base_family=clock_transition_hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1_state_band=active",
   "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-  "EURAUD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-  "EURGBP.joint_genome.asia@M30#base_family=clock_transition_hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=calm",
-  "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-  "CADCHF.triangle.asia#leg_b_symbol=USDCAD_leg_c_symbol=USDCHF_sign_b=-1_sign_c=1",
+  "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
   "USDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_regime=month_end_rr=1.5_side_mode=fade_stop_atr=2.0",
-  "NAS100.mass_screen_lead.asia@M5#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=lead_ret_1_gv=1_hold=12_hour=-1_leader=GER40_op=lt_stop_atr=2.5_thr=-0.620803_weekday=-1",
-  "NAS100.mass_screen_lead.asia@M5#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=lead_ret_1_gv=1_hold=24_hour=-1_leader=GER40_op=gt_stop_atr=2.5_thr=0.767606_weekday=-1",
   "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-  "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-  "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-  "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-  "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-  "CADJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=-1",
-  "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=USDSEK",
-  "AUDCHF.overnight_gap_decay.asia#selector=asia",
-  "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=64_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-  "NZDCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=afternoon_stamp_hour=1",
-  "GBPJPY.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
   "XAUUSD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1",
-  "AUDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=-1",
-  "AUDCHF.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
-  "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
-  "CADCHF.rule_builder.asia#add_every_r=0.0_add_frac=0.0_add_max=0_atr_n=14_entry_tree=['gt', 'spread', 0.43]_exit_tree=['not', ['gt', 'spread', 0.43]]_expansion_mult=0.0_filters=[]_invert=False_max_hold_bars=8_stop_atr=2.5",
   "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
-  "CADJPY.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
-  "CADJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=48_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
-  "EURCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1",
-  "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
   "EURCHF.mass_screen_cond.asia@M30#atr_n=20_cond_feat=hour_cond_hi=8.0_cond_lo=0.0_direction=1_feat=ret_1_gv=1_hold=2_hour=-1_leader=_op=lt_session=asia_stop_atr=2.5_thr=-1.53191_weekday=-1",
-  "EURGBP.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1",
-  "EURGBP.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
-  "GBPAUD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_side=1_stamp_hour=1",
-  "GBPAUD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
-  "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-  "GBPCHF.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
-  "GBPJPY.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
-  "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-  "NZDCAD.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
-  "NZDCHF.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
-  "GBPCHF.overnight_gap_decay.asia#gap_atr=1.0_session=afternoon_ttl_bars=1",
+  "GBPCAD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_session=ny_open_side=-1_stamp_hour=23",
+  "GBPJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=-1",
   "AUDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=afternoon_stop_atr=2.5_thr=0.0_weekday=-1",
   "CADCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=london_am_symbol=CADCHF",
-  "CADCHF.overnight_gap_decay.asia#gap_atr=1.0_session=london_am_ttl_bars=32",
-  "XAUAUD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1",
-  "CHFJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0",
-  "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=afternoon_stop_atr=2.5_thr=0.0_weekday=-1",
-  "GBPJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
-  "XAGEUR.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=ny_open_stamp_hour=1",
-  "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
-  "CHFJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0"
+  "CHFJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0",
+  "GBPCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=-1",
+  "CADJPY.entry_conditioned.asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_dows=[0]_symbol=GBPJPY"
  ],
  "live_code_hash_mismatch": 0,
  "live_code_hash_unmeasured": 0,
  "defects": [],
  "rows": [
-  {
-   "name": "audchf_overnight_gap_decay_asia_p_44136fa355b3678a",
-   "exec": "family_market",
-   "certificate_cell": "external.AUDCHF.overnight_gap_decay.p=44136fa355b3678a",
-   "survivor": "external.AUDCHF.overnight_gap_decay.p=44136fa355b3678a",
-   "params_basis": "docket_digest",
-   "code": {
-    "live": "dee21b8288689a59",
-    "live_behaviour": "3abd00297dacc4f9",
-    "clock": "AUDCHF.overnight_gap_decay.asia",
-    "frozen": "dee21b8288689a59",
-    "frozen_behaviour": "3abd00297dacc4f9"
-   },
-   "traded": {
-    "family": "overnight_gap_decay",
-    "symbol": "AUDCHF",
-    "selector": "asia",
-    "params": {}
-   },
-   "certified": {
-    "family": "overnight_gap_decay",
-    "symbol": "AUDCHF",
-    "selector": "asia",
-    "params": {}
-   },
-   "verdict": "MATCH"
-  },
   {
    "name": "AUDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=CADCHF",
    "exec": "family_market",
@@ -203,74 +88,11 @@
    "why": "certificate 'AUDCAD.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=CADCHF' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
-   "name": "AUDCAD.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "AUDCAD.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'AUDCAD.clock_transition.asia@M30#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "AUDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPNOK",
-   "exec": "family_market",
-   "certificate_cell": "AUDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPNOK",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'AUDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=GBPNOK' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "AUDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=12_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "AUDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=12_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"AUDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=12_norm=240_regime=high_vol_rr=1.5_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "AUDCAD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=16",
-   "exec": "family_market",
-   "certificate_cell": "AUDCAD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=16",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'AUDCAD.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=16' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "AUDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=USDSEK",
-   "exec": "family_market",
-   "certificate_cell": "AUDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=USDSEK",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'AUDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_symbol=USDSEK' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=16_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "AUDNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_side=-1_stamp_hour=21",
-   "exec": "family_market",
-   "certificate_cell": "AUDNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_side=-1_stamp_hour=21",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'AUDNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_side=-1_stamp_hour=21' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "AUDNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21",
-   "exec": "family_market",
-   "certificate_cell": "AUDNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'AUDNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
    "name": "AUDNZD.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=GBPZAR",
    "exec": "family_market",
    "certificate_cell": "AUDNZD.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=GBPZAR",
    "verdict": "UNMEASURED",
    "why": "certificate 'AUDNZD.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=GBPZAR' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "AUDNZD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
-   "exec": "family_market",
-   "certificate_cell": "AUDNZD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'AUDNZD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
    "name": "XAUUSD.london_am@M15#atr_n=20_rr=3.0_session=london",
@@ -287,53 +109,11 @@
    "why": "certificate 'AUDUSD.overnight_gap_decay.asia@M15#representation=price_only' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
-   "name": "BTCUSD.monday_gap.asia#regime=low_vol_selector=asia",
-   "exec": "family_market",
-   "certificate_cell": "BTCUSD.monday_gap.asia#regime=low_vol_selector=asia",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'BTCUSD.monday_gap.asia#regime=low_vol_selector=asia' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "CADCHF.relative_value.asia@M15#peer_symbol=AUDNZD_session=asia",
-   "exec": "family_market",
-   "certificate_cell": "CADCHF.relative_value.asia@M15#peer_symbol=AUDNZD_session=asia",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'CADCHF.relative_value.asia@M15#peer_symbol=AUDNZD_session=asia' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "BTCUSD.monday_gap.asia#regime=low_vol",
-   "exec": "family_market",
-   "certificate_cell": "BTCUSD.monday_gap.asia#regime=low_vol",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'BTCUSD.monday_gap.asia#regime=low_vol' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "CADJPY.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "CADJPY.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'CADJPY.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
    "name": "EURCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=US500_symbol=GBPNOK",
    "exec": "family_market",
    "certificate_cell": "EURCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=US500_symbol=GBPNOK",
    "verdict": "UNMEASURED",
    "why": "certificate 'EURCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=US500_symbol=GBPNOK' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "GBPCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "GBPCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'GBPCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
    "name": "GBPNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0",
@@ -350,32 +130,11 @@
    "why": "certificate \"GBPNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['min', 'vol', 8]_hold_bars=24_norm=240_rr=1.5_session=ny_side_mode=fade_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
-   "name": "GBPNZD.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "GBPNZD.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'GBPNZD.clock_transition.asia#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
    "name": "NZDCHF.jump.asia@M30#session=london_side_mode=revert",
    "exec": "family_market",
    "certificate_cell": "NZDCHF.jump.asia@M30#session=london_side_mode=revert",
    "verdict": "UNMEASURED",
    "why": "certificate 'NZDCHF.jump.asia@M30#session=london_side_mode=revert' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "NZDJPY.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "NZDJPY.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'NZDJPY.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "EURCHF.spread_state.asia#hold_bars=8_min_move_atr=0.5_mode=spike_reversion_session=asia_spike_pct=0.95",
-   "exec": "family_market",
-   "certificate_cell": "EURCHF.spread_state.asia#hold_bars=8_min_move_atr=0.5_mode=spike_reversion_session=asia_spike_pct=0.95",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'EURCHF.spread_state.asia#hold_bars=8_min_move_atr=0.5_mode=spike_reversion_session=asia_spike_pct=0.95' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
    "name": "CADCHF.joint_genome.asia@M30#atr_n=20_base_family=formula_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_state_band=active_stop_atr=2.0",
@@ -385,46 +144,11 @@
    "why": "certificate \"CADCHF.joint_genome.asia@M30#atr_n=20_base_family=formula_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_state_band=active_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
-   "name": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "name": "GBPJPY.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
    "exec": "family_market",
-   "certificate_cell": "NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
+   "certificate_cell": "GBPJPY.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
    "verdict": "UNMEASURED",
-   "why": "certificate \"NZDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=16_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "GBPJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=0",
-   "exec": "family_market",
-   "certificate_cell": "GBPJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=0",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'GBPJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=0' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "NZDJPY.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "NZDJPY.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'NZDJPY.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
+   "why": "certificate 'GBPJPY.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
    "name": "AUDUSD.overnight_gap_decay.asia@M15#gap_atr=1.0_session=asia_ttl_bars=128",
@@ -434,18 +158,11 @@
    "why": "certificate 'AUDUSD.overnight_gap_decay.asia@M15#gap_atr=1.0_session=asia_ttl_bars=128' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
-   "name": "AUDJPY.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
+   "name": "AUDCHF.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
    "exec": "family_market",
-   "certificate_cell": "AUDJPY.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
+   "certificate_cell": "AUDCHF.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
    "verdict": "UNMEASURED",
-   "why": "certificate 'AUDJPY.clock_transition.asia#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "AUDNZD.clock_transition.asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "AUDNZD.clock_transition.asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'AUDNZD.clock_transition.asia#hold_bars=2048_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
+   "why": "certificate 'AUDCHF.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
    "name": "CADCHF.monday_gap.asia#atr_n=20_min_gap_atr=0.2_mode=fade_rr=1.8_session=asia_ttl_bars=48",
@@ -455,18 +172,11 @@
    "why": "certificate 'CADCHF.monday_gap.asia#atr_n=20_min_gap_atr=0.2_mode=fade_rr=1.8_session=asia_ttl_bars=48' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
-   "name": "CADCHF.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=4",
+   "name": "EURJPY.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
    "exec": "family_market",
-   "certificate_cell": "CADCHF.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=4",
+   "certificate_cell": "EURJPY.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
    "verdict": "UNMEASURED",
-   "why": "certificate 'CADCHF.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=4' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "EURGBP.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "EURGBP.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"EURGBP.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
+   "why": "certificate 'EURJPY.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
    "name": "EURJPY.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
@@ -474,41 +184,6 @@
    "certificate_cell": "EURJPY.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
    "verdict": "UNMEASURED",
    "why": "certificate 'EURJPY.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"AUDNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "GBPAUD.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "GBPAUD.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"GBPAUD.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "NZDJPY.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=1",
-   "exec": "family_market",
-   "certificate_cell": "NZDJPY.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'NZDJPY.overnight_gap_decay.asia#gap_atr=1.0_ttl_bars=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "NZDJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=1",
-   "exec": "family_market",
-   "certificate_cell": "NZDJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'NZDJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=1' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
    "name": "AUDCAD.exit_operated.asia#base_family=overnight_gap_decay_base_params={}_exit_on_anchor_flip=False_expansion_mult=1.25_session=asia",
@@ -532,11 +207,11 @@
    "why": "certificate 'AUDCHF.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
-   "name": "EURGBP.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "name": "GBPJPY.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
    "exec": "family_market",
-   "certificate_cell": "EURGBP.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "certificate_cell": "GBPJPY.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23",
    "verdict": "UNMEASURED",
-   "why": "certificate \"EURGBP.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
+   "why": "certificate 'GBPJPY.clock_transition.asia#hold_bars=8_label=broker_rollover_lead_bars=1_mode=into_side=-1_stamp_hour=23' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
    "name": "GBPAUD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0",
@@ -546,67 +221,11 @@
    "why": "certificate 'GBPAUD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=0' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
-   "name": "NZDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=afternoon_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "NZDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=afternoon_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'NZDCAD.clock_transition.asia@M15#hold_bars=8_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=afternoon_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "EURNZD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "EURNZD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"EURNZD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=4_norm=240_regime=month_end_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=4_norm=240_regime=month_end_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=4_norm=240_regime=month_end_rr=1.5_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"AUDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "AUDCHF.joint_genome.asia@M15#atr_n=20_base_family=formula_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_state_band=active_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "AUDCHF.joint_genome.asia@M15#atr_n=20_base_family=formula_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_state_band=active_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"AUDCHF.joint_genome.asia@M15#atr_n=20_base_family=formula_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_state_band=active_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
    "name": "EURUSD.overnight_gap_decay.asia@M15#atr_n=14_gap_atr=1.0_rr=1.5_stop_atr=1.8_ttl_bars=10",
    "exec": "family_market",
    "certificate_cell": "EURUSD.overnight_gap_decay.asia@M15#atr_n=14_gap_atr=1.0_rr=1.5_stop_atr=1.8_ttl_bars=10",
    "verdict": "UNMEASURED",
    "why": "certificate 'EURUSD.overnight_gap_decay.asia@M15#atr_n=14_gap_atr=1.0_rr=1.5_stop_atr=1.8_ttl_bars=10' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "XAUEUR.asia@M15#atr_n=20_midpoint_filter=off_range_filter=all_regime=high_vol_spread_gate=False_trend_filter=none_ttl_bars=96_vol_filter=all_wait_bars=16",
-   "exec": null,
-   "certificate_cell": "XAUEUR.asia@M15#atr_n=20_midpoint_filter=off_range_filter=all_regime=high_vol_spread_gate=False_trend_filter=none_ttl_bars=96_vol_filter=all_wait_bars=16",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'XAUEUR.asia@M15#atr_n=20_midpoint_filter=off_range_filter=all_regime=high_vol_spread_gate=False_trend_filter=none_ttl_bars=96_vol_filter=all_wait_bars=16' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "NZDJPY.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "NZDJPY.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'NZDJPY.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "CADJPY.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_side=1_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "CADJPY.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_side=1_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'CADJPY.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_regime=high_vol_session=asia_side=1_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
    "name": "GBPCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_regime=high_vol_session=afternoon_stop_atr=2.5_thr=0.0_weekday=0",
@@ -623,6 +242,13 @@
    "why": "certificate \"CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['mean', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
+   "name": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "exec": "family_market",
+   "certificate_cell": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+   "verdict": "UNMEASURED",
+   "why": "certificate \"CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
+  },
+  {
    "name": "XAUUSD.asia#regime=low_vol_rr=2.5_session=asia_ttl_bars=24_vol_filter=high",
    "exec": null,
    "certificate_cell": "XAUUSD.asia#regime=low_vol_rr=2.5_session=asia_ttl_bars=24_vol_filter=high",
@@ -630,32 +256,11 @@
    "why": "certificate 'XAUUSD.asia#regime=low_vol_rr=2.5_session=asia_ttl_bars=24_vol_filter=high' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
-   "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "name": "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['delta', 'spread', 5], 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
    "exec": "family_market",
-   "certificate_cell": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+   "certificate_cell": "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['delta', 'spread', 5], 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
    "verdict": "UNMEASURED",
-   "why": "certificate \"NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "GBPCHF.spread_state.asia#hold_bars=8_min_move_atr=0.5_mode=spike_reversion_regime=month_end_session=asia_spike_pct=0.95",
-   "exec": "family_market",
-   "certificate_cell": "GBPCHF.spread_state.asia#hold_bars=8_min_move_atr=0.5_mode=spike_reversion_regime=month_end_session=asia_spike_pct=0.95",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'GBPCHF.spread_state.asia#hold_bars=8_min_move_atr=0.5_mode=spike_reversion_regime=month_end_session=asia_spike_pct=0.95' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "GBPCHF.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "GBPCHF.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'GBPCHF.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
+   "why": "certificate \"GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['delta', 'spread', 5], 5]]_hold_bars=8_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
    "name": "CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=4_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -665,18 +270,11 @@
    "why": "certificate \"CADCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=4_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
-   "name": "CADJPY.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
+   "name": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
    "exec": "family_market",
-   "certificate_cell": "CADJPY.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
+   "certificate_cell": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
    "verdict": "UNMEASURED",
-   "why": "certificate 'CADJPY.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "CADJPY.joint_genome.asia@M30#base_family=clock_transition_hold_bars=4096_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=calm",
-   "exec": "family_market",
-   "certificate_cell": "CADJPY.joint_genome.asia@M30#base_family=clock_transition_hold_bars=4096_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=calm",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'CADJPY.joint_genome.asia@M30#base_family=clock_transition_hold_bars=4096_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=calm' is not a UNIVERSAL_SURVIVORS cell on this host"
+   "why": "certificate \"CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
    "name": "CADCHF.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
@@ -684,6 +282,13 @@
    "certificate_cell": "CADCHF.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
    "verdict": "UNMEASURED",
    "why": "certificate 'CADCHF.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
+  },
+  {
+   "name": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['sum', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "exec": "family_market",
+   "certificate_cell": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['sum', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "verdict": "UNMEASURED",
+   "why": "certificate \"CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['sum', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
    "name": "CADCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=2_mode=into_session=asia_side=1_stamp_hour=1",
@@ -700,25 +305,32 @@
    "why": "certificate \"CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['mean', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
-   "name": "CADCHF.clock_transition.asia@M30#hold_bars=4096_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "name": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
    "exec": "family_market",
-   "certificate_cell": "CADCHF.clock_transition.asia@M30#hold_bars=4096_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1",
+   "certificate_cell": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
    "verdict": "UNMEASURED",
-   "why": "certificate 'CADCHF.clock_transition.asia@M30#hold_bars=4096_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
+   "why": "certificate \"CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
-   "name": "EURCAD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1",
+   "name": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
    "exec": "family_market",
-   "certificate_cell": "EURCAD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1",
+   "certificate_cell": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
    "verdict": "UNMEASURED",
-   "why": "certificate 'EURCAD.clock_transition.asia@M30#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
+   "why": "certificate \"CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
-   "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "name": "CADCHF.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
    "exec": "family_market",
-   "certificate_cell": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "certificate_cell": "CADCHF.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
    "verdict": "UNMEASURED",
-   "why": "certificate \"AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
+   "why": "certificate 'CADCHF.clock_transition.asia@M30#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
+  },
+  {
+   "name": "CADCHF.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "exec": "family_market",
+   "certificate_cell": "CADCHF.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+   "verdict": "UNMEASURED",
+   "why": "certificate 'CADCHF.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
    "name": "GBPCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'LTCUSD', 'BTCUSD', 'EURUSD', 'EURGBP', 'AUDUSD', 'USDSGD']_lookback=240_session=asia_side_mode=revert_ttl_bars=32",
@@ -728,95 +340,11 @@
    "why": "certificate \"GBPCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'LTCUSD', 'BTCUSD', 'EURUSD', 'EURGBP', 'AUDUSD', 'USDSGD']_lookback=240_session=asia_side_mode=revert_ttl_bars=32\" is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
-   "name": "CADJPY.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "CADJPY.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'CADJPY.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['mean', 'spread', 2], 2]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['mean', 'spread', 2], 2]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"GBPCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['mean', 'spread', 2], 2]_hold_bars=2_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "EURAUD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=2_hour=23_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=-1",
-   "exec": "family_market",
-   "certificate_cell": "EURAUD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=2_hour=23_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=-1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'EURAUD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=2_hour=23_leader=_op=gt_regime=high_vol_stop_atr=2.5_thr=0.0_weekday=-1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "USDCHF.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "USDCHF.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'USDCHF.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
    "name": "EURCHF.cross_asset_residual.asia@M15#factor_symbols=['BTCUSD']_regime=high_vol_session=asia",
    "exec": "family_market",
    "certificate_cell": "EURCHF.cross_asset_residual.asia@M15#factor_symbols=['BTCUSD']_regime=high_vol_session=asia",
    "verdict": "UNMEASURED",
    "why": "certificate \"EURCHF.cross_asset_residual.asia@M15#factor_symbols=['BTCUSD']_regime=high_vol_session=asia\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "USDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_side=1_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "USDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_side=1_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'USDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_side=1_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "AUDCHF.clock_transition.asia@M15#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "AUDCHF.clock_transition.asia@M15#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'AUDCHF.clock_transition.asia@M15#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "AUDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_session=asia_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "AUDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_session=asia_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'AUDCHF.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=month_end_session=asia_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "EURCHF.overnight_gap_decay.asia#gap_atr=1.0_session=london_am_ttl_bars=64",
-   "exec": "family_market",
-   "certificate_cell": "EURCHF.overnight_gap_decay.asia#gap_atr=1.0_session=london_am_ttl_bars=64",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'EURCHF.overnight_gap_decay.asia#gap_atr=1.0_session=london_am_ttl_bars=64' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "GBPCHF.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=london_am_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "GBPCHF.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=london_am_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'GBPCHF.clock_transition.asia#hold_bars=8_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=london_am_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "CADCHF.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "CADCHF.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'CADCHF.clock_transition.asia@M30#hold_bars=256_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "EURCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['sum', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "EURCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['sum', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"EURCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['sum', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "EURCAD.joint_genome.asia@M30#base_family=clock_transition_hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1_state_band=active",
-   "exec": "family_market",
-   "certificate_cell": "EURCAD.joint_genome.asia@M30#base_family=clock_transition_hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1_state_band=active",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'EURCAD.joint_genome.asia@M30#base_family=clock_transition_hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1_state_band=active' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
    "name": "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -826,32 +354,11 @@
    "why": "certificate \"EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
-   "name": "EURAUD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "name": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
    "exec": "family_market",
-   "certificate_cell": "EURAUD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+   "certificate_cell": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
    "verdict": "UNMEASURED",
-   "why": "certificate \"EURAUD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "EURGBP.joint_genome.asia@M30#base_family=clock_transition_hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=calm",
-   "exec": "family_market",
-   "certificate_cell": "EURGBP.joint_genome.asia@M30#base_family=clock_transition_hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=calm",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'EURGBP.joint_genome.asia@M30#base_family=clock_transition_hold_bars=64_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=calm' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"EURCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "CADCHF.triangle.asia#leg_b_symbol=USDCAD_leg_c_symbol=USDCHF_sign_b=-1_sign_c=1",
-   "exec": "family_market",
-   "certificate_cell": "CADCHF.triangle.asia#leg_b_symbol=USDCAD_leg_c_symbol=USDCHF_sign_b=-1_sign_c=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'CADCHF.triangle.asia#leg_b_symbol=USDCAD_leg_c_symbol=USDCHF_sign_b=-1_sign_c=1' is not a UNIVERSAL_SURVIVORS cell on this host"
+   "why": "certificate \"CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
    "name": "USDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_regime=month_end_rr=1.5_side_mode=fade_stop_atr=2.0",
@@ -861,95 +368,11 @@
    "why": "certificate \"USDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_regime=month_end_rr=1.5_side_mode=fade_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
-   "name": "NAS100.mass_screen_lead.asia@M5#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=lead_ret_1_gv=1_hold=12_hour=-1_leader=GER40_op=lt_stop_atr=2.5_thr=-0.620803_weekday=-1",
-   "exec": "family_market",
-   "certificate_cell": "NAS100.mass_screen_lead.asia@M5#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=lead_ret_1_gv=1_hold=12_hour=-1_leader=GER40_op=lt_stop_atr=2.5_thr=-0.620803_weekday=-1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'NAS100.mass_screen_lead.asia@M5#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=lead_ret_1_gv=1_hold=12_hour=-1_leader=GER40_op=lt_stop_atr=2.5_thr=-0.620803_weekday=-1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "NAS100.mass_screen_lead.asia@M5#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=lead_ret_1_gv=1_hold=24_hour=-1_leader=GER40_op=gt_stop_atr=2.5_thr=0.767606_weekday=-1",
-   "exec": "family_market",
-   "certificate_cell": "NAS100.mass_screen_lead.asia@M5#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=lead_ret_1_gv=1_hold=24_hour=-1_leader=GER40_op=gt_stop_atr=2.5_thr=0.767606_weekday=-1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'NAS100.mass_screen_lead.asia@M5#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=lead_ret_1_gv=1_hold=24_hour=-1_leader=GER40_op=gt_stop_atr=2.5_thr=0.767606_weekday=-1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
    "name": "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
    "exec": "family_market",
    "certificate_cell": "AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
    "verdict": "UNMEASURED",
    "why": "certificate \"AUDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"CADJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=6_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"CADJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "CADJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=-1",
-   "exec": "family_market",
-   "certificate_cell": "CADJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=-1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'CADJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=-1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=USDSEK",
-   "exec": "family_market",
-   "certificate_cell": "NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=USDSEK",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'NZDCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=asia_symbol=USDSEK' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "AUDCHF.overnight_gap_decay.asia#selector=asia",
-   "exec": "family_market",
-   "certificate_cell": "AUDCHF.overnight_gap_decay.asia#selector=asia",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'AUDCHF.overnight_gap_decay.asia#selector=asia' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=64_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=64_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=64_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "NZDCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=afternoon_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "NZDCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=afternoon_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'NZDCHF.clock_transition.asia@M15#hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=afternoon_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "GBPJPY.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "GBPJPY.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'GBPJPY.clock_transition.asia#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
    "name": "XAUUSD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1",
@@ -959,67 +382,11 @@
    "why": "certificate 'XAUUSD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
-   "name": "AUDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=-1",
-   "exec": "family_market",
-   "certificate_cell": "AUDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=-1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'AUDCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=-1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "AUDCHF.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
-   "exec": "family_market",
-   "certificate_cell": "AUDCHF.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'AUDCHF.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"AUDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=ny_open_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "CADCHF.rule_builder.asia#add_every_r=0.0_add_frac=0.0_add_max=0_atr_n=14_entry_tree=['gt', 'spread', 0.43]_exit_tree=['not', ['gt', 'spread', 0.43]]_expansion_mult=0.0_filters=[]_invert=False_max_hold_bars=8_stop_atr=2.5",
-   "exec": "family_market",
-   "certificate_cell": "CADCHF.rule_builder.asia#add_every_r=0.0_add_frac=0.0_add_max=0_atr_n=14_entry_tree=['gt', 'spread', 0.43]_exit_tree=['not', ['gt', 'spread', 0.43]]_expansion_mult=0.0_filters=[]_invert=False_max_hold_bars=8_stop_atr=2.5",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"CADCHF.rule_builder.asia#add_every_r=0.0_add_frac=0.0_add_max=0_atr_n=14_entry_tree=['gt', 'spread', 0.43]_exit_tree=['not', ['gt', 'spread', 0.43]]_expansion_mult=0.0_filters=[]_invert=False_max_hold_bars=8_stop_atr=2.5\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
    "name": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
    "exec": "family_market",
    "certificate_cell": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0",
    "verdict": "UNMEASURED",
    "why": "certificate \"CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=afternoon_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "CADJPY.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
-   "exec": "family_market",
-   "certificate_cell": "CADJPY.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'CADJPY.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "CADJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=48_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "CADJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=48_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"CADJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=48_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "EURCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "EURCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'EURCHF.clock_transition.asia@M15#hold_bars=16_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"EURCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=8_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
    "name": "EURCHF.mass_screen_cond.asia@M30#atr_n=20_cond_feat=hour_cond_hi=8.0_cond_lo=0.0_direction=1_feat=ret_1_gv=1_hold=2_hour=-1_leader=_op=lt_session=asia_stop_atr=2.5_thr=-1.53191_weekday=-1",
@@ -1029,81 +396,18 @@
    "why": "certificate 'EURCHF.mass_screen_cond.asia@M30#atr_n=20_cond_feat=hour_cond_hi=8.0_cond_lo=0.0_direction=1_feat=ret_1_gv=1_hold=2_hour=-1_leader=_op=lt_session=asia_stop_atr=2.5_thr=-1.53191_weekday=-1' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
-   "name": "EURGBP.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1",
+   "name": "GBPCAD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_session=ny_open_side=-1_stamp_hour=23",
    "exec": "family_market",
-   "certificate_cell": "EURGBP.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1",
+   "certificate_cell": "GBPCAD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_session=ny_open_side=-1_stamp_hour=23",
    "verdict": "UNMEASURED",
-   "why": "certificate 'EURGBP.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=ny_open_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
+   "why": "certificate 'GBPCAD.clock_transition.asia#hold_bars=4_label=broker_rollover_lead_bars=1_mode=into_session=ny_open_side=-1_stamp_hour=23' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
-   "name": "EURGBP.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
+   "name": "GBPJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=-1",
    "exec": "family_market",
-   "certificate_cell": "EURGBP.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
+   "certificate_cell": "GBPJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=-1",
    "verdict": "UNMEASURED",
-   "why": "certificate 'EURGBP.clock_transition.asia@M30#hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "GBPAUD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_side=1_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "GBPAUD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_side=1_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'GBPAUD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_side=1_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "GBPAUD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "GBPAUD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"GBPAUD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=ny_open_side_mode=fade_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=1_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "GBPCHF.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
-   "exec": "family_market",
-   "certificate_cell": "GBPCHF.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'GBPCHF.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "GBPJPY.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
-   "exec": "family_market",
-   "certificate_cell": "GBPJPY.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'GBPJPY.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"GBPJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=4_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "NZDCAD.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
-   "exec": "family_market",
-   "certificate_cell": "NZDCAD.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'NZDCAD.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "NZDCHF.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
-   "exec": "family_market",
-   "certificate_cell": "NZDCHF.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'NZDCHF.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "GBPCHF.overnight_gap_decay.asia#gap_atr=1.0_session=afternoon_ttl_bars=1",
-   "exec": "family_market",
-   "certificate_cell": "GBPCHF.overnight_gap_decay.asia#gap_atr=1.0_session=afternoon_ttl_bars=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'GBPCHF.overnight_gap_decay.asia#gap_atr=1.0_session=afternoon_ttl_bars=1' is not a UNIVERSAL_SURVIVORS cell on this host"
+   "why": "certificate 'GBPJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=ny_open_stop_atr=2.5_thr=0.0_weekday=-1' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
    "name": "AUDCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=afternoon_stop_atr=2.5_thr=0.0_weekday=-1",
@@ -1120,60 +424,25 @@
    "why": "certificate 'CADCHF.entry_conditioned.asia#base_family=overnight_gap_decay_dows=[0]_session=london_am_symbol=CADCHF' is not a UNIVERSAL_SURVIVORS cell on this host"
   },
   {
-   "name": "CADCHF.overnight_gap_decay.asia#gap_atr=1.0_session=london_am_ttl_bars=32",
-   "exec": "family_market",
-   "certificate_cell": "CADCHF.overnight_gap_decay.asia#gap_atr=1.0_session=london_am_ttl_bars=32",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'CADCHF.overnight_gap_decay.asia#gap_atr=1.0_session=london_am_ttl_bars=32' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "XAUAUD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "XAUAUD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'XAUAUD.clock_transition.asia@M30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "CHFJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "CHFJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"CHFJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=8_norm=240_rr=1.5_session=afternoon_side_mode=fade_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=afternoon_stop_atr=2.5_thr=0.0_weekday=-1",
-   "exec": "family_market",
-   "certificate_cell": "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=afternoon_stop_atr=2.5_thr=0.0_weekday=-1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=afternoon_stop_atr=2.5_thr=0.0_weekday=-1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "GBPJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "GBPJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'GBPJPY.clock_transition.asia@M15#hold_bars=1_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "XAGEUR.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=ny_open_stamp_hour=1",
-   "exec": "family_market",
-   "certificate_cell": "XAGEUR.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=ny_open_stamp_hour=1",
-   "verdict": "UNMEASURED",
-   "why": "certificate 'XAGEUR.clock_transition.asia@M30#hold_bars=32_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=ny_open_stamp_hour=1' is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
-   "name": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
-   "exec": "family_market",
-   "certificate_cell": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0",
-   "verdict": "UNMEASURED",
-   "why": "certificate \"GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=follow_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
-  },
-  {
    "name": "CHFJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0",
    "exec": "family_market",
    "certificate_cell": "CHFJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0",
    "verdict": "UNMEASURED",
    "why": "certificate \"CHFJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=4_norm=240_rr=1.5_session=london_am_side_mode=fade_stop_atr=2.0\" is not a UNIVERSAL_SURVIVORS cell on this host"
+  },
+  {
+   "name": "GBPCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=-1",
+   "exec": "family_market",
+   "certificate_cell": "GBPCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=-1",
+   "verdict": "UNMEASURED",
+   "why": "certificate 'GBPCHF.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=1_hour=22_leader=_op=gt_session=london_am_stop_atr=2.5_thr=0.0_weekday=-1' is not a UNIVERSAL_SURVIVORS cell on this host"
+  },
+  {
+   "name": "CADJPY.entry_conditioned.asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_dows=[0]_symbol=GBPJPY",
+   "exec": "family_market",
+   "certificate_cell": "CADJPY.entry_conditioned.asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_dows=[0]_symbol=GBPJPY",
+   "verdict": "UNMEASURED",
+   "why": "certificate \"CADJPY.entry_conditioned.asia@M30#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_dows=[0]_symbol=GBPJPY\" is not a UNIVERSAL_SURVIVORS cell on this host"
   }
  ],
  "consumer": "libs/tiers/promotion_authority._identity_mismatches (via review_live, run by research/tier_s.py door -> data/tier_s/live_door.json; that file's reader, promoter.retire_tier_s_live, is the unapplied sealed patch T4)"

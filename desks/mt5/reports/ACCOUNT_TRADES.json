@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-23T20:16:38+00:00",
- "at": "2026-12-23T20:16:38+00:00",
+ "generated_utc": "2026-12-23T20:46:42+00:00",
+ "at": "2026-12-23T20:46:42+00:00",
  "source": "live_ledger_prop.jsonl",
  "rule": "counted from closed deals only; a status row never counts as a trade",
  "books": {
@@ -17,7 +17,7 @@
     "volume": 1.25,
     "r_multiple": 0.7316
    },
-   "days_since_last_deal": 0.09,
+   "days_since_last_deal": 0.12,
    "symbols_30d": [
     "AUDCAD",
     "AUDCHF",
@@ -91,7 +91,7 @@
    "r_sum_30d": -24.0442,
    "allocator_join_30d": {
     "status": "MEASURED",
-    "allocator_generated_at": "2026-12-23T20:14:00+00:00",
+    "allocator_generated_at": "2026-12-23T20:45:02+00:00",
     "join": "allocator column (row sleeve, else parsed from the certificate key), never the certificate id",
     "deals_30d": 136,
     "in_priced_columns_now": 1,
@@ -174,7 +174,7 @@
     "volume": 0.38,
     "r_multiple": -1.0088
    },
-   "days_since_last_deal": 0.19,
+   "days_since_last_deal": 0.21,
    "symbols_30d": [
     "AUDCAD",
     "AUDCHF",
@@ -263,11 +263,11 @@
    "r_sum_30d": -34.1409,
    "allocator_join_30d": {
     "status": "MEASURED",
-    "allocator_generated_at": "2026-12-23T20:15:00+00:00",
+    "allocator_generated_at": "2026-12-23T20:43:38+00:00",
     "join": "allocator column (row sleeve, else parsed from the certificate key), never the certificate id",
     "deals_30d": 314,
     "in_priced_columns_now": 27,
-    "in_funded_columns_now": 26,
+    "in_funded_columns_now": 20,
     "no_column_by_lane": {},
     "columns_not_priced_now": {
      "EURGBP_formula_asia": 22,
@@ -394,7 +394,7 @@
   "E8": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-23T20:16:38+00:00",
+   "measured_at": "2026-12-23T20:46:42+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-23T18:00:12+00:00",
    "deals_24h": 17,
@@ -404,7 +404,7 @@
   "FTMO": {
    "status": "MEASURED",
    "why": null,
-   "measured_at": "2026-12-23T20:16:38+00:00",
+   "measured_at": "2026-12-23T20:46:42+00:00",
    "source": "MT5 deal history via live_ledger_prop.jsonl",
    "last_deal_utc": "2026-12-23T15:45:54+00:00",
    "deals_24h": 18,

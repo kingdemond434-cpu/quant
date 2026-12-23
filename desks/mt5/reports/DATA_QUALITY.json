@@ -219,10 +219,10 @@
     "2026-09": 0.9148,
     "2026-10": 0.9129,
     "2026-11": 0.9206,
-    "2026-12": 0.9328
+    "2026-12": 0.9333
    },
-   "spread_zero_share_latest_month": 0.9328,
-   "spread_zero_share_recent": 0.9212
+   "spread_zero_share_latest_month": 0.9333,
+   "spread_zero_share_recent": 0.9214
   },
   "AUDCHF": {
    "bar_spread_status": "UNMEASURED_COST",
@@ -335,10 +335,10 @@
     "2026-09": 0.9186,
     "2026-10": 0.9242,
     "2026-11": 0.9464,
-    "2026-12": 0.9428
+    "2026-12": 0.9432
    },
-   "spread_zero_share_latest_month": 0.9428,
-   "spread_zero_share_recent": 0.9372
+   "spread_zero_share_latest_month": 0.9432,
+   "spread_zero_share_recent": 0.9374
   },
   "AUDHUF": {
    "bar_spread_status": "MEASURED",
@@ -567,10 +567,10 @@
     "2026-09": 0.9167,
     "2026-10": 0.9129,
     "2026-11": 0.9167,
-    "2026-12": 0.9204
+    "2026-12": 0.9212
    },
-   "spread_zero_share_latest_month": 0.9204,
-   "spread_zero_share_recent": 0.9163
+   "spread_zero_share_latest_month": 0.9212,
+   "spread_zero_share_recent": 0.9166
   },
   "AUDNZD": {
    "bar_spread_status": "MEASURED",
@@ -15727,75 +15727,40 @@
  "n_series": 145,
  "n_measured": 145,
  "n_unreadable": 0,
- "mean_score": 0.7178,
+ "mean_score": 0.7483,
  "min_score": 0.0,
- "mean_content_score": 0.7392,
- "n_quarantined": 10,
+ "mean_content_score": 0.7697,
+ "n_quarantined": 5,
  "quarantined": {
-  "XALUSD": {
+  "ADAUSD": {
    "why": [
     "future_stamped_bars",
     "content_score 0.0 < 0.5"
    ],
    "score": 0.0
   },
-  "XCUUSD": {
+  "AUDHUF": {
    "why": [
     "future_stamped_bars",
     "content_score 0.0 < 0.5"
    ],
    "score": 0.0
   },
-  "XLMUSD": {
+  "AUDJPY": {
    "why": [
     "future_stamped_bars",
     "content_score 0.0 < 0.5"
    ],
    "score": 0.0
   },
-  "XNGUSD": {
+  "AUDNZD": {
    "why": [
     "future_stamped_bars",
     "content_score 0.0 < 0.5"
    ],
    "score": 0.0
   },
-  "XNIUSD": {
-   "why": [
-    "future_stamped_bars",
-    "content_score 0.0 < 0.5"
-   ],
-   "score": 0.0
-  },
-  "XPBUSD": {
-   "why": [
-    "future_stamped_bars",
-    "content_score 0.0 < 0.5"
-   ],
-   "score": 0.0
-  },
-  "XPDUSD": {
-   "why": [
-    "future_stamped_bars",
-    "content_score 0.0 < 0.5"
-   ],
-   "score": 0.0
-  },
-  "XTIUSD": {
-   "why": [
-    "future_stamped_bars",
-    "content_score 0.0 < 0.5"
-   ],
-   "score": 0.0
-  },
-  "XZNUSD": {
-   "why": [
-    "future_stamped_bars",
-    "content_score 0.0 < 0.5"
-   ],
-   "score": 0.0
-  },
-  "ZARJPY": {
+  "XAUUSD": {
    "why": [
     "future_stamped_bars",
     "content_score 0.0 < 0.5"
@@ -15816,9 +15781,37 @@
   "duplicates": 1.0,
   "alignment": 1.0,
   "outliers": 0.9764,
-  "pit": 0.931
+  "pit": 0.9655
  },
  "worst": [
+  {
+   "series": "ADAUSD",
+   "score": 0.0,
+   "hard": [
+    "future_stamped_bars"
+   ]
+  },
+  {
+   "series": "AUDHUF",
+   "score": 0.0,
+   "hard": [
+    "future_stamped_bars"
+   ]
+  },
+  {
+   "series": "AUDJPY",
+   "score": 0.0,
+   "hard": [
+    "future_stamped_bars"
+   ]
+  },
+  {
+   "series": "AUDNZD",
+   "score": 0.0,
+   "hard": [
+    "future_stamped_bars"
+   ]
+  },
   {
    "series": "EOSUSD",
    "score": 0.0,
@@ -15840,70 +15833,7 @@
    "hard": []
   },
   {
-   "series": "XALUSD",
-   "score": 0.0,
-   "hard": [
-    "future_stamped_bars"
-   ]
-  },
-  {
-   "series": "XCUUSD",
-   "score": 0.0,
-   "hard": [
-    "future_stamped_bars"
-   ]
-  },
-  {
-   "series": "XLMUSD",
-   "score": 0.0,
-   "hard": [
-    "future_stamped_bars"
-   ]
-  },
-  {
-   "series": "XNGUSD",
-   "score": 0.0,
-   "hard": [
-    "future_stamped_bars"
-   ]
-  },
-  {
-   "series": "XNIUSD",
-   "score": 0.0,
-   "hard": [
-    "future_stamped_bars"
-   ]
-  },
-  {
-   "series": "XPBUSD",
-   "score": 0.0,
-   "hard": [
-    "future_stamped_bars"
-   ]
-  },
-  {
-   "series": "XPDUSD",
-   "score": 0.0,
-   "hard": [
-    "future_stamped_bars"
-   ]
-  },
-  {
-   "series": "XTIUSD",
-   "score": 0.0,
-   "hard": [
-    "future_stamped_bars"
-   ]
-  },
-  {
-   "series": "XZNUSD",
-   "score": 0.0,
-   "hard": [
-    "future_stamped_bars"
-   ]
-  },
-  {
-   "series": "ZARJPY",
+   "series": "XAUUSD",
    "score": 0.0,
    "hard": [
     "future_stamped_bars"
@@ -15912,6 +15842,16 @@
   {
    "series": "CORN",
    "score": 0.5713,
+   "hard": []
+  },
+  {
+   "series": "XTIUSD",
+   "score": 0.6188,
+   "hard": []
+  },
+  {
+   "series": "XNGUSD",
+   "score": 0.6189,
    "hard": []
   },
   {
@@ -15963,6 +15903,21 @@
    "series": "COFROB",
    "score": 0.6704,
    "hard": []
+  },
+  {
+   "series": "BNBUSD",
+   "score": 0.6726,
+   "hard": []
+  },
+  {
+   "series": "NETH25",
+   "score": 0.6766,
+   "hard": []
+  },
+  {
+   "series": "CA60",
+   "score": 0.6781,
+   "hard": []
   }
  ],
  "unmeasured": {
@@ -15970,16 +15925,14 @@
   "tick": "TICK_INTEGRITY.json joined when present"
  },
  "rule": "E-DQ: every series carries a box-checked score; a hard defect quarantines it (redirected, never deleted); the floor only rises",
- "n_scored_this_pass": 84,
+ "n_scored_this_pass": 29,
  "n_unscored": 0,
- "at": "2026-12-23T19:00:44+00:00",
+ "at": "2026-12-23T20:39:21+00:00",
  "tick_integrity": "JOINED",
  "ratchet_breach": [
-  "mean_score fell 0.7521 -> 0.7178",
-  "mean_content_score fell 0.7703 -> 0.7392",
   "n_measured fell 248 -> 145",
   "n_bar_spread_measured fell 224 -> 121",
-  "quarantined series rose 1 -> 10"
+  "quarantined series rose 1 -> 5"
  ],
  "best": {
   "mean_score": 0.7521,
