@@ -103753,7 +103753,7 @@
         "joined": "no allocator row answers to any of ['audusd.overnight_gap_decay.asia@m15#session=asia', 'audusd|overnight_gap_decay|asia', 'audusd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['audusd.overnight_gap_decay.asia@m15#session=asia', 'audusd|overnight_gap_decay|asia', 'audusd|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-03T21:16:25+00:00",
       "shadow_exp": 0.0,
       "family": "overnight_gap_decay",
@@ -103777,7 +103777,9 @@
       "cell_id": "AUDUSD@M15.overnight_gap_decay.p=dd57d3a4a1855f7a",
       "cert_key": "external.AUDUSD@M15.overnight_gap_decay.p=dd57d3a4a1855f7a",
       "cell_id_how": "forward clock key",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-23T21:52:42+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'AUDUSD.overnight_gap_decay.asia@M15#selector=asia_session=asia' (n=3, cum R 0.4737), which stands as this record's one probe candidate"
     },
     {
       "name": "AUDUSD.overnight_gap_decay.asia@M15#selector=asia",
@@ -390922,7 +390924,7 @@
         "joined": "no allocator row answers to any of ['cadchf.clock_transition.asia@m30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1', 'cadchf|clock_transition|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
         "why": "no allocator row answers to any of ['cadchf.clock_transition.asia@m30#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1', 'cadchf|clock_transition|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
       },
-      "status": "STANDBY",
+      "status": "EXCLUDED",
       "promoted_at": "2026-12-10T21:17:00+00:00",
       "shadow_exp": 0.0,
       "family": "clock_transition",
@@ -390952,7 +390954,9 @@
       "admit_scan": "2026-12-22T20:40:36.605196+00:00",
       "canonical_identity": "cadchf|clock_transition|asia",
       "canonical_identity_rule": "symbol|family|selector lowercased, from the shadow_spec the sealed gauntlet stamps and the promoter matches (desks/mt5/scripts/external_gauntlet.py -> desks/mt5/research/promoter.py); a key is local, this is the join",
-      "standby_class": "unmeasured"
+      "excluded_at": "2026-12-23T22:06:16+00:00",
+      "excluded_class": "duplicate_of_standby",
+      "excluded_reason": "forward record identical to 'CADCHF.clock_transition.asia@M30#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1' (n=3, cum R -1.0995), which stands as this record's one probe candidate"
     },
     {
       "name": "CADCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -712998,7 +713002,9 @@
       "current_standby_reason_at": "2026-12-23T21:47:24+00:00",
       "cell_id": "AUDCHF@M15.cross_asset_residual.p=1dffad11076e826a",
       "cert_key": "external.AUDCHF@M15.cross_asset_residual.p=1dffad11076e826a",
-      "cell_id_how": "rebuilt clock key"
+      "cell_id_how": "survivor key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-22T20:40:36.605196+00:00"
     },
     {
       "name": "AUDCHF.cross_asset_residual.asia@M15#factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'AUDUSD', 'EURGBP', 'NZDJPY', 'AUDNZD']_session=asia_side_mode=revert_ttl_bars=24",
@@ -713047,7 +713053,143 @@
       "current_standby_reason_at": "2026-12-23T21:47:24+00:00",
       "cell_id": "AUDCHF@M15.cross_asset_residual.p=44fc1cf53e479137",
       "cert_key": "external.AUDCHF@M15.cross_asset_residual.p=44fc1cf53e479137",
-      "cell_id_how": "forward clock key"
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-22T20:40:36.605196+00:00"
+    },
+    {
+      "name": "CADCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1",
+      "symbol": "CADCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['cadchf.clock_transition.asia@m15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1', 'cadchf|clock_transition|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['cadchf.clock_transition.asia@m15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1', 'cadchf|clock_transition|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-23T21:52:11+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "CADCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1",
+      "sleeve_id": "c0bc9ff8b5203c042eb0",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 4,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "session": "afternoon",
+        "side": 1,
+        "stamp_hour": 1,
+        "timeframe": "M15"
+      },
+      "exec": "family_market",
+      "standby_class": "unmeasured",
+      "current_standby_reason": "no allocator row answers to any of ['cadchf.clock_transition.asia@m15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=afternoon_side=1_stamp_hour=1', 'cadchf|clock_transition|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-23T21:52:43+00:00",
+      "cell_id": "CADCHF@M15.clock_transition.p=e12dae983abd4b4b",
+      "cert_key": "external.CADCHF@M15.clock_transition.p=e12dae983abd4b4b",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-22T20:40:36.605196+00:00"
+    },
+    {
+      "name": "CADCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
+      "symbol": "CADCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['cadchf.clock_transition.asia@m15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1', 'cadchf|clock_transition|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['cadchf.clock_transition.asia@m15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1', 'cadchf|clock_transition|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-23T21:52:18+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "CADCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1",
+      "sleeve_id": "e645f3256f5d6cd25e15",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 4,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "session": "london_am",
+        "stamp_hour": 1,
+        "timeframe": "M15"
+      },
+      "exec": "family_market",
+      "standby_class": "unmeasured",
+      "current_standby_reason": "no allocator row answers to any of ['cadchf.clock_transition.asia@m15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=london_am_stamp_hour=1', 'cadchf|clock_transition|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-23T21:52:43+00:00",
+      "cell_id": "CADCHF@M15.clock_transition.p=63bdb8e4affbdea9",
+      "cert_key": "external.CADCHF@M15.clock_transition.p=63bdb8e4affbdea9",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-22T20:40:36.605196+00:00"
+    },
+    {
+      "name": "CADCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_side=1_stamp_hour=1",
+      "symbol": "CADCHF",
+      "lot": "auto_ramp",
+      "risk_frac": 0.0,
+      "risk_frac_source": "none",
+      "admission": {
+        "status": "UNMEASURED",
+        "risk_frac": 0.0,
+        "streak": 0,
+        "delta_elogw_per_day": null,
+        "heat_earned": null,
+        "joined": "no allocator row answers to any of ['cadchf.clock_transition.asia@m15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_side=1_stamp_hour=1', 'cadchf|clock_transition|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass",
+        "why": "no allocator row answers to any of ['cadchf.clock_transition.asia@m15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_side=1_stamp_hour=1', 'cadchf|clock_transition|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it."
+      },
+      "status": "STANDBY",
+      "promoted_at": "2026-12-23T21:52:19+00:00",
+      "shadow_exp": 0.0,
+      "family": "clock_transition",
+      "side": "LONG",
+      "certificate_drift": true,
+      "certificate": "CADCHF.clock_transition.asia@M15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_side=1_stamp_hour=1",
+      "sleeve_id": "d8cb2f5db1132a9ca682",
+      "selector": "asia",
+      "state": null,
+      "params": {
+        "hold_bars": 4,
+        "label": "cme_fx_close",
+        "lead_bars": 1,
+        "mode": "into",
+        "session": "ny_open",
+        "side": 1,
+        "stamp_hour": 1,
+        "timeframe": "M15"
+      },
+      "exec": "family_market",
+      "standby_class": "unmeasured",
+      "current_standby_reason": "no allocator row answers to any of ['cadchf.clock_transition.asia@m15#hold_bars=4_label=cme_fx_close_lead_bars=1_mode=into_session=ny_open_side=1_stamp_hour=1', 'cadchf|clock_transition|asia', 'cadchf|asia']: this sleeve is not in the priced universe, or the admission scan's budget did not reach it, so its marginal contribution has not been measured on this pass. Capital requires a measured marginal, and an unmeasured one is not a positive one -- but it is not a refusal either, so risk already held is not removed on it.",
+      "current_standby_reason_at": "2026-12-23T21:52:43+00:00",
+      "cell_id": "CADCHF@M15.clock_transition.p=99283f01a8216298",
+      "cert_key": "external.CADCHF@M15.clock_transition.p=99283f01a8216298",
+      "cell_id_how": "forward clock key",
+      "admit_streak": 0,
+      "admit_scan": "2026-12-22T20:40:36.605196+00:00"
     }
   ]
 }

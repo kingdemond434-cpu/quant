@@ -1,6 +1,6 @@
 {
  "schema": "backup_state/1",
- "at": "2026-12-23T21:46:53+00:00",
+ "at": "2026-12-23T22:03:30+00:00",
  "host": "vmi3571445",
  "last_backup_at": "2026-12-23T16:35:12+00:00",
  "last_restore_drill_at": "2026-12-23T00:40:29+00:00",
@@ -9,7 +9,7 @@
   "why": "restore drill passed 0.9 days ago",
   "at": "2026-12-23T00:40:29+00:00",
   "verdict": "PASS",
-  "age_days": 0.88,
+  "age_days": 0.89,
   "max_age_days": 8.0
  },
  "offsite": {
@@ -25,6 +25,13 @@
   "key_escrowed_off_box": false,
   "n_included": 7,
   "n_missing": 3
+ },
+ "offbox_copy": {
+  "state": "UNMEASURED",
+  "last_success_at": null,
+  "verdict": "UNMEASURED",
+  "files_identical": null,
+  "key_escrowed_off_box": null
  },
  "ops_redundancy": {
   "state": "FAIL",
