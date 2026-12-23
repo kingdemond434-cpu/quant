@@ -16,7 +16,7 @@
  "last_sweep_s": 14469.5,
  "uptime_s": 72477.9,
  "last_sweep_ended_utc": "2026-12-23T09:20:20+00:00",
- "heartbeat_utc": "2026-12-23T10:22:50+00:00",
+ "heartbeat_utc": "2026-12-23T10:39:51+00:00",
  "sweep_phase": {
   "pid": 27504,
   "sweep_started_utc": "2026-12-23T09:24:07+00:00",
@@ -35,42 +35,42 @@
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 348,
+     "samples": 444,
      "top": [
       {
        "stack": "core.py:read:1585 < core.py:read_table:1959 < parquet.py:read:265 < parquet.py:read_parquet:669 < external_gauntlet.py:_bars_for:556 < external_gauntlet.py:partition_at_economic_prior:1218",
-       "n": 51,
-       "share": 0.147
-      },
-      {
-       "stack": "__init__.py:exists:676 < external_gauntlet.py:_bars_for:548 < external_gauntlet.py:partition_at_economic_prior:1218 < external_gauntlet.py:main:4997 < external_gauntlet.py:run_sharded:7149 < run_sharded_gauntlet.py:_sweep_logged:4717",
-       "n": 26,
-       "share": 0.075
-      },
-      {
-       "stack": "blocks.py:copy:822 < managers.py:apply:363 < managers.py:copy:612 < generic.py:copy:6833 < families.py:_h1:350 < external_gauntlet.py:_bars_for:556",
-       "n": 24,
-       "share": 0.069
+       "n": 62,
+       "share": 0.14
       },
       {
        "stack": "blocks.py:copy:822 < managers.py:apply:363 < managers.py:copy:612 < generic.py:copy:6833 < generic.py:sort_index:5339 < frame.py:sort_index:7401",
-       "n": 22,
-       "share": 0.063
+       "n": 31,
+       "share": 0.07
       },
       {
-       "stack": "expressions.py:_evaluate_standard:73 < expressions.py:evaluate:242 < array_ops.py:_na_arithmetic_op:218 < array_ops.py:comparison_op:347 < series.py:_cmp_method:6138 < arraylike.py:__eq__:40",
-       "n": 18,
+       "stack": "__init__.py:exists:676 < external_gauntlet.py:_bars_for:548 < external_gauntlet.py:partition_at_economic_prior:1218 < external_gauntlet.py:main:4997 < external_gauntlet.py:run_sharded:7149 < run_sharded_gauntlet.py:_sweep_logged:4717",
+       "n": 27,
+       "share": 0.061
+      },
+      {
+       "stack": "blocks.py:copy:822 < managers.py:apply:363 < managers.py:copy:612 < generic.py:copy:6833 < families.py:_h1:350 < external_gauntlet.py:_bars_for:556",
+       "n": 26,
+       "share": 0.059
+      },
+      {
+       "stack": "blocks.py:copy:822 < managers.py:apply:363 < managers.py:copy:612 < generic.py:copy:6833 < frame.py:_getitem_bool_array:4163 < frame.py:__getitem__:4104",
+       "n": 23,
        "share": 0.052
       }
      ],
      "process": {
-      "cpu_s": 2815.8,
-      "page_faults": 499500231.0,
-      "read_bytes": 177332961286.0,
-      "write_bytes": 127777705.0,
-      "sampled_s": 3470.0,
+      "cpu_s": 3016.7,
+      "page_faults": 531981888.0,
+      "read_bytes": 188955391941.0,
+      "write_bytes": 127854178.0,
+      "sampled_s": 4430.0,
       "rss_mb_max": 2461.6,
-      "cpu_share_of_wall": 0.811
+      "cpu_share_of_wall": 0.681
      }
     }
    }
