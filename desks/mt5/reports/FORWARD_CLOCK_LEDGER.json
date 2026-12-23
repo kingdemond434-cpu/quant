@@ -1,19 +1,2547 @@
 {
- "at": "2026-12-23T05:46:57+00:00",
+ "at": "2026-12-23T20:11:50+00:00",
  "status": "OK",
- "n_clocks": 778,
- "n_live": 778,
+ "n_clocks": 9015,
+ "n_live": 9015,
  "n_closed_by_identity": 0,
- "n_refused_moves": 41,
- "n_earlier_starts_accepted": 89,
+ "n_refused_moves": 536,
+ "n_earlier_starts_accepted": 2731,
  "verification": {
-  "n_checked": 0,
-  "n_unledgered": 0,
-  "churn_outside_the_door": [],
+  "n_checked": 11170,
+  "n_unledgered": 2155,
+  "churn_outside_the_door": [
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:47+00:00",
+    "live_start": "2026-12-22T04:48:35.793219+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:08+00:00",
+    "live_start": "2026-12-22T04:48:35.793306+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:45+00:00",
+    "live_start": "2026-12-22T04:48:35.794169+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:50+00:00",
+    "live_start": "2026-12-22T04:48:35.794307+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:56:03+00:00",
+    "live_start": "2026-12-22T04:48:35.794374+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-04T23:55:36+00:00",
+    "live_start": "2026-12-22T04:48:35.794882+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:49:15+00:00",
+    "live_start": "2026-12-22T04:48:35.794906+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:53+00:00",
+    "live_start": "2026-12-22T04:48:35.794934+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-04T22:20:40+00:00",
+    "live_start": "2026-12-22T04:48:35.795066+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-04T23:09:02+00:00",
+    "live_start": "2026-12-22T04:48:35.795078+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-17T01:31:22.943442+00:00",
+    "live_start": "2026-12-22T04:48:35.815675+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:56:16+00:00",
+    "live_start": "2026-12-22T04:48:35.815699+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:24+00:00",
+    "live_start": "2026-12-22T04:48:35.815841+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-04T23:09:13+00:00",
+    "live_start": "2026-12-22T04:48:35.816090+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=6_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T09:28:41+00:00",
+    "live_start": "2026-12-22T04:48:35.816273+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:52:13+00:00",
+    "live_start": "2026-12-22T04:48:35.816291+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:46+00:00",
+    "live_start": "2026-12-22T04:48:35.816294+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-05T00:00:47+00:00",
+    "live_start": "2026-12-22T04:48:35.816815+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:02:08+00:00",
+    "live_start": "2026-12-22T04:48:35.816847+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-10-07T12:25:38+00:00",
+    "live_start": "2026-12-22T04:48:35.816936+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T22:45:49+00:00",
+    "live_start": "2026-12-22T04:48:35.817048+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['mean', 'spread', 8], 48]_hold_bars=128_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T09:00:22+00:00",
+    "live_start": "2026-12-22T04:48:35.817198+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:36+00:00",
+    "live_start": "2026-12-22T04:48:35.817278+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:48+00:00",
+    "live_start": "2026-12-22T04:48:35.817728+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:41+00:00",
+    "live_start": "2026-12-22T04:48:35.818129+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:29+00:00",
+    "live_start": "2026-12-22T04:48:35.818144+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T09:24:27+00:00",
+    "live_start": "2026-12-22T04:48:35.818151+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:56:29+00:00",
+    "live_start": "2026-12-22T04:48:35.818172+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 2], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:59:55+00:00",
+    "live_start": "2026-12-22T04:48:35.818247+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:11:40+00:00",
+    "live_start": "2026-12-22T04:48:35.818767+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-02T17:19:19+00:00",
+    "live_start": "2026-12-22T04:48:35.818771+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=48_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:32+00:00",
+    "live_start": "2026-12-22T04:48:35.818792+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:44:55+00:00",
+    "live_start": "2026-12-22T04:48:35.818891+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:50+00:00",
+    "live_start": "2026-12-22T04:48:35.818911+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:28+00:00",
+    "live_start": "2026-12-22T04:48:35.819153+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['add', 'spread', 'spread']]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:48:12+00:00",
+    "live_start": "2026-12-22T04:48:35.819160+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 2]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:12:27+00:00",
+    "live_start": "2026-12-22T04:48:35.819208+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ks_oecd_cli_bci__bci_CHN:chg_z:gt:0_gap_atr=1.0_session=asia_ttl_bars=64",
+    "ledger_start": "2026-12-19T05:23:51+00:00",
+    "live_start": "2026-12-22T04:48:35.819688+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T09:30:13+00:00",
+    "live_start": "2026-12-22T04:48:35.819699+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:59:59+00:00",
+    "live_start": "2026-12-22T04:48:35.819713+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:56:00+00:00",
+    "live_start": "2026-12-22T04:48:35.819727+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:12:02+00:00",
+    "live_start": "2026-12-22T04:48:35.819760+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:51+00:00",
+    "live_start": "2026-12-22T04:48:35.819776+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:55:55+00:00",
+    "live_start": "2026-12-22T04:48:35.820091+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:08:19+00:00",
+    "live_start": "2026-12-22T04:48:35.820212+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:48:50+00:00",
+    "live_start": "2026-12-22T04:48:35.820925+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-18T21:25:30+00:00",
+    "live_start": "2026-12-22T04:48:35.820999+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=asia_side_mode=revert_ttl_bars=16",
+    "ledger_start": "2026-10-07T12:27:55+00:00",
+    "live_start": "2026-12-22T04:48:35.822304+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:12:35+00:00",
+    "live_start": "2026-12-22T04:48:35.822882+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['delay', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-18T21:27:44+00:00",
+    "live_start": "2026-12-22T04:48:35.822927+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:08:23+00:00",
+    "live_start": "2026-12-22T04:48:35.823005+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-04T23:12:18+00:00",
+    "live_start": "2026-12-22T04:48:35.823149+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CHFJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T08:48:28+00:00",
+    "live_start": "2026-12-22T04:48:35.823185+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-06T17:22:25+00:00",
+    "live_start": "2026-12-22T04:48:35.823218+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:40+00:00",
+    "live_start": "2026-12-22T04:48:35.823221+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-02T17:17:45+00:00",
+    "live_start": "2026-12-22T04:48:35.823289+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=16_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-18T18:15:40+00:00",
+    "live_start": "2026-12-22T04:48:35.823482+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['abs', 'spread']]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:47:41+00:00",
+    "live_start": "2026-12-22T04:48:35.823846+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:48:48+00:00",
+    "live_start": "2026-12-22T04:48:35.824017+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-04T22:53:51+00:00",
+    "live_start": "2026-12-22T04:48:35.824064+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-18T15:48:36+00:00",
+    "live_start": "2026-12-22T04:48:35.824084+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:53:22+00:00",
+    "live_start": "2026-12-22T04:48:35.824225+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['trade_when', 'range', 'spread']]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-13T02:41:06+00:00",
+    "live_start": "2026-12-22T04:48:35.824376+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-02T17:13:29+00:00",
+    "live_start": "2026-12-22T04:48:35.824844+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:12:21+00:00",
+    "live_start": "2026-12-22T04:48:35.824982+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:12:32+00:00",
+    "live_start": "2026-12-22T04:48:35.825081+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['abs', 'spread']]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:47:57+00:00",
+    "live_start": "2026-12-22T04:48:35.825127+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T22:45:30+00:00",
+    "live_start": "2026-12-22T04:48:35.825174+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:13+00:00",
+    "live_start": "2026-12-22T04:48:35.825187+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:12:20+00:00",
+    "live_start": "2026-12-22T04:48:35.825271+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:39+00:00",
+    "live_start": "2026-12-22T04:48:35.825296+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ks_oecd_cli_bci__cli_AUS:chg_z:lt:0_selector=asia_session=asia",
+    "ledger_start": "2026-12-19T05:24:07+00:00",
+    "live_start": "2026-12-22T04:48:35.825877+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=4_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T09:29:53+00:00",
+    "live_start": "2026-12-22T04:48:35.825938+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=4_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-10T10:08:07+00:00",
+    "live_start": "2026-12-22T04:48:35.826039+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:11:41+00:00",
+    "live_start": "2026-12-22T04:48:35.826168+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:07+00:00",
+    "live_start": "2026-12-22T04:48:35.826192+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.relative_value.asia#peer_symbol=AUDNZD_session=asia",
+    "ledger_start": "2026-12-19T16:00:55+00:00",
+    "live_start": "2026-12-22T04:48:35.826410+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:50:58+00:00",
+    "live_start": "2026-12-22T04:48:35.827254+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:10+00:00",
+    "live_start": "2026-12-22T04:48:35.827272+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:11+00:00",
+    "live_start": "2026-12-22T04:48:35.827283+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.overnight_gap_decay.asia#conditioner=alt:cot_russell:legacy_noncomm_net_oi_pct:gt:0.5_representation=positioning_session=asia",
+    "ledger_start": "2026-12-18T21:28:57+00:00",
+    "live_start": "2026-12-22T04:48:35.827289+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:53+00:00",
+    "live_start": "2026-12-22T04:48:35.827326+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=1_feat=_gv=1_hold=1_hour=0_leader=_op=gt_session=asia_stop_atr=2.5_thr=0.0_weekday=4",
+    "ledger_start": "2026-12-09T18:09:25+00:00",
+    "live_start": "2026-12-22T04:48:35.827338+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T22:45:14+00:00",
+    "live_start": "2026-12-22T04:48:35.827418+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['max', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-04T23:58:56+00:00",
+    "live_start": "2026-12-22T04:48:35.827532+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:55+00:00",
+    "live_start": "2026-12-22T04:48:35.827546+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-04T23:21:06+00:00",
+    "live_start": "2026-12-22T04:48:35.829579+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-04T22:53:20+00:00",
+    "live_start": "2026-12-22T04:48:35.829637+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:56:02+00:00",
+    "live_start": "2026-12-22T04:48:35.830320+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:53:17+00:00",
+    "live_start": "2026-12-22T04:48:35.830544+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', 'spread']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:27+00:00",
+    "live_start": "2026-12-22T04:48:35.830563+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:53:15+00:00",
+    "live_start": "2026-12-22T04:48:35.830672+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.clock_transition.asia#hold_bars=512_label=cme_fx_close_lead_bars=1_mode=into_regime=low_vol_session=asia_stamp_hour=1",
+    "ledger_start": "2026-12-18T21:24:46+00:00",
+    "live_start": "2026-12-22T04:48:35.830675+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:18+00:00",
+    "live_start": "2026-12-22T04:48:35.830819+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDUSD.overnight_gap_decay.asia@M15#gap_atr=1.0_session=asia_ttl_bars=128",
+    "ledger_start": "2026-12-19T05:24:17+00:00",
+    "live_start": "2026-12-22T04:48:35.830863+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:26+00:00",
+    "live_start": "2026-12-22T04:48:35.830909+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['sum', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-05T00:07:56+00:00",
+    "live_start": "2026-12-22T04:48:35.830928+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-04T23:16:56+00:00",
+    "live_start": "2026-12-22T04:48:35.831083+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:22+00:00",
+    "live_start": "2026-12-22T04:48:35.831242+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:56:14+00:00",
+    "live_start": "2026-12-22T04:48:35.831320+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:59:17+00:00",
+    "live_start": "2026-12-22T04:48:35.831403+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.overnight_gap_decay.asia#conditioner=alt:ecb_yc_aaa_1y:aaa_1y_pct:gt:0.5_representation=macro_session=asia",
+    "ledger_start": "2026-12-18T21:29:16+00:00",
+    "live_start": "2026-12-22T04:48:35.831456+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-18T15:48:39+00:00",
+    "live_start": "2026-12-22T04:48:35.831600+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:51:00+00:00",
+    "live_start": "2026-12-22T04:48:35.831622+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ks_bis_policy_rates__policy_rate_AU:chg_z:lt:0_gap_atr=1.0_session=asia_ttl_bars=64",
+    "ledger_start": "2026-12-19T05:23:38+00:00",
+    "live_start": "2026-12-22T04:48:35.831715+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:17:51+00:00",
+    "live_start": "2026-12-22T04:48:35.831746+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T14:18:40+00:00",
+    "live_start": "2026-12-22T04:48:35.831795+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['mul', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-18T21:27:56+00:00",
+    "live_start": "2026-12-22T04:48:35.831798+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:20+00:00",
+    "live_start": "2026-12-22T04:48:35.831806+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:02:07+00:00",
+    "live_start": "2026-12-22T04:48:35.831813+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ks_bis_reer__reer_AU:chg_z:lt:0_gap_atr=1.0_session=asia_ttl_bars=64",
+    "ledger_start": "2026-12-19T05:23:46+00:00",
+    "live_start": "2026-12-22T04:48:35.831965+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=96_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:34+00:00",
+    "live_start": "2026-12-22T04:48:35.832003+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:55:58+00:00",
+    "live_start": "2026-12-22T04:48:35.832007+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:59+00:00",
+    "live_start": "2026-12-22T04:48:35.832284+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:12:00+00:00",
+    "live_start": "2026-12-22T04:48:35.832326+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:55:54+00:00",
+    "live_start": "2026-12-22T04:48:35.832448+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', 'activity', 5]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-10T09:02:39+00:00",
+    "live_start": "2026-12-22T04:48:35.832681+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:21+00:00",
+    "live_start": "2026-12-22T04:48:35.832747+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T09:29:51+00:00",
+    "live_start": "2026-12-22T04:48:35.832999+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:18:05+00:00",
+    "live_start": "2026-12-22T04:48:35.833064+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-02T17:17:19+00:00",
+    "live_start": "2026-12-22T04:48:35.833158+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=1_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T11:49:25+00:00",
+    "live_start": "2026-12-22T04:48:35.833268+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', ['abs', 'spread'], 12], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:56+00:00",
+    "live_start": "2026-12-22T04:48:35.833306+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T06:07:02+00:00",
+    "live_start": "2026-12-22T04:48:35.833341+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:02:00+00:00",
+    "live_start": "2026-12-22T04:48:35.833402+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.clock_transition.asia#hold_bars=1024_label=cme_fx_close_lead_bars=1_mode=into_regime=high_vol_session=asia_stamp_hour=1",
+    "ledger_start": "2026-12-18T21:24:31+00:00",
+    "live_start": "2026-12-22T04:48:35.833707+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:12:05+00:00",
+    "live_start": "2026-12-22T04:48:35.833759+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.overnight_gap_decay.asia#representation=cross_asset_session=asia",
+    "ledger_start": "2026-12-09T22:08:13+00:00",
+    "live_start": "2026-12-22T04:48:35.833763+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-04T23:55:47+00:00",
+    "live_start": "2026-12-22T04:48:35.833938+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:21+00:00",
+    "live_start": "2026-12-22T04:48:35.834247+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=32",
+    "ledger_start": "2026-12-09T16:56:35+00:00",
+    "live_start": "2026-12-22T04:48:35.834297+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['mean', 'spread', 8]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:19+00:00",
+    "live_start": "2026-12-22T04:48:35.834322+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:44+00:00",
+    "live_start": "2026-12-22T04:48:35.834339+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:53:33+00:00",
+    "live_start": "2026-12-22T04:48:35.834457+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:12:36+00:00",
+    "live_start": "2026-12-22T04:48:35.834485+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T22:47:36+00:00",
+    "live_start": "2026-12-22T04:48:35.834527+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CHFJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', 'spread', 240], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-17T14:09:40.562198+00:00",
+    "live_start": "2026-12-22T04:48:35.834599+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-18T15:48:41+00:00",
+    "live_start": "2026-12-22T04:48:35.835078+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CHFJPY.triangle.asia#conditioner=alt:cz_season_CHFJPY:season_pct:gt:0.5_leg_b_symbol=USDCHF_leg_c_symbol=USDJPY_representation=seasonality_session=asia_sign_b=-1_sign_c=1",
+    "ledger_start": "2026-12-20T20:13:39+00:00",
+    "live_start": "2026-12-22T04:48:35.835121+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:51:25+00:00",
+    "live_start": "2026-12-22T04:48:35.835128+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.overnight_gap_decay.asia#conditioner=alt:fred_ust:y_DGS10_pct:gt:0.5_representation=macro_session=asia",
+    "ledger_start": "2026-12-18T21:29:23+00:00",
+    "live_start": "2026-12-22T04:48:35.835137+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 48]_hold_bars=8_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T09:29:43+00:00",
+    "live_start": "2026-12-22T04:48:35.835172+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:13:57+00:00",
+    "live_start": "2026-12-22T04:48:35.835222+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 5], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:17:54+00:00",
+    "live_start": "2026-12-22T04:48:35.835251+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T22:45:48+00:00",
+    "live_start": "2026-12-22T04:48:35.835262+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-18T18:14:52+00:00",
+    "live_start": "2026-12-22T04:48:35.835313+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:09:06+00:00",
+    "live_start": "2026-12-22T04:48:35.835320+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:36+00:00",
+    "live_start": "2026-12-22T04:48:35.835345+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=16_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-18T18:13:44+00:00",
+    "live_start": "2026-12-22T04:48:35.835413+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-10T11:46:36+00:00",
+    "live_start": "2026-12-22T04:48:35.835422+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:48:57+00:00",
+    "live_start": "2026-12-22T04:48:35.835520+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDUSD.overnight_gap_decay.asia@M15#selector=asia_session=asia",
+    "ledger_start": "2026-12-19T05:24:40+00:00",
+    "live_start": "2026-12-22T04:48:35.835574+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-02T17:20:06+00:00",
+    "live_start": "2026-12-22T04:48:35.835694+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=8_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T09:28:57+00:00",
+    "live_start": "2026-12-22T04:48:35.835828+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:53:23+00:00",
+    "live_start": "2026-12-22T04:48:35.835961+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T10:08:44+00:00",
+    "live_start": "2026-12-22T04:48:35.836087+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', 'spread', 240], 48]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:09:16+00:00",
+    "live_start": "2026-12-22T04:48:35.836098+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 5]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-18T18:17:17+00:00",
+    "live_start": "2026-12-22T04:48:35.836213+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 5]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-10T09:22:54+00:00",
+    "live_start": "2026-12-22T04:48:35.836292+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-10T10:44:02+00:00",
+    "live_start": "2026-12-22T04:48:35.836305+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 2]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:02+00:00",
+    "live_start": "2026-12-22T04:48:35.836365+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'LTCUSD', 'BTCUSD', 'EURUSD', 'EURGBP', 'AUDUSD', 'USDSGD']_lookback=240_session=asia_side_mode=revert_ttl_bars=32",
+    "ledger_start": "2026-12-11T22:31:39+00:00",
+    "live_start": "2026-12-22T04:48:35.836439+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:53:12+00:00",
+    "live_start": "2026-12-22T04:48:35.836532+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 2], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-18T21:25:15+00:00",
+    "live_start": "2026-12-22T04:48:35.836599+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:24+00:00",
+    "live_start": "2026-12-22T04:48:35.836621+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:56:00+00:00",
+    "live_start": "2026-12-22T04:48:35.836978+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-04T22:21:51+00:00",
+    "live_start": "2026-12-22T04:48:35.837183+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:02:14+00:00",
+    "live_start": "2026-12-22T04:48:35.837789+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 5], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:12:11+00:00",
+    "live_start": "2026-12-22T04:48:35.838001+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:48:51+00:00",
+    "live_start": "2026-12-22T04:48:35.838152+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:02:11+00:00",
+    "live_start": "2026-12-22T04:48:35.838235+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.clock_transition.asia@M15#entry_timing=delayed_execution_style=market_hold_bars=64_label=cme_fx_close_lead_bars=2_mode=into_session=asia_stamp_hour=1",
+    "ledger_start": "2026-12-18T18:20:26+00:00",
+    "live_start": "2026-12-22T04:48:35.838336+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:05+00:00",
+    "live_start": "2026-12-22T04:48:35.838475+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:12:01+00:00",
+    "live_start": "2026-12-22T04:48:35.838493+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_rank', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-13T02:40:53+00:00",
+    "live_start": "2026-12-22T04:48:35.838548+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:15+00:00",
+    "live_start": "2026-12-22T04:48:35.838620+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', ['delta', 'spread', 3], 24]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:53:09+00:00",
+    "live_start": "2026-12-22T04:48:35.838889+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.overnight_gap_decay.asia#conditioner=alt:cz_season_LTCUSD:season_pct:gt:0.5_representation=seasonality_session=asia",
+    "ledger_start": "2026-12-18T21:29:06+00:00",
+    "live_start": "2026-12-22T04:48:35.839131+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-04T23:59:22+00:00",
+    "live_start": "2026-12-22T04:48:35.839239+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:02:02+00:00",
+    "live_start": "2026-12-22T04:48:35.839348+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:11:59+00:00",
+    "live_start": "2026-12-22T04:48:35.839433+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:56:04+00:00",
+    "live_start": "2026-12-22T04:48:35.839561+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:56:13+00:00",
+    "live_start": "2026-12-22T04:48:35.839599+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.joint_genome.asia#base_family=spread_state_session=asia_state_band=calm",
+    "ledger_start": "2026-12-18T21:28:11+00:00",
+    "live_start": "2026-12-22T04:48:35.839800+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=4_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-18T18:16:49+00:00",
+    "live_start": "2026-12-22T04:48:35.839907+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-13T02:40:51+00:00",
+    "live_start": "2026-12-22T04:48:35.840052+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['delta', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:44:52+00:00",
+    "live_start": "2026-12-22T04:48:35.840102+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T09:29:33+00:00",
+    "live_start": "2026-12-22T04:48:35.840127+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=2",
+    "ledger_start": "2026-12-09T18:09:35+00:00",
+    "live_start": "2026-12-22T04:48:35.840185+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', 'spread']_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:42+00:00",
+    "live_start": "2026-12-22T04:48:35.840324+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:12:18+00:00",
+    "live_start": "2026-12-22T04:48:35.840466+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-19T05:17:35+00:00",
+    "live_start": "2026-12-22T04:48:35.840484+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:02:13+00:00",
+    "live_start": "2026-12-22T04:48:35.840504+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:12+00:00",
+    "live_start": "2026-12-22T04:48:35.840580+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['ts_backfill', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:15+00:00",
+    "live_start": "2026-12-22T04:48:35.840639+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CHFJPY.asia#rr=1.5_session=asia_vol_filter=high",
+    "ledger_start": "2026-11-09T03:50:17+00:00",
+    "live_start": "2026-12-22T04:48:35.840797+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T14:18:43+00:00",
+    "live_start": "2026-12-22T04:48:35.840868+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:56:14+00:00",
+    "live_start": "2026-12-22T04:48:35.841219+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:11:52+00:00",
+    "live_start": "2026-12-22T04:48:35.841334+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=4_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-10T10:08:29+00:00",
+    "live_start": "2026-12-22T04:48:35.841576+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['max2', ['ts_backfill', 'spread', 120], 'spread']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-13T02:41:04+00:00",
+    "live_start": "2026-12-22T04:48:35.841632+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:08:28+00:00",
+    "live_start": "2026-12-22T04:48:35.841764+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.spread_state.asia#conditioner=alt:bis_rdiff_audchf:diff_pct:gt:0.5_session=asia",
+    "ledger_start": "2026-12-18T21:29:44+00:00",
+    "live_start": "2026-12-22T04:48:35.841778+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=1_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T22:46:42+00:00",
+    "live_start": "2026-12-22T04:48:35.841823+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['NZDUSD', 'USDHUF']_lookback=240_session=asia_side_mode=revert_ttl_bars=8",
+    "ledger_start": "2026-10-07T12:28:01+00:00",
+    "live_start": "2026-12-22T04:48:35.842050+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CHFJPY.cross_asset_residual.asia#beta_win=240_entry_z=3.0_factor_symbols=['USDCHF', 'USDJPY']_lookback=240_session=asia_side_mode=revert_ttl_bars=8",
+    "ledger_start": "2026-12-19T00:28:11+00:00",
+    "live_start": "2026-12-22T04:48:35.842316+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:42+00:00",
+    "live_start": "2026-12-22T04:48:35.842345+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['max', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-04T23:25:04+00:00",
+    "live_start": "2026-12-22T04:48:35.842455+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:03+00:00",
+    "live_start": "2026-12-22T04:48:35.842559+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-04T22:10:47+00:00",
+    "live_start": "2026-12-22T04:48:35.842572+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:12:23+00:00",
+    "live_start": "2026-12-22T04:48:35.842756+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', 'activity']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:25+00:00",
+    "live_start": "2026-12-22T04:48:35.842819+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-05T00:01:03+00:00",
+    "live_start": "2026-12-22T04:48:35.843050+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.spread_state.asia#conditioner=alt:fred_ust_real:y_DFII10_pct:gt:0.5_representation=carry_session=asia",
+    "ledger_start": "2026-12-18T21:30:10+00:00",
+    "live_start": "2026-12-22T04:48:35.843089+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-04T23:59:11+00:00",
+    "live_start": "2026-12-22T04:48:35.843118+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-04T22:20:28+00:00",
+    "live_start": "2026-12-22T04:48:35.843143+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T22:46:32+00:00",
+    "live_start": "2026-12-22T04:48:35.843430+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['scale', 'spread', 24], 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-13T02:41:11+00:00",
+    "live_start": "2026-12-22T04:48:35.843634+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=ny_stop_atr=2.5_thr=0.0_weekday=1",
+    "ledger_start": "2026-12-09T22:47:43+00:00",
+    "live_start": "2026-12-22T04:48:35.843792+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:13+00:00",
+    "live_start": "2026-12-22T04:48:35.844032+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['ts_backfill', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:12:12+00:00",
+    "live_start": "2026-12-22T04:48:35.844123+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:51+00:00",
+    "live_start": "2026-12-22T04:48:35.844701+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ks_oecd_cli_bci__cli_CHN:chg_z:lt:0_gap_atr=1.0_session=asia_ttl_bars=64",
+    "ledger_start": "2026-12-19T05:24:11+00:00",
+    "live_start": "2026-12-22T04:48:35.844743+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=12_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:28+00:00",
+    "live_start": "2026-12-22T04:48:35.845022+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['neg', ['delta', 'spread', 5]], 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-13T02:41:12+00:00",
+    "live_start": "2026-12-22T04:48:35.845032+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:35+00:00",
+    "live_start": "2026-12-22T04:48:35.845193+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-06T18:11:55+00:00",
+    "live_start": "2026-12-22T04:48:35.845444+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:25+00:00",
+    "live_start": "2026-12-22T04:48:35.845502+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-04T22:54:05+00:00",
+    "live_start": "2026-12-22T04:48:35.845656+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 120]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:06+00:00",
+    "live_start": "2026-12-22T04:48:35.845708+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-17T20:37:31+00:00",
+    "live_start": "2026-12-22T04:48:35.845984+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['delay', 'spread', 24], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:08+00:00",
+    "live_start": "2026-12-22T04:48:35.846362+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:09:13+00:00",
+    "live_start": "2026-12-22T04:48:35.846437+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['mean', ['std', 'spread', 12], 5]]_hold_bars=48_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-15T01:47:05+00:00",
+    "live_start": "2026-12-22T04:48:35.846565+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 120], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:08:33+00:00",
+    "live_start": "2026-12-22T04:48:35.846865+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.spread_state.asia#conditioner=alt:fred_ust:y_DGS10_pct:gt:0.5_session=asia",
+    "ledger_start": "2026-12-18T21:30:06+00:00",
+    "live_start": "2026-12-22T04:48:35.846997+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:11:38+00:00",
+    "live_start": "2026-12-22T04:48:35.847196+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:55:57+00:00",
+    "live_start": "2026-12-22T04:48:35.847218+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-18T21:25:25+00:00",
+    "live_start": "2026-12-22T04:48:35.847247+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T09:30:25+00:00",
+    "live_start": "2026-12-22T04:48:35.847268+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:51:05+00:00",
+    "live_start": "2026-12-22T04:48:35.847298+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-10T10:44:19+00:00",
+    "live_start": "2026-12-22T04:48:35.847394+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:02:10+00:00",
+    "live_start": "2026-12-22T04:48:35.847421+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=64_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:26+00:00",
+    "live_start": "2026-12-22T04:48:35.847444+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:45+00:00",
+    "live_start": "2026-12-22T04:48:35.847456+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T22:46:30+00:00",
+    "live_start": "2026-12-22T04:48:35.847579+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:02:06+00:00",
+    "live_start": "2026-12-22T04:48:35.847601+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:11:48+00:00",
+    "live_start": "2026-12-22T04:48:35.847660+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:12:07+00:00",
+    "live_start": "2026-12-22T04:48:35.847687+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:02:19+00:00",
+    "live_start": "2026-12-22T04:48:35.847802+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['max', 'spread', 2]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:18+00:00",
+    "live_start": "2026-12-22T04:48:35.847989+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T13:58:51+00:00",
+    "live_start": "2026-12-22T04:48:35.848045+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['max', ['mean', 'spread', 8], 48]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T09:00:37+00:00",
+    "live_start": "2026-12-22T04:48:35.848088+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.overnight_gap_decay.asia#conditioner=alt:bis_rdiff_usdchf:diff_pct:gt:0.5_representation=carry_session=asia",
+    "ledger_start": "2026-12-18T21:28:17+00:00",
+    "live_start": "2026-12-22T04:48:35.848225+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:13:04+00:00",
+    "live_start": "2026-12-22T04:48:35.848241+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['ts_backfill', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:56:10+00:00",
+    "live_start": "2026-12-22T04:48:35.848326+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 5], 3]]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T09:02:34+00:00",
+    "live_start": "2026-12-22T04:48:35.848372+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 24], 3]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-02T17:17:42+00:00",
+    "live_start": "2026-12-22T04:48:35.848391+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', 'spread']_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:51:44+00:00",
+    "live_start": "2026-12-22T04:48:35.848494+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.triangle.asia#leg_b_symbol=USDCAD_leg_c_symbol=USDCHF_session=asia_sign_b=-1_sign_c=1",
+    "ledger_start": "2026-12-20T22:03:50+00:00",
+    "live_start": "2026-12-22T04:48:35.848513+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['delay', 'spread', 24], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:12+00:00",
+    "live_start": "2026-12-22T04:48:35.848553+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T01:10:53+00:00",
+    "live_start": "2026-12-22T04:48:35.848591+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['delay', 'spread', 3]_hold_bars=32_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-15T01:47:02+00:00",
+    "live_start": "2026-12-22T04:48:35.848611+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-07T20:47:06+00:00",
+    "live_start": "2026-12-22T04:48:35.848676+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:09:09+00:00",
+    "live_start": "2026-12-22T04:48:35.848975+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:12:08+00:00",
+    "live_start": "2026-12-22T04:48:35.849032+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:20+00:00",
+    "live_start": "2026-12-22T04:48:35.849081+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.overnight_gap_decay.asia#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_session=asia",
+    "ledger_start": "2026-12-18T21:29:10+00:00",
+    "live_start": "2026-12-22T04:48:35.849123+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['max', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-04T23:58:39+00:00",
+    "live_start": "2026-12-22T04:48:35.849254+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:51:14+00:00",
+    "live_start": "2026-12-22T04:48:35.849339+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['decay', 'spread', 48]]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-02T17:17:30+00:00",
+    "live_start": "2026-12-22T04:48:35.849504+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.clock_transition.asia#conditioner=alt:cz_season_CADCHF:season_pct:gt:0.5_label=tokyo_open_session=asia_side=1_stamp_hour=0",
+    "ledger_start": "2026-12-18T21:23:22+00:00",
+    "live_start": "2026-12-22T04:48:35.849613+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:12:30+00:00",
+    "live_start": "2026-12-22T04:48:35.849667+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T22:46:27+00:00",
+    "live_start": "2026-12-22T04:48:35.849723+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:40+00:00",
+    "live_start": "2026-12-22T04:48:35.849736+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T12:27:13+00:00",
+    "live_start": "2026-12-22T04:48:35.850043+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:02:04+00:00",
+    "live_start": "2026-12-22T04:48:35.850118+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T22:45:37+00:00",
+    "live_start": "2026-12-22T04:48:35.850183+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 5]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:05+00:00",
+    "live_start": "2026-12-22T04:48:35.850203+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=16_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T09:29:55+00:00",
+    "live_start": "2026-12-22T04:48:35.850328+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:48+00:00",
+    "live_start": "2026-12-22T04:48:35.850472+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:02:16+00:00",
+    "live_start": "2026-12-22T04:48:35.850530+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:49+00:00",
+    "live_start": "2026-12-22T04:48:35.850627+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:52+00:00",
+    "live_start": "2026-12-22T04:48:35.850672+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['mean', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-15T01:12:14+00:00",
+    "live_start": "2026-12-22T04:48:35.850775+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-06T18:10:01+00:00",
+    "live_start": "2026-12-22T04:48:35.850966+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:27+00:00",
+    "live_start": "2026-12-22T04:48:35.851211+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T22:45:32+00:00",
+    "live_start": "2026-12-22T04:48:35.851369+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['mean', 'spread', 5], 2]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-04T22:24:50+00:00",
+    "live_start": "2026-12-22T04:48:35.851466+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_regime=high_vol_session=ny_side=-1_stamp_hour=21",
+    "ledger_start": "2026-12-15T01:40:08+00:00",
+    "live_start": "2026-12-22T04:48:35.851651+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', 'spread', 8]_hold_bars=1_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T09:29:36+00:00",
+    "live_start": "2026-12-22T04:48:35.851971+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['ts_backfill', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:13+00:00",
+    "live_start": "2026-12-22T04:48:35.851981+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-04T23:19:06+00:00",
+    "live_start": "2026-12-22T04:48:35.852032+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDUSD.overnight_gap_decay.asia@M15#atr_n=14_gap_atr=1.0_rr=1.5_session=asia_stop_atr=2.0_ttl_bars=24",
+    "ledger_start": "2026-12-19T05:23:21+00:00",
+    "live_start": "2026-12-22T04:48:35.852092+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['scale', 'spread', 240]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:55:58+00:00",
+    "live_start": "2026-12-22T04:48:35.852134+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:57+00:00",
+    "live_start": "2026-12-22T04:48:35.852195+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['delay', 'spread', 48], 2]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-06T18:11:38+00:00",
+    "live_start": "2026-12-22T04:48:35.852228+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 5]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-18T21:25:36+00:00",
+    "live_start": "2026-12-22T04:48:35.852286+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-02T17:11:53+00:00",
+    "live_start": "2026-12-22T04:48:35.852318+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-17T01:31:22.964115+00:00",
+    "live_start": "2026-12-22T04:48:35.852328+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia@H4#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', ['neg', ['delta', 'spread', 5]]], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=ny_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-19T14:58:00+00:00",
+    "live_start": "2026-12-22T04:48:35.852469+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:11:39+00:00",
+    "live_start": "2026-12-22T04:48:35.852576+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', ['neg', 'spread'], 12], 2]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-02T17:09:52+00:00",
+    "live_start": "2026-12-22T04:48:35.852585+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:37+00:00",
+    "live_start": "2026-12-22T04:48:35.852649+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=2_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-10T09:29:18+00:00",
+    "live_start": "2026-12-22T04:48:35.852829+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDUSD.overnight_gap_decay.asia@M15#representation=price_only_session=asia",
+    "ledger_start": "2026-12-09T22:09:56+00:00",
+    "live_start": "2026-12-22T04:48:35.853147+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:16+00:00",
+    "live_start": "2026-12-22T04:48:35.853217+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['mean', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-04T23:04:21+00:00",
+    "live_start": "2026-12-22T04:48:35.853258+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:07+00:00",
+    "live_start": "2026-12-22T04:48:35.853443+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['delay', 'spread', 24], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:10+00:00",
+    "live_start": "2026-12-22T04:48:35.853479+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=6_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-12T23:32:53+00:00",
+    "live_start": "2026-12-22T04:48:35.853495+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:04+00:00",
+    "live_start": "2026-12-22T04:48:35.853671+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDUSD.overnight_gap_decay.asia@M15#gap_atr=1.0_session=asia_ttl_bars=64",
+    "ledger_start": "2026-12-19T05:24:26+00:00",
+    "live_start": "2026-12-22T04:48:35.853709+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.overnight_gap_decay.asia#conditioner=alt:cz_event_EU:intensity_pct:gt:0.5_regime=high_vol_session=asia",
+    "ledger_start": "2026-12-18T21:29:02+00:00",
+    "live_start": "2026-12-22T04:48:35.853869+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-04T22:53:31+00:00",
+    "live_start": "2026-12-22T04:48:35.853913+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 2]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:59:58+00:00",
+    "live_start": "2026-12-22T04:48:35.853917+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 5], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:12:09+00:00",
+    "live_start": "2026-12-22T04:48:35.853940+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['min2', 'spread', ['delta', 'spread', 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:55:51+00:00",
+    "live_start": "2026-12-22T04:48:35.853950+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 5], 3]]_hold_bars=16_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-18T18:15:04+00:00",
+    "live_start": "2026-12-22T04:48:35.853952+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.spread_state.asia#conditioner=alt:cz_season_US2000:season_pct:gt:0.5_representation=seasonality_session=asia",
+    "ledger_start": "2026-12-18T21:30:01+00:00",
+    "live_start": "2026-12-22T04:48:35.854013+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:02:10+00:00",
+    "live_start": "2026-12-22T04:48:35.854039+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['group_zscore', ['ts_backfill', ['decay', 'spread', 24], 3], 'flow', 120]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-18T18:13:21+00:00",
+    "live_start": "2026-12-22T04:48:35.854485+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:44:58+00:00",
+    "live_start": "2026-12-22T04:48:35.854547+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-04T23:58:16+00:00",
+    "live_start": "2026-12-22T04:48:35.854860+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:43+00:00",
+    "live_start": "2026-12-22T04:48:35.855262+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['delta', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-19T17:29:30+00:00",
+    "live_start": "2026-12-22T04:48:35.855417+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=24_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:00+00:00",
+    "live_start": "2026-12-22T04:48:35.855452+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-04T23:19:17+00:00",
+    "live_start": "2026-12-22T04:48:35.855467+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:58:19+00:00",
+    "live_start": "2026-12-22T04:48:35.855606+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-02T17:09:03+00:00",
+    "live_start": "2026-12-22T04:48:35.855631+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:57+00:00",
+    "live_start": "2026-12-22T04:48:35.855963+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-04T23:56:22+00:00",
+    "live_start": "2026-12-22T04:48:35.855969+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['mean', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-02T17:19:53+00:00",
+    "live_start": "2026-12-22T04:48:35.856170+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ks_oecd_cli_bci__bci_CHN:chg_z:gt:0_selector=asia_session=asia",
+    "ledger_start": "2026-12-19T05:24:00+00:00",
+    "live_start": "2026-12-22T04:48:35.856360+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDUSD.overnight_gap_decay.asia@M15#conditioner=alt:ecb_eurusd_ref:eurusd_ref_pct:gt:0.5_session=asia",
+    "ledger_start": "2026-12-20T22:03:22+00:00",
+    "live_start": "2026-12-22T04:48:35.856460+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T11:47:44+00:00",
+    "live_start": "2026-12-22T04:48:35.856898+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-18T15:48:44+00:00",
+    "live_start": "2026-12-22T04:48:35.857174+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', 'activity']_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:26+00:00",
+    "live_start": "2026-12-22T04:48:35.857180+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-02T17:18:43+00:00",
+    "live_start": "2026-12-22T04:48:35.857292+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 5]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:16+00:00",
+    "live_start": "2026-12-22T04:48:35.857453+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T22:45:26+00:00",
+    "live_start": "2026-12-22T04:48:35.857602+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.spread_state.asia#conditioner=alt:cz_season_GBPJPY:season_pct:gt:0.5_representation=seasonality_session=asia",
+    "ledger_start": "2026-12-18T21:29:56+00:00",
+    "live_start": "2026-12-22T04:48:35.857646+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.overnight_gap_decay.asia#conditioner=alt:cot_bitcoin:legacy_noncomm_net_oi_pct:gt:0.5_representation=positioning_session=asia",
+    "ledger_start": "2026-12-18T21:28:27+00:00",
+    "live_start": "2026-12-22T04:48:35.857733+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['mean', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T06:14:18+00:00",
+    "live_start": "2026-12-22T04:48:35.857847+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:13+00:00",
+    "live_start": "2026-12-22T04:48:35.857910+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', ['decay', 'spread', 3], 2]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:55:54+00:00",
+    "live_start": "2026-12-22T04:48:35.858026+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['abs', 'spread'], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:59+00:00",
+    "live_start": "2026-12-22T04:48:35.858148+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_session=ny_stop_atr=2.5_thr=0.0_weekday=0",
+    "ledger_start": "2026-12-10T01:11:22+00:00",
+    "live_start": "2026-12-22T04:48:35.858377+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-19T05:17:17+00:00",
+    "live_start": "2026-12-22T04:48:35.858657+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['std', 'spread', 12], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:43+00:00",
+    "live_start": "2026-12-22T04:48:35.858754+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:33+00:00",
+    "live_start": "2026-12-22T04:48:35.858958+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 5], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:56:06+00:00",
+    "live_start": "2026-12-22T04:48:35.858983+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDUSD.entry_conditioned.asia@M15#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=US500_session=asia_symbol=GBPNOK",
+    "ledger_start": "2026-12-19T05:23:05+00:00",
+    "live_start": "2026-12-22T04:48:35.859091+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['neg', 'spread'], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:15+00:00",
+    "live_start": "2026-12-22T04:48:35.859276+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:08:47+00:00",
+    "live_start": "2026-12-22T04:48:35.859418+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 2], 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:59:56+00:00",
+    "live_start": "2026-12-22T04:48:35.859492+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-04T23:56:42+00:00",
+    "live_start": "2026-12-22T04:48:35.859498+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=16_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-18T18:14:41+00:00",
+    "live_start": "2026-12-22T04:48:35.859680+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-10-07T12:27:30+00:00",
+    "live_start": "2026-12-22T04:48:35.859717+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delay', 'spread', 120]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:48:37+00:00",
+    "live_start": "2026-12-22T04:48:35.860003+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.joint_genome.asia@M15#base_family=clock_transition_hold_bars=2_label=cme_fx_close_lead_bars=1_mode=into_session=asia_stamp_hour=1_state_band=active",
+    "ledger_start": "2026-12-19T10:50:49+00:00",
+    "live_start": "2026-12-22T04:48:35.860055+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['bars_since_max', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:13:52+00:00",
+    "live_start": "2026-12-22T04:48:35.860119+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.overnight_gap_decay.asia#atr_n=14_gap_atr=0.25_session=asia_stop_atr=1.5_ttl_bars=16",
+    "ledger_start": "2026-12-10T14:01:27+00:00",
+    "live_start": "2026-12-22T04:48:35.860149+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.clock_transition.asia#atr_n=177_label=tokyo_open_session=asia_side=1_stamp_hour=0",
+    "ledger_start": "2026-12-09T16:50:45+00:00",
+    "live_start": "2026-12-22T04:48:35.860165+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:07+00:00",
+    "live_start": "2026-12-22T04:48:35.860439+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CHFJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['div', ['scale', 'spread', 120], 'vol']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-20T05:36:43+00:00",
+    "live_start": "2026-12-22T04:48:35.860621+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=4_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T09:28:52+00:00",
+    "live_start": "2026-12-22T04:48:35.860631+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:19+00:00",
+    "live_start": "2026-12-22T04:48:35.860657+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 5], 8]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:31+00:00",
+    "live_start": "2026-12-22T04:48:35.860660+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:08:42+00:00",
+    "live_start": "2026-12-22T04:48:35.860716+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['trade_when', 'range', 'spread'], 240]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-13T02:41:08+00:00",
+    "live_start": "2026-12-22T04:48:35.861021+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['trade_when', 'range', 'spread']_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:12:19+00:00",
+    "live_start": "2026-12-22T04:48:35.861027+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURNZD.clock_transition.asia#hold_bars=2_label=comex_settle_lead_bars=2_mode=out_of_session=ny_side=-1_stamp_hour=21",
+    "ledger_start": "2026-12-19T16:02:59+00:00",
+    "live_start": "2026-12-22T04:48:35.861034+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['decay', 'spread', 3], 2]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:05+00:00",
+    "live_start": "2026-12-22T04:48:35.861048+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=8_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-10T01:09:29+00:00",
+    "live_start": "2026-12-22T04:48:35.861119+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=4_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T14:18:34+00:00",
+    "live_start": "2026-12-22T04:48:35.861142+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T09:29:59+00:00",
+    "live_start": "2026-12-22T04:48:35.861669+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 5]]_hold_bars=16_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-10T09:29:25+00:00",
+    "live_start": "2026-12-22T04:48:35.861716+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['max', 'spread', 2]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:16+00:00",
+    "live_start": "2026-12-22T04:48:35.861938+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURNZD.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 240]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:10:55+00:00",
+    "live_start": "2026-12-22T04:48:35.861970+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 3], 3]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:00+00:00",
+    "live_start": "2026-12-22T04:48:35.862111+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['delta', 'spread', 5]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-04T22:53:08+00:00",
+    "live_start": "2026-12-22T04:48:35.862146+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=2_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-02T17:06:20+00:00",
+    "live_start": "2026-12-22T04:48:35.862163+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 8]_hold_bars=1_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T09:29:50+00:00",
+    "live_start": "2026-12-22T04:48:35.862201+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:08:56+00:00",
+    "live_start": "2026-12-22T04:48:35.862380+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 48]_hold_bars=1_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-18T18:18:29+00:00",
+    "live_start": "2026-12-22T04:48:35.862417+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['abs', ['std', ['decay', 'spread', 3], 3]]_hold_bars=1_norm=240_regime=high_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-19T15:13:59+00:00",
+    "live_start": "2026-12-22T04:48:35.862634+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['neg', ['sum', 'spread', 5]]_hold_bars=3_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-02T17:20:15+00:00",
+    "live_start": "2026-12-22T04:48:35.863007+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['decay', 'spread', 24]_hold_bars=48_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:45:02+00:00",
+    "live_start": "2026-12-22T04:48:35.863059+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['decay', 'spread', 3], 3], 48]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:02:17+00:00",
+    "live_start": "2026-12-22T04:48:35.863085+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:08:36+00:00",
+    "live_start": "2026-12-22T04:48:35.863186+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['sum', ['abs', 'spread'], 8]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-04T23:21:14+00:00",
+    "live_start": "2026-12-22T04:48:35.863247+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=8_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T22:45:29+00:00",
+    "live_start": "2026-12-22T04:48:35.863370+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_rank', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:09:17+00:00",
+    "live_start": "2026-12-22T04:48:35.863374+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 3]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-04T23:12:28+00:00",
+    "live_start": "2026-12-22T04:48:35.863383+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['add', 'spread', 'spread']]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:48:26+00:00",
+    "live_start": "2026-12-22T04:48:35.863545+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:52:27+00:00",
+    "live_start": "2026-12-22T04:48:35.863560+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['abs', 'spread']]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:55:52+00:00",
+    "live_start": "2026-12-22T04:48:35.863692+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['scale', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_regime=month_end_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T22:46:11+00:00",
+    "live_start": "2026-12-22T04:48:35.863750+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.cross_asset_residual.asia@M15#beta_win=240_entry_z=2.0_factor_symbols=['BCHUSD', 'ETHUSD', 'BTCUSD', 'LTCUSD', 'EURUSD', 'EURGBP', 'AUDUSD', 'USDSGD']_lookback=240_session=asia_side_mode=revert_ttl_bars=32",
+    "ledger_start": "2026-12-11T22:31:36+00:00",
+    "live_start": "2026-12-22T04:48:35.863760+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia@M15#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-10T14:18:42+00:00",
+    "live_start": "2026-12-22T04:48:35.863836+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['ts_backfill', ['abs', 'spread'], 12], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:55+00:00",
+    "live_start": "2026-12-22T04:48:35.863959+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', 'spread', 24]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:02:05+00:00",
+    "live_start": "2026-12-22T04:48:35.863993+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-10-07T12:25:36+00:00",
+    "live_start": "2026-12-22T04:48:35.864039+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "AUDCAD.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-02T17:20:58+00:00",
+    "live_start": "2026-12-22T04:48:35.864227+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['delta', 'spread', 3], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:56:20+00:00",
+    "live_start": "2026-12-22T04:48:35.864267+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['trade_when', 'range', 'spread'], 240]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-13T02:40:50+00:00",
+    "live_start": "2026-12-22T04:48:35.864340+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['neg', ['delta', 'spread', 8]], 3]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:01:38+00:00",
+    "live_start": "2026-12-22T04:48:35.864430+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:11:56+00:00",
+    "live_start": "2026-12-22T04:48:35.864438+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['scale', ['decay', 'spread', 12], 5]_hold_bars=1_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:21+00:00",
+    "live_start": "2026-12-22T04:48:35.864467+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['ts_backfill', 'spread', 3], 3]]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-09T17:12:13+00:00",
+    "live_start": "2026-12-22T04:48:35.864537+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['delta', 'spread', 8]]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-10-07T12:25:34+00:00",
+    "live_start": "2026-12-22T04:48:35.864587+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.overnight_gap_decay.asia#gap_atr=1.0_session=asia_ttl_bars=1",
+    "ledger_start": "2026-12-09T18:09:32+00:00",
+    "live_start": "2026-12-22T04:48:35.864685+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "GBPCAD.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-04T23:18:55+00:00",
+    "live_start": "2026-12-22T04:48:35.864731+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.clock_transition.asia#conditioner=alt:cot_cad:legacy_noncomm_net_oi_pct:gt:0.5_label=tokyo_open_session=asia_side=1_stamp_hour=0",
+    "ledger_start": "2026-12-18T21:23:16+00:00",
+    "live_start": "2026-12-22T04:48:35.865609+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "CADCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['ts_backfill', ['min2', ['max', 'spread', 12], ['delta', 'spread', 2]], 3]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T16:56:22+00:00",
+    "live_start": "2026-12-22T04:48:35.865708+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "NZDJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['std', 'spread', 8]_hold_bars=4_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-09T18:00:30+00:00",
+    "live_start": "2026-12-22T04:48:35.865748+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['delta', ['decay', 'spread', 3], 3]_hold_bars=4_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-10T01:07:16+00:00",
+    "live_start": "2026-12-23T09:02:53.542091+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['ts_backfill', ['decay', 'spread', 5], 3]]_hold_bars=2_norm=240_regime=low_vol_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
+    "ledger_start": "2026-12-19T09:23:29+00:00",
+    "live_start": "2026-12-23T09:02:53.542098+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=32_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-19T09:23:33+00:00",
+    "live_start": "2026-12-23T09:02:53.542104+00:00"
+   },
+   {
+    "ledger": "shadow_state.json",
+    "key": "EURCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['std', ['neg', 'spread'], 8]_hold_bars=32_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
+    "ledger_start": "2026-12-23T05:46:27.447046+00:00",
+    "live_start": "2026-12-23T09:02:53.542110+00:00"
+   }
+  ],
   "rule": "a live forward_start LATER than the ledger's means something wrote the clock without passing through stamp(); the ledger's start is the truth"
  },
+ "lost_clocks_recorded_again": 3188,
  "ledger": "C:\\opt\\quant\\desks\\mt5\\data\\forward_clock_ledger.json",
- "oldest_live": "2026-12-02T17:48:37+00:00",
+ "oldest_live": "2026-10-07T12:21:14+00:00",
  "rule": "start = min(recorded, proposed) for an unchanged identity; a new identity opens a NEW clock and keeps the old one. A later start is impossible at the writer, not merely reported after it happened.",
  "consumers": [
   "desks/mt5/research/shadow_forward.py -> stamp(): the only line that writes forward_start now returns the ledger's start",
@@ -21,5 +2549,5 @@
   "desks/mt5/research/quantbench.py case QB003 replays the monotonicity every hour"
  ],
  "boundary": "NOTHING IS CAPPED, REFUSED OR SLOWED. The only refusal this organ can make is of a LATER start, which destroys pre-registered days; an EARLIER start is always accepted. Enrolment is untouched: every sleeve that would have been enrolled is still enrolled, on a clock that can only be the same age or older.",
- "seconds": 0.077
+ "seconds": 5.609
 }

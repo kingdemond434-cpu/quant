@@ -1,10 +1,10 @@
 {
  "schema": "pr_blockers/1",
- "at": "2026-12-23T05:31+00:00",
+ "at": "2026-12-23T20:14+00:00",
  "open": 619,
  "by_blocker": {
-  "UNMEASURED": 609,
-  "AUDIT_MISSING": 10
+  "UNMEASURED": 603,
+  "AUDIT_MISSING": 16
  },
  "prs": [
   {
@@ -205,90 +205,117 @@
    "title": "ceilings: pin every knob of the two new families (hazard_shock, fx_expiry_pin)",
    "head": "b1afc02b4",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READ_FAILED"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1360,
    "title": "Judge lock heartbeat test: stop failing on a busy runner",
    "head": "36f3b291c",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_PENDING"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "pending",
+    "jobs": [
+     "quality",
+     "mt5-money-path"
+    ]
    },
-   "gate": "READ_FAILED"
+   "gate": "GATE_NONE"
   },
   {
    "pr": 1359,
    "title": "Replay-shadow: measure the box's publish allowlist statically",
    "head": "6d8765256",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "mt5-money-path",
+     "quality"
+    ]
    },
-   "gate": "READ_FAILED"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1358,
    "title": "adopt_once: arm the gate's registry notices in the same double-click",
    "head": "e41e80e29",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_PENDING"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "pending",
+    "jobs": [
+     "quality",
+     "mt5-money-path"
+    ]
    },
-   "gate": "READ_FAILED"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1357,
    "title": "audit-gate: one waiting re-check per PR; cancelled triggers re-check nothing",
    "head": "d4c3ce0fa",
    "draft": true,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READ_FAILED"
+   "gate": "GATE_PENDING"
   },
   {
    "pr": 1356,
    "title": "sign_train: a manifest-only sealed file signs with the manifest alone",
    "head": "d99263671",
    "draft": false,
-   "blocker": "UNMEASURED",
-   "words": "its facts could not be read this run",
-   "also": [],
+   "blocker": "AUDIT_MISSING",
+   "words": "no Auditor verdict yet",
+   "also": [
+    "CI_FAILED"
+   ],
    "audit": null,
    "ci": {
-    "state": "unmeasured",
-    "jobs": []
+    "state": "failed",
+    "jobs": [
+     "quality"
+    ]
    },
-   "gate": "READS_FAILING"
+   "gate": "GATE_SUCCESS"
   },
   {
    "pr": 1355,
@@ -303,7 +330,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1354,
@@ -318,7 +345,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1353,
@@ -333,7 +360,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1352,
@@ -348,7 +375,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1351,
@@ -363,7 +390,7 @@
     "state": "unmeasured",
     "jobs": []
    },
-   "gate": "READS_FAILING"
+   "gate": "READ_FAILED"
   },
   {
    "pr": 1350,
