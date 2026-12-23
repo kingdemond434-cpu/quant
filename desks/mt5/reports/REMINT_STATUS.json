@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T09:02:59+00:00",
+ "at": "2026-12-23T09:31:56+00:00",
  "attestation_in_force": {
   "version": "mt5-original-universal-10-v3-reserved-lockbox",
   "fingerprint": "1d037d9fa4c0acca",
@@ -15,8 +15,8 @@
   "version": "mt5-original-universal-10-v3-reserved-lockbox",
   "fingerprint": "1d037d9fa4c0acca",
   "differs_in": [],
-  "swept_at": "2026-12-23T05:18:29.357240+00:00",
-  "n": 10810,
+  "swept_at": "2026-12-23T09:19:04.096722+00:00",
+  "n": 10828,
   "restamped_not_rejudged": [],
   "undated_unmeasured": [],
   "pending_rejudge": 7327,
@@ -43,33 +43,53 @@
  "enrolment_frozen": false,
  "authorized_runs": {
   "status": "MEASURED",
-  "n": 10810
+  "n": 10828
  },
- "certificates_pending_rejudge": 9075,
- "queueable_cells": 9075,
+ "certificates_pending_rejudge": 9095,
+ "queueable_cells": 9095,
  "not_queueable": [],
  "restamped_not_rejudged": [],
  "lockbox_restamped": [],
  "judged_on_an_input_since_repaired": [
-  "external.CADCHF.overnight_gap_decay.p=dceaffdb9e917670"
+  "external.AUDCHF.overnight_gap_decay.p=b93fe0aa0b6a3f8f",
+  "external.CADCHF.clock_transition.p=30ef26e06f321e71",
+  "external.CADCHF.clock_transition.p=43e590671d2aa340",
+  "external.CADCHF.overnight_gap_decay.p=138ffe029df141b1",
+  "external.CADCHF.overnight_gap_decay.p=3976dbbda96a63a4",
+  "external.CADCHF.overnight_gap_decay.p=4732f4d496afd75e",
+  "external.CADCHF.overnight_gap_decay.p=6c1bf3726bb9debf",
+  "external.CADCHF.overnight_gap_decay.p=dceaffdb9e917670",
+  "external.CADCHF.spread_state.p=6c1bf3726bb9debf",
+  "external.EURGBP.triangle.p=13740a732bcd07fb",
+  "external.GBPAUD@M5.pca_residual.p=7f4f8d924a5bfa4f",
+  "external.GBPCAD.overnight_gap_decay.p=138ffe029df141b1",
+  "external.GBPCAD.overnight_gap_decay.p=6e19dd2c375ef647",
+  "external.GBPCHF.clock_transition.p=840ee9b3d8ee3fd3",
+  "external.GBPCHF.overnight_gap_decay.p=13d37afe8d9bf06f",
+  "external.GBPCHF.spread_state.p=3f77a74393bc5e16",
+  "external.GBPCHF.spread_state.p=85854d96f17f461f",
+  "external.GBPCHF.spread_state.p=c885c5d373e041fb",
+  "external.NZDCAD.overnight_gap_decay.p=3a298fe3eeb8afdb",
+  "external.NZDCAD.overnight_gap_decay.p=4c88ca3533478794",
+  "external.NZDCAD.overnight_gap_decay.p=69fe0d32de8c8b8b",
+  "external.NZDCHF.overnight_gap_decay.p=3ff1936d5f4e4c3f"
  ],
  "input_repairs_seen": {
-  "cot_whole_market:cot_platinum": "2026-12-23T07:27:12.113445+00:00"
+  "cot_whole_market:cot_platinum": "2026-12-23T07:27:12.113445+00:00",
+  "cot_whole_market:cot_bbg_commodity": "2026-12-23T09:16:51.452386+00:00",
+  "cot_whole_market:cot_cad": "2026-12-23T09:12:03.205384+00:00",
+  "cot_whole_market:cot_msci_eafe": "2026-12-23T09:16:22.532332+00:00",
+  "cot_whole_market:cot_russell": "2026-12-23T09:11:43.942790+00:00",
+  "cot_whole_market:cot_bitcoin": "2026-12-23T09:11:53.031194+00:00",
+  "cot_whole_market:cot_gbp": "2026-12-23T09:12:00.262574+00:00",
+  "cot_whole_market:cot_wheat_srw": "2026-12-23T09:10:12.730853+00:00",
+  "cot_whole_market:cot_eurjpy_x": "2026-12-23T09:12:16.636429+00:00",
+  "cot_whole_market:cot_eur": "2026-12-23T09:11:56.049527+00:00",
+  "cot_whole_market:cot_nzd": "2026-12-23T09:12:09.245582+00:00",
+  "cot_whole_market:cot_eurgbp_x": "2026-12-23T09:12:17.764379+00:00",
+  "cot_whole_market:cot_djia": "2026-12-23T09:11:43.127294+00:00"
  },
- "input_repairs_waiting": [
-  "cot_whole_market:cot_bbg_commodity",
-  "cot_whole_market:cot_bitcoin",
-  "cot_whole_market:cot_cad",
-  "cot_whole_market:cot_djia",
-  "cot_whole_market:cot_eur",
-  "cot_whole_market:cot_eurgbp_x",
-  "cot_whole_market:cot_eurjpy_x",
-  "cot_whole_market:cot_gbp",
-  "cot_whole_market:cot_msci_eafe",
-  "cot_whole_market:cot_nzd",
-  "cot_whole_market:cot_russell",
-  "cot_whole_market:cot_wheat_srw"
- ],
+ "input_repairs_waiting": [],
  "restamp_holds": {
   "status": "MEASURED",
   "n": 0,
@@ -77,12 +97,12 @@
   "clocks": []
  },
  "oldest_pending_since": "2026-12-16T06:10:17+00:00",
- "oldest_pending_age_hours": 170.88,
+ "oldest_pending_age_hours": 171.36,
  "oldest_pending_evidence_at": "2026-09-24T18:32:14+00:00",
  "sealed_patch_applied": true,
  "eta": {
   "status": "FRONT_OF_DOCKET",
-  "hours": 3.7,
+  "hours": 3.71,
   "basis": "pending certificates / measured verdicts per hour; they are judged first, so the next sweep reaches them before any other cell",
   "rate": {
    "status": "MEASURED",
@@ -105,15 +125,15 @@
  "frozen_at": null,
  "first_sweep_started_after_freeze": null,
  "last_sweep_started_at": "2026-12-23T05:57:15+00:00",
- "last_sweep_completed_at": "2026-12-23T05:11:24+00:00",
+ "last_sweep_completed_at": "2026-12-23T09:10:44+00:00",
  "reminted_at": null,
  "frozen_hours": 0.0,
  "breach": false,
  "breach_why": [],
  "rule": "a certificate whose gates predate the attestation in force is re-JUDGED under it, at the front of the next sweep, never re-stamped; enrolment may stay frozen for at most one sweep",
  "applied": {
-  "queued": 0,
-  "already_on_docket": 9075,
+  "queued": 5,
+  "already_on_docket": 9090,
   "priority": "C:\\opt\\quant\\desks\\mt5\\data\\hypotheses\\priority_remint.json"
  },
  "queued_cells": [
@@ -1487,6 +1507,13 @@
    "symbol": "AUDCHF",
    "family": "formula",
    "cell_id": "AUDCHF.formula.p=f3eefb4e869b9dca",
+   "identity_matches_certificate": true
+  },
+  {
+   "key": "external.AUDCHF.overnight_gap_decay.p=b93fe0aa0b6a3f8f",
+   "symbol": "AUDCHF",
+   "family": "overnight_gap_decay",
+   "cell_id": "AUDCHF.overnight_gap_decay.p=b93fe0aa0b6a3f8f",
    "identity_matches_certificate": true
   },
   {
@@ -13166,6 +13193,20 @@
    "identity_matches_certificate": true
   },
   {
+   "key": "external.CADCHF.clock_transition.p=30ef26e06f321e71",
+   "symbol": "CADCHF",
+   "family": "clock_transition",
+   "cell_id": "CADCHF.clock_transition.p=30ef26e06f321e71",
+   "identity_matches_certificate": true
+  },
+  {
+   "key": "external.CADCHF.clock_transition.p=43e590671d2aa340",
+   "symbol": "CADCHF",
+   "family": "clock_transition",
+   "cell_id": "CADCHF.clock_transition.p=43e590671d2aa340",
+   "identity_matches_certificate": true
+  },
+  {
    "key": "external.CADCHF.formula.p=02c6dd0995cdbbc4",
    "symbol": "CADCHF",
    "family": "formula",
@@ -13289,6 +13330,34 @@
    "symbol": "CADCHF",
    "family": "monday_gap",
    "cell_id": "CADCHF.monday_gap.p=8dbecd9701a94b46",
+   "identity_matches_certificate": true
+  },
+  {
+   "key": "external.CADCHF.overnight_gap_decay.p=138ffe029df141b1",
+   "symbol": "CADCHF",
+   "family": "overnight_gap_decay",
+   "cell_id": "CADCHF.overnight_gap_decay.p=138ffe029df141b1",
+   "identity_matches_certificate": true
+  },
+  {
+   "key": "external.CADCHF.overnight_gap_decay.p=3976dbbda96a63a4",
+   "symbol": "CADCHF",
+   "family": "overnight_gap_decay",
+   "cell_id": "CADCHF.overnight_gap_decay.p=3976dbbda96a63a4",
+   "identity_matches_certificate": true
+  },
+  {
+   "key": "external.CADCHF.overnight_gap_decay.p=4732f4d496afd75e",
+   "symbol": "CADCHF",
+   "family": "overnight_gap_decay",
+   "cell_id": "CADCHF.overnight_gap_decay.p=4732f4d496afd75e",
+   "identity_matches_certificate": true
+  },
+  {
+   "key": "external.CADCHF.overnight_gap_decay.p=6c1bf3726bb9debf",
+   "symbol": "CADCHF",
+   "family": "overnight_gap_decay",
+   "cell_id": "CADCHF.overnight_gap_decay.p=6c1bf3726bb9debf",
    "identity_matches_certificate": true
   },
   {
@@ -19011,6 +19080,13 @@
    "identity_matches_certificate": true
   },
   {
+   "key": "external.EURGBP.triangle.p=13740a732bcd07fb",
+   "symbol": "EURGBP",
+   "family": "triangle",
+   "cell_id": "EURGBP.triangle.p=13740a732bcd07fb",
+   "identity_matches_certificate": true
+  },
+  {
    "key": "external.EURGBP@M30.formula.p=111eccd33662552d",
    "symbol": "EURGBP",
    "family": "formula",
@@ -24387,6 +24463,13 @@
    "identity_matches_certificate": true
   },
   {
+   "key": "external.GBPAUD@M5.pca_residual.p=7f4f8d924a5bfa4f",
+   "symbol": "GBPAUD",
+   "family": "pca_residual",
+   "cell_id": "GBPAUD@M5.pca_residual.p=7f4f8d924a5bfa4f",
+   "identity_matches_certificate": true
+  },
+  {
    "key": "external.GBPCAD.formula.p=066074abdd3bb0cb",
    "symbol": "GBPCAD",
    "family": "formula",
@@ -24447,6 +24530,20 @@
    "symbol": "GBPCAD",
    "family": "formula",
    "cell_id": "GBPCAD.formula.p=cbbaaaf6dda25940",
+   "identity_matches_certificate": true
+  },
+  {
+   "key": "external.GBPCAD.overnight_gap_decay.p=138ffe029df141b1",
+   "symbol": "GBPCAD",
+   "family": "overnight_gap_decay",
+   "cell_id": "GBPCAD.overnight_gap_decay.p=138ffe029df141b1",
+   "identity_matches_certificate": true
+  },
+  {
+   "key": "external.GBPCAD.overnight_gap_decay.p=6e19dd2c375ef647",
+   "symbol": "GBPCAD",
+   "family": "overnight_gap_decay",
+   "cell_id": "GBPCAD.overnight_gap_decay.p=6e19dd2c375ef647",
    "identity_matches_certificate": true
   },
   {
@@ -25262,6 +25359,13 @@
    "identity_matches_certificate": true
   },
   {
+   "key": "external.GBPCHF.clock_transition.p=840ee9b3d8ee3fd3",
+   "symbol": "GBPCHF",
+   "family": "clock_transition",
+   "cell_id": "GBPCHF.clock_transition.p=840ee9b3d8ee3fd3",
+   "identity_matches_certificate": true
+  },
+  {
    "key": "external.GBPCHF.formula.p=1438f41876142275",
    "symbol": "GBPCHF",
    "family": "formula",
@@ -25423,10 +25527,38 @@
    "identity_matches_certificate": true
   },
   {
+   "key": "external.GBPCHF.overnight_gap_decay.p=13d37afe8d9bf06f",
+   "symbol": "GBPCHF",
+   "family": "overnight_gap_decay",
+   "cell_id": "GBPCHF.overnight_gap_decay.p=13d37afe8d9bf06f",
+   "identity_matches_certificate": true
+  },
+  {
+   "key": "external.GBPCHF.spread_state.p=3f77a74393bc5e16",
+   "symbol": "GBPCHF",
+   "family": "spread_state",
+   "cell_id": "GBPCHF.spread_state.p=3f77a74393bc5e16",
+   "identity_matches_certificate": true
+  },
+  {
+   "key": "external.GBPCHF.spread_state.p=85854d96f17f461f",
+   "symbol": "GBPCHF",
+   "family": "spread_state",
+   "cell_id": "GBPCHF.spread_state.p=85854d96f17f461f",
+   "identity_matches_certificate": true
+  },
+  {
    "key": "external.GBPCHF.spread_state.p=b7fa9c13b16d8255",
    "symbol": "GBPCHF",
    "family": "spread_state",
    "cell_id": "GBPCHF.spread_state.p=b7fa9c13b16d8255",
+   "identity_matches_certificate": true
+  },
+  {
+   "key": "external.GBPCHF.spread_state.p=c885c5d373e041fb",
+   "symbol": "GBPCHF",
+   "family": "spread_state",
+   "cell_id": "GBPCHF.spread_state.p=c885c5d373e041fb",
    "identity_matches_certificate": true
   },
   {
@@ -37260,10 +37392,24 @@
    "identity_matches_certificate": true
   },
   {
+   "key": "external.NZDCAD.overnight_gap_decay.p=3a298fe3eeb8afdb",
+   "symbol": "NZDCAD",
+   "family": "overnight_gap_decay",
+   "cell_id": "NZDCAD.overnight_gap_decay.p=3a298fe3eeb8afdb",
+   "identity_matches_certificate": true
+  },
+  {
    "key": "external.NZDCAD.overnight_gap_decay.p=413988747595dc9c",
    "symbol": "NZDCAD",
    "family": "overnight_gap_decay",
    "cell_id": "NZDCAD.overnight_gap_decay.p=413988747595dc9c",
+   "identity_matches_certificate": true
+  },
+  {
+   "key": "external.NZDCAD.overnight_gap_decay.p=4c88ca3533478794",
+   "symbol": "NZDCAD",
+   "family": "overnight_gap_decay",
+   "cell_id": "NZDCAD.overnight_gap_decay.p=4c88ca3533478794",
    "identity_matches_certificate": true
   },
   {
@@ -37278,6 +37424,13 @@
    "symbol": "NZDCAD",
    "family": "overnight_gap_decay",
    "cell_id": "NZDCAD.overnight_gap_decay.p=62435a922b901ca5",
+   "identity_matches_certificate": true
+  },
+  {
+   "key": "external.NZDCAD.overnight_gap_decay.p=69fe0d32de8c8b8b",
+   "symbol": "NZDCAD",
+   "family": "overnight_gap_decay",
+   "cell_id": "NZDCAD.overnight_gap_decay.p=69fe0d32de8c8b8b",
    "identity_matches_certificate": true
   },
   {
@@ -37677,6 +37830,13 @@
    "symbol": "NZDCHF",
    "family": "overnight_gap_decay",
    "cell_id": "NZDCHF.overnight_gap_decay.p=313f59603b15c7e8",
+   "identity_matches_certificate": true
+  },
+  {
+   "key": "external.NZDCHF.overnight_gap_decay.p=3ff1936d5f4e4c3f",
+   "symbol": "NZDCHF",
+   "family": "overnight_gap_decay",
+   "cell_id": "NZDCHF.overnight_gap_decay.p=3ff1936d5f4e4c3f",
    "identity_matches_certificate": true
   },
   {

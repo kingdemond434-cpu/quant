@@ -1,44 +1,65 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
+                    "STACKED moat_silver: killed duplicate pid 34464 (kept oldest 27468)",
+                    "STACKED moat_silver: killed duplicate pid 42344 (kept oldest 27468)",
+                    "TASK CENSUS UNMEASURED: MT5-Gauntlet could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Hourly could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-Universe could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
                     "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 817.6h old -- delivery is broken, the desk is not idle | unpushed local commits: 4132 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-23T07:41:44.8985499+01:00 SKIP: another state-sync pass held Global\\MT5-StateSync-v1 for the full 2 min; this pass yields",
-                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 2.7h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 820.3h old -- delivery is broken, the desk is not idle",
-                    "FEED LAG: 28 CLOCKED symbol(s) \u003e6h stale: AUDCAD,AUDCHF,AUDJPY,AUDNZD,AUDUSD,BTCUSD,CADCHF,CADJPY,CHFJPY,EURAUD,EURCAD,EURCHF,EURGBP,EURJPY,EURUSD,GBPAUD,NZDCAD,NZDCHF,NZDJPY,USDCAD,USDCHF,XAGEUR,XAGUSD,XAUAUD,XAUEUR,XAUUSD,XBRUSD,XPTUSD",
-                    "FEED LAG fixer: re-selected 28 symbol(s) in MarketWatch"
+                    "STATE FLOW METER SILENT: desks/mt5/reports/BOX_STATE_FLOW.json is 3.2h old (limit 2h): the publish_state leg or the hourly cycle has died, and the in-leg pager with it; origin measured by the watcher: STALLED -- local state is -0.0h old but origin\u0027s newest box-published state is 820.8h old -- delivery is broken, the desk is not idle",
+                    "FEED LAG: 32 CLOCKED symbol(s) \u003e6h stale: AUDCAD,AUDCHF,AUDJPY,AUDNZD,AUDUSD,BTCUSD,CADCHF,CADJPY,CHFJPY,EURAUD,EURCAD,EURCHF,EURGBP,EURJPY,EURNZD,EURUSD,GBPAUD,GBPCAD,GBPCHF,GBPJPY,NZDCAD,NZDCHF,NZDJPY,USDCAD,USDCHF,XAGEUR,XAGUSD,XAUAUD,XAUEUR,XAUUSD,XBRUSD,XPTUSD",
+                    "FEED LAG fixer: re-selected 32 symbol(s) in MarketWatch"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "qquant_gates.tree2.9160":  {
-                                                  "cpu":  103.515625,
-                                                  "at":  "2026-12-23T10:20:21.2430020+01:00"
+                  "moat_silver.tree2.27468":  {
+                                                  "cpu":  0.328125,
+                                                  "at":  "2026-12-23T10:51:08.7300471+01:00"
                                               },
                   "shadow_cycle.tree2.6308":  {
-                                                  "cpu":  16.75,
-                                                  "at":  "2026-12-23T10:20:21.2430020+01:00"
-                                              }
+                                                  "cpu":  54.578125,
+                                                  "at":  "2026-12-23T10:51:08.7300471+01:00"
+                                              },
+                  "qquant_gates.tree2.9160":  {
+                                                  "cpu":  319.5625,
+                                                  "at":  "2026-12-23T10:51:08.7300471+01:00"
+                                              },
+                  "fail.MT5-MoatSilver":  {
+                                              "cpu":  -1,
+                                              "at":  "2026-12-23T10:51:08.7300471+01:00"
+                                          }
               },
     "alerts_line":  null,
-    "free_gb":  234.2,
+    "free_gb":  227.9,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  41539,
+                   "free_phys_mb":  28984,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
                                           "pid":  35736,
                                           "name":  "merge_hypotheses.py",
-                                          "commit_mb":  10516,
-                                          "rss_mb":  9347
+                                          "commit_mb":  10740,
+                                          "rss_mb":  9572
                                       },
                                       {
-                                          "pid":  16840,
-                                          "name":  "pf_allocator.py",
-                                          "commit_mb":  4632,
-                                          "rss_mb":  4564
+                                          "pid":  13308,
+                                          "name":  "prop_challenge_allocator.py",
+                                          "commit_mb":  4860,
+                                          "rss_mb":  4720
+                                      },
+                                      {
+                                          "pid":  27504,
+                                          "name":  "run_sharded_gauntlet.py",
+                                          "commit_mb":  3293,
+                                          "rss_mb":  2226
                                       },
                                       {
                                           "pid":  41852,
@@ -47,26 +68,20 @@
                                           "rss_mb":  101
                                       },
                                       {
-                                          "pid":  45784,
+                                          "pid":  41000,
                                           "name":  "python.exe",
-                                          "commit_mb":  2455,
-                                          "rss_mb":  1191
+                                          "commit_mb":  2728,
+                                          "rss_mb":  1505
                                       },
                                       {
-                                          "pid":  1600,
-                                          "name":  "terminal64.exe",
-                                          "commit_mb":  2247,
-                                          "rss_mb":  470
-                                      },
-                                      {
-                                          "pid":  24016,
+                                          "pid":  16968,
                                           "name":  "python.exe",
-                                          "commit_mb":  2149,
-                                          "rss_mb":  836
+                                          "commit_mb":  2696,
+                                          "rss_mb":  1483
                                       }
                                   ],
-                   "free_commit_mb":  109749
+                   "free_commit_mb":  78849
                },
     "state_flow_watch":  "METER_SILENT",
-    "checked_at":  "2026-12-23T09:24:26.9442688Z"
+    "checked_at":  "2026-12-23T09:56:36.3307987Z"
 }
