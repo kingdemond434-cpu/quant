@@ -1,10 +1,10 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "STACKED moat_silver: killed duplicate pid 18296 (kept oldest 14000)",
-                    "STACKED moat_silver: killed duplicate pid 18724 (kept oldest 14000)",
-                    "STACKED moat_silver: killed duplicate pid 35448 (kept oldest 14000)",
                     "FAILING MT5-MoatSilver: last result -1, but its work is ALREADY RUNNING -- not re-run (a stale result is not an idle task)",
+                    "TASK CENSUS UNMEASURED: MT5-Gauntlet could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-MoatSilver could not be verified (CimException); no deletion inferred",
+                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-Universe could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-TerminalBoot could not be verified (CimException); no deletion inferred",
@@ -14,76 +14,76 @@
     "procs":  {
                   "fail.MT5-MoatSilver":  {
                                               "cpu":  -1,
-                                              "at":  "2026-12-23T19:29:33.6367086+01:00"
+                                              "at":  "2026-12-23T20:00:22.1336676+01:00"
                                           },
-                  "moat_silver.tree2.14000":  {
-                                                  "cpu":  2577.140625,
-                                                  "at":  "2026-12-23T19:29:33.6367086+01:00"
-                                              },
-                  "external_gauntlet.tree2.48984":  {
-                                                        "cpu":  524.59375,
-                                                        "at":  "2026-12-23T19:29:33.6367086+01:00"
-                                                    },
+                  "orthogonal_sweep.tree2.40320":  {
+                                                       "cpu":  28.75,
+                                                       "at":  "2026-12-23T20:00:22.1336676+01:00"
+                                                   },
+                  "shadow_cycle.tree2.45192":  {
+                                                   "cpu":  1.65625,
+                                                   "at":  "2026-12-23T20:00:22.1336676+01:00"
+                                               },
                   "qquant_gates.tree2.50008":  {
-                                                   "cpu":  186.078125,
-                                                   "at":  "2026-12-23T19:29:33.6367086+01:00"
+                                                   "cpu":  103.59375,
+                                                   "at":  "2026-12-23T20:00:22.1336676+01:00"
                                                },
-                  "shadow_cycle.tree2.48444":  {
-                                                   "cpu":  65.28125,
-                                                   "at":  "2026-12-23T19:29:33.6367086+01:00"
-                                               },
-                  "orthogonal_sweep.tree2.45932":  {
-                                                       "cpu":  2.171875,
-                                                       "at":  "2026-12-23T19:29:33.6367086+01:00"
-                                                   }
+                  "external_gauntlet.tree2.39128":  {
+                                                        "cpu":  940.96875,
+                                                        "at":  "2026-12-23T20:00:22.1336676+01:00"
+                                                    },
+                  "moat_silver.tree2.14000":  {
+                                                  "cpu":  2883.796875,
+                                                  "at":  "2026-12-23T20:00:22.1336676+01:00"
+                                              }
               },
     "alerts_line":  null,
-    "free_gb":  193.5,
+    "free_gb":  187.8,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  38989,
+                   "free_phys_mb":  48846,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
                                           "pid":  39624,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  11512,
-                                          "rss_mb":  10426
+                                          "commit_mb":  12335,
+                                          "rss_mb":  10548
                                       },
                                       {
-                                          "pid":  1940,
-                                          "name":  "python.exe",
-                                          "commit_mb":  3012,
-                                          "rss_mb":  1743
+                                          "pid":  17600,
+                                          "name":  "kelly_survival.py",
+                                          "commit_mb":  3136,
+                                          "rss_mb":  2021
                                       },
                                       {
-                                          "pid":  49144,
-                                          "name":  "python.exe",
-                                          "commit_mb":  2935,
-                                          "rss_mb":  1742
+                                          "pid":  1600,
+                                          "name":  "terminal64.exe",
+                                          "commit_mb":  2511,
+                                          "rss_mb":  1178
                                       },
                                       {
-                                          "pid":  35048,
-                                          "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  2760,
-                                          "rss_mb":  1695
+                                          "pid":  18744,
+                                          "name":  "pf_allocator.py",
+                                          "commit_mb":  2460,
+                                          "rss_mb":  2387
                                       },
                                       {
-                                          "pid":  5244,
-                                          "name":  "cst.py",
-                                          "commit_mb":  2757,
-                                          "rss_mb":  1925
+                                          "pid":  39284,
+                                          "name":  "tier_s.py",
+                                          "commit_mb":  2152,
+                                          "rss_mb":  1871
                                       },
                                       {
-                                          "pid":  36084,
-                                          "name":  "python.exe",
-                                          "commit_mb":  2748,
-                                          "rss_mb":  1414
+                                          "pid":  33108,
+                                          "name":  "shadow_cycle.py",
+                                          "commit_mb":  2045,
+                                          "rss_mb":  962
                                       }
                                   ],
-                   "free_commit_mb":  123240
+                   "free_commit_mb":  147233
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-23T18:32:56.4109680Z"
+    "checked_at":  "2026-12-23T19:03:35.4248925Z"
 }
