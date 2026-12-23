@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T10:52:08+00:00",
+ "generated_utc": "2026-12-23T12:14:50+00:00",
  "idea_queue_row": 13,
  "report_only": true,
  "inputs": {
@@ -9,7 +9,7 @@
   "stop_dist_p10_recent": 27.911,
   "recent_days": 60,
   "eurusd": 1.06949,
-  "audchf": 0.56247,
+  "audchf": 0.5623,
   "eurchf": 0.92558,
   "legs": 2,
   "e8_risk_per_leg": 0.006,
@@ -59,7 +59,7 @@
    "currency": "EUR",
    "daily_limit_frac_of_start": 0.1,
    "max_room_frac_of_start": 0.9999,
-   "state_basis": "MEASURED account_state.json updated_at=2026-12-23T10:45:07+00:00"
+   "state_basis": "MEASURED account_state.json updated_at=2026-12-23T12:00:46+00:00"
   }
  },
  "scenarios": {
@@ -82,8 +82,8 @@
      "verdict_vs_current_room": "UNMEASURED"
     },
     "Fusion": {
-     "loss_frac_of_start": 0.01084,
-     "pct_of_daily_limit": 10.8,
+     "loss_frac_of_start": 0.01086,
+     "pct_of_daily_limit": 10.9,
      "pct_of_max_room": 1.1,
      "verdict_vs_full_room": "SURVIVES_FULL_ROOM",
      "verdict_vs_current_room": "SURVIVES_FULL_ROOM"
@@ -109,7 +109,7 @@
      "verdict_vs_current_room": "UNMEASURED"
     },
     "Fusion": {
-     "loss_frac_of_start": 0.02198,
+     "loss_frac_of_start": 0.02203,
      "pct_of_daily_limit": 22.0,
      "pct_of_max_room": 2.2,
      "verdict_vs_full_room": "SURVIVES_FULL_ROOM",
@@ -136,7 +136,7 @@
      "verdict_vs_current_room": "UNMEASURED"
     },
     "Fusion": {
-     "loss_frac_of_start": 0.00496,
+     "loss_frac_of_start": 0.00497,
      "pct_of_daily_limit": 5.0,
      "pct_of_max_room": 0.5,
      "verdict_vs_full_room": "SURVIVES_FULL_ROOM",
@@ -163,7 +163,7 @@
      "verdict_vs_current_room": "UNMEASURED"
     },
     "Fusion": {
-     "loss_frac_of_start": 0.00211,
+     "loss_frac_of_start": 0.00212,
      "pct_of_daily_limit": 2.1,
      "pct_of_max_room": 0.2,
      "verdict_vs_full_room": "SURVIVES_FULL_ROOM",
@@ -191,7 +191,7 @@
      "verdict_vs_current_room": "UNMEASURED"
     },
     "Fusion": {
-     "loss_frac_of_start": 0.00262,
+     "loss_frac_of_start": 0.00263,
      "pct_of_daily_limit": 2.6,
      "pct_of_max_room": 0.3,
      "verdict_vs_full_room": "SURVIVES_FULL_ROOM",
@@ -240,9 +240,9 @@
    "as_pct_of_price_to_daily": 3.223
   },
   "Fusion": {
-   "adverse_points_per_leg_to_daily": 5221.76,
-   "adverse_points_per_leg_to_max": 52212.28,
-   "as_pct_of_price_to_daily": 144.796
+   "adverse_points_per_leg_to_daily": 5211.42,
+   "adverse_points_per_leg_to_max": 52108.85,
+   "as_pct_of_price_to_daily": 144.509
   }
  },
  "replay_summary": {
