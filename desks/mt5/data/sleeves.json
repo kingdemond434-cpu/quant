@@ -99216,7 +99216,8 @@
       "cert_key": "external.AUDNZD.clock_transition.p=1a33e1828790f75c",
       "cell_id_how": "forward clock key",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'audnzd|asia' prices 'carry', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-23T14:41:33+00:00"
+      "current_standby_reason_at": "2026-12-23T14:41:33+00:00",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDNZD.mass_screen_clock.asia#atr_n=20_cond_feat=_cond_hi=1e+300_cond_lo=-1e+300_direction=-1_feat=_gv=1_hold=2_hour=21_leader=_op=gt_stop_atr=2.5_thr=0.0_weekday=3",
@@ -99343,7 +99344,8 @@
       "cert_key": "external.AUDNZD.clock_transition.p=39ec47e132030e47",
       "cell_id_how": "forward clock key",
       "current_standby_reason": "standby on the current reading -- the only allocator row on 'audnzd|asia' prices 'carry', not 'clock_transition'; the allocator has not priced this mechanism, so none of that row's heat is this sleeve's",
-      "current_standby_reason_at": "2026-12-23T14:41:33+00:00"
+      "current_standby_reason_at": "2026-12-23T14:41:33+00:00",
+      "m20_probe_cap": 0.0
     },
     {
       "name": "AUDNZD.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_symbol=GBPZAR",
@@ -370764,7 +370766,8 @@
         "version_hash": "1213bbec75f57d8f",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['sum', 'spread', 24]_hold_bars=8_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0",
@@ -371525,7 +371528,8 @@
         "version_hash": "9653b917677dd369",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['max', 'spread', 5]]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=fade_stop_atr=2.0",
@@ -373166,7 +373170,8 @@
         "version_hash": "bf354be83e3f0743",
         "ok": true,
         "problems": []
-      }
+      },
+      "m20_probe_cap": 0.0
     },
     {
       "name": "NZDCHF.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', 'spread', 12]_hold_bars=4_norm=240_rr=1.5_side_mode=follow_stop_atr=2.0",
@@ -522125,7 +522130,7 @@
         "ok": true,
         "problems": []
       },
-      "m20_probe_cap": 0.0
+      "m20_probe_cap": 0.000588
     },
     {
       "name": "GBPJPY.formula.asia#atr_n=20_entry_z=1.5_expr=['neg', ['zscore', ['ts_backfill', ['trade_when', 'range', 'spread'], 240], 48]]_hold_bars=1_norm=240_rr=1.5_side_mode=fade_stop_atr=2.0",
