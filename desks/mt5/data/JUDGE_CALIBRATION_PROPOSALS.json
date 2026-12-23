@@ -1,7 +1,7 @@
 {
  "schema": "judge_calibration/v1",
- "generated_at": "2026-12-21T13:21:40+00:00",
- "build_id": "9fb28314129514d3",
+ "generated_at": "2026-12-23T17:27:32+00:00",
+ "build_id": "2b7ca1ab609bb3be",
  "status": "PROPOSED_NOT_APPLIED",
  "sealed_call_site": {
   "file": "desks/mt5/research/gate_policy.py",
@@ -30,108 +30,117 @@
    "after": 0.95,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 18,
-   "lofo_error_after": 18,
+   "lofo_error_before": 24,
+   "lofo_error_after": 25,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
   "pbo": {
    "before": 0.5,
-   "after": 0.0059,
-   "move": "TIGHTEN",
+   "after": 0.5,
+   "move": "QUEUED",
    "direction": "lower",
-   "lofo_error_before": 18,
-   "lofo_error_after": 14,
+   "lofo_error_before": 24,
+   "lofo_error_after": 22,
    "missed_growth": {
-    "keepers_rejected": 2,
-    "forward_r_per_trade_forgone": 0.705312
+    "keepers_rejected": 1,
+    "forward_r_per_trade_forgone": 0.539214
    },
-   "why": null
+   "why": "one move per build (R3): attributable, the rest wait"
   },
   "reality_check_spa": {
    "before": 0.05,
    "after": 0.05,
    "move": "QUEUED",
    "direction": "lower",
-   "lofo_error_before": 18,
-   "lofo_error_after": 17,
+   "lofo_error_before": 24,
+   "lofo_error_after": 18,
    "missed_growth": {
     "keepers_rejected": 1,
-    "forward_r_per_trade_forgone": 0.190062
+    "forward_r_per_trade_forgone": 0.539214
    },
    "why": "one move per build (R3): attributable, the rest wait"
   },
   "cpcv": {
    "before": 0.0,
    "after": 0.0,
-   "move": "NONE",
+   "move": "QUEUED",
    "direction": "higher",
-   "lofo_error_before": 18,
-   "lofo_error_after": 18,
-   "missed_growth": null,
-   "why": "no candidate bar beats today's leave-one-family-out"
+   "lofo_error_before": 24,
+   "lofo_error_after": 13,
+   "missed_growth": {
+    "keepers_rejected": 1,
+    "forward_r_per_trade_forgone": 0.539214
+   },
+   "why": "one move per build (R3): attributable, the rest wait"
   },
   "walk_forward": {
    "before": 0.0,
    "after": 0.0,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 18,
-   "lofo_error_after": 18,
+   "lofo_error_before": 24,
+   "lofo_error_after": 29,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
   "stress_costs": {
    "before": 0.0,
    "after": 0.0,
-   "move": "NONE",
+   "move": "QUEUED",
    "direction": "higher",
-   "lofo_error_before": 18,
-   "lofo_error_after": 34,
-   "missed_growth": null,
-   "why": "no candidate bar beats today's leave-one-family-out"
+   "lofo_error_before": 24,
+   "lofo_error_after": 15,
+   "missed_growth": {
+    "keepers_rejected": 1,
+    "forward_r_per_trade_forgone": 0.539214
+   },
+   "why": "one move per build (R3): attributable, the rest wait"
   },
   "lockbox": {
    "before": 0.0,
    "after": 0.0,
    "move": "NONE",
    "direction": "higher",
-   "lofo_error_before": 18,
-   "lofo_error_after": 41,
+   "lofo_error_before": 24,
+   "lofo_error_after": 29,
    "missed_growth": null,
    "why": "no candidate bar beats today's leave-one-family-out"
   },
   "expected_value": {
    "before": 0.0,
-   "after": 0.0,
-   "move": "NONE",
+   "after": 0.1919,
+   "move": "TIGHTEN",
    "direction": "higher",
-   "lofo_error_before": 18,
-   "lofo_error_after": 25,
-   "missed_growth": null,
-   "why": "no candidate bar beats today's leave-one-family-out"
+   "lofo_error_before": 24,
+   "lofo_error_after": 4,
+   "missed_growth": {
+    "keepers_rejected": 2,
+    "forward_r_per_trade_forgone": 0.617442
+   },
+   "why": null
   }
  },
  "priors": {
   "clock_transition": {
-   "prior_before": 0.5353,
-   "prior": 0.5303,
+   "prior_before": 0.5303,
+   "prior": 0.2597,
    "published": true,
    "status": "PUBLISHED",
    "n_clocks": 9,
-   "forward_error_before": 0.021999,
-   "forward_error_after": 0.027011,
+   "forward_error_before": 0.011079,
+   "forward_error_after": 0.022965,
    "control": false,
    "why": null
   },
   "formula": {
-   "prior_before": 0.623,
-   "prior": 0.6099,
+   "prior_before": 0.6099,
+   "prior": -0.1935,
    "published": true,
    "status": "PUBLISHED",
-   "n_clocks": 47,
-   "forward_error_before": 0.039346,
-   "forward_error_after": 0.041197,
+   "n_clocks": 27,
+   "forward_error_before": 0.057799,
+   "forward_error_after": 0.046736,
    "control": false,
    "why": null
   },
@@ -141,38 +150,34 @@
    "published": false,
    "status": "TOO_FEW_CLOCKS",
    "n_clocks": 1,
-   "forward_error_before": 0.056255,
-   "forward_error_after": 0.056255,
+   "forward_error_before": 0.065033,
+   "forward_error_after": 0.065033,
    "control": true,
    "why": "1 matured clock(s) < 2"
   },
-  "session_range_breakout": {
-   "prior_before": 0.5832,
-   "prior": 0.5889,
+  "spread_state": {
+   "prior_before": null,
+   "prior": -0.4419,
    "published": true,
    "status": "PUBLISHED",
    "n_clocks": 2,
-   "forward_error_before": 0.00031,
-   "forward_error_after": 0.000433,
+   "forward_error_before": 0.191763,
+   "forward_error_after": 0.062599,
    "control": false,
    "why": null
-  },
-  "spread_state": {
-   "prior_before": null,
-   "prior": null,
-   "published": false,
-   "status": "REJECTED_LOFO",
-   "n_clocks": 2,
-   "forward_error_before": 0.065771,
-   "forward_error_after": 0.065771,
-   "control": false,
-   "why": "leave-one-out error is worse than no prior: not published"
   }
  },
  "provisional_certificates": [
   {
    "cert_id": "external.AUDNZD@M30.carry.p=0d6562ed8aef0e9f",
    "clock": "AUDNZD.carry.asia@M30#conditioner=alt:cz_season_AUDNZD:season_pct:gt:0.5_representation=seasonality_session=asia",
+   "family": "carry",
+   "status": "PROVISIONAL",
+   "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
+  },
+  {
+   "cert_id": "external.XBRUSD.carry.p=44136fa355b3678a",
+   "clock": "XBRUSD.carry.asia",
    "family": "carry",
    "status": "PROVISIONAL",
    "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
@@ -293,6 +298,13 @@
    "cert_id": "external.NZDJPY@M5.carry_risk_off.p=81dc2cdec6f2d4fa",
    "clock": "NZDJPY.carry_risk_off.asia@M5#hold_d=5_mode=harvest_risk_symbol=US500_symbol=EURUSD_z_thr=1.0",
    "family": "carry_risk_off",
+   "status": "PROVISIONAL",
+   "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
+  },
+  {
+   "cert_id": "external.XAUUSD.cross_sectional_class_momentum.p=b38c2124e4727812",
+   "clock": "XAUUSD.cross_sectional_class_momentum.asia#dispersion=any_hold_d=5_lookback_d=250_symbol=XAUUSD",
+   "family": "cross_sectional_class_momentum",
    "status": "PROVISIONAL",
    "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
   },
@@ -612,6 +624,13 @@
    "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
   },
   {
+   "cert_id": "external.GBPCAD@M30.ensemble.p=e787e6fcb37badc4",
+   "clock": "GBPCAD.ensemble.asia@M30#hold_bars=6_members=[{'cell': 'GBPCAD.formula.p=79c92792aa23d9bc', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 6, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'sharpe': 0.2116, 'symbol': 'GBPCAD'}, {'cell': 'GBPCAD.formula.p=6056b1c689844a47', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 6, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'sharpe': 0.2116, 'symbol': 'GBPCAD'}, {'cell': 'GBPCAD.formula.p=050f3252434ab473', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['decay', 'spread', 12], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'follow', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'sharpe': 0.2107, 'symbol': 'GBPCAD'}, {'cell': 'GBPCAD.formula.p=e3afd8baf1c7003b', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'sharpe': 0.2012, 'symbol': 'GBPCAD'}, {'cell': 'GBPCAD.formula.p=96077f66ef5330a3', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'sharpe': 0.2012, 'symbol': 'GBPCAD'}, {'cell': 'GBPCAD.formula.p=02a130abf24c0b3a', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'sharpe': 0.2012, 'symbol': 'GBPCAD'}, {'cell': 'GBPCAD.formula.p=5706b4f8f132404a', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'sharpe': 0.1937, 'symbol': 'GBPCAD'}, {'cell': 'GBPCAD.formula.p=6e1609299a9f76e7', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'sharpe': 0.1937, 'symbol': 'GBPCAD'}, {'cell': 'GBPCAD.formula.p=92874672324c0380', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 8, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'sharpe': 0.1932, 'symbol': 'GBPCAD'}, {'cell': 'GBPCAD.formula.p=a53eedef818f3ca1', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 8, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'sharpe': 0.1932, 'symbol': 'GBPCAD'}, {'cell': 'GBPCAD.formula.p=c13459f4f084e890', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 8, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'sharpe': 0.1932, 'symbol': 'GBPCAD'}, {'cell': 'GBPCAD.formula.p=30694ca7a22bf540', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'sharpe': 0.1909, 'symbol': 'GBPCAD'}, {'cell': 'GBPCAD.formula.p=3175a6097d785c81', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'sharpe': 0.1909, 'symbol': 'GBPCAD'}, {'cell': 'GBPCAD.formula.p=49a9a96547df0067', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'sharpe': 0.1909, 'symbol': 'GBPCAD'}, {'cell': 'GBPCAD.mass_screen_clock.p=f0b3e02916f98b97', 'family': 'mass_screen_clock', 'params': {'atr_n': 20, 'cond_feat': '', 'cond_hi': 1e+300, 'cond_lo': -1e+300, 'direction': -1, 'feat': '', 'gv': 1, 'hold': 2, 'hour': 21, 'leader': '', 'op': 'gt', 'stop_atr': 2.5, 'thr': 0.0, 'weekday': 0}, 'sharpe': 0.1833, 'symbol': 'GBPCAD'}, {'cell': 'GBPCAD.formula.p=2d13954f8826c160', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'sharpe': 0.181, 'symbol': 'GBPCAD'}, {'cell': 'GBPCAD.formula.p=9fa9e7c5c93564a0', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'sharpe': 0.181, 'symbol': 'GBPCAD'}, {'cell': 'GBPCAD.formula.p=984ac056d8cf0309', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['ts_backfill', ['std', 'spread', 12], 3], 'hold_bars': 64, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'follow', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'sharpe': 0.1751, 'symbol': 'GBPCAD'}, {'cell': 'GBPCAD.formula.p=9c4c89ddfecd2512', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 4, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'sharpe': 0.1746, 'symbol': 'GBPCAD'}, {'cell': 'GBPCAD.formula.p=f6beabd0b6869252', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 4, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'sharpe': 0.1746, 'symbol': 'GBPCAD'}, {'cell': 'GBPCAD.formula.p=812150eb7e693724', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 4, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'sharpe': 0.1746, 'symbol': 'GBPCAD'}]_session=asia_threshold=0.5_weights=[0.055669, 0.055669, 0.044519, 0.044322, 0.044322, 0.044322, 0.057431, 0.057431, 0.046513, 0.046513, 0.046513, 0.044322, 0.044322, 0.044322, 0.018304, 0.057431, 0.057431, 0.042427, 0.049406, 0.049406, 0.049406]",
+   "family": "ensemble",
+   "status": "PROVISIONAL",
+   "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
+  },
+  {
    "cert_id": "external.GBPCHF@M30.ensemble.p=35bd1a2d996ec863",
    "clock": "GBPCHF.ensemble.asia@M30#hold_bars=12_members=[{'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 6, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=79c92792aa23d9bc', 'sharpe': 0.2116}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 6, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=6056b1c689844a47', 'sharpe': 0.2116}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['decay', 'spread', 12], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'follow', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=050f3252434ab473', 'sharpe': 0.2107}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=e3afd8baf1c7003b', 'sharpe': 0.2012}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=96077f66ef5330a3', 'sharpe': 0.2012}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=02a130abf24c0b3a', 'sharpe': 0.2012}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=5706b4f8f132404a', 'sharpe': 0.1937}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=6e1609299a9f76e7', 'sharpe': 0.1937}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 8, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=92874672324c0380', 'sharpe': 0.1932}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 8, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=a53eedef818f3ca1', 'sharpe': 0.1932}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 8, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=c13459f4f084e890', 'sharpe': 0.1932}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=30694ca7a22bf540', 'sharpe': 0.1909}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=3175a6097d785c81', 'sharpe': 0.1909}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=49a9a96547df0067', 'sharpe': 0.1909}, {'symbol': 'GBPCAD', 'family': 'mass_screen_clock', 'params': {'atr_n': 20, 'cond_feat': '', 'cond_hi': 1e+300, 'cond_lo': -1e+300, 'direction': -1, 'feat': '', 'gv': 1, 'hold': 2, 'hour': 21, 'leader': '', 'op': 'gt', 'stop_atr': 2.5, 'thr': 0.0, 'weekday': 0}, 'cell': 'GBPCAD.mass_screen_clock.p=f0b3e02916f98b97', 'sharpe': 0.1833}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=2d13954f8826c160', 'sharpe': 0.181}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=9fa9e7c5c93564a0', 'sharpe': 0.181}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['ts_backfill', ['std', 'spread', 12], 3], 'hold_bars': 64, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'follow', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=984ac056d8cf0309', 'sharpe': 0.1751}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 4, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=9c4c89ddfecd2512', 'sharpe': 0.1746}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 4, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=f6beabd0b6869252', 'sharpe': 0.1746}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 4, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=812150eb7e693724', 'sharpe': 0.1746}]_session=asia_threshold=0.5_weights=[0.055669, 0.055669, 0.044519, 0.044322, 0.044322, 0.044322, 0.057431, 0.057431, 0.046513, 0.046513, 0.046513, 0.044322, 0.044322, 0.044322, 0.018304, 0.057431, 0.057431, 0.042427, 0.049406, 0.049406, 0.049406]",
    "family": "ensemble",
@@ -621,6 +640,13 @@
   {
    "cert_id": "external.GBPJPY@M30.ensemble.p=35bd1a2d996ec863",
    "clock": "GBPJPY.ensemble.asia@M30#hold_bars=12_members=[{'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 6, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=79c92792aa23d9bc', 'sharpe': 0.2116}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 6, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=6056b1c689844a47', 'sharpe': 0.2116}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['decay', 'spread', 12], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'follow', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=050f3252434ab473', 'sharpe': 0.2107}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=e3afd8baf1c7003b', 'sharpe': 0.2012}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=96077f66ef5330a3', 'sharpe': 0.2012}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=02a130abf24c0b3a', 'sharpe': 0.2012}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=5706b4f8f132404a', 'sharpe': 0.1937}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=6e1609299a9f76e7', 'sharpe': 0.1937}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 8, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=92874672324c0380', 'sharpe': 0.1932}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 8, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=a53eedef818f3ca1', 'sharpe': 0.1932}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 8, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=c13459f4f084e890', 'sharpe': 0.1932}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=30694ca7a22bf540', 'sharpe': 0.1909}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=3175a6097d785c81', 'sharpe': 0.1909}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 2, 'norm': 240, 'rr': 1.5, 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=49a9a96547df0067', 'sharpe': 0.1909}, {'symbol': 'GBPCAD', 'family': 'mass_screen_clock', 'params': {'atr_n': 20, 'cond_feat': '', 'cond_hi': 1e+300, 'cond_lo': -1e+300, 'direction': -1, 'feat': '', 'gv': 1, 'hold': 2, 'hour': 21, 'leader': '', 'op': 'gt', 'stop_atr': 2.5, 'thr': 0.0, 'weekday': 0}, 'cell': 'GBPCAD.mass_screen_clock.p=f0b3e02916f98b97', 'sharpe': 0.1833}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=2d13954f8826c160', 'sharpe': 0.181}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 3, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=9fa9e7c5c93564a0', 'sharpe': 0.181}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['ts_backfill', ['std', 'spread', 12], 3], 'hold_bars': 64, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'follow', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=984ac056d8cf0309', 'sharpe': 0.1751}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['ts_backfill', ['mean', 'spread', 5], 2]], 'hold_bars': 4, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=9c4c89ddfecd2512', 'sharpe': 0.1746}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['mean', 'spread', 5]], 'hold_bars': 4, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=f6beabd0b6869252', 'sharpe': 0.1746}, {'symbol': 'GBPCAD', 'family': 'formula', 'params': {'atr_n': 20, 'entry_z': 1.5, 'expr': ['neg', ['sum', 'spread', 5]], 'hold_bars': 4, 'norm': 240, 'rr': 1.5, 'session': 'asia', 'side_mode': 'fade', 'stop_atr': 2.0, 'timeframe': 'H1'}, 'cell': 'GBPCAD.formula.p=812150eb7e693724', 'sharpe': 0.1746}]_session=asia_threshold=0.5_weights=[0.055669, 0.055669, 0.044519, 0.044322, 0.044322, 0.044322, 0.057431, 0.057431, 0.046513, 0.046513, 0.046513, 0.044322, 0.044322, 0.044322, 0.018304, 0.057431, 0.057431, 0.042427, 0.049406, 0.049406, 0.049406]",
+   "family": "ensemble",
+   "status": "PROVISIONAL",
+   "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
+  },
+  {
+   "cert_id": "external.GBPJPY@M5.ensemble.p=ea5ba33250a60f2c",
+   "clock": "GBPJPY.ensemble.asia@M5#hold_bars=4_members=[{'family': 'clock_transition', 'params': {'hold_bars': 4, 'label': 'broker_rollover', 'lead_bars': 1, 'mode': 'into', 'side': -1, 'stamp_hour': 23}, 'symbol': 'AUDJPY'}, {'family': 'session_range_breakout', 'params': {'lot': 'auto_ramp', 'risk_frac': 0.0}, 'symbol': 'AUDJPY'}]_regime=low_vol_threshold=0.5",
    "family": "ensemble",
    "status": "PROVISIONAL",
    "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
@@ -1998,6 +2024,13 @@
    "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
   },
   {
+   "cert_id": "external.GBPCHF.entry_conditioned.p=64849f40fc899054",
+   "clock": "GBPCHF.entry_conditioned.asia#base_family=overnight_gap_decay_base_params={'session': 'afternoon'}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDX_session=asia_symbol=GBPCHF",
+   "family": "entry_conditioned",
+   "status": "PROVISIONAL",
+   "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
+  },
+  {
    "cert_id": "external.GBPCHF.entry_conditioned.p=6f4190b51acbb705",
    "clock": "GBPCHF.entry_conditioned.asia#base_family=overnight_gap_decay_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=london_am_symbol=CHFDKK",
    "family": "entry_conditioned",
@@ -2789,6 +2822,13 @@
    "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
   },
   {
+   "cert_id": "external.XAUUSD.entry_conditioned.p=748a3c54e25600d8",
+   "clock": "XAUUSD.entry_conditioned.asia#base_family=clock_transition_base_params={'hold_bars': 2, 'label': 'cash_equity_close', 'lead_bars': 2, 'mode': 'out_of', 'side': 1, 'stamp_hour': 23}_dows=[2]_regime=high_vol_symbol=XAUUSD",
+   "family": "entry_conditioned",
+   "status": "PROVISIONAL",
+   "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
+  },
+  {
    "cert_id": "external.AUDCAD@M15.entry_conditioned.p=360f8227329dc80e",
    "clock": "AUDCAD.entry_conditioned.asia@M15#base_family=clock_transition_base_params={'hold_bars': 32, 'label': 'cme_fx_close', 'lead_bars': 1, 'mode': 'into', 'session': 'asia', 'stamp_hour': 1}_cond_lookback_d=5_cond_sign=-1_cond_symbol=USDJPY_session=asia_symbol=GBPJPY",
    "family": "entry_conditioned",
@@ -3195,6 +3235,27 @@
    "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
   },
   {
+   "cert_id": "external.XAUAUD@H4.exogenous_conditioner.p=bc4f0263801b01df",
+   "clock": "XAUAUD.exogenous_conditioner.asia@H4#lag_hours=24_session=london_side_when_high=1_signal=value_source=ks_bis_policy_rates__policy_rate_US_threshold=1.0_transform=level_z",
+   "family": "exogenous_conditioner",
+   "status": "PROVISIONAL",
+   "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
+  },
+  {
+   "cert_id": "external.XAUUSD.exogenous_conditioner.p=5ecc50605441e148",
+   "clock": "XAUUSD.exogenous_conditioner.asia#signal=bb_cover_source=evt_ust_buybacks_transform=level_z",
+   "family": "exogenous_conditioner",
+   "status": "PROVISIONAL",
+   "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
+  },
+  {
+   "cert_id": "external.XAUUSD@H4.exogenous_conditioner.p=ae5d8a985a80cf4a",
+   "clock": "XAUUSD.exogenous_conditioner.asia@H4#conditioner=alt:cz_event_US:intensity_pct:gt:0.5_lag_hours=24_side_when_high=1_signal=value_source=ks_bis_policy_rates__policy_rate_US_threshold=1.0_transform=level_z",
+   "family": "exogenous_conditioner",
+   "status": "PROVISIONAL",
+   "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
+  },
+  {
    "cert_id": "external.XAUUSD@M15.exogenous_conditioner.p=40acf528c315f8f1",
    "clock": "XAUUSD.exogenous_conditioner.asia@M15#signal=tff_other_rept_net_oi_pct_source=cot_ust10y_transform=level_z",
    "family": "exogenous_conditioner",
@@ -3211,6 +3272,13 @@
   {
    "cert_id": "external.CADJPY.lead_lag.p=8ce4df28cdba06ec",
    "clock": "CADJPY.lead_lag.asia#conditioner=alt:fred_cb_relative_stance_audusd:rel_resid_pct:gt:0.5_direction=opposite_driver_symbol=GBPNOK_hold_bars=2_lag=2_representation=macro_session=asia",
+   "family": "lead_lag",
+   "status": "PROVISIONAL",
+   "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
+  },
+  {
+   "cert_id": "external.CHFJPY@H4.lead_lag.p=26bb68b415045c86",
+   "clock": "CHFJPY.lead_lag.asia@H4#conditioner=alt:bis_rdiff_chfjpy:diff_pct:gt:0.5_driver_symbol=AUDJPY_session=asia",
    "family": "lead_lag",
    "status": "PROVISIONAL",
    "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
@@ -3475,6 +3543,20 @@
    "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
   },
   {
+   "cert_id": "external.XAUUSD@M15.style_premia.p=4a7ee017a810a1ce",
+   "clock": "XAUUSD.style_premia.asia@M15#conditioner=alt:cz_season_WHEAT:season_pct:gt:0.5_representation=seasonality",
+   "family": "style_premia",
+   "status": "PROVISIONAL",
+   "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
+  },
+  {
+   "cert_id": "external.XAUUSD@M15.style_premia.p=8edb519ad292ba19",
+   "clock": "XAUUSD.style_premia.asia@M15#conditioner=alt:xfer_spx_vix_levmoney:x_pct:gt:0.5",
+   "family": "style_premia",
+   "status": "PROVISIONAL",
+   "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
+  },
+  {
    "cert_id": "external.XAUEUR@M15.style_premia.p=3411bcff02687f5a",
    "clock": "XAUEUR.style_premia.asia@M15",
    "family": "style_premia",
@@ -3491,6 +3573,13 @@
   {
    "cert_id": "external.AUDCHF.triangle.p=7cbc0e5b3ffec223",
    "clock": "AUDCHF.triangle.asia#conditioner=alt:bis_rdiff_audchf:diff_pct:gt:0.5_leg_b_symbol=AUDUSD_leg_c_symbol=USDCHF_session=asia_sign_b=1_sign_c=1",
+   "family": "triangle",
+   "status": "PROVISIONAL",
+   "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
+  },
+  {
+   "cert_id": "external.AUDNZD.triangle.p=338ec91b8cd6583b",
+   "clock": "AUDNZD.triangle.asia#conditioner=alt:fred_ust:y_DGS10_pct:gt:0.5_leg_b_symbol=AUDUSD_leg_c_symbol=NZDUSD_representation=macro_session=asia_sign_b=1_sign_c=-1",
    "family": "triangle",
    "status": "PROVISIONAL",
    "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
@@ -3559,6 +3648,20 @@
    "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
   },
   {
+   "cert_id": "external.EURNZD@M30.triangle.p=0db61c917db2b709",
+   "clock": "EURNZD.triangle.asia@M30#conditioner=alt:cz_season_EURNZD:season_pct:gt:0.5_leg_b_symbol=EURUSD_leg_c_symbol=NZDUSD_session=ny_sign_b=1_sign_c=-1",
+   "family": "triangle",
+   "status": "PROVISIONAL",
+   "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
+  },
+  {
+   "cert_id": "external.EURNZD@M30.triangle.p=c812c548680fcc5c",
+   "clock": "EURNZD.triangle.asia@M30#conditioner=alt:cz_season_EURNZD:season_pct:gt:0.5_leg_b_symbol=EURUSD_leg_c_symbol=NZDUSD_representation=seasonality_session=ny_sign_b=1_sign_c=-1",
+   "family": "triangle",
+   "status": "PROVISIONAL",
+   "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
+  },
+  {
    "cert_id": "external.GBPNZD.triangle.p=1d1ba01ba119a55c",
    "clock": "GBPNZD.triangle.asia#conditioner=alt:cz_season_GBPNZD:season_pct:gt:0.5_leg_b_symbol=GBPUSD_leg_c_symbol=NZDUSD_session=asia_sign_b=1_sign_c=-1",
    "family": "triangle",
@@ -3613,11 +3716,19 @@
    "family": "triangle",
    "status": "PROVISIONAL",
    "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
+  },
+  {
+   "cert_id": "external.XAUUSD@H4.volume_spike.p=b0135a8ed6454ff6",
+   "clock": "XAUUSD.volume_spike.asia@H4#entry_timing=delayed_execution_style=market_regime=high_vol",
+   "family": "volume_spike",
+   "status": "PROVISIONAL",
+   "why": "no certificate-input provider declares this family (libs/tiers/data_os.CERTIFICATE_INPUTS), so its join has no audited lag"
   }
  ],
  "provisional_families": [
   "carry",
   "carry_risk_off",
+  "cross_sectional_class_momentum",
   "discovered",
   "ensemble",
   "entry_conditioned",
@@ -3626,7 +3737,8 @@
   "mass_screen_lead",
   "spread_state",
   "style_premia",
-  "triangle"
+  "triangle",
+  "volume_spike"
  ],
  "history": [
   {
@@ -4133,6 +4245,16 @@
     "clock_transition": 0.5303,
     "formula": 0.6099,
     "session_range_breakout": 0.5889
+   },
+   "reverted": []
+  },
+  {
+   "build_id": "2b7ca1ab609bb3be",
+   "at": "2026-12-23T17:27:32+00:00",
+   "published": {
+    "clock_transition": 0.2597,
+    "formula": -0.1935,
+    "spread_state": -0.4419
    },
    "reverted": []
   }

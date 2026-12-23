@@ -17,7 +17,7 @@
  "uptime_s": 96599.2,
  "last_sweep_ended_utc": "2026-12-23T16:02:21+00:00",
  "backoff_s": 15,
- "heartbeat_utc": "2026-12-23T17:24:40+00:00",
+ "heartbeat_utc": "2026-12-23T17:51:54+00:00",
  "sweep_phase": {
   "pid": 39624,
   "sweep_started_utc": "2026-12-23T16:03:05+00:00",
@@ -40,42 +40,42 @@
    "authority": "report_only",
    "phases": {
     "plan": {
-     "samples": 468,
+     "samples": 622,
      "top": [
       {
        "stack": "<frozen importlib._bootstrap_external>:_path_stat:152 < <frozen importlib._bootstrap_external>:find_spec:1368 < <frozen importlib._bootstrap_external>:_get_spec:1269 < <frozen importlib._bootstrap_external>:find_spec:1295 < <frozen importlib._bootstrap>:_find_spec:1267 < <frozen importlib._bootstrap",
-       "n": 123,
-       "share": 0.263
+       "n": 245,
+       "share": 0.394
       },
       {
        "stack": "__init__.py:unlink:1047 < external_gauntlet.py:_bounded_cache_prune:3049 < external_gauntlet.py:main:5052 < external_gauntlet.py:run_sharded:7161 < run_sharded_gauntlet.py:_sweep_logged:4726 < run_sharded_gauntlet.py:_sweep_once:4447",
        "n": 31,
-       "share": 0.066
+       "share": 0.05
+      },
+      {
+       "stack": "<frozen importlib._bootstrap_external>:_path_join:109 < <frozen importlib._bootstrap_external>:find_spec:1396 < <frozen importlib._bootstrap_external>:_get_spec:1269 < <frozen importlib._bootstrap_external>:find_spec:1295 < <frozen importlib._bootstrap>:_find_spec:1267 < <frozen importlib._bootstrap",
+       "n": 25,
+       "share": 0.04
       },
       {
        "stack": "external_gauntlet.py:refill:4779 < external_gauntlet.py:iter_json_array:4813 < external_gauntlet.py:main:4921 < external_gauntlet.py:run_sharded:7161 < run_sharded_gauntlet.py:_sweep_logged:4726 < run_sharded_gauntlet.py:_sweep_once:4447",
        "n": 14,
-       "share": 0.03
+       "share": 0.023
       },
       {
        "stack": "external_gauntlet.py:refill:4779 < external_gauntlet.py:iter_json_array:4813 < external_gauntlet.py:main:4978 < external_gauntlet.py:run_sharded:7161 < run_sharded_gauntlet.py:_sweep_logged:4726 < run_sharded_gauntlet.py:_sweep_once:4447",
        "n": 13,
-       "share": 0.028
-      },
-      {
-       "stack": "<frozen importlib._bootstrap_external>:_path_join:109 < <frozen importlib._bootstrap_external>:find_spec:1396 < <frozen importlib._bootstrap_external>:_get_spec:1269 < <frozen importlib._bootstrap_external>:find_spec:1295 < <frozen importlib._bootstrap>:_find_spec:1267 < <frozen importlib._bootstrap",
-       "n": 11,
-       "share": 0.024
+       "share": 0.021
       }
      ],
      "process": {
-      "cpu_s": 3722.0,
-      "page_faults": 31112292.0,
-      "read_bytes": 18110410215.0,
-      "write_bytes": 458371347.0,
-      "sampled_s": 4670.0,
-      "rss_mb_max": 12672.2,
-      "cpu_share_of_wall": 0.797
+      "cpu_s": 5127.3,
+      "page_faults": 32711988.0,
+      "read_bytes": 18741482980.0,
+      "write_bytes": 461743997.0,
+      "sampled_s": 6210.0,
+      "rss_mb_max": 12746.5,
+      "cpu_share_of_wall": 0.826
      }
     }
    }
