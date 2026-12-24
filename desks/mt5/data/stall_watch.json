@@ -1,80 +1,70 @@
 {
     "state_flow":  "FLOWING",
     "actions":  [
-                    "STACKED moat_silver: killed duplicate pid 6416 (kept oldest 6984)",
-                    "STACKED moat_silver: killed duplicate pid 30332 (kept oldest 6984)",
                     "HELD MT5-Hourly: TASK_HOLD marker, left off",
+                    "HELD MT5-MoatSilver: TASK_HOLD marker, left off",
                     "FAILING MT5-MoatRecorder: last result 1 twice in a row -- re-run",
                     "HELD MT5-QQuantGatesCertify: TASK_HOLD marker, left off",
-                    "HELD MT5-ResearchSupervisor: TASK_HOLD marker, left off",
-                    "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred"
+                    "HELD MT5-ResearchSupervisor: TASK_HOLD marker, left off"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "shadow_cycle.tree2.16488":  {
-                                                   "cpu":  168.25,
-                                                   "at":  "2026-12-24T09:30:15.1955798+01:00"
-                                               },
                   "fail.MT5-MoatRecorder":  {
                                                 "cpu":  1,
-                                                "at":  "2026-12-24T09:30:15.1955798+01:00"
+                                                "at":  "2026-12-24T10:00:35.6371082+01:00"
                                             },
-                  "moat_silver.tree2.6984":  {
-                                                 "cpu":  13.234375,
-                                                 "at":  "2026-12-24T09:30:15.1955798+01:00"
-                                             },
-                  "fail.MT5-MoatSilver":  {
-                                              "cpu":  -1,
-                                              "at":  "2026-12-24T09:30:15.1955798+01:00"
-                                          }
+                  "shadow_cycle.tree2.12964":  {
+                                                   "cpu":  65.5625,
+                                                   "at":  "2026-12-24T10:00:35.6371082+01:00"
+                                               }
               },
     "alerts_line":  null,
-    "free_gb":  121.9,
+    "free_gb":  106.9,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  62848,
+                   "free_phys_mb":  49620,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
+                                          "pid":  8168,
+                                          "name":  "prop_challenge_allocator.py",
+                                          "commit_mb":  7517,
+                                          "rss_mb":  11271
+                                      },
+                                      {
                                           "pid":  1524,
                                           "name":  "tier_s.py",
-                                          "commit_mb":  10117,
-                                          "rss_mb":  10048
+                                          "commit_mb":  6551,
+                                          "rss_mb":  5384
                                       },
                                       {
-                                          "pid":  22196,
+                                          "pid":  14944,
+                                          "name":  "alpha_breadth.py",
+                                          "commit_mb":  3967,
+                                          "rss_mb":  2820
+                                      },
+                                      {
+                                          "pid":  20540,
                                           "name":  "gh_parts.py",
-                                          "commit_mb":  4115,
-                                          "rss_mb":  3194
+                                          "commit_mb":  2876,
+                                          "rss_mb":  2782
                                       },
                                       {
-                                          "pid":  22992,
+                                          "pid":  4280,
+                                          "name":  "producer.py",
+                                          "commit_mb":  2626,
+                                          "rss_mb":  2592
+                                      },
+                                      {
+                                          "pid":  17004,
                                           "name":  "shadow_cycle.py",
-                                          "commit_mb":  3102,
-                                          "rss_mb":  975
-                                      },
-                                      {
-                                          "pid":  27116,
-                                          "name":  "forward_reconcile.py",
-                                          "commit_mb":  1792,
-                                          "rss_mb":  98
-                                      },
-                                      {
-                                          "pid":  15556,
-                                          "name":  "test_e8_certified_signals.py",
-                                          "commit_mb":  1766,
-                                          "rss_mb":  407
-                                      },
-                                      {
-                                          "pid":  9180,
-                                          "name":  "allocator_evolution.py",
-                                          "commit_mb":  1667,
-                                          "rss_mb":  132
+                                          "commit_mb":  2330,
+                                          "rss_mb":  961
                                       }
                                   ],
-                   "free_commit_mb":  202695
+                   "free_commit_mb":  189451
                },
     "state_flow_watch":  "FLOWING",
-    "checked_at":  "2026-12-24T08:36:20.4317417Z"
+    "checked_at":  "2026-12-24T09:01:38.2432561Z"
 }

@@ -1,29 +1,20 @@
 {
- "generated_utc": "2026-12-24T07:54:06+00:00",
+ "generated_utc": "2026-12-24T08:54:54+00:00",
  "fence": "judge_alive",
- "verdict": "FAIL",
- "state": "FAIL",
- "why": "the judge STALLED (died_unrecorded) at 2026-12-24T07:24:29+00:00 in phase plan, 0 consecutive; no sweep has finished since: sweep pid 25636 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 948s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it ",
+ "verdict": "PASS",
+ "state": "PASS",
+ "why": "heartbeat DONE (phase done, last beat 2026-12-24T08:33:56+00:00); stall record CLEAR",
  "checks": [
   {
    "metric": "judge_alive",
-   "state": "FAIL",
-   "stall": {
-    "reason": "died_unrecorded",
-    "detail": "sweep pid 25636 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 948s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it could record why",
-    "stalled_utc": "2026-12-24T07:24:29+00:00",
-    "phase": "plan",
-    "shard": null,
-    "consecutive": 0,
-    "pid": 25636,
-    "lost_s": 588.0
-   },
-   "why": "the judge STALLED (died_unrecorded) at 2026-12-24T07:24:29+00:00 in phase plan, 0 consecutive; no sweep has finished since: sweep pid 25636 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 948s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it "
+   "state": "PASS",
+   "why": "heartbeat DONE (phase done, last beat 2026-12-24T08:33:56+00:00); stall record CLEAR"
   },
   {
    "metric": "judge_stop",
    "state": "PASS",
-   "why": "resident SWEEPING: no operator hold"
+   "stop_age_h": 0.35,
+   "why": "RESIDENT_STOP has held the judge for 0.3h since 2026-12-24T08:34:10+00:00 (WARN 12h, FAIL 24h): RESIDENT_STOP present: timed stop until 2026-12-24T10:45:00+00:00 (honoured for 0.3h). Delete the file to resume."
   }
  ]
 }
