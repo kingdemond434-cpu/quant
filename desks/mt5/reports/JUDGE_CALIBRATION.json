@@ -2,13 +2,12 @@
  "schema": "judge_calibration/v1",
  "generated_at": "2026-12-24T01:25:04+00:00",
  "built_at": "2026-12-24T01:25:04+00:00",
- "checked_at": "2026-12-24T01:25:04+00:00",
+ "checked_at": "2026-12-24T08:35:23+00:00",
  "build_id": "92a227a9fbdb34c5",
  "producer": "desks/mt5/research/judge_calibration.py",
  "cadence": {
-  "recomputed": true,
-  "why": "forced",
-  "rule": "a clock matured since the last build, or the last build >= 7 days"
+  "recomputed": false,
+  "why": "no clock matured since the last build and it is under 7 days old"
  },
  "inputs": {
   "lanes": {
@@ -3184,5 +3183,455 @@
   "NZDJPY.formula.asia@M30#atr_n=20_entry_z=1.5_expr=['std', ['decay', 'spread', 3], 3]_hold_bars=2_norm=240_rr=1.5_session=asia_side_mode=follow_stop_atr=2.0"
  ],
  "unjoined_matured_sample": [],
- "rule": "UNMEASURED is a verdict, never 0; nothing here edits the judge or a size"
+ "rule": "UNMEASURED is a verdict, never 0; nothing here edits the judge or a size",
+ "forward_edge": {
+  "status": "MEASURED",
+  "generated_at": "2026-12-24T02:08:12+00:00",
+  "cells": {
+   "all/all": {
+    "fusion": [
+     "LOSES",
+     -0.2965,
+     -6.67,
+     5844,
+     56
+    ],
+    "ftmo": [
+     "LOSES",
+     -0.1535,
+     -3.06,
+     5782,
+     56
+    ],
+    "e8": [
+     "LOSES",
+     -0.1805,
+     -3.48,
+     5773,
+     56
+    ]
+   },
+   "all/asia": {
+    "fusion": [
+     "LOSES",
+     -0.2991,
+     -6.96,
+     5642,
+     56
+    ],
+    "ftmo": [
+     "LOSES",
+     -0.151,
+     -3.16,
+     5581,
+     56
+    ],
+    "e8": [
+     "LOSES",
+     -0.1798,
+     -3.59,
+     5574,
+     56
+    ]
+   },
+   "all/london": {
+    "fusion": [
+     "UNPROVEN",
+     -0.1219,
+     -0.8,
+     139,
+     29
+    ],
+    "ftmo": [
+     "UNPROVEN",
+     -0.1461,
+     -0.93,
+     138,
+     29
+    ],
+    "e8": [
+     "UNPROVEN",
+     -0.1214,
+     -0.8,
+     136,
+     29
+    ]
+   },
+   "all/new_york": {
+    "fusion": [
+     "UNPROVEN",
+     -0.4452,
+     -1.95,
+     63,
+     17
+    ],
+    "ftmo": [
+     "UNPROVEN",
+     -0.3885,
+     -1.85,
+     63,
+     17
+    ],
+    "e8": [
+     "UNPROVEN",
+     -0.3709,
+     -1.8,
+     63,
+     17
+    ]
+   },
+   "forex/all": {
+    "fusion": [
+     "LOSES",
+     -0.302,
+     -6.75,
+     5783,
+     56
+    ],
+    "ftmo": [
+     "LOSES",
+     -0.1575,
+     -3.16,
+     5729,
+     56
+    ],
+    "e8": [
+     "LOSES",
+     -0.1842,
+     -3.57,
+     5731,
+     56
+    ]
+   },
+   "forex/asia": {
+    "fusion": [
+     "LOSES",
+     -0.3004,
+     -6.88,
+     5618,
+     56
+    ],
+    "ftmo": [
+     "LOSES",
+     -0.1518,
+     -3.15,
+     5564,
+     56
+    ],
+    "e8": [
+     "LOSES",
+     -0.1799,
+     -3.58,
+     5566,
+     56
+    ]
+   },
+   "forex/london": {
+    "fusion": [
+     "UNPROVEN",
+     -0.2193,
+     -1.9,
+     111,
+     28
+    ],
+    "ftmo": [
+     "LOSES",
+     -0.2443,
+     -2.04,
+     111,
+     28
+    ],
+    "e8": [
+     "UNPROVEN",
+     -0.225,
+     -1.92,
+     111,
+     28
+    ]
+   },
+   "forex/new_york": {
+    "fusion": [
+     "LOSES",
+     -0.6377,
+     -4.07,
+     54,
+     13
+    ],
+    "ftmo": [
+     "LOSES",
+     -0.5709,
+     -4.2,
+     54,
+     13
+    ],
+    "e8": [
+     "LOSES",
+     -0.5501,
+     -4.14,
+     54,
+     13
+    ]
+   },
+   "gold/all": {
+    "fusion": [
+     "UNPROVEN",
+     0.3482,
+     1.41,
+     50,
+     22
+    ],
+    "ftmo": [
+     "UNPROVEN",
+     0.3578,
+     1.43,
+     49,
+     22
+    ],
+    "e8": [
+     "PARTLY_PRICED",
+     0.4805,
+     1.78,
+     36,
+     22
+    ]
+   },
+   "gold/asia": {
+    "fusion": [
+     "TOO_FEW",
+     0.0821,
+     null,
+     17,
+     5
+    ],
+    "ftmo": [
+     "TOO_FEW",
+     0.1138,
+     null,
+     17,
+     5
+    ],
+    "e8": [
+     "PARTLY_PRICED",
+     0.0272,
+     null,
+     6,
+     4
+    ]
+   },
+   "gold/london": {
+    "fusion": [
+     "UNPROVEN",
+     0.3678,
+     1.14,
+     26,
+     15
+    ],
+    "ftmo": [
+     "UNPROVEN",
+     0.3665,
+     1.08,
+     25,
+     15
+    ],
+    "e8": [
+     "PARTLY_PRICED",
+     0.4651,
+     1.45,
+     23,
+     15
+    ]
+   },
+   "gold/new_york": {
+    "fusion": [
+     "TOO_FEW",
+     0.9219,
+     null,
+     7,
+     5
+    ],
+    "ftmo": [
+     "TOO_FEW",
+     0.9197,
+     null,
+     7,
+     5
+    ],
+    "e8": [
+     "TOO_FEW",
+     0.9197,
+     null,
+     7,
+     5
+    ]
+   },
+   "indices/all": {
+    "fusion": [
+     "TOO_FEW",
+     -0.5582,
+     null,
+     4,
+     2
+    ],
+    "ftmo": [
+     "TOO_FEW",
+     -0.5725,
+     null,
+     4,
+     2
+    ],
+    "e8": [
+     "TOO_FEW",
+     -0.5835,
+     null,
+     4,
+     2
+    ]
+   },
+   "indices/london": {
+    "fusion": [
+     "TOO_FEW",
+     -1.0845,
+     null,
+     2,
+     2
+    ],
+    "ftmo": [
+     "TOO_FEW",
+     -1.1028,
+     null,
+     2,
+     2
+    ],
+    "e8": [
+     "TOO_FEW",
+     -1.1168,
+     null,
+     2,
+     2
+    ]
+   },
+   "indices/new_york": {
+    "fusion": [
+     "TOO_FEW",
+     -0.0318,
+     null,
+     2,
+     2
+    ],
+    "ftmo": [
+     "TOO_FEW",
+     -0.0422,
+     null,
+     2,
+     2
+    ],
+    "e8": [
+     "TOO_FEW",
+     -0.0503,
+     null,
+     2,
+     2
+    ]
+   },
+   "other/all": {
+    "fusion": [
+     "TOO_FEW",
+     -1.0494,
+     null,
+     1,
+     1
+    ],
+    "ftmo": [
+     "PARTLY_PRICED",
+     null,
+     null,
+     0,
+     0
+    ],
+    "e8": [
+     "TOO_FEW",
+     -1.2817,
+     null,
+     1,
+     1
+    ]
+   },
+   "other/asia": {
+    "fusion": [
+     "TOO_FEW",
+     -1.0494,
+     null,
+     1,
+     1
+    ],
+    "ftmo": [
+     "PARTLY_PRICED",
+     null,
+     null,
+     0,
+     0
+    ],
+    "e8": [
+     "TOO_FEW",
+     -1.2817,
+     null,
+     1,
+     1
+    ]
+   },
+   "other_metals/all": {
+    "fusion": [
+     "TOO_FEW",
+     -0.0745,
+     null,
+     6,
+     1
+    ],
+    "ftmo": [
+     "PARTLY_PRICED",
+     null,
+     null,
+     0,
+     0
+    ],
+    "e8": [
+     "PARTLY_PRICED",
+     -0.0572,
+     null,
+     1,
+     1
+    ]
+   },
+   "other_metals/asia": {
+    "fusion": [
+     "TOO_FEW",
+     -0.0745,
+     null,
+     6,
+     1
+    ],
+    "ftmo": [
+     "PARTLY_PRICED",
+     null,
+     null,
+     0,
+     0
+    ],
+    "e8": [
+     "PARTLY_PRICED",
+     -0.0572,
+     null,
+     1,
+     1
+    ]
+   }
+  },
+  "columns": [
+   "state",
+   "mean_r",
+   "t_by_day",
+   "n",
+   "days"
+  ]
+ }
 }

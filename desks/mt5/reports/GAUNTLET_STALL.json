@@ -1,5 +1,4 @@
 {
- "status": "STALLED",
  "reason": "died_unrecorded",
  "detail": "sweep pid 25636 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 948s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it could record why",
  "stalled_utc": "2026-12-24T07:24:29+00:00",
@@ -1135,6 +1134,7 @@
    "why": "sweep pid 25636 died_unrecorded: sweep pid 25636 is gone (or no longer provably the process that wrote the heartbeat) and left a RUNNING heartbeat 948s old in phase plan: it was killed from outside (OOM, reboot, hand kill) before it . Every unfinished shard is re-planned by the next sweep, so this wall bought no verdict; its E[log W] price is not measured"
   }
  ],
- "last_clear_utc": "2026-12-24T06:58:41+00:00",
- "next_run": "starts fresh: the sealed protocol re-plans every unfinished shard's cells; nothing from the stalled run was marked judged"
+ "last_clear_utc": "2026-12-24T08:33:56+00:00",
+ "next_run": "starts fresh: the sealed protocol re-plans every unfinished shard's cells; nothing from the stalled run was marked judged",
+ "status": "CLEAR"
 }
