@@ -1,78 +1,74 @@
 {
     "state_flow":  "STALLED",
     "actions":  [
-                    "STACKED moat_silver: killed duplicate pid 39228 (kept oldest 14000)",
-                    "FAILING MT5-MoatSilver: last result -1, but its work is ALREADY RUNNING -- not re-run (a stale result is not an idle task)",
                     "DISABLED MT5-UniversalGate: re-enabled",
                     "DISABLED MT5-QQuantGatesCertify: re-enabled",
-                    "TASK CENSUS UNMEASURED: MT5-Hourly could not be verified (CimException); no deletion inferred",
                     "TASK CENSUS UNMEASURED: MT5-DeskState could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-Universe could not be verified (CimException); no deletion inferred",
-                    "TASK CENSUS UNMEASURED: MT5-ShadowSync could not be verified (CimException); no deletion inferred",
-                    "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 832.0h old -- delivery is broken, the desk is not idle | unpushed local commits: 4301 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-23T22:08:00.9102161+01:00 SKIP: another state-sync pass held Global\\MT5-StateSync-v1 for the full 2 min; this pass yields"
+                    "TASK CENSUS UNMEASURED: MT5-StallWatch could not be verified (CimException); no deletion inferred",
+                    "STATE FLOW STALLED: local state is -0.0h old but origin\u0027s newest box-published state is 833.4h old -- delivery is broken, the desk is not idle | unpushed local commits: 4354 | hooksPath: C:\\opt\\quant\\ops\\githooks | last sync refusal: 2026-12-23T23:25:29.8365858+01:00 DEFER: origin/claude/llm-auto-upgrade-verify-gcjac3 requires canonical adoption (1 inbound commit(s)); publisher will not merge code or hold the git-writer lock through adoption"
                 ],
     "low_mem_strikes":  0,
     "procs":  {
-                  "moat_silver.tree2.14000":  {
-                                                  "cpu":  3227.5625,
-                                                  "at":  "2026-12-23T23:07:07.9144316+01:00"
-                                              },
+                  "fail.MT5-MoatRecorder":  {
+                                                "cpu":  -2147020576,
+                                                "at":  "2026-12-24T00:26:58.1019934+01:00"
+                                            },
                   "fail.MT5-Shadow":  {
-                                          "cpu":  3,
-                                          "at":  "2026-12-23T23:07:07.9144316+01:00"
+                                          "cpu":  -2147020576,
+                                          "at":  "2026-12-24T00:26:58.1019934+01:00"
                                       },
-                  "fail.MT5-MoatSilver":  {
-                                              "cpu":  -1,
-                                              "at":  "2026-12-23T23:07:07.9144316+01:00"
-                                          }
+                  "fail.MT5-Hourly":  {
+                                          "cpu":  -2147020576,
+                                          "at":  "2026-12-24T00:26:58.1019934+01:00"
+                                      }
               },
     "alerts_line":  null,
-    "free_gb":  171.4,
+    "free_gb":  164.3,
     "alerts_armed":  1,
     "memory":  {
-                   "free_phys_mb":  33290,
+                   "free_phys_mb":  86132,
                    "total_commit_mb":  262138,
                    "total_phys_mb":  98298,
                    "top_commit":  [
                                       {
-                                          "pid":  26452,
+                                          "pid":  7224,
                                           "name":  "run_sharded_gauntlet.py",
-                                          "commit_mb":  9678,
-                                          "rss_mb":  8506
+                                          "commit_mb":  1713,
+                                          "rss_mb":  659
                                       },
                                       {
-                                          "pid":  22056,
-                                          "name":  "solve_cal.py",
-                                          "commit_mb":  6369,
-                                          "rss_mb":  5193
+                                          "pid":  7948,
+                                          "name":  "allocator_evolution.py",
+                                          "commit_mb":  1444,
+                                          "rss_mb":  260
                                       },
                                       {
-                                          "pid":  46192,
-                                          "name":  "solve_cal.py",
-                                          "commit_mb":  5898,
-                                          "rss_mb":  4758
+                                          "pid":  11956,
+                                          "name":  "promoter.py",
+                                          "commit_mb":  1363,
+                                          "rss_mb":  840
                                       },
                                       {
-                                          "pid":  34508,
-                                          "name":  "kelly_survival.py",
-                                          "commit_mb":  3151,
-                                          "rss_mb":  1522
+                                          "pid":  12612,
+                                          "name":  "judge_lookahead.py",
+                                          "commit_mb":  1272,
+                                          "rss_mb":  219
                                       },
                                       {
-                                          "pid":  11188,
-                                          "name":  "warm_gauntlet_cache.py",
-                                          "commit_mb":  2855,
-                                          "rss_mb":  1578
+                                          "pid":  14244,
+                                          "name":  "build_zentech_state.py",
+                                          "commit_mb":  1005,
+                                          "rss_mb":  471
                                       },
                                       {
-                                          "pid":  5976,
-                                          "name":  "python.exe",
-                                          "commit_mb":  2531,
-                                          "rss_mb":  1310
+                                          "pid":  13572,
+                                          "name":  "prop_challenge_allocator.py",
+                                          "commit_mb":  927,
+                                          "rss_mb":  878
                                       }
                                   ],
-                   "free_commit_mb":  119594
+                   "free_commit_mb":  234997
                },
     "state_flow_watch":  "STALLED",
-    "checked_at":  "2026-12-23T22:12:54.4090533Z"
+    "checked_at":  "2026-12-23T23:28:57.8206037Z"
 }

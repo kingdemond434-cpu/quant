@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T21:51:40+00:00",
+ "generated_at": "2026-12-23T23:36:07+00:00",
  "window_h": 24.0,
  "stale_after_h": 26.0,
  "generators": {
@@ -68,16 +68,16 @@
    "name": "gplearn genetic factor mining",
    "carrier": "research/alpha_factories.py",
    "status": "LIVE",
-   "cells_24h": 90,
+   "cells_24h": 102,
    "judged_24h": 38,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-23T21:51:39+00:00",
+   "last_run": "2026-12-23T23:36:06+00:00",
    "last_status": "RAN",
-   "last_cells": 32,
+   "last_cells": 12,
    "pass_status": "RAN",
-   "trials_charged": 32,
-   "symbols_this_pass": 9
+   "trials_charged": 12,
+   "symbols_this_pass": 3
   },
   "alphagen": {
    "name": "AlphaGen RL formula generator",
@@ -103,15 +103,15 @@
    "judged_24h": 0,
    "survivors_24h": 0,
    "survivor_attribution": "exact graph_id join (verdict ledger)",
-   "last_run": "2026-12-23T21:51:40+00:00",
+   "last_run": "2026-12-23T23:36:07+00:00",
    "last_status": "RAN",
    "last_cells": 0,
    "pass_status": "RAN",
    "trials_charged": null,
    "symbols_this_pass": 0,
    "not_a_generator": true,
-   "tearsheets": 32,
-   "median_abs_ic_h8": 0.06667,
+   "tearsheets": 12,
+   "median_abs_ic_h8": 0.02013,
    "role": "native tearsheet on every generated factor (fit window only); provenance, never a screen",
    "why_native": "alphalens-reloaded 0.5.1 not installed: its dry run adds 28 packages incl. a wrapt 2.6.0 pre-release to the trading box's interpreter"
   },
@@ -131,11 +131,11 @@
  },
  "verdict_scan": {
   "status": "OK",
-  "bytes_read": 8165178,
-  "offset": 1158735340,
-  "size": 1158735340,
+  "bytes_read": 89434,
+  "offset": 1158825093,
+  "size": 1158825093,
   "caught_up": true,
-  "ledger_last_verdict_at": "2026-12-23T21:50:37+00:00"
+  "ledger_last_verdict_at": "2026-12-23T21:54:11+00:00"
  },
  "rule": "written by the generator legs themselves at the end of each pass; survivors credited only through the exact graph_id of a donated cell"
 }

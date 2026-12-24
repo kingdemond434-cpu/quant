@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T01:10:55+00:00",
+ "at": "2026-12-23T22:42:58+00:00",
  "windows": {
   "24h": {
    "hours": 24.0,
@@ -2802,13 +2802,13 @@
    "why": "seconds of FIRST-TIME cell building one sweep may spend; cached cells are free and are always all loaded"
   },
   "measured": {
-   "swept_at": "2026-12-23T01:04:06.416410+00:00",
-   "age_h": 0.11,
-   "n_cells": 27689,
-   "n_judged": 8572,
-   "n_unmeasured": 19117,
-   "n_cells_discovered": 3675379,
-   "n_cells_deferred_build_budget": 1933,
+   "swept_at": "2026-12-23T21:53:29.324557+00:00",
+   "age_h": 0.82,
+   "n_cells": 27587,
+   "n_judged": 5331,
+   "n_unmeasured": 22256,
+   "n_cells_discovered": 3728998,
+   "n_cells_deferred_build_budget": 2148,
    "n_cells_deferred_memory_budget": 0,
    "memory_budget_mb": 11520.0,
    "workers": 1,
@@ -2921,23 +2921,23 @@
  "rule": "the gauntlet talks back: the miners change what they generate, and every failure class moves a prior, while cold exploration keeps its floor",
  "mode": "core",
  "full_at": "2026-12-16T08:39:33+00:00",
- "full_age_h": 160.52,
+ "full_age_h": 182.06,
  "prior_write": {
   "status": "SKIPPED",
   "written": 0,
   "why": "gate ledger read was TRUNCATED_BUDGET(kept the newest 19998 rows from 20000 lines read backwards before the organ's own budget ran out): priors not written"
  },
  "core": {
-  "at": "2026-12-23T01:10:55+00:00",
+  "at": "2026-12-23T22:42:58+00:00",
   "inputs": {},
   "testing_24h": {
    "status": "MEASURED",
-   "verdicts": 42438,
-   "cells_judged": 42432,
-   "per_hour": 1768.0,
-   "passed": 61,
+   "verdicts": 164483,
+   "cells_judged": 164083,
+   "per_hour": 6836.792,
+   "passed": 293,
    "ledger": "READ",
-   "measured_at": "2026-12-23T01:10:55+00:00",
+   "measured_at": "2026-12-23T22:42:58+00:00",
    "source": "build_core"
   },
   "re_measured": [
@@ -2945,7 +2945,7 @@
    "core.testing_24h"
   ],
   "carried_from_full_at": "2026-12-16T08:39:33+00:00",
-  "carried_age_h": 160.52,
+  "carried_age_h": 182.06,
   "why": "every block other than `capacity` and `core.testing_24h` is the last FULL build's, stamped `full_at`, and unchanged; a reader that needs a fresh window must check `full_at`, never `at` -- and `full_age_h` is that gap in hours, so it never has to be derived to be noticed"
  }
 }

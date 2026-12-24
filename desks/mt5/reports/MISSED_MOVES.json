@@ -187,7 +187,7 @@
    "unclassified_share": 0.1322
   },
   "energy": {
-   "coverage_floor": 20.7774,
+   "coverage_floor": 22.1139,
    "coverage_pct": 24.571,
    "live_coverage_pct": 0.0,
    "mass_atr": 3852.013,
@@ -571,7 +571,7 @@
    "unclassified_share": 0.1885
   },
   "london": {
-   "coverage_floor": 17.3205,
+   "coverage_floor": 17.3817,
    "coverage_pct": 19.313,
    "live_coverage_pct": 2.609,
    "mass_atr": 22415.997,
@@ -643,7 +643,7 @@
    "unclassified_share": 0.2647
   },
   "ny": {
-   "coverage_floor": 13.4847,
+   "coverage_floor": 13.5162,
    "coverage_pct": 15.018,
    "live_coverage_pct": 1.532,
    "mass_atr": 19280.802,
@@ -715,7 +715,7 @@
    "unclassified_share": 0.1142
   },
   "overlap": {
-   "coverage_floor": 17.9838,
+   "coverage_floor": 18.1431,
    "coverage_pct": 20.159,
    "live_coverage_pct": 2.705,
    "mass_atr": 23564.269,
@@ -5270,7 +5270,7 @@
   },
   "XBRUSD": {
    "class": "energy",
-   "coverage_floor": 17.3313,
+   "coverage_floor": 22.7745,
    "coverage_pct": 25.305,
    "event_measured_share": 0.0,
    "lane": "hypothesis",
@@ -5893,7 +5893,7 @@
    "unclassified_share": 0.2022
   },
   "H1": {
-   "coverage_floor": 16.8732,
+   "coverage_floor": 16.9533,
    "coverage_pct": 18.837,
    "live_coverage_pct": 2.402,
    "mass_atr": 67206.33,
@@ -5955,7 +5955,7 @@
    "unclassified_share": 0.1596
   },
   "H4": {
-   "coverage_floor": 9.6471,
+   "coverage_floor": 9.6714,
    "coverage_pct": 10.746,
    "live_coverage_pct": 0.598,
    "mass_atr": 13826.662,
@@ -6237,7 +6237,7 @@
    "unclassified_share": 0.0
   },
   "regime_shift": {
-   "coverage_floor": 6.0291,
+   "coverage_floor": 6.6969,
    "coverage_pct": 7.441,
    "live_coverage_pct": 0.523,
    "mass_atr": 12749.429,
@@ -6433,7 +6433,7 @@
    "H4": 6
   }
  },
- "elapsed_s": 4.07,
+ "elapsed_s": 3.73,
  "gap_targets": {
   "classes": [
    {
@@ -7462,7 +7462,7 @@
   ],
   "rule": "hunt a GENERAL mechanism of this type on this symbol / class and timeframe; no move, date or price is given on purpose -- the judge and forward clocks decide, every trial is charged"
  },
- "generated_at": "2026-12-23T21:35:02+00:00",
+ "generated_at": "2026-12-23T22:44:43+00:00",
  "inputs": {
   "certificates": "READ",
   "family_map": "READ",
@@ -7538,7 +7538,7 @@
  "summary": {
   "deferred_by_budget": 0,
   "desk_coverage_pct": 17.257,
-  "n_edges": 22253,
+  "n_edges": 22861,
   "relabelled_this_pass": 0,
   "symbols_measured": 87,
   "symbols_set_aside": {
@@ -7550,21 +7550,21 @@
  "unmapped_families": {
   "asia": 9,
   "carry": 14,
-  "conditioning_model": 18,
+  "conditioning_model": 21,
   "dav_range_filter_adx": 2,
   "dav_supertrend_trail": 1,
   "discovered": 18,
   "dow_effect": 2,
-  "ensemble": 48,
-  "entry_conditioned": 745,
+  "ensemble": 49,
+  "entry_conditioned": 776,
   "exit_operated": 12,
   "exogenous_conditioner": 11,
-  "formula": 15540,
+  "formula": 15957,
   "gotobi_tokyo_fix": 4,
   "joint_genome": 121,
   "lead_lag": 9,
   "macro_conditional": 37,
-  "mass_screen_clock": 273,
+  "mass_screen_clock": 314,
   "mass_screen_cond": 28,
   "mass_screen_lead": 4,
   "mass_screen_thresh": 2,
@@ -7573,7 +7573,7 @@
   "session_exit_overlay": 1,
   "spread_state": 54,
   "style_premia": 4,
-  "triangle": 45,
+  "triangle": 46,
   "turn_of_month": 5,
   "volume_spike": 3
  },
